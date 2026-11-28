@@ -18,6 +18,7 @@ tags:
   - pasta
   - kikkererwten
   - snel
+status: processed
 ---
 
 # Marokkaanse Pasta
@@ -57,3 +58,5 @@ tags:
 ## Notities
 - Gemarineerde feta is te koop bij de supermarkt of delicatessenwinkel.
 - Sumak is een citroenachtige specerij van gemalen gedroogde bessen; te vinden in Midden-Oosterse en mediterrane winkels.
+
+<!-- verwerkt -->

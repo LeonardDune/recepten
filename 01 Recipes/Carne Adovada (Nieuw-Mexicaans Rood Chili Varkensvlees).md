@@ -2,8 +2,18 @@
 title: "Carne Adovada (Nieuw-Mexicaans Rood Chili Varkensvlees)"
 source: "https://italianfoodforever.com/2026/06/summer-minestrone/"
 date_added: 2026-06-29
+cuisine: mexicaans
+course: hoofdgerecht
+servings: 6
+time_prep: "30 min"
+time_cook: "2 uur 15 min"
+time_total: "2 uur 45 min"
+rating:
+tried: false
 tags:
   - recipe
+  - cuisine/mexicaans
+  - course/hoofdgerecht
   - varkensvlees
   - stoofgerecht
   - chili
@@ -14,6 +24,7 @@ tags:
   - meal prep
   - comfort food
   - pittig
+status: processed
 ---
 
 # Carne Adovada (Nieuw-Mexicaans Rood Chili Varkensvlees)
@@ -24,27 +35,32 @@ tags:
 - 8 [[ancho chiles]], gespoeld, steel en zaadjes verwijderd, in stukken gescheurd
 - 12 [[guajillo chiles]], gespoeld, steel en zaadjes verwijderd, in stukken gescheurd
 - 1 [[laurierblad]]
-- [[water]], naar behoefte
+- water, naar behoefte
 - 8 teentjes [[knoflook]]
-- 120 ml witte distillatieazijn
+- 120 ml [[witte azijn]]
 - 60 ml [[sojasaus]]
-- 1½ theelepel gedroogde [[mexicaanse oregano]]
-- ¾ theelepel gedroogde [[tijm]]
-- 2 theelepels kristal[[suiker]]
-- 1½ theelepel gemalen [[komijn]]
-- 1½ eetlepel koosjer [[zout]]
-- 3 eetlepels [[olie]], verdeeld
+- 1½ tl gedroogde [[mexicaanse oregano]]
+- ¾ tl gedroogde [[tijm]]
+- 2 tl [[suiker]]
+- 1½ tl gemalen [[komijn]]
+- 1½ el grof zout
+- 3 el [[olie]], verdeeld
 - 1,35 kg [[varkensschouder]], in hapklare stukken gesneden
-- 1 middelgrote ui, fijngesneden
-- Ter garnering: gehakte [[koriander]], partjes limoen, warme tortilla's
+- 1 middelgrote [[ui]], fijngesneden
+- gehakte [[koriander]], partjes [[limoen]] en warme [[tortilla's]], ter garnering
 
 ## Bereiding
-1. Verhit een grote koekenpan op middelhoog vuur. Voeg de chiles toe en rooster ze al roerend gedurende 1 tot 2 minuten totdat ze geurig zijn. Let op: rooster ze niet langer dan 2 minuten, anders verbranden ze en worden ze bitter.
-2. Doe de geroosterde chiles in een middelgrote pan. Voeg het [[laurierblad]] toe en vul de pan met [[water]] totdat de chiles volledig bedekt zijn. Breng het [[water]] aan de kook op hoog vuur, haal dan van het vuur, dek af en laat de chiles 10 minuten weken totdat ze zacht zijn.
-3. Schep de geweekte chiles en het [[laurierblad]] met een schuimspaan over in een grote blender. Voeg 720 ml van het week[[water]] toe, samen met de [[knoflook]], azijn, [[sojasaus]], oregano, [[tijm]], [[suiker]], [[komijn]] en [[zout]]. Blend tot een gladde saus en zet apart.
-4. Verhit 1 eetlepel [[olie]] in een grote pan of Dutch oven op middelhoog vuur. Voeg de helft van de [[varkensschouder]] toe en schroei het vlees aan alle kanten bruin. Schep het vlees over in een kom of op een groot bord.
-5. Voeg nog 1 eetlepel [[olie]] toe aan de pan en schroei de rest van het varkensvlees op dezelfde manier aan alle kanten bruin. Schep ook dit vlees over in de kom of op het bord.
-6. Voeg de resterende 1 eetlepel [[olie]] toe aan de pan samen met de ui. Bak de ui 5 minuten en schraap daarbij de aangebakken stukjes van de bodem los.
+1. Verhit een grote koekenpan op middelhoog vuur. Voeg de chiles toe en rooster ze al roerend gedurende 1 tot 2 minuten totdat ze geurig zijn. Rooster ze niet langer dan 2 minuten, anders verbranden ze en worden ze bitter.
+2. Doe de geroosterde chiles in een middelgrote pan. Voeg het [[laurierblad]] toe en vul de pan met water totdat de chiles volledig bedekt zijn. Breng het water aan de kook op hoog vuur, haal dan van het vuur, dek af en laat de chiles 10 minuten weken totdat ze zacht zijn.
+3. Schep de geweekte chiles en het [[laurierblad]] met een schuimspaan over in een grote blender. Voeg 720 ml van het weekwater toe, samen met de [[knoflook]], [[witte azijn]], [[sojasaus]], [[mexicaanse oregano]], [[tijm]], [[suiker]], [[komijn]] en zout. Blend tot een gladde saus en zet apart.
+4. Verhit 1 el [[olie]] in een grote pan of braadpan op middelhoog vuur. Voeg de helft van de [[varkensschouder]] toe en schroei het vlees aan alle kanten bruin. Schep het vlees over in een kom of op een groot bord.
+5. Voeg nog 1 el [[olie]] toe aan de pan en schroei de rest van het varkensvlees op dezelfde manier aan alle kanten bruin. Schep ook dit vlees over in de kom of op het bord.
+6. Voeg de resterende 1 el [[olie]] toe aan de pan samen met de [[ui]]. Bak de ui 5 minuten en schraap daarbij de aangebakken stukjes van de bodem los.
 7. Doe het aangebraden varkensvlees terug in de pan en giet de gemixte chilesaus erover. Roer alles goed door elkaar.
 8. Breng het geheel aan de kook, zet het vuur laag, dek de pan af en laat 2 uur sudderen totdat het varkensvlees boterzacht is.
 9. Serveer in een kom, gegarneerd met gehakte [[koriander]] en partjes [[limoen]], met warme [[tortilla's]] en/of rijst erbij.
+
+## Notities
+- Het source-veld wijst naar een ander recept (minestrone); de Web Clipper heeft de verkeerde URL opgeslagen. Oorspronkelijke bron onbekend.
+
+<!-- verwerkt -->

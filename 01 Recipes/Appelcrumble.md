@@ -25,6 +25,7 @@ tags:
   - vegetarisch
   - basis
   - bakbijbel
+status: processed
 ---
 
 # Appelcrumble
@@ -63,3 +64,5 @@ tags:
 
 ## Notities
 - Lekker met vanille- of kaneelijs.
+
+<!-- verwerkt -->

@@ -24,6 +24,7 @@ tags:
   - groene kool
   - gehakt
   - chili-olie
+status: processed
 ---
 
 # Wontons met Kool en Gehakt in Chili-olie (Hong You Chao Shou)
@@ -73,3 +74,5 @@ tags:
 - Liever krokant? Frituur de wontons 3 tot 4 minuten op 175 °C en serveer de dressing als dipsaus, of zie [[Pangsit Goreng]].
 - Ongekookte wontons kun je los van elkaar invriezen op een bakplaat en daarna in een zak bewaren. Bevroren koken: 1 à 2 minuten langer.
 - Ook lekker in een heldere bouillon met paksoi als wontonsoep.
+
+<!-- verwerkt -->

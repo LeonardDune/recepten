@@ -20,6 +20,7 @@ tags:
   - gort
   - herfst
   - oven
+status: processed
 ---
 
 # Gevulde Pompoen met Venkel en Gort
@@ -48,3 +49,5 @@ tags:
 8. Serveer de pompoenen met hun dekseltje, eventueel extra venkelgroen, wat [[zure room]] en een groene salade.
 
 ## Notities
+
+<!-- verwerkt -->

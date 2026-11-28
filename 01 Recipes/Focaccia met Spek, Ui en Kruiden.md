@@ -19,6 +19,7 @@ tags:
   - bakken
   - spek
   - feest
+status: processed
 ---
 
 # Focaccia met Spek, Ui en Kruiden
@@ -57,3 +58,5 @@ tags:
 
 ## Notities
 - Andere beleg-combinaties uit het boek: snijbiet met blauwe kaas; appel, cheddar en hazelnoot; bloedworst met rijpe tomaten, verse tijm en olijfolie.
+
+<!-- verwerkt -->

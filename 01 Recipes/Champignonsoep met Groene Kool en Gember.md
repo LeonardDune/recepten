@@ -20,6 +20,7 @@ tags:
   - kool
   - groene kool
   - champignons
+status: processed
 ---
 
 # Champignonsoep met Groene Kool en Gember
@@ -50,3 +51,5 @@ tags:
 7. Serveer met geroosterd [[brood]].
 
 ## Notities
+
+<!-- verwerkt -->

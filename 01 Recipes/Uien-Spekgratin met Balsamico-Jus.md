@@ -19,6 +19,7 @@ tags:
   - spek
   - aardappel
   - winter
+status: processed
 ---
 
 # Uien-Spekgratin met Balsamico-Jus
@@ -50,3 +51,5 @@ tags:
 
 ## Notities
 - Extra lekker met zelfgemaakte appelmoes.
+
+<!-- verwerkt -->

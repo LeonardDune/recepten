@@ -24,6 +24,7 @@ tags:
   - zoet
   - vegetarisch
   - bakbijbel
+status: processed
 ---
 
 # Sinaasappel-Havermoutkoekjes
@@ -56,3 +57,5 @@ tags:
 
 ## Notities
 - Bak in meerdere rondes; de koekjes lopen uit.
+
+<!-- verwerkt -->

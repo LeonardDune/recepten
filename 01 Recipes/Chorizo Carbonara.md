@@ -17,6 +17,7 @@ tags:
   - pasta
   - carbonara
   - chorizo
+status: processed
 ---
 
 # Chorizo Carbonara
@@ -43,3 +44,5 @@ tags:
 
 ## Notities
 - Verse chorizoworstjes zijn te koop bij Spaanse delicatessenwinkels en goed gesorteerde slagers.
+
+<!-- verwerkt -->

@@ -22,6 +22,7 @@ tags:
   - aardappel
   - winter
   - doordeweeks
+status: processed
 ---
 
 # Groene Kool met Gehakt
@@ -53,3 +54,5 @@ tags:
 ## Notities
 - Savooiekool kan ook; die is iets zachter en heeft minder stooftijd nodig (ca. 8 minuten).
 - Lekker met een scheutje [[jus]] of een gebakken spekje erover.
+
+<!-- verwerkt -->

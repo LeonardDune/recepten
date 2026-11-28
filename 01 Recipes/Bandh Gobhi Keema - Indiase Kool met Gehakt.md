@@ -23,6 +23,7 @@ tags:
   - masala
   - curry
   - glutenvrij
+status: processed
 ---
 
 # Bandh Gobhi Keema - Indiase Kool met Gehakt
@@ -64,3 +65,5 @@ tags:
 - Serveer met naan, roti of basmatirijst, en een schepje yoghurt of raita ernaast.
 - Met een handje doperwten (in stap 7 toevoegen) wordt het een kruising met keema matar.
 - Smaakt de volgende dag nog beter; goed in te vriezen.
+
+<!-- verwerkt -->
