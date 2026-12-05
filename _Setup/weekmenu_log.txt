@@ -1467,3 +1467,58 @@ Traceback (most recent call last):
   File "C:\Users\Renzo\AppData\Roaming\Python\Python313\site-packages\anthropic\_base_client.py", line 1070, in _request
     raise self._make_status_error_from_response(err.response) from None
 anthropic.BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChTC7vQKEgXZMmofuoH7X'}
+
+=== Weekmenu Generator - 2026-W50 ===
+
+Recepten laden...
+  792 recepten gevonden
+Weekplanhistorie lezen (laatste 8 weken)...
+  84 recepten recent gebruikt -> worden overgeslagen
+Weekschema samenstellen via Claude...
+Traceback (most recent call last):
+  File "C:\Users\Renzo\Documents\Renzo\recepten\_Setup\weekmenu_generator.py", line 747, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Renzo\Documents\Renzo\recepten\_Setup\weekmenu_generator.py", line 696, in main
+    week_plan = select_recipes(
+        recipes=recipes,
+    ...<4 lines>...
+        week_specific_prefs=week_specific_prefs,
+    )
+  File "C:\Users\Renzo\Documents\Renzo\recepten\_Setup\weekmenu_generator.py", line 446, in select_recipes
+    response = call_claude_with_retry(
+        client,
+    ...<2 lines>...
+        messages=[{"role": "user", "content": prompt}]
+    )
+  File "C:\Users\Renzo\Documents\Renzo\recepten\_Setup\weekmenu_generator.py", line 54, in call_claude_with_retry
+    return client.messages.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Renzo\AppData\Roaming\Python\Python313\site-packages\anthropic\_utils\_utils.py", line 275, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\Renzo\AppData\Roaming\Python\Python313\site-packages\anthropic\resources\messages\messages.py", line 904, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/v1/messages",
+        ^^^^^^^^^^^^^^^
+    ...<22 lines>...
+        stream_cls=Stream[RawMessageStreamEvent],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Renzo\AppData\Roaming\Python\Python313\site-packages\anthropic\_base_client.py", line 1289, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Renzo\AppData\Roaming\Python\Python313\site-packages\anthropic\_base_client.py", line 966, in request
+    return self._request(
+           ~~~~~~~~~~~~~^
+        cast_to=cast_to,
+        ^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        retries_taken=retries_taken,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Renzo\AppData\Roaming\Python\Python313\site-packages\anthropic\_base_client.py", line 1070, in _request
+    raise self._make_status_error_from_response(err.response) from None
+anthropic.BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChgFgq1CKWjMkCp7ssDqh'}
