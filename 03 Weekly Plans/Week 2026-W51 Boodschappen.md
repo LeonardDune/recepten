@@ -16,17 +16,17 @@ date_created: 2026-12-11
 
 - [ ] [[ui]] (4 stuks)
 - [ ] [[rode ui]] (1 stuk)
-- [ ] [[sjalot]] (1 stuk)
+- [x] [[sjalot]] (1 stuk)
 - [ ] [[lenteuitjes]] (8 stuks)
-- [ ] [[knoflook]] (2 bollen, ca. 23 tenen)
+- [x] [[knoflook]] (2 bollen, ca. 23 tenen)
 - [ ] [[prei]] (3 stuks)
 - [ ] [[spinazie]] (ca. 900 g vers: 400 g voor de vulling + ca. 500 g voor 200 g geslonken spinazie in het deeg)
 - [ ] gemengde [[paddenstoelen]], bijv. [[kastanjechampignon|kastanjechampignons]] en [[shiitake]] (400 g)
 - [ ] [[pompoen]] (700 g geschild)
 - [ ] [[flespompoen]] (1 stuk)
 - [ ] [[zoete aardappel]] (ca. 330 g)
-- [ ] [[aardappel]], groot (1 stuk, ca. 250 g)
-- [ ] [[wortel]] (ca. 275 g)
+- [x] [[aardappel]], groot (1 stuk, ca. 250 g)
+- [x] [[wortel]] (ca. 275 g)
 - [ ] [[pastinaak]], klein (1 stuk, ca. 150 g)
 - [ ] witte of groene [[kool]] (200 g)
 - [ ] [[taugé]] (100 g)
@@ -41,6 +41,9 @@ date_created: 2026-12-11
 - [ ] [[citroen]] (2 stuks)
 - [ ] [[limoen]] (1 stuk)
 - [ ] [[bananen]] (6–8 grote)
+- [ ] mandarijnen
+- [ ] sinaasappels
+- [ ] cadeau Peter & Sarine
 
 **Verse kruiden**
 
@@ -49,25 +52,28 @@ date_created: 2026-12-11
 - [ ] [[salie]] (½ bosje)
 - [ ] [[bieslook]] (1 bosje)
 - [ ] [[koriander]] (1 grote hand)
-- [ ] [[laurierblad]] (5 blaadjes)
-- [ ] [[pandanblad]] (2 stuks)
+- [x] [[laurierblad]] (5 blaadjes)
+- [x] [[pandanblad]] (2 stuks)
 
 **Vis & Vlees**
 
 - [ ] mager [[varkensvlees]] (800 g)
-- [ ] [[chorizo]]worstjes (2 stuks)
+- [x] [[chorizo]]worstjes (2 stuks)
 - [ ] [[kip]] (1 hele, 1–1,2 kg)
 - [ ] [[rundergehakt]] (500 g)
 - [ ] [[pancetta]], in blokjes (200 g)
 - [ ] rauwe [[garnalen]], ongepeld (500 g)
-- [ ] [[gerookte zalm]] (600 g)
-- [ ] warm [[gerookte zalm]] (175 g)
+- [x] [[gerookte zalm]] (600 g)
+- [x] warm [[gerookte zalm]] (175 g)
+- [ ] vleeswaren
+- [ ] salades
 
 **Zuivel & Eieren**
 
 - [ ] [[boter]] (ca. 550 g + extra om in te vetten)
 - [ ] [[slagroom]] (800 ml + extra bij de pudding)
 - [ ] [[volle melk]] (1,3 liter)
+- [ ] halfvolle melk
 - [ ] [[eieren]] (11 stuks)
 - [ ] [[crème fraîche]] (80 g)
 - [ ] [[gruyère]] (125 g)
@@ -92,6 +98,7 @@ date_created: 2026-12-11
 
 - [ ] [[zuurdesembrood]], ongesneden (1 voor de pudding)
 - [ ] [[brood]] om te roosteren (bij de stoofpot)
+- [ ] brinta
 
 **Blik, Pot & Bouillon**
 
@@ -101,16 +108,16 @@ date_created: 2026-12-11
 - [ ] [[tomatenpuree]] (1 tl)
 - [ ] [[kidneybonen]] (1 blik)
 - [ ] [[zwarte bonen]] (1 blik)
-- [ ] [[kikkererwten]] (1 blik)
+- [x] [[kikkererwten]] (1 blik)
 - [ ] [[santen]] (1 blok)
 - [ ] [[asem]] / [[tamarinde]]
-- [ ] [[sambal terasi]] (1 tl)
-- [ ] [[kippenbouillon]] (1,1 liter)
+- [x] [[sambal terasi]] (1 tl)
+- [x] [[kippenbouillon]] (1,1 liter)
 - [ ] droge [[sherry]] (250 ml)
 - [ ] [[sherryazijn]] (60 ml)
-- [ ] [[grand marnier]] (60 ml, optioneel)
-- [ ] droge [[witte wijn]] (120 ml)
-- [ ] [[azijn]] (4 el)
+- [x] [[grand marnier]] (60 ml, optioneel)
+- [x] droge [[witte wijn]] (120 ml)
+- [x] [[azijn]] (4 el)
 
 **Noten**
 
@@ -118,20 +125,20 @@ date_created: 2026-12-11
 
 **Specerijen**
 
-- [ ] [[gerookt paprikapoeder]] (1 tl)
+- [x] [[gerookt paprikapoeder]] (1 tl)
 - [ ] [[nootmuskaat]]
-- [ ] [[zwarte peperkorrels]] (8 + ½ tl)
-- [ ] [[zwarte peper]], gemalen (½ tl)
-- [ ] [[laos]], gemalen (2 tl)
-- [ ] [[ketoembar]] (4½ tl)
-- [ ] [[djinten]] (3 tl)
-- [ ] [[koenjit]] / [[kurkuma]] (1 el + 1 tl)
+- [x] [[zwarte peperkorrels]] (8 + ½ tl)
+- [x] [[zwarte peper]], gemalen (½ tl)
+- [x] [[laos]], gemalen (2 tl)
+- [x] [[ketoembar]] (4½ tl)
+- [x] [[djinten]] (3 tl)
+- [x] [[koenjit]] / [[kurkuma]] (1 el + 1 tl)
 - [ ] [[gemberpoeder]] (1 tl)
 - [ ] [[kencur]] (mespuntje)
 
 **Voorraad checken**
 
-- [ ] [[olijfolie]] extra vergine
+- [x] [[olijfolie]] extra vergine
 - [ ] [[olie]] (om te frituren + 3 el)
-- [ ] [[zout]] en [[peper]]
-- [ ] aluminiumfolie, plasticfolie en bakbonen of rauwe rijst (blind bakken)
+- [x] [[zout]] en [[peper]]
+- [x] aluminiumfolie, plasticfolie en bakbonen of rauwe rijst (blind bakken)
