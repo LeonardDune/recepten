@@ -1,6 +1,6 @@
 ---
 title: "Groene Lasagne met Zalm, Garnalen en Spinazie"
-source: ""
+source: "Pastabijbel – Roberta Pagnier (Carrera Culinair), p. 235"
 date_added: 2026-12-11
 cuisine: italiaans
 course: hoofdgerecht
@@ -60,7 +60,7 @@ tags:
 
 ## Bereiding
 1. Verwarm de oven voor op 180 °C.
-2. Kneed van [[bloem]], [[eieren]], fijngesneden [[spinazie]], [[olijfolie]] en [[zout]] een glad groen pastadeeg. Wikkel in plasticfolie en laat ca. 30 minuten rusten.
+2. Maak het deeg volgens [[Groene Spinaziepasta]], met de hoeveelheden uit dit recept. Wikkel in plasticfolie en laat ca. 30 minuten rusten.
 3. Pel de [[garnalen]] en verwijder het darmkanaal. Houd koppen en pantsers apart en rooster de koppen ca. 15 minuten in de oven.
 4. Verwarm de [[volle melk]] tot vlak onder het kookpunt. Roer de garnalenkoppen erdoor en voeg [[laurierblad|laurier]], [[tijm]], [[zwarte peperkorrels]] en [[selderij]] toe. Laat ca. 20 minuten op heel laag vuur trekken en zeef de melk.
 5. Verdeel het deeg in tweeën, rol beide delen op een met bloem bestoven werkblad redelijk dun uit en snijd er rechthoeken van 10 x 20 cm uit. Kook de vellen in ca. 5 minuten beetgaar in water met zout en laat ze drogen op een schone theedoek.
@@ -71,6 +71,5 @@ tags:
 10. Bak de lasagne ca. 25 minuten in de oven.
 
 ## Notities
-- Het boek verwijst voor de werkwijze van het spinaziedeeg naar blz. 108.
+- Werkwijze spinaziedeeg: [[Groene Spinaziepasta]] (p. 108).
 - Liever minder werk: gebruik gewoon pastadeeg of kant-en-klare lasagnevellen.
-- Bron: pagina 235, hoofdstuk Pastarecepten. Boektitel nog aanvullen.
