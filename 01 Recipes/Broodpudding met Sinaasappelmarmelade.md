@@ -3,7 +3,7 @@ title: "Broodpudding met Sinaasappelmarmelade"
 source: "delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 60"
 date_added: 2026-12-11
 cuisine: brits
-course: dessert
+course: nagerecht
 servings: 4
 time_prep: 35 min (+ 30 min intrekken)
 time_cook: 40 min
@@ -13,8 +13,7 @@ tried: false
 tags:
   - recipe
   - cuisine/brits
-  - course/dessert
-  - nagerecht
+  - course/nagerecht
   - broodpudding
   - sinaasappel
   - winter
