@@ -1,6 +1,6 @@
 ---
 title: "Broodpudding met Sinaasappelmarmelade"
-source: ""
+source: "delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 60"
 date_added: 2026-12-11
 cuisine: brits
 course: dessert
@@ -48,4 +48,3 @@ tags:
 8. Bestuif met [[poedersuiker]] en serveer met extra slagroom.
 
 ## Notities
-- Bron: p. 60, hoofdstuk Winter; boektitel niet zichtbaar op de foto.
