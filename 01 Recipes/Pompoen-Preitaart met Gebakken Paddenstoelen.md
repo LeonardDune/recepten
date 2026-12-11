@@ -33,7 +33,7 @@ tags:
 ### Taart
 - 700 g [[pompoen]], geschild, in plakken van 3 cm dik
 - 1 el [[olijfolie]]
-- 1 recept [[hartig korstdeeg]] (zie basisrecepten in het boek, blz. 235)
+- 1 recept [[Korstdeeg (Hartig)|hartig korstdeeg]]
 - 40 g [[boter]]
 - 2 [[prei]]en, alleen het witte deel, in dunne ringen
 - 3 tenen [[knoflook]], grof gehakt
@@ -56,7 +56,7 @@ tags:
 ## Bereiding
 1. Verwarm de oven voor op 180 °C. Bekleed een bakplaat met bakpapier en vet een lage taartvorm met losse bodem (26 cm) in.
 2. Leg de [[pompoen]] op de bakplaat, besprenkel met [[olijfolie]] en bestrooi met zout en peper. Dek af met aluminiumfolie en rooster 25-35 minuten gaar. Laat de stukken daarna 30 minuten uitlekken in een zeef boven een kom.
-3. Rol intussen het [[hartig korstdeeg]] op een met bloem bestoven werkvlak uit tot 5 mm dik en bekleed de vorm. Zet 15 minuten in de koelkast.
+3. Rol intussen het [[Korstdeeg (Hartig)|korstdeeg]] op een met bloem bestoven werkvlak uit tot 5 mm dik en bekleed de vorm. Zet 15 minuten in de koelkast.
 4. Bekleed het deeg met bakpapier, vul met bakbonen of rauwe rijst en bak 15 minuten blind. Verwijder vulling en papier en bak nog 8 minuten goudbruin en gaar.
 5. Smelt de [[boter]] in een grote koekenpan op middelhoog tot hoog vuur. Roerbak [[prei]] en [[knoflook]] 3-4 minuten tot de prei gaar is. Voeg de [[witte wijn]] toe, laat 2-3 minuten inkoken en laat afkoelen.
 6. Pureer het pompoenvruchtvlees met het preimengsel, [[slagroom]], [[eieren]], [[eidooier]], [[tijm]] en [[bladpeterselie]] glad in de keukenmachine. Roer [[gruyère]], [[nootmuskaat]] en royaal zout en peper erdoor.
@@ -65,5 +65,5 @@ tags:
 9. Schep de paddenstoelen op de taart en serveer.
 
 ## Notities
-- Het recept voor hartig korstdeeg staat in de basisrecepten van het boek (blz. 235); dat staat nog niet in de vault. Kant-en-klaar hartig taartdeeg kan ook.
+- Deeg: [[Korstdeeg (Hartig)]] (blz. 235). Kant-en-klaar hartig taartdeeg kan ook.
 - Gemengde paddenstoelen zijn te koop bij goed gesorteerde groentewinkels en op boerenmarkten.

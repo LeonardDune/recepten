@@ -57,4 +57,4 @@ tags:
 
 ## Notities
 - Sherryazijn en pimentón zijn te koop bij delicatessenwinkels; passata en geroosterde paprika ook in een goed gesorteerde supermarkt.
-- Zelf paprika roosteren: zie de basisrecepten op blz. 235 van het boek.
+- Zelf paprika roosteren: [[Geroosterde Paprika (Basisrecept)]].
