@@ -1522,3 +1522,8 @@ Traceback (most recent call last):
   File "C:\Users\Renzo\AppData\Roaming\Python\Python313\site-packages\anthropic\_base_client.py", line 1070, in _request
     raise self._make_status_error_from_response(err.response) from None
 anthropic.BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChgFgq1CKWjMkCp7ssDqh'}
+
+=== Weekmenu Generator - 2026-W51 ===
+
+Weekmenu voor 2026-W51 bestaat al (Week 2026-W51.md). Overgeslagen.
+Gebruik --week <andere-week> om een ander weekmenu te genereren.
