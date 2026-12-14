@@ -20,6 +20,7 @@ tags:
   - pancetta
   - herfst
   - comfortfood
+status: processed
 ---
 
 # Pipe Rigate met Pompoencrème, Salie en Pancetta
@@ -52,3 +53,5 @@ tags:
 ## Notities
 - Het aantal personen staat niet op de pagina; 350 g pasta is gerekend als 4 personen.
 - Pipe rigate kun je vervangen door een andere korte holle pasta, zoals [[penne]].
+
+<!-- verwerkt -->

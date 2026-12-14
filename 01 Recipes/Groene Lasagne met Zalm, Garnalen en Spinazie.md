@@ -21,6 +21,7 @@ tags:
   - garnalen
   - spinazie
   - oven
+status: processed
 ---
 
 # Groene Lasagne met Zalm, Garnalen en Spinazie
@@ -73,3 +74,5 @@ tags:
 ## Notities
 - Werkwijze spinaziedeeg: [[Groene Spinaziepasta]] (p. 108).
 - Liever minder werk: gebruik gewoon pastadeeg of kant-en-klare lasagnevellen.
+
+<!-- verwerkt -->

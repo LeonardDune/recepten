@@ -17,6 +17,7 @@ tags:
   - basis
   - paprika
   - vegetarisch
+status: processed
 ---
 
 # Geroosterde Paprika (Basisrecept)
@@ -36,3 +37,5 @@ tags:
 ## Notities
 - Besprenkeld met olijfolie 5 dagen houdbaar in de koelkast.
 - Gebruikt in [[Stoofpot van Varkensvlees en Olijven]].
+
+<!-- verwerkt -->

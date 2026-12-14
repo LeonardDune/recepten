@@ -19,6 +19,7 @@ tags:
   - spinazie
   - basis
   - vegetarisch
+status: processed
 ---
 
 # Groene Spinaziepasta
@@ -42,3 +43,5 @@ tags:
 ## Notities
 - Gebruikt in [[Groene Lasagne met Zalm, Garnalen en Spinazie]], met daar 300 g bloem en 200 g uitgelekte geslonken spinazie.
 - Kies bij het uitrollen en snijden brede vormen, zoals lasagnevellen, pappardelle of tagliatelle.
+
+<!-- verwerkt -->

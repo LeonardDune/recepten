@@ -22,6 +22,7 @@ tags:
   - paddenstoelen
   - herfst
   - oven
+status: processed
 ---
 
 # Pompoen-Preitaart met Gebakken Paddenstoelen
@@ -67,3 +68,5 @@ tags:
 ## Notities
 - Deeg: [[Korstdeeg (Hartig)]] (blz. 235). Kant-en-klaar hartig taartdeeg kan ook.
 - Gemengde paddenstoelen zijn te koop bij goed gesorteerde groentewinkels en op boerenmarkten.
+
+<!-- verwerkt -->

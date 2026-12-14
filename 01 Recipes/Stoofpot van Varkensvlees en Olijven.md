@@ -20,6 +20,7 @@ tags:
   - olijven
   - winter
   - oven
+status: processed
 ---
 
 # Stoofpot van Varkensvlees en Olijven
@@ -58,3 +59,5 @@ tags:
 ## Notities
 - Sherryazijn en pimentón zijn te koop bij delicatessenwinkels; passata en geroosterde paprika ook in een goed gesorteerde supermarkt.
 - Zelf paprika roosteren: [[Geroosterde Paprika (Basisrecept)]].
+
+<!-- verwerkt -->

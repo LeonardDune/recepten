@@ -18,6 +18,7 @@ tags:
   - korstdeeg
   - taartdeeg
   - zoet
+status: processed
 ---
 
 # Zoet Korstdeeg met Vanille
@@ -40,3 +41,5 @@ tags:
 4. Verpak het deeg in plasticfolie en leg het 30 minuten in de koelkast voor het uitrollen.
 
 ## Notities
+
+<!-- verwerkt -->

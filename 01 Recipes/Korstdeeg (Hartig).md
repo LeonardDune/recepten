@@ -17,6 +17,7 @@ tags:
   - basis
   - korstdeeg
   - taartdeeg
+status: processed
 ---
 
 # Korstdeeg (Hartig)
@@ -36,3 +37,5 @@ tags:
 
 ## Notities
 - Gebruikt in [[Pompoen-Preitaart met Gebakken Paddenstoelen]].
+
+<!-- verwerkt -->

@@ -18,6 +18,7 @@ tags:
   - sinaasappel
   - winter
   - oven
+status: processed
 ---
 
 # Broodpudding met Sinaasappelmarmelade
@@ -47,3 +48,5 @@ tags:
 8. Bestuif met [[poedersuiker]] en serveer met extra slagroom.
 
 ## Notities
+
+<!-- verwerkt -->

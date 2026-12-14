@@ -19,6 +19,7 @@ tags:
   - vis
   - zalm
   - herfst
+status: processed
 ---
 
 # Herfströsti met Warm Gerookte Zalm
@@ -51,3 +52,5 @@ tags:
 
 ## Notities
 - Warm gerookte zalm is te koop bij de visboer en in delicatessenwinkels.
+
+<!-- verwerkt -->
