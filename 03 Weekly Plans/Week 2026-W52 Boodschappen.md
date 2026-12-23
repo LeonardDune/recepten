@@ -22,7 +22,7 @@ app: weekmenu
 - [ ] [[pruimtomaten]] (575 g)
 - [ ] [[rode peper]]
 - [ ] [[rucola]] (500 g)
-- [ ] [[ui]] (500 g + 1)
+- [x] [[ui]] (500 g + 1)
 - [ ] [[wortel]] (4)
 
 **Verse kruiden**
