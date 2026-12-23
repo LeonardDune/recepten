@@ -16,6 +16,7 @@ Bijgehouden door de weekmenu-app. Hier wijzigen heeft geen effect; kies producte
 | doperwt | Albert Heijn | AH Biologisch Doperwten | 350 g | 66113 | voorgesteld |
 | doperwt | Picnic | Bio erwten | 450 gram | s1051842 | voorgesteld |
 | garnalen | Picnic | Grote garnalen | 100 gram | s1044993 | voorgesteld |
+| garnalen | Vis van de Afslag | Hollandse garnalen | 100 g | 493 | zelf gekozen |
 | gele paprika | Picnic | Geroosterde gele paprika | 465 gram | s1010392 | voorgesteld |
 | gepelde tomaten | Picnic | Gepelde tomaten | 400 gram | s1156414 | voorgesteld |
 | griekse yoghurt | Picnic | Yoghurt Griekse stijl 10% | 1 kilo | s1007186 | voorgesteld |
