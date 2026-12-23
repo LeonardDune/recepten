@@ -40,8 +40,8 @@ app: weekmenu
 
 **Vlees en vis**
 
-- [ ] [[prosciutto]] (3 el)
-- [ ] [[schouderlappen]] (1,5 kg)
+- [x] [[prosciutto]] (3 el)
+- [x] [[schouderlappen]] (1,5 kg)
 
 **Pasta, granen, bakken**
 
