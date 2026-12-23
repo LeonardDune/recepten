@@ -15,7 +15,7 @@ app: weekmenu
 
 **Zelf toegevoegd**
 
-- [ ] chips
+- [x] chips
 - [x] spa met smaak
 - [x] spa rood
 - [x] tokkelroom
@@ -24,7 +24,7 @@ app: weekmenu
 
 - [x] [[aubergine]] (1½)
 - [x] [[bier]]
-- [ ] [[doperwt]] (2,6 kg)
+- [x] [[doperwt]] (2,6 kg)
 - [x] [[gele paprika]] (1½)
 - [x] [[knoflook]] (4½ tl + 3 tenen)
 - [x] [[rode peper]]

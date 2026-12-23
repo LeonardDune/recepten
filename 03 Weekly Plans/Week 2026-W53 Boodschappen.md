@@ -16,78 +16,78 @@ app: weekmenu
 **Groente en fruit**
 
 - [ ] [[chilipeper]] (2)
-- [ ] [[citroen]] (1)
-- [ ] [[doperwt]] (1 kg)
-- [ ] [[gele paprika]] (1)
-- [ ] [[jalapeño]] (3)
-- [ ] [[kerstomaatjes]] (10)
-- [ ] [[knoflook]] (10 tenen + 7)
-- [ ] [[komkommer]] (1)
-- [ ] [[koolsalade mix]] (480 ml)
-- [ ] [[lente-ui]] (4)
-- [ ] [[limoen]] (3)
-- [ ] [[paddenstoel]] (280 g)
-- [ ] [[poblano peper]] (5)
-- [ ] [[rode paprika]] (2)
-- [ ] [[rode peper]]
-- [ ] [[rode ui]] (1)
-- [ ] [[sereh]] (1)
-- [ ] [[sinaasappel]] (1)
-- [ ] [[sla]]
+- [x] [[citroen]] (1)
+- [x] [[doperwt]] (1 kg)
+- [x] [[gele paprika]] (1)
+- [x] [[jalapeño]] (3)
+- [x] [[kerstomaatjes]] (10)
+- [x] [[knoflook]] (10 tenen + 7)
+- [x] [[komkommer]] (1)
+- [x] [[koolsalade mix]] (480 ml)
+- [x] [[lente-ui]] (4)
+- [x] [[limoen]] (3)
+- [x] [[paddenstoel]] (280 g)
+- [x] [[poblano peper]] (5)
+- [x] [[rode paprika]] (2)
+- [x] [[rode peper]]
+- [x] [[rode ui]] (1)
+- [x] [[sereh]] (1)
+- [x] [[sinaasappel]] (1)
+- [x] [[sla]]
 - [ ] [[tamarinde]] (3 el)
 - [ ] [[ui]] (3 el + 1)
-- [ ] [[witte ui]] (½)
-- [ ] [[zoete aardappel]] (1)
+- [x] [[witte ui]] (½)
+- [x] [[zoete aardappel]] (1)
 
 **Verse kruiden**
 
-- [ ] [[basilicum]]
-- [ ] [[koriander]] (1 tl + 440 ml)
-- [ ] [[peterselie]] (2 el)
-- [ ] [[tijm]] (½ tl)
+- [x] [[basilicum]]
+- [x] [[koriander]] (1 tl + 440 ml)
+- [x] [[peterselie]] (2 el)
+- [x] [[tijm]] (½ tl)
 
 **Vlees en vis**
 
-- [ ] [[chorizo]] (1)
-- [ ] [[garnalen]] (200 g)
+- [x] [[chorizo]] (1)
+- [x] [[garnalen]] (200 g)
 - [ ] [[kalfsvlees]] (8)
-- [ ] [[kipgehakt]] (450 g)
-- [ ] [[prosciutto]] (2 el)
-- [ ] [[rundergehakt]] (500 g)
+- [x] [[kipgehakt]] (450 g)
+- [x] [[prosciutto]] (2 el)
+- [x] [[rundergehakt]] (500 g)
 
 **Zuivel en eieren**
 
-- [ ] [[boter]] (85 g + 4 el)
-- [ ] [[griekse yoghurt]] (240 ml)
-- [ ] [[kaas]] (480 ml)
-- [ ] [[parmezaanse kaas]] (55 g)
-- [ ] [[queso fresco]] (115 g)
-- [ ] [[room]] (255 ml)
-- [ ] [[roomkaas]] (1)
-- [ ] [[slagroom]] (120 ml)
+- [x] [[boter]] (85 g + 4 el)
+- [x] [[griekse yoghurt]] (240 ml)
+- [x] [[kaas]] (480 ml)
+- [x] [[parmezaanse kaas]] (55 g)
+- [x] [[queso fresco]] (115 g)
+- [x] [[room]] (255 ml)
+- [x] [[roomkaas]] (1)
+- [x] [[slagroom]] (120 ml)
 
 **Pasta, granen, bakken**
 
-- [ ] [[bloem]]
-- [ ] [[bloemtortilla]] (8)
+- [x] [[bloem]]
+- [x] [[bloemtortilla]] (8)
 - [ ] [[kokosrasp]] (5 el)
-- [ ] [[rijst]]
-- [ ] [[sobanoedels]] (1 pak)
-- [ ] [[spaghetti]] (455 g)
-- [ ] [[tagliolini]] (400 g)
+- [x] [[rijst]]
+- [x] [[sobanoedels]] (1 pak)
+- [x] [[spaghetti]] (455 g)
+- [x] [[tagliolini]] (400 g)
 
 **Blik, pot, fles**
 
-- [ ] [[bouillon]] (240 ml)
-- [ ] [[gepelde tomaten]] (175 g)
-- [ ] [[groentebouillonblokje]] (1)
-- [ ] [[hoisinsaus]] (4 el)
-- [ ] [[honing]] (2 tl)
-- [ ] [[ketjap manis]] (2 el)
-- [ ] [[kippenbouillon]] (240 ml)
-- [ ] [[marsala]] (120 ml)
-- [ ] [[mirin]] (4 tl)
-- [ ] [[sambal oelek]] (2 tl)
+- [x] [[bouillon]] (240 ml)
+- [x] [[gepelde tomaten]] (175 g)
+- [x] [[groentebouillonblokje]] (1)
+- [x] [[hoisinsaus]] (4 el)
+- [x] [[honing]] (2 tl)
+- [x] [[ketjap manis]] (2 el)
+- [x] [[kippenbouillon]] (240 ml)
+- [x] [[marsala]] (120 ml)
+- [x] [[mirin]] (4 tl)
+- [x] [[sambal oelek]] (2 tl)
 - [ ] [[sesamolie]] (2 tl)
 - [ ] [[sojasaus]] (2 el)
 - [ ] [[sperziebonen]] (500 g)

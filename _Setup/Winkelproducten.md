@@ -4,10 +4,74 @@ Bijgehouden door de weekmenu-app. Hier wijzigen heeft geen effect; kies producte
 
 | Ingrediënt | Winkel | Product | Maat | Nummer | Keuze |
 |---|---|---|---|---|---|
+| basilicum | Picnic | Basilicum | 15 gram | s1000051 | voorgesteld |
+| bloem | Picnic | Tarwebloem | 1 kilo | s1012705 | voorgesteld |
+| bloemtortilla | Picnic | Tortillawraps volkoren medium | 8 stuks | s1004843 | voorgesteld |
+| boter | Picnic | Ongezouten roomboter | 125 gram | s1155677 | voorgesteld |
+| bouillon | Picnic | Kippenbouillon | 12 blokjes | s1016967 | voorgesteld |
 | chips | Albert Heijn | Lay's Max naturel | 275 g | 574349 | voorgesteld |
+| chips | Picnic | Naturel | 250 gram | s1090550 | voorgesteld |
+| chorizo | Picnic | Chorizo met paprika | 200 gram | s1072318 | voorgesteld |
+| citroen | Picnic | Bio citroen | 1 stuk | s1010095 | voorgesteld |
 | doperwt | Albert Heijn | AH Biologisch Doperwten | 350 g | 66113 | voorgesteld |
+| doperwt | Picnic | Bio erwten | 450 gram | s1051842 | voorgesteld |
+| garnalen | Picnic | Grote garnalen | 100 gram | s1044993 | voorgesteld |
+| gele paprika | Picnic | Geroosterde gele paprika | 465 gram | s1010392 | voorgesteld |
+| gepelde tomaten | Picnic | Gepelde tomaten | 400 gram | s1156414 | voorgesteld |
+| griekse yoghurt | Picnic | Yoghurt Griekse stijl 10% | 1 kilo | s1007186 | voorgesteld |
+| groentebouillonblokje | Picnic | Groentebouillon | 12 blokjes | s1016949 | voorgesteld |
+| hoisinsaus | Picnic | Hoisin saus | 210 gram | s1003789 | voorgesteld |
+| honing | Picnic | Weide- & veldbloemen honing | 500 gram | s1002461 | voorgesteld |
+| jalapeño | Picnic | Jalapeño mix | 200 gram | s1004760 | voorgesteld |
+| kaas | Picnic | Jong belegen plakken | 100 gram | s1191240 | voorgesteld |
 | kerstomaatjes | Albert Heijn | AH Cherry tomaten | 400 g | 591868 | voorgesteld |
+| kerstomaatjes | Picnic | Tros pruim-tomaatjes | 250 gram | s1000133 | voorgesteld |
+| ketjap manis | Picnic | Ketjap manis | 500 ml | s1005780 | voorgesteld |
+| ketoembar | Picnic | Koriander gemalen | 33 gram | s1005228 | voorgesteld |
+| kipgehakt | Picnic | Kipgehakt | 300 gram | s1015074 | voorgesteld |
+| kippenbouillon | Picnic | Kippenbouillon | 12 blokjes | s1016967 | voorgesteld |
+| knoflook | Picnic | Bio knoflook | 150 gram | s1015456 | voorgesteld |
+| kokosmeel | Picnic | Bio kokosmeel | 400 gram | s1006151 | voorgesteld |
+| komkommer | Picnic | Bio komkommer | 1 stuk | s1015473 | voorgesteld |
 | koolsalade mix | Picnic | Koolmix | 150 gram | s1170736 | zelf gekozen |
+| koriander | Picnic | Koriander | 15 gram | s1000060 | voorgesteld |
+| kurkuma | Picnic | Kurkuma | 47 gram | s1009402 | voorgesteld |
 | lente-ui | Albert Heijn | AH Bosui | per bosje | 169813 | voorgesteld |
+| lente-ui | Picnic | Bosui | 1 bosje | s1059821 | voorgesteld |
+| limoen | Picnic | Bio limoen | 1 stuk | s1188251 | voorgesteld |
+| marsala | Picnic | Kipfilet halal | 100 gram | s1184140 | voorgesteld |
+| mexicaanse oregano | Picnic | Oregano | 11 gram | s1006698 | voorgesteld |
+| mirin | Picnic | Mirin rijstwijn | 150 ml | s1123032 | voorgesteld |
+| paddenstoel | Picnic | Bio witte champignons | 250 gram | s1008738 | voorgesteld |
+| parmezaanse kaas | Picnic | Parmigiano reggiano | 100 gram | s1165255 | voorgesteld |
+| peterselie | Picnic | Koriander | 15 gram | s1000060 | voorgesteld |
+| poblano peper | Picnic | Pimientos de padrón | 200 gram | s1168784 | voorgesteld |
+| prosciutto | Picnic | Serranoham gran reserva | 110 gram | s1187086 | voorgesteld |
+| queso fresco | Picnic | Witte kaas | 250 gram | s1134116 | voorgesteld |
+| rijst | Picnic | Basmatirijst | 250 gram | s1137196 | voorgesteld |
+| rode paprika | Picnic | Rode paprika | 1 stuk | s1001504 | voorgesteld |
+| rode peper | Picnic | Rode cayennepepers | 2 stuks | s1015515 | voorgesteld |
+| rode ui | Picnic | Losse gele ui | 1 stuk | s1185456 | voorgesteld |
+| room | Picnic | Te gebruiken als kookroom | 250 ml | s1005074 | voorgesteld |
+| roomkaas | Picnic | Original | 200 gram | s1011325 | voorgesteld |
+| rundergehakt | Picnic | Rundergehakt | 300 gram | s1160788 | voorgesteld |
+| saffraan | Picnic | Saffraan | 0.05 gram | s1007147 | voorgesteld |
+| sambal oelek | Picnic | Sambal badjak | 200 gram | s1018238 | voorgesteld |
+| sereh | Picnic | Gemberhand | 200 gram | s1185404 | voorgesteld |
+| sesamolie | Picnic | Sesamolie | 250 ml | s1013348 | voorgesteld |
+| sesamzaad | Picnic | Sesamzaad | 44 gram | s1009599 | voorgesteld |
+| sinaasappel | Picnic | Bio handsinaasappels | 3 stuks | s1180302 | voorgesteld |
+| sla | Picnic | IJsbergsla | 200 gram | s1000774 | voorgesteld |
+| slagroom | Picnic | Slagroom spuitbus | 250 gram | s1005240 | voorgesteld |
+| sobanoedels | Picnic | Soba noedels | 270 gram | s1168273 | voorgesteld |
+| sojasaus | Picnic | Sojasaus | 500 ml | s1090433 | voorgesteld |
+| spaghetti | Picnic | Spaghetti volkoren | 500 gram | s1123011 | voorgesteld |
+| sperziebonen | Picnic | Sperziebonen gebroken | 400 gram | s1003578 | voorgesteld |
+| tagliolini | Picnic | Tagliatelle all'uovo | 500 gram | s1001523 | voorgesteld |
+| tijm | Picnic | Italiaanse kruidenmix | 15 gram | s1016544 | voorgesteld |
+| vissaus | Picnic | Vissaus | 145 ml | s1090442 | voorgesteld |
+| witte ui | Picnic | Witte uien | 3 stuks | s1115351 | voorgesteld |
+| zoete aardappel | Picnic | Zoete aardappelen | 1 kilo | s1016570 | voorgesteld |
+| zwarte bonen | Picnic | Zwarte bonen | 200 gram | s1010820 | voorgesteld |
 
-**Niet bestellen:** chilipeper, tamarinde, ui
+**Niet bestellen:** chilipeper, chilipoeder, djinten, gerookte paprikapoeder, kalfsvlees, tamarinde, ui
