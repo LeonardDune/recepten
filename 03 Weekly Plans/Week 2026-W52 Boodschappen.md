@@ -16,8 +16,8 @@ app: weekmenu
 **Zelf toegevoegd**
 
 - [ ] chips
-- [ ] spa met smaak
-- [ ] spa rood
+- [x] spa met smaak
+- [x] spa rood
 - [ ] tokkelroom
 
 **Groente en fruit**
