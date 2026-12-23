@@ -16,6 +16,7 @@ app: weekmenu
 **Zelf toegevoegd**
 
 - [ ] chips
+- [ ] spa rood
 
 **Groente en fruit**
 
