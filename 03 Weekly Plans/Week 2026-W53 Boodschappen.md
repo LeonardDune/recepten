@@ -70,7 +70,7 @@ app: weekmenu
 - [ ] [[kokosrasp]] (5 el)
 - [x] [[rijst]]
 - [x] [[sobanoedels]] (1 pak)
-- [x] [[spaghetti]] (455 g)
+- [ ] [[spaghetti]] (455 g)
 - [x] [[tagliolini]] (400 g)
 
 **Blik, pot, fles**
