@@ -23,7 +23,7 @@ app: weekmenu
 **Groente en fruit**
 
 - [x] [[aubergine]] (1½)
-- [ ] [[bier]]
+- [x] [[bier]]
 - [ ] [[doperwt]] (2,6 kg)
 - [x] [[gele paprika]] (1½)
 - [x] [[knoflook]] (4½ tl + 3 tenen)
