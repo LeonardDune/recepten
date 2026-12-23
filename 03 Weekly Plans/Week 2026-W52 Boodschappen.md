@@ -20,22 +20,19 @@ app: weekmenu
 - [x] spa rood
 - [x] tokkelroom
 
-**Groente en fruit**
+**Groente, fruit en kruiden**
 
 - [x] [[aubergine]] (3)
-- [x] [[bier]]
+- [x] [[bleekselderij]] (6)
 - [ ] [[doperwt]] (2,6 kg)
 - [x] [[gele paprika]] (1½)
 - [x] [[knoflook]] (9 tl + 3 tenen)
+- [x] [[peterselie]] (9 el)
 - [x] [[rode peper]]
 - [x] [[rucola]] (500 g)
+- [x] [[sperziebonen]] (750 g)
 - [x] [[ui]] (750 g + 1½)
 - [x] [[wortel]] (6)
-
-**Verse kruiden**
-
-- [x] [[bleekselderij]] (6)
-- [x] [[peterselie]] (9 el)
 
 **Vlees en vis**
 
@@ -48,9 +45,9 @@ app: weekmenu
 
 **Blik, pot, fles**
 
+- [x] [[bier]]
 - [x] [[gepelde tomaten]] (1,5 kg)
 - [x] [[rode wijn]] (600 ml)
-- [x] [[sperziebonen]] (750 g)
 
 **Nog in huis?**
 

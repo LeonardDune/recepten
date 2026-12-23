@@ -13,8 +13,9 @@ app: weekmenu
 
 ---
 
-**Groente en fruit**
+**Groente, fruit en kruiden**
 
+- [x] [[basilicum]]
 - [ ] [[chilipeper]] (2)
 - [x] [[citroen]] (1)
 - [x] [[doperwt]] (1 kg)
@@ -24,9 +25,11 @@ app: weekmenu
 - [x] [[knoflook]] (10 tenen + 7)
 - [x] [[komkommer]] (1)
 - [x] [[koolsalade mix]] (480 ml)
+- [x] [[koriander]] (1 tl + 440 ml)
 - [x] [[lente-ui]] (4)
 - [x] [[limoen]] (3)
 - [x] [[paddenstoel]] (280 g)
+- [x] [[peterselie]] (2 el)
 - [x] [[poblano peper]] (5)
 - [x] [[rode paprika]] (2)
 - [x] [[rode peper]]
@@ -34,17 +37,11 @@ app: weekmenu
 - [x] [[sereh]] (1)
 - [x] [[sinaasappel]] (1)
 - [x] [[sla]]
-- [ ] [[tamarinde]] (3 el)
+- [x] [[sperziebonen]] (500 g)
+- [x] [[tijm]] (½ tl)
 - [ ] [[ui]] (3 el + 1)
 - [x] [[witte ui]] (½)
 - [x] [[zoete aardappel]] (1)
-
-**Verse kruiden**
-
-- [x] [[basilicum]]
-- [x] [[koriander]] (1 tl + 440 ml)
-- [x] [[peterselie]] (2 el)
-- [x] [[tijm]] (½ tl)
 
 **Vlees en vis**
 
@@ -90,7 +87,7 @@ app: weekmenu
 - [x] [[sambal oelek]] (2 tl)
 - [x] [[sesamolie]] (2 tl)
 - [x] [[sojasaus]] (2 el)
-- [x] [[sperziebonen]] (500 g)
+- [ ] [[tamarinde]] (3 el)
 - [x] [[vissaus]] (4 tl)
 - [x] [[zwarte bonen]] (1)
 
