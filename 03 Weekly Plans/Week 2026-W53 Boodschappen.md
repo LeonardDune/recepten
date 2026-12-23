@@ -34,7 +34,7 @@ app: weekmenu
 - [x] [[rode paprika]] (2)
 - [x] [[rode peper]]
 - [x] [[rode ui]] (1)
-- [x] [[sereh]] (1)
+- [ ] [[sereh]] (1)
 - [x] [[sinaasappel]] (1)
 - [x] [[sla]]
 - [x] [[sperziebonen]] (500 g)
