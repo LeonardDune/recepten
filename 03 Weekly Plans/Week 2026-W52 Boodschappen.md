@@ -22,11 +22,11 @@ app: weekmenu
 
 **Groente en fruit**
 
-- [x] [[aubergine]] (1½)
+- [x] [[aubergine]] (3)
 - [x] [[bier]]
 - [ ] [[doperwt]] (2,6 kg)
 - [x] [[gele paprika]] (1½)
-- [x] [[knoflook]] (4½ tl + 3 tenen)
+- [x] [[knoflook]] (9 tl + 3 tenen)
 - [x] [[rode peper]]
 - [x] [[rucola]] (500 g)
 - [x] [[ui]] (750 g + 1½)
@@ -35,7 +35,7 @@ app: weekmenu
 **Verse kruiden**
 
 - [x] [[bleekselderij]] (6)
-- [x] [[peterselie]] (6 el)
+- [x] [[peterselie]] (9 el)
 
 **Vlees en vis**
 
@@ -44,17 +44,17 @@ app: weekmenu
 
 **Pasta, granen, bakken**
 
-- [x] [[pasta]] (750 g)
+- [x] [[pasta]] (1,5 kg)
 
 **Blik, pot, fles**
 
-- [x] [[gepelde tomaten]] (865 g)
+- [x] [[gepelde tomaten]] (1,5 kg)
 - [x] [[rode wijn]] (600 ml)
 - [x] [[sperziebonen]] (750 g)
 
 **Nog in huis?**
 
-- [x] [[olijfolie]] (18 el)
+- [x] [[olijfolie]] (25 el)
 - [x] [[peper]]
 - [x] [[plantaardige olie]]
 - [x] [[zout]]
