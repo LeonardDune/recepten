@@ -16,7 +16,7 @@ app: weekmenu
 **Groente, fruit en kruiden**
 
 - [x] [[basilicum]]
-- [ ] [[chilipeper]] (2)
+- [x] [[chilipeper]] (2)
 - [x] [[citroen]] (1)
 - [x] [[doperwt]] (1 kg)
 - [x] [[gele paprika]] (1)
