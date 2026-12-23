@@ -10,4 +10,4 @@ Bijgehouden door de weekmenu-app. Hier wijzigen heeft geen effect; kies producte
 | koolsalade mix | Picnic | Koolmix | 150 gram | s1170736 | zelf gekozen |
 | lente-ui | Albert Heijn | AH Bosui | per bosje | 169813 | voorgesteld |
 
-**Niet bestellen:** chilipeper
+**Niet bestellen:** chilipeper, tamarinde, ui
