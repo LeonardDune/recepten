@@ -32,23 +32,23 @@ tags:
 > Chinese Tahoe is een heerlijk, simpel en veganistisch Indo-Chinees recept van Beb Vuyk. Een mix van prei, ui en knoflook met ketjap en citroensap zorgt voor een heerlijk zoet-zuur smaakje, afgemaakt met knapperig gebakken tahoe. Perfect geserveerd met rijst.
 
 ## Ingrediënten
-- 1 blok [[tahoe]]
+- 1 blok [[tofu|tahoe]]
 - 100 gram zeer fijn gesneden [[prei]]
-- 150 gram [[taogé]]
+- 150 gram [[taugé]]
 - 8 eetlepels [[olie]]
 - sap van 1 [[citroen]]
-- 3 eetlepels gesnipperde [[uien]]
+- 3 eetlepels gesnipperde [[ui|uien]]
 - 3 gesnipperde teentjes [[knoflook]]
 - 2 eetlepels [[ketjap]] (kecap manis)
 - snufje [[vetsin]]
 
 ## Bereiding
-1. Snijd de [[tahoe]] in plakken van circa 2 cm dik en snijd elke plak weer in vieren.
-2. Bak de [[tahoe]] goudbruin in de [[olie]] en laat ze uitlekken op keukenpapier.
-3. Bak in dezelfde [[olie]] de [[uien]] en [[knoflook]] tot ze zacht zijn.
+1. Snijd de [[tofu|tahoe]] in plakken van circa 2 cm dik en snijd elke plak weer in vieren.
+2. Bak de [[tofu|tahoe]] goudbruin in de [[olie]] en laat ze uitlekken op keukenpapier.
+3. Bak in dezelfde [[olie]] de [[ui|uien]] en [[knoflook]] tot ze zacht zijn.
 4. Voeg de [[prei]] toe en bak mee tot alles lekker zacht is.
-5. Schep op het allerlaatst de [[taogé]] erdoor zonder deze echt mee te bakken.
-6. Schep alles in een schaal en leg de gebakken [[tahoe]] er bovenop.
+5. Schep op het allerlaatst de [[taugé]] erdoor zonder deze echt mee te bakken.
+6. Schep alles in een schaal en leg de gebakken [[tofu|tahoe]] er bovenop.
 7. Giet het [[citroen]]sap en de [[ketjap]] over het geheel en laat dit 5 minuten intrekken.
 
 ## Notities

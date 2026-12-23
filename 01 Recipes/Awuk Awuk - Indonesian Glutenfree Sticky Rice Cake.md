@@ -36,17 +36,17 @@ tags:
 ## Ingrediënten
 - 75 gram [[kleefrijstmeel]]
 - 75 gram gewone [[suiker]]
-- 100 gram geraspte [[kokos]]
+- 100 gram geraspte [[kokosrasp|kokos]]
 - 1/2 theelepel [[vanillesuiker]]
 - 1/2 theelepel [[zout]]
-- [[pandanbladeren]]
+- [[pandanblad|pandanbladeren]]
 - [[voedselkleurstof]] (rozen of pandan)
 
 ## Bereiding
-1. Voeg bloem, [[suiker]], geraspte [[kokos]], [[vanillesuiker]] en [[zout]] samen in een kom en meng goed.
-2. Als je droge geraspte [[kokos]] gebruikt, voeg dan 3 eetlepels water toe om de [[kokos]] een beetje vochtig te maken.
+1. Voeg bloem, [[suiker]], geraspte [[kokosrasp|kokos]], [[vanillesuiker]] en [[zout]] samen in een kom en meng goed.
+2. Als je droge geraspte [[kokosrasp|kokos]] gebruikt, voeg dan 3 eetlepels water toe om de [[kokosrasp|kokos]] een beetje vochtig te maken.
 3. Verdeel het beslag in twee porties en kleur één portie met [[voedselkleurstof]].
-4. Bekleed een (plastic) vorm die bestand is tegen hitte met [[pandanbladeren]].
+4. Bekleed een (plastic) vorm die bestand is tegen hitte met [[pandanblad|pandanbladeren]].
 5. Vul de vorm met de twee gekleurde lagen.
 6. Stoom 20-30 minuten, afhankelijk van de grootte van je vorm.
 7. Laat afkoelen en snijd in blokjes.

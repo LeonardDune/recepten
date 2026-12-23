@@ -46,10 +46,10 @@ status: processed
 
 ## Bereiding
 1. Ontdooi de stukken [[eend]] en bak ze knapperig in de oven gedurende 30 minuten.
-2. Snijd de [[komkommer]], [[lente-uitjes]] en [[chilipeper]] in dunne reepjes van gelijke grootte.
+2. Snijd de [[komkommer]], [[lente-ui|lente-uitjes]] en [[chilipeper]] in dunne reepjes van gelijke grootte.
 3. Snijd de gebakken [[eend]] inclusief het knapperige vel in dunne reepjes.
 4. Ontdooi de [[loempiavellen]] en leg een vel voorzichtig voor je neer met één hoek naar je toe gericht.
-5. Leg iets onder het midden van het vel de vulling: [[komkommer]], [[lente-uitjes]], [[taugé]], [[chilipeper]] en de [[eend]]enreepjes.
+5. Leg iets onder het midden van het vel de vulling: [[komkommer]], [[lente-ui|lente-uitjes]], [[taugé]], [[chilipeper]] en de [[eend]]enreepjes.
 6. Rol het vel strak om de vulling heen, vouw daarna de linker- en rechterkant naar binnen en rol verder tot het einde.
 7. Bevochtig de punt met wat water en plak deze vast om de loempia te sluiten.
 8. Verhit de [[frituurolie]] (niet te heet, anders gaan de vellen bubbelen).

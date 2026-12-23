@@ -41,14 +41,14 @@ status: processed
 - 5 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]]
-- 5 gepofte [[kemirie]]s
+- 5 gepofte [[kemirinoten|kemirie]]s
 - 1 theelepel [[gemberpoeder]]
 - 1 spriet [[sereh]]
 - sap van 1 [[citroen]]
 
 ## Bereiding
 1. Snijd de [[kip]] in grove stukken.
-2. Wrijf uien, [[knoflook]], sambal, gepofte [[kemirie]]s en [[gemberpoeder]] met elkaar tot een brij.
+2. Wrijf uien, [[knoflook]], sambal, gepofte [[kemirinoten|kemirie]]s en [[gemberpoeder]] met elkaar tot een brij.
 3. Fruit de kruidenbrij in de [[olie]] en doe er als de uien geel zijn 1/4 liter kokend [[water]] bij en de [[sereh]].
 4. Kook hierin de stukken [[kip]] half gaar.
 5. Voeg er daarna de [[santen]] aan toe en kook dit alles tot de saus ingedikt is en de [[kip]] gaar.

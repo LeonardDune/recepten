@@ -34,17 +34,17 @@ status: processed
 
 ## Ingrediënten
 - 100 gram [[kokosrasp]] (kokosmeel)
-- 100 gram jonge [[mais]] uit blik (laten uitlekken)
+- 100 gram jonge [[maïs]] uit blik (laten uitlekken)
 - 4 theelepels [[sambal terasi]]
 - 1/2 theelepel [[kentjoer]]
-- ontpitte [[asem]] ter grootte van een walnoot
-- 4 [[djeroek poeroetblaadjes]] (fijngewreven)
+- ontpitte [[tamarinde|asem]] ter grootte van een walnoot
+- 4 [[jeruk purut]] (fijngewreven)
 - 2 eetlepels fijngesneden [[bieslook]]
 - [[zout]] naar smaak
 
 ## Bereiding
 1. Doe alle ingrediënten bij elkaar in een tjobek (vijzel) en meng goed door elkaar.
-2. Optioneel: als je verse [[mais]] gebruikt, kan eventueel wat Javaanse suiker worden toegevoegd.
+2. Optioneel: als je verse [[maïs]] gebruikt, kan eventueel wat Javaanse suiker worden toegevoegd.
 3. Schep de sambal op en serveer direct. Deze sambal kan niet lang bewaard blijven, ook niet in de koelkast.
 
 ## Notities

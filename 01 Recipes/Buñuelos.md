@@ -35,7 +35,7 @@ tried: false
 - 480 ml [[bloem]] (patent[[bloem]]), plus extra om te bestuiven
 - ½ tl gemalen [[kaneel]]
 - 1 tl [[bakpoeder]]
-- 2 el [[kristalsuiker]]
+- 2 el [[suiker|kristalsuiker]]
 - 60 g [[boter]], op kamertemperatuur
 - 1 tl [[vanille-extract]]
 - 120 ml [[water]]

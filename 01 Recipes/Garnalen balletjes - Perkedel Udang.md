@@ -42,7 +42,7 @@ status: processed
 
 ## Bereiding
 1. Hak de [[garnalen]] fijn.
-2. Vermeng de [[garnalen]] met de fijngemaakte [[aardappel]], ei, [[peper]] en de [[bieslook]] of [[selderie]].
+2. Vermeng de [[garnalen]] met de fijngemaakte [[aardappel]], ei, [[peper]] en de [[bieslook]] of [[selderij]].
 3. Vorm er balletjes van ter grootte van flinke soepballetjes.
 4. Rol de balletjes door het [[paneermeel]].
 5. Bak de balletjes in ruim [[olie]] (of boter) tot ze gaar en mooi van kleur zijn.

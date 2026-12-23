@@ -43,22 +43,22 @@ tags:
 - uien
 - [[knoflook]]
 - [[sambal]] (chili salsa)
-- [[galangal]]
+- [[laos]]
 - [[suiker]]
 - [[zout]]
 - santen ([[kokosroom]])
 - [[tamarinde]] (asem)
-- sereh ([[citroengras]])
-- [[salam blad]] (Aziatisch laurierblad)
+- sereh ([[sereh|citroengras]])
+- [[salamblad]] (Aziatisch laurierblad)
 - 2 theelepels [[tomatenpuree]] (geconcentreerd)
 - [[water]] (ongeveer 1 kop)
 
 ## Bereiding
-1. Wrijf uien, [[knoflook]], [[sambal]], [[galangal]], [[suiker]] en [[zout]] samen tot een pasta. Gebruik eventueel een blender voor een extra fijne kruidenmix.
+1. Wrijf uien, [[knoflook]], [[sambal]], [[laos]], [[suiker]] en [[zout]] samen tot een pasta. Gebruik eventueel een blender voor een extra fijne kruidenmix.
 2. Bak de [[bacon]] op laag vuur knapperig in een pan zonder extra olie.
 3. Sauteer de kruidenpasta in het achtergebleven spekvet.
 4. Voeg de gekookte [[witte bonen]] toe aan de pan.
-5. Voeg de santen ([[kokosroom]]), [[tamarinde]], sereh ([[citroengras]]) en [[salam blad]] toe.
+5. Voeg de santen ([[kokosroom]]), [[tamarinde]], sereh ([[sereh|citroengras]]) en [[salamblad]] toe.
 6. Voeg 2 theelepels geconcentreerde [[tomatenpuree]] toe.
 7. Voeg ongeveer een kop [[water]] toe zodat de kruidenpasta los komt van de bodem.
 8. Laat alles samen sudderen totdat de [[kokosroom]] volledig gesmolten is, ongeveer 10 minuten.

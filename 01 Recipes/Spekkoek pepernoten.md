@@ -34,7 +34,7 @@ status: processed
 
 ## Ingrediënten
 - 250 gram [[zelfrijzend bakmeel]]
-- 175 gram [[donkerbruine basterdsuiker]]
+- 175 gram [[bruine basterdsuiker]]
 - 25 gram [[stroop]]
 - 100 gram echte [[boter]]
 - 2-3 el [[water]]

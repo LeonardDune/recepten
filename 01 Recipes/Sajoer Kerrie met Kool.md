@@ -38,7 +38,7 @@ status: processed
 
 ## Ingrediënten
 - 1/2 kg [[kool]] (witte, groene of savooye [[kool]])
-- 1/2 blok [[tahoe]]
+- 1/2 blok [[tofu|tahoe]]
 - 3/4 liter [[bouillon]] (restjes of gemaakt van [[bouillon]]blokjes)
 - 1/6 blokje [[santen]]
 - 1 eetlepel in lauw water geweekte, daarna in stukjes van 2 cm lengte geknipte [[laksa]]
@@ -46,21 +46,21 @@ status: processed
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]
 - 1 theelepel [[laos]]
-- 1 theelepel [[koenjit]]
+- 1 theelepel [[kurkuma|koenjit]]
 - 1 theelepel [[gemberpoeder]]
 - 1 theelepel [[ketoembar]]
 - 1/2 theelepel [[djinten]]
 - 2 theelepels [[javaanse suiker]]
-- 4 gepofte [[kemiri]]s
-- 1 eetlepel [[asemwater]], gemaakt van asem ter grootte van 1/2 walnoot
+- 4 gepofte [[kemirinoten|kemiri]]s
+- 1 eetlepel [[tamarinde|asemwater]], gemaakt van asem ter grootte van 1/2 walnoot
 - [[zout]]
 
 ## Bereiding
 1. Breng de [[bouillon]] aan de kook.
 2. Wrijf de kruiden met elkaar en doe ze samen met het blokje [[santen]] bij de [[bouillon]].
 3. Laat dit mengsel ongeveer een kwartier trekken.
-4. Snijd de [[kool]] in grove stukken en de [[tahoe]] in blokjes van +/- 2 cm en kook ze mee.
-5. Voeg na ongeveer 10 minuten het [[asemwater]] toe en de goed uitgeknepen [[laksa]].
+4. Snijd de [[kool]] in grove stukken en de [[tofu|tahoe]] in blokjes van +/- 2 cm en kook ze mee.
+5. Voeg na ongeveer 10 minuten het [[tamarinde|asemwater]] toe en de goed uitgeknepen [[laksa]].
 6. Daarna de sajoer nog enkele minuten laten doorkoken.
 
 ## Notities

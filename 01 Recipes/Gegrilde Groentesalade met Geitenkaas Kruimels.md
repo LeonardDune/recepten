@@ -40,10 +40,10 @@ tags:
 - 1 middelgrote [[rode ui]], geschild, in dikke plakken
 - 1 middelgrote [[courgette]], in de lengte in plakken van ca. 8 mm
 - 1 middelgrote [[gele pompoen]], in de lengte in plakken van ca. 8 mm
-- 2 [[maiskolven|maïskolven]], schoongemaakt
+- 2 [[maïskolf|maïskolven]], schoongemaakt
 - 4 el fijngehakte verse [[basilicum]]
 - 4 el fijngehakte verse [[munt]]blaadjes
-- 360 ml gehalveerde [[cherrytomaatje|cherrytomaatjes]]
+- 360 ml gehalveerde [[kerstomaatjes|cherrytomaatjes]]
 - 80 ml extra vergine [[olijfolie]], verdeeld
 - 3 el [[balsamicoazijn]]
 - [[zout]] en [[peper]] naar smaak
@@ -54,7 +54,7 @@ tags:
 1. Verwarm de grill voor op middelhoog vuur.
 2. Grill de groenten (behalve de tomaatjes) in porties: bestrijk elke kant met [[olijfolie]] en grill ca. 10 minuten per groente tot alle kanten bruin en gaar zijn.
 3. Laat de groenten afkoelen en snijd ze in stukken van ca. 2,5 cm. Doe in een grote kom.
-4. Snijd de maïskorrels van de [[maiskolven|kolf]] en voeg toe aan de andere groenten.
+4. Snijd de maïskorrels van de [[maïskolf|kolf]] en voeg toe aan de andere groenten.
 5. Voeg [[basilicum]], [[munt]], de resterende [[olijfolie]] en de [[balsamicoazijn]] toe. Breng op smaak met [[zout]] en [[peper]].
 6. Schep de salade goed door, bestrooi met [[geitenkaas]] kruimels en serveer warm of op kamertemperatuur.
 

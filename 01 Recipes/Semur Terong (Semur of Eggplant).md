@@ -39,7 +39,7 @@ status: processed
 - [[citroensap]]
 - 2 eetlepels [[olie]]
 - 1 eetlepel gehakte ui
-- 1 theelepel [[sambal ulek]]
+- 1 theelepel [[sambal oelek]]
 - zoete [[sojasaus]] (kecap manis)
 - [[zout]]
 

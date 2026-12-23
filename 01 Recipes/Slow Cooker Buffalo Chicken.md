@@ -32,19 +32,19 @@ tags:
 
 ## Ingrediënten
 
-- 200ml [[hot sauce]]
-- 1 tl [[knoflookgranulaat]]
-- 1 tl [[uiengranules]]
-- 1 kg [[kippendijtjes]] (zonder bot, zonder vel)
-- 2 [[laurierblaadjes]]
+- 200ml [[hete saus]]
+- 1 tl [[knoflookpoeder|knoflookgranulaat]]
+- 1 tl [[uienpoeder|uiengranules]]
+- 1 kg [[kippendij|kippendijtjes]] (zonder bot, zonder vel)
+- 2 [[laurierblad|laurierblaadjes]]
 - 25g [[boter]]
 - [[hamburgerbroodjes]] om te serveren
-- [[salade]] en/of [[coleslaw]] om te serveren
+- [[sla|salade]] en/of [[coleslaw]] om te serveren
 
 ## Bereiding
 
-1. Giet de [[hot sauce]] in de slowcooker en meng de [[knoflookgranulaat]] en [[uiengranules]] erdoor. Leg de [[kippendijtjes]] in de saus, voeg de [[laurierblaadjes]] toe en verdeel de [[boter]] erover.
-2. Zet de slowcooker op hoog en kook 3–4 uur totdat de kip gaar en mals is. Haal de dijtjes eruit en trek het vlees uit elkaar met twee vorken. Doe de kip terug in de saus en meng goed. Verwijder de [[laurierblaadjes]] en schep de kip met saus in [[hamburgerbroodjes]], samen met [[salade]] en [[coleslaw]] naar wens.
+1. Giet de [[hete saus]] in de slowcooker en meng de [[knoflookpoeder|knoflookgranulaat]] en [[uienpoeder|uiengranules]] erdoor. Leg de [[kippendij|kippendijtjes]] in de saus, voeg de [[laurierblad|laurierblaadjes]] toe en verdeel de [[boter]] erover.
+2. Zet de slowcooker op hoog en kook 3–4 uur totdat de kip gaar en mals is. Haal de dijtjes eruit en trek het vlees uit elkaar met twee vorken. Doe de kip terug in de saus en meng goed. Verwijder de [[laurierblad|laurierblaadjes]] en schep de kip met saus in [[hamburgerbroodjes]], samen met [[sla|salade]] en [[coleslaw]] naar wens.
 
 ## Notities
 

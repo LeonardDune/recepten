@@ -37,10 +37,10 @@ status: processed
 - 5 [[lombok]]s (rode pepers)
 - 1/2 theelepel [[zout]]
 - 1 theelepel [[tomatenpuree]]
-- [[trassi]] (optioneel, voor sambal terasi variant)
+- [[terasi]] (optioneel, voor sambal terasi variant)
 
 ## Bereiding
-1. Maak sambal oelek door pepers met [[zout]] samen te wrijven, of maak sambal terasi door pepers met [[trassi]] en [[zout]] samen te wrijven.
+1. Maak sambal oelek door pepers met [[zout]] samen te wrijven, of maak sambal terasi door pepers met [[terasi]] en [[zout]] samen te wrijven.
 2. Roer er een theelepel [[tomatenpuree]] doorheen.
 3. Serveer direct, want de sambal is ook in de koelkast niet lang houdbaar.
 

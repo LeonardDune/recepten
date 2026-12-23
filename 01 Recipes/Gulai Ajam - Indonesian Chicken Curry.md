@@ -41,10 +41,10 @@ status: processed
 - 1/4 liter [[water]]
 - 5 tablespoons of shredded onions
 - 3 shredded cloves of garlic
-- 5 puffed [[kemirie]]s (candlenuts)
-- 2 teaspoons [[ketumbar]] (coriander)
+- 5 puffed [[kemirinoten|kemirie]]s (candlenuts)
+- 2 teaspoons [[ketoembar]] (coriander)
 - 2 teaspoons [[laos]] (galangal)
-- 2 teaspoons [[kunjit]] (turmeric)
+- 2 teaspoons [[kurkuma]] (turmeric)
 - 2 teaspoons Javanese sugar
 - 2 salam leaves (Asian bay leaf)
 - pepper
@@ -52,7 +52,7 @@ status: processed
 
 ## Bereiding
 1. Snijd de [[kip]] in grote stukken.
-2. Meng uien, [[knoflook]], [[kemirie]], [[ketumbar]], [[laos]], [[kunjit]], suiker, [[peper]] en [[zout]] (gebruik eventueel een staafmixer voor een gladde saus).
+2. Meng uien, [[knoflook]], [[kemirinoten]], [[ketoembar]], [[laos]], [[kurkuma]], suiker, [[peper]] en [[zout]] (gebruik eventueel een staafmixer voor een gladde saus).
 3. Fruit het kruidenmengsel in [[olie]].
 4. Doe de [[kip]] in [[water]] met [[zout]], voeg de gefruitte kruiden en de [[salamblad]]en toe.
 5. Laat sudderen totdat de [[kip]] half gaar is (ongeveer 10 minuten).

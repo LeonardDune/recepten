@@ -43,24 +43,24 @@ tags:
 - 1 [[courgette]], geraspt
 - 5g [[peterselie]], blaadjes en stelen gescheiden, beide fijngehakt
 - 400g blik [[gemengde bonen]]
-- 400g blik [[gehakte tomaten]]
+- 400g blik [[tomatenblokjes|gehakte tomaten]]
 - 1 el [[tomatenpuree]]
 - 1 liter heet [[groentebouillon]]
-- 2 tl [[knoflookgranulaat]]
+- 2 tl [[knoflookpoeder|knoflookgranulaat]]
 - 1 el gedroogde [[oregano]]
-- 2 [[laurierblaadjes]]
+- 2 [[laurierblad|laurierblaadjes]]
 - 150g [[volkoren spaghetti]], gebroken in kleine stukjes
 - 100g [[boerenkool]] of cavolo nero, taaie stelen verwijderd, blaadjes gesneden
-- 150g [[diepvrieserwten]]
+- 150g [[doperwt|diepvrieserwten]]
 - 2 el [[olijfolie]]
 - handvol [[pompoenpitten]] en sesamzaadjes (optioneel)
 - knapperige broodjes om te serveren (optioneel)
 
 ## Bereiding
 
-1. Doe de [[ui]], [[bleekselderij]] en [[wortel]] in een slowcooker (minimaal 3,5 liter inhoud – halveer het recept voor een kleiner model). Roer de [[courgette]] en [[peterselie]]stelen erdoor. Voeg de [[gemengde bonen]] toe samen met het vocht uit het blik, de [[gehakte tomaten]] en [[tomatenpuree]], en meng goed.
-2. Voeg de [[groentebouillon]], [[knoflookgranulaat]], [[oregano]] en [[laurierblaadjes]] toe. Meng alles en kook op hoog gedurende 3–4 uur totdat de groenten gaar en zacht zijn.
-3. Voeg de [[volkoren spaghetti]] toe 20 minuten voor het einde van de kooktijd. Voeg 10 minuten later de [[boerenkool]] en [[diepvrieserwten]] toe. Blijf koken totdat de spaghetti en erwten gaar zijn.
+1. Doe de [[ui]], [[bleekselderij]] en [[wortel]] in een slowcooker (minimaal 3,5 liter inhoud – halveer het recept voor een kleiner model). Roer de [[courgette]] en [[peterselie]]stelen erdoor. Voeg de [[gemengde bonen]] toe samen met het vocht uit het blik, de [[tomatenblokjes|gehakte tomaten]] en [[tomatenpuree]], en meng goed.
+2. Voeg de [[groentebouillon]], [[knoflookpoeder|knoflookgranulaat]], [[oregano]] en [[laurierblad|laurierblaadjes]] toe. Meng alles en kook op hoog gedurende 3–4 uur totdat de groenten gaar en zacht zijn.
+3. Voeg de [[volkoren spaghetti]] toe 20 minuten voor het einde van de kooktijd. Voeg 10 minuten later de [[boerenkool]] en [[doperwt|diepvrieserwten]] toe. Blijf koken totdat de spaghetti en erwten gaar zijn.
 4. Besprenkel met [[olijfolie]] en strooi de [[peterselie]]blaadjes en [[pompoenpitten]] erover. Serveer met knapperige broodjes.
 
 ## Notities

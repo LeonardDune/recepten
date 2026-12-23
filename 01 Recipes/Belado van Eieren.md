@@ -33,7 +33,7 @@ tags:
 ## Ingrediënten
 - 5 eende- of kippeneieren
 - 2 eetlepels [[olie]]
-- 3 eetlepels gesnipperde [[uien]]
+- 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]
 - 2 eetlepels [[tomatenpuree]]
@@ -45,8 +45,8 @@ tags:
 3. Wrijf tesamen de gesnipperde uien, de [[knoflook]], de [[tomatenpuree]], de sambal en het [[zout]].
 4. Bak dit mengsel in de [[olie]].
 5. Voeg eventueel een klein kopje water toe zodat er een sausje ontstaat dat eerder dik dan dun is.
-6. Bak de [[eieren]] even mee in de saus, circa 2 à 3 minuten, zodat ze kleur krijgen.
-7. Snijd de [[eieren]] doormidden in de pan en laat ze met de open kant naar beneden nog enkele minuten meebakken.
+6. Bak de [[ei|eieren]] even mee in de saus, circa 2 à 3 minuten, zodat ze kleur krijgen.
+7. Snijd de [[ei|eieren]] doormidden in de pan en laat ze met de open kant naar beneden nog enkele minuten meebakken.
 8. Opdoen in een schaaltje met de platte of bolle kant naar boven en bedekken met het sausje.
 
 ## Notities

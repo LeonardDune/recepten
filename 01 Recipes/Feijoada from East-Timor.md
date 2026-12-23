@@ -47,7 +47,7 @@ status: processed
 - 1 vegetable stock cube (or 400 ml herb stock)
 - 2 tablespoons of salty soy sauce
 - 2 tablespoons of sweet soy sauce
-- 2 teaspoons of [[jinten]] (cumin)
+- 2 teaspoons of [[djinten]] (cumin)
 - 2 teaspoons of chili powder
 - 3 teaspoons coriander seeds (coriander seed powder)
 - 3 teaspoons of roasted paprika
@@ -62,7 +62,7 @@ status: processed
 4. Cut the peppers, onions, and garlic into pieces.
 5. When the [[chorizo]] has released fat, add the peppers, onions and garlic.
 6. Cut the bell pepper into cubes and add it.
-7. Add the spices: coriander, [[jinten]], chili powder and black pepper.
+7. Add the spices: coriander, [[djinten]], chili powder and black pepper.
 8. Add the grated sweet potato and put the lid on the pan for 5 minutes.
 9. Make 400 milliliters of herbal stock and add it.
 10. Let it boil down for another 5 minutes, until the starch of the potatoes makes the sauce thicker.

@@ -31,27 +31,27 @@ status: processed
 > Gevulde tomaten met gekruid gehakt, ovengegaard in een bouillon met kecap. Een Indonesisch geïnspireerd recept uit Beb Vuyk's Groot Indonesisch kookboek. Het gerecht is eenvoudig van smaak; voeg naar wens nootmuskaat, bieslook en koriander toe voor meer smaak.
 
 ## Ingrediënten
-- 4 grote stevige [[tomaten]]
+- 4 grote stevige [[tomaat|tomaten]]
 - 1/4 kg [[gehakt]]
 - [[paneermeel]]
 - 1 eetlepel [[boter]]
 - 1 kop [[bouillon]]
 - 1 ei
-- 1 eetlepel [[kecap]] (zoete sojasaus)
+- 1 eetlepel [[ketjap|kecap]] (zoete sojasaus)
 - sap van 1 teentje [[knoflook]]
 - [[peper]]
 - [[zout]]
 
 ## Bereiding
-1. Snijd de [[tomaten]] doormidden, verwijder de zaadjes en bewaar het vruchtvlees.
-2. Bestrooi de holte van de [[tomaten]] met [[zout]], [[peper]] en [[knoflook]]sap.
+1. Snijd de [[tomaat|tomaten]] doormidden, verwijder de zaadjes en bewaar het vruchtvlees.
+2. Bestrooi de holte van de [[tomaat|tomaten]] met [[zout]], [[peper]] en [[knoflook]]sap.
 3. Meng het [[gehakt]] met de kruiden ([[peper]], [[zout]]) en het hele ei.
-4. Vul de [[tomaten]] met het [[gehakt]]mengsel en laat de vulling er iets bovenuit steken.
-5. Bestrooi de [[tomaten]] met [[paneermeel]] en leg op elke tomaat een stukje [[boter]].
-6. Verwarm de [[bouillon]] met het zaadvruchtvlees en een eetlepel [[kecap]]. Laat ongeveer 10 minuten sudderen en zeef het mengsel.
+4. Vul de [[tomaat|tomaten]] met het [[gehakt]]mengsel en laat de vulling er iets bovenuit steken.
+5. Bestrooi de [[tomaat|tomaten]] met [[paneermeel]] en leg op elke tomaat een stukje [[boter]].
+6. Verwarm de [[bouillon]] met het zaadvruchtvlees en een eetlepel [[ketjap|kecap]]. Laat ongeveer 10 minuten sudderen en zeef het mengsel.
 7. Giet de warme [[bouillon]] in een ovenschaal.
-8. Plaats de gevulde [[tomaten]] in de schaal.
-9. Bak de [[tomaten]] 25 minuten in een voorverwarmde oven op 200 graden Celsius.
+8. Plaats de gevulde [[tomaat|tomaten]] in de schaal.
+9. Bak de [[tomaat|tomaten]] 25 minuten in een voorverwarmde oven op 200 graden Celsius.
 
 ## Notities
 

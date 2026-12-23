@@ -33,7 +33,7 @@ status: processed
 > Een eenvoudige Indonesische kokoskoek zonder boter, knapperig van buiten en taai-zacht van binnen. Gebaseerd op een recept van Beb Vuyk, aangepast voor de perfecte smeuïge textuur. Klaar in slechts 45 minuten.
 
 ## Ingrediënten
-- 100 gram [[geraspte kokos]]
+- 100 gram [[kokosrasp|geraspte kokos]]
 - 100 gram [[basterdsuiker]]
 - 1 ei
 - 1 eetlepel [[bloem]]
@@ -42,7 +42,7 @@ status: processed
 
 ## Bereiding
 1. Klop de eieren, suiker, [[melk]] en [[bloem]] met een mixer totdat het beslag lichtgeel van kleur is (circa 2 minuten).
-2. Schep de [[geraspte kokos]] met de hand door het beslag.
+2. Schep de [[kokosrasp|geraspte kokos]] met de hand door het beslag.
 3. Bedek een lage taartvorm van 20 centimeter doorsnee met bakpapier.
 4. Schep het beslag in de vorm en strijk het glad zodat het gelijkmatig verdeeld is.
 5. Bak op 175 graden in ongeveer 28-30 minuten tot goudbruin. Houd de koek goed in de gaten.

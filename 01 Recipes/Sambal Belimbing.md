@@ -33,18 +33,18 @@ status: processed
 > Sambal Belimbing is een Indonesische sambal gemaakt met stervrucht (belimbing) en ansjovis. De combinatie van zoet-zuur fruit met hete pepers en de umamismaak van ansjovis en trassi maakt deze sambal bijzonder smaakvol. Lekker als smaakmaker bij gebakken tahoe, vleesgerechten of op een boterham met pindakaas.
 
 ## Ingrediënten
-- 5 [[rode chili pepers]]
+- 5 [[chilipeper|rode chili pepers]]
 - 5 [[ansjovis]], met 2 eetlepels olie uit het potje
 - 1 [[stervrucht]]
-- 2 eetlepels [[rode uien]]
+- 2 eetlepels [[rode ui|rode uien]]
 - 2 grote tenen [[knoflook]]
-- 1 theelepel [[trassi]]
+- 1 theelepel [[terasi]]
 - 3 theelepels of kwart schijf (Javaanse) suiker
 - 1/2 theelepel [[zout]]
 - kwart [[limoen]]
 
 ## Bereiding
-1. Wrijf in vijzel of maal in keukenmachine de chili pepers, uien, [[knoflook]], [[trassi]], suiker en het [[zout]].
+1. Wrijf in vijzel of maal in keukenmachine de chili pepers, uien, [[knoflook]], [[terasi]], suiker en het [[zout]].
 2. Bak de [[ansjovis]] in de olie totdat ze heel zacht zijn.
 3. Doe de chili peper mix bij de [[ansjovis]] en bak zeker 10 minuten op gemiddeld vuur.
 4. Snij de belimbing in blokjes van 2 cm en roerbak mee totdat het fruit zacht is.

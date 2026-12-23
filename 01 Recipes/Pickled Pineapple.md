@@ -38,11 +38,11 @@ status: processed
 - 2 eetlepels [[olie]]
 - 1 dl [[water]]
 - 6 eetlepels [[azijn]]
-- 2 eetlepels [[palmsuiker]]
+- 2 eetlepels [[javaanse suiker|palmsuiker]]
 - 3 eetlepels gehakte uien
 - 3 [[lombok]]s (chilipepers), zonder zaadjes verwijderd
-- 1/2 theelepel [[ketumbar]] (korianderzaadpoeder)
-- snufje [[komijn]]
+- 1/2 theelepel [[ketoembar]] (korianderzaadpoeder)
+- snufje [[djinten|komijn]]
 - 1 stukje [[kaneel]] van +/- 3 cm
 - 6 [[kruidnagel]]s
 - 4 [[peperkorrels]]
@@ -52,7 +52,7 @@ status: processed
 2. Kook de suiker met 1 dl [[water]] en zeef het mengsel (optioneel).
 3. Bak de uien in de [[olie]] tot ze zacht worden.
 4. Voeg de [[lombok]]s toe en bak mee met de uien.
-5. Voeg de korianderzaadpoeder, [[komijn]], [[kruidnagel]]s, [[kaneel]]stokje en [[peperkorrels]] toe en bak alles mee.
+5. Voeg de korianderzaadpoeder, [[djinten|komijn]], [[kruidnagel]]s, [[kaneel]]stokje en [[peperkorrels]] toe en bak alles mee.
 6. Voeg het [[ananas]]sap (uit het blik) en de [[azijn]] toe en roer goed door.
 7. Voeg de [[ananas]]blokjes toe en roer alles door.
 8. Proef of het gerecht zuur genoeg is; voeg indien nodig slechts de helft van het [[ananas]]sap toe.

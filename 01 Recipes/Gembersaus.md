@@ -32,7 +32,7 @@ status: processed
 > Een eenvoudige en snelle Indonesische gembersaus uit Beb Vuyk's Groot Indonesisch Kookboek. Perfect om bij vlees op de barbecue te serveren, maar ook heerlijk over knapperig geroosterde tempé of tahoe. De saus is zoet-zuur van smaak en volledig vegan te maken met groentenbouillon.
 
 ## Ingrediënten
-- 3 schijfjes [[gemberwortel]]
+- 3 schijfjes [[gember|gemberwortel]]
 - 2 eetlepels [[azijn]] (bijv. appel[[azijn]])
 - 2 theelepels [[suiker]] (of iets meer naar smaak)
 - 1 eetlepel soya ([[ketjap asin]])
@@ -40,7 +40,7 @@ status: processed
 - 1 dl [[bouillon]] (bij voorkeur groenten[[bouillon]])
 
 ## Bereiding
-1. Trek de [[bouillon]] ongeveer een kwartier met de [[gemberwortel]] (schilletje verwijderd) op laag vuur.
+1. Trek de [[bouillon]] ongeveer een kwartier met de [[gember|gemberwortel]] (schilletje verwijderd) op laag vuur.
 2. Voeg [[azijn]], [[suiker]] en [[ketjap asin]] toe aan de [[bouillon]].
 3. Laat het rustig weer aan de kook komen.
 4. Meng de [[maizena]] met een eetlepel water en giet dit bij de saus.

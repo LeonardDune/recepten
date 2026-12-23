@@ -43,7 +43,7 @@ status: processed
 - 2 theelepels [[ketoembar]]
 - 1/2 theelepel [[kentjoer]]
 - 2 theelepels [[javaanse suiker]] (gula Jawa)
-- 4 [[djeroek poeroetblaadjes]] (jeruk purut)
+- 4 [[jeruk purut]] (jeruk purut)
 - 1/2 theelepel [[zout]]
 - 2 eetlepels [[olie]]
 
@@ -56,7 +56,7 @@ status: processed
 6. Bak de sambal al roerend nog enkele minuten door tot ze geelbruin ziet. Let op: de kleur mag niet te donker worden, anders wordt de sambal bitter.
 7. Haal de sambal direct uit de pan zodra de gewenste kleur bereikt is, want anders blijft het doorkleuren.
 8. Doe de sambal op een bord of schaaltje met bakpapier en laat afkoelen en verder drogen, bij voorkeur een nacht.
-9. Verwijder voor het opdienen de zichtbare [[djeroek poeroetblaadjes]].
+9. Verwijder voor het opdienen de zichtbare [[jeruk purut]].
 10. Bewaar de afgekoelde sambal kelapa in een goed afgesloten jampot.
 
 ## Notities

@@ -40,8 +40,8 @@ status: processed
 
 ## Ingrediënten
 - 1/2 kleine [[komkommer]]
-- 100 gram [[taogé]]
-- 100 gram [[boontjes]] (snijbonen)
+- 100 gram [[taugé]]
+- 100 gram [[sperziebonen|boontjes]] (snijbonen)
 - 100 gram [[kool]] (spits[[kool]] of witte [[kool]])
 - 1 kleine [[aubergine]]
 - 5 eetlepels [[pindakaas]] (100%)
@@ -55,11 +55,11 @@ status: processed
 
 ## Bereiding
 1. Schil de [[komkommer]] en de [[aubergine]].
-2. Snijd [[kool]], [[boontjes]], [[aubergine]] en [[komkommer]] uiterst dun.
-3. Spoel de [[taogé]] af met koud [[water]].
+2. Snijd [[kool]], [[sperziebonen|boontjes]], [[aubergine]] en [[komkommer]] uiterst dun.
+3. Spoel de [[taugé]] af met koud [[water]].
 4. Wrijf (of meng met staafmixer of keukenmachine) uien, [[knoflook]], sambal, [[kentjoer]], [[pindakaas]], [[tamarinde]] en [[zout]] met elkaar tot een gladde dressing.
 5. Voeg 3 à 4 eetlepels [[water]] toe aan de dressing om de gewenste consistentie te krijgen.
-6. Meng de dressing met de gesneden groenten en [[taogé]].
+6. Meng de dressing met de gesneden groenten en [[taugé]].
 7. Serveer direct.
 
 ## Notities

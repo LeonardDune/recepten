@@ -50,8 +50,8 @@ status: processed
 1. Snijd het vlees in reepjes van +/- 4 cm dikte.
 2. Maak een pasta van asem ([[tamarinde]]), [[zout]] en wat [[water]] en marineer de vleesreepjes hiermee.
 3. Verwijder de zaden en membranen van de asem voordat je het met de andere kruiden mengt.
-4. Rooster de [[kemiri noten]] droog in een pan zonder [[olie]].
-5. Wrijf de uien, [[knoflook]], sambal, [[kemiri noten]] en suiker samen tot een pasta.
+4. Rooster de [[kemirinoten]] droog in een pan zonder [[olie]].
+5. Wrijf de uien, [[knoflook]], sambal, [[kemirinoten]] en suiker samen tot een pasta.
 6. Bak deze pasta aan in een pan met [[olie]] totdat de uien zacht en geel zijn.
 7. Voeg het gemarineerde vlees toe aan de pan en laat het 2 minuten kleuren.
 8. Voeg de 1/4 liter (vooraf gekookt) [[water]] toe.

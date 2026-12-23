@@ -33,7 +33,7 @@ status: processed
 > Tahoe balletjes (perkedel tahu) is een vegetarisch Indonesisch recept gebaseerd op een recept van Beb Vuyk. Uitgeperste tahoe wordt gemengd met prei, peterselie, knoflook en kruiden, gebonden met paneermeel en ei, en gebakken tot knapperige balletjes. Geserveerd met zoete ketjap manis.
 
 ## Ingrediënten
-- 1/2 blok [[tahoe]]
+- 1/2 blok [[tofu|tahoe]]
 - 1 klein ei
 - 3 eetlepels fijn gesneden [[prei]]
 - 2 eetlepels [[olie]]
@@ -47,9 +47,9 @@ status: processed
 - [[ketjap manis]] om over de balletjes te gieten
 
 ## Bereiding
-1. Leg het stuk [[tahoe]] op een bord met een bord erbovenop en iets zwaars om druk uit te oefenen op de [[tahoe]]. Laat de [[tahoe]] zeker 10 minuten vocht kwijtraken.
+1. Leg het stuk [[tofu|tahoe]] op een bord met een bord erbovenop en iets zwaars om druk uit te oefenen op de [[tofu|tahoe]]. Laat de [[tofu|tahoe]] zeker 10 minuten vocht kwijtraken.
 2. Snij de [[prei]] en de [[peterselie]] fijn en pers de [[knoflook]]teentjes uit.
-3. Doe de [[knoflook]], [[nootmuskaat]], [[peper]] en [[zout]] in een schaal en verkruimel de uitgeperste [[tahoe]] erover.
+3. Doe de [[knoflook]], [[nootmuskaat]], [[peper]] en [[zout]] in een schaal en verkruimel de uitgeperste [[tofu|tahoe]] erover.
 4. Schep het [[paneermeel]] erbij en roer er een klein eitje door.
 5. Goed mengen met de hand en balletjes vormen ter grootte van een pingpongbal.
 6. Bak de balletjes in [[olie]] met wat [[boter]] gedurende zeker 15 minuten op rustig vuur, tot ze bruin en knapperig zijn.

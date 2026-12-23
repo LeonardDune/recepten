@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - appelen
+  - appels
+  - apple
+  - apples
 ---
 
 ## Eigenschappen

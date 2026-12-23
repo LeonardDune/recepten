@@ -37,21 +37,21 @@ status: processed
 
 ## Ingrediënten
 - 100 gram [[bloem]]
-- 7 grote [[eieren]] (No. 7) of 10 kleine (No. 3)
+- 7 grote [[ei|eieren]] (No. 7) of 10 kleine (No. 3)
 - 500 gram [[boter]]
 - 250 gram basterd- of poedersuiker
 - 10 theelepels [[kaneel]]
 - 5 theelepels fijne [[anijs]]
 - 3 theelepels [[nootmuskaat]]
-- 3 theelepels [[nagelgruis]] (kruidnagelpoeder)
-- 3 theelepels gemalen [[cardamom]]
+- 3 theelepels [[kruidnagelpoeder|nagelgruis]] (kruidnagelpoeder)
+- 3 theelepels gemalen [[kardemom]]
 - 2 eetlepels [[koffieroom]]
 - zaadjes geschrapt uit 1 stokje [[vanille]] of 5 theelepels [[vanille]]suiker
 - [[zout]]
 
 ## Bereiding
 1. Roer de [[boter]] met de [[vanille]] en de helft van de suiker tot een glanzende massa.
-2. Scheid de [[eieren]] in dooiers en eiwit.
+2. Scheid de [[ei|eieren]] in dooiers en eiwit.
 3. Klop de dooiers schuimig met het restant suiker.
 4. Klop het eiwit stijf.
 5. Roer het [[boter]]-[[vanille]]-suikermengsel luchtig door elkaar met het geklopte eiwit en de schuimig geroerde eierdooiers.

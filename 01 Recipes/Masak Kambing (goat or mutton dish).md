@@ -45,7 +45,7 @@ status: processed
 - salt
 
 ## Bereiding
-1. Wrijf de helft van de uien, alle [[knoflook]], [[koriander]], [[komijn]], [[kurkuma]] en gember tot een pasta en bak het mengsel in de [[olie]].
+1. Wrijf de helft van de uien, alle [[knoflook]], [[koriander]], [[djinten|komijn]], [[kurkuma]] en gember tot een pasta en bak het mengsel in de [[olie]].
 2. Snijd het vlees in blokjes en meng het met de kruiden in de pan.
 3. Voeg na ongeveer vijf minuten [[water]] toe en laat sudderen totdat het vlees mals is (ongeveer 15 minuten op laag vuur).
 4. Laat het vlees na het garen ongeveer 5 minuten rusten.

@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - rode chili
+  - rode chilipeper
+  - rode lomboks
+winkelnaam: rode peper
 ---
 
 ## Eigenschappen

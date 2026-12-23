@@ -36,18 +36,18 @@ status: processed
 ## Ingrediënten
 - Gekookte [[rijst]] van de dag ervoor (ongeveer 5 porties)
 - 1 pak [[spekblokjes]] (250 gram)
-- [[trassi]] (garnalenpasta) blokje van 1 bij 1 cm
+- [[terasi]] (garnalenpasta) blokje van 1 bij 1 cm
 - 1 ui
 - 1 teentje [[knoflook]]
 - 200 gram [[sojabonen]] (diepvries)
 - [[peper]]
-- 1 eetlepel [[zoete sojasaus]] (zoet)
+- 1 eetlepel [[ketjap manis|zoete sojasaus]] (zoet)
 - 1 eetlepel [[ketjap asin]] (zout)
 
 ## Bereiding
 1. Doe de [[spekblokjes]] in de pan en bak ze zachtjes totdat er veel vet uit is gelopen.
 2. Voeg de gesnipperde ui en [[knoflook]] toe en roerbak totdat dit zacht is (2 minuten).
-3. Voeg ook de [[trassi]] toe en roerbak goed.
+3. Voeg ook de [[terasi]] toe en roerbak goed.
 4. Voeg de koude [[rijst]] van gisteren toe en roerbak op middelhoog vuur totdat alles goed bedekt is en klontjes verdwenen zijn.
 5. Voeg een eetlepel water toe als de [[rijst]] moeilijk te mengen is.
 6. Voeg de sojasaus toe en blijf roeren totdat de [[rijst]] een mooie bruine kleur heeft.

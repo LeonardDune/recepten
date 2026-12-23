@@ -37,12 +37,12 @@ status: processed
 ## Ingrediënten
 - 1 blok [[tofu]]
 - 1 kleine [[komkommer]]
-- +/- 100 gram [[taogé]] (taugé)
+- +/- 100 gram [[taugé]] (taugé)
 - 8 eetlepels [[olie]]
 - 2 eetlepels [[azijn]]
 - 5 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
-- 1 eetlepel [[sambal ulek]]
+- 1 eetlepel [[sambal oelek]]
 - 1 eetlepel [[suiker]]
 - 4 eetlepels [[ketjap manis]]
 - [[zout]]
@@ -51,10 +51,10 @@ status: processed
 ## Bereiding
 1. Snijd de [[tofu]] in plakken van +/- 2,5 cm dikte en bak ze goudbruin in de [[olie]]. Laat afkoelen en snijd in kleine stukjes.
 2. Bak in de resterende [[olie]] de uien goudbruin en knapperig. Laat uitlekken in een zeef.
-3. Spoel de [[taogé]] onder de hete kraan en laat uitlekken in een zeef.
+3. Spoel de [[taugé]] onder de hete kraan en laat uitlekken in een zeef.
 4. Snijd de [[komkommer]] in zeer dunne plakjes, bestrooi met een beetje [[zout]] en laat het water uitlekken.
 5. Wrijf [[knoflook]], sambal en [[suiker]] samen in een vijzel en meng dit met de [[azijn]] en [[ketjap manis]] tot een saus.
-6. Leg de [[tofu]] op een schaal, verdeel de [[taogé]] en de uitgelekte [[komkommer]] erover.
+6. Leg de [[tofu]] op een schaal, verdeel de [[taugé]] en de uitgelekte [[komkommer]] erover.
 7. Giet de saus erover en bestrooi met de gebakken uien en gehakte [[selderij]].
 
 ## Notities

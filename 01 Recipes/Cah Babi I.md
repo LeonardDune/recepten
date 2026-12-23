@@ -30,21 +30,21 @@ tags:
 > Cah Babi is een klassiek Indonesisch varkensvleesgerecht uit het kookboek van Beb Vuyk. Het is een eenvoudig en snel gerecht met weinig ingrediënten, klaar in 25 minuten. De zoete ketjap maakt het vlees mals en geeft een heerlijke saus.
 
 ## Ingrediënten
-- 1/2 kg [[varkenskoteletten]]
+- 1/2 kg [[varkenskarbonade|varkenskoteletten]]
 - 3 eetlepels [[olie]]
 - 3 plakjes verse [[gember]]
-- 6 gehakte [[sjalotten]]
+- 6 gehakte [[sjalot|sjalotten]]
 - 4 gehakte teentjes [[knoflook]]
 - [[peper]]
 - [[zout]]
-- 1 eetlepel [[kecap manis]] (zoete sojasaus)
+- 1 eetlepel [[ketjap manis|kecap manis]] (zoete sojasaus)
 - 1 dl [[water]]
 
 ## Bereiding
-1. Snijd de [[varkenskoteletten]] in plakjes en bestrooi ze met [[zout]].
-2. Fruit de [[sjalotten]], [[knoflook]] en de geraspte [[gember]] in de [[olie]] totdat de [[sjalotten]] geel worden.
-3. Voeg de [[varkenskoteletten]] toe en bak ze kort aan.
-4. Voeg 1 dl [[water]] en 1 eetlepel [[kecap manis]] toe.
+1. Snijd de [[varkenskarbonade|varkenskoteletten]] in plakjes en bestrooi ze met [[zout]].
+2. Fruit de [[sjalot|sjalotten]], [[knoflook]] en de geraspte [[gember]] in de [[olie]] totdat de [[sjalot|sjalotten]] geel worden.
+3. Voeg de [[varkenskarbonade|varkenskoteletten]] toe en bak ze kort aan.
+4. Voeg 1 dl [[water]] en 1 eetlepel [[ketjap manis|kecap manis]] toe.
 5. Laat het gerecht ongeveer 8-10 minuten sudderen totdat het vlees mals is.
 6. Serveer direct.
 

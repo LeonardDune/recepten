@@ -44,7 +44,7 @@ status: processed
 - [[olie]]
 - 3 dl [[bouillon]]
 - 100 gram [[garnalen]]
-- 4 hardgekookte [[eieren]]
+- 4 hardgekookte [[ei|eieren]]
 - 3 eetlepels gesneden [[prei]]
 - sap van 1 [[citroen]]
 - 3 eetlepels gehakte ui
@@ -52,11 +52,11 @@ status: processed
 - 2 [[salamblad]]en (Aziatisch laurierblad)
 - 3 plakjes [[gember]]wortel
 - 2 theelepels [[koriander]]
-- 1 theelepel [[komijn]]
+- 1 theelepel [[djinten|komijn]]
 - 1 theelepel [[kurkuma]]
-- 2 jeruk purut bladeren ([[kaffirlimoenblad]])
+- 2 jeruk purut bladeren ([[jeruk purut]])
 - 1 theelepel [[terasi]] (garnalenpasta)
-- 1 stengel [[citroengras]]
+- 1 stengel [[sereh|citroengras]]
 - [[peper]]
 - [[zout]]
 - [[sojasaus]]
@@ -64,8 +64,8 @@ status: processed
 - 1 eetlepel gehakte [[selderij]]
 
 ## Bereiding
-1. Doe de [[kip]] in kokend water met de [[citroengras]], [[kaffirlimoenblad]]en en [[salamblad]]en en [[zout]]. Laat sudderen tot de [[kip]] halfgaar is.
-2. Wrijf ui, [[knoflook]] en [[gember]] tot een pasta met [[koriander]], [[komijn]], [[kurkuma]], [[terasi]], [[zout]] en [[peper]].
+1. Doe de [[kip]] in kokend water met de [[sereh|citroengras]], [[jeruk purut|kaffirlimoenblad]]en en [[salamblad]]en en [[zout]]. Laat sudderen tot de [[kip]] halfgaar is.
+2. Wrijf ui, [[knoflook]] en [[gember]] tot een pasta met [[koriander]], [[djinten|komijn]], [[kurkuma]], [[terasi]], [[zout]] en [[peper]].
 3. Week de [[laksa]] noedels.
 4. Fruit de kruidenpasta tot de uien goudgeel zijn.
 5. Snijd de [[kip]] in stukken en voeg toe aan de pan.

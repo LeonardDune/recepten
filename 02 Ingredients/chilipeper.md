@@ -6,6 +6,22 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - chili peper
+  - chili pepers
+  - chili pepper
+  - chili peppers
+  - chilipepers
+  - chillies
+  - chilies
+  - chilli
+  - chili
+  - rode chili pepers
+  - en ontpitte chilipepers
+  - chili pepper unseeded
+  - pepers
+  - peppers
+winkelnaam: rode peper
 ---
 
 ## Eigenschappen

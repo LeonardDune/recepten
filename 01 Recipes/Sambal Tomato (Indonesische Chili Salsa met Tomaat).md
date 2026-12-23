@@ -38,10 +38,10 @@ status: processed
 - 5 [[lombok]]s (rode pepers)
 - 1/2 theelepel [[zout]]
 - 1 theelepel [[tomatenpuree]]
-- [[trassi]] (optioneel, weglaten voor vegetarisch)
+- [[terasi]] (optioneel, weglaten voor vegetarisch)
 
 ## Bereiding
-1. Wrijf de [[lombok]]s samen met [[trassi]] en [[zout]] fijn in een vijzel tot een sambal ulek of sambal [[trassi]].
+1. Wrijf de [[lombok]]s samen met [[terasi]] en [[zout]] fijn in een vijzel tot een sambal ulek of sambal [[terasi]].
 2. Voeg een theelepel [[tomatenpuree]] toe en roer dit er goed doorheen.
 3. Serveer direct. Deze sambal is niet lang houdbaar, ook niet in de koelkast.
 

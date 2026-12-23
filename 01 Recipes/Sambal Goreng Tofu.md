@@ -41,7 +41,7 @@ status: processed
 - 1 theelepel [[sambal terasi]] (of 1 theelepel sambal ulek en 1/2 theelepel terasi)
 - 1 theelepel [[laos]] (galangal)
 - asem ter grootte van een walnoot ([[tamarinde]])
-- 1 stengel sereh ([[citroengras]])
+- 1 stengel sereh ([[sereh|citroengras]])
 - 1 [[salamblad]] (Aziatisch laurierblad)
 - 1 eetlepel [[ketjap manis]] (zoete sojasaus)
 - 1/8 blok [[santen]] (kokosroom)
@@ -56,7 +56,7 @@ status: processed
 4. Laat de [[tofu]] uitlekken en bak de stukken in de [[olie]] goudbruin (ongeveer 5 minuten per portie). Bak ze in kleine porties zodat de [[olie]] niet te veel afkoelt.
 5. Wrijf of blend uien, [[knoflook]], sambal en galangal samen tot een pasta (bumbu).
 6. Bak de bumbu in wat [[olie]] tot de uien zacht zijn.
-7. Voeg het [[citroengras]], de [[santen]] en het [[salamblad]] toe en voeg wat water toe zodat de [[santen]] smelt.
+7. Voeg het [[sereh|citroengras]], de [[santen]] en het [[salamblad]] toe en voeg wat water toe zodat de [[santen]] smelt.
 8. Voeg de gebakken [[tofu]] toe aan de saus en meng goed.
 9. Voeg vlak voor het serveren de [[ketjap manis]] toe.
 

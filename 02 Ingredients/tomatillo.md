@@ -6,6 +6,9 @@ category: groente
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - "tomatillo's"
+  - tomatillos
 ---
 
 ## Eigenschappen

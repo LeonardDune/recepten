@@ -37,23 +37,23 @@ tags:
 - 1/2 blok [[tofu]]
 - 1/2 blok [[tempeh]]
 - [[olie]] (om in te frituren)
-- 5 eetlepels gehakte [[uien]]
+- 5 eetlepels gehakte [[ui|uien]]
 - 4 teentjes [[knoflook]], gehakt
 - 4 [[lombok]]s (chilipepers), in ringen gesneden (zonder zaadjes)
 - 1 theelepel [[laos]] (galangal)
-- 2 eetlepels [[gula jawa]] (Javaanse suiker)
-- stuk [[asem]] ter grootte van een walnoot (tamarinde)
+- 2 eetlepels [[javaanse suiker|gula jawa]] (Javaanse suiker)
+- stuk [[tamarinde|asem]] ter grootte van een walnoot (tamarinde)
 - 1 [[salamblad]]
 - [[zout]]
 
 ## Bereiding
 1. Snijd de [[tofu]] en [[tempeh]] in dunne plakjes van 1,5 centimeter en frituur ze knapperig in hete [[olie]].
-2. Bak de [[uien]] en [[knoflook]] in 4 eetlepels [[olie]] goudbruin. Laat uitlekken.
-3. Frituur de [[lombok]]ringen in de resterende [[olie]] en meng ze daarna met de gebakken [[uien]] en [[knoflook]].
-4. Meng de [[gula jawa]] en [[asem]]pulp (zonder zaden en vezels) met water en zet op laag vuur. Zeef het mengsel zodra de suiker is opgelost.
+2. Bak de [[ui|uien]] en [[knoflook]] in 4 eetlepels [[olie]] goudbruin. Laat uitlekken.
+3. Frituur de [[lombok]]ringen in de resterende [[olie]] en meng ze daarna met de gebakken [[ui|uien]] en [[knoflook]].
+4. Meng de [[javaanse suiker|gula jawa]] en [[tamarinde|asem]]pulp (zonder zaden en vezels) met water en zet op laag vuur. Zeef het mengsel zodra de suiker is opgelost.
 5. Breng het gezeefde mengsel opnieuw aan de kook samen met de [[laos]], het [[salamblad]] en [[zout]].
 6. Laat de vloeistof inkoken totdat het dik begint te worden, af en toe roeren.
-7. Voeg de gefrituurde [[tofu]], [[tempeh]], [[uien]], [[knoflook]] en [[lombok]] toe aan de siroop.
+7. Voeg de gefrituurde [[tofu]], [[tempeh]], [[ui|uien]], [[knoflook]] en [[lombok]] toe aan de siroop.
 8. Meng alles goed totdat de suikersiroop de [[tofu]] en [[tempeh]] volledig bedekt.
 9. Serveer op kamertemperatuur of bewaar in de koelkast.
 

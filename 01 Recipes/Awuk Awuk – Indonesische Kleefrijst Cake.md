@@ -35,18 +35,18 @@ tags:
 ## Ingrediënten
 - 75 gram [[kleefrijstmeel]]
 - 75 gram gewone [[suiker]]
-- 100 gram [[gemalen kokos]]
+- 100 gram [[kokosrasp|gemalen kokos]]
 - 1/2 theelepel [[vanillesuiker]]
 - 1/2 theelepel [[zout]]
-- [[pandanbladeren]]
-- [[kleurstof]] (zoals rozen of pandan)
+- [[pandanblad|pandanbladeren]]
+- [[voedselkleurstof|kleurstof]] (zoals rozen of pandan)
 - 3 eetlepels [[water]] (indien droge geraspte kokos gebruikt)
 
 ## Bereiding
 1. Voeg [[kleefrijstmeel]], [[suiker]], geraspte kokos, [[vanillesuiker]] en [[zout]] toe in een kom en meng goed.
 2. Als je droge geraspte kokos uit een zakje gebruikt, voeg dan 3 eetlepels [[water]] toe om de kokos een beetje vochtig te maken en blijf mengen. Het beslag blijft kruimelig als grof paneermeel.
-3. Scheid het beslag in twee porties en kleur één portie met [[kleurstof]] naar keuze (bijv. pandan of rozen).
-4. Leg een laag [[pandanbladeren]] in je cakevorm (van metaal of plastic die hitte aankan).
+3. Scheid het beslag in twee porties en kleur één portie met [[voedselkleurstof|kleurstof]] naar keuze (bijv. pandan of rozen).
+4. Leg een laag [[pandanblad|pandanbladeren]] in je cakevorm (van metaal of plastic die hitte aankan).
 5. Vul de vorm met de twee gekleurde lagen afwisselend.
 6. Stoom de cake 20-30 minuten op middelhoog vuur, afhankelijk van de maat van je vorm. Kleinere vormen hebben 15-20 minuten nodig.
 7. Laat de cake afkoelen voordat je hem uit de vorm haalt.

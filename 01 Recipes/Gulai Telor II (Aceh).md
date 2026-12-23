@@ -32,7 +32,7 @@ status: processed
 > Gulai Telor is een klassiek Indonesisch (Aceh) gerecht waarbij eieren worden gepocheerd in een pittige, zure saus op basis van tamarinde en citroensap. Het gerecht is vegetarisch en staat bekend om zijn verrassend lekkere zure smaak die goed in balans is.
 
 ## Ingrediënten
-- 4 [[eieren]]
+- 4 [[ei|eieren]]
 - 2 kopjes [[water]] of bouillon
 - olie
 - 2 eetlepels gehakte ui
@@ -51,8 +51,8 @@ status: processed
 3. Fruit het kruidenmengsel in [[olie]] tot de uien goudgeel zijn.
 4. Voeg het [[water]] of de [[bouillon]] toe samen met het [[salamblad]].
 5. Breng het geheel zachtjes aan de kook.
-6. Breek de [[eieren]] voorzichtig één voor één in de saus.
-7. Laat de [[eieren]] ongeveer 10 minuten zachtjes sudderen tot ze gaar zijn. Roer de [[eieren]] niet door de saus.
+6. Breek de [[ei|eieren]] voorzichtig één voor één in de saus.
+7. Laat de [[ei|eieren]] ongeveer 10 minuten zachtjes sudderen tot ze gaar zijn. Roer de [[ei|eieren]] niet door de saus.
 
 ## Notities
 

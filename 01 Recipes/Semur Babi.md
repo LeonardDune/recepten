@@ -38,14 +38,14 @@ status: processed
 - 4 eetlepels grof gesneden uien
 - 1 theelepel [[peper]]
 - 1 theelepel [[nootmuskaat]]
-- 4 eetlepels zoete sojasaus ([[kecap manis]])
+- 4 eetlepels zoete sojasaus ([[ketjap manis|kecap manis]])
 - 1/4 theelepel [[foelie]] (poeder)
 - sap van 1 grote [[citroen]]
 - [[zout]]
 
 ## Bereiding
 1. Snijd het vlees in grove stukken.
-2. Breng 250 ml [[water]] aan de kook samen met het [[citroen]]sap, [[kecap manis]], alle kruiden en de uien.
+2. Breng 250 ml [[water]] aan de kook samen met het [[citroen]]sap, [[ketjap manis|kecap manis]], alle kruiden en de uien.
 3. Voeg het vlees op kamertemperatuur toe aan het kokende vocht. Het vlees hoeft niet eerst aangebakken te worden.
 4. Laat alles zonder deksel op middelhoog vuur sudderen en roer regelmatig zodat het vocht goed blijft verdampen.
 5. Laat het geheel ongeveer 40 minuten sudderen totdat het grootste deel van het vocht verdampt is en een heerlijke zoete, kleverige saus overblijft.

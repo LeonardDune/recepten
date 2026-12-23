@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - volkoren meel
+  - volkoren tarwe
+  - whole wheat flour
+  - wholemeal flour
 ---
 
 ## Eigenschappen

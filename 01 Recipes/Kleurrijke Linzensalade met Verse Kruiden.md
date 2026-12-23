@@ -40,7 +40,7 @@ tags:
 ## Ingrediënten
 - 450 g gedroogde beige of groene [[linzen]]
 - 960 ml kip- of groente[[bouillon]]
-- 6 [[lente-uitjes]], fijngehakt
+- 6 [[lente-ui|lente-uitjes]], fijngehakt
 - 3 gekleurde [[paprika]]'s, in kleine blokjes gesneden
 - zaadjes van 1 grote [[granaatappel]]
 - 180 ml gehakte verse [[peterselie]]blaadjes
@@ -57,7 +57,7 @@ tags:
 ## Bereiding
 1. Spoel de [[linzen]] af en doe ze in een steelpan met de [[bouillon]]. Breng aan de kook, zet het vuur lager, dek af en kook ongeveer 25 minuten, of totdat de [[linzen]] net zacht zijn maar nog beet hebben.
 2. Giet de [[linzen]] af in een vergiet en laat ze afkoelen.
-3. Doe de [[lente-uitjes]], [[paprika]], [[granaatappel]]zaadjes, verse kruiden en [[walnoten]] in een grote slakom. Voeg de afgekoelde [[linzen]] toe en meng alles goed door elkaar.
+3. Doe de [[lente-ui|lente-uitjes]], [[paprika]], [[granaatappel]]zaadjes, verse kruiden en [[walnoten]] in een grote slakom. Voeg de afgekoelde [[linzen]] toe en meng alles goed door elkaar.
 4. Klop in een kleine kom alle dressing-ingrediënten goed door elkaar totdat ze gemengd zijn.
 5. Giet de dressing over de salade en schep alles goed om. Serveer en geniet ervan!
 

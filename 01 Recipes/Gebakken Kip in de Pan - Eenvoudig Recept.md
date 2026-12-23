@@ -43,9 +43,9 @@ status: processed
 - 1 el [[sichuan peperkorrels]]
 - 1 tl zout
 - ½ tl [[suiker]]
-- ½ tl [[gemalen peper]]
+- ½ tl [[peper|gemalen peper]]
 - 1 el lichte [[sojasaus]]
-- 1 el [[geroosterde sesamolie]] (optioneel)
+- 1 el [[sesamolie|geroosterde sesamolie]] (optioneel)
 
 ## Bereiding
 
@@ -57,7 +57,7 @@ status: processed
 6. Als er veel olie in de pan zit, giet die dan af. Bewaar de olie voor noodles of salades.
 7. Zet het vuur laag en voeg [[gedroogde chilipepers]], [[sichuan peperkorrels]], [[knoflook]]plakjes, zout, [[sojasaus]] en [[suiker]] toe.
 8. Blijf bakken en draai de kip regelmatig om tot hij lichtgoudbruin en knapperig is, nog circa 5 minuten.
-9. Voeg optioneel de [[geroosterde sesamolie]] toe en serveer direct.
+9. Voeg optioneel de [[sesamolie|geroosterde sesamolie]] toe en serveer direct.
 
 ## Notities
 

@@ -40,7 +40,7 @@ status: processed
 - 1 eetlepel [[oestersaus]]
 - 1 eetlepel zoute [[sojasaus]] (kikkoman) of zoete [[sojasaus]] (ketjap manis)
 - handje fijn gehakte [[peterselie]]
-- mespuntje [[zwarte peper]]
+- mespuntje [[peper|zwarte peper]]
 
 ## Bereiding
 1. Snij de [[garnalen]], [[knoflook]] en [[peterselie]] fijn.

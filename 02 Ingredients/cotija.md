@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - cotija kaas
+  - cotija-kaas
+  - cotija cheese
 ---
 
 ## Eigenschappen

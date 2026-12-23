@@ -80,6 +80,20 @@ Voorbeelden:
 
 Water en zout/peper hoeven geen wikilink.
 
+Zoek elk ingrediënt eerst op in `02 Ingredients/`, als bestandsnaam en in de `aliases`, ook de Engelse naam:
+
+```bash
+grep -ril "cilantro" "02 Ingredients"
+```
+
+Bestaat het al, link dan naar de hoofdnaam (de bestandsnaam), nooit naar een synoniem. De volledige regels staan in `CLAUDE.md` onder Ingrediëntnamen.
+
+### 2b-2. Engelstalige recepten
+
+- Vertaal titel, ingrediënten, bereiding en notities. Geef het bestand de Nederlandse titel.
+- Bewaar de Engelse naam van elk ingrediënt als synoniem in de ingrediëntnotitie (`aliases`), als hij daar nog niet staat.
+- Kijk eerst of het recept Amerikaans of Brits is en reken dan alle maten en oventemperaturen om met `_Setup/Maten omrekenen.md`.
+
 ### 2c. Bereiding in correct Nederlands
 
 - Genummerde lijst van stappen
@@ -109,7 +123,15 @@ Na het verwerken, controleer op ontbrekende ingrediëntstubs:
 python brain.py --gaps
 ```
 
-Als er veelgebruikte ingrediënten zijn zonder eigen pagina in `02 Ingredients/`, maak de stubs aan:
+Controleer daarna de namen. Dit zet synoniemen om naar de hoofdnaam en laat zien wat nieuw is en waar het op lijkt:
+
+```bash
+python brain.py --namen --koppel --dagen 8
+```
+
+Staat een nieuwe naam er eigenlijk al, voeg hem dan als synoniem toe aan de bestaande notitie en draai het nog een keer.
+
+Als er ingrediënten zonder eigen pagina in `02 Ingredients/`, maak de stubs aan:
 
 ```bash
 python brain.py --gaps --create

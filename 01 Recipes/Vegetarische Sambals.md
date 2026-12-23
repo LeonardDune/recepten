@@ -29,7 +29,7 @@ status: processed
 > Een verzameling van 8 vegetarische sambals gebaseerd op recepten van Beb Vuyk uit haar vegetarisch Indonesisch kookboek uit 1996. De sambals zijn afgeleid van het Groot Indonesisch Kookboek (1973) en aangepast voor een vegetarisch dieet door trassi weg te laten of te vervangen door taotjo.
 
 ## Ingrediënten
-- [[spaanse pepers]]
+- [[rode peper|spaanse pepers]]
 - [[taotjo]] (gefermenteerde gele sojabonen) - als vervanger voor trassi
 
 ## Bereiding

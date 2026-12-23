@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - rijstvelletjes
+  - rijstmeel vellen
+  - rice paper
 ---
 
 ## Eigenschappen

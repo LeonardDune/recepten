@@ -48,7 +48,7 @@ status: processed
 
 ## Bereiding
 1. Was de rijst drie keer.
-2. Voeg samen in de pan van een elektrische stomer: rijst, [[koenjit]], de kokosroom of [[kokosmelk]], de bladeren (salam, [[jeruk purut]] en [[pandanblad]]), de [[sereh]] (citroengras) en het [[zout]].
+2. Voeg samen in de pan van een elektrische stomer: rijst, [[kurkuma|koenjit]], de kokosroom of [[kokosmelk]], de bladeren (salam, [[jeruk purut]] en [[pandanblad]]), de [[sereh]] (citroengras) en het [[zout]].
 3. Voeg water toe totdat de vloeistof een vingerkootje boven de rijst staat en roer even goed door.
 4. Zet de kom in de stoompan en stoom op normale stand (duurt ongeveer 20 minuten).
 5. Laat de rijst daarna nog 20 tot 30 minuten in de rijstkoker staan op de warmhoudstand.

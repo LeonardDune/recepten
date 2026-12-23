@@ -36,7 +36,7 @@ status: processed
 - 2 eetlepels [[boter]]
 - 3 eetlepels fijngehakte ui
 - 1 gehakt teentje [[knoflook]]
-- een stuk [[asem]] ter grootte van een walnoot
+- een stuk [[tamarinde|asem]] ter grootte van een walnoot
 - 1 eetlepel [[sojasaus]]
 - [[peper]]
 - [[zout]]
@@ -46,7 +46,7 @@ status: processed
 
 ## Bereiding
 1. Snijd de [[kip]] in 4 stukken.
-2. Wrijf de [[kip]] in met een pasta van [[asem]], [[zout]] en [[peper]], gemengd met 1 tot 2 eetlepels water.
+2. Wrijf de [[kip]] in met een pasta van [[tamarinde|asem]], [[zout]] en [[peper]], gemengd met 1 tot 2 eetlepels water.
 3. Laat de [[kip]] minimaal 1 uur marineren.
 4. Verhit de [[boter]] langzaam totdat het bruin wordt (wacht tot het schuim van de [[boter]] begint weg te trekken).
 5. Bak de [[kip]]stukken aan alle kanten goudbruin op hoog vuur.

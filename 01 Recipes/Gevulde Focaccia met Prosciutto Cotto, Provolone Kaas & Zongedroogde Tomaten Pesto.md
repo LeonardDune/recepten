@@ -35,13 +35,13 @@ tags:
 > Een gevulde focaccia met gekookte ham, provolone kaas en een levendige zongedroogde tomatenpesto. Perfect voor de lunch, een picknick of als snack. De focaccia kan ook worden ingevroren en later opgewarmd worden in de oven.
 
 ## Ingrediënten
-- 1200 ml (5 cups) ongebleekt [[tarwebloem]] voor alle doeleinden
+- 1200 ml (5 cups) ongebleekt [[bloem|tarwebloem]] voor alle doeleinden
 - 2 theelepels instant actieve droge [[gist]]
-- 2 à 3 eetlepels [[extra vergine olijfolie]] (plus 2 extra eetlepels om de kom in te vetten)
+- 2 à 3 eetlepels [[olijfolie|extra vergine olijfolie]] (plus 2 extra eetlepels om de kom in te vetten)
 - 1 theelepel [[zout]]
 - 480 ml+ warm [[water]]
-- 12 dunne plakjes [[gekookte ham]] (prosciutto cotto)
-- 12 plakjes [[provolone kaas]]
+- 12 dunne plakjes [[ham|gekookte ham]] (prosciutto cotto)
+- 12 plakjes [[provolone]]
 - 240 ml [[zongedroogde tomaten]] op olijfolie
 - 1 teentje [[knoflook]]
 - 2 eetlepels verse [[peterselie]]blaadjes
@@ -66,11 +66,11 @@ tags:
 12. Rol de ene helft van het deeg op een licht bebloemd oppervlak uit tot het de bodem van de bakplaat bedekt. Leg het deeg in de pan en strek het met je vingers uit zodat het de hele bodem bedekt.
 13. Smeer de tomatenpesto over het deeg.
 14. Leg de plakjes ham licht overlappend op de pesto.
-15. Leg de plakjes [[provolone kaas]] overlappend op de ham.
+15. Leg de plakjes [[provolone]] overlappend op de ham.
 16. Rol het resterende deeg uit tot het de pan bedekt en leg het bovenop de vulling, strek het met je vingers uit.
 17. Knijp de randen van de twee deeglagen stevig samen om te sluiten.
 18. Druk met je vingers kuiltjes in het bovenste deeg.
-19. Besprenkel de bovenkant met een beetje [[olijfolie]] en bestrooi met grof [[zeezout]] en [[oregano]].
+19. Besprenkel de bovenkant met een beetje [[olijfolie]] en bestrooi met grof [[zout|zeezout]] en [[oregano]].
 20. Bak in de voorverwarmde oven gedurende ongeveer 25 minuten, totdat de focaccia opgezwollen en goudbruin is.
 21. Laat 10 minuten afkoelen en snijd daarna in vierkanten van ongeveer 10 cm en serveer.
 

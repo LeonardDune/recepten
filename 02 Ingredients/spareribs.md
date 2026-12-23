@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - spare ribs
+  - varkensribbetjes
+  - pork ribs
 ---
 
 ## Eigenschappen

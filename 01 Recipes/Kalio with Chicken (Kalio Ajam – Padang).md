@@ -37,7 +37,7 @@ status: processed
 - 1/4 L of [[water]]
 - 3 tablespoons of chopped onions
 - 2 chopped cloves of garlic
-- 2 teaspoons [[sambal ulek]]
+- 2 teaspoons [[sambal oelek]]
 - 2 roasted candle nuts
 - 1 teaspoon of galangal
 - 1 teaspoon of kunjit (turmeric)
@@ -46,7 +46,7 @@ status: processed
 
 ## Bereiding
 1. Snijd de [[kip]] in grote stukken.
-2. Wrijf de uien, [[knoflook]], [[sambal ulek]], [[kemiri]], [[laos]] en [[kunyit]] samen tot een pasta in een vijzel.
+2. Wrijf de uien, [[knoflook]], [[sambal oelek]], [[kemirinoten|kemiri]], [[laos]] en [[kurkuma]] samen tot een pasta in een vijzel.
 3. Voeg de [[kip]] toe aan kokend [[water]] met [[zout]] en voeg de kruidenpasta en het [[jeruk purut]] blad toe.
 4. Laat de [[kip]] 5-8 minuten sudderen met het deksel op de pan.
 5. Wanneer de [[kip]] half gaar is, voeg de [[santen]] toe en laat het gerecht sudderen totdat de [[kip]] gaar is en de saus is ingedikt (nog 15-20 minuten).

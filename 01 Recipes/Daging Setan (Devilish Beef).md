@@ -34,7 +34,7 @@ tags:
 - 1/2 kg [[rundvlees]]
 - 4 eetlepels [[olie]]
 - 2 koppen [[water]]
-- 3 eetlepels gehakte [[uien]]
+- 3 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]] (chilisalsa)
 - 1 eetlepel [[mosterdpoeder]]
@@ -45,7 +45,7 @@ tags:
 - [[peper]]
 
 ## Bereiding
-1. Wrijf [[uien]], [[knoflook]] en [[sambal oelek]] samen met [[suiker]], [[zout]] en [[mosterdpoeder]] tot een pasta.
+1. Wrijf [[ui|uien]], [[knoflook]] en [[sambal oelek]] samen met [[suiker]], [[zout]] en [[mosterdpoeder]] tot een pasta.
 2. Wrijf het [[rundvlees]] in met [[peper]] en smeer de pasta erover. Laat het vlees minimaal een uur marineren.
 3. Bak het [[rundvlees]] aan in de [[olie]] aan beide kanten.
 4. Voeg [[water]], [[sojasaus]] en [[azijn]] toe en laat het geheel sudderen totdat het vlees gaar is (ongeveer 2,5 tot 3 uur).

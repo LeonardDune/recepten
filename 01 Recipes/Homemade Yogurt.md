@@ -34,7 +34,7 @@ status: processed
 > Een eenvoudig recept voor zelfgemaakte yoghurt met een yogurtmachine. Door halfvolle melk te fermenteren met Griekse yoghurt als starter krijg je een lichte, milde yoghurt. Optioneel kun je de yoghurt uitlekken voor een dikkere, Griekse variant.
 
 ## Ingrediënten
-- 100 grams of [[yogurt starter]] (room temperature)
+- 100 grams of [[startyoghurt]] (room temperature)
 - 1 liter of semi-skimmed milk
 - 1 teaspoon of sugar
 

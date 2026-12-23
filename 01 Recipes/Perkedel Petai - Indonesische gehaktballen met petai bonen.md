@@ -37,7 +37,7 @@ status: processed
 ## Ingrediënten
 - 1 kg gehakt ([[rundergehakt]])
 - 1 grote gekookte [[zoete aardappel]]
-- 100 gram [[petai bonen]]
+- 100 gram [[petehbonen]]
 - 1 ei
 - [[olie]] of boter
 - 2 geroosterde [[boter]]hammen of 2 eetlepels paneermeel
@@ -50,8 +50,8 @@ status: processed
 ## Bereiding
 1. Kook de [[zoete aardappel]] in stukken en prak fijn met een vork.
 2. Maal ui, [[knoflook]], [[peper]], [[zout]] en [[nootmuskaat]] fijn in een vijzel of keukenmachine.
-3. Snijd de [[petai bonen]] in stukken en maal ze kort (ze hoeven niet fijn te zijn).
-4. Meng de [[petai bonen]] door de aardappelpuree.
+3. Snijd de [[petehbonen]] in stukken en maal ze kort (ze hoeven niet fijn te zijn).
+4. Meng de [[petehbonen]] door de aardappelpuree.
 5. Schep dit mengsel door het gehakt.
 6. Voeg een ei en [[paneermeel]] toe en meng (niet te lang).
 7. Vorm kleine balletjes met een dessertlepel.

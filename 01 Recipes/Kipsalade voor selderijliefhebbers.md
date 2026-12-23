@@ -36,7 +36,7 @@ tags:
 - 2 [[kipfilet]]s met bot en vel (ongeveer 900 g)
 - scheut [[olijfolie]]
 - koosjer [[zout]]
-- versgemalen [[zwarte peper]]
+- versgemalen [[peper|zwarte peper]]
 - 3–4 grote stengels [[bleekselderij]], fijn gesneden (ongeveer 360 ml)
 - 3 [[lente-ui]]tjes, alle delen, fijngehakt
 - 1 eetlepel gladde [[dijonmosterd]], plus extra naar smaak
@@ -45,14 +45,14 @@ tags:
 ## Bereiding
 
 1. Verwarm de oven voor op 175 °C.
-2. Bestrijk de kipfilets licht met [[olijfolie]] en breng ze royaal op smaak met [[zout]] en versgemalen [[zwarte peper]] aan beide kanten.
+2. Bestrijk de kipfilets licht met [[olijfolie]] en breng ze royaal op smaak met [[zout]] en versgemalen [[peper|zwarte peper]] aan beide kanten.
 3. Leg de kipfilets in een ovenschaal en rooster ze 40–45 minuten (gebruik minder tijd voor kleinere stukken), totdat de kerntemperatuur 65–68 °C bereikt.
 4. Laat de kip afkoelen tot kamertemperatuur.
-5. Verwijder het vlees van de kipfilets en snijd het in stukjes van ongeveer 2 cm. Doe het in een grote kom en breng op smaak met [[zout]] en [[zwarte peper]]. Giet eventueel braadvocht uit de ovenschaal terug over de kip.
+5. Verwijder het vlees van de kipfilets en snijd het in stukjes van ongeveer 2 cm. Doe het in een grote kom en breng op smaak met [[zout]] en [[peper|zwarte peper]]. Giet eventueel braadvocht uit de ovenschaal terug over de kip.
 6. Voeg de [[bleekselderij]] en [[lente-ui]]tjes toe en roer alles door elkaar.
 7. Voeg de [[dijonmosterd]] toe en roer zodat het gelijkmatig over de kip en groenten verdeeld is.
 8. Voeg de [[mayonaise]] toe en roer alles goed door.
-9. Breng op smaak met extra [[zout]] en [[zwarte peper]] naar smaak. Voeg meer mosterd of [[mayonaise]] toe naar smaak.
+9. Breng op smaak met extra [[zout]] en [[peper|zwarte peper]] naar smaak. Voeg meer mosterd of [[mayonaise]] toe naar smaak.
 10. Optioneel voor knapperig kipvel: leg het kipvel zo plat mogelijk op een bakplaat, bestrooi met een paar snufjes [[zout]] en bak op 205 °C gedurende 5–10 minuten totdat het vel donkerder en knapperig is. Snijd in reepjes en gebruik als topping.
 
 ## Notities

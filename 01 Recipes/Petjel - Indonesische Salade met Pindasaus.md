@@ -38,13 +38,13 @@ status: processed
 ## Ingrediënten
 - 250 gram [[andijvie]]
 - 250 gram [[spinazie]]
-- 100 gram [[boontjes]]
-- 200 gram [[taogé]]
+- 100 gram [[sperziebonen|boontjes]]
+- 200 gram [[taugé]]
 - 200 gram [[kool]] (groene, witte, savooye- of bloem[[kool]])
 - 1/2 pot [[pindakaas]]
 - 1 à 2 dl [[water]]
 - 2 eetlepels [[olie]]
-- 5 eetlepels gesnipperde [[uien]]
+- 5 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]]
 - 3 eetlepels keuken-[[tamarinde]] (zoete asembrij)
@@ -54,12 +54,12 @@ status: processed
 - [[zout]]
 
 ## Bereiding
-1. Maak de groenten schoon en kook ze met een weinig [[zout]] één voor één even op, zodat ze knappend blijven. Begin met de [[boontjes]]: voeg ze toe aan kokend [[water]] en geef ze 5 minuten. Giet af en spoel direct onder koud [[water]].
-2. Kook de [[kool]] wat korter dan de [[boontjes]]. Spoel ook af onder koud [[water]].
-3. De [[taogé]] wordt niet gekookt maar alleen met kokend [[water]] afgespoeld. Doe hetzelfde met de [[spinazie]] en [[andijvie]].
+1. Maak de groenten schoon en kook ze met een weinig [[zout]] één voor één even op, zodat ze knappend blijven. Begin met de [[sperziebonen|boontjes]]: voeg ze toe aan kokend [[water]] en geef ze 5 minuten. Giet af en spoel direct onder koud [[water]].
+2. Kook de [[kool]] wat korter dan de [[sperziebonen|boontjes]]. Spoel ook af onder koud [[water]].
+3. De [[taugé]] wordt niet gekookt maar alleen met kokend [[water]] afgespoeld. Doe hetzelfde met de [[spinazie]] en [[andijvie]].
 4. Laat alle groenten goed uitlekken.
-5. Wrijf de [[uien]] met de [[knoflook]], de sambal, suiker, [[kentjoer]] en [[zout]] met elkaar tot een brij.
-6. Fruit de kruidenbrij in de [[olie]] tot de [[uien]] geel zijn.
+5. Wrijf de [[ui|uien]] met de [[knoflook]], de sambal, suiker, [[kentjoer]] en [[zout]] met elkaar tot een brij.
+6. Fruit de kruidenbrij in de [[olie]] tot de [[ui|uien]] geel zijn.
 7. Meng de [[pindakaas]] door de gefruitte kruiden; gebruik een mixer in een mengkom voor een gladde saus.
 8. Maak van het [[water]] en de [[tamarinde]] een papje (na het verwijderen van de zaden en vliezen) en roer dit lepelsgewijs door de massa. De saus moet dik zijn als slasaus.
 9. Schik de uitgelekte groenten op een schotel en overgiet ze met de saus.

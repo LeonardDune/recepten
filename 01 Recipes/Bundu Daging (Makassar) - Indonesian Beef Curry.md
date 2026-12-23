@@ -37,19 +37,19 @@ tags:
 - 1/2 kg [[rundvlees]]
 - 1/4 blok [[santen]] (kokosroom)
 - 3 dl [[water]]
-- 3 eetlepels gehakte [[uien]]
+- 3 eetlepels gehakte [[ui|uien]]
 - 1 gehakt teentje [[knoflook]]
 - 1 theelepel [[laos]] (galangal)
 - 1 stuk [[sereh]] (citroengras)
-- 2 [[salam bladeren]] (Aziatische laurierbladeren)
+- 2 [[salamblad]] (Aziatische laurierbladeren)
 - [[zout]]
 - [[peper]]
 
 ## Bereiding
 1. Snijd het vlees in blokjes en bestrooi met [[zout]] en [[peper]].
-2. Meng de [[uien]], [[knoflook]] en [[laos]] door het vlees.
+2. Meng de [[ui|uien]], [[knoflook]] en [[laos]] door het vlees.
 3. Laat het vlees een uur marineren.
-4. Breng [[water]] aan de kook en roer de [[santen]], [[sereh]] en [[salam bladeren]] erdoor.
+4. Breng [[water]] aan de kook en roer de [[santen]], [[sereh]] en [[salamblad]] erdoor.
 5. Voeg het vlees toe en laat sudderen op laag vuur totdat het mals is (ongeveer 4 uur).
 6. Begin met het vlees net onder het waterniveau. Wanneer de saus begint in te dikken en meer kooktijd nodig is, voeg een half glas [[water]] toe en roer.
 7. Laat de curry reduceren aan het einde van de kooktijd.

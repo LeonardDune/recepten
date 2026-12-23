@@ -45,8 +45,8 @@ tags:
 - 1/2 kop [[water]] (1 dl)
 - [[olie]]
 - 4 gehakte [[knoflook]]teentjes
-- 1/2 theelepel [[korianderpoeder]]
-- 1/2 theelepel [[kurkumapoeder]]
+- 1/2 theelepel [[ketoembar|korianderpoeder]]
+- 1/2 theelepel [[kurkuma|kurkumapoeder]]
 - [[zout]]
 
 ## Bereiding

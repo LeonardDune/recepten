@@ -41,16 +41,16 @@ status: processed
 - 1 theelepel [[sambal terasi]]
 - 1 theelepel [[laos]] (galangal)
 - 1 theelepel gemalen [[gember]]
-- 1 stengel [[citroengras]]
+- 1 stengel [[sereh|citroengras]]
 - [[tamarinde]] ter grootte van een walnoot
-- 2 eetlepels [[kecap]] (sojasaus)
+- 2 eetlepels [[ketjap|kecap]] (sojasaus)
 - [[zout]] naar smaak
 
 ## Bereiding
 1. Snijd het vlees in stukken en kook het tot het half gaar is.
 2. Roer uien, [[knoflook]], [[sambal terasi]], [[laos]], [[gember]] en [[tamarinde]] (zonder pitten) samen en bak dit kort in de [[olie]].
 3. Voeg het vlees toe aan het mengsel.
-4. Voeg het [[water]], de sojasaus en het [[citroengras]] toe.
+4. Voeg het [[water]], de sojasaus en het [[sereh|citroengras]] toe.
 5. Laat het geheel ongeveer een uur sudderen (voor [[lamsvlees]] circa 30 minuten, voor rundvlees circa 2,5 uur).
 
 ## Notities

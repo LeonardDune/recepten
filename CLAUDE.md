@@ -48,6 +48,19 @@ Elk recept in `01 Recipes/` heeft:
 
 Ingrediënten worden als `[[wikilinks]]` geschreven zodat ze linken naar notes in `02 Ingredients/`.
 
+**Ingrediëntnamen (altijd, ook bij een foto, een clip of een recept uit de chat):**
+
+- Elke notitie in `02 Ingredients/` is één ingrediënt. De bestandsnaam is de hoofdnaam. Andere namen, ook Engelse en andere spellingen, staan in `aliases`.
+- Zoek vóór het schrijven van een recept elk ingrediënt op in `02 Ingredients/`: eerst als bestandsnaam, dan in de `aliases` (`grep -ril "cilantro" "02 Ingredients"`). Gevonden: gebruik `[[hoofdnaam]]` of `[[hoofdnaam|andere tekst]]`. Link nooit naar een synoniem.
+- Maak alleen een nieuwe notitie als er echt niets past. Naam: Nederlands, enkelvoud als dat gewoon is, kleine letters, zonder bereiding ("ui", niet "gesnipperde ui"). Zet de Engelse naam meteen in `aliases`.
+- Houd uit elkaar: chilipoeder en chilipeper, koriander (vers) en ketoembar (gemalen), gember en gemberpoeder.
+- `winkelnaam`: waar de app op zoekt bij de winkel, als dat anders is dan de hoofdnaam (sereh: citroengras).
+- `koop_als` en `koop_per`: wat er gekocht wordt als het uit iets anders komt (limoensap: `koop_als: limoen`, `koop_per: 2 el`). Leegmaken zet het uit.
+- `geen_ingredient: true`: bakpapier en dergelijke. Komt niet op de boodschappenlijst.
+- `python brain.py --namen` laat nieuwe en dubbele namen zien, `--koppel` zet synoniemen om naar de hoofdnaam.
+
+**Engelstalige recepten:** vertaal alles naar het Nederlands: titel, ingrediënten, bereiding en notities. Bewaar de Engelse naam van een ingrediënt als synoniem in de ingrediëntnotitie, als hij daar nog niet staat. Reken maten om met `_Setup/Maten omrekenen.md` en kijk eerst of het recept Amerikaans of Brits is.
+
 ## Dataview Queries
 
 Het `00 Dashboard.md` vereist de [Dataview](https://github.com/blacksmithgu/obsidian-dataview) community plugin. Ingrediënt-notes gebruiken ook Dataview voor backlink-overzichten.
@@ -104,13 +117,7 @@ Als een foto van een recept wordt gedeeld (zonder andere context, of met alleen 
 2. **Vertaal alles naar Nederlands**: titel, ingrediënten, bereiding én notities. Geen enkel veld in een andere taal laten staan.
 
 3. **Zet maten om naar het metrische stelsel**:
-   - cups → ml (1 cup = 240 ml)
-   - fluid ounces → ml (1 fl oz = 30 ml)
-   - ounces gewicht → gram (1 oz = 28 g)
-   - pounds → gram of kg (1 lb = 450 g)
-   - inches → cm
-   - °F → °C
-   - Rond af naar praktische kookmaten (bijv. 236 ml → 240 ml, 113 g → 115 g)
+   - Gebruik `_Setup/Maten omrekenen.md`. Daar staan de Amerikaanse en de Britse waarden, cup naar gram per ingrediënt, oventemperaturen en hoe je afrondt.
 
 4. **Maak de note aan** conform `04 Templates/Recept Template.md`:
    - `title`: vertaalde Nederlandse titel
@@ -126,7 +133,7 @@ Als een foto van een recept wordt gedeeld (zonder andere context, of met alleen 
 
 5. **Bestandsnaam**: de vertaalde titel gevolgd door `.md`. Ongeldige tekens (`: / \ * ? " < > |`) vervangen door een spatie.
 
-6. **Stub-notes**: maak voor elk nieuw ingrediënt een lege note aan in `02 Ingredients/` als die nog niet bestaat, conform `04 Templates/Ingrediënt Template.md`.
+6. **Stub-notes**: volg de regels bij Ingrediëntnamen hierboven. Maak alleen een note aan in `02 Ingredients/` als het ingrediënt ook niet als synoniem bestaat, conform `04 Templates/Ingrediënt Template.md`.
 
 7. **Bevestig** na het schrijven: bestandsnaam van het recept + lijst van nieuw aangemaakte ingrediënt-notes.
 

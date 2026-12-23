@@ -3,6 +3,11 @@ type: ingredient
 tags:
   - ingredient
   - cuisine/indonesisch
+aliases:
+  - shrimp
+  - shrimps
+  - prawns
+  - garnaal
 ---
 
 # Garnalen

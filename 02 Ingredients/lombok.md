@@ -3,6 +3,9 @@ type: ingredient
 tags:
   - ingredient
   - cuisine/indonesisch
+aliases:
+  - lomboks
+winkelnaam: rode peper
 ---
 
 # Lombok

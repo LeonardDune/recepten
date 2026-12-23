@@ -36,7 +36,7 @@ status: processed
 
 ## Ingrediënten
 - 70 gram [[rijstmeel]]
-- 50 gram fijne [[kristalsuiker]]
+- 50 gram fijne [[suiker|kristalsuiker]]
 - 20 gram [[cacaopoeder]]
 - 1 theelepel [[bakpoeder]]
 - 30 gram [[chocoladeschilfers]]

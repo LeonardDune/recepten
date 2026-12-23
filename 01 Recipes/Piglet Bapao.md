@@ -41,10 +41,10 @@ status: processed
 - 500 gram half-om-half [[gehakt]] (varken en rund)
 - 2 grote uien (250 gram)
 - 4 teentjes [[knoflook]]
-- 4 eetlepels [[zoete sojasaus]]
-- 1 eetlepel [[pittige zoete sojasaus]]
+- 4 eetlepels [[ketjap manis|zoete sojasaus]]
+- 1 eetlepel [[hete ketjap|pittige zoete sojasaus]]
 - 2 [[lente-ui]]tjes, fijngehakt
-- zwarte [[sesamzaadjes]]
+- zwarte [[sesamzaad|sesamzaadjes]]
 
 ## Bereiding
 1. Bak het [[gehakt]] zonder olie direct in de pan. Het varkensvlees bevat genoeg vet dat vanzelf vrijkomt.
@@ -56,9 +56,9 @@ status: processed
 7. Vul 23 stukken deeg met de vulling en vorm er bolletjes van.
 8. Maak kleine oortjes en staartjes van een stukje deeg (ca. 1 gram), dip één kant in water en plak ze op de bapao.
 9. Maak een iets groter ovaal stukje voor de neus en prik twee gaatjes met een satéprikker voor de neusgaten.
-10. Bevochtig de plek boven de neus en plak twee zwarte [[sesamzaadjes]] als oogjes op de bapao.
+10. Bevochtig de plek boven de neus en plak twee zwarte [[sesamzaad|sesamzaadjes]] als oogjes op de bapao.
 11. Stoom de bapao 15 minuten in bamboestomers in een wok.
-12. Serveer met [[zoete sojasaus]] of pittige chilisaus als dipsaus.
+12. Serveer met [[ketjap manis|zoete sojasaus]] of pittige chilisaus als dipsaus.
 
 ## Notities
 

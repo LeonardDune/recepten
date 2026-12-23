@@ -37,7 +37,7 @@ tags:
 > Een eenvoudig en snel Indisch groentegerecht van prinsessebonen gekookt in bouillon met gebakken ui, knoflook en sambal. Dit basisrecept is vegetarisch, klaar in 15 minuten en ideaal als bijgerecht bij een Indonesische maaltijd. Zorg dat de bonen knapperig blijven.
 
 ## Ingrediënten
-- 400 gram [[prinsessebonen]]
+- 400 gram [[sperziebonen|prinsessebonen]]
 - 3 eetlepels gesnipperde uien
 - 1 gesnipperd teentje [[knoflook]]
 - 1/2 theelepel [[sambal oelek]]

@@ -41,7 +41,7 @@ status: processed
 - 1 l [[kippenbouillon]]
 - 75 g [[pecorino]], geraspt
 - 25 g [[pecorino]], geschaafd
-- ½ bosje [[bladpeterselie]], fijngesneden
+- ½ bosje [[peterselie|bladpeterselie]], fijngesneden
 - [[olijfolie]] extra vergine
 - [[zout]] en [[peper]]
 
@@ -52,7 +52,7 @@ status: processed
 4. Kook intussen de [[pipe rigate]] beetgaar in water met [[zout]] volgens de verpakking. Houd wat kookvocht apart.
 5. Pureer de pompoen glad met de staafmixer.
 6. Voeg de pasta, ca. 3 el kookvocht en de geraspte [[pecorino]] toe en roer goed door. Breng op smaak met [[peper]] en een scheutje olijfolie.
-7. Serveer de pasta op de pompoencrème met de geschaafde pecorino, de salie-pancettamix, [[bladpeterselie]] en versgemalen peper.
+7. Serveer de pasta op de pompoencrème met de geschaafde pecorino, de salie-pancettamix, [[peterselie|bladpeterselie]] en versgemalen peper.
 
 ## Notities
 - Het aantal personen staat niet op de pagina; 350 g pasta is gerekend als 4 personen.

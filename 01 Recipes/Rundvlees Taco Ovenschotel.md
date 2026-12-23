@@ -47,7 +47,7 @@ status: processed
 - 480 ml [[tortillachips]], licht gekneusd
 - Mexicaanse crema of dunne [[zure room]], om te serveren
 - [[guacamole]], om te serveren
-- Gesneden rode of groene [[jalapeños]], om te serveren
+- Gesneden rode of groene [[jalapeño|jalapeños]], om te serveren
 - Gehakte [[koriander]], om te serveren
 - [[pico de gallo]], om te serveren
 
@@ -56,7 +56,7 @@ status: processed
 2. Voeg het gehakt toe, zet het vuur hoger en bak al roerend verder totdat het vlees bruin is. Giet overtollig vet af.
 3. Roer de [[tacokruiden]] en salsa erdoor, zet het vuur terug naar middelhoog en kook 5 minuten. Roer de bonen en [[maïs]] erdoor.
 4. Giet het mengsel in een ovenschaal van 33 x 23 cm of een ronde ovenschaal. Bedek met de helft van de geraspte kaas. Strooi de [[tortillachips]] erover en dek af met de resterende kaas.
-5. Bak 20 minuten, of totdat de kaas gesmolten is en de ovenschotel borrelt. Serveer met crema of [[zure room]], [[guacamole]], [[jalapeños]], [[koriander]] en [[pico de gallo]].
+5. Bak 20 minuten, of totdat de kaas gesmolten is en de ovenschotel borrelt. Serveer met crema of [[zure room]], [[guacamole]], [[jalapeño|jalapeños]], [[koriander]] en [[pico de gallo]].
 
 ## Notities
 

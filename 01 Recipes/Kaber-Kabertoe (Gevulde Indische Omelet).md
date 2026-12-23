@@ -35,7 +35,7 @@ status: processed
 > Kaber-kabertoe is een gevulde Indonesische omelet, ook wel 'struif met vulling' genoemd. De omelet wordt gevuld met een gekruide vulling van gehakt, kip, vis of garnalen, op smaak gebracht met een boemboe van uien, ketoembar, djinten, sambal oelek, koenjit en terasi. Een rijksmakend gerecht uit Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten
-- 4 [[eieren]]
+- 4 [[ei|eieren]]
 - 100 gram [[gehakt]], fijngesneden kippevlees, fijngesneden vis of garnalen
 - 2 eetlepels olie
 - 1/8 blokje santen
@@ -49,11 +49,11 @@ status: processed
 - zout
 
 ## Bereiding
-1. Wrijf de [[uien]] met de [[ketoembar]], [[djinten]], sambal, [[koenjit]], [[terasi]], wat [[zout]] en [[peper]] fijn tot een boemboe.
+1. Wrijf de [[ui|uien]] met de [[ketoembar]], [[djinten]], sambal, [[kurkuma|koenjit]], [[terasi]], wat [[zout]] en [[peper]] fijn tot een boemboe.
 2. Meng het [[gehakt]] of fijngesneden kip, [[vis]] of [[garnalen]] door de boemboe.
 3. Bak dit mengsel op in de [[olie]].
 4. Voeg het blokje [[santen]] en wat water toe en bak verder tot het gaar en bijna droog is.
-5. Maak op de gewone manier een omelet: klop de [[eieren]] los met [[peper]], [[zout]] en eventueel een scheut melk tot het mengsel begint te schuimen.
+5. Maak op de gewone manier een omelet: klop de [[ei|eieren]] los met [[peper]], [[zout]] en eventueel een scheut melk tot het mengsel begint te schuimen.
 6. Verhit een beetje [[olie]] in een pan op laag vuur en giet het eimengsel erin.
 7. Als de randen van de omelet beginnen te garen, schep de [[vis]]vulling erop. Het binnenste van de omelet is nog zacht zodat de vulling goed vastplakt.
 8. Rol de omelet voorzichtig op over de vulling en laat hem nog even zachtjes bakken zodat de sluiting goed dichtzit.

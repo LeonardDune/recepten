@@ -37,13 +37,13 @@ tags:
 - 60 gram [[maizena]]
 - 400 ml [[kokosmelk]]
 - 8 gram [[vanillesuiker]]
-- 250 gram [[palmsuiker]], fijngehakt
+- 250 gram [[javaanse suiker|palmsuiker]], fijngehakt
 - 1 [[pandanblad]], geknoopt
 - 100 ml [[water]]
 
 ## Bereiding
 1. Meng de [[maizena]] met 100 milliliter [[water]] in een kom tot een dikke saus. Zet apart.
-2. Breng in een steelpan op middelhoog vuur de [[kokosmelk]] met de [[vanillesuiker]], [[palmsuiker]] en het [[pandanblad]] aan de kook.
+2. Breng in een steelpan op middelhoog vuur de [[kokosmelk]] met de [[vanillesuiker]], [[javaanse suiker|palmsuiker]] en het [[pandanblad]] aan de kook.
 3. Giet de [[maizena]]pasta al roerend bij het [[kokosmelk]]mengsel.
 4. Zet het vuur laag en roer met een garde tot het mengsel dik is. Dit duurt 3 tot 5 minuten.
 5. Verwijder het [[pandanblad]] en giet het mengsel in een ingevette bakvorm (20x25 cm) bekleed met bakpapier in een gelijkmatige laag.

@@ -38,23 +38,23 @@ tags:
 - 115 g dobbelsteentjes [[pancetta]]
 - 120 ml fijngehakte [[ui]]
 - 2 teentjes [[knoflook]], fijngehakt
-- 1 blik (400 g) [[gehakte tomaten]]
+- 1 blik (400 g) [[tomatenblokjes|gehakte tomaten]]
 - 1 tl fijngehakt vers [[basilicum]]
 - ½ tl gedroogde [[oregano]]
 - [[zout]] en [[peper]] naar smaak
-- snufje rode [[pepervlokken]]
+- snufje rode [[chilivlokken|pepervlokken]]
 - 3 el gehakte verse [[peterselie]]
-- 4 grote [[eieren]], op kamertemperatuur
-- 60 ml geraspte [[romano kaas]]
+- 4 grote [[ei|eieren]], op kamertemperatuur
+- 60 ml geraspte [[pecorino]]
 
 ## Bereiding
 1. Verwarm de oven voor op 220°C.
 2. Verhit de [[olijfolie]] op middelhoog vuur in een zware, ovenbestendige koekenpan. Voeg de [[pancetta]] en [[ui]] toe en bak tot de ui zacht is en de pancetta lichtbruin, ca. 7 minuten.
 3. Voeg de [[knoflook]] toe en bak tot geurig, nog 1–2 minuten.
-4. Voeg de [[gehakte tomaten]], [[basilicum]], [[oregano]], [[zout]], [[peper]], rode [[pepervlokken]] en [[peterselie]] toe. Roer goed door en kook tot het geheel borrelt, ca. 7–8 minuten.
-5. Breek de [[eieren]] boven de saus en verdeel ze gelijkmatig.
+4. Voeg de [[tomatenblokjes|gehakte tomaten]], [[basilicum]], [[oregano]], [[zout]], [[peper]], rode [[chilivlokken|pepervlokken]] en [[peterselie]] toe. Roer goed door en kook tot het geheel borrelt, ca. 7–8 minuten.
+5. Breek de [[ei|eieren]] boven de saus en verdeel ze gelijkmatig.
 6. Zet de koekenpan in de oven en bak tot de eiwitten net gestold zijn, ca. 15–16 minuten.
-7. Haal de pan uit de oven, bestrooi met de geraspte [[romano kaas]] en serveer direct met knapperig Italiaans brood.
+7. Haal de pan uit de oven, bestrooi met de geraspte [[pecorino]] en serveer direct met knapperig Italiaans brood.
 
 ## Notities
 

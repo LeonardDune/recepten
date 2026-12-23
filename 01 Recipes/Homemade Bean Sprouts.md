@@ -32,14 +32,14 @@ status: processed
 > Zelf taugé kweken is leuk en eenvoudig. Met gedroogde mung bonen, een keukenrol en een plastic bakje heb je binnen vier dagen verse taugé. Afhankelijk van de lichtomstandigheden worden ze groen of wit. Ideaal als topping voor noedelgerechten of soto ajam.
 
 ## Ingrediënten
-- [[mung bonen]] (gedroogd)
+- [[mungbonen]] (gedroogd)
 - [[water]]
 - papieren [[keukenrol]]
 - plastic bakje (bijv. yoghurtbakje)
 - elastiekje
 
 ## Bereiding
-1. Week de [[mung bonen]] een nacht in [[water]]. Ze zijn klaar als je ze tussen twee vingers kunt fijnknijpen.
+1. Week de [[mungbonen]] een nacht in [[water]]. Ze zijn klaar als je ze tussen twee vingers kunt fijnknijpen.
 2. Leg een papieren [[keukenrol]] in een plastic yoghurtbakje en maak de doek nat.
 3. Spreid de bonen uit over de natte [[keukenrol]]. Twee lagen bonen is prima, maar voeg niet te veel toe.
 4. Dek het bakje af met een stuk [[keukenrol]] en zet het vast met een elastiekje.

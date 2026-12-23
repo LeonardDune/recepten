@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - tin foil
+  - aluminium foil
+  - zilverpapier
+geen_ingredient: true
 ---
 
 ## Eigenschappen

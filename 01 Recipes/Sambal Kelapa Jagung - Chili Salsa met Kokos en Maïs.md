@@ -34,18 +34,18 @@ status: processed
 > Sambal Kelapa Jagung is een authentieke Indonesische sambal die heel anders is dan de meeste andere sambals. Het is geen gladde pasta, maar eerder een sterk gekruide geraspte kokos 'salade' met maïs en bieslook. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch kookboek. De sambal gaat goed samen met roergebakken groenten of als extra smaakmaker bij een sambal goreng met bruine bonen.
 
 ## Ingrediënten
-- 100 gram geraspte [[kokos]] (geen [[kokos]]meel)
+- 100 gram geraspte [[kokosrasp|kokos]] (geen [[kokosrasp|kokos]]meel)
 - 100 gram jonge [[maïs]] uit blik (uitgelekt)
 - 4 theelepels [[sambal terasi]]
-- 1/2 theelepel [[kencur]]
+- 1/2 theelepel [[kentjoer]]
 - asem ([[tamarinde]]) ter grootte van een walnoot, zonder pit
-- 4 [[jeruk purut bladeren]] (fijn gewreven)
+- 4 [[jeruk purut]] (fijn gewreven)
 - 2 eetlepels fijngehakte [[bieslook]]
 - [[zout]] naar smaak
 
 ## Bereiding
 1. Meng alle ingrediënten goed door elkaar in een cobek (vijzel).
-2. Druk af en toe met de stamper (oelekan) in het mengsel zodat de [[maïs]]korrels een beetje openbreken en de geraspte [[kokos]] aan het mengsel blijft plakken.
+2. Druk af en toe met de stamper (oelekan) in het mengsel zodat de [[maïs]]korrels een beetje openbreken en de geraspte [[kokosrasp|kokos]] aan het mengsel blijft plakken.
 3. Serveer direct. Bewaar eventueel restanten in de koelkast, maar bewaar niet te lang.
 
 ## Notities

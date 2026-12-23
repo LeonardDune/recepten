@@ -56,7 +56,7 @@ status: processed
 5. Voeg het ei en 3 eetlepels [[ketjap manis]] toe aan het [[gehakt]]. Werk het vlees niet te lang door, anders worden de balletjes te compact.
 6. Vorm balletjes ter grootte van een pingpongbal.
 7. Bak de balletjes in [[boter]] op laag vuur tot ze gaar zijn (ongeveer 15 minuten).
-8. Bestrooi voor het serveren met [[sesamzaadjes]] en garneer met verse [[munt]].
+8. Bestrooi voor het serveren met [[sesamzaad|sesamzaadjes]] en garneer met verse [[munt]].
 
 ## Notities
 

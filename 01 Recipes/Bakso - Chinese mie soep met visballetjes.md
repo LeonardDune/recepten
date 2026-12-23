@@ -61,7 +61,7 @@ tags:
 7. Schep de balletjes eruit en laat ze afkoelen in een schaal met ijswater.
 8. Kook de ba[[mie]] zoals op de verpakking aangegeven, in de [[visbouillon]] (ongeveer 1 minuut zachtjes pruttelen).
 9. Vlak voor het serveren de visballetjes opwarmen in de soep.
-10. Roer de [[selderie]] erdoorheen en serveer met [[ketjap]] en [[citroen]]- of limoenschijfjes.
+10. Roer de [[selderij]] erdoorheen en serveer met [[ketjap]] en [[citroen]]- of limoenschijfjes.
 
 ## Notities
 

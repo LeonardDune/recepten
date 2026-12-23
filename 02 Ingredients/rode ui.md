@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - rode uien
+  - red onion
+  - red onions
 ---
 
 ## Eigenschappen

@@ -6,6 +6,15 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - cherry tomaten
+  - cherrytomaten
+  - cherrytomaatje
+  - cherrytomaatjes
+  - kerstomaatje
+  - sherry tomaten
+  - cherry tomatoes
+winkelnaam: cherry tomaten
 ---
 
 ## Eigenschappen

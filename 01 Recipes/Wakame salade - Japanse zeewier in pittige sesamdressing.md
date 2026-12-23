@@ -44,8 +44,8 @@ status: processed
 - 1/2 theelepel [[mirin]]
 - 1/2 theelepel [[tahin]] (sesampasta)
 - 1 theelepel zoute [[ketjap]]
-- 1 theelepel [[suikerrietstroop]] of suiker
-- 1 eetlepel [[sesamzaadjes]]
+- 1 theelepel [[rietsuikersiroop]] of suiker
+- 1 eetlepel [[sesamzaad|sesamzaadjes]]
 
 ## Bereiding
 1. Breng water aan de kook en zet de gedroogde [[wakame]] 5 minuten in loeiheet water met een deksel op het bakje.
@@ -56,7 +56,7 @@ status: processed
 6. Snij de verse [[gember]] zo fijn mogelijk en pers de [[knoflook]]teen uit. Voeg toe aan de dressing.
 7. Snij de [[rawit]] fijn en voeg toe aan de dressing.
 8. Snij de [[rode ui]] in dunne ringen.
-9. Meng de [[wakame]], [[rode ui]] en dressing goed door elkaar samen met de [[sesamzaadjes]].
+9. Meng de [[wakame]], [[rode ui]] en dressing goed door elkaar samen met de [[sesamzaad|sesamzaadjes]].
 10. Laat de salade 20 minuten intrekken voor het serveren zodat de smaken goed kunnen mengen.
 
 ## Notities

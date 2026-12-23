@@ -32,8 +32,8 @@ status: processed
 > Pittige sambal pepernoten met een kick van chilipoeder. De smaak start zoet en hartig door de specerijen en eindigt met een aangename pittigheid. Perfect als Sinterklaas traktatie.
 
 ## Ingrediënten
-- 125 gram [[zelfrijzendbakmeel]]
-- 100 gram donkerbruine [[basterd suiker]]
+- 125 gram [[zelfrijzend bakmeel]]
+- 100 gram donkerbruine [[basterdsuiker]]
 - 50 gram echte [[boter]]
 - 2 eetlepels [[water]]
 - 1,25 theelepel [[kaneel]]
@@ -42,12 +42,12 @@ status: processed
 - 1/4 theelepel [[nootmuskaat]]
 - 1/4 theelepel [[gember]]
 - 1/4 theelepel [[koriander]]
-- 1/4 theelepel [[anijszaad]]
+- 1/4 theelepel [[anijs|anijszaad]]
 - 1/4 theelepel [[kardemom]]
 - mespuntje [[zout]]
 
 ## Bereiding
-1. Meng het [[zelfrijzendbakmeel]] met de donkerbruine [[basterd suiker]], [[boter]], [[kaneel]], [[chilipoeder]], [[kruidnagel]], [[nootmuskaat]], [[gember]], [[koriander]], [[anijszaad]], [[kardemom]] en een mespuntje [[zout]].
+1. Meng het [[zelfrijzend bakmeel]] met de donkerbruine [[basterdsuiker]], [[boter]], [[kaneel]], [[chilipoeder]], [[kruidnagel]], [[nootmuskaat]], [[gember]], [[koriander]], [[anijs|anijszaad]], [[kardemom]] en een mespuntje [[zout]].
 2. Voeg twee eetlepels [[water]] toe zodat het deeg beter mengt en vorm het tot een mooie glanzende bal.
 3. Laat het deeg minimaal een half uur rusten in de koelkast, bij voorkeur een hele nacht zodat de specerijen goed kunnen intrekken.
 4. Haal het deeg uit de koelkast en laat het even op kamertemperatuur komen totdat het soepeler wordt.

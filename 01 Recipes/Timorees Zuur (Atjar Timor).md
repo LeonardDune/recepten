@@ -39,12 +39,12 @@ status: processed
 
 ## Ingrediënten
 - 1/2 [[komkommer]]
-- 100 gram [[taogé]]
+- 100 gram [[taugé]]
 - 100 gram [[kool]] (witte, groene of savooye[[kool]])
 - 4 eetlepels [[azijn]]
-- 8 [[sjalotten]] (gehalveerd)
+- 8 [[sjalot|sjalotten]] (gehalveerd)
 - sap van 3 teentjes [[knoflook]]
-- 2 [[lomboks]]
+- 2 [[lombok|lomboks]]
 - 2 theelepels [[gemberpoeder]]
 - 1 1/2 eetlepel [[suiker]]
 - [[zout]] naar smaak
@@ -54,9 +54,9 @@ status: processed
 2. Maak de groente schoon en laat ze uitlekken.
 3. Ontpit de [[komkommer]] en snijd hem in stukjes. Snijd de [[kool]] in kleine stukjes.
 4. Kook de [[komkommer]] en de [[kool]] 5 minuten op in de [[azijn]]saus.
-5. Verwijder de pitten van de [[lomboks]], snijd ze in lange reepjes en kook ze mee.
-6. Voeg de [[sjalotten]] toe en laat ze meekoken totdat ze gaar zijn.
-7. Roer er daarna de [[taogé]] doorheen en laat de atjar nog een minuut koken.
+5. Verwijder de pitten van de [[lombok|lomboks]], snijd ze in lange reepjes en kook ze mee.
+6. Voeg de [[sjalot|sjalotten]] toe en laat ze meekoken totdat ze gaar zijn.
+7. Roer er daarna de [[taugé]] doorheen en laat de atjar nog een minuut koken.
 8. Doe de atjar heet in een schone pot. Door het afkoelen trekt de pot vacuum en blijft het zuur lang goed.
 
 ## Notities

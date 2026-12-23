@@ -48,8 +48,8 @@ status: processed
 - 5 eetlepels [[pindakaas]]
 - 2 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
-- 1/2 theelepel [[kencur]]
-- 2 theelepels [[sambal ulek]]
+- 1/2 theelepel [[kentjoer]]
+- 2 theelepels [[sambal oelek]]
 - 4 eetlepels keuken [[tamarinde]] (zoete [[tamarinde]])
 - 3 tot 4 eetlepels [[water]]
 - [[zout]] naar smaak
@@ -58,7 +58,7 @@ status: processed
 1. Schil de [[komkommer]] en [[aubergine]].
 2. Snijd de [[kool]], [[sperziebonen]], [[aubergine]] en [[komkommer]] zeer fijn.
 3. Spoel de [[taugé]] af met koud [[water]].
-4. Wrijf ui, [[knoflook]], sambal, [[kencur]], [[pindakaas]], [[tamarinde]] en [[zout]] tot een pasta.
+4. Wrijf ui, [[knoflook]], sambal, [[kentjoer]], [[pindakaas]], [[tamarinde]] en [[zout]] tot een pasta.
 5. Meng de saus met de groenten en serveer direct.
 
 ## Notities

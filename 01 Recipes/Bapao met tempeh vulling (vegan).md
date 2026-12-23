@@ -35,7 +35,7 @@ tags:
 - 1 blok [[tempeh]], in kleine stukjes gesneden
 - 2 teentjes [[knoflook]]
 - 1 [[ui]]
-- 3 eetlepels [[zoete sojasaus]] (kecap manis)
+- 3 eetlepels [[ketjap manis|zoete sojasaus]] (kecap manis)
 - 4 [[jeruk purut]] blaadjes (kaffir limoen), zeer fijn gehakt
 - handvol [[selderij]]
 - 1 theelepel [[zout]]
@@ -45,7 +45,7 @@ tags:
 1. Bak de [[ui]] en [[knoflook]] met een eetlepel [[olie]] in de pan.
 2. Voeg de [[tempeh]] toe met het [[zout]].
 3. Roerbak een minuut of twee en voeg dan de fijngehakte [[jeruk purut]] blaadjes toe.
-4. Meng goed en giet er 3 eetlepels [[zoete sojasaus]] (kecap manis) over.
+4. Meng goed en giet er 3 eetlepels [[ketjap manis|zoete sojasaus]] (kecap manis) over.
 5. Zorg dat de sojasaus goed is opgenomen voordat je een handvol [[selderij]] toevoegt.
 6. Zet het vuur meteen uit zodat de [[selderij]] fris en knapperig blijft.
 7. Laat de vulling volledig afkoelen voordat je de bapao vult, anders wordt het deeg klef en gaat het open tijdens het stomen.

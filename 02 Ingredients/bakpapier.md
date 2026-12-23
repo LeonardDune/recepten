@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - parchment paper
+  - baking paper
+geen_ingredient: true
 ---
 
 ## Eigenschappen

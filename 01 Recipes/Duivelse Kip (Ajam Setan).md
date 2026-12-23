@@ -34,7 +34,7 @@ tags:
 ## Ingrediënten
 - 1 kleine [[kip]] van 800 gram
 - [[olie]]
-- 3 eetlepels gehakte [[uien]]
+- 3 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
 - 1 eetlepel [[mosterd]]
 - 1 theelepel [[sambal oelek]]
@@ -45,8 +45,8 @@ tags:
 
 ## Bereiding
 1. Snijd de [[kip]] in stukken. Wrijf de [[kip]] in met [[zout]] en [[mosterd]] en laat dit minimaal 1 uur marineren.
-2. Bak de [[kip]] in de [[olie]]. Wrijf de [[uien]], [[knoflook]] en [[sambal oelek]] samen tot een pasta (bumbu).
-3. Verwijder de [[kip]] uit de pan en bak de bumbu in de resterende [[olie]] tot de [[uien]] geel zijn.
+2. Bak de [[kip]] in de [[olie]]. Wrijf de [[ui|uien]], [[knoflook]] en [[sambal oelek]] samen tot een pasta (bumbu).
+3. Verwijder de [[kip]] uit de pan en bak de bumbu in de resterende [[olie]] tot de [[ui|uien]] geel zijn.
 4. Doe de [[kip]] terug in de pan samen met de [[sojasaus]] en het citroen- of limoensap.
 5. Voeg een scheutje [[water]] toe en laat de [[kip]] sudderen gedurende minimaal 40 minuten. Eerste kwartier met deksel op de pan, daarna zonder deksel zodat de saus kan inkoken.
 6. Serveer de duivelse [[kip]] en pas eventueel de scherpte aan met extra [[sambal oelek]].

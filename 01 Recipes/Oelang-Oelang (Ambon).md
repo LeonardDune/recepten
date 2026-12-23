@@ -39,7 +39,7 @@ status: processed
 ## Ingrediënten
 - 1 middelgrote [[aubergine]]
 - 1/2 [[komkommer]]
-- 100 gram [[taogé]]
+- 100 gram [[taugé]]
 - 100 gram [[kool]] (bijv. Chinese [[kool]], witte [[kool]] of savooie[[kool]])
 - 100 gram [[kenari]] (te vervangen door amandelen of geroosterde zaden zoals pompoenpitjes, havermout en zonnebloempitten)
 - 2 eetlepels azijn
@@ -53,9 +53,9 @@ status: processed
 ## Bereiding
 1. Maak de groenten schoon. Schil de [[komkommer]] en de [[aubergine]].
 2. Snijd de [[komkommer]], [[aubergine]] en [[kool]] in kleine stukjes.
-3. Wrijf de uien, [[knoflook]], sambal, suiker en [[zout]] samen fijn met de gepelde [[amandelen]] (of geroosterde zaden).
+3. Wrijf de uien, [[knoflook]], sambal, suiker en [[zout]] samen fijn met de gepelde [[amandel|amandelen]] (of geroosterde zaden).
 4. Verdun deze brij met de [[azijn]] en eventueel nog een eetlepel water tot een dressing.
-5. Meng de rauwe groenten ([[aubergine]], [[komkommer]], [[kool]] en [[taogé]]) door de dressing.
+5. Meng de rauwe groenten ([[aubergine]], [[komkommer]], [[kool]] en [[taugé]]) door de dressing.
 6. Serveer de salade direct, eventueel naast knapperig gebakken tahoe met ketjapsaus of een zacht vleesgerecht.
 
 ## Notities

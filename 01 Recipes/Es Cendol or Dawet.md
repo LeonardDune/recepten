@@ -40,7 +40,7 @@ tags:
 > Es Cendol (of Dawet) is een populair Indonesisch dessert/drankje bestaande uit groene pandan vermicelli (cendol), kokosmelk en Javaanse palmsuikersiroop. De groene 'wormpjes' worden gemaakt van mungbonenmeel, rijstmeel en/of tapioca en zijn van nature glutenvrij. Geserveerd met ijsblokjes in een cocktailglas is het een verfrissend dessert of tussendoortje.
 
 ## Ingrediënten
-- 75 grams [[hun kwee flour]] (mung bean flour) - variant 1
+- 75 grams [[hun kwee meel]] (mung bean flour) - variant 1
 - 225 ml water - variant 1
 - pandan extract - variant 1
 - 1/2 tablespoon sugar - variant 1
@@ -66,9 +66,9 @@ tags:
 ## Bereiding
 1. Bereid een grote pan met ijs[[water]] voor door twee handen vol [[ijsblokjes]] toe te voegen.
 2. Verwarm de [[kokosmelk]] met een beetje [[water]] op laag vuur. Voeg eventueel [[pandanblad]]en toe. Niet laten koken.
-3. Smelt de [[gula jawa]] met een beetje [[water]] tot een dunne siroop.
+3. Smelt de [[javaanse suiker|gula jawa]] met een beetje [[water]] tot een dunne siroop.
 4. Meng [[zout]] en [[suiker]] met de bloem(soorten) in een pan.
-5. Roer een eetlepel [[pandan extract]] door het [[water]] en voeg dit toe aan het bloemmengsel.
+5. Roer een eetlepel [[pandanextract]] door het [[water]] en voeg dit toe aan het bloemmengsel.
 6. Verhit het mengsel op middelhoog vuur en blijf roeren totdat het dik wordt en gaat glanzen en langzaam van de lepel druipt.
 7. Plaats een zeef of schuimspaan boven de pan met ijs[[water]] en giet het warme mengsel op de zeef.
 8. Druk het mengsel met een lepel of spatel door de zeef zodat groene vermicelli in het ijs[[water]] valt en direct stolt.

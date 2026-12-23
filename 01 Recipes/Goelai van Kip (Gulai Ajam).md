@@ -37,10 +37,10 @@ status: processed
 - 1/4 L [[water]]
 - 5 eetlepels gesnipperde uien
 - 3 gesnipperde teentjes [[knoflook]]
-- 5 gepofte [[kemirie]]s
+- 5 gepofte [[kemirinoten|kemirie]]s
 - 2 theelepels [[ketoembar]]
 - 2 theelepels [[laos]]
-- 2 theelepels [[koenjit]]
+- 2 theelepels [[kurkuma|koenjit]]
 - 2 theelepels [[javaanse suiker]]
 - 2 salamblaadjes
 - [[peper]]
@@ -48,7 +48,7 @@ status: processed
 
 ## Bereiding
 1. Snijd de [[kip]] in grove stukken.
-2. Wrijf uien, [[knoflook]], [[kemirie]]s, [[ketoembar]], [[laos]], [[koenjit]], suiker, [[peper]] en [[zout]] tot een brij en fruit die op in de [[olie]].
+2. Wrijf uien, [[knoflook]], [[kemirinoten|kemirie]]s, [[ketoembar]], [[laos]], [[kurkuma|koenjit]], suiker, [[peper]] en [[zout]] tot een brij en fruit die op in de [[olie]].
 3. Zet de [[kip]] op met [[water]] en [[zout]] en voeg er de gefruite kruiden en de salamblaadjes bij.
 4. Laat dit alles zachtjes koken tot de [[kip]] half gaar is.
 5. Doe er nu ook het blokje [[santen]] bij en laat de [[kip]] verder doorstoven tot ze gaar is.

@@ -6,6 +6,13 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - parmezaan
+  - parmigiano
+  - parmigiano reggiano
+  - parmesan
+  - parmesan cheese
+  - italian hard cheese
 ---
 
 ## Eigenschappen

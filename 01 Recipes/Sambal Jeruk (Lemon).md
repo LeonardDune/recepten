@@ -34,7 +34,7 @@ status: processed
 > Een eenvoudige Indonesische chili pasta (sambal) die pittig, fris en zuur is. De citroen geeft de sambal een mooie helderrode kleur. Past goed bij soto ajam. Gebaseerd op recept #19 uit het Groot Indonesisch Kookboek van Beb Vuyk.
 
 ## Ingrediënten
-- 5 [[lomboks]] (rode of groene pepers)
+- 5 [[lombok|lomboks]] (rode of groene pepers)
 - 1 theelepel [[zout]]
 - sap van 1/4 citroen
 

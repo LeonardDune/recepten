@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - kencur
+  - kentjur
+  - kaempferia galanga
+  - mespuntje kentjoer
 ---
 
 ## Eigenschappen

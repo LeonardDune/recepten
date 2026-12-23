@@ -6,6 +6,12 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - lemon zest
+  - lemon rind
+  - citroenrasp
+koop_als: citroen
+koop_per: 1
 ---
 
 ## Eigenschappen

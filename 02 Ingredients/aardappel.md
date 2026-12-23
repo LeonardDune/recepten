@@ -4,6 +4,13 @@ tags:
   - ingredient
   - cuisine/westers
   - cuisine/indonesisch
+aliases:
+  - aardappelen
+  - aardappels
+  - bakaardappelen
+  - boiled potatoes
+  - potato
+  - potatoes
 ---
 
 # Aardappel

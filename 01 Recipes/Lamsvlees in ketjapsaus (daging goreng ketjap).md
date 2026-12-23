@@ -34,15 +34,15 @@ status: processed
 - 1/2 kg [[lamslappen]]
 - 1 eetlepel [[boter]]
 - 1/4 L [[water]]
-- 5 eetlepels gesnipperde [[uien]]
+- 5 eetlepels gesnipperde [[ui|uien]]
 - 3 gesnipperde teentjes [[knoflook]]
 - 2 eetlepels [[ketjap]]
 - sap van 1 [[citroen]]
 - [[zout]]
 
 ## Bereiding
-1. Wrijf de [[uien]] en [[knoflook]] met [[zout]] tot een brij in een vijzel.
-2. Fruit de [[uien]]-[[knoflook]]brij in de [[boter]] op in een gietijzeren pan tot de [[uien]] geel zijn.
+1. Wrijf de [[ui|uien]] en [[knoflook]] met [[zout]] tot een brij in een vijzel.
+2. Fruit de [[ui|uien]]-[[knoflook]]brij in de [[boter]] op in een gietijzeren pan tot de [[ui|uien]] geel zijn.
 3. Snijd de [[lamslappen]] in kleine blokjes en bak het vlees mee tot het wat verkleurt.
 4. Voeg warm [[water]], het [[citroen]]sap en de [[ketjap]] toe.
 5. Laat het geheel sudderen op laag vuur tot het vlees gaar en mals is, ongeveer 25 minuten.

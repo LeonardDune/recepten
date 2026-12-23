@@ -6,6 +6,13 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - lam op het bot
+  - lamb
+  - "mals schape-, lams- of geitevlees"
+  - "mals schapen-, lams- of geitenvlees"
+  - mals schape-
+  - mals schapen-
 ---
 
 ## Eigenschappen

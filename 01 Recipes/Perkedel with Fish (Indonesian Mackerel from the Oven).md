@@ -48,8 +48,8 @@ status: processed
 ## Bereiding
 1. Kook de vis in water met [[zout]], verwijder de huid en graten.
 2. Hak het visvlees fijn (of laat het grof als het al fijn genoeg is na het ontgraten).
-3. Stamp de [[aardappelen]] fijn.
-4. Meng het gehakte visvlees met de [[aardappelen]], uien, [[knoflook]], [[zout]], [[peper]], ei en een paar druppels [[citroensap]].
+3. Stamp de [[aardappel|aardappelen]] fijn.
+4. Meng het gehakte visvlees met de [[aardappel|aardappelen]], uien, [[knoflook]], [[zout]], [[peper]], ei en een paar druppels [[citroensap]].
 5. Voeg eventueel een paar eetlepels kookwater toe aan het mengsel zodat het niet te droog wordt.
 6. Schep het mengsel in een ovenschaal en bestrooi met [[paneermeel]].
 7. Verdeel een paar klontjes [[boter]] over de schaal.

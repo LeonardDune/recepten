@@ -35,25 +35,25 @@ tags:
 ## Ingrediënten
 - 100 gram [[taugé]] (bean sprouts)
 - 200 gram [[kool]] (witte, groene of savooie[[kool]])
-- 200 gram [[wortelen]]
+- 200 gram [[wortel|wortelen]]
 - 1 dl [[water]]
 - 4 eetlepels [[azijn]]
 - 3 eetlepels gehakte uien
 - 3 geraspte teentjes [[knoflook]]
 - 3 [[lombok]]s (chilipepers)
-- 5 geroosterde [[kemirie]]s (kaarsnoten)
+- 5 geroosterde [[kemirinoten|kemirie]]s (kaarsnoten)
 - 1 theelepel [[kurkuma]]
 - 1 theelepel [[gemberpoeder]]
-- 2 theelepels [[palmsuiker]]
+- 2 theelepels [[javaanse suiker|palmsuiker]]
 - [[zout]] naar smaak
 
 ## Bereiding
-1. Snijd de [[kool]] en [[wortelen]] in kleine stukjes.
+1. Snijd de [[kool]] en [[wortel|wortelen]] in kleine stukjes.
 2. Verwijder de zaadjes uit de [[lombok]]s en snijd ze in ringen.
 3. Spoel de [[taugé]] af onder koud [[water]].
-4. Maal uien, [[knoflook]], [[kemirie]]s, [[kurkuma]], [[gemberpoeder]], suiker en [[zout]] tot een pasta (bumbu).
+4. Maal uien, [[knoflook]], [[kemirinoten|kemirie]]s, [[kurkuma]], [[gemberpoeder]], suiker en [[zout]] tot een pasta (bumbu).
 5. Breng het [[water]] met de [[azijn]] aan de kook.
-6. Voeg de [[wortelen]], de [[kool]] en de kruidenpasta toe en laat alles aan de kook komen.
+6. Voeg de [[wortel|wortelen]], de [[kool]] en de kruidenpasta toe en laat alles aan de kook komen.
 7. Roer de [[lombok]]s (chilipepers) en de [[taugé]] erdoor en serveer het gerecht zodra het kookt.
 
 ## Notities

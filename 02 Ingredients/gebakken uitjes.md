@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - gebakken uien
+  - fried onions
+  - fried onion
+  - bawang goreng
 ---
 
 ## Eigenschappen

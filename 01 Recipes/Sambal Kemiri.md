@@ -36,14 +36,14 @@ status: processed
 ## Ingrediënten
 - 5 [[lombok]]s (rode chilipepers)
 - 1/2 teentje [[knoflook]]
-- 5 stuks [[kemiri]] (of 2,5 theelepel [[kemiri]]pasta)
+- 5 stuks [[kemirinoten|kemiri]] (of 2,5 theelepel [[kemirinoten|kemiri]]pasta)
 - 1 theelepel [[zout]]
 
 ## Bereiding
 1. Wrijf de [[lombok]] met de [[knoflook]] en het [[zout]] fijn in een vijzel.
-2. Pof de [[kemiri]]. Dit kan boven het gas op een breinaald of metalen satépen, of in een foliebakje op een elektrische plaat op de laagste stand. Draai de [[kemiri]] nu en dan om zodat ze niet zwart brandt.
-3. Stamp de [[kemiri]] terwijl ze nog warm is fijn.
-4. Wrijf de gestampte [[kemiri]] samen met de [[lombok]], [[knoflook]] en [[zout]] goed door elkaar in de vijzel.
+2. Pof de [[kemirinoten|kemiri]]. Dit kan boven het gas op een breinaald of metalen satépen, of in een foliebakje op een elektrische plaat op de laagste stand. Draai de [[kemirinoten|kemiri]] nu en dan om zodat ze niet zwart brandt.
+3. Stamp de [[kemirinoten|kemiri]] terwijl ze nog warm is fijn.
+4. Wrijf de gestampte [[kemirinoten|kemiri]] samen met de [[lombok]], [[knoflook]] en [[zout]] goed door elkaar in de vijzel.
 5. Proef de sambal en pas eventueel de smaak aan. Wil je een mildere sambal, verwijder dan de zaadlijsten uit de pepers en spoel ze af.
 
 ## Notities

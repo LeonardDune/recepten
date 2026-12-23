@@ -39,19 +39,19 @@ status: processed
 - 1 stuk geweekte [[stokvis]] van +/- 150 gram
 - 5 gesnipperde [[lombok]]s
 - 4 gesnipperde teentjes [[knoflook]]
-- 10 eetlepels gesnipperde [[uien]]
-- [[asem]] ter grootte van een walnoot
+- 10 eetlepels gesnipperde [[ui|uien]]
+- [[tamarinde|asem]] ter grootte van een walnoot
 - 1/2 eetlepel witte [[suiker]]
 - 1/6 blok [[santen]]
 - 4 eetlepels [[olie]]
 - [[zout]]
 
 ## Bereiding
-1. Wrijf [[lombok]], [[uien]], [[knoflook]] met [[suiker]] en [[zout]] fijn.
-2. Bak ze in de [[olie]] tot de [[uien]] lichtgeel zijn.
+1. Wrijf [[lombok]], [[ui|uien]], [[knoflook]] met [[suiker]] en [[zout]] fijn.
+2. Bak ze in de [[olie]] tot de [[ui|uien]] lichtgeel zijn.
 3. Stamp de [[stokvis]] in uiterst fijne stukjes en bak die mee.
-4. Maak [[asem]]water van de [[asem]] met 4 eetlepels warm water.
-5. Voeg het [[asem]]water aan de massa toe, evenals het blokje [[santen]].
+4. Maak [[tamarinde|asem]]water van de [[tamarinde|asem]] met 4 eetlepels warm water.
+5. Voeg het [[tamarinde|asem]]water aan de massa toe, evenals het blokje [[santen]].
 6. Roer dit alles goed door elkaar en laat het gerecht nog enige tijd stoven tot de [[stokvis]] gaar is.
 7. Zo nodig 1 à 2 eetlepels water toevoegen. De sambal behoort vrij droog te zijn.
 

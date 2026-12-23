@@ -38,15 +38,15 @@ status: processed
 - 100 grams of grated coconut
 - 4 tablespoons of [[sambal terasi]] (shrimp paste)
 - 1 teaspoon of [[laos]] (galangal)
-- 2 teaspoons of [[ketumbar]] (coriander)
-- 1/2 teaspoon [[kencur]]
-- 2 teaspoons of Javanese sugar ([[gula jawa]])
+- 2 teaspoons of [[ketoembar]] (coriander)
+- 1/2 teaspoon [[kentjoer]]
+- 2 teaspoons of Javanese sugar ([[javaanse suiker|gula jawa]])
 - 4 jeruk purut leaves (kaffir lime leaves)
 - 1/2 teaspoon of salt
 - 2 tablespoons of oil
 
 ## Bereiding
-1. Mix together the [[sambal terasi]] with the [[laos]], [[ketumbar]], [[kencur]], the sugar and the salt in a mortar and grind everything together well.
+1. Mix together the [[sambal terasi]] with the [[laos]], [[ketoembar]], [[kentjoer]], the sugar and the salt in a mortar and grind everything together well.
 2. Make the oil hot in a skillet or wok with a thick bottom.
 3. Remove the pan from the heat and stir in the spice mix.
 4. Place the pan back on the lowest heat and add the grated coconut, stirring constantly.

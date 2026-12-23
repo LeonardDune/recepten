@@ -39,7 +39,7 @@ status: processed
 - 2 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
 - 2 theelepels [[koriander]] (ketumbar)
-- 2 [[kaffirlimoenblad]]en (jeruk purut)
+- 2 [[jeruk purut|kaffirlimoenblad]]en (jeruk purut)
 - [[peper]]
 - [[zout]]
 

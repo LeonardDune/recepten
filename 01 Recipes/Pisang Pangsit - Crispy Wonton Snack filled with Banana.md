@@ -35,13 +35,13 @@ status: processed
 
 ## Ingrediënten
 - 1 [[banaan]]
-- 15 [[wonton vellen]] (uit de vriezer)
-- enkele eetlepels [[palmsuiker]] of donkerbruine suiker
+- 15 [[wontonvellen]] (uit de vriezer)
+- enkele eetlepels [[javaanse suiker|palmsuiker]] of donkerbruine suiker
 - [[poedersuiker]]
 - [[frituurolie]]
 
 ## Bereiding
-1. Ontdooi de [[wonton vellen]] ongeveer 20 minuten. Houd ze afgedekt zodat ze niet uitdrogen.
+1. Ontdooi de [[wontonvellen]] ongeveer 20 minuten. Houd ze afgedekt zodat ze niet uitdrogen.
 2. Snijd de [[banaan]] in ronde plakjes van 2 cm.
 3. Trek voorzichtig een wonton vel los en leg het voor je neer met één hoek naar boven wijzend.
 4. Schep een halve theelepel suiker in het midden.

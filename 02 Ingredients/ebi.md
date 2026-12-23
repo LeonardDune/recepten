@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - gedroogde garnalen
+  - dried shrimp
+  - dried shrimps
 ---
 
 ## Eigenschappen

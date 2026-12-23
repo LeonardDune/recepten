@@ -42,17 +42,17 @@ status: processed
 - 3 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
 - 1/2 theelepel [[koriander]] (ketumbar)
-- 1 theelepel [[galanga]] (laos)
+- 1 theelepel [[laos]] (laos)
 - 1/2 theelepel gemalen [[gember]]
 - 1 eetlepel [[javaanse suiker]]
-- 2 [[salambladen]] (Aziatische laurierbladeren)
+- 2 [[salamblad|salambladen]] (Aziatische laurierbladeren)
 - [[peper]]
 - [[zout]]
 
 ## Bereiding
 1. Snijd het vlees in blokjes en doe het met wat [[zout]] in ongeveer 1 liter kokend water.
-2. Wrijf de uien met de [[knoflook]], [[koriander]], [[galanga]], [[gember]] en suiker samen tot een pasta in een cobek of vijzel.
-3. Voeg dit mengsel toe aan de bouillon samen met de [[salambladen]].
+2. Wrijf de uien met de [[knoflook]], [[koriander]], [[laos]], [[gember]] en suiker samen tot een pasta in een cobek of vijzel.
+3. Voeg dit mengsel toe aan de bouillon samen met de [[salamblad|salambladen]].
 4. Laat het geheel ongeveer 15 minuten sudderen.
 5. Voeg na ongeveer 30 minuten sudderen de [[tempeh]] toe.
 6. Wanneer het vlees gaar is, voeg dan de [[kool]], gesneden [[tomaat]] en schoongemaakte [[taugé]] toe.

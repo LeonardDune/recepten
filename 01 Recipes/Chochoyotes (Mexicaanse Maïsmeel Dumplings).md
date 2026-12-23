@@ -37,7 +37,7 @@ tags:
 - 240 ml [[masa harina]]
 - 1 tl fijn zout
 - 240 ml warm water
-- 4 [[roma tomaat|roma tomaten]]
+- 4 [[roma-tomaat|roma tomaten]]
 - ½ middelgrote [[witte ui]]
 - 2 teentjes [[knoflook]]
 - 2 tl [[groentebouillon]]
@@ -47,7 +47,7 @@ tags:
 - 1,2 liter [[groentebouillon]]
 - 1 [[courgette]], in kwarten gesneden
 - 120 ml gele [[maïs|maïskorrels]]
-- 2 tl gemalen [[komijn]]
+- 2 tl gemalen [[djinten|komijn]]
 - 2 tl gedroogde Mexicaanse [[oregano]]
 - 1½ tl grof zout, plus extra naar smaak
 - ½ tl versgemalen zwarte peper
@@ -60,10 +60,10 @@ tags:
 1. Meng de [[masa harina]] en het zout in een grote kom tot alles goed gemengd is. Voeg het warme water toe en meng met een vork of je handen tot een deeg dat niet meer plakt.
 2. Verdeel het deeg in 16 kleine porties en rol elke portie tot een balletje. Druk met je duim voorzichtig een kleine holte in het midden van elk balletje.
 3. Dek de chochoyotes af met een vochtig stuk keukenpapier of een vochtige theedoek terwijl je de soep bereidt.
-4. Doe de [[roma tomaat|tomaten]], [[witte ui|ui]], [[knoflook]], [[groentebouillon]] en water in een grote blender. Mix tot een gladde saus.
+4. Doe de [[roma-tomaat|tomaten]], [[witte ui|ui]], [[knoflook]], [[groentebouillon]] en water in een grote blender. Mix tot een gladde saus.
 5. Verhit de [[olijfolie]] op middelhoog vuur in een grote pan of Dutch oven. Voeg de [[wortel]] toe en bak 2 tot 3 minuten tot ze beginnen zacht te worden.
 6. Giet het tomatenmengsel erbij en kook nog 5 minuten mee.
-7. Voeg de [[groentebouillon]], [[courgette]], [[maïs|maïskorrels]], [[komijn]], [[oregano]], zout en zwarte peper toe. Breng alles aan de kook en zet het vuur daarna laag zodat de soep zachtjes pruttelt.
+7. Voeg de [[groentebouillon]], [[courgette]], [[maïs|maïskorrels]], [[djinten|komijn]], [[oregano]], zout en zwarte peper toe. Breng alles aan de kook en zet het vuur daarna laag zodat de soep zachtjes pruttelt.
 8. Laat de chochoyotes voorzichtig in de pan zakken en leg de [[koriander]]takjes erbovenop. Dek af en kook nog 15 minuten tot de groenten en chochoyotes gaar en zacht zijn.
 9. Proef en breng op smaak indien nodig. Serveer in kommen en garneer met [[limoen]]sap, [[queso fresco]] en gesneden [[avocado]].
 

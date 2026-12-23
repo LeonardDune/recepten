@@ -37,8 +37,8 @@ tags:
 - 6 eetlepels [[water]]
 - 2 dl [[frituurolie]]
 - 3 gehakte teentjes [[knoflook]]
-- 5 geroosterde [[kemiri noten]]
-- 1 theelepel [[ketumbar]] (gemalen koriander)
+- 5 geroosterde [[kemirinoten]]
+- 1 theelepel [[ketoembar]] (gemalen koriander)
 - 1 theelepel [[gemberpoeder]]
 - 1 theelepel [[zout]]
 - handvol grof gehakte [[koriander]] (inclusief de stelen)
@@ -46,7 +46,7 @@ tags:
 ## Bereiding
 1. Snijd de [[tofu]] doormidden en snijd in plakjes van 2 cm.
 2. Maak een beslag van het [[rijstmeel]] en [[water]].
-3. Wrijf [[knoflook]], [[kemiri noten]], [[ketumbar]], [[gemberpoeder]] en [[zout]] tot een pasta en roer goed door het beslag.
+3. Wrijf [[knoflook]], [[kemirinoten]], [[ketoembar]], [[gemberpoeder]] en [[zout]] tot een pasta en roer goed door het beslag.
 4. Roer de gehakte [[koriander]] door het beslag.
 5. Dip de [[tofu]] in het beslag en bak in de [[frituurolie]] tot goudbruin.
 6. Laat de gebakken [[tofu]] uitlekken op keukenpapier.

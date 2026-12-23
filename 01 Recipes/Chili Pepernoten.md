@@ -42,7 +42,7 @@ tags:
 - 1/4 theelepel [[nootmuskaat]]
 - 1/4 theelepel [[gember]]
 - 1/4 theelepel [[koriander]]
-- 1/4 theelepel [[anijszaad]]
+- 1/4 theelepel [[anijs|anijszaad]]
 - 1/4 theelepel [[kardemom]]
 - 3/4 theelepel [[chilipoeder]]
 

@@ -41,10 +41,10 @@ tags:
 - 60 ml extra vergine [[olijfolie]]
 - 480 ml verse [[mozzarella]], in blokjes gesneden
 - 1 bol verse [[burrata]]
-- grof [[zeezout]]
+- grof [[zout|zeezout]]
 - verse [[basilicum]]blaadjes
 - **Voor de tomatensaus:**
-- 1 blik goede kwaliteit [[gehakte tomaten]] (bij voorkeur Mutti)
+- 1 blik goede kwaliteit [[tomatenblokjes|gehakte tomaten]] (bij voorkeur Mutti)
 - 2 teentjes [[knoflook]], fijngehakt
 - 1 el extra vergine [[olijfolie]]
 - ½ tl gedroogde [[oregano]]
@@ -58,7 +58,7 @@ tags:
 5. Bestrijk de buitenste 5 cm van het deeg met [[olijfolie]].
 6. Schep een flinke lepel saus op elke pizza en verdeel gelijkmatig, waarbij je een rand van ca. 2,5 cm vrijlaat.
 7. Verdeel de [[mozzarella]] over elke pizza en leg er wat [[basilicum]]blaadjes op.
-8. Bestrooi met een beetje grof [[zeezout]] en bak elke pizza ca. 10 minuten, of tot de pizza bruin en bubbelig is. Draai de pizza halverwege indien nodig voor gelijkmatige garing.
+8. Bestrooi met een beetje grof [[zout|zeezout]] en bak elke pizza ca. 10 minuten, of tot de pizza bruin en bubbelig is. Draai de pizza halverwege indien nodig voor gelijkmatige garing.
 9. Zodra de pizza uit de oven komt, snijd je de [[burrata]] open en schep je wat van de romige wrongel over de bovenkant van elke pizza.
 10. Serveer direct.
 

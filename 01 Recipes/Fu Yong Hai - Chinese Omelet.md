@@ -35,7 +35,7 @@ status: processed
 > Fu Yong Hai (Foe Joeng Hay) is een klassieke Chinees-Indonesische omelet gevuld met garnalen, spek, prei en groenten, overgoten met een aromatische gembersaus. Het gerecht is afkomstig uit de Kantonese keuken en betekent letterlijk 'hibiscusbloem ei'. Dit recept is gebaseerd op variant #1 uit het Groot Indonesisch Kookboek van Beb Vuyk.
 
 ## Ingrediënten
-- 5 [[eieren]]
+- 5 [[ei|eieren]]
 - sap van 1 teentje [[knoflook]]
 - 2 eetlepels [[olie]]
 - [[zout]]
@@ -55,10 +55,10 @@ status: processed
 - 1 dl bouillon
 
 ## Bereiding
-1. Maak de [[bouillon]] voor de gembersaus en kook de [[gemberwortel]] hierin gedurende ongeveer 15 minuten.
+1. Maak de [[bouillon]] voor de gembersaus en kook de [[gember|gemberwortel]] hierin gedurende ongeveer 15 minuten.
 2. Bak het [[spek]] in een pan, voeg de gesneden [[knoflook]] en [[prei]] toe en bak mee samen met de [[garnalen]].
 3. Roer de erwten en de [[tomatenketchup]] erdoor.
-4. Klop de [[eieren]] los met het [[knoflook]]sap, [[zout]] en [[peper]].
+4. Klop de [[ei|eieren]] los met het [[knoflook]]sap, [[zout]] en [[peper]].
 5. Bak de omelet op laag vuur in de [[olie]] aan beide kanten (of alleen aan één kant als de omelet groot en zwaar is).
 6. Schep de vulling op de omelet wanneer deze bijna gaar is en vouw de omelet dubbel.
 7. Maak de gembersaus af door [[azijn]], [[suiker]] en [[sojasaus]] aan de [[bouillon]] toe te voegen.

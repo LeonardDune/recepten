@@ -6,6 +6,15 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - jinten
+  - komijn
+  - komijnpoeder
+  - gemalen komijn
+  - cumin
+  - ground cumin
+  - cumin powder
+winkelnaam: gemalen komijn
 ---
 
 ## Eigenschappen
@@ -18,4 +27,4 @@ WHERE contains(file.outlinks, this.file.link)
 ```
 
 ## Notities
-
+Komijn (djinten), gemalen of heel, aromatisch kruid.

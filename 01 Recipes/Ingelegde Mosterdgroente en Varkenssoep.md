@@ -40,17 +40,17 @@ status: processed
 - 100 g [[taugé]]
 - 8 teentjes [[knoflook]]
 - 3 [[gedroogde chilipeper]]s
-- 3 el [[bakolie]]
+- 3 el [[olie|bakolie]]
 - 1 el [[lichte sojasaus]]
 - 1500 ml heet [[water]]
-- 3 el gloeiend [[hete olie]]
+- 3 el gloeiend [[olie|hete olie]]
 - 2 [[lente-ui]]tjes, fijngehakt
 - 150 g [[varkensschouder]] of varkenshaas
 - ½ tl [[zout]]
 - 1 el [[oestersaus]]
 - 1 el lichte sojasaus
 - 2 snufjes witte peper
-- 3 el zoete aardappelzetmeel of [[maïzena]]
+- 3 el zoete aardappelzetmeel of [[maizena]]
 - 3 el water
 
 ## Bereiding
@@ -63,7 +63,7 @@ status: processed
 7. Voeg het hete [[water]] toe, breng aan de kook, voeg de [[lichte sojasaus]] toe en laat ongeveer 10 minuten sudderen zodat de smaken zich kunnen mengen. Voeg eventueel wat groenten toe als basis, zoals tofu, [[taugé]] of gouden naaldpaddenstoelen.
 8. Breng ondertussen een aparte pot [[water]] aan de kook. Zet het vuur op de laagste stand en voeg de varkensplakjes één voor één toe. Laat ze gaar worden.
 9. Schep alle gegaarde varkensplakjes over in de soepbasis. Laat nog ongeveer 2 minuten sudderen.
-10. Garneer met fijngehakte [[lente-ui]]. Serveer zo, of giet voor extra smaak 3 eetlepels gloeiend [[hete olie]] over de soep voor een pittigere versie.
+10. Garneer met fijngehakte [[lente-ui]]. Serveer zo, of giet voor extra smaak 3 eetlepels gloeiend [[olie|hete olie]] over de soep voor een pittigere versie.
 
 ## Notities
 

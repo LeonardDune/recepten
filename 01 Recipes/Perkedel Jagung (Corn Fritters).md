@@ -35,7 +35,7 @@ status: processed
 > Perkedel Jagung zijn Indonesische maïskoekjes die knapperig en vol van smaak zijn. Dit recept gebruikt ingeblikte maïs, rijstmeel als bindmiddel en wortel voor extra body en zoetheid. Ze zijn heerlijk als snack, als onderdeel van een Indonesische maaltijd of zelfs als ontbijt.
 
 ## Ingrediënten
-- 200 gram ingeblikte [[maïskorrels]]
+- 200 gram ingeblikte [[maïs|maïskorrels]]
 - 40 gram [[wortel]]schijfjes
 - 2 teentjes [[knoflook]]
 - 2 eetlepels [[rode ui]]
@@ -45,16 +45,16 @@ status: processed
 - 20 gram [[rijstmeel]]
 - 1 [[chilipeper]] (optioneel)
 - 1 tl [[laos]]
-- 1 tl [[ketumbar]] (koriander)
-- 1 tl [[jinten]] (komijn)
-- snufje [[kentjur]]
+- 1 tl [[ketoembar]] (koriander)
+- 1 tl [[djinten]] (komijn)
+- snufje [[kentjoer]]
 - [[limoen]]partje
 - [[chilisaus]] of zoete sojasaus als condiment
 
 ## Bereiding
-1. Weeg 100 gram [[maïskorrels]] af en doe ze in een mengbeker samen met het ei, de [[knoflook]], de gemalen kruiden en het zout.
+1. Weeg 100 gram [[maïs|maïskorrels]] af en doe ze in een mengbeker samen met het ei, de [[knoflook]], de gemalen kruiden en het zout.
 2. Blend 3 seconden met een staafmixer tot een stevig beslag dat al vol van smaak is.
-3. Giet het beslag in een kom en voeg de rest van de ingrediënten toe: [[rode ui]], verse [[selderij]], verse [[koriander]], [[wortel]], de rest van de [[maïskorrels]] en het [[rijstmeel]].
+3. Giet het beslag in een kom en voeg de rest van de ingrediënten toe: [[rode ui]], verse [[selderij]], verse [[koriander]], [[wortel]], de rest van de [[maïs|maïskorrels]] en het [[rijstmeel]].
 4. Voeg eventueel fijngehakte [[chilipeper]] toe aan het beslag.
 5. Verhit olie in een pan op middelhoog vuur (niet te heet, anders verbrandt de buitenkant terwijl de binnenkant nog rauw is).
 6. Bak de perkedel een paar minuten aan elke kant, halverwege omdraaien, tot ze goudbruin zijn.

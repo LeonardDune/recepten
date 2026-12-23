@@ -37,13 +37,13 @@ status: processed
 - oil or butter
 - 1 tablespoon of chopped onions
 - juice of 1 clove of garlic
-- 1 teaspoon of [[sambal ulek]]
+- 1 teaspoon of [[sambal oelek]]
 - salt
 - pepper
 
 ## Bereiding
-1. Maal de gehakte uien samen met de [[kokos]], de sambal en het [[knoflook]]sap tot een pasta.
-2. Klop de eieren met [[zout]] en [[peper]] en meng de geraspte [[kokos]] erdoor.
+1. Maal de gehakte uien samen met de [[kokosrasp|kokos]], de sambal en het [[knoflook]]sap tot een pasta.
+2. Klop de eieren met [[zout]] en [[peper]] en meng de geraspte [[kokosrasp|kokos]] erdoor.
 3. Bak een omelet in de hete [[olie]]; dek de pan af tijdens het bakken.
 4. Bak de omelet aan beide kanten gaar.
 

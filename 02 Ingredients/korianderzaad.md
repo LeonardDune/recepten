@@ -6,6 +6,8 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - hele korianderzaden
 ---
 
 ## Eigenschappen

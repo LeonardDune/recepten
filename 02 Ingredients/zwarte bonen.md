@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - blik zwarte bonen
+  - black beans
+  - can of black beans
 ---
 
 ## Eigenschappen

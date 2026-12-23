@@ -39,17 +39,17 @@ status: processed
 - 1 zakje [[saffraan]]poeder (0,1 g) of ½ theelepel [[saffraan]]draadjes
 - 85 g ongezouten [[boter]]
 - 255 ml verse [[room]] of slag[[room]]
-- 55 g [[parmigiano reggiano]] of grana, geraspt (of vegetarische parmezaan)
+- 55 g [[parmezaanse kaas]] of grana, geraspt (of vegetarische parmezaan)
 - 1 biologische onbehandelde [[citroen]] (voor rasp en sap)
 - verse [[basilicum]]blaadjes of peterselie (optioneel)
 - [[zout]] (voor het kookwater en naar smaak)
-- versgemalen [[zwarte peper]] naar smaak
+- versgemalen [[peper|zwarte peper]] naar smaak
 
 ## Bereiding
 1. Zet een grote pan water op voor de pasta. Voeg [[zout]] toe zodra het water kookt en breng opnieuw aan de kook. Week ondertussen de [[saffraan]]draadjes 15-20 minuten in warm water, of los het [[saffraan]]poeder op in een beetje warm water.
 2. Smelt twee derde van de [[boter]] in een grote koekenpan die groot genoeg is om de pasta in te mengen. Voeg het grootste deel van de [[citroen]]rasp en wat [[citroen]]sap toe. Zodra je de [[citroen]]geur ruikt, voeg je het [[saffraan]]water toe. Laat dit op zeer laag vuur sudderen terwijl je de pasta kookt.
 3. Kook de [[tagliolini]] al dente (voor verse pasta meestal 2-3 minuten). Bewaar een kopje kookwater en giet de pasta af. Voeg de pasta toe aan de [[saffraan]]saus en schep alles snel door elkaar zodat de [[saffraan]] alle pasta linten kleurt.
-4. Voeg de [[room]] toe en meng alles goed door elkaar. Voeg vervolgens de geraspte kaas en de resterende [[boter]] toe. Breng op smaak met [[zout]] en versgemalen [[zwarte peper]]. Blijf de pasta zachtjes omscheppen op zeer laag vuur totdat de [[boter]] en kaas gesmolten zijn. Als de saus te droog lijkt, voeg dan wat pasta kookwater of extra [[room]] toe.
+4. Voeg de [[room]] toe en meng alles goed door elkaar. Voeg vervolgens de geraspte kaas en de resterende [[boter]] toe. Breng op smaak met [[zout]] en versgemalen [[peper|zwarte peper]]. Blijf de pasta zachtjes omscheppen op zeer laag vuur totdat de [[boter]] en kaas gesmolten zijn. Als de saus te droog lijkt, voeg dan wat pasta kookwater of extra [[room]] toe.
 5. Serveer direct met verse [[basilicum]] of peterselie (optioneel), extra [[citroen]]rasp en extra geraspte kaas naar wens.
 
 ## Notities

@@ -34,7 +34,7 @@ tags:
 ## Ingrediënten
 - 5 eend- of kippeneieren
 - 2 eetlepels [[olie]]
-- 3 eetlepels gehakte [[uien]]
+- 3 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]
 - 2 eetlepels [[tomatenpuree]]
@@ -46,8 +46,8 @@ tags:
 2. Meng de gehakte uien, [[knoflook]], [[sambal oelek]], [[tomatenpuree]] en [[zout]] tot een pasta.
 3. Fruit de pasta in 2 eetlepels [[olie]]. Voeg eventueel een klein kopje [[water]] toe om er een saus van te maken.
 4. Doe de gepelde eieren in de pan en laat ze een paar minuten meesudderen, of bak ze kort mee met de platte kant naar beneden.
-5. Haal de [[eieren]] uit de pan, snijd ze doormidden en leg ze met de platte of bolle kant naar boven op een schaal.
-6. Giet de saus over de [[eieren]] en serveer.
+5. Haal de [[ei|eieren]] uit de pan, snijd ze doormidden en leg ze met de platte of bolle kant naar boven op een schaal.
+6. Giet de saus over de [[ei|eieren]] en serveer.
 
 ## Notities
 

@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - maïzena
+  - cornstarch
+  - corn starch
+  - cornflour
 ---
 
 ## Eigenschappen

@@ -37,13 +37,13 @@ status: processed
 - 250-300 gram [[boerenkool]]
 - 8 [[ansjovis]]
 - 1 eetlepel [[ansjovisolie]] (uit het potje)
-- 5 [[cherrytomaatjes]]
+- 5 [[kerstomaatjes|cherrytomaatjes]]
 - 1 teentje [[knoflook]]
 - 1 kleine ui
 - 1/2 [[chilipeper]]
 - 1 theelepel [[laos]] (galangal)
 - 1 [[salamblad]] (Aziatisch laurierblad)
-- 1/2 stengel [[citroengras]]
+- 1/2 stengel [[sereh|citroengras]]
 - 2 espressokopjes [[water]]
 
 ## Bereiding
@@ -51,9 +51,9 @@ status: processed
 2. Maal de ui, [[knoflook]], [[laos]] en [[chilipeper]] fijn in de vijzel tot een bumbu.
 3. Bak 8 [[ansjovis]] in de olie uit het potje in de pan.
 4. Bak de gemalen bumbu mee in de pan met de [[ansjovis]].
-5. Voeg het [[citroengras]] en het [[salamblad]] toe.
+5. Voeg het [[sereh|citroengras]] en het [[salamblad]] toe.
 6. Voeg twee espressokopjes [[water]] toe.
-7. Voeg de [[cherrytomaatjes]] (in stukjes) toe en bak mee.
+7. Voeg de [[kerstomaatjes|cherrytomaatjes]] (in stukjes) toe en bak mee.
 8. Voeg de [[boerenkool]] toe en laat op laag vuur minstens 15 minuten sudderen.
 9. Proef minimaal 2 keer tijdens het sudderen om te controleren of alles gaar is.
 

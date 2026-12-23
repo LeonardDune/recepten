@@ -40,8 +40,8 @@ status: processed
 - 2 eetlepels [[azijn]]
 - 3 eetlepels gehakte uien
 - 2 gehakte teentjes [[knoflook]]
-- 2 theelepels [[sambal ulek]]
-- 4 geroosterde [[kemirie]]s (kaarsnoten)
+- 2 theelepels [[sambal oelek]]
+- 4 geroosterde [[kemirinoten|kemirie]]s (kaarsnoten)
 - 2 theelepels [[gemberpoeder]]
 - 1 theelepel kunjit ([[kurkuma]])
 - 2 eetlepels asem ([[tamarinde]]) water, gemaakt van een stuk asem ter grootte van een walnoot
@@ -50,7 +50,7 @@ status: processed
 
 ## Bereiding
 1. Maak de vis schoon en wrijf hem in met een pasta van asem ([[tamarinde]]) en [[zout]].
-2. Maal uien, [[knoflook]], sambal, [[kemirie]]s, [[gemberpoeder]] en kunjit tot een pasta (bumbu) met een vijzel of keukenmachine.
+2. Maal uien, [[knoflook]], sambal, [[kemirinoten|kemirie]]s, [[gemberpoeder]] en kunjit tot een pasta (bumbu) met een vijzel of keukenmachine.
 3. Fruit de bumbu in de [[olie]] tot alle smaken goed vrijkomen.
 4. Leg de vis op de gebakken bumbu in de pan en voeg de twee eetlepels [[azijn]] toe.
 5. Dek de pan af en laat de vis 10 minuten sudderen op laag vuur.

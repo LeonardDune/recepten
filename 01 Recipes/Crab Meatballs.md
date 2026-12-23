@@ -31,7 +31,7 @@ tags:
 
 ## Ingrediënten
 - 1 klein blikje [[krab]]vlees
-- 100 gram [[champignons]]
+- 100 gram [[champignon|champignons]]
 - 200 gram gehakte [[prei]]
 - 1 grote gekookte [[aardappel]]
 - 1 [[ei]]
@@ -43,8 +43,8 @@ tags:
 - [[vetsin]] (mononatriumglutamaat)
 
 ## Bereiding
-1. Hak de [[champignons]] en [[prei]] zo fijn mogelijk.
-2. Meng de gehakte [[champignons]] en [[prei]] met het [[krab]]vlees, gepureerde [[aardappel]], geklopt [[ei]], [[zout]], [[peper]], [[knoflook]]sap en [[vetsin]].
+1. Hak de [[champignon|champignons]] en [[prei]] zo fijn mogelijk.
+2. Meng de gehakte [[champignon|champignons]] en [[prei]] met het [[krab]]vlees, gepureerde [[aardappel]], geklopt [[ei]], [[zout]], [[peper]], [[knoflook]]sap en [[vetsin]].
 3. Draai het mengsel tot kleine balletjes ter grootte van een walnoot.
 4. Rol de balletjes door het [[paneermeel]].
 5. Bak de balletjes in [[olie]] tot ze goudbruin zijn.

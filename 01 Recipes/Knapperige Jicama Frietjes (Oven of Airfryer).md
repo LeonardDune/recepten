@@ -42,7 +42,7 @@ tags:
 - 2 kleine tot middelgrote [[jicama]]'s, geschild en in gelijkmatige frietjes gesneden
 - 80 ml [[water]]
 - 3 eetlepels [[olijfolie]]
-- 1 theelepel [[gerookt paprikapoeder]]
+- 1 theelepel [[gerookte paprikapoeder]]
 - ½ theelepel koosjer [[zout]]
 - ½ theelepel [[knoflookpoeder]]
 - Optioneel: grof zeezout en gehakte [[peterselie]], ter garnering

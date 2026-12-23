@@ -43,11 +43,11 @@ status: processed
 ## Ingrediënten
 - 100 gram [[rijstmeel]]
 - 20 gram [[tapiocameel]]
-- 5 gram [[jeruk purut blaadjes]] (kaffir lime blad / citroenblad)
+- 5 gram [[jeruk purut]] (kaffir lime blad / citroenblad)
 - 4 [[kemirinoten]] (of twee theelepels kemiripasta)
 - 3 dikke [[knoflook]]tenen
 - 3 handen gepelde ongezouten [[pinda's]]
-- 3 cm [[koenjit]] (of 1 theelepel [[koenjit]]poeder)
+- 3 cm [[kurkuma|koenjit]] (of 1 theelepel [[kurkuma|koenjit]]poeder)
 - 1 ei
 - 1 theelepel [[kentjoer]] (of 3 cm verse [[kentjoer]])
 - 1,5 theelepel grove [[korianderzaad]] (ketoembar)
@@ -57,7 +57,7 @@ status: processed
 - frituurolie (zonnebloem)
 
 ## Bereiding
-1. Wrijf in de vijzel de [[koenjit]], [[kentjoer]], [[knoflook]], [[korianderzaad]], [[zout]] en [[kemirinoten]] fijn tot een dikke pasta (boemboe).
+1. Wrijf in de vijzel de [[kurkuma|koenjit]], [[kentjoer]], [[knoflook]], [[korianderzaad]], [[zout]] en [[kemirinoten]] fijn tot een dikke pasta (boemboe).
 2. Meng de rijst- en [[tapiocameel]] met de [[kokosmelk]] en het ei.
 3. Voeg de gewreven kruiden (boemboe) erbij en roer helemaal los.
 4. Meng beetje bij beetje het [[water]] erdoor. Het beslag moet best dun blijven.

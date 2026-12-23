@@ -38,13 +38,13 @@ status: processed
 - 3 el extra vergine [[olijfolie]]
 - 3 tl gehakte [[knoflook]]
 - 2 el gehakte [[peterselie]]
-- 400 g geïmporteerde Italiaanse [[pruimtomaten]] uit blik, grof gehakt, met sap
+- 400 g geïmporteerde Italiaanse [[gepelde tomaten|pruimtomaten]] uit blik, grof gehakt, met sap
 - gehakte hete [[rode peper]], naar smaak
 - 500 g [[pasta]], bij voorkeur [[spaghettini]]
 
 ## Bereiding
 1. Snijd de uiteinden van de [[aubergine]] af, snijd hem in plakken, bestrooi met [[zout]] en bak ze in [[plantaardige olie]] (het boek beschrijft de werkwijze uitgebreid op p. 380). Laat uitlekken op een rooster of op keukenpapier.
-2. Fruit de [[knoflook]] in de [[olijfolie]] in een pan op matig hoog vuur tot hij licht kleurt. Roer [[peterselie]], [[pruimtomaten]], [[rode peper]] en zout erdoor.
+2. Fruit de [[knoflook]] in de [[olijfolie]] in een pan op matig hoog vuur tot hij licht kleurt. Roer [[peterselie]], [[gepelde tomaten|pruimtomaten]], [[rode peper]] en zout erdoor.
 3. Zet het vuur lager en laat de saus ca. 25 minuten zachtjes sudderen tot de olie zich afscheidt en boven komt drijven.
 4. Snijd de gebakken aubergine in repen van 1 cm breed, roer ze door de saus en laat nog 2-3 minuten doorkoken. Proef op zout en rode peper.
 5. Kook intussen de [[spaghettini]] beetgaar en meng met de saus.

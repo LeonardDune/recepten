@@ -43,7 +43,7 @@ status: processed
 - 2 bijna rijpe [[appel]]s
 - 1/2 [[ananas]]
 - 100 gram [[kruisbessen]] (niet rijp) of 100 gram rode bessen
-- 2 theelepels [[sambal ulek]] of sambal trassi
+- 2 theelepels [[sambal oelek]] of sambal trassi
 - 2 tot 3 eetlepels geraspte Javaanse suiker (gula jawa)
 - 1 tot 2 eetlepels zoete sojasaus (kecap manis)
 - 1 tot 2 eetlepels water
@@ -52,7 +52,7 @@ status: processed
 
 ## Bereiding
 1. Wrijf de sambal samen met de suiker, het [[zout]] en de [[tamarinde]] tot een pasta.
-2. Voeg aan het einde de [[kecap manis]] en een beetje [[water]] toe aan de pasta.
+2. Voeg aan het einde de [[ketjap manis|kecap manis]] en een beetje [[water]] toe aan de pasta.
 3. Schil de vruchten en de [[komkommer]].
 4. Snijd de vruchten en de [[komkommer]] in stukken, behalve de [[kruisbessen]].
 5. Meng de stukken fruit en groente door de saus.

@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - milk
+  - semi-skimmed milk
+  - dash of milk
+  - schaaltje melk
 ---
 
 ## Eigenschappen

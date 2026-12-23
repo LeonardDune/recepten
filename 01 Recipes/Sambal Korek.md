@@ -36,18 +36,18 @@ status: processed
 
 ## Ingrediënten
 - 10 [[rawit]]
-- 1 [[madame-jeanette]]
-- 5 [[cherry tomaten]] (of 1 gewone tomaat)
+- 1 [[madame jeanette]]
+- 5 [[kerstomaatjes]] (of 1 gewone tomaat)
 - 3 teentjes [[knoflook]]
 - 1 kleine [[rode ui]] of grote sjalot
 - 1 theelepel [[zout]]
 - 1 theelepel [[peper]]
-- 1 theelepel [[trassi]]
+- 1 theelepel [[terasi]]
 - 2 eetlepels [[olie]]
 
 ## Bereiding
 1. Snijd alle ingrediënten in stukken zodat ze gemakkelijk fijn te malen zijn in de vijzel.
-2. Voeg suiker, [[zout]] en [[trassi]] toe en maal alles fijn totdat de sambal goed gemengd is (een grof stukje tomaat of [[knoflook]] is prima).
+2. Voeg suiker, [[zout]] en [[terasi]] toe en maal alles fijn totdat de sambal goed gemengd is (een grof stukje tomaat of [[knoflook]] is prima).
 3. Verhit twee eetlepels [[olie]] en giet deze over de sambal.
 4. Serveer de sambal korek in een kom, overgoten met de hete [[olie]].
 

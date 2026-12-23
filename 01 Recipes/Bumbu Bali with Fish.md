@@ -38,7 +38,7 @@ tags:
 - 1 kg [[kabeljauw]] of schelvisfilets
 - 6 eetlepels [[olie]]
 - 3 koppen [[water]]
-- 5 eetlepels gehakte [[uien]]
+- 5 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
 - 1 theelepel [[sambal terasi]] (chilisaus met garnalenpasta)
 - 2 theelepels gemalen [[gember]]
@@ -46,12 +46,12 @@ tags:
 - 1 klein blikje [[tomatenpuree]]
 - 2 stengels [[sereh]] (citroengras)
 - 1 [[salamblad]] (Aziatisch laurierblad)
-- 1 [[djeroek poeroet]] blad (kaffirlimoenblad)
+- 1 [[jeruk purut]] blad (kaffirlimoenblad)
 - [[zout]] naar smaak
 
 ## Bereiding
 1. Snijd de visfilets in 4 stukken.
-2. Verhit de [[olie]] in een pan en voeg de fijngewreven [[uien]], [[knoflook]], [[sambal terasi]], [[gember]] en [[laos]] toe samen met het [[salamblad]] en het [[djeroek poeroet]] blad.
+2. Verhit de [[olie]] in een pan en voeg de fijngewreven [[ui|uien]], [[knoflook]], [[sambal terasi]], [[gember]] en [[laos]] toe samen met het [[salamblad]] en het [[jeruk purut]] blad.
 3. Laat dit even sudderen en voeg dan de [[tomatenpuree]] en 2 tot 3 eetlepels [[water]] toe.
 4. Breng de saus aan de kook.
 5. Leg de rauwe visfilets direct in de saus en laat ze 1 tot 2 minuten sudderen totdat de vis net gaar is (net voordat hij begint te vlokken).

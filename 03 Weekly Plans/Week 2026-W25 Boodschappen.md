@@ -6,30 +6,30 @@ date_created: 2026-06-12
 # Boodschappen Week 25
 
 *Weekplan: [[Week 2026-W25]]*  
-*Recepten: [[Balinees Varkensvlees I (Lelawar Bali)]], [[Tagliolini met saffraan, citroen en boter]], [[Chicken from Menado (Ayam bumbu Menado)]], [[Acar Tofu]], [[Sambal Goreng Snow Peas]], [[Ananas prol - Indische wentelteefjes met ananas]], [[Pasta Carbonara met Asperges en Pecorino Kaas]], [[Acar Ikan - Indonesian Sour Fish with Vegetables]], [[Sambal Trassi]], [[Sayur Tumis with Cabbage]], [[Es Cendol or Dawet]]*
+*Recepten: [[Balinees Varkensvlees I (Lelawar Bali)]], [[Tagliolini met saffraan, citroen en boter]], [[Chicken from Menado (Ayam bumbu Menado)]], [[Acar Tofu]], [[Sambal Goreng Snow Peas]], [[Ananas prol - Indische wentelteefjes met ananas]], [[Pasta Carbonara met Asperges en Pecorino Kaas]], [[Acar Ikan - Indonesian Sour Fish with Vegetables]], [[sambal terasi]], [[Sayur Tumis with Cabbage]], [[Es Cendol or Dawet]]*
 
 ---
 
 **Groenten & Fruit**
 
 - [x] [[ananas]] (8 plakken)
-- [x] [[asperges]] (225 g)
+- [x] [[asperge|asperges]] (225 g)
 - [ ] [[bieslook]] (een bosje)
-- [x] [[chilipepers]] (4 stuks)
-- [ ] [[citroengras]] (3 stengels)
+- [x] [[chilipeper|chilipepers]] (4 stuks)
+- [ ] [[sereh|citroengras]] (3 stengels)
 - [ ] [[citroen]] (1 stuk)
 - [x] [[gember]] (een stuk)
 - [ ] [[groene lombok]] (5 stuks)
 - [ ] [[jeruk purut]] (10 blaadjes)
-- [ ] [[kencur]] (een stuk verse, plus kencurpoeder)
+- [ ] [[kentjoer]] (een stuk verse, plus kencurpoeder)
 - [x] [[komkommer]] (1 stuk)
 - [ ] [[kool]] (250 g)
 - [ ] [[prei]] (een stuk)
 - [ ] [[rode lombok]] (2 stuks)
-- [x] [[rode uien]] (400 g)
-- [ ] [[snow peas]] (250 g)
-- [x] [[tomaten]] (4 stuks)
-- [x] [[uien]] (6 stuks)
+- [x] [[rode ui|rode uien]] (400 g)
+- [ ] [[peultjes]] (250 g)
+- [x] [[tomaat|tomaten]] (4 stuks)
+- [x] [[ui|uien]] (6 stuks)
 
 **Vlees & Vis**
 
@@ -41,23 +41,23 @@ date_created: 2026-06-12
 **Zuivel & Eieren**
 
 - [ ] [[boter]] (200 g ongezouten)
-- [ ] [[eieren]] (9 stuks)
+- [ ] [[ei|eieren]] (9 stuks)
 - [ ] [[melk]] (2 dl)
-- [ ] [[parmigiano reggiano]] (55 g)
+- [ ] [[parmezaanse kaas]] (55 g)
 - [ ] Pecorino Romano kaas (80 ml geraspt, plus extra)
 - [ ] [[room]] (255 ml)
 
 **Droog & Conserven**
 
-- [ ] [[asem]] (20 g tamarinde)
+- [ ] [[tamarinde|asem]] (20 g tamarinde)
 - [ ] [[basterdsuiker]] (100 g)
 - [ ] [[bouillonblokje]] (1 stuk)
 - [ ] [[brood]] (8 sneetjes oud brood)
 - [ ] [[frituurolie]]
 - [ ] gula jawa (palmsuiker)
-- [ ] [[hun kwee flour]] (mungbonenmeel)
+- [ ] [[hun kwee meel]] (mungbonenmeel)
 - [ ] ijsblokjes
-- [ ] [[kemiri noten]] (8 stuks)
+- [ ] [[kemirinoten]] (8 stuks)
 - [ ] kokosmelk (1 blik)
 - [ ] [[kokosmeel]] (6 eetlepels geraspte kokos)
 - [ ] pandan extract
@@ -79,9 +79,9 @@ date_created: 2026-06-12
 - [ ] [[laos]] (galangal)
 - [ ] [[olie]]
 - [ ] [[peterselie]] (een bosje)
-- [ ] [[salam]] blad (1 blaadje)
+- [ ] [[salamblad]] blad (1 blaadje)
 - [ ] [[sambal terasi]]
 - [ ] [[terasi]] (garnalenpasta)
 - [ ] [[verse basilicum]] (een bosje)
 - [ ] [[zout]]
-- [ ] [[zwarte peper]]
+- [ ] [[peper|zwarte peper]]

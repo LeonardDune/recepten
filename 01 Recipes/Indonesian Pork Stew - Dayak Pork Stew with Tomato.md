@@ -47,11 +47,11 @@ status: processed
 - pepper
 
 ## Bereiding
-1. Snijd het vlees in blokjes en de [[tomaten]] in plakken.
+1. Snijd het vlees in blokjes en de [[tomaat|tomaten]] in plakken.
 2. Meng het vlees met [[bieslook]], uien, [[knoflook]], [[peper]], [[zout]], [[sambal oelek]] en [[citroensap]] en marineer het geheel een uur in de koelkast.
 3. Breng het [[water]] aan de kook en voeg het gemarineerde vlees toe.
 4. Laat het vlees zachtjes sudderen op laag vuur gedurende ongeveer 10 minuten.
-5. Voeg de [[tomaten]] toe en laat nog ongeveer 5 minuten sudderen totdat de [[tomaten]] zacht zijn.
+5. Voeg de [[tomaat|tomaten]] toe en laat nog ongeveer 5 minuten sudderen totdat de [[tomaat|tomaten]] zacht zijn.
 6. Serveer met witte rijst en een groentegerecht of acar.
 
 ## Notities

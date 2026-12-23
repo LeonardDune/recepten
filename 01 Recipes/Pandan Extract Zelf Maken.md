@@ -33,11 +33,11 @@ status: processed
 > Zelfgemaakt pandanextract van verse pandanbladeren (Pandanus amaryllifolius). Pandan staat bekend als de 'Vanille van Azië' en geeft een warme, nootachtige geur met vanilletonen. Het extract kleurt gerechten lichtgroen en geeft een diepe tropische smaak aan zoete en hartige gerechten.
 
 ## Ingrediënten
-- 5 verse [[pandanbladeren]]
+- 5 verse [[pandanblad|pandanbladeren]]
 - [[water]] (net genoeg voor de staafmixer)
 
 ## Bereiding
-1. Snij 5 [[pandanbladeren]] in stukjes van 1 cm.
+1. Snij 5 [[pandanblad|pandanbladeren]] in stukjes van 1 cm.
 2. Voeg net genoeg [[water]] toe zodat de staafmixer werkt en maal alles heel fijn tot gruis.
 3. Zeef de mix door een handdoek en knijp het goed uit. Het [[water]] is nu prachtig groen; dit is pandan[[water]].
 4. Wil je pandanextract maken, laat het pandan[[water]] dan minstens 24 uur staan.

@@ -35,17 +35,17 @@ status: processed
 ## Ingrediënten
 - 10 gesnipperde [[lombok]]s
 - 100 gram gesnipperde ui
-- 1 stuk [[asem]] ter grootte van 2 walnoten
+- 1 stuk [[tamarinde|asem]] ter grootte van 2 walnoten
 - 2 eetlepels [[javaanse suiker]]
 - 1 eetlepel [[olie]]
 - [[zout]]
 
 ## Bereiding
-1. Week de [[asem]] in 1 dl water.
-2. Wrijf de [[asem]] door een zeef en kook zachtjes op met de [[javaanse suiker]].
+1. Week de [[tamarinde|asem]] in 1 dl water.
+2. Wrijf de [[tamarinde|asem]] door een zeef en kook zachtjes op met de [[javaanse suiker]].
 3. Wrijf [[lombok]] en uien met het [[zout]] fijn.
 4. Fruit de [[lombok]] en uien in de [[olie]].
-5. Voeg als de uien geel zijn het [[asem]]-suikermengsel toe.
+5. Voeg als de uien geel zijn het [[tamarinde|asem]]-suikermengsel toe.
 6. Laat zachtjes doorkoken tot de massa dik wordt.
 
 ## Notities

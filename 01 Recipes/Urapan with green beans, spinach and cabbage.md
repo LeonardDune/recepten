@@ -47,12 +47,12 @@ status: processed
 - 2 tablespoons of chopped onions
 - 1 chopped clove of garlic
 - 1 teaspoon of [[sambal terasi]]
-- 0.5 teaspoon [[kencur]]
+- 0.5 teaspoon [[kentjoer]]
 - 1 kaffir lime leaf
 - salt
 
 ## Bereiding
-1. Rub onions, garlic, sambal, [[kencur]] and salt into a paste.
+1. Rub onions, garlic, sambal, [[kentjoer]] and salt into a paste.
 2. Bring the [[water]] to the boil, add the coconut cream and the spices.
 3. Let it cook until it starts to thicken and then stir in the grated coconut.
 4. In the meantime, cook the vegetables half-done with salt: first add the green beans to the pan, then add the cabbage cut in strips, after a minute or two add the spinach, and after 30 seconds add the bean sprouts and let simmer for another 30 seconds.

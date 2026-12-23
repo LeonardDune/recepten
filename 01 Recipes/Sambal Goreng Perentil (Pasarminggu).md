@@ -38,7 +38,7 @@ status: processed
 - 50 gram [[peultjes]]
 - 3 eetlepels gesneden ui
 - 2 teentjes gesneden [[knoflook]]
-- 1 theelepel [[sambal ulek]] (of één chilipeper en een snufje zout)
+- 1 theelepel [[sambal oelek]] (of één chilipeper en een snufje zout)
 - 1 ei
 - 1 theelepel [[laos]] (galangal)
 - 1 [[salamblad]] (Aziatisch laurierblad)

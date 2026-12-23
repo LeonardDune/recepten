@@ -2,10 +2,15 @@
 title: biefstuk
 tags:
   - ingredient
-category: 
+category: vlees
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - sirloin biefstuk
+  - beefsteaks
+  - beefsteak
+  - steak
 ---
 
 ## Eigenschappen

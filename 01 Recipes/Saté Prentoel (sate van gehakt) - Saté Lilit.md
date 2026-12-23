@@ -38,23 +38,23 @@ status: processed
 ## Ingrediënten
 - 1/2 kg [[rundergehakt]]
 - 1/10 blok [[santen]]
-- 1 eetlepel gesnipperde [[uien]]
+- 1 eetlepel gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal terasi]]
 - 1/2 theelepel [[laos]]
 - 1 theelepel [[ketoembar]]
 - 1/2 theelepel [[djinten]]
-- 1/2 theelepel [[koenjit]]
+- 1/2 theelepel [[kurkuma|koenjit]]
 - 1/2 theelepel [[gemberpoeder]]
 - mespuntje [[kentjoer]]
-- stukje [[asem]] ter grootte van een walnoot (ontpit en van vliezen ontdaan)
+- stukje [[tamarinde|asem]] ter grootte van een walnoot (ontpit en van vliezen ontdaan)
 - 1 spriet [[sereh]]
 - [[peper]]
 - [[zout]]
 
 ## Bereiding
 1. Wrijf eerst de [[sereh]] met het [[zout]] fijn.
-2. Wrijf daarna de andere kruiden fijn: [[uien]], [[knoflook]], sambal, [[laos]], [[ketoembar]], [[djinten]], [[koenjit]], [[gemberpoeder]], [[kentjoer]] en [[asem]] tot een brij.
+2. Wrijf daarna de andere kruiden fijn: [[ui|uien]], [[knoflook]], sambal, [[laos]], [[ketoembar]], [[djinten]], [[kurkuma|koenjit]], [[gemberpoeder]], [[kentjoer]] en [[tamarinde|asem]] tot een brij.
 3. Meng het gehakt goed door de kruidenbrij met de gesnipperde [[santen]].
 4. Kneed de massa tot de [[santen]]snippers geheel zijn opgelost en zich een stevige massa heeft gevormd.
 5. Maak ballen van het gehakt met een doorsnee van ongeveer 2,5 cm.

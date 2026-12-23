@@ -6,6 +6,12 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - pecorino kaas
+  - pecorino romano
+  - pecorino romano kaas
+  - romano kaas
+  - romano cheese
 ---
 
 ## Eigenschappen

@@ -6,6 +6,12 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - pandan extract
+  - pandan-extract
+  - druppels pandanextract
+  - pandan aroma
+  - pandan of andere kleurstof
 ---
 
 ## Eigenschappen

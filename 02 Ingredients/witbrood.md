@@ -6,6 +6,9 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - groot rond wit brood
+  - white bread
 ---
 
 ## Eigenschappen

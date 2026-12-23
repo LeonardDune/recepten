@@ -40,12 +40,12 @@ status: processed
 - 2 deciliter oil (sunflower deep-frying oil)
 - 3 cloves of garlic, shredded
 - 5 candlenuts, roasted
-- 1 teaspoon [[ketumbar]] (coriander powder)
+- 1 teaspoon [[ketoembar]] (coriander powder)
 - salt
 
 ## Bereiding
 1. Cut the [[tofu]] into slices of one thumb thickness.
-2. Grind the garlic, roasted candlenuts, [[ketumbar]] and salt into a paste using a mortar.
+2. Grind the garlic, roasted candlenuts, [[ketoembar]] and salt into a paste using a mortar.
 3. Mix the rice flour and [[water]] together into a smooth batter.
 4. Stir the spice paste (bumbu) through the rice flour batter.
 5. Dip the [[tofu]] slices into the batter and let them marinate for a minute, making sure they are completely covered.

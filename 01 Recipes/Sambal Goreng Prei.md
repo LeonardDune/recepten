@@ -52,9 +52,9 @@ status: processed
 3. Wrijf ui, [[knoflook]], sambal, en de [[laos]] met de suiker en het [[zout]] tot een brij. Gebruikt men [[sambal oelek]], dan ook de [[terasi]] meewrijven.
 4. Fruit dit alles in de [[olie]] tot de uien geel zijn.
 5. Voeg de [[prei]] toe en gaar een paar minuten mee tot ze slap is.
-6. Doe er vervolgens het blokje [[santen]] bij, de [[sereh]] en het [[salamblaadje]] en, als de massa erg droog is, een scheutje water.
+6. Doe er vervolgens het blokje [[santen]] bij, de [[sereh]] en het [[salamblad|salamblaadje]] en, als de massa erg droog is, een scheutje water.
 7. Laat het gerecht stoven tot de [[olie]] uit de [[santen]] komt, ongeveer 5 à 6 minuten. Zorg ervoor dat de [[prei]] niet helemaal gaar wordt.
-8. Verwijder voor het opdienen de [[sereh]] en het [[salamblaadje]].
+8. Verwijder voor het opdienen de [[sereh]] en het [[salamblad|salamblaadje]].
 
 ## Notities
 

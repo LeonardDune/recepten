@@ -36,7 +36,7 @@ status: processed
 ## Ingrediënten
 - 4 [[lekkerbekjes]] of overgebleven moten gebakken vis
 - 2 eetlepels [[olie]]
-- 3 eetlepels gesnipperde [[uien]]
+- 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[gemberpoeder]]
 - 1/2 theelepel [[kentjoer]]
@@ -45,8 +45,8 @@ status: processed
 - 2 eetlepels [[azijn]]
 
 ## Bereiding
-1. Wrijf [[uien]], [[knoflook]], [[gemberpoeder]], [[peperkorrels]] en [[kentjoer]] samen fijn.
-2. Bak het mengsel op in de [[olie]] tot de [[uien]] geel zijn.
+1. Wrijf [[ui|uien]], [[knoflook]], [[gemberpoeder]], [[peperkorrels]] en [[kentjoer]] samen fijn.
+2. Bak het mengsel op in de [[olie]] tot de [[ui|uien]] geel zijn.
 3. Maak het geheel af met de [[ketjap]], [[azijn]] en zo nodig wat water.
 4. Stoof hierin de [[lekkerbekjes]] even op tot ze warm zijn (15-20 minuten).
 

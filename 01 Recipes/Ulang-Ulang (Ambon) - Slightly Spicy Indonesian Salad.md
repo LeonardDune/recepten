@@ -42,7 +42,7 @@ status: processed
 - 1/2 [[komkommer]]
 - 100 gram [[taugé]] (bean sprouts)
 - 100 gram [[kool]]
-- 100 gram [[kenari noten]] (of amandelen, of een mix van zaden zoals pompoenpitten, havermout en zonnebloempitten)
+- 100 gram [[kenari|kenari noten]] (of amandelen, of een mix van zaden zoals pompoenpitten, havermout en zonnebloempitten)
 - 2 eetlepels [[azijn]]
 - 2 eetlepels gehakte ui
 - 2 teentjes [[knoflook]], fijngehakt

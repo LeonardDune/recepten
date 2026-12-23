@@ -35,15 +35,15 @@ status: processed
 ## Ingrediënten
 - 400 gram [[kokosmelk]], of los een 1/3 deel santen op in heet water
 - 400 gram [[zelfrijzend bakmeel]]
-- [[geraspte kokos]]
+- [[kokosrasp|geraspte kokos]]
 - [[zout]]
-- [[kleurstof]] (aroma pasta, bijv. rozen- en pandan/kokos aroma)
-- [[gula jawa]] (optioneel, stukje van 1x1 cm per broodje)
+- [[voedselkleurstof|kleurstof]] (aroma pasta, bijv. rozen- en pandan/kokos aroma)
+- [[javaanse suiker|gula jawa]] (optioneel, stukje van 1x1 cm per broodje)
 
 ## Bereiding
 1. Meng de [[kokosmelk]] en het [[zelfrijzend bakmeel]] tot een zacht deeg. Voeg meer bloem toe als het deeg nog plakkerig is.
-2. Kneed een handvol [[geraspte kokos]] door het deeg.
-3. Voeg de [[kleurstof]] (aroma pasta) toe.
+2. Kneed een handvol [[kokosrasp|geraspte kokos]] door het deeg.
+3. Voeg de [[voedselkleurstof|kleurstof]] (aroma pasta) toe.
 4. Snijd het deeg in 3 grote stukken en druppel een andere kleur op elk stuk (bijv. rozen- en pandan/kokos aroma). Meng het door het deeg, maar laat het gemarmerd (gevlekt).
 5. Gebruik een rijststomer of een pan met een stoommandje en breng genoeg water aan de kook.
 6. Verdeel het deeg in gelijke ballen van ongeveer 8 cm doorsnee.

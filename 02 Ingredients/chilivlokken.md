@@ -6,6 +6,13 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - chilivlok
+  - pepervlokken
+  - rode pepervlokken
+  - chilli flakes
+  - chili flakes
+  - red pepper flakes
 ---
 
 ## Eigenschappen

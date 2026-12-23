@@ -53,7 +53,7 @@ tags:
 - 1 tablespoon tomato paste
 - 1 small leek
 - 1.5 chili pepper
-- 1 teaspoon [[trassi]] (fermented shrimp paste)
+- 1 teaspoon [[terasi]] (fermented shrimp paste)
 - 6 cm fresh ginger
 - 2 tablespoon sweet soy sauce
 - 2 salam leaves (Asian bay leaves)
@@ -61,7 +61,7 @@ tags:
 
 ## Bereiding
 1. Snijd de [[varkensbuik]] in blokjes en bak ze in de pan zodat het vet vrijkomt.
-2. Doe voor de bumbu (kruidenpasta) [[knoflook]], 1,5 ui, grof gesneden [[gember]], [[chilipeper]] en [[trassi]] in de blender en maal fijn.
+2. Doe voor de bumbu (kruidenpasta) [[knoflook]], 1,5 ui, grof gesneden [[gember]], [[chilipeper]] en [[terasi]] in de blender en maal fijn.
 3. Fruit de bumbu samen met de stukjes [[varkensbuik]].
 4. Voeg de tomaten in stukken toe samen met de rest van de fijngesneden ui. Roerbak goed in de pan.
 5. Leg het [[kluifbeen]] en het [[rundvlees]] in de pan en voeg 1,5 liter water toe (of tot de rand van de pan).

@@ -6,6 +6,15 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - eidooiers
+  - eigeel
+  - eigelen
+  - eierdooiers
+  - egg yolk
+  - egg yolks
+koop_als: ei
+koop_per: 1
 ---
 
 ## Eigenschappen

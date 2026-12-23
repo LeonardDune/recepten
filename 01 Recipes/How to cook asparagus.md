@@ -36,14 +36,14 @@ status: processed
 > Leer hoe je asperges klaarmaakt en kookt met dit eenvoudige recept. De focus ligt op het roosteren van asperges in de oven, maar er worden ook andere methoden beschreven zoals koken, grillen, bakken in de pan en stomen. Asperges zijn seizoensgebonden en doorgaans beschikbaar van eind april tot juni.
 
 ## Ingrediënten
-- 400g [[asperges]]
+- 400g [[asperge|asperges]]
 - [[olijfolie]]
 - [[zout]] en peper
 
 ## Bereiding
 1. Verwarm de oven voor op 200C/180C hetelucht/gasstand 6.
-2. Breek de houtige uiteinden van de [[asperges]] af op de plek waar ze van nature breken.
-3. Leg de [[asperges]] op een bakplaat, besprenkel met olie en breng op smaak met [[zout]] en [[peper]].
+2. Breek de houtige uiteinden van de [[asperge|asperges]] af op de plek waar ze van nature breken.
+3. Leg de [[asperge|asperges]] op een bakplaat, besprenkel met olie en breng op smaak met [[zout]] en [[peper]].
 4. Rooster 12 minuten in de oven tot ze gaar zijn.
 
 ## Notities

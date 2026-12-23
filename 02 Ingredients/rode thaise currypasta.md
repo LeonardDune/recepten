@@ -6,6 +6,9 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - red thai curry paste
+  - thai red curry paste
 ---
 
 ## Eigenschappen

@@ -36,7 +36,7 @@ tags:
 ## Ingrediënten
 
 - 200 gram (1 cup) [[gele linzen]]
-- Grof [[zeezout]]
+- Grof [[zout|zeezout]]
 - 2 eetlepels vers [[citroensap]], plus wat extra
 - 4 eetlepels [[olijfolie]], plus wat extra
 - 4 teentjes [[knoflook]] (2 heel fijngeraspt, 2 in dunne schijfjes)

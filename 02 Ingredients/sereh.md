@@ -3,6 +3,15 @@ type: ingredient
 tags:
   - ingredient
   - cuisine/indonesisch
+aliases:
+  - citroengras
+  - lemongrass
+  - lemon grass
+  - lemongrass stalk
+  - spriet sereh
+  - "citroengras – heel laten"
+  - pinch of lemongrass
+winkelnaam: citroengras
 ---
 
 # Sereh

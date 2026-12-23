@@ -40,14 +40,14 @@ status: processed
 - 1,5 theelepel [[laos]]/galangal
 - 1 theelepel gemalen [[gember]]
 - 1 theelepel [[kurkuma]]
-- 0,5 theelepel [[kencur]] (Kaempferia galanga)
+- 0,5 theelepel [[kentjoer]] (Kaempferia galanga)
 - asem ([[tamarinde]]) ter grootte van een walnoot
 - [[zout]] naar smaak
 - 2 eetlepels [[water]]
 
 ## Bereiding
 1. Gebruik de [[kip]] in zijn geheel – snijd hem niet in kleinere stukken.
-2. Maak een tamarinpasta door de [[tamarinde]] te kneden met 2 eetlepels [[water]]. Wrijf het door een zeef en meng het vocht met de [[sambal terasi]], galangal, [[gember]], [[kurkuma]], [[zout]] en [[kencur]].
+2. Maak een tamarinpasta door de [[tamarinde]] te kneden met 2 eetlepels [[water]]. Wrijf het door een zeef en meng het vocht met de [[sambal terasi]], galangal, [[gember]], [[kurkuma]], [[zout]] en [[kentjoer]].
 3. Wrijf of smeer de [[kip]] goed in aan de buitenkant en aan de binnenkant met dit mengsel.
 4. Laat de [[kip]] minimaal een uur marineren (in de koelkast).
 5. Wikkel de gemarineerde [[kip]] in aluminiumfolie.

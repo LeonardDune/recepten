@@ -40,9 +40,9 @@ status: processed
 - 1 theelepel [[laos]] (galangal)
 - 1 dl asem ([[tamarinde]]) water gemaakt van een stuk asem ter grootte van een walnoot
 - 1 theelepel [[javaanse suiker]]
-- 1 stengel sereh ([[citroengras]])
-- 1 [[salam blad]] (Aziatisch laurierblad)
-- 2 in blokjes gesneden pudingbladeren (jeruk purut / [[citroenbladeren]])
+- 1 stengel sereh ([[sereh|citroengras]])
+- 1 [[salamblad]] (Aziatisch laurierblad)
+- 2 in blokjes gesneden pudingbladeren (jeruk purut / [[jeruk purut]])
 - 1/8 blok santen ([[kokosroom]])
 - 4 eetlepels [[olie]]
 - [[zout]] naar smaak
@@ -52,7 +52,7 @@ status: processed
 2. Bak het [[vlees]] aan in de [[olie]].
 3. Wrijf uien, [[knoflook]], sambal, [[laos]], suiker en [[zout]] samen tot een pasta.
 4. Voeg de kruidenpasta toe aan het [[vlees]] dat ongeveer 5 tot 6 minuten heeft gebakken en bak samen.
-5. Voeg het asemwater, het blok santen, de sereh, de [[citroenbladeren]] en het salamblad toe.
+5. Voeg het asemwater, het blok santen, de sereh, de [[jeruk purut]] en het salamblad toe.
 6. Laat alles samen sudderen totdat het [[vlees]] gaar is (voor varkens[[vlees]] ongeveer 10 minuten op middelhoog vuur).
 7. Haal de pan van het vuur en laat het [[vlees]] 5 minuten rusten in de pan voor het serveren.
 

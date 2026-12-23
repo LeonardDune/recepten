@@ -44,9 +44,9 @@ status: processed
 - 3 tenen [[knoflook]], grof gehakt
 - 60 ml droge [[witte wijn]]
 - 300 ml [[slagroom]]
-- 2 [[eieren]] + 1 [[eidooier]]
+- 2 [[ei|eieren]] + 1 [[eidooier]]
 - 2 tl gehakte [[tijm]]blaadjes
-- 2 el fijngesneden [[bladpeterselie]]
+- 2 el fijngesneden [[peterselie|bladpeterselie]]
 - 125 g geraspte [[gruyère]]
 - snuf versgemalen [[nootmuskaat]]
 - [[zout]] en [[peper]]
@@ -54,7 +54,7 @@ status: processed
 ### Gebakken paddenstoelen
 - 40 g [[boter]]
 - 2 tenen [[knoflook]], fijngehakt
-- 400 g gemengde [[paddenstoelen]] (bijv. [[kastanjechampignon|kastanjechampignons]] en [[shiitake]]), grote grof gehakt
+- 400 g gemengde [[paddenstoel|paddenstoelen]] (bijv. [[kastanjechampignon|kastanjechampignons]] en [[shiitake]]), grote grof gehakt
 - 60 ml droge [[witte wijn]]
 - 2 el fijngesneden [[peterselie]]
 
@@ -64,9 +64,9 @@ status: processed
 3. Rol intussen het [[Korstdeeg (Hartig)|korstdeeg]] op een met bloem bestoven werkvlak uit tot 5 mm dik en bekleed de vorm. Zet 15 minuten in de koelkast.
 4. Bekleed het deeg met bakpapier, vul met bakbonen of rauwe rijst en bak 15 minuten blind. Verwijder vulling en papier en bak nog 8 minuten goudbruin en gaar.
 5. Smelt de [[boter]] in een grote koekenpan op middelhoog tot hoog vuur. Roerbak [[prei]] en [[knoflook]] 3-4 minuten tot de prei gaar is. Voeg de [[witte wijn]] toe, laat 2-3 minuten inkoken en laat afkoelen.
-6. Pureer het pompoenvruchtvlees met het preimengsel, [[slagroom]], [[eieren]], [[eidooier]], [[tijm]] en [[bladpeterselie]] glad in de keukenmachine. Roer [[gruyère]], [[nootmuskaat]] en royaal zout en peper erdoor.
+6. Pureer het pompoenvruchtvlees met het preimengsel, [[slagroom]], [[ei|eieren]], [[eidooier]], [[tijm]] en [[peterselie|bladpeterselie]] glad in de keukenmachine. Roer [[gruyère]], [[nootmuskaat]] en royaal zout en peper erdoor.
 7. Giet het mengsel in de deegbodem en bak de taart 40-45 minuten tot de vulling stevig en goudbruin is.
-8. Paddenstoelen: verhit de boter in een koekenpan op middelhoog vuur. Roerbak [[knoflook]] en [[paddenstoelen]] 2-3 minuten tot ze geslonken zijn. Voeg de wijn toe en laat 2-3 minuten pruttelen tot die verdampt is en de paddenstoelen gaar zijn. Schep de [[peterselie]] erdoor.
+8. Paddenstoelen: verhit de boter in een koekenpan op middelhoog vuur. Roerbak [[knoflook]] en [[paddenstoel|paddenstoelen]] 2-3 minuten tot ze geslonken zijn. Voeg de wijn toe en laat 2-3 minuten pruttelen tot die verdampt is en de paddenstoelen gaar zijn. Schep de [[peterselie]] erdoor.
 9. Schep de paddenstoelen op de taart en serveer.
 
 ## Notities

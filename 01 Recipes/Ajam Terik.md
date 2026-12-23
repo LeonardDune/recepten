@@ -31,21 +31,21 @@ tags:
 
 ## Ingrediënten
 - 10 [[kippenpoten]]
-- 3 grote [[uien]]
+- 3 grote [[ui|uien]]
 - 5 grote tenen [[knoflook]]
 - 15 [[kemirinoten]]
 - 3 zakjes [[santen]] of half blok [[santen]]
 - 1 theelepel [[ketoembar]]
 - 1 theelepel [[djinten]]
 - halve theelepel [[zout]]
-- 1 tot 3 [[kippenbouillonblokjes]] (naar smaak)
+- 1 tot 3 [[kippenbouillonblokje|kippenbouillonblokjes]] (naar smaak)
 - [[zonnebloemolie]]
 - [[water]]
 
 ## Bereiding
 1. Smeer de [[kippenpoten]] in met het [[zout]].
 2. Rooster de [[kemirinoten]] (altijd roosteren, anders zijn ze licht giftig).
-3. Snij de [[uien]] fijn.
+3. Snij de [[ui|uien]] fijn.
 4. Maak een boemboe van de [[knoflook]], de [[kemirinoten]], de [[ketoembar]] en de [[djinten]].
 5. Schep de boemboe met de ui in een grote bak en meng goed.
 6. Leg de [[kippenpoten]] erin en laat ze marineren (minimaal een uur als je tijd hebt).

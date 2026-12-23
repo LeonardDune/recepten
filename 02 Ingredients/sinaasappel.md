@@ -6,6 +6,10 @@ category: fruit
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - sinaasappels
+  - orange
+  - oranges
 ---
 
 ## Eigenschappen

@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - panko paneermeel
+  - panko breadcrumbs
+  - japanese panko breadcrumbs
 ---
 
 ## Eigenschappen

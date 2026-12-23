@@ -37,10 +37,10 @@ status: processed
 - 1 grote [[komkommer]]
 - 1 dl [[water]]
 - 6 eetlepels [[azijn]]
-- 10 [[sjalotten]]
+- 10 [[sjalot|sjalotten]]
 - 3 gehakte [[knoflook]]teentjes
-- 10 [[lomboks]] (chilipepers)
-- 5 gepufte [[kemiries]] (kaarsnoten)
+- 10 [[lombok|lomboks]] (chilipepers)
+- 5 gepufte [[kemirinoten|kemiries]] (kaarsnoten)
 - 1 eetlepel [[suiker]]
 - 2 tl [[kurkuma]] of curcumine poeder
 - [[zout]]
@@ -48,10 +48,10 @@ status: processed
 ## Bereiding
 1. Schil de [[komkommer]], halveer hem in de lengte, verwijder de zaden en snijd elke helft in stukken van ongeveer 4 cm.
 2. Verwijder ook de zaden uit de chilipepers en snijd ze in de lengte in dunne reepjes.
-3. Schil de [[sjalotten]].
-4. Wrijf [[knoflook]], [[kemiries]], [[suiker]], [[kurkuma]] en [[zout]] tot een pasta.
+3. Schil de [[sjalot|sjalotten]].
+4. Wrijf [[knoflook]], [[kemirinoten|kemiries]], [[suiker]], [[kurkuma]] en [[zout]] tot een pasta.
 5. Breng [[water]] aan de kook met de [[azijn]], voeg de kruidenpasta toe en laat vijftien minuten op laag vuur sudderen.
-6. Voeg dan de [[sjalotten]] en de stukken [[komkommer]] toe.
+6. Voeg dan de [[sjalot|sjalotten]] en de stukken [[komkommer]] toe.
 7. Laat nog 2 minuten sudderen en serveer het gerecht.
 
 ## Notities

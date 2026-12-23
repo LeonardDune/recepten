@@ -48,7 +48,7 @@ status: processed
 
 ## Bereiding
 1. Verwarm de oven voor op 220 graden Celsius (boven- en onderwarmte, geen hetelucht). Laat de bakplaat opwarmen in de oven.
-2. Meng in een grote kom het [[zelfrijzend bakmeel]], suiker, [[boter]], [[zout]] en een theelepel [[zuiveringszout]] met een lepel of met de handen tot een korrelig, klonterig mengsel.
+2. Meng in een grote kom het [[zelfrijzend bakmeel]], suiker, [[boter]], [[zout]] en een theelepel [[baking soda|zuiveringszout]] met een lepel of met de handen tot een korrelig, klonterig mengsel.
 3. Meng het [[limoen]]sap met de [[wei]] (of melk). Zorg dat beide op kamertemperatuur zijn.
 4. Voeg in 3 keer het [[wei]]/[[limoen]]mengsel toe aan het bloemmengsel. Het deeg blijft plakkerig en erg nat.
 5. Haal het deeg uit de kom en vouw het met bebloemde handen ongeveer 3 keer. Druk voorzichtig aan zodat alle bloem goed wordt opgenomen. Echt kneden is niet nodig.

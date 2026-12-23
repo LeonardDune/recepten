@@ -35,7 +35,7 @@ status: processed
 ## Ingrediënten
 - 4 [[eiwit]]ten
 - 200 gram gewone [[suiker]] (50 gram per eiwit)
-- [[pandan extract]]
+- [[pandanextract]]
 
 ## Bereiding
 1. Verwarm de oven voor op 100 graden celsius (heteluchtoven), 110 graden (conventionele oven) of gas stand 1/4.

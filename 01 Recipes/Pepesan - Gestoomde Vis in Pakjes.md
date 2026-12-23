@@ -34,23 +34,23 @@ status: processed
 > Pepesan is een Indische klassieker: vispakketjes gevuld met een kruidig mengsel van uien, knoflook, sambal, laos en koenjit, gestoomd in aluminiumfolie of bananenblad. Simpel, smaakvol en prachtig om te serveren. Heerlijk met witte rijst.
 
 ## Ingrediënten
-- 1/4 kg [[kabeljauwfilets]]
+- 1/4 kg [[kabeljauw|kabeljauwfilets]]
 - 4 stukken [[aluminiumfolie]] van +/- 12x15 cm
 - 3 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]
 - 1 theelepel [[laos]]
-- 1 theelepel [[koenjit]]
-- 1 eetlepel [[asemwater]] (gemaakt met een stukje asem ter grootte van 1/2 walnoot)
+- 1 theelepel [[kurkuma|koenjit]]
+- 1 eetlepel [[tamarinde|asemwater]] (gemaakt met een stukje asem ter grootte van 1/2 walnoot)
 - 1 theelepel [[basilicum]]
 - [[zout]] naar smaak
 - [[citroensap]] naar smaak
 - een druppel [[olie]]
 
 ## Bereiding
-1. Snijd de [[kabeljauwfilets]] in 4 stukken.
+1. Snijd de [[kabeljauw|kabeljauwfilets]] in 4 stukken.
 2. Wrijf de stukken vis in met een weinig [[zout]] en besprenkel ze met een paar druppels [[citroensap]].
-3. Wrijf uien, [[knoflook]], sambal, [[laos]] en [[koenjit]] met elkaar tot een brij en vermeng dit met 1 eetlepel [[asemwater]].
+3. Wrijf uien, [[knoflook]], sambal, [[laos]] en [[kurkuma|koenjit]] met elkaar tot een brij en vermeng dit met 1 eetlepel [[tamarinde|asemwater]].
 4. Bestrijk de binnenkant van de stukken [[aluminiumfolie]] met wat [[olie]].
 5. Leg de stukken vis op de ge[[olie]]de [[aluminiumfolie]].
 6. Bedek de vis met het kruidenmengsel (boemboe) en leg eventueel verse [[basilicum]] bovenop.

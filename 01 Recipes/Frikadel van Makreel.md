@@ -32,11 +32,11 @@ status: processed
 
 ## Ingrediënten
 - 1 grote [[makreel]]
-- 2 grote gekookte [[aardappelen]]
+- 2 grote gekookte [[aardappel|aardappelen]]
 - 1 ei
 - 1 eetlepel [[boter]]
 - [[paneermeel]]
-- 3 eetlepels gesnipperde [[uien]]
+- 3 eetlepels gesnipperde [[ui|uien]]
 - 1 gesnipperd teentje [[knoflook]]
 - [[peper]]
 - [[zout]]
@@ -44,8 +44,8 @@ status: processed
 
 ## Bereiding
 1. Kook de vis gaar in water met [[zout]], verwijder vel en graten en hak het vlees fijn.
-2. Maak de gekookte [[aardappelen]] fijn.
-3. Meng het gehakte visvlees met de [[aardappelen]], [[uien]], [[knoflook]], [[peper]], [[zout]], het ei en enkele druppels [[citroensap]] door elkaar.
+2. Maak de gekookte [[aardappel|aardappelen]] fijn.
+3. Meng het gehakte visvlees met de [[aardappel|aardappelen]], [[ui|uien]], [[knoflook]], [[peper]], [[zout]], het ei en enkele druppels [[citroensap]] door elkaar.
 4. Voeg eventueel een paar eetlepels kookvocht toe zodat de mix niet te droog wordt.
 5. Doe de massa over in een vuurvaste schotel en strooi er wat [[paneermeel]] overheen.
 6. Schik een paar klontjes [[boter]] over de schotel.

@@ -35,7 +35,7 @@ status: processed
 
 ## Ingrediënten
 - 1/2 kg [[garnalen]] (bevroren, rauw)
-- 3 eetlepels gesneden [[uien]]
+- 3 eetlepels gesneden [[ui|uien]]
 - 1 teentje gesneden [[knoflook]]
 - 1 theelepel [[sambal terasi]] (of 1 theelepel sambal ulek en 1/2 theelepel terasi)
 - 1 theelepel laos
@@ -51,9 +51,9 @@ status: processed
 - 100 gram sojabonen (edamame), al gekookt
 
 ## Bereiding
-1. Voeg [[uien]], [[knoflook]], sambal, [[laos]], suiker en [[zout]] (1 theelepel) toe in de blender en meng tot een pasta, of wrijf dit in een vijzel tot een pasta.
-2. Fruit de pasta in de [[olie]] tot de [[uien]] geel zijn.
-3. Voeg de [[petehbonen]], citroengras, [[jeruk purut bladeren]], [[salamblad]] en [[santen]] toe.
+1. Voeg [[ui|uien]], [[knoflook]], sambal, [[laos]], suiker en [[zout]] (1 theelepel) toe in de blender en meng tot een pasta, of wrijf dit in een vijzel tot een pasta.
+2. Fruit de pasta in de [[olie]] tot de [[ui|uien]] geel zijn.
+3. Voeg de [[petehbonen]], citroengras, [[jeruk purut]], [[salamblad]] en [[santen]] toe.
 4. Giet een half kopje water erbij, breng aan de kook en laat minimaal 10 minuten sudderen (bij bevroren peteh). [[petehbonen]] uit blik hoeven minder lang te koken.
 5. Voeg de bevroren [[garnalen]] en de asem ([[tamarinde]]) toe en kook op middelhoog vuur, af en toe roerend, tot de [[garnalen]] roze worden.
 6. Voeg de (al gare) [[sojabonen]] toe.

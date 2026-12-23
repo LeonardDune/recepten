@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - chinese champignons
+  - chinese paddenstoelen
+  - dried chinese mushrooms
 ---
 
 ## Eigenschappen

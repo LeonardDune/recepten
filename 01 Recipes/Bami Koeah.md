@@ -41,13 +41,13 @@ tags:
 - 1/4 kg [[mie]]
 - 2 borststukken [[kip]] (+/- 500 gram)
 - 3 eetlepels rauwe [[ham]]
-- 1 eetlepel gedroogde [[chinese champignons]]
+- 1 eetlepel gedroogde [[gedroogde chinese paddenstoelen|chinese champignons]]
 - 100 gram [[prei]] (alleen het gele gedeelte)
 - 100 gram [[spitskool]]
 - 1,5 eetlepel [[maizena]]
 - 1 eetlepel soya (zoute [[ketjap]])
 - 2 eetlepels [[olie]]
-- 3/4 liter [[kippebouillon]]
+- 3/4 liter [[kippenbouillon]]
 - [[zout]] naar smaak
 
 ## Bereiding
@@ -61,7 +61,7 @@ tags:
 8. Maak de [[olie]] heet in een wok en bak de kool 2 à 3 minuten tot ze slap wordt.
 9. Voeg de [[prei]], c[[ham]]pignons en de helft van de [[ham]] toe en laat een minuut meebakken.
 10. Voeg de stukken [[kip]] toe en roerbak kort mee.
-11. Giet 3/4 liter [[kippebouillon]] (en eventueel het weekwater van de c[[ham]]pignons) erbij.
+11. Giet 3/4 liter [[kippenbouillon]] (en eventueel het weekwater van de c[[ham]]pignons) erbij.
 12. Maak de [[maizena]] aan met een weinig water en bind hiermee de saus.
 13. Breng op smaak met [[zout]]e [[ketjap]] en proef goed.
 14. Doe de [[mie]] in kommen of schaaltjes en giet de saus erover.

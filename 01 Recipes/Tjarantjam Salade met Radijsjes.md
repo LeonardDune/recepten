@@ -40,7 +40,7 @@ status: processed
 ## Ingrediënten
 - 100 gram [[taugé]]
 - 1/2 [[komkommer]]
-- 100 gram jonge [[worteltjes]] (of zoete aardappel in reepjes)
+- 100 gram jonge [[wortel|worteltjes]] (of zoete aardappel in reepjes)
 - 1/2 bosje radijsjes
 - 100 gram kokosmeel
 - 2 eetlepels gesnipperde santen (kokoscrème)
@@ -61,7 +61,7 @@ status: processed
 5. Voeg de gesnipperde [[santen]] (kokoscrème) toe en wrijf mee.
 6. Roer het [[kokosmeel]] door de kruidenmix.
 7. Voeg de [[tamarinde]] en het [[zout]] toe en meng goed. Voeg eventueel een theelepel suiker toe als je gewone [[tamarinde]] gebruikt.
-8. Schep de dikke saus goed door de rauwe groenten ([[komkommer]], [[radijsjes]], [[taugé]], [[worteltjes]] of [[zoete aardappel]]).
+8. Schep de dikke saus goed door de rauwe groenten ([[komkommer]], [[radijs|radijsjes]], [[taugé]], [[wortel|worteltjes]] of [[zoete aardappel]]).
 9. Proef op [[zout]] en zuur. Voeg eventueel enkele druppels [[citroensap]] toe.
 10. Voeg de verse Thaise [[basilicum]] toe en schep alles goed door zodat alle groenten bedekt zijn met de saus.
 11. Serveer direct.

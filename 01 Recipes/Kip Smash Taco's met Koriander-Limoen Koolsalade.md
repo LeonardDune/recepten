@@ -35,40 +35,40 @@ tags:
 **Voor de taco's**
 - 2 tl [[olijfolie]]
 - ½ middelgrote [[witte ui]], fijngehakt
-- 1 [[jalapeñopeper]], zonder steel en zaadjes, fijngehakt
+- 1 [[jalapeño]], zonder steel en zaadjes, fijngehakt
 - 2 teentjes [[knoflook]], fijngehakt
 - 80 ml gehakte [[koriander]]
-- 1 tl [[gemalen komijn]]
+- 1 tl [[djinten|gemalen komijn]]
 - 1 tl [[mexicaanse oregano]]
-- ½ tl [[chilipoeier]]
-- 450 g [[gehakt kippenvlees]]
+- ½ tl [[chilipoeder]]
+- 450 g [[kipgehakt|gehakt kippenvlees]]
 - 2 el [[limoensap]] (ongeveer 1 limoen)
-- 1½ tl [[koosjer zout]]
-- 8 kleine [[bloemtortilla's]] (15 cm, fajita-formaat)
+- 1½ tl [[zout|koosjer zout]]
+- 8 kleine [[bloemtortilla|bloemtortilla's]] (15 cm, fajita-formaat)
 - 2 el ongezouten [[boter]], verdeeld
-- 480 ml [[geraspte kaas]], verdeeld (Pepper Jack, Monterey Jack of cheddar)
+- 480 ml [[kaas|geraspte kaas]], verdeeld (Pepper Jack, Monterey Jack of cheddar)
 
 **Voor de koriander-limoen koolsalade**
 - 240 ml gewone vetvrije [[griekse yoghurt]]
 - 120 ml grof gehakte [[koriander]]
 - 2 el [[limoensap]] (ongeveer 1 limoen)
 - 1 teentje [[knoflook]]
-- 1 [[jalapeñopeper]], zonder steel en zaadjes
+- 1 [[jalapeño]], zonder steel en zaadjes
 - 2 tl [[honing]]
-- 1½ tl [[koosjer zout]]
-- ½ tl [[gemalen komijn]]
+- 1½ tl [[zout|koosjer zout]]
+- ½ tl [[djinten|gemalen komijn]]
 - 480 ml driekleurige [[koolsalade mix]]
 - 1 [[rode paprika]], zonder steel en zaadjes, in dunne reepjes
 
 ## Bereiding
-1. Verhit de [[olijfolie]] in een grote koekenpan op middelhoog vuur. Voeg de [[witte ui]] en [[jalapeñopeper]] toe en bak 5 minuten tot ze zacht zijn. Voeg de [[knoflook]] toe en bak nog 30 seconden tot het geurig is.
-2. Roer de [[koriander]], [[gemalen komijn]], [[mexicaanse oregano]] en [[chilipoeier]] erdoor en bak nog 2 tot 3 minuten.
-3. Doe alles over in een grote kom en voeg het [[gehakt kippenvlees]], het [[limoensap]] en het [[koosjer zout]] toe. Meng goed met een houten lepel of spatel.
-4. Beleg de [[bloemtortilla's]] door 2 tot 3 el van het kippenmengsel in een gelijkmatige laag over elke tortilla te smeren, tot aan de randen.
+1. Verhit de [[olijfolie]] in een grote koekenpan op middelhoog vuur. Voeg de [[witte ui]] en [[jalapeño]] toe en bak 5 minuten tot ze zacht zijn. Voeg de [[knoflook]] toe en bak nog 30 seconden tot het geurig is.
+2. Roer de [[koriander]], [[djinten|gemalen komijn]], [[mexicaanse oregano]] en [[chilipoeder]] erdoor en bak nog 2 tot 3 minuten.
+3. Doe alles over in een grote kom en voeg het [[kipgehakt|gehakt kippenvlees]], het [[limoensap]] en het [[zout|koosjer zout]] toe. Meng goed met een houten lepel of spatel.
+4. Beleg de [[bloemtortilla|bloemtortilla's]] door 2 tot 3 el van het kippenmengsel in een gelijkmatige laag over elke tortilla te smeren, tot aan de randen.
 5. Smelt een dun laagje [[boter]] in een aparte grote koekenpan. Leg de tortilla met de kippenkant naar beneden en bak 3 tot 5 minuten tot hij goudbruin en knapperig is. Druk plat met een burger-stamper, spatel of voorzichtig met je hand.
-6. Draai de tortilla om en bestrooi met wat [[geraspte kaas]]. Bak tot de tortilla warm en knapperig is en de kaas gesmolten is.
+6. Draai de tortilla om en bestrooi met wat [[kaas|geraspte kaas]]. Bak tot de tortilla warm en knapperig is en de kaas gesmolten is.
 7. Herhaal met de overige tortilla's en het kippenmengsel.
-8. Voor de koolsalade: doe de [[griekse yoghurt]], [[koriander]], [[limoensap]], [[knoflook]], [[jalapeñopeper]], [[honing]], [[koosjer zout]] en [[gemalen komijn]] in een kleine blender en blend tot een gladde saus.
+8. Voor de koolsalade: doe de [[griekse yoghurt]], [[koriander]], [[limoensap]], [[knoflook]], [[jalapeño]], [[honing]], [[zout|koosjer zout]] en [[djinten|gemalen komijn]] in een kleine blender en blend tot een gladde saus.
 9. Doe de [[koolsalade mix]], de reepjes [[rode paprika]] en de dressing in een grote kom. Schep goed door elkaar.
 10. Serveer de taco's direct met de koriander-limoen koolsalade erbovenop.
 

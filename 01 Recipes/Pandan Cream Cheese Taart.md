@@ -33,24 +33,24 @@ status: processed
 > Een lichte, puddingachtige pandan cheesecake gemaakt in een rijstkoker. Zonder extra boter en met slechts 50 gram suiker is dit een veel lichtere versie dan de traditionele cheesecake. De combinatie van pandan-extract, kokosmelk en roomkaas geeft een verrukkelijke, romige textuur.
 
 ## Ingrediënten
-- 2 [[eieren]]
-- 3 [[eiwitten]]
+- 2 [[ei|eieren]]
+- 3 [[eiwit|eiwitten]]
 - 200 gram [[roomkaas]]
 - 70 gram [[bloem]]
 - 150 milliliter [[kokosmelk]]
 - 50 gram [[suiker]]
 - 1 zakje [[vanillesuiker]] / 1 theelepel vanille-extract
 - 1/2 theelepel [[zout]]
-- 1 theelepel [[pandan-extract]]
-- 40 gram [[geraspte kokos]]
-- 20 gram grote [[kokosschaafsel]]
+- 1 theelepel [[pandanextract]]
+- 40 gram [[kokosrasp|geraspte kokos]]
+- 20 gram grote [[kokosrasp|kokosschaafsel]]
 - [[boter]] om de pan in te vetten
 - [[limoensap]]
 
 ## Bereiding
 1. Zorg dat alle ingrediënten op kamertemperatuur zijn.
-2. Klop de [[eiwitten]] in een superschone kom met schone gardes totdat ze stevig zijn. Voeg de helft van de [[suiker]] in twee porties toe en mix op hoge stand.
-3. Klop de twee hele [[eieren]] en voeg de rest van de [[suiker]], het [[zout]] en de [[vanillesuiker]] (of vanille-extract) toe.
+2. Klop de [[eiwit|eiwitten]] in een superschone kom met schone gardes totdat ze stevig zijn. Voeg de helft van de [[suiker]] in twee porties toe en mix op hoge stand.
+3. Klop de twee hele [[ei|eieren]] en voeg de rest van de [[suiker]], het [[zout]] en de [[vanillesuiker]] (of vanille-extract) toe.
 4. Voeg de [[roomkaas]] toe en klop erdoor.
 5. Voeg de [[kokosmelk]] toe en klop erdoor.
 6. Zeef de [[bloem]] in twee porties boven het beslag en schep het er voorzichtig met een spatel doorheen.
@@ -59,10 +59,10 @@ status: processed
 9. Vet de pan van de rijstkoker in met [[boter]].
 10. Giet het beslag in de rijstkoker en zet hem op cake-, dessert- of gewone rijststand.
 11. Laat de cake in totaal een uur garen, ook als de rijstkoker op warmtestand staat.
-12. Strooi meer dan de helft van de fijn[[geraspte kokos]] over de cake.
+12. Strooi meer dan de helft van de fijn[[kokosrasp|geraspte kokos]] over de cake.
 13. Laat de cake een half uur afkoelen in de kom op het aanrecht.
 14. Serveer meteen of zet 24 uur in de koelkast voor een stevigere taart.
-15. Serveer met de rest van de [[geraspte kokos]] en de grote [[kokosschaafsel]] erover.
+15. Serveer met de rest van de [[kokosrasp|geraspte kokos]] en de grote [[kokosrasp|kokosschaafsel]] erover.
 
 ## Notities
 

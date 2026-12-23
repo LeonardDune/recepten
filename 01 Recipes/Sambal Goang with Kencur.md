@@ -36,14 +36,14 @@ status: processed
 - 3 cloves of garlic
 - 8 [[rawit]]
 - 1 [[madame jeanette]]
-- 1/2 tsp [[kencur]]
+- 1/2 tsp [[kentjoer]]
 - 1/2 tsp of salt
 - 2 tablespoons of oil
 
 ## Bereiding
 1. Use plastic gloves to cut the [[rawit]] and Madame-jeanette.
 2. Deseed and take out the white part of the peppers to make the sambal less spicy.
-3. Chop the garlic and add everything, also the salt and [[kencur]], to the mortar and grind into a paste.
+3. Chop the garlic and add everything, also the salt and [[kentjoer]], to the mortar and grind into a paste.
 4. Add to a bowl.
 5. Heat up two tablespoons of oil and pour over the sambal.
 

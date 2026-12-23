@@ -6,6 +6,9 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - chocolade met een smaakje
+  - dark chocolate
 ---
 
 ## Eigenschappen

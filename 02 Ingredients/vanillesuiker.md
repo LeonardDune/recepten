@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - vanille suiker
+  - zakjes vanillesuiker
+  - twee zakjes vanillesuiker
+  - vanilla sugar
 ---
 
 ## Eigenschappen

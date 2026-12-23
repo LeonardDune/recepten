@@ -39,7 +39,7 @@ status: processed
 - 1 ei
 - [[kaneel]]
 - [[zout]]
-- Javaanse suiker ([[gula jawa]])
+- Javaanse suiker ([[javaanse suiker|gula jawa]])
 - [[kokosrasp]] (geraspte kokos)
 - [[suiker]]
 

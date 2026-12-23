@@ -13,7 +13,7 @@ date_created: 2026-05-26
 **Groenten & Fruit**
 
 - [x] [[basilicum]] (een bosje)
-- [ ] [[citroengras]] (6 stengels)
+- [ ] [[sereh|citroengras]] (6 stengels)
 - [x] [[courgette]] (450 g)
 - [x] [[gember]] (een stuk)
 - [x] [[knoflook]] (2 bollen)
@@ -21,7 +21,7 @@ date_created: 2026-05-26
 - [x] [[komkommer]] (1 stuk)
 - [x] [[koriander]] (2 bosjes)
 - [x] [[laos]] (een stuk)
-- [x] [[lenteuitjes]] (1 bosje)
+- [x] [[lente-ui|lenteuitjes]] (1 bosje)
 - [x] [[limoen]] (2 stuks)
 - [x] [[lombok]] (10 stuks)
 - [x] [[maïs]] (3 kolven)
@@ -31,10 +31,10 @@ date_created: 2026-05-26
 - [x] [[rode peper]] (4 stuks)
 - [x] [[rode ui]] (3 stuks)
 - [x] [[tijm]] (een takje)
-- [x] [[tomaten]] (2 stuks)
+- [x] [[tomaat|tomaten]] (2 stuks)
 - [x] [[taugé]] (100 g)
-- [x] [[uien]] (600 g)
-- [x] [[wortelen]] (200 g)
+- [x] [[ui|uien]] (600 g)
+- [x] [[wortel|wortelen]] (200 g)
 - [x] komkommer
 - [ ] edamame
 
@@ -55,7 +55,7 @@ date_created: 2026-05-26
 **Zuivel & Eieren**
 
 - [x] [[boter]] (2 eetlepels ongezouten)
-- [x] [[eieren]] (5 stuks)
+- [x] [[ei|eieren]] (5 stuks)
 - [x] [[geitenkaas]] (180 ml kruimels)
 - [x] [[melk]] (3 eetlepels)
 - [x] [[slagroom]] (120 ml)
@@ -66,29 +66,29 @@ date_created: 2026-05-26
 
 **Droog & Conserven**
 
-- [ ] [[asem]] (tamarinde, 1 potje)
+- [ ] [[tamarinde|asem]] (tamarinde, 1 potje)
 - [x] [[azijn]] (4 eetlepels)
 - [x] [[bloem]] (naar behoefte)
 - [x] [[frituurolie]]
-- [x] [[geraspte kokos]] (215 g)
-- [x] [[gula jawa]] (250 ml)
+- [x] [[kokosrasp|geraspte kokos]] (215 g)
+- [x] [[javaanse suiker|gula jawa]] (250 ml)
 - [x] [[kemirinoten]] (21 stuks)
 - [x] [[kidneybonen]] (1 blik, 400 g)
 - [x] [[kikkererwten]] (1 blik, 400 g)
 - [ ] [[kippenbouillon]] (240 ml)
 - [x] [[kokosmelk]] (1 blik)
-- [ ] [[marsala wijn]] (120 ml)
+- [ ] [[marsala]] (120 ml)
 - [x] [[olijfolie]] (60 ml)
-- [x] [[extra vierge olijfolie]] (80 ml)
+- [x] [[olijfolie|extra vierge olijfolie]] (80 ml)
 - [x] [[olie]] (naar behoefte)
 - [x] [[orzo]] (225 g)
-- [x] [[paddenstoelen]] (225–280 g gemengd)
-- [x] [[palmsuiker]]
-- [ ] [[pandan extract]]
+- [x] [[paddenstoel|paddenstoelen]] (225–280 g gemengd)
+- [x] [[javaanse suiker|palmsuiker]]
+- [ ] [[pandanextract]]
 - [x] [[rijstmeel]] (100 g)
-- [x] [[rozenstroop]]
+- [x] [[rozensiroop|rozenstroop]]
 - [x] [[santen]] (1 blok)
-- [x] [[stem gember]] (2 eetlepels gekonfijt)
+- [x] [[stemgember]] (2 eetlepels gekonfijt)
 - [x] [[suiker]] (200 g)
 - [x] [[tomatenpuree]] (1 blik)
 - [x] [[zwarte bonen]] (1 blik, 400 g)
@@ -102,18 +102,18 @@ date_created: 2026-05-26
 
 **Kruiden & Specerijen**
 
-- [ ] [[djeroek poeroet]] (4–5 blaadjes)
+- [ ] [[jeruk purut]] (4–5 blaadjes)
 - [x] [[djinten]] (komijn)
 - [x] [[gemberpoeder]]
 - [x] [[javaanse suiker]]
-- [x] [[jinten]]
+- [x] [[djinten]]
 - [ ] [[kentjoer]]
 - [x] [[ketoembar]]
-- [x] [[ketumbar]]
-- [x] [[koenjit]]
-- [x] [[kunjit]]
+- [x] [[ketoembar]]
+- [x] [[kurkuma|koenjit]]
 - [x] [[kurkuma]]
-- [x] [[laospoeder]]
+- [x] [[kurkuma]]
+- [x] [[laos|laospoeder]]
 - [x] [[peper]]
 - [x] [[peperkorrels]]
 - [x] [[sambal terasi]]

@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - coleslaw mix
+  - wortel- en koolsla mix
+  - "carrot & cabbage slaw mix"
+  - slaw mix
 ---
 
 ## Eigenschappen

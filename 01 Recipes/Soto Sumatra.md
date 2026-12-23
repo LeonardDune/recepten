@@ -35,9 +35,9 @@ status: processed
 
 ## Ingrediënten
 - 1 grote vette [[kip]] (niet bevroren)
-- 4 hardgekookte [[eieren]]
-- 2 grote gekookte [[aardappelen]]
-- 2 [[tomaten]]
+- 4 hardgekookte [[ei|eieren]]
+- 2 grote gekookte [[aardappel|aardappelen]]
+- 2 [[tomaat|tomaten]]
 - [[rijst]] voor 4 personen
 - 250 gram [[taugé]]
 - 1 grote [[citroen]] in partjes gesneden
@@ -67,17 +67,17 @@ status: processed
 
 ## Bereiding
 1. Maal de gehakte ui samen met de [[knoflook]], [[laos]], [[kurkuma]], [[nootmuskaat]] en [[karwijzaad]] tot een pasta.
-2. Breng de [[kip]] aan de kook met 2 liter water, [[zout]], [[peperkorrels]], het stuk [[gemberwortel]], de [[salam blaadjes]], het [[citroengras]], [[steranijs]], [[kaneel]], [[kardemom]]peulen en de [[kruidnagels]].
+2. Breng de [[kip]] aan de kook met 2 liter water, [[zout]], [[peperkorrels]], het stuk [[gember|gemberwortel]], de [[salamblad]], het [[sereh|citroengras]], [[steranijs]], [[kaneel]], [[kardemom]]peulen en de [[kruidnagel|kruidnagels]].
 3. Haal de [[kip]] eruit en verwijder het borstvlees, snijd dit in kleine stukjes en bak het samen met de gemalen kruiden.
 4. Fruit de kruidenpasta in wat [[olie]] en voeg toe aan de zachtjes sudderende bouillon. Laat dit nog een half uur zachtjes sudderen.
 5. Voeg de [[kokosmelk]] of [[santen]] toe.
 6. Verwijder nu het [[kip]]penvlees van de botten, pezen en minder aantrekkelijke stukjes en snijd het vlees in kleine stukjes die terug in de bouillon worden gedaan.
 7. Kook ondertussen de [[rijst]].
 8. Spoel de [[taugé]] onder de hete kraan, laat ze goed uitlekken.
-9. Snijd de [[aardappelen]] en verse [[tomaten]] in blokjes.
-10. Bak de rest van de uien in de [[olie]] goudbruin en knapperig en snijd ook de gepelde [[eieren]] in partjes.
+9. Snijd de [[aardappel|aardappelen]] en verse [[tomaat|tomaten]] in blokjes.
+10. Bak de rest van de uien in de [[olie]] goudbruin en knapperig en snijd ook de gepelde [[ei|eieren]] in partjes.
 11. Rangschik al deze apart bereide ingrediënten op kleine schaaltjes; doe hetzelfde met de gehakte [[bieslook]].
-12. Giet de bouillon met het [[kip]]penvlees in een terrine en serveer met [[rijst]], [[taugé]], [[aardappelen]], [[tomaten]], [[eieren]], uien, [[bieslook]] en [[emping]].
+12. Giet de bouillon met het [[kip]]penvlees in een terrine en serveer met [[rijst]], [[taugé]], [[aardappel|aardappelen]], [[tomaat|tomaten]], [[ei|eieren]], uien, [[bieslook]] en [[emping]].
 
 ## Notities
 

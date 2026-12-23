@@ -37,14 +37,14 @@ status: processed
 - 1 eetlepel gehakte ui
 - 2 fijngehakte teentjes [[knoflook]]
 - 1 theelepel [[javaanse suiker]]
-- 1/2 theelepel [[jinten]] (komijnpoeder)
-- 3 eetlepels zoete sojasaus ([[kecap manis]])
+- 1/2 theelepel [[djinten]] (komijnpoeder)
+- 3 eetlepels zoete sojasaus ([[ketjap manis|kecap manis]])
 - 2 eetlepels [[tamarinde]] (zoete [[tamarinde]] of gefiltreerde asem)
 - 2 eetlepels [[olie]]
 - eventueel een paar druppels [[citroensap]] of limoensap
 
 ## Bereiding
-1. Wrijf de ui, [[knoflook]], suiker en [[jinten]] tot een pasta.
+1. Wrijf de ui, [[knoflook]], suiker en [[djinten]] tot een pasta.
 2. Meng de pasta met de zoete sojasaus en de [[tamarinde]].
 3. Voeg de [[olie]] toe en meng goed.
 4. Proef de saus en voeg eventueel een paar druppels [[citroensap]] of limoensap toe voor de perfecte zoet-zure balans.

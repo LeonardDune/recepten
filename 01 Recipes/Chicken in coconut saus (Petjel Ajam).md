@@ -37,13 +37,13 @@ tags:
 - 1/4 blok [[santen]] (kokosroom)
 - 1/4 liter [[melk]]
 - 6 eetlepels [[olie]]
-- 5 eetlepels gehakte [[uien]]
+- 5 eetlepels gehakte [[ui|uien]]
 - 2 gesneden, van zaadjes ontdane [[lombok]]s (chilipepers)
 - [[zout]]
 
 ## Bereiding
 1. Snijd de [[kip]] in stukken, bestrooi met [[zout]] en bak in de [[olie]] goudbruin.
-2. Meng de gesneden [[uien]] en [[lombok]]s en voeg toe aan de [[kip]].
+2. Meng de gesneden [[ui|uien]] en [[lombok]]s en voeg toe aan de [[kip]].
 3. Breng de [[melk]] aan de kook met een beetje [[zout]] en laat het blok [[santen]] erin smelten, maar breng het niet aan de kook.
 4. Rooster de [[kokosrasp]] tot een egale gele kleur, zonder [[olie]], al roerend in een droge pan. Laat het niet verbranden.
 5. Roer de [[kokosrasp]] door de [[melk]] en [[santen]] en voeg dit mengsel toe aan de [[kip]].

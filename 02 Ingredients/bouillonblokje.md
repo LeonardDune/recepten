@@ -3,6 +3,10 @@ type: ingredient
 tags:
   - ingredient
   - cuisine/westers
+aliases:
+  - bouillonblokjes
+  - stock cube
+  - stock cubes
 ---
 
 # Bouillonblokje

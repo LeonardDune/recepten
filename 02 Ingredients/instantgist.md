@@ -6,6 +6,12 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - instant gist
+  - droge gist
+  - instant yeast
+  - dry yeast
+  - gedroogde gist
 ---
 
 ## Eigenschappen

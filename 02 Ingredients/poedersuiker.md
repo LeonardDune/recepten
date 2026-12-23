@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - icing sugar
+  - powdered sugar
+  - "confectioners' sugar"
 ---
 
 ## Eigenschappen

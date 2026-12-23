@@ -40,8 +40,8 @@ tags:
 ## Ingrediënten
 - 10 rode [[lombok]]s zonder pit
 - 1 teentje [[knoflook]]
-- 1 stukje [[asem]] ter grootte van 3 walnoten
-- 5 [[kemirie]]s (gepoft)
+- 1 stukje [[tamarinde|asem]] ter grootte van 3 walnoten
+- 5 [[kemirinoten|kemirie]]s (gepoft)
 - 1 theelepel [[terasi]]
 - 3 theelepels [[javaanse suiker]]
 - 1/2 theelepel [[ketoembar]]
@@ -50,8 +50,8 @@ tags:
 - [[zout]]
 
 ## Bereiding
-1. Haal de pitten uit de [[asem]].
-2. Wrijf [[asem]] met kemiri, [[terasi]], [[knoflook]], [[ketoembar]], [[laos]] en [[kentjoer]] met het [[zout]] en de helft van de suiker tot een brij.
+1. Haal de pitten uit de [[tamarinde|asem]].
+2. Wrijf [[tamarinde|asem]] met kemiri, [[terasi]], [[knoflook]], [[ketoembar]], [[laos]] en [[kentjoer]] met het [[zout]] en de helft van de suiker tot een brij.
 3. Voeg de fijngesneden [[lombok]] toe en wrijf deze mee.
 4. Wanneer alles tot een homogene massa is geworden, voeg de rest van de suiker toe en meng tot de suiker opgelost is. Niet alle suiker tegelijk toevoegen, dat geeft moeilijkheden met het wrijven.
 

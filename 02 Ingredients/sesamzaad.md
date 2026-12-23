@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - sesamzaadjes
+  - sesame seeds
+  - sesame seed
 ---
 
 ## Eigenschappen

@@ -39,23 +39,23 @@ status: processed
 - 1 ei (medium)
 - 3 eetlepels gesnipperde ui
 - 2 teentjes [[knoflook]], geraspt
-- 1 theelepel [[sambal ulek]]
-- 1 theelepel [[ketumbar]] (koriander poeder)
-- 1/2 theelepel [[jinten]] (komijn poeder)
+- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[ketoembar]] (koriander poeder)
+- 1/2 theelepel [[djinten]] (komijn poeder)
 - 1 theelepel [[javaanse suiker]]
 - 1 theelepel [[zout]]
-- [[verse koriander]], fijngehakt (optioneel, ter garnering)
+- [[koriander|verse koriander]], fijngehakt (optioneel, ter garnering)
 - [[serundeng]] (geroosterde kokosrasp, optioneel, ter garnering)
 - [[ketjap manis]] (zoete sojasaus, als condiment)
 
 ## Bereiding
 1. Kook de [[tempeh]] kort in een beetje water om hem te verzachten. Laat daarna afkoelen.
-2. Wrijf in een vijzel (cobek) de ui, [[knoflook]], [[sambal ulek]], [[ketumbar]], [[jinten]], [[javaanse suiker]] en [[zout]] tot een pasta (bumbu). Wrijf niet te fijn, zodat de ui de ballen luchtig houdt.
+2. Wrijf in een vijzel (cobek) de ui, [[knoflook]], [[sambal oelek]], [[ketoembar]], [[djinten]], [[javaanse suiker]] en [[zout]] tot een pasta (bumbu). Wrijf niet te fijn, zodat de ui de ballen luchtig houdt.
 3. Prak de afgekoelde [[tempeh]] fijn met je handen of een vork en meng de bumbu er goed doorheen samen met het ei. Het mengsel moet stevig maar plakkerig genoeg zijn om ballen van te vormen.
 4. Vorm kleine ballen ter grootte van een pingpongbal van het [[tempeh]]-mengsel.
 5. Verhit frituur[[olie]] in een kleine pan en frituur de ballen in porties van drie tegelijk gedurende ongeveer 1,5 minuut per keer, of tot ze mooi goudbruin en knapperig zijn. Frituur niet te veel tegelijk om afkoeling van de [[olie]] te voorkomen.
 6. Laat de gebakken [[tempeh]]ballen uitlekken op keukenpapier.
-7. Garneer eventueel met fijngehakte [[verse koriander]] en [[serundeng]]. Serveer met [[ketjap manis]] als condiment.
+7. Garneer eventueel met fijngehakte [[koriander|verse koriander]] en [[serundeng]]. Serveer met [[ketjap manis]] als condiment.
 
 ## Notities
 

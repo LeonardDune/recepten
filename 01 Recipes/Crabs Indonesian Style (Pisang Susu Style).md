@@ -34,23 +34,23 @@ tags:
 
 ## Ingrediënten
 - 4 middelgrote [[krab]]ben
-- 6 [[sjalotten]]
+- 6 [[sjalot|sjalotten]]
 - 3 teentjes [[knoflook]]
 - 4 cm verse [[gember]]
-- 2 [[rode pepers]]
+- 2 [[rode peper|rode pepers]]
 - 2 theelepels [[kurkuma]]
-- 1 theelepel [[zwarte peper]]
+- 1 theelepel [[peper|zwarte peper]]
 - sap van 1 [[limoen]]
 - verse [[koriander]]
 - 1 blik [[kokosmelk]]
-- 1 theelepel [[trassi]] (of andere garnalenpasta)
+- 1 theelepel [[terasi]] (of andere garnalenpasta)
 
 ## Bereiding
 1. Voeg een eetlepel [[zout]] toe aan water en breng aan de kook. Kook de [[krab]]ben op hoog vuur gedurende ongeveer 5 minuten per stuk.
 2. Spoel de [[krab]]ben af met koud water om het garen te stoppen. Bewaar wat van het kookwater voor de saus.
 3. Snijd de [[krab]]ben in grote stukken. Bewaar het vocht dat vrijkomt.
-4. Snijd de [[sjalotten]], [[knoflook]], [[gember]] en [[rode pepers]] fijn.
-5. Fruit de [[knoflook]], [[sjalotten]], [[rode pepers]] en [[gember]]. Voeg [[zwarte peper]] toe en aan het einde de [[kurkuma]]. Roer goed door zodat de bumbu een mooie gele kleur krijgt.
+4. Snijd de [[sjalot|sjalotten]], [[knoflook]], [[gember]] en [[rode peper|rode pepers]] fijn.
+5. Fruit de [[knoflook]], [[sjalot|sjalotten]], [[rode peper|rode pepers]] en [[gember]]. Voeg [[peper|zwarte peper]] toe en aan het einde de [[kurkuma]]. Roer goed door zodat de bumbu een mooie gele kleur krijgt.
 6. Voeg het uienmengsel toe aan de gehakte [[krab]] zodat de [[krab]] de smaken kan opnemen.
 7. Voeg een blik [[kokosmelk]] en wat van het kookwater toe zodat 1/3 van de pan gevuld is met vocht.
 8. Doe het deksel op de pan en kook op hoog vuur gedurende ongeveer 15 minuten, af en toe roeren.

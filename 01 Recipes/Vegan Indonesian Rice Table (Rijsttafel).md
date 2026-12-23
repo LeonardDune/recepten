@@ -32,16 +32,16 @@ status: processed
 > Een uitgebreide veganistische Indonesische rijsttafel bestaande uit 17 gerechten, samengesteld voor 40 personen. De rijsttafel is opgebouwd rondom usih of tempé en bevat een zorgvuldige balans van kleuren (wit, zwart, geel, rood, groen) en smaken. Trassi wordt vervangen door taotjo voor een veganistische umami-kick.
 
 ## Ingrediënten
-- [[tempé]] (100g per persoon)
+- [[tempeh]] (100g per persoon)
 - [[groenten]] (250g per persoon per dag, verdeeld over 4 gerechten)
-- [[kokos]]
+- [[kokosrasp|kokos]]
 - [[kruiden]] voor bumbu
-- [[tomaten]]
+- [[tomaat|tomaten]]
 - Aziatische [[basilicum]]
 - [[rijst]] (voor nasi kuning)
-- [[kunjit]] (kurkuma)
-- [[groene bonen]] (buncis)
-- [[peteh]] bonen
+- [[kurkuma]] (kurkuma)
+- [[sperziebonen|groene bonen]] (buncis)
+- [[petehbonen|peteh]] bonen
 - [[tofu]]
 - [[rijstmeel]]
 - [[fruit]] (voor rudjak manis)
@@ -59,10 +59,10 @@ status: processed
 ## Bereiding
 1. Stel het menu samen met aandacht voor kleur (wit, zwart, geel, rood, groen) en smaakbalans.
 2. Gebruik [[taotjo]] (gefermenteerde sojabonen) als vervanger voor trassi (garnalenpasta) voor een umami-smaak.
-3. Bereid usih of [[tempé]]: [[tempé]] gestoofd in een gekruide bumbu met [[kokos]].
-4. Bereid tomato lalab: romige [[tomaten]] met zoetzure [[sojasaus]].
+3. Bereid usih of [[tempeh]]: [[tempeh]] gestoofd in een gekruide bumbu met [[kokosrasp|kokos]].
+4. Bereid tomato lalab: romige [[tomaat|tomaten]] met zoetzure [[sojasaus]].
 5. Bereid tjarantjam salade: Indonesische salade met Aziatische [[basilicum]].
-6. Bereid nasi kuning: feestelijke gele [[rijst]] met [[kunjit]].
+6. Bereid nasi kuning: feestelijke gele [[rijst]] met [[kurkuma]].
 7. Bereid gado gado: geblancheerde [[groenten]] met pittige pindasaus.
 8. Bereid [[tofu]] goreng: krokant gebakken [[tofu]] gedoopt in [[rijstmeel]].
 9. Bereid rudjak manis: Indonesische [[fruit]]salade in pittige [[sojasaus]].
@@ -71,10 +71,10 @@ status: processed
 12. Bereid pindasaus voor over de gado gado of andere gerechten.
 13. Bereid sambal boet (milde sambal).
 14. Bereid sambal manis (licht pittige sambal met [[javaanse suiker]]).
-15. Bereid klepon: [[rijstmeel]]ballen gevuld met [[gula jawa]].
+15. Bereid klepon: [[rijstmeel]]ballen gevuld met [[javaanse suiker|gula jawa]].
 16. Bereid wingko babat: kleef[[rijstmeel]]koek.
 17. Serveer [[emping]] en [[cassave krupuk]] als alternatief voor garnalenkrupuk.
-18. Optioneel voor vegetariërs: voeg een pittige omelet gevuld met krokante [[kokos]] en gekookte eieren toe.
+18. Optioneel voor vegetariërs: voeg een pittige omelet gevuld met krokante [[kokosrasp|kokos]] en gekookte eieren toe.
 
 ## Notities
 

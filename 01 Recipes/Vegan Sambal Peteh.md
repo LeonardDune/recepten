@@ -35,24 +35,24 @@ status: processed
 > Een veganistische versie van sambal peteh, een Indonesische chilisalsa met petai bonen. In plaats van trassi (gefermenteerde garnalen) wordt miso gebruikt voor de umami-smaak. Heerlijk op een pindakaasboterham, eventueel met komkommer.
 
 ## Ingrediënten
-- 100 gram [[peteh bonen]]
-- 10 grote [[chilipepers]]
+- 100 gram [[petehbonen]]
+- 10 grote [[chilipeper|chilipepers]]
 - 3 teentjes [[knoflook]]
 - 3 [[rode ui]]en
 - 1 stengel [[sereh]] (citroengras)
-- 2 theelepels [[gula jawa]]
+- 2 theelepels [[javaanse suiker|gula jawa]]
 - 4 [[jeruk purut]] blaadjes
-- 3 theelepels [[asem]] (tamarinde)
-- 3 theelepels [[galangal]]
+- 3 theelepels [[tamarinde|asem]] (tamarinde)
+- 3 theelepels [[laos]]
 - 3 theelepels [[miso]]
 - 1 eetlepel [[olie]]
 
 ## Bereiding
 1. Hak de uien en [[knoflook]] fijn in een keukenmachine.
 2. Fruit de uien en [[knoflook]] in een pan met een eetlepel [[olie]].
-3. Hak de [[chilipepers]] fijn in de keukenmachine en voeg toe aan de pan.
-4. Voeg de [[jeruk purut]] blaadjes, [[galangal]], [[miso]], [[asem]] en [[sereh]] toe aan de pan.
-5. Bak alles goed door en voeg dan de [[peteh bonen]] toe.
+3. Hak de [[chilipeper|chilipepers]] fijn in de keukenmachine en voeg toe aan de pan.
+4. Voeg de [[jeruk purut]] blaadjes, [[laos]], [[miso]], [[tamarinde|asem]] en [[sereh]] toe aan de pan.
+5. Bak alles goed door en voeg dan de [[petehbonen]] toe.
 6. Laat alles sudderen op laag vuur gedurende 10 tot 15 minuten (eventueel met 1 à 2 eetlepels water) totdat de sambal donkerder van kleur wordt.
 7. Vul direct een grote jampot die je net uit kokend water hebt gehaald, zodat de pot vacuüm trekt. De sambal is minstens een maand houdbaar in de voorraadkast.
 

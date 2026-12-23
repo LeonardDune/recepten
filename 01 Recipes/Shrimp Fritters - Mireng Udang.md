@@ -37,10 +37,10 @@ status: processed
 - 50 gram [[rijstmeel]]
 - 1 dl [[water]]
 - 2 eetlepels gehakte ui
-- 1 theelepel [[korianderpoeder]] (ketumbar)
-- 1 theelepel [[kurkumapoeder]] (kunjit)
+- 1 theelepel [[ketoembar|korianderpoeder]] (ketumbar)
+- 1 theelepel [[kurkuma|kurkumapoeder]] (kunjit)
 - 1 theelepel gemalen [[gember]] (djahe)
-- 1 theelepel [[laospoeder]] (galangal)
+- 1 theelepel [[laos|laospoeder]] (galangal)
 - [[olie]]
 - [[zout]]
 

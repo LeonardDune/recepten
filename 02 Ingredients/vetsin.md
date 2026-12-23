@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - mononatriumglutamaat
+  - ve-tsin
+  - msg
 ---
 
 ## Eigenschappen

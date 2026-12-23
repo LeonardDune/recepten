@@ -38,10 +38,10 @@ status: processed
 
 ## Ingrediënten
 - 1/2 [[komkommer]]
-- 100 gram [[wortels]]
+- 100 gram [[wortel|wortels]]
 - 1 kop [[water]]
 - 100 gram [[kool]] (witte, groene of savooie[[kool]])
-- 100 gram [[sjalotten]] of kleine uien
+- 100 gram [[sjalot|sjalotten]] of kleine uien
 - 4-6 eetlepels [[azijn]]
 - 1 theelepel [[suiker]]
 - 8 gekneusd [[peperkorrels]]
@@ -49,7 +49,7 @@ status: processed
 
 ## Bereiding
 1. Breng [[water]] aan de kook met [[zout]], [[suiker]] en [[peperkorrels]].
-2. Voeg de in blokjes gesneden [[wortels]] toe en kook 6 tot 8 minuten.
+2. Voeg de in blokjes gesneden [[wortel|wortels]] toe en kook 6 tot 8 minuten.
 3. Voeg de [[azijn]] toe en roer de rest van de fijngehakte groenten erdoor.
 4. Laat het mengsel nog 2 minuten zachtjes sudderen.
 5. Serveer als bijgerecht.

@@ -37,19 +37,19 @@ status: processed
 
 ## Ingrediënten
 - 1 grote vette [[kip]] (niet uit de vriezer)
-- 4 hardgekookte [[eieren]]
-- 2 grote gekookte [[aardappelen]]
+- 4 hardgekookte [[ei|eieren]]
+- 2 grote gekookte [[aardappel|aardappelen]]
 - 250 gram [[taugé]]
 - 100 gram [[laksa]] (noedels)
 - 1/10 blok [[santen]] (kokosroom of kokosmelk)
 - 1 grote [[citroen]] in partjes gesneden
 - 10 eetlepels gehakte uien
 - 3 gehakte teentjes [[knoflook]]
-- 3 geroosterde [[kemirie]]s
-- 1 theelepel [[kencur]]
+- 3 geroosterde [[kemirinoten|kemirie]]s
+- 1 theelepel [[kentjoer]]
 - 3 theelepels [[laos]] (galangal)
 - 4 blaadjes [[jeruk purut]]
-- 4 stengels [[citroengras]]
+- 4 stengels [[sereh|citroengras]]
 - 3 eetlepels gehakte [[bieslook]]
 - 5 eetlepels gehakte [[selderij]]
 - 1/2 eetlepel [[peperkorrels]]
@@ -57,14 +57,14 @@ status: processed
 - [[zout]] naar smaak
 
 ## Bereiding
-1. Wrijf de uien samen met [[knoflook]], de geroosterde [[kemirie]]s, [[kencur]] en galangal tot een pasta.
-2. Kook de [[kip]] in 2 liter water met 2 eetlepels [[zout]], [[peperkorrels]], [[jeruk purut]] en [[citroengras]].
+1. Wrijf de uien samen met [[knoflook]], de geroosterde [[kemirinoten|kemirie]]s, [[kentjoer]] en galangal tot een pasta.
+2. Kook de [[kip]] in 2 liter water met 2 eetlepels [[zout]], [[peperkorrels]], [[jeruk purut]] en [[sereh|citroengras]].
 3. Wanneer het water kookt, voeg de fijngewreven kruidenpasta toe.
 4. Haal de [[kip]] na 45 minuten uit de soep en verwijder de botten. Verwijder ook de minder mooie delen.
 5. Snijd de rest van de [[kip]] in stukken en doe deze terug in de bouillon samen met het blok kokosroom.
 6. Breng alles opnieuw aan de kook en laat sudderen.
 7. Week de [[laksa]] en breng na 15 minuten aan de kook. Laat daarna uitlekken in een zeef.
-8. Pel de [[eieren]] en snijd ze in vieren. Snijd de gekookte [[aardappelen]] in blokjes.
+8. Pel de [[ei|eieren]] en snijd ze in vieren. Snijd de gekookte [[aardappel|aardappelen]] in blokjes.
 9. Spoel de [[taugé]] af met heet kraanwater.
 10. Schik alle voorbereide ingrediënten in kleine schaaltjes. Doe hetzelfde met de gehakte [[selderij]], [[bieslook]] en de rest van de uien.
 11. Bak de uien in de [[olie]] tot ze bruin en knapperig zijn.

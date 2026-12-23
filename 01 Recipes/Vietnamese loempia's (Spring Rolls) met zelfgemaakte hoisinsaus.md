@@ -43,7 +43,7 @@ status: processed
 - dunne [[rijstmie]]
 - romana [[sla]]
 - [[komkommer]]
-- [[lenteuitjes]]
+- [[lente-ui|lenteuitjes]]
 - [[taugé]]
 - [[koriander]]
 - [[munt]]

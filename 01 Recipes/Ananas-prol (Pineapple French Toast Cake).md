@@ -34,7 +34,7 @@ tags:
 ## Ingrediënten
 - 8 plakken [[ananas]] (vers of uit blik)
 - 8 sneetjes oud [[brood]]
-- 3 [[eieren]]
+- 3 [[ei|eieren]]
 - 100 gram fijne [[suiker]]
 - 2 dl [[melk]]
 - [[kaneel]] naar smaak
@@ -44,7 +44,7 @@ tags:
 1. Snijd een verse [[ananas]] in plakken en halveer ze. Verwijder het hart en bestrooi met 2 à 3 eetlepels [[suiker]] en wat [[kaneel]]. Laat uitlekken. Bij gebruik van [[ananas]] uit blik: bestrooi met [[kaneel]] en laat uitlekken.
 2. Klop 1 ei met 50 gram [[suiker]], [[kaneel]] en [[melk]]. Week de sneetjes [[brood]] in dit mengsel.
 3. Be[[boter]] een ovenvaste schaal. Leg een laag geweekt [[brood]] op de bodem, verdeel de [[ananas]]plakken erover en dek af met de resterende sneetjes geweekt [[brood]].
-4. Scheid 2 [[eieren]]. Klop de eidooiers met de resterende [[suiker]] (50 gram) door elkaar.
+4. Scheid 2 [[ei|eieren]]. Klop de eidooiers met de resterende [[suiker]] (50 gram) door elkaar.
 5. Klop de eiwitten in een vetvrije (metalen) kom stijf tot er pieken ontstaan.
 6. Spatel de eidooiers voorzichtig door het stijfgeklopte eiwit zodat het beslag luchtig blijft.
 7. Verdeel het beslag over het [[brood]] in de ovenschaal.

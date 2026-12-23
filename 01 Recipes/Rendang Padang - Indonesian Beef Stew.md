@@ -40,19 +40,19 @@ status: processed
 - 1 liter [[water]]
 - 5 eetlepels gehakte uien
 - 5 gehakte teentjes [[knoflook]]
-- 10 [[rode chilipeper]]s
+- 10 [[rode lombok|rode chilipeper]]s
 - 1/2 theelepel [[kurkuma]]
-- 1 theelepel [[galanga]]
-- 4 geroosterde [[kemirie]]s (kaarsnoten)
+- 1 theelepel [[laos]]
+- 4 geroosterde [[kemirinoten|kemirie]]s (kaarsnoten)
 - 1 theelepel gemalen [[gember]]
 - 1 stengel [[sereh]] (citroengras)
 - 2 [[salamblad]]en
-- 2 [[djeruk purut blad]]en
+- 2 [[jeruk purut|djeruk purut blad]]en
 - [[zout]] naar smaak
 
 ## Bereiding
 1. Snijd de chilipepers, verwijder de zaadjes en snijd ze in stukken. Voor minder pittig, week de pepers in warm [[water]] in plaats van de hoeveelheid te verminderen.
-2. Wrijf uien, [[knoflook]], chilipepers, [[kurkuma]], [[galanga]], geroosterde [[kemirie]]s, [[gember]]poeder en [[zout]] samen tot een fijne pasta in een vijzel (cobek).
+2. Wrijf uien, [[knoflook]], chilipepers, [[kurkuma]], [[laos]], geroosterde [[kemirinoten|kemirie]]s, [[gember]]poeder en [[zout]] samen tot een fijne pasta in een vijzel (cobek).
 3. Los de [[santen]] op in 1 liter kokend [[water]] in een zware pan.
 4. Voeg het specerijenmengsel, de citroengras en de verschillende bladeren toe aan het kokos[[water]].
 5. Snijd het [[rundvlees]] en de lever in grofweg gelijke blokjes en voeg toe aan de pan.

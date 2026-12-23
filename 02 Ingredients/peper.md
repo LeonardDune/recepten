@@ -6,6 +6,15 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - zwarte peper
+  - versgemalen zwarte peper
+  - gemalen peper
+  - pepper
+  - black pepper
+  - ground black pepper
+  - ground pepper
+winkelnaam: zwarte peper
 ---
 
 ## Eigenschappen

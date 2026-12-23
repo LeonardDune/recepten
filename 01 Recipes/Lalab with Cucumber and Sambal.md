@@ -35,7 +35,7 @@ status: processed
 
 ## Ingrediënten
 - 1 [[komkommer]]
-- [[sambal ulek]] of sambal terasi (garnalenpasta)
+- [[sambal oelek]] of sambal terasi (garnalenpasta)
 
 ## Bereiding
 1. Schil de [[komkommer]], snijd hem in de lengte doormidden en verwijder de zaadjes.

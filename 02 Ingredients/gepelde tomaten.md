@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - gecannede gepelde tomaten
+  - pruimtomaten
+  - peeled tomatoes
+  - canned tomatoes
 ---
 
 ## Eigenschappen

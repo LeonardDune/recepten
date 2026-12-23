@@ -38,7 +38,7 @@ status: processed
 
 ## Ingrediënten
 - 1/4 [[komkommer]]
-- 2 bijna rijpe [[appelen]]
+- 2 bijna rijpe [[appel|appelen]]
 - 1/2 [[ananas]]
 - 100 gram [[kruisbessen]] (niet te rijp) of 100 gram afgeritste aalbessen
 - 2 theelepels [[sambal oelek]] of sambal terasi

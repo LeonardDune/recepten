@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - gehakt kippenvlees
+  - kippengehakt
+  - ground chicken
 ---
 
 ## Eigenschappen

@@ -6,6 +6,13 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - donker bruine basterdsuiker
+  - donkerbruine basterdsuiker
+  - donkere bruine basterdsuiker
+  - donkerbruine suiker
+  - bruine suiker
+  - brown sugar
 ---
 
 ## Eigenschappen

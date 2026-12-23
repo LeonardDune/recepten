@@ -38,7 +38,7 @@ status: processed
 - [[tomaat]] (voor de lalab)
 - [[limoen]]
 - [[knoflook]]
-- [[trassi]]
+- [[terasi]]
 - [[sambal]] trassi
 - pittige ketjap saus
 
@@ -46,7 +46,7 @@ status: processed
 1. Bereid de nangka [[ketjap]] op dezelfde manier als babi [[ketjap]].
 2. Als je rauwe [[jackfruit]] uit de vriezer gebruikt, laat de stukjes ongeveer 15 minuten sudderen in de saus.
 3. Als je [[jackfruit]] uit blik gebruikt, laat de stukjes ongeveer 10 minuten sudderen in de saus.
-4. Voor de lalab: maak een dressing van pittige [[ketjap]], [[limoen]], [[knoflook]] en [[trassi]].
+4. Voor de lalab: maak een dressing van pittige [[ketjap]], [[limoen]], [[knoflook]] en [[terasi]].
 5. Serveer de lalab van [[tomaat]] als bijgerecht bij de nangka [[ketjap]].
 6. Het gerecht is de volgende dag het lekkerst.
 

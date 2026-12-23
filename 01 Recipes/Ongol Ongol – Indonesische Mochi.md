@@ -38,24 +38,24 @@ status: processed
 
 ## Ingrediënten
 - 100 gram [[tapiocameel]]
-- 25 gram [[ketanmeel]]
-- 100 gram [[gula jawa]]
+- 25 gram [[kleefrijstmeel]]
+- 100 gram [[javaanse suiker|gula jawa]]
 - 325 ml [[water]]
 - 3 eetlepels [[kokosmelk]]
 - 1/4 theelepel [[zout]]
 - 1 [[pandanblad]]
-- [[geraspte kokos]] (om door te rollen)
+- [[kokosrasp|geraspte kokos]] (om door te rollen)
 
 ## Bereiding
-1. Smelt de [[gula jawa]] met een beetje [[water]] en het [[pandanblad]] op laag vuur.
-2. Meng de [[tapiocameel]] en [[ketanmeel]] en voeg daar 3 eetlepels [[kokosmelk]] bij, het [[zout]] en de rest van het [[water]].
+1. Smelt de [[javaanse suiker|gula jawa]] met een beetje [[water]] en het [[pandanblad]] op laag vuur.
+2. Meng de [[tapiocameel]] en [[kleefrijstmeel]] en voeg daar 3 eetlepels [[kokosmelk]] bij, het [[zout]] en de rest van het [[water]].
 3. Laat het gesmolten suiker[[water]] 5 minuten afkoelen en giet het dan bij het beslag.
 4. Giet het mengsel terug in de pan en verwarm langzaam op laag vuur.
 5. Roer constant totdat het een dikke, kleverige pasta is geworden.
 6. Schep de pasta in een plastic bakje bekleed met bakpapier.
 7. Stoom het geheel 30 minuten.
 8. Laat afkoelen (bij voorkeur een nacht in de koelkast).
-9. Snij in blokjes en rol door de [[geraspte kokos]].
+9. Snij in blokjes en rol door de [[kokosrasp|geraspte kokos]].
 
 ## Notities
 

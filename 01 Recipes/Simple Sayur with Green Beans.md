@@ -39,14 +39,14 @@ status: processed
 - 400 gram [[sperziebonen]]
 - 3 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
-- 1/2 theelepel [[sambal ulek]]
+- 1/2 theelepel [[sambal oelek]]
 - 2 eetlepels [[olie]]
 - 1 [[bouillonblokje]] opgelost in 1/2 liter water (of overgebleven bouillon of jus)
 
 ## Bereiding
 1. Breek de [[sperziebonen]] in drieën.
 2. Verhit de [[olie]] in een pan en fruit de gehakte ui en [[knoflook]].
-3. Voeg de [[sambal ulek]] toe en roer goed door.
+3. Voeg de [[sambal oelek]] toe en roer goed door.
 4. Los het [[bouillonblokje]] op in 1/2 liter water en voeg dit toe aan de pan.
 5. Voeg de [[sperziebonen]] toe en laat ze minimaal 10 minuten koken totdat ze bijna gaar zijn.
 6. Zorg ervoor dat de bonen knapperig blijven en niet te gaar worden.

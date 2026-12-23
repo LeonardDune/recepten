@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - selderie
+  - selderijbladeren
+  - selderij of lente-ui
+  - celery
 ---
 
 ## Eigenschappen

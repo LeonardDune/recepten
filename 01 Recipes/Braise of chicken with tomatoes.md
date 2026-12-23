@@ -33,9 +33,9 @@ tags:
 ## Ingrediënten
 - 1 [[kip]] van ongeveer 1000 tot 1200 gram
 - 4 eetlepels [[boter]]
-- 5 eetlepels gehakte [[uien]]
+- 5 eetlepels gehakte [[ui|uien]]
 - 3 gehakte teentjes [[knoflook]]
-- 2 middelgrote [[tomaten]]
+- 2 middelgrote [[tomaat|tomaten]]
 - 3 eetlepels zoete [[sojasaus]]
 - [[peper]]
 - [[nootmuskaat]]
@@ -46,7 +46,7 @@ tags:
 2. Laat de [[kip]] een half uur marineren.
 3. Smelt de [[boter]] in een pan en bak de [[kip]] totdat deze goudbruin is.
 4. Voeg de uien en [[knoflook]] toe wanneer de [[kip]] nog 10 minuten nodig heeft.
-5. Snijd de [[tomaten]] in plakken en voeg ze toe aan de [[kip]].
+5. Snijd de [[tomaat|tomaten]] in plakken en voeg ze toe aan de [[kip]].
 6. Voeg een beetje water en [[sojasaus]] toe en laat op laag vuur sudderen gedurende 20-30 minuten.
 
 ## Notities

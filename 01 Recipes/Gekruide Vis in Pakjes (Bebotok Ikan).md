@@ -34,24 +34,24 @@ status: processed
 > Bebotok Ikan is een traditioneel Indonesisch gerecht waarbij gekruide kabeljauwfilets worden ingepakt in aluminiumfolie (of bananenblad) en gestoofd in een aromatische kruidenmix (boemboe) met santen. De vis wordt heerlijk mals en romig door de kokos, terwijl de djinten, ketoembar en asemwater een dieprijke smaak geven.
 
 ## Ingrediënten
-- 1/2 kg [[kabeljauwfilets]]
+- 1/2 kg [[kabeljauw|kabeljauwfilets]]
 - 1/10 blok [[santen]]
 - 1 dl [[water]]
 - 1 eetlepel [[olie]]
-- 3 eetlepels gesnipperde [[uien]]
+- 3 eetlepels gesnipperde [[ui|uien]]
 - 1 theelepel [[sambal oelek]]
 - 2 theelepels [[ketoembar]]
 - 1 theelepel [[djinten]]
 - 1 theelepel [[laos]]
-- 1 eetlepel [[asemwater]] (gemaakt met een stukje asem ter grootte van 1/2 walnoot)
+- 1 eetlepel [[tamarinde|asemwater]] (gemaakt met een stukje asem ter grootte van 1/2 walnoot)
 - [[zout]] naar smaak
 
 ## Bereiding
 1. Snijd 4 stukken aluminiumf[[olie]] van ongeveer 12x15 cm.
-2. Snijd de [[kabeljauwfilets]] in vier gelijke stukken en bestrooi ze met een weinig [[zout]].
-3. Wrijf de [[uien]], [[sambal oelek]], [[ketoembar]], [[djinten]] en [[laos]] samen tot een brij (boemboe).
+2. Snijd de [[kabeljauw|kabeljauwfilets]] in vier gelijke stukken en bestrooi ze met een weinig [[zout]].
+3. Wrijf de [[ui|uien]], [[sambal oelek]], [[ketoembar]], [[djinten]] en [[laos]] samen tot een brij (boemboe).
 4. Bak de boemboe even aan in de [[olie]] in een pan totdat het mengsel mooi donker kleurt.
-5. Voeg het [[asemwater]] toe en het blokje [[santen]], roer goed door. Voeg eventueel een scheutje [[water]] toe zodat de [[santen]] goed oplost. De boemboe moet een dikke consistentie hebben.
+5. Voeg het [[tamarinde|asemwater]] toe en het blokje [[santen]], roer goed door. Voeg eventueel een scheutje [[water]] toe zodat de [[santen]] goed oplost. De boemboe moet een dikke consistentie hebben.
 6. Leg de visfilets op een bedje van de boemboe en smeer ook de bovenkant van de filets in met de boemboe. Laat de kruiden even intrekken.
 7. Rasp de resterende [[santen]] fijn en snipper deze over de vis.
 8. Leg de vis op de aluminiumf[[olie]] en vouw de f[[olie]] dicht tot pakjes. Laat de pakjes eventueel een halfuur marineren.

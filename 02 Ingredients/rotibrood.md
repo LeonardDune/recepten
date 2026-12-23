@@ -6,6 +6,8 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - roti brood
 ---
 
 ## Eigenschappen

@@ -35,19 +35,19 @@ tags:
 - 100 gram gekookte [[garnalen]]
 - 100 gram [[kokosmeel]]
 - 3 eetlepels [[olie]]
-- 5 eetlepels gesnipperde [[uien]]
+- 5 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
-- 1 eetlepel [[asemwater]], gemaakt met een stukje [[asem]] ter grootte van een halve walnoot
+- 1 eetlepel [[tamarinde|asemwater]], gemaakt met een stukje [[tamarinde|asem]] ter grootte van een halve walnoot
 - [[peper]]
 
 ## Bereiding
 1. Rooster de [[kokosmeel]] droog in een pan zonder [[olie]], blijf bewegen tot de kleur verandert in een mooie zonnige kleur.
-2. Bak in dezelfde pan met wat [[olie]] de gesnipperde [[uien]] en [[knoflook]].
-3. Schep een deel van de gebakken [[uien]] uit de pan en bewaar voor garnering.
-4. Voeg de [[garnalen]] en het [[asemwater]] toe aan de pan met de resterende [[uien]].
+2. Bak in dezelfde pan met wat [[olie]] de gesnipperde [[ui|uien]] en [[knoflook]].
+3. Schep een deel van de gebakken [[ui|uien]] uit de pan en bewaar voor garnering.
+4. Voeg de [[garnalen]] en het [[tamarinde|asemwater]] toe aan de pan met de resterende [[ui|uien]].
 5. Laat alles droogbakken op middelhoog vuur, regelmatig omscheppend, totdat al het vocht verdwenen is en de [[garnalen]] beginnen te kleuren.
 6. Schep de drooggebakken [[garnalen]] uit de pan in een schaal en meng met de geroosterde [[kokosmeel]].
-7. Garneer met de apart gehouden gebakken [[uien]] en serveer met witte rijst en gado gado.
+7. Garneer met de apart gehouden gebakken [[ui|uien]] en serveer met witte rijst en gado gado.
 
 ## Notities
 

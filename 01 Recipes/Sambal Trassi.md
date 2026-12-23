@@ -38,7 +38,7 @@ tags:
 > Sambal Trassi (of Terasi) is een klassieke Indonesische chilisalsa gemaakt van chilipepers, zout en trassi (geconcentreerde garnalenpasta). De trassi geeft een sterke, visachtige smaak en geur die het gerecht een authentiek Aziatisch karakter geeft. De sambal kan grof (met vijzel) of glad (met staafmixer) worden bereid en is heerlijk als bijgerecht bij soep, babi kecap of rendang.
 
 ## Ingrediënten
-- 20 [[lomboks]] (chilipepers)
+- 20 [[lombok|lomboks]] (chilipepers)
 - 1/2 theelepel [[zout]]
 - 1 theelepel [[terasi]] (garnalenpasta)
 

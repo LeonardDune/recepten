@@ -36,7 +36,7 @@ status: processed
 
 ## Ingrediënten
 - 1/2 kg [[kool]] (witte, groene of savooie[[kool]])
-- 1/2 blok [[tahoe]] (of tempeh)
+- 1/2 blok [[tofu|tahoe]] (of tempeh)
 - 3/4 liter bouillon (restjes of van bouillonblokjes)
 - 1/6 blok santen (of 350 ml kokosmelk)
 - 1 eetlepel laksa, geweekt in lauwwarm water en in stukjes van 2 cm gesneden
@@ -55,12 +55,12 @@ status: processed
 
 ## Bereiding
 1. Breng de [[bouillon]] aan de kook.
-2. Rooster de [[kemiri]]'s in een droge pan.
-3. Maal de ui, [[knoflook]], [[sambal ulek]], [[laos]], [[kurkuma]], [[gemberpoeder]], [[koriander]], [[komijn]], [[javaanse suiker]] en geroosterde [[kemiri]]'s samen fijn tot een bumbu (pasta) in een vijzel.
+2. Rooster de [[kemirinoten|kemiri]]'s in een droge pan.
+3. Maal de ui, [[knoflook]], [[sambal oelek]], [[laos]], [[kurkuma]], [[gemberpoeder]], [[koriander]], [[djinten|komijn]], [[javaanse suiker]] en geroosterde [[kemirinoten|kemiri]]'s samen fijn tot een bumbu (pasta) in een vijzel.
 4. Voeg de bumbu en het blok [[santen]] (of [[kokosmelk]]) toe aan de [[bouillon]] en laat dit mengsel ongeveer 15 minuten trekken.
-5. Snijd de [[kool]] in grote stukken en de [[tahoe]] (of [[tempeh]]) in blokjes van circa 2 cm.
-6. Voeg de groenten en [[tahoe]]/[[tempeh]] toe aan de [[bouillon]] en kook ze mee. Doe de deksel op de pan zodat de groenten half koken en half stomen.
-7. Voeg na ongeveer 10 minuten het [[asem]]water en de goed uitgeknepen [[laksa]] toe.
+5. Snijd de [[kool]] in grote stukken en de [[tofu|tahoe]] (of [[tempeh]]) in blokjes van circa 2 cm.
+6. Voeg de groenten en [[tofu|tahoe]]/[[tempeh]] toe aan de [[bouillon]] en kook ze mee. Doe de deksel op de pan zodat de groenten half koken en half stomen.
+7. Voeg na ongeveer 10 minuten het [[tamarinde|asem]]water en de goed uitgeknepen [[laksa]] toe.
 8. Laat de sayur nog 6 tot 8 minuten zachtjes sudderen totdat de groenten al dente zijn.
 9. Proef en voeg indien nodig extra [[zout]] toe.
 10. Zet het vuur uit. De groenten garen nog iets na in de [[bouillon]].

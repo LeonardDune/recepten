@@ -38,7 +38,7 @@ tags:
 > Een licht, fris en gezond Indonesisch bijgerecht van tomaten bereid als sambal goreng met santen, sambal terasi en aromatische kruiden. Het gerecht is snel klaar en de santen bindt alle smaken samen. Gebaseerd op recept #44 uit Beb Vuyk's Groot Indonesisch kookboek.
 
 ## Ingrediënten
-- 1/4 kg [[tomaten]] (ongeveer 300 gram)
+- 1/4 kg [[tomaat|tomaten]] (ongeveer 300 gram)
 - 3 eetlepels gesneden ui
 - 1 teentje gesneden [[knoflook]]
 - 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek en 1/2 theelepel terasi)
@@ -52,14 +52,14 @@ tags:
 - 1 kopje water
 
 ## Bereiding
-1. Was de [[tomaten]] en snijd ze in vieren of zessen.
+1. Was de [[tomaat|tomaten]] en snijd ze in vieren of zessen.
 2. Wrijf ui, [[knoflook]], sambal en [[laos]] met de suiker en het [[zout]] samen tot een brij.
 3. Fruit de boemboe in de [[olie]] tot de uien geel zijn.
 4. Schenk er een kopje water bij en laat dit goed warm worden.
-5. Voeg het blokje [[santen]], de [[sereh]] en het [[salamblaadje]] toe.
-6. Doe nu pas de [[tomaten]] erdoor zodat ze niet kapot koken.
-7. Laat de [[tomaten]] een minuut of 2 mee pruttelen en haal dan snel van het vuur.
-8. Goed doorscheppen, verwijder de [[sereh]] en het [[salamblaadje]] en direct opdienen.
+5. Voeg het blokje [[santen]], de [[sereh]] en het [[salamblad|salamblaadje]] toe.
+6. Doe nu pas de [[tomaat|tomaten]] erdoor zodat ze niet kapot koken.
+7. Laat de [[tomaat|tomaten]] een minuut of 2 mee pruttelen en haal dan snel van het vuur.
+8. Goed doorscheppen, verwijder de [[sereh]] en het [[salamblad|salamblaadje]] en direct opdienen.
 
 ## Notities
 

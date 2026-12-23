@@ -32,11 +32,11 @@ tags:
 
 ## Ingrediënten
 - 1/2 kg [[mie]] (noodles)
-- 400 gram [[kippenvlees]]
-- 2 [[eieren]]
-- 2 eetlepels [[gedroogde garnalen]] of 50 gram verse [[garnalen]]
+- 400 gram [[kipfilet|kippenvlees]]
+- 2 [[ei|eieren]]
+- 2 eetlepels [[ebi|gedroogde garnalen]] of 50 gram verse [[garnalen]]
 - 6 eetlepels [[olie]]
-- 3 eetlepels gesnipperde [[uien]]
+- 3 eetlepels gesnipperde [[ui|uien]]
 - 3 gesnipperde teentjes [[knoflook]]
 - 1 grote, gesneden [[prei]]
 - 100 gram rauwe gesneden [[kool]]
@@ -51,11 +51,11 @@ tags:
 - [[zout]]
 
 ## Bereiding
-1. Week de [[gedroogde garnalen]] minimaal 1 uur.
-2. Bak de [[uien]] in de [[olie]] tot ze knapperig en bruin zijn.
-3. Maak een omelet van de [[eieren]] met [[zout]] en [[peper]] en snijd deze in dunne reepjes als hij afgekoeld is.
+1. Week de [[ebi|gedroogde garnalen]] minimaal 1 uur.
+2. Bak de [[ui|uien]] in de [[olie]] tot ze knapperig en bruin zijn.
+3. Maak een omelet van de [[ei|eieren]] met [[zout]] en [[peper]] en snijd deze in dunne reepjes als hij afgekoeld is.
 4. Kook de [[mie]] zoals beschreven op de verpakking.
-5. Snijd het [[kippenvlees]] in blokjes en bak het samen met de garnalen in de [[olie]] tot het vlees bruin is.
+5. Snijd het [[kipfilet|kippenvlees]] in blokjes en bak het samen met de garnalen in de [[olie]] tot het vlees bruin is.
 6. Voeg de [[prei]] en [[knoflook]] toe en bak dit een paar minuten mee.
 7. Bak de [[kool]], [[peultjes]] en [[taugé]] 1 tot 2 minuten mee, de groenten moeten knapperig blijven.
 8. Werk alle [[mie]] door het mengsel terwijl het vuur aan blijft totdat het hele gerecht goed doorverwarmd is.

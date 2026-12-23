@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - laurierblaadjes
+  - laurierbladeren
+  - bay leaf
+  - bay leaves
 ---
 
 ## Eigenschappen

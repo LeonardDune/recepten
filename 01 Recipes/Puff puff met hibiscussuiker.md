@@ -32,7 +32,7 @@ status: processed
 
 ## Ingrediënten
 - 250 gram [[bloem]]
-- 7 gram [[instant gist]]
+- 7 gram [[instantgist]]
 - 50 gram [[suiker]]
 - 1/4 theelepel [[zout]]
 - 1/8 theelepel [[nootmuskaat]]

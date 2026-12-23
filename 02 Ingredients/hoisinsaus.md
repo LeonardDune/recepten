@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - hoisin saus
+  - hoisin sauce
+  - hoisinsaus om te serveren
+  - home-made hoisin sauce
 ---
 
 ## Eigenschappen

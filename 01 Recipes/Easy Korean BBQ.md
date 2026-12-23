@@ -56,9 +56,9 @@ tags:
 - 5 theelepels [[sesamolie]]
 - 1 eetlepel [[suiker]]
 - 1 grote krop [[botersla]]
-- [[hoisin saus]]
-- [[sushi rijst]] (voor 4-5 personen)
-- [[sesamzaadjes]] als topping
+- [[hoisinsaus]]
+- [[sushirijst]] (voor 4-5 personen)
+- [[sesamzaad|sesamzaadjes]] als topping
 - [[courgette]] (optioneel)
 - 1 tl [[miso]]
 - 2 el [[mayonaise]]
@@ -68,7 +68,7 @@ tags:
 - Suiker (voor coleslaw)
 
 ## Bereiding
-1. Kook [[sushi rijst]] voor 4-5 personen.
+1. Kook [[sushirijst]] voor 4-5 personen.
 2. Maal ui, [[knoflook]], [[suiker]] en [[gember]] (in stukken) goed fijn in een vijzel, keukenmachine of staafmixer.
 3. Voeg de [[peer]] (gepureerd), de zoete [[sojasaus]], [[sesamolie]], chilipasta en het uitgeperste [[citroen]]sap toe en roer goed door.
 4. Snijd al het vlees in reepjes (je kunt een schaar gebruiken zoals de Koreanen doen).
@@ -79,7 +79,7 @@ tags:
 9. Grill het vlees langzaam en verlaag het rooster een beetje zodat de [[peer]] en [[suiker]]s in de marinade licht karamelliseren.
 10. Maak optioneel een [[miso]] [[mayonaise]] door 1 theelepel [[miso]] te mengen met 2 eetlepels [[mayonaise]].
 11. Maak optioneel een coleslaw van [[witte kool]] met een saus van [[mayonaise]], [[mosterd]] en [[suiker]].
-12. Rol een reepje vlees samen met wat rijst en eventueel wat salade in een blad [[botersla]] en dip in [[hoisin saus]] of [[miso]] [[mayonaise]].
+12. Rol een reepje vlees samen met wat rijst en eventueel wat salade in een blad [[botersla]] en dip in [[hoisinsaus]] of [[miso]] [[mayonaise]].
 
 ## Notities
 

@@ -49,10 +49,10 @@ status: processed
 ## Bereiding
 1. Verwarm de oven voor op 160 graden.
 2. Mix de 4 eigelen op de hoogste stand tot het goed schuimt en lichter van kleur is.
-3. Mix het [[pandanextract]] (ongeveer 1 theelepel) door het [[eigeel]].
+3. Mix het [[pandanextract]] (ongeveer 1 theelepel) door het [[eidooier|eigeel]].
 4. Mix het [[eiwit]] in een vetvrije metalen schaal met schone klutsers op halve stand tot het slappe pieken vormt.
 5. Schep per eetlepel de suiker door het [[eiwit]] en mix tussen elke schep op de hoogste stand. Ga door totdat het [[eiwit]] stijve pieken vormt (meringue).
-6. Schep het [[eigeel]]mengsel rustig met een spatel door het [[eiwit]] (niet meer mixen om de lucht erin te houden).
+6. Schep het [[eidooier|eigeel]]mengsel rustig met een spatel door het [[eiwit]] (niet meer mixen om de lucht erin te houden).
 7. Meng [[bloem]], [[zout]] en [[bakpoeder]]. Zeef dit in kleine hoeveelheden door het beslag en spatel voorzichtig door. Gebruik geen mixer.
 8. Bekleed een ronde bakvorm (Ø 23 cm) of tulbandvorm met [[bakpapier]] of vet de bodem licht in met boter. Vet het middenstuk en de zijkanten NIET in.
 9. Schep het beslag voorzichtig in de bakvorm en ga met een spatel door het beslag om grote luchtbellen te verwijderen.

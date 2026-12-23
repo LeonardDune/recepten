@@ -39,15 +39,15 @@ status: processed
 - 1 blok [[tempeh]]
 - 1 kleine [[prei]]
 - 2 teentjes [[knoflook]]
-- [[petai bonen]] (uit de vriezer)
+- [[petehbonen]] (uit de vriezer)
 - enkele blaadjes [[sla]] (elk soort)
 - Japanse [[noedels]] – Hakubaku Cha Soba en Somen [[noedels]]
 - zoute ketjap/[[sojasaus]] (Kikkoman)
 - zoete ketjap/sojasaus ([[ketjap manis]] ABC)
-- [[zwarte peper]]
+- [[peper|zwarte peper]]
 - Obento Tempura Batter Mix
 - [[olie]] (om in te frituren)
-- [[cherry tomaten]] (ter garnering)
+- [[kerstomaatjes]] (ter garnering)
 
 ## Bereiding
 1. Snijd de [[tempeh]] in de lengte en vervolgens in plakjes van 1 centimeter.
@@ -56,15 +56,15 @@ status: processed
 4. Verhit de [[olie]] totdat er rook afkomt en bak de [[tempeh]] stukjes in porties van drie tegelijk goudbruin.
 5. Laat de gebakken [[tempeh]] uitlekken op keukenpapier.
 6. Hak ondertussen de [[knoflook]] en de goed gewassen [[prei]] fijn.
-7. Snijd een handvol [[petai bonen]] in 4 stukken.
+7. Snijd een handvol [[petehbonen]] in 4 stukken.
 8. Bak de [[knoflook]] en [[prei]] in een pan totdat de ui begint te glanzen en geel wordt.
-9. Voeg een eetlepel Kikkoman [[sojasaus]], een halve eetlepel [[ketjap manis]] en een theelepel [[zwarte peper]] toe.
-10. Voeg de bevroren [[petai bonen]] toe; ze ontdooien snel.
+9. Voeg een eetlepel Kikkoman [[sojasaus]], een halve eetlepel [[ketjap manis]] en een theelepel [[peper|zwarte peper]] toe.
+10. Voeg de bevroren [[petehbonen]] toe; ze ontdooien snel.
 11. Kook de [[noedels]] volgens de aanwijzingen op de verpakking.
 12. Giet de [[noedels]] direct af en spoel ze goed af met koud water om het kookproces te stoppen en plakken te voorkomen.
 13. Giet vlak voor gebruik heet water over de uitgelekte [[noedels]] en voeg ze toe aan het [[knoflook]]-[[prei]]emengsel.
 14. Serveer door een laag [[noedels]] op een bedje van [[sla]] te leggen, dan wat [[sla]], dan weer [[noedels]].
-15. Garneer met een paar [[cherry tomaten]], een petai boon en leg de [[tempeh]] fritters er bovenop.
+15. Garneer met een paar [[kerstomaatjes]], een petai boon en leg de [[tempeh]] fritters er bovenop.
 16. Serveer met Kikkoman saus zodat gasten naar smaak kunnen toevoegen.
 
 ## Notities

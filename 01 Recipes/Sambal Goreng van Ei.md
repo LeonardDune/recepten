@@ -33,27 +33,27 @@ status: processed
 > Sambal Goreng van Ei is een authentiek Indonesisch gerecht uit Beb Vuyk's Groot Indonesisch Kookboek. Hardgekookte eieren worden gestoofd in een aromatische sambal-kokossaus met sereh en salam. Een eenvoudig, snel en smaakvol alternatief voor vlees, perfect als onderdeel van een rijsttafel.
 
 ## Ingrediënten
-- 6 kippe- of eende-[[eieren]]
+- 6 kippe- of eende-[[ei|eieren]]
 - 3 eetlepels gesneden ui
 - 1 teentje gesneden [[knoflook]]
 - 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek en 1/2 theelepel terasi)
 - 1 theelepel [[laos]]
 - 1 theelepel [[javaanse suiker]]
 - 1 spriet [[sereh]]
-- 1 [[salam]]blaadje
+- 1 [[salamblad|salam]]blaadje
 - 1 theelepel [[tomatenpuree]]
 - 1/8 blok [[santen]]
 - 2 eetlepels [[olie]]
 - [[zout]]
 
 ## Bereiding
-1. Kook de kippen[[eieren]] 10 minuten en de eende-[[eieren]] 15 minuten. Spoel ze af met koud water en pel ze.
+1. Kook de kippen[[ei|eieren]] 10 minuten en de eende-[[ei|eieren]] 15 minuten. Spoel ze af met koud water en pel ze.
 2. Wrijf uien, [[knoflook]], sambal, [[laos]], [[tomatenpuree]], suiker en [[zout]] samen tot een brij (gebruik eventueel een staafmixer of blender voor een gladde boemboe).
 3. Bak de boemboe op in de [[olie]] totdat het meeste vocht verdampt is en de uitjes lichtgeel kleuren.
-4. Voeg na ongeveer vijf minuten het blokje [[santen]] toe, de [[sereh]], het [[salam]]blaadje en 1 dl water. Roer goed door.
-5. Voeg de gekookte [[eieren]] in hun geheel toe en laat ze ongeveer 10 minuten zachtjes stoven totdat de saus mooi dik en plakkerig is en de [[olie]] uit de [[santen]] boven komt drijven.
-6. Verwijder de [[sereh]] en het [[salam]]blaadje.
-7. Halveer de [[eieren]], rangschik ze op een schaaltje en giet de saus er overheen.
+4. Voeg na ongeveer vijf minuten het blokje [[santen]] toe, de [[sereh]], het [[salamblad|salam]]blaadje en 1 dl water. Roer goed door.
+5. Voeg de gekookte [[ei|eieren]] in hun geheel toe en laat ze ongeveer 10 minuten zachtjes stoven totdat de saus mooi dik en plakkerig is en de [[olie]] uit de [[santen]] boven komt drijven.
+6. Verwijder de [[sereh]] en het [[salamblad|salam]]blaadje.
+7. Halveer de [[ei|eieren]], rangschik ze op een schaaltje en giet de saus er overheen.
 
 ## Notities
 

@@ -36,7 +36,7 @@ status: processed
 ## Ingrediënten
 - 300 gram [[vlees]]resten
 - 2 dl jus of [[bouillon]]
-- 2 middelgrote [[aardappelen]]
+- 2 middelgrote [[aardappel|aardappelen]]
 - 10 gram [[laksa]] (noodles)
 - 1 eetlepel [[boter]]
 - 5 eetlepels gehakte uien
@@ -50,8 +50,8 @@ status: processed
 1. Snijd het [[vlees]] in nette stukken.
 2. Fruit de uien en [[knoflook]] in [[boter]].
 3. Voeg het [[vlees]] toe, dan de [[bouillon]], [[kruidnagel]]s en [[salamblad]]en.
-4. Snijd de [[aardappelen]] in plakjes of blokjes en laat ze meesudderen met het [[vlees]].
-5. Wanneer de [[aardappelen]] bijna gaar zijn, voeg de [[sojasaus]] en [[azijn]] toe.
+4. Snijd de [[aardappel|aardappelen]] in plakjes of blokjes en laat ze meesudderen met het [[vlees]].
+5. Wanneer de [[aardappel|aardappelen]] bijna gaar zijn, voeg de [[sojasaus]] en [[azijn]] toe.
 6. Voeg de uitgelekte en uitgeknepen noodles toe en laat de stoofpot nog even sudderen.
 
 ## Notities

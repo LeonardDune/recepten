@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - kecap manis
+  - zoete ketjap
+  - zoete sojasaus
+  - sweet soy sauce
 ---
 
 ## Eigenschappen

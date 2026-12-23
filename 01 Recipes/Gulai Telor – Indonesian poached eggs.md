@@ -34,7 +34,7 @@ status: processed
 > Gulai Telor is een klassiek Indonesisch recept van gepocheerde eieren in een romige kokossaus met kurkuma, ui en chilipepers. De eieren nemen alle smaken van de kruiden op, terwijl de santen een romige zoetheid geeft die perfect samengaat met de zachte eidooier.
 
 ## Ingrediënten
-- 4 [[eieren]]
+- 4 [[ei|eieren]]
 - 1/8 blok [[santen]] (kokosroom)
 - 2 kopjes [[water]] of bouillon
 - 3 eetlepels gehakte ui
@@ -44,8 +44,8 @@ status: processed
 
 ## Bereiding
 1. Breng het [[water]] aan de kook met het [[zout]], de [[santen]] en de [[kurkuma]].
-2. Voeg wanneer de [[santen]] is opgelost de ui en [[chilipepers]] toe.
-3. Pocheer de [[eieren]] één voor één zachtjes in de saus en laat ze 10 minuten sudderen.
+2. Voeg wanneer de [[santen]] is opgelost de ui en [[chilipeper|chilipepers]] toe.
+3. Pocheer de [[ei|eieren]] één voor één zachtjes in de saus en laat ze 10 minuten sudderen.
 
 ## Notities
 

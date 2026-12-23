@@ -41,7 +41,7 @@ tags:
 - [[boter]]
 - [[saffraan]]
 - [[citroenschil]]
-- [[parmigiano]]-kaas
+- [[parmezaanse kaas]]-kaas
 - [[room]]
 - Eiwitrijke [[fusilli]] pasta
 - [[trasimeno bonen]] (of zwartoogbonen)
@@ -75,13 +75,13 @@ tags:
 - Pastadeeg
 
 ## Bereiding
-1. 1. [[saffraan]], citroen en [[boter]] [[tagliolini]]: Smelt de [[boter]] en voeg [[saffraan]], [[citroenschil]], [[room]] en [[parmigiano]] toe. Meng met gekookte [[tagliolini]].
+1. 1. [[saffraan]], citroen en [[boter]] [[tagliolini]]: Smelt de [[boter]] en voeg [[saffraan]], [[citroenschil]], [[room]] en [[parmezaanse kaas]] toe. Meng met gekookte [[tagliolini]].
 2. 2. Eiwitrijke pasta met Umbrische bonen: Kook de bonen en meng ze met gekookte eiwitrijke [[fusilli]] pasta tot een smakelijk gerecht.
 3. 3. Umbrische linzensoep met pasta: Kook ui, [[selderij]], [[wortel]], [[knoflook]] en [[rozemarijn]] aan. Voeg linzen, [[tomatenpuree]] en water toe. Laat garen en voeg pasta toe aan het einde.
 4. 4. Umbrische wilde erwtenssoep met pasta: Kook de [[roveja erwten]] met groenten en kruiden. Voeg pasta toe en laat gaar koken.
 5. 5. Pasta alla Norcina: Bak de Norcia worst met ui. Blus af met [[witte wijn]]. Voeg [[room]] en [[truffel]] toe. Meng met gekookte pasta en bestrooi met [[pecorino]].
 6. 6. [[rode ui]]pasta met [[pancetta]] (pasta alla cipollara): Bak [[pancetta]] of guanciale uit. Voeg [[rode ui]]en toe en laat zachtjes karamelliseren. Blus af met wijn. Meng met pasta en [[pecorino]].
-7. 7. Italiaanse rundvlees [[cannelloni]] ([[cannelloni]] alla Umbra): Maak een ragù van [[rundergehakt]] zonder tomaten. Meng met [[bechamelsaus]] en [[parmigiano]]. Vul de [[cannelloni]]buizen, leg in een ovenschaal, bedek met [[bechamelsaus]] en geraspte kaas. Bak in de oven.
+7. 7. Italiaanse rundvlees [[cannelloni]] ([[cannelloni]] alla Umbra): Maak een ragù van [[rundergehakt]] zonder tomaten. Meng met [[bechamelsaus]] en [[parmezaanse kaas]]. Vul de [[cannelloni]]buizen, leg in een ovenschaal, bedek met [[bechamelsaus]] en geraspte kaas. Bak in de oven.
 8. 8. Umbrische linzen- en worstpasta met [[strangozzi]]: Maak zelfgemaakte [[strangozzi]] van bloem en water. Bak worst met [[rode ui]]. Voeg linzen toe en laat garen. Meng met de [[strangozzi]].
 9. 9. Glutenvrije [[spaghetti]] col rancetto: Bak [[pancetta]] met ui. Voeg [[gepelde tomaten]] toe en laat inkoken. Breng op smaak met [[marjolein]]. Meng met gekookte [[spaghetti]] en bestrooi met [[pecorino]].
 10. 10. [[brood]]gnocchi met worstragù: Maak gnocchi van oud [[brood]]. Bereid een ragù van worst en bonen. Serveer de saus over de gnocchi.

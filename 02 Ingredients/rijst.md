@@ -3,6 +3,10 @@ type: ingredient
 tags:
   - ingredient
   - cuisine/indonesisch
+aliases:
+  - rice
+  - witte rijst
+  - langkorrelige witte rijst
 ---
 
 # Rijst

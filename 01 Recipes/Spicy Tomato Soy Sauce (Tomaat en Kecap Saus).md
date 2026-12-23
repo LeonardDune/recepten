@@ -40,14 +40,14 @@ status: processed
 - 1 eetlepel [[olie]]
 - 3 eetlepels gehakte ui
 - 2 gehakte [[knoflook]]teentjes
-- 1 eetlepel [[sambal ulek]]
-- 1 theelepel [[galangal]]
-- 4 eetlepels zoete sojasaus ([[kecap manis]])
+- 1 eetlepel [[sambal oelek]]
+- 1 theelepel [[laos]]
+- 4 eetlepels zoete sojasaus ([[ketjap manis|kecap manis]])
 - 1 stengel [[sereh]] (citroengras)
 - [[zout]] naar smaak
 
 ## Bereiding
-1. Wrijf de ui fijn samen met de [[knoflook]], sambal, de tomaten en de [[galangal]] (gebruik een vijzel/cobek).
+1. Wrijf de ui fijn samen met de [[knoflook]], sambal, de tomaten en de [[laos]] (gebruik een vijzel/cobek).
 2. Bak dit mengsel in een eetlepel [[olie]].
 3. Voeg tijdens het bakken de [[sereh]] (citroengras) toe.
 4. Wanneer het mengsel droger wordt, haal het van het vuur en roer de [[azijn]], sojasaus en een paar eetlepels water erdoor.

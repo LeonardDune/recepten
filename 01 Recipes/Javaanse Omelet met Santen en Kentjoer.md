@@ -34,7 +34,7 @@ status: processed
 > Een dikke, luchtige en smaakvolle Javaanse omelet met santen (kokosroom) en kentjoer. Perfect als bijgerecht naast een pittig groentegerecht en rijst. Het recept is gebaseerd op recept #334 uit Beb Vuyk's Groot Indonesisch kookboek.
 
 ## Ingrediënten
-- 4 [[kippeneieren]]
+- 4 [[ei|kippeneieren]]
 - 4 eetlepels koud [[water]]
 - 2 eetlepels [[olie]]
 - 2 eetlepels gehakte ui

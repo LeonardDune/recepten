@@ -37,16 +37,16 @@ tags:
 - 1 theelepel [[olie]]
 - [[zout]]
 - sap van 1 [[citroen]] (of limoen)
-- 3 [[sjalotten]] of andere kleine uien, gehakt
+- 3 [[sjalot|sjalotten]] of andere kleine uien, gehakt
 - 1 gehakt teentje [[knoflook]]
 - 1 theelepel [[sambal oelek]]
-- 1 theelepel [[kecap manis]] (zoete sojasaus)
+- 1 theelepel [[ketjap manis|kecap manis]] (zoete sojasaus)
 - 1 kleine [[courgette]] (optioneel)
 
 ## Bereiding
-1. Hak de [[sjalotten]] en [[knoflook]] fijn.
-2. Wrijf de [[sjalotten]], [[knoflook]] en [[sambal oelek]] samen tot een pasta in een vijzel. Voeg een beetje [[zout]] toe om het wrijven te vergemakkelijken.
-3. Voeg het [[citroen]]sap, de [[kecap manis]] en de [[olie]] toe aan de vijzel en roer alles goed door.
+1. Hak de [[sjalot|sjalotten]] en [[knoflook]] fijn.
+2. Wrijf de [[sjalot|sjalotten]], [[knoflook]] en [[sambal oelek]] samen tot een pasta in een vijzel. Voeg een beetje [[zout]] toe om het wrijven te vergemakkelijken.
+3. Voeg het [[citroen]]sap, de [[ketjap manis|kecap manis]] en de [[olie]] toe aan de vijzel en roer alles goed door.
 4. Proef de saus en breng op smaak: zoet, zuur, hartig en [[zout]] moeten in balans zijn.
 5. Snijd de [[aubergine]] (en eventueel de [[courgette]]) in flinterdunne plakjes.
 6. Bestrooi de plakjes met een beetje [[zout]] en meng ze door de colo-colo saus.

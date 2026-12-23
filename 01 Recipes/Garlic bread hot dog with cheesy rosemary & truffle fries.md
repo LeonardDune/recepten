@@ -50,8 +50,8 @@ status: processed
 - 30g Italian hard cheese grated
 
 ## Bereiding
-1. Verwarm de oven voor op 220C/200C hetelucht/gasstand 7. Snijd de [[aardappelen]] in frietjes, laat de schil eraan. Strip de [[rozemarijn]]blaadjes van de takjes en hak ze grof, gooi de takjes weg.
-2. Voeg de [[aardappelen]] en [[rozemarijn]] toe aan een met bakpapier beklede bakplaat, besprenkel met [[olijfolie]] en breng op smaak. Meng alles goed en bak 20-25 minuten tot goudbruin en knapperig.
+1. Verwarm de oven voor op 220C/200C hetelucht/gasstand 7. Snijd de [[aardappel|aardappelen]] in frietjes, laat de schil eraan. Strip de [[rozemarijn]]blaadjes van de takjes en hak ze grof, gooi de takjes weg.
+2. Voeg de [[aardappel|aardappelen]] en [[rozemarijn]] toe aan een met bakpapier beklede bakplaat, besprenkel met [[olijfolie]] en breng op smaak. Meng alles goed en bak 20-25 minuten tot goudbruin en knapperig.
 3. Leg de worsten op een met folie beklede bakplaat. Bak 25 minuten of tot de worsten gaar zijn.
 4. Verhit een grote, brede pan (bij voorkeur anti-aanbak) met een scheutje [[olijfolie]] op middelhoog vuur. Voeg zodra het heet is de ui toe met de helft van de [[balsamicoazijn]], de [[suiker]] en een snufje zout. Zet het vuur laag en bak 10-12 minuten tot de ui zacht en gekarameliseerd is. Zet apart.
 5. Voeg de [[boter]] toe aan een kom met de [[knoflook]], [[peterselie]] en een draai zwarte peper, en meng alles goed.

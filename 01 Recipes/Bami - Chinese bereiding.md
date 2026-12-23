@@ -49,7 +49,7 @@ tags:
 - 4 grote stengels [[bleekselderij]]
 - 2 eetlepels zoute [[sojasaus]]
 - [[peterselie]] (fijngehakt, ter garnering)
-- hardgekookte [[eieren]] in plakjes of omeletreepjes (ter garnering)
+- hardgekookte [[ei|eieren]] in plakjes of omeletreepjes (ter garnering)
 
 ## Bereiding
 1. Week de gedroogde paddenstoelen 1 uur in water en hak ze grof zodra ze zacht beginnen te worden.

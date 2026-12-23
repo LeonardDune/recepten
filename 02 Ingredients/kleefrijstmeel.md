@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - ketanmeel
+  - ketan meel
+  - plakrijstmeel
+  - glutinous rice flour
 ---
 
 ## Eigenschappen

@@ -56,7 +56,7 @@ status: processed
 5. Workshop 2 (30 mei) - Streetfood: Maak thuisgemaakte [[martabak]].
 6. Bereid hartige [[bapao]].
 7. Maak [[lemper]].
-8. Bereid [[pangsiet]].
+8. Bereid [[wontonvellen|pangsiet]].
 9. Serveer alle gerechten en proef tijdens de workshop.
 
 ## Notities

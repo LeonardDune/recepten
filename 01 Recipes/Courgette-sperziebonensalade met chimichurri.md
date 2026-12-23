@@ -40,7 +40,7 @@ tags:
 - [[knoflook]]
 - [[sjalot]]
 - [[rode peper]]
-- [[rodewijnazijn]]
+- [[rode wijnazijn]]
 - [[olijfolie]]
 - zout en peper
 

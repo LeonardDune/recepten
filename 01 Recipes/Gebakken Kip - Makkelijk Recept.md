@@ -45,9 +45,9 @@ tried: false
 - 1 eetlepel [[sichuan peperkorrels]]
 - 1 theelepel [[zout]]
 - 0,5 theelepel [[suiker]]
-- 1,2 theelepel [[gemalen peper]]
+- 1,2 theelepel [[peper|gemalen peper]]
 - 1 eetlepel lichte [[sojasaus]]
-- 1 eetlepel [[geroosterde sesamolie]] (optioneel)
+- 1 eetlepel [[sesamolie|geroosterde sesamolie]] (optioneel)
 
 ## Bereiding
 1. Snijd de [[kip]] in kleine stukken, was ze goed en laat ze volledig uitlekken. Gebruik bij voorkeur jonge [[kip]].
@@ -58,7 +58,7 @@ tried: false
 6. Als er veel olie in de pan zit, giet deze dan volledig af. Je kunt deze olie bewaren voor noodles of salades.
 7. Zet het vuur laag en voeg de kruiden toe: [[gedroogde chilipepers]], [[sichuan peperkorrels]], [[knoflook]]plakjes, [[zout]], lichte [[sojasaus]] en [[suiker]].
 8. Blijf bakken totdat de [[kip]]penhuid lichtgoudbruin en knapperig is.
-9. Bestrooi optioneel met geroosterde witte sesamzaadjes en besprenkel met [[geroosterde sesamolie]] voor het serveren.
+9. Bestrooi optioneel met geroosterde witte sesamzaadjes en besprenkel met [[sesamolie|geroosterde sesamolie]] voor het serveren.
 
 ## Notities
 

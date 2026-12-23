@@ -38,7 +38,7 @@ tags:
 - 3 [[lente-ui|lente-uitjes]]
 - 6 [[radijs|radijsjes]]
 - 10 gram verse [[bieslook]]
-- 1 klein bolletje [[chinese knoflook]] of 2 teentjes [[knoflook]]
+- 1 klein bolletje [[knoflook|chinese knoflook]] of 2 teentjes [[knoflook]]
 - 8 el [[mayonaise]]
 - 3 el [[appelsap]]
 - peper en zout

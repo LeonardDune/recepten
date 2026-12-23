@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - mager rundergehakt
+  - beef minced meat
+  - minced beef
+  - ground beef
 ---
 
 ## Eigenschappen

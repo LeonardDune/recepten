@@ -37,7 +37,7 @@ status: processed
 ## Ingrediënten
 - 4 [[eiwit]]ten
 - 4 [[eidooier]]s
-- 1 theelepel [[pandan extract]]
+- 1 theelepel [[pandanextract]]
 - 120 gram witte [[basterdsuiker]]
 - 120 gram [[bloem]]
 - 1/2 theelepel [[bakpoeder]]
@@ -49,7 +49,7 @@ status: processed
 ## Bereiding
 1. Verwarm de oven voor op 160 graden Celsius.
 2. Mix de 4 [[eidooier]]s op de hoogste stand totdat het goed schuimt en lichter van kleur is.
-3. Meng het [[pandan extract]] (ongeveer 1 theelepel) door de [[eidooier]]s.
+3. Meng het [[pandanextract]] (ongeveer 1 theelepel) door de [[eidooier]]s.
 4. Klop de [[eiwit]]ten (met schone kloppers) op halve stand totdat er zachte pieken ontstaan.
 5. Voeg de suiker lepel voor lepel toe en mix elke lepel suiker op de hoogste stand totdat de suiker volledig is opgelost. Je maakt nu een meringue.
 6. Mix totdat de [[eiwit]]ten stijve pieken vormen die rechtop blijven staan wanneer je de kloppers eruit haalt.

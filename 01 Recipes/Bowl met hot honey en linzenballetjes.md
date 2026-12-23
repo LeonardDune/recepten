@@ -53,10 +53,10 @@ tags:
 - zout en peper naar smaak
 - 1/2 [[ananas]], in blokjes
 - 1/2 groene [[paprika]], in blokjes
-- 2 [[tomaten]], in blokjes
+- 2 [[tomaat|tomaten]], in blokjes
 - 1 eetlepel [[witte azijn]]
 - zout en peper
-- 2 [[flatbreads]]
+- 2 [[flatbread|flatbreads]]
 - 4 [[limoen]]partjes
 
 ## Bereiding
@@ -69,7 +69,7 @@ tags:
 7. Snijd [[ananas]], tomaat, groene [[paprika]] en ui in blokjes en doe in een kom samen met fijngehakte [[koriander]].
 8. Voeg [[witte azijn]], [[olijfolie]], zout en peper toe aan de [[ananas]]salsa. Meng goed en verdeel over de bowls.
 9. Snijd de avocado doormidden, verwijder de schil en de pit. Snijd in dunne plakjes en vorm tot een mooie roos.
-10. Maak de bowl af met een extra drizzle [[hot honey]] en serveer met [[flatbreads]] en [[limoen]]partjes.
+10. Maak de bowl af met een extra drizzle [[hot honey]] en serveer met [[flatbread|flatbreads]] en [[limoen]]partjes.
 
 ## Notities
 

@@ -40,22 +40,22 @@ tags:
 > Een verzameling van 40 Indische paasrecepten, samengesteld door Pauline Chavannes de Senerpont Domis. De lijst bevat een mix van zoete en hartige gerechten, van populaire blogposts tot minder bekende gerechten. Recepten zijn afkomstig van zowel Beb Vuyk als de auteur zelf, en omvatten soepen, snacks, hoofdgerechten en desserts.
 
 ## Ingrediënten
-- [[eieren]]
+- [[ei|eieren]]
 - [[kip]]
-- [[nangka]]
+- [[jackfruit]]
 - [[pinda's]]
 - [[rijst]]
-- [[stinkboontjes]]
-- [[tahoe]]
-- [[pandan]]
+- [[petehbonen|stinkboontjes]]
+- [[tofu|tahoe]]
+- [[pandanblad|pandan]]
 - [[citroen]]
 - [[gember]]
-- [[kokos]]
+- [[kokosrasp|kokos]]
 - [[tonijn]]
 - [[garnalen]]
-- [[tempe]]
+- [[tempeh]]
 - [[vis]]
-- [[kwarteleitjes]]
+- [[kwartelei|kwarteleitjes]]
 - babi ([[varkensvlees]])
 - tahoe pong
 - boontjes
@@ -65,23 +65,23 @@ tags:
 - loempia vellen
 
 ## Bereiding
-1. Roti koekoes met [[pandan]] die altijd lukt
-2. [[pandan]] [[citroen]]taart
-3. [[gember]] [[kokos]]koek
+1. Roti koekoes met [[pandanblad|pandan]] die altijd lukt
+2. [[pandanblad|pandan]] [[citroen]]taart
+3. [[gember]] [[kokosrasp|kokos]]koek
 4. Wingko Babat
 5. Nai Wong Bao – stoombroodjes gevuld met zoete custard
 6. Tjendol
 7. Wajik
 8. Pisang Pangsit
 9. Nasi koening
-10. [[eieren]] in kerriesaus
-11. [[tahoe]] Pong
-12. Gebakken [[tahoe]]
+10. [[ei|eieren]] in kerriesaus
+11. [[tofu|tahoe]] Pong
+12. Gebakken [[tofu|tahoe]]
 13. Bapao
-14. [[nangka]] Oerapan
+14. [[jackfruit]] Oerapan
 15. Sambal goreng taotjo (Bogor)
 16. Lembaran van [[kip]]
-17. Rendang van [[eieren]]
+17. Rendang van [[ei|eieren]]
 18. Sambal Goreng Kwartelei
 19. Smoor Babi
 20. Roedjak van [[kip]]
@@ -91,10 +91,10 @@ tags:
 24. Pindasaus
 25. Gyoza dumplings
 26. [[garnalen]] Koekjes
-27. Sambal [[selderie]]
+27. Sambal [[selderij]]
 28. Goelai Telor
-29. Sambal Goreng [[boontjes]]
-30. [[tempe]] Goreng Boemboe
+29. Sambal Goreng [[sperziebonen|boontjes]]
+30. [[tempeh]] Goreng Boemboe
 31. Roedjak van [[vis]]
 32. Gangsa bandjarmasin
 33. [[kip]] met Santensaus
@@ -104,7 +104,7 @@ tags:
 37. Soto Ajam
 38. Soto Madoera
 39. Japanse koude wortelsoep
-40. Sambal [[teri]]
+40. Sambal [[ikan teri|teri]]
 
 ## Notities
 

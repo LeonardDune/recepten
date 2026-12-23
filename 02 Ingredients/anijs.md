@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - anijszaad
+  - aniseed
+  - anise
 ---
 
 ## Eigenschappen

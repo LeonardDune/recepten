@@ -39,7 +39,7 @@ tags:
 > Bami Kuah is een Indonesisch-Chinese noedelschotel waarbij 'kuah' bouillon betekent. In tegenstelling tot een gewone bami soep, wordt de bouillon hier ingedikt met maizena tot een saus. Het resultaat is een heerlijke bami die duidelijk anders smaakt dan de gewone Javaanse bami. Het gerecht is klaar in 30 minuten en is ook koud of als meeneemmaaltijd te eten.
 
 ## Ingrediënten
-- 1/4 kg [[noodles]]
+- 1/4 kg [[noedels]]
 - 2 [[kip]]penborsten +/- 500 gram (of [[kip]]pendijen)
 - 3 eetlepels rauwe [[ham]]
 - 1 eetlepel [[gedroogde chinese paddenstoelen]]
@@ -55,7 +55,7 @@ tags:
 ## Bereiding
 1. Week de paddenstoelen minimaal 1 uur in water.
 2. Kook de [[kip]] in licht gezouten water tot hij half gaar is.
-3. Kook de [[noodles]] volgens de aanwijzingen.
+3. Kook de [[noedels]] volgens de aanwijzingen.
 4. Snijd de [[prei]] in stukjes van ongeveer 2 cm en snijd ze daarna dun in de lengte.
 5. Hak de geweekte paddenstoelen fijn zodra ze zacht zijn.
 6. Snijd de [[ham]] in reepjes en schaaf de [[spitskool]] zo fijn mogelijk.
@@ -65,7 +65,7 @@ tags:
 10. Voeg 3/4 liter [[kippenbouillon]] en het weekwater van de paddenstoelen toe.
 11. Los de [[maizena]] op in een beetje water en gebruik dit om de saus te binden.
 12. Breng op smaak met [[sojasaus]].
-13. Leg de [[noodles]] in een kom of terrine en giet de saus erover.
+13. Leg de [[noedels]] in een kom of terrine en giet de saus erover.
 14. Garneer met de resterende [[ham]].
 
 ## Notities

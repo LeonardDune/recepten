@@ -35,7 +35,7 @@ status: processed
 > Een eenvoudige en snelle Indonesische sambal op basis van sambal terasi met knoflook, aangevuld met verse bieslook en citroensap. De bieslook geeft een frisse smaak en knapperige textuur, terwijl het citroensap de sambal een heldere toets geeft. Gebaseerd op een recept uit het Groot Indonesisch Kookboek van Beb Vuyk.
 
 ## Ingrediënten
-- 5 [[chili peppers]]
+- 5 [[chilipeper|chili peppers]]
 - 1/2 clove of garlic
 - 1 teaspoon [[terasi]] (shrimp paste)
 - 1 tablespoon of chopped chives

@@ -33,7 +33,7 @@ tags:
 ## Ingrediënten
 - 8 plakken [[ananas]] (vers of uit blik)
 - 8 sneedjes oud [[brood]]
-- 3 [[eieren]]
+- 3 [[ei|eieren]]
 - 100 gram [[basterdsuiker]]
 - 2 dl [[melk]]
 - [[kaneel]]
@@ -43,7 +43,7 @@ tags:
 1. Snijd een verse [[ananas]] in plakken, halveer ze, verwijder het hart en bestrooi ze met 2 à 3 eetlepels suiker en een weinig [[kaneel]]. Laat ze uitlekken. Bij [[ananas]] uit blik: halveer de schijven, bestrooi met [[kaneel]] en laat uitlekken.
 2. Klop 1 ei samen met 50 gram suiker, [[kaneel]] en [[melk]]. Week het [[brood]] hierin.
 3. Be[[boter]] een vuurvaste schaal. Leg er een laag geweekt [[brood]] in en daarbovenop de gehalveerde [[ananas]] schijven. Leg vervolgens weer een laag geweekt [[brood]].
-4. Scheid de 2 resterende [[eieren]] in dooiers en eiwit. Klop de eierdooiers schuimig met de resterende suiker (50 gram).
+4. Scheid de 2 resterende [[ei|eieren]] in dooiers en eiwit. Klop de eierdooiers schuimig met de resterende suiker (50 gram).
 5. Klop het eiwit stijf. Meng de geklopte dooiers en het geslagen eiwit voorzichtig door elkaar zodat een egale, luchtige witte massa ontstaat.
 6. Spreid het eiermengsel uit over de bovenste [[brood]]laag in de vuurvaste schaal.
 7. Bak de [[ananas]] prol in een oven van 150°C (gasovenstand 2) gedurende ongeveer 40 minuten, tot het beslag gaar en lichtbruin is.

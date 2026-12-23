@@ -37,7 +37,7 @@ tags:
 > Sajur Tumis Tomato is een snelle en gezonde Indonesische roerbakschotel van tomaten met ui, knoflook, sambal terasi en laospoeder. Het gerecht is zacht, pittig en heeft een typisch Indonesische smaak dankzij het galangapoeder. Klaar in 15 minuten en ideaal als bijgerecht.
 
 ## Ingrediënten
-- 1/2 kg [[tomaten]]
+- 1/2 kg [[tomaat|tomaten]]
 - 3 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
 - 1/2 theelepel [[sambal terasi]] (garnalenpasta chilisaus)
@@ -46,10 +46,10 @@ tags:
 - 2 eetlepels [[olie]]
 
 ## Bereiding
-1. Was de [[tomaten]] en snijd ze - afhankelijk van de grootte - in tweeën, vieren of in zes stukken.
+1. Was de [[tomaat|tomaten]] en snijd ze - afhankelijk van de grootte - in tweeën, vieren of in zes stukken.
 2. Wrijf ui, [[knoflook]], sambal en [[laos]] goed samen.
 3. Bak ze in de [[olie]] tot de uien geel zijn.
-4. Voeg de [[tomaten]] toe en bak ze kort mee.
+4. Voeg de [[tomaat|tomaten]] toe en bak ze kort mee.
 5. Voeg het [[bouillonblokje]] toe (en indien nodig een scheutje water).
 6. Laat de sajur een paar minuten koken.
 

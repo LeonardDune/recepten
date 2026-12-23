@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - loempiavelletjes
+  - loempia vellen
+  - spring roll skins
+  - spring roll wrappers
 ---
 
 ## Eigenschappen

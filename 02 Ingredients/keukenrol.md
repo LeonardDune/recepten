@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - paper towel
+  - kitchen paper
+geen_ingredient: true
 ---
 
 ## Eigenschappen

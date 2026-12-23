@@ -40,14 +40,14 @@ status: processed
 - 3 eetlepels gehakte uien (bij voorkeur rode uien)
 - 2 gehakte teentjes [[knoflook]]
 - 1 theelepel gemalen [[gember]]
-- 1/2 theelepel Kaempferia galanga ([[kentjur]])
+- 1/2 theelepel Kaempferia galanga ([[kentjoer]])
 - 2 tot 3 [[peperkorrels]]
 - 2 eetlepels [[sojasaus]]
 - 2 eetlepels [[azijn]]
 - een beetje [[water]] indien nodig
 
 ## Bereiding
-1. Wrijf uien, [[knoflook]], [[gember]], [[peperkorrels]] en [[kentjur]] samen fijn.
+1. Wrijf uien, [[knoflook]], [[gember]], [[peperkorrels]] en [[kentjoer]] samen fijn.
 2. Bak ze in de [[olie]] totdat de uien geel zijn.
 3. Voeg de [[sojasaus]], [[azijn]] en eventueel een beetje [[water]] toe.
 4. Voeg de vis toe en bak kort mee totdat de vis warm is en alle smaken heeft opgenomen.

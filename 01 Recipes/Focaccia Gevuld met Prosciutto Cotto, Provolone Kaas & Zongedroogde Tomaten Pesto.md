@@ -39,11 +39,11 @@ tags:
 ## Ingrediënten
 - 1200 ml ongebleekt patent[[bloem]] (all-purpose)
 - 2 theelepels instant actieve droge [[gist]]
-- 2 à 3 eetlepels [[extra vergine olijfolie]] (plus 2 extra eetlepels om de kom in te vetten)
+- 2 à 3 eetlepels [[olijfolie|extra vergine olijfolie]] (plus 2 extra eetlepels om de kom in te vetten)
 - 1 theelepel [[zout]]
 - 480+ ml warm [[water]]
-- 12 dunne plakken [[gekookte ham]] (prosciutto cotto)
-- 12 plakken [[provolone kaas]]
+- 12 dunne plakken [[ham|gekookte ham]] (prosciutto cotto)
+- 12 plakken [[provolone]]
 - 240 ml [[zongedroogde tomaten]] op olijfolie
 - 1 teentje [[knoflook]]
 - 2 eetlepels verse [[peterselie]]blaadjes
@@ -66,9 +66,9 @@ tags:
 10. Leg één helft van het deeg op een licht be[[bloem]]d oppervlak en rol het uit met een deegroller totdat het de bodem van de bakplaat bedekt. Leg het deeg in de bakplaat en strek het met je vingers uit zodat het de hele bodem bedekt.
 11. Smeer de tomatenpesto over het deeg.
 12. Leg de plakken ham iets overlappend op de pesto.
-13. Leg de plakken [[provolone kaas]] overlappend op de ham.
+13. Leg de plakken [[provolone]] overlappend op de ham.
 14. Rol het tweede stuk deeg uit tot de grootte van de bakplaat en leg het over de vulling. Strek het met je vingers uit en knijp de randen van de twee deeglagen stevig samen om te sluiten.
-15. Druk met je vingers kuiltjes in het bovenste deeg. Besprenkel de bovenkant met een beetje [[olijfolie]] en bestrooi met grof [[zeezout]] en [[oregano]].
+15. Druk met je vingers kuiltjes in het bovenste deeg. Besprenkel de bovenkant met een beetje [[olijfolie]] en bestrooi met grof [[zout|zeezout]] en [[oregano]].
 16. Bak de focaccia in de voorverwarmde oven gedurende ongeveer 25 minuten, totdat hij opgezwollen en goudbruin is.
 17. Laat 10 minuten afkoelen, snijd dan in vierkanten van ongeveer 10 cm en serveer.
 

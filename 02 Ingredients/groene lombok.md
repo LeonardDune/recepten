@@ -6,6 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - groene chilipeper
+  - groene chilipepers
+  - groene lomboks
+  - green lomboks
+  - green chili
+  - groene peper
+winkelnaam: groene peper
 ---
 
 ## Eigenschappen

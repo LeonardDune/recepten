@@ -37,12 +37,12 @@ tags:
 
 **Anko (rode bonenpasta):**
 - 250 gram [[aduki bonen]] uit blik, uitgelekt
-- 180 gram [[gula jawa]]
+- 180 gram [[javaanse suiker|gula jawa]]
 - 120 ml [[water]]
 - snufje [[zout]]
 
 **Mochideeg:**
-- 100 gram [[ketan meel]] (kleefrijstmeel)
+- 100 gram [[kleefrijstmeel]] (kleefrijstmeel)
 - 165 ml [[water]]
 - 70 gram [[suiker]]
 - 3 eetlepels [[tapiocameel]] of maizena (om te bestuiven)
@@ -50,11 +50,11 @@ tags:
 ## Bereiding
 1. Gooi de [[aduki bonen]] af en spoel ze goed af onder koud stromend water.
 2. Doe de bonen op middelhoog vuur in een pan, voeg 120 ml [[water]] toe en breng al roerend aan de kook.
-3. Smelt ondertussen 180 gram [[gula jawa]] met een eetlepel [[water]].
-4. Voeg de gesmolten [[gula jawa]] toe aan de bonen en laat 5 tot 6 minuten sudderen al roerend, totdat het mengsel eruitziet als dikke pap.
+3. Smelt ondertussen 180 gram [[javaanse suiker|gula jawa]] met een eetlepel [[water]].
+4. Voeg de gesmolten [[javaanse suiker|gula jawa]] toe aan de bonen en laat 5 tot 6 minuten sudderen al roerend, totdat het mengsel eruitziet als dikke pap.
 5. Giet de bonen in een kom en laat afkoelen. De pasta wordt steviger tijdens het afkoelen.
 6. Blend de afgekoelde anko met een staafmixer tot een pasta; laat desgewenst wat grotere stukjes staan.
-7. Meng [[ketan meel]] en [[suiker]] in een magnetronbestendige kom.
+7. Meng [[kleefrijstmeel]] en [[suiker]] in een magnetronbestendige kom.
 8. Giet al roerend met een garde 165 ml [[water]] beetje bij beetje erbij tot je een glad, dun (melkachtig) beslag hebt.
 9. Verwarm het beslag 40 seconden in de magnetron, roer door. Herhaal (3x 40 seconden en 1x 20 seconden), telkens goed doorroeren, totdat het deeg erg kleverig, dik en glanzend is.
 10. Bedek een bakplaat met bakpapier en bestuif royaal met [[tapiocameel]].

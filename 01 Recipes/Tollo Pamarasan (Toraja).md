@@ -43,16 +43,16 @@ status: processed
 - 1 eetlepel gehakte [[bieslook]]
 - 1 dikke [[prei]] (wit gedeelte gesneden in ± 3 cm stukjes)
 - 6 [[kruidnagel]]s
-- 5 tot 6 [[zwarte peperkorrels]]
+- 5 tot 6 [[peperkorrels|zwarte peperkorrels]]
 - [[zout]]
-- 2 eetlepels [[peteh bonen]] (als vervanger voor keluak)
+- 2 eetlepels [[petehbonen]] (als vervanger voor keluak)
 - 2 dl warm [[water]]
 - 1 eetlepel [[azijn]]
 
 ## Bereiding
-1. Leg de [[peteh bonen]] in lauwwarm [[water]] en laat ze een half uur weken. Het [[water]] kleurt lichtgroen en neemt de smaak van de bonen op.
+1. Leg de [[petehbonen]] in lauwwarm [[water]] en laat ze een half uur weken. Het [[water]] kleurt lichtgroen en neemt de smaak van de bonen op.
 2. Maal de bumbu: ui, [[knoflook]], sambal, [[zout]] en peper fijn in een vijzel of keukenmachine.
-3. Wrijf een eetlepel [[peteh bonen]] in met de bumbu voor extra smaak.
+3. Wrijf een eetlepel [[petehbonen]] in met de bumbu voor extra smaak.
 4. Snijd het vlees in stukken en de [[prei]] in reepjes.
 5. Doe de bumbu in de pan samen met 2 dl peteh-[[water]] en een eetlepel [[azijn]] (voor de malsheid van de hamkoteletten).
 6. Laat dit langzaam aan de kook komen.

@@ -6,6 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - koenjit
+  - kunjit
+  - kunyit
+  - kurkumapoeder
+  - geelwortel poeder
+  - geelwortel
+  - turmeric
 ---
 
 ## Eigenschappen

@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - chilipoeier
+  - chili powder
+  - chilli powder
 ---
 
 ## Eigenschappen

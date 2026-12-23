@@ -40,7 +40,7 @@ status: processed
 - 5 tablespoons of chopped onions
 - 2 chopped garlic cloves
 - 1 teaspoon of [[sambal terasi]] (trassi - fermented shrimp paste)
-- 1 teaspoon [[kunjit]] (turmeric)
+- 1 teaspoon [[kurkuma]] (turmeric)
 - 1 teaspoon of [[laos]] (galangal)
 - 3 tablespoons of asem (tamarind) water, made from a piece of asem the size of one walnut
 - 1 salam leaf (Asian bay leaf)
@@ -49,7 +49,7 @@ status: processed
 
 ## Bereiding
 1. Cut the chicken into large pieces.
-2. Rub onions, garlic, [[sambal terasi]], [[laos]] and [[kunjit]] together into a paste (bumbu). Add salt while rubbing to help grind the herbs into a creamy paste.
+2. Rub onions, garlic, [[sambal terasi]], [[laos]] and [[kurkuma]] together into a paste (bumbu). Add salt while rubbing to help grind the herbs into a creamy paste.
 3. Add the chicken to the [[water]] with a pinch of salt in a pan and heat slowly on the stove with the lid on.
 4. After 10 minutes, add the rubbed spice paste (bumbu), the piece of [[santen]], and the salam and kaffir lime leaves.
 5. Let the chicken cook until done, simmering for at least another 25 minutes.

@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - citroenen
+  - lemon
+  - lemons
+  - citroen of limoen
 ---
 
 ## Eigenschappen

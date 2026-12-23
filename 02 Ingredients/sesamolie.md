@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - geroosterde sesamolie
+  - sesame oil
+  - toasted sesame oil
 ---
 
 ## Eigenschappen

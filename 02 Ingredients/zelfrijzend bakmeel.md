@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - zelfrijzendbakmeel
+  - self-raising flour
+  - self-rising flour
 ---
 
 ## Eigenschappen

@@ -36,8 +36,8 @@ status: processed
 ## Ingrediënten
 - 1/4 kg [[lamsvlees]]
 - 1/4 [[kool]], in fijne slierten gesneden
-- 1/4 kg [[taogé]]
-- 1/4 plak [[tempe]], in kleine dobbelsteentjes gesneden
+- 1/4 kg [[taugé]]
+- 1/4 plak [[tempeh]], in kleine dobbelsteentjes gesneden
 - 1 grote [[tomaat]]
 - 3 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
@@ -45,7 +45,7 @@ status: processed
 - 1 theelepel [[laos]]
 - 1/2 theelepel [[gemberpoeder]]
 - 1 eetlepel [[javaanse suiker]]
-- 2 [[salamblaadjes]]
+- 2 [[salamblad|salamblaadjes]]
 - [[peper]] naar smaak
 - [[zout]] naar smaak
 
@@ -53,8 +53,8 @@ status: processed
 1. Snijd het [[lamsvlees]] in dobbelsteentjes en zet het met wat [[zout]] op in ongeveer 1 liter kokend water.
 2. Wrijf de uien samen met de [[knoflook]], [[ketoembar]], [[laos]], [[gemberpoeder]] en [[javaanse suiker]] in een vijzel tot een brij (boemboe).
 3. Voeg de boemboe toe aan de bouillon met het vlees en laat ongeveer 15 minuten sudderen.
-4. Voeg de [[tempe]] toe en laat meekoken.
-5. Voeg de [[kool]], de in stukken gesneden [[tomaat]] en de schoongemaakte [[taogé]] toe als het vlees gaar is.
+4. Voeg de [[tempeh]] toe en laat meekoken.
+5. Voeg de [[kool]], de in stukken gesneden [[tomaat]] en de schoongemaakte [[taugé]] toe als het vlees gaar is.
 6. Laat het geheel nog circa 10 minuten sudderen en controleer of het vlees zacht is.
 7. Maak de soto af met [[peper]] en [[zout]] naar smaak.
 8. Serveer eventueel met emping, aardappel of rijst.

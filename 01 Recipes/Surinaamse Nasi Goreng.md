@@ -37,16 +37,16 @@ status: processed
 ## Ingrediënten
 - 250 gram gekookte (basmati)rijst (van een dag eerder, dus goed afgekoeld)
 - 1/2 [[speklap]]
-- 1/2 [[tahoe]] blok
-- 200 gram [[doperwten]]
+- 1/2 [[tofu|tahoe]] blok
+- 200 gram [[doperwt|doperwten]]
 - 100 gram gepelde [[garnalen]]
 - 3 theelepels [[tomatenpuree]]
 - 1/2 [[prei]]
-- 2 eetlepels gesneden [[uien]]
+- 2 eetlepels gesneden [[ui|uien]]
 - 1 teen [[knoflook]]
-- 1/2 [[chili peper]] (of meer)
+- 1/2 [[chilipeper]] (of meer)
 - flinke hand platte [[peterselie]] of selderie
-- 1/2 theelepel [[trassi]]
+- 1/2 theelepel [[terasi]]
 - 1,5 theelepel [[nootmuskaat]]
 - 1 theelepel [[piment]]
 - 4 cm verse [[gember]]
@@ -58,13 +58,13 @@ status: processed
 
 ## Bereiding
 1. Snij de [[speklap]] in blokjes en bak ze goed op in een hete pan zonder olie. Laat het vet er goed uitlopen, zodat dat de basis wordt voor de rijst.
-2. Voeg de [[uien]], [[knoflook]], verse [[gember]] in stukjes, [[trassi]], [[chili peper]] en [[prei]] toe en roerbak alles goed los.
-3. Snij de [[tahoe]] in stukjes en roerbak die mee in het vet.
+2. Voeg de [[ui|uien]], [[knoflook]], verse [[gember]] in stukjes, [[terasi]], [[chilipeper]] en [[prei]] toe en roerbak alles goed los.
+3. Snij de [[tofu|tahoe]] in stukjes en roerbak die mee in het vet.
 4. Voeg de kruiden [[nootmuskaat]] en [[piment]] toe.
 5. Doe de beide ketjaps erbij en de [[tomatenpuree]]. Roer dit goed door.
 6. Voeg de rijst toe en laat die bakken zodat hij goudbruin wordt.
 7. Breng op smaak met een theelepel [[peper]] en halve theelepel [[zout]] (even proeven of dat voldoende is).
-8. Schep vlak voor het serveren de fijngehakte [[peterselie]], de [[doperwten]] en de [[garnalen]] erdoor. Laat de [[garnalen]] en de erwten opwarmen.
+8. Schep vlak voor het serveren de fijngehakte [[peterselie]], de [[doperwt|doperwten]] en de [[garnalen]] erdoor. Laat de [[garnalen]] en de erwten opwarmen.
 9. Schep op borden en serveer met [[augurk]] en dun gesneden [[omelet]].
 
 ## Notities

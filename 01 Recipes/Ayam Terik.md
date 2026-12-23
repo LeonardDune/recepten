@@ -35,14 +35,14 @@ tags:
 
 ## Ingrediënten
 - 10 [[kippenbouten]]
-- 3 grote [[uien]]
+- 3 grote [[ui|uien]]
 - 5 grote teentjes [[knoflook]]
 - 15 [[kemirinoten]] (kaarsnoten)
 - 3 zakjes [[santen]] of een half blok [[santen]]
 - 1 theelepel [[ketoembar]] (korianderzaad)
 - 1 theelepel [[djinten]]
 - half theelepel [[zout]]
-- 1 tot 3 [[kippenbouillonblokjes]] (naar smaak)
+- 1 tot 3 [[kippenbouillonblokje|kippenbouillonblokjes]] (naar smaak)
 - [[zonnebloemolie]] (om in te bakken)
 - [[water]] (genoeg om de kip bijna te bedekken)
 
@@ -51,7 +51,7 @@ tags:
 2. Rooster de [[kemirinoten]] (altijd roosteren, anders zijn ze licht giftig).
 3. Hak de uien fijn.
 4. Maak een bumbu van de [[knoflook]], de geroosterde [[kemirinoten]], de [[ketoembar]] en de [[djinten]] door deze fijn te malen.
-5. Meng de bumbu met de fijngehakte [[uien]] in een grote kom en meng goed.
+5. Meng de bumbu met de fijngehakte [[ui|uien]] in een grote kom en meng goed.
 6. Voeg de [[kippenbouten]] toe aan het uienmengsel en laat minstens 30 minuten marineren (bij voorkeur een uur).
 7. Haal de bouten uit de marinade en bak ze kort aan in een pan met voldoende [[zonnebloemolie]].
 8. Haal de bouten uit de pan en bak de bumbu en uien in de resterende olie tot ze zacht zijn.

@@ -37,11 +37,11 @@ status: processed
 - 6 [[lente-ui]]tjes
 - 4 teentjes fijngehakte [[knoflook]]
 - 1 eetlepel verse [[gember]], gehakt
-- 1/2 eetlepel verse [[galangal]], gehakt
+- 1/2 eetlepel verse [[laos]], gehakt
 - 1 eetlepel kunjit ([[kurkuma]]) in stukjes (of 1 eetlepel poeder)
 - 1 [[rode peper]] voor mild en 3 pepers voor pittig
-- 1 stengel [[citroengras]], fijngehakt
-- 1 theelepel jinten ([[komijn]])
+- 1 stengel [[sereh|citroengras]], fijngehakt
+- 1 theelepel jinten ([[djinten|komijn]])
 - 1/2 theelepel ketumbar ([[korianderzaad]]poeder)
 - 1/2 theelepel [[peperkorrels]]
 - 1 eetlepel [[olie]] (voor currypasta)

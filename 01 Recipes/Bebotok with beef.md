@@ -37,18 +37,18 @@ tags:
 - 2 eetlepels [[olie]]
 - 1/6 blok [[santen]] (kokosroom)
 - aluminiumfolie
-- 3 eetlepels gesnipperde [[uien]]
+- 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal terasi]] (chili saus met garnalenpasta)
 - 4 theelepels [[ketoembar]] (koriander)
 - 2 theelepels [[djinten]] (komijn)
 - 5 gepofte [[kemirinoten]] (kaarsnoten)
-- mespuntje [[kencur]] (Kaempferia galanga)
+- mespuntje [[kentjoer]] (Kaempferia galanga)
 - 1 eetlepel asemwater, gemaakt van [[tamarinde]] ter grootte van een halve walnoot
 - [[zout]]
 
 ## Bereiding
-1. Wrijf [[uien]], [[knoflook]], sambal, [[ketoembar]], [[djinten]], [[kemirinoten]], [[kencur]] en [[zout]] fijn en bak ze in de [[olie]] tot ze bijna droog zijn.
+1. Wrijf [[ui|uien]], [[knoflook]], sambal, [[ketoembar]], [[djinten]], [[kemirinoten]], [[kentjoer]] en [[zout]] fijn en bak ze in de [[olie]] tot ze bijna droog zijn.
 2. Meng het [[rundergehakt]] met het asemwater ([[tamarinde]]).
 3. Snijd een aantal stukken aluminiumfolie van ongeveer 12 × 15 cm.
 4. Leg in het midden van elk stuk 2 eetlepels van het gehaktmengsel.

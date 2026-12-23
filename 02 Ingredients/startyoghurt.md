@@ -6,6 +6,9 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - yogurt starter
+  - yoghurt met levende culturen
 ---
 
 ## Eigenschappen

@@ -34,16 +34,16 @@ status: processed
 
 ## Ingrediënten
 - 4 middelgrote [[krab]]ben
-- 6 [[sjalotten]]
+- 6 [[sjalot|sjalotten]]
 - 3 teentjes [[knoflook]]
 - 4 centimeter verse [[gember]]
-- 2 [[rode pepers]]
-- 2 theelepels [[geelwortel poeder]] (koenjit)
-- 1 theelepel [[zwarte peper]]
+- 2 [[rode peper|rode pepers]]
+- 2 theelepels [[kurkuma|geelwortel poeder]] (koenjit)
+- 1 theelepel [[peper|zwarte peper]]
 - verse [[koriander]]
 - 1 blikje [[kokosmelk]]
 - sap van 1 [[limoen]]
-- 1 grote theelepel [[trassi]] of andere garnalenpasta
+- 1 grote theelepel [[terasi]] of andere garnalenpasta
 - 1 eetlepel [[zout]]
 - paar eetlepels [[olie]]
 
@@ -51,8 +51,8 @@ status: processed
 1. Voeg een eetlepel [[zout]] toe aan water en breng aan de kook. Kook de [[krab]]ben op hoog vuur voor ongeveer 5 minuten.
 2. Spoel de [[krab]]ben af met koud water om doorkoken te voorkomen.
 3. Hak de [[krab]]ben in grote stukken en bewaar het uitgelopen vocht voor de bouillon.
-4. Snij de [[sjalotten]], [[knoflook]], [[gember]] en pepers in kleine stukjes.
-5. Bak de kruidenmix in een paar eetlepels [[olie]]. Voeg [[zwarte peper]] toe en als de uien glanzen een theelepel geelwortel. Voeg de [[trassi]] toe.
+4. Snij de [[sjalot|sjalotten]], [[knoflook]], [[gember]] en pepers in kleine stukjes.
+5. Bak de kruidenmix in een paar eetlepels [[olie]]. Voeg [[peper|zwarte peper]] toe en als de uien glanzen een theelepel geelwortel. Voeg de [[terasi]] toe.
 6. Doe de [[krab]]stukken in een grote pan en voeg de uien/kruidenmix erbovenop.
 7. Giet het blik [[kokosmelk]] en het kooknat van de [[krab]]ben erbij zodat de pan ongeveer voor 1/3 gevuld is.
 8. Breng aan de kook met de deksel op de pan. Roer en schud de [[krab]]ben af en toe om. Laat ongeveer 15 minuten koken.

@@ -36,19 +36,19 @@ tags:
 - 170 milliliter [[kokosmelk]]
 - 85 gram [[tapiocameel]]
 - 85 gram [[suiker]]
-- 3 [[eieren]] (large)
+- 3 [[ei|eieren]] (large)
 - 1 theelepel (droge) [[gist]]
-- 1/4 theelepel [[koenjit]] (geelwortelpoeder)
+- 1/4 theelepel [[kurkuma|koenjit]] (geelwortelpoeder)
 - 1/4 theelepel [[zout]]
 - 3 [[jeruk purut]] blaadjes
-- 2 [[pandanbladeren]]
+- 2 [[pandanblad|pandanbladeren]]
 
 ## Bereiding
-1. Snijd de [[pandanbladeren]] en [[jeruk purut]] in grove stukken. Doe iets meer dan 170 ml [[kokosmelk]] in een pannetje samen met de [[pandanbladeren]] en [[jeruk purut]] en breng langzaam op laag vuur aan de kook totdat het een paar keer rustig heeft geprutteld.
-2. Mix de drie [[eieren]] met de mixer op de hoogste stand totdat ze goed schuimen. Voeg de [[suiker]] en het [[zout]] in één keer toe en mix een halve minuut.
+1. Snijd de [[pandanblad|pandanbladeren]] en [[jeruk purut]] in grove stukken. Doe iets meer dan 170 ml [[kokosmelk]] in een pannetje samen met de [[pandanblad|pandanbladeren]] en [[jeruk purut]] en breng langzaam op laag vuur aan de kook totdat het een paar keer rustig heeft geprutteld.
+2. Mix de drie [[ei|eieren]] met de mixer op de hoogste stand totdat ze goed schuimen. Voeg de [[suiker]] en het [[zout]] in één keer toe en mix een halve minuut.
 3. Voeg de [[tapiocameel]] toe en mix op de laagste stand.
 4. Laat de [[kokosmelk]] afkoelen tot ongeveer 45 graden (warm maar niet pijnlijk heet). Giet de melk in een bakje om sneller af te laten koelen.
-5. Voeg de [[gist]] en de [[koenjit]] toe aan het beslag en mix kort op de laagste stand. Giet langzaam de warme [[kokosmelk]] erbij en blijf rustig mixen op de laagste stand totdat alle melk is opgenomen.
+5. Voeg de [[gist]] en de [[kurkuma|koenjit]] toe aan het beslag en mix kort op de laagste stand. Giet langzaam de warme [[kokosmelk]] erbij en blijf rustig mixen op de laagste stand totdat alle melk is opgenomen.
 6. Doe een deksel op de schaal en zet het beslag warm weg (bijv. op een radiator) voor 2,5 uur totaal. Na 1 uur het beslag even doorroeren zodat de [[suiker]] van de bodem en het schuim van boven worden gemengd.
 7. Na 1 uur en 50 minuten: zet de ovenschaal op een bakplaat, giet er heet water in en laat de schaal rustig opwarmen. Droog de schaal daarna af en bekleed met verkreukeld bakpapier.
 8. Giet het beslag voorzichtig in de schaal op het bakpapier zonder te roeren. Laat het beslag met een deksel erop nog een half uur in de schaal staan.

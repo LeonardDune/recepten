@@ -34,15 +34,15 @@ status: processed
 > Een uitgebreide gids met meer dan 30 zelfgemaakte Indonesische sambal (chili salsa) recepten. Sambal is een onmisbare smaakmaker in de Indonesische keuken, gebaseerd op twee basisrecepten: sambal ulek en sambal trassi. Verse sambals zijn klaar in 3 tot 10 minuten; gebakken sambals zijn langer houdbaar en kunnen worden ingemaakt of ingevroren.
 
 ## Ingrediënten
-- verse [[chilipepers]]
+- verse [[chilipeper|chilipepers]]
 - [[rawit]] of madame jeanette (optioneel, voor extra pit)
 - trassi (gefermenteerde garnalenpasta)
 - kruiden en specerijen naar keuze
 
 ## Bereiding
 1. Kies het type sambal dat je wilt maken: een verse sambal (klaar in 3-10 minuten) of een sambal om in te maken (gebakken sambal).
-2. Voor een sambal ulek: maal de [[chilipepers]] fijn in een vijzel (ulek) of gebruik een staafmixer voor een gladder resultaat.
-3. Voeg naar keuze extra kruiden en specerijen toe aan de basis sambal ulek of sambal [[trassi]].
+2. Voor een sambal ulek: maal de [[chilipeper|chilipepers]] fijn in een vijzel (ulek) of gebruik een staafmixer voor een gladder resultaat.
+3. Voeg naar keuze extra kruiden en specerijen toe aan de basis sambal ulek of sambal [[terasi]].
 4. Voor verse sambals: direct serveren bij het gerecht.
 5. Voor in te maken sambals: bak de sambal en schep hem gloeiend heet in schone potten zodat er een vacuüm ontstaat. Bewaar in de koelkast.
 6. Alternatief: vries (basis)sambal in in ijsblokjesvormen voor kleine porties.

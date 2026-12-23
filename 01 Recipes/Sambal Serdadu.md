@@ -39,18 +39,18 @@ tags:
 > Sambal Serdadu, wat 'soldatensambal' betekent, is een klassieke Indonesische chilisaus op basis van chilipepers, uien en terasi (garnalenpasta). Het is een eenvoudige maar smaakvolle gebakken sambal uit het Groot Indonesisch Kookboek van Beb Vuyk. De sambal is pittig, aromatisch en klaar in slechts 20 minuten.
 
 ## Ingrediënten
-- 10 gehakte [[chilipepers]]
-- 200 gram gehakte [[uien]]
+- 10 gehakte [[chilipeper|chilipepers]]
+- 200 gram gehakte [[ui|uien]]
 - 2 theelepels [[terasi]] (Indonesische garnalenpasta)
 - 1 eetlepel [[olie]]
 - [[zout]] naar smaak
 
 ## Bereiding
-1. Wrijf de [[chilipepers]], [[uien]] en [[zout]] samen in een vijzel tot een grove massa.
-2. Verhit de [[olie]] in een wok en fruit het chili-[[uien]]mengsel kort.
+1. Wrijf de [[chilipeper|chilipepers]], [[ui|uien]] en [[zout]] samen in een vijzel tot een grove massa.
+2. Verhit de [[olie]] in een wok en fruit het chili-[[ui|uien]]mengsel kort.
 3. Maak [[terasi]]water door 4 theelepels [[terasi]] op te lossen in heet water.
 4. Voeg het [[terasi]]water toe aan het mengsel in de wok.
-5. Laat de sambal sudderen totdat de [[uien]] zacht zijn en de saus voldoende is ingedikt, ongeveer 3 minuten.
+5. Laat de sambal sudderen totdat de [[ui|uien]] zacht zijn en de saus voldoende is ingedikt, ongeveer 3 minuten.
 6. Optioneel: meng er wat lente-ui door voor extra smaak en kleur.
 
 ## Notities

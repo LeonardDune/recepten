@@ -39,22 +39,22 @@ status: processed
 - 100 gram [[sperziebonen]]
 - 100 gram [[taugé]]
 - 1/2 [[komkommer]]
-- 2 grote gekookte [[aardappelen]]
+- 2 grote gekookte [[aardappel|aardappelen]]
 - 3 [[sla]]bladeren
 - 2 eetlepels gehakte [[selderij]]
 - 1/4 blok [[tofu]]
 - 1/4 plak [[tempeh]]
 - 1/4 blok [[santen]] (kokoscrème)
 - 1/2 pot [[pindakaas]]
-- 10 gram [[emping belindjoe]]
-- 10 gram [[krupuk]] (garnalencracker)
-- 2 hardgekookte [[eieren]]
+- 10 gram [[emping|emping belindjoe]]
+- 10 gram [[kroepoek]] (garnalencracker)
+- 2 hardgekookte [[ei|eieren]]
 - 2 eetlepels [[olie]]
 - 2 kopjes [[water]]
 - 1 eetlepel [[azijn]]
 - 3 eetlepels gehakte uien
 - 2 gehakte [[knoflook]]teentjes
-- 2 theelepels [[sambal trassi]]
+- 2 theelepels [[sambal terasi]]
 - stuk [[tamarinde]] (asem) ter grootte van twee walnoten
 - 2 theelepels [[javaanse suiker]]
 - 1 eetlepel [[sojasaus]]
@@ -67,7 +67,7 @@ status: processed
 4. Maal de rest van de uien, [[knoflook]], sambal, suiker en [[zout]] samen tot een pasta en bak tot de uien geel zijn.
 5. Breng [[water]] aan de kook met de kokoscrème en de pasta. Roer de [[pindakaas]] erdoor en voeg tot slot het [[tamarinde]][[water]], de [[azijn]] en de [[sojasaus]] toe.
 6. Bak de stukjes [[tofu]] en [[tempeh]] goudbruin.
-7. Leg de [[sla]]bladeren op een bord, schik de gekookte groenten en [[aardappelen]] erop.
+7. Leg de [[sla]]bladeren op een bord, schik de gekookte groenten en [[aardappel|aardappelen]] erop.
 8. Giet de pindasaus erover en garneer met de gebakken stukjes [[tofu]] en [[tempeh]], de emping en garnalencrackers.
 9. Voeg gesneden [[komkommer]] toe, ongepeld maar met de zaden verwijderd.
 10. Bestrooi met de gebakken uien en gehakte [[selderij]].

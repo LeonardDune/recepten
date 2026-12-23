@@ -35,30 +35,30 @@ tags:
 
 ## Ingrediënten
 - 100 gram [[witte kool]]
-- 100 gram [[taogé]]
-- 100 gram prinsesseboontjes ([[sperzieboontjes]])
-- 100 gram [[worteltjes]]
+- 100 gram [[taugé]]
+- 100 gram prinsesseboontjes ([[sperziebonen|sperzieboontjes]])
+- 100 gram [[wortel|worteltjes]]
 - 1/2 [[komkommer]] (van zaad ontdaan en in stukjes gesneden)
 - 4 [[groene lombok]]s
 - 8 eetlepels [[azijn]]
-- 3 eetlepels gesnipperde [[uien]]
+- 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 [[rode lombok]] (ontpit en in repen gesneden)
-- 4 gepofte [[kemirie]]s
+- 4 gepofte [[kemirinoten|kemirie]]s
 - 1,5 theelepel [[gemberpoeder]]
-- 2 theelepels [[koenjit]]
+- 2 theelepels [[kurkuma|koenjit]]
 - 2 eetlepels [[suiker]]
 - 1 spriet [[sereh]] (citroengras)
 - [[zout]]
 
 ## Bereiding
-1. Was de groenten, ontpit de [[rode lombok]] en snijd alle groenten (kool, [[worteltjes]], boontjes) in kleine stukjes.
-2. Spoel de [[taogé]] schoon onder de kraan en halveer de [[groene lombok]]s in de lengte.
-3. Kook alle groenten, de [[taogé]] uitgezonderd, even op in water met wat [[zout]]. Laat ze uitlekken.
-4. Wrijf uien, [[knoflook]], [[kemirie]]s, [[gemberpoeder]], [[koenjit]] en wat [[zout]] met elkaar tot een brij (boemboe). Gebruik eventueel een staafmixer voor een gladde massa.
+1. Was de groenten, ontpit de [[rode lombok]] en snijd alle groenten (kool, [[wortel|worteltjes]], boontjes) in kleine stukjes.
+2. Spoel de [[taugé]] schoon onder de kraan en halveer de [[groene lombok]]s in de lengte.
+3. Kook alle groenten, de [[taugé]] uitgezonderd, even op in water met wat [[zout]]. Laat ze uitlekken.
+4. Wrijf uien, [[knoflook]], [[kemirinoten|kemirie]]s, [[gemberpoeder]], [[kurkuma|koenjit]] en wat [[zout]] met elkaar tot een brij (boemboe). Gebruik eventueel een staafmixer voor een gladde massa.
 5. Voeg de [[azijn]] en de [[suiker]] aan de boemboe toe en breng dit alles aan de kook. Voeg ook het citroengras toe.
-6. Doe er als de [[azijn]] kookt de voorgekookte groenten (boontjes, [[worteltjes]], [[groene lombok]]s en [[komkommer]]) bij.
-7. Voeg als laatste de kool, de [[taogé]] en de reepjes [[rode lombok]] toe.
+6. Doe er als de [[azijn]] kookt de voorgekookte groenten (boontjes, [[wortel|worteltjes]], [[groene lombok]]s en [[komkommer]]) bij.
+7. Voeg als laatste de kool, de [[taugé]] en de reepjes [[rode lombok]] toe.
 8. Laat alles nog 1 minuut doorkoken.
 9. Giet de atjar direct in een schone, hete (uitgekookte) pot en sluit de deksel direct zodat de pot vacuüm trekt.
 

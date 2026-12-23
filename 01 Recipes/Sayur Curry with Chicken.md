@@ -44,14 +44,14 @@ status: processed
 - 1 eetlepel gehakte [[laksa]] (noedels)
 - 3 eetlepels gehakte uien
 - 2 gehakte teentjes [[knoflook]]
-- 1 theelepel [[sambal ulek]]
-- 1 theelepel laos ([[galangal]])
+- 1 theelepel [[sambal oelek]]
+- 1 theelepel laos ([[laos]])
 - 1 theelepel [[kurkuma]]
 - 1 theelepel [[gemberpoeder]]
-- 1 theelepel [[ketumbar]]
-- 1/2 theelepel [[jinten]]
+- 1 theelepel [[ketoembar]]
+- 1/2 theelepel [[djinten]]
 - 2 theelepels [[javaanse suiker]]
-- 4 geroosterde [[kemirie]]s
+- 4 geroosterde [[kemirinoten|kemirie]]s
 - 1 eetlepel asemwater (van [[tamarinde]] ter grootte van een halve walnoot)
 - 1/6 blok santen (kokosroom) of een blik [[kokosmelk]]
 - [[zout]] (of 2 blokjes kippenbouillon)
@@ -59,7 +59,7 @@ status: processed
 ## Bereiding
 1. Maak 3/4 liter bouillon van de rauwe [[kip]]penstukken (of [[kip]]pendijen). Laat de [[kip]] een half uur sudderen tot het vlees boterzacht is.
 2. Snijd de [[laksa]] in stukjes van ongeveer 2 cm en week ze in een kopje lauw water.
-3. Maal alle kruiden (ui, [[knoflook]], [[sambal ulek]], [[galangal]], [[kurkuma]], [[gemberpoeder]], [[ketumbar]], [[jinten]], suiker en [[kemirie]]s) fijn tot een bumbu. Voeg eventueel een bouillonblokje toe om het malen te vergemakkelijken.
+3. Maal alle kruiden (ui, [[knoflook]], [[sambal oelek]], [[laos]], [[kurkuma]], [[gemberpoeder]], [[ketoembar]], [[djinten]], suiker en [[kemirinoten|kemirie]]s) fijn tot een bumbu. Voeg eventueel een bouillonblokje toe om het malen te vergemakkelijken.
 4. Haal het gekookte [[kip]]penvlees uit de bouillon en leg het apart in de serveerschaal.
 5. Voeg de gemalen bumbu en de santen (of [[kokosmelk]]) toe aan de bouillon en laat dit ongeveer 15 minuten op laag vuur koken.
 6. Snijd de groenten in grote stukken. Voeg eerst de [[aardappel]] toe, gevolgd door de [[bloemkool]] en de grof gesneden [[wortel]]stukken.

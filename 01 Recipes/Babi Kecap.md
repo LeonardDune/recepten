@@ -30,15 +30,15 @@ tags:
 > Babi Kecap is een klassiek Indisch gerecht waarbij varkenskoteletten sudderen in een zoete soja- en gembersaus. Het gebruik van gember op siroop geeft het gerecht een bijzondere zoetheid en malsheid. Een echte comfort food klassieker, eenvoudig te maken en niet tijdrovend. Het gerecht is het lekkerst als het een dag van tevoren wordt bereid.
 
 ## Ingrediënten
-- 1/2 kg [[varkenskoteletten]] (met been), in stukken gehakt
+- 1/2 kg [[varkenskarbonade|varkenskoteletten]] (met been), in stukken gehakt
 - 4 eetlepels [[olie]]
 - 2 eetlepels [[water]]
-- 10 eetlepels fijngehakte [[uien]]
+- 10 eetlepels fijngehakte [[ui|uien]]
 - 4 gehakte [[knoflook]]teentjes
 - 1/2 theelepel [[peper]]
 - 3 theelepels gemalen [[gember]]
-- 2 eetlepels fijngehakte [[gember op siroop]]
-- 1 eetlepel suikersiroop van de [[gember op siroop]]
+- 2 eetlepels fijngehakte [[stemgember|gember op siroop]]
+- 1 eetlepel suikersiroop van de [[stemgember|gember op siroop]]
 - 2 eetlepels [[azijn]]
 - 4 eetlepels [[ketjap]]
 - [[zout]] naar smaak
@@ -47,7 +47,7 @@ tags:
 1. Bestrooi het vlees met [[peper]], gember en [[zout]] en laat het een uur rusten.
 2. Bak het vlees in de [[olie]] tot het lichtbruin is.
 3. Bak de uien en [[knoflook]] kort mee met het vlees.
-4. Voeg een scheutje [[water]], de gehakte [[gember op siroop]], een eetlepel suikersiroop uit het gemberpotje, [[azijn]] en [[ketjap]] toe.
+4. Voeg een scheutje [[water]], de gehakte [[stemgember|gember op siroop]], een eetlepel suikersiroop uit het gemberpotje, [[azijn]] en [[ketjap]] toe.
 5. Laat het gerecht sudderen totdat het vlees gaar en mals is.
 6. Babi kecap smaakt het best als het een dag van tevoren wordt bereid.
 

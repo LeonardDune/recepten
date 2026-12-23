@@ -41,12 +41,12 @@ tags:
 ## Ingrediënten
 - 1/2 kg [[sperziebonen]]
 - 1 grote [[aardappel]], in blokjes gesneden
-- 4 kleine [[eieren]]
+- 4 kleine [[ei|eieren]]
 - 1/2 liter [[vleesbouillon]] of bouillonblokje
 - 1/6 blok [[santen]] (kokosroom)
 - 3 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
-- 2 theelepels [[sambal ulek]]
+- 2 theelepels [[sambal oelek]]
 - 1 theelepel [[laos]] (galangal)
 - 1 theelepel gemalen [[gember]]
 - 1/2 theelepel [[kurkuma]]
@@ -57,7 +57,7 @@ tags:
 2. Wrijf de kruiden samen zonder de [[sereh]].
 3. Breng de bouillon aan de kook en voeg de kruiden, [[aardappel]]blokjes, [[sperziebonen]], [[santen]] en de [[sereh]] toe.
 4. Laat koken totdat de [[aardappel]]en bijna gaar zijn.
-5. Breek de [[eieren]] één voor één in de sayur en laat ze stollen zonder te roeren, zoals gepocheerde [[eieren]].
+5. Breek de [[ei|eieren]] één voor één in de sayur en laat ze stollen zonder te roeren, zoals gepocheerde [[ei|eieren]].
 6. Serveer direct.
 
 ## Notities

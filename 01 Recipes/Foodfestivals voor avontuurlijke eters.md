@@ -50,8 +50,8 @@ status: processed
 ## Bereiding
 1. Bezoek de Amusetour in Enkhuizen en proef hapjes bij 8 deelnemende restaurants.
 2. Bij De Drom: geniet van een verfijnd bordje met diverse blaadjes waaronder [[oost-indische kers]].
-3. Bij De Smederij: proef de romige parelhoen- en [[fazantenpaté]] met koude [[béarnaisesaus]] op [[doperwten]]puree.
-4. Bij Ratatouille op Haarlem Culinair: bestel de [[schol]] met crème van [[bospeen]] met [[saffraan]], [[polenta]], vinaigrette van [[sjalot]], [[paddestoelen]] met [[bieslook]] en [[salad pea]].
+3. Bij De Smederij: proef de romige parelhoen- en [[fazantenpaté]] met koude [[béarnaisesaus]] op [[doperwt|doperwten]]puree.
+4. Bij Ratatouille op Haarlem Culinair: bestel de [[schol]] met crème van [[bospeen]] met [[saffraan]], [[polenta]], vinaigrette van [[sjalot]], [[paddenstoel|paddestoelen]] met [[bieslook]] en [[salad pea]].
 5. Bij Louisiana op Haarlem Culinair: bestel de Voodoo Wings – Creole spiced chicken wings met homemade blue cheese dip.
 
 ## Notities

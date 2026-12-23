@@ -59,9 +59,9 @@ tags:
 
 **Voor het serveren:**
 - Geraspte [[sla]]
-- Verkruimelde [[cotija-kaas]] of queso fresco
+- Verkruimelde [[cotija]] of queso fresco
 - Gehakte [[koriander]]
-- [[mexicaanse crema]]
+- [[crema|mexicaanse crema]]
 
 ## Bereiding
 

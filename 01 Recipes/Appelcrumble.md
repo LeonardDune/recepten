@@ -46,7 +46,7 @@ status: processed
 - 1 el [[custardpoeder]]
 
 ### Crumble
-- 140 g [[bruine suiker]]
+- 140 g [[bruine basterdsuiker|bruine suiker]]
 - 100 g [[bloem]]
 - 50 g [[havermout]]
 - ½ tl [[kaneel]]

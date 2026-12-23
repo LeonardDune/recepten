@@ -39,19 +39,19 @@ status: processed
 - 3 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
 - 2 theelepels [[sambal oelek]]
-- 4 gepofte [[kemirie]]s
+- 4 gepofte [[kemirinoten|kemirie]]s
 - 2 theelepels [[gemberpoeder]]
-- 1 theelepel [[koenjit]]
+- 1 theelepel [[kurkuma|koenjit]]
 - 2 eetlepels asemwater (gemaakt met een stukje asem ter grootte van een walnoot)
-- 1 [[salamblaadje]]
+- 1 [[salamblad|salamblaadje]]
 - [[zout]] naar smaak
 
 ## Bereiding
 1. Maak de vis schoon, snijd haar in moten (of laat ze heel) en wrijf haar in met een papje van asem ([[tamarinde]]) en [[zout]].
-2. Doe de gesnipperde uien, [[knoflook]], [[sambal oelek]], [[kemirie]]s, [[gemberpoeder]] en [[koenjit]] in een keukenmachine of staafmixer en blend tot een fijne boemboe (kruidenmix).
+2. Doe de gesnipperde uien, [[knoflook]], [[sambal oelek]], [[kemirinoten|kemirie]]s, [[gemberpoeder]] en [[kurkuma|koenjit]] in een keukenmachine of staafmixer en blend tot een fijne boemboe (kruidenmix).
 3. Bak de boemboe op in de [[olie]] totdat alle smaken goed loskomen.
 4. Voeg de [[azijn]] toe aan de opgebakken boemboe.
-5. Leg de gemarineerde vis bovenop de boemboe in de pan en voeg het [[salamblaadje]] toe.
+5. Leg de gemarineerde vis bovenop de boemboe in de pan en voeg het [[salamblad|salamblaadje]] toe.
 6. Dek de pan af en laat de vis in totaal 10 minuten zachtjes stoven.
 7. Draai de vis voorzichtig om en laat nog 5 minuten stoven totdat de vis gaar is.
 8. Glij de vis voorzichtig in een schaal en giet de saus erover.

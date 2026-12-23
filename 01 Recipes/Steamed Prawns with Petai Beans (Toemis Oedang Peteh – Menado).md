@@ -35,14 +35,14 @@ status: processed
 
 ## Ingrediënten
 - 100 gram [[garnalen]]
-- 5 tot 6 peteh of [[petai bonen]] (vers, gezouten of gedroogd)
+- 5 tot 6 peteh of [[petehbonen]] (vers, gezouten of gedroogd)
 - 1 kop [[water]]
 - 2 eetlepels [[olie]]
 - 3 eetlepels gehakte uien
 - 2 gehakte teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]
 - 3 [[groene lombok]]s/chilipepers (met zaadjes)
-- 1 theelepel [[galangal]] (laoswortel)
+- 1 theelepel [[laos]] (laoswortel)
 - 1 theelepel [[javaanse suiker]]
 - 1 [[salamblad]]
 - [[zout]]
@@ -50,7 +50,7 @@ status: processed
 ## Bereiding
 1. Week de ge[[zout]]en of gedroogde peteh bonen enkele uren in [[water]].
 2. Haal de bonen uit hun schil en snijd ze in dunne reepjes.
-3. Wrijf uien, [[knoflook]], chili, suiker en [[galangal]] met [[zout]] samen tot een pasta.
+3. Wrijf uien, [[knoflook]], chili, suiker en [[laos]] met [[zout]] samen tot een pasta.
 4. Snijd de [[groene lombok]] in ringen.
 5. Bak de pasta in de [[olie]].
 6. Wanneer de uien geel zijn, voeg de [[garnalen]], de lombok, de peteh bonen en het [[salamblad]] toe.

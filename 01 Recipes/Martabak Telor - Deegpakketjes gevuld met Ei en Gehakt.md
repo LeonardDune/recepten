@@ -34,26 +34,26 @@ status: processed
 > Martabak Telor zijn knapperige Indonesische deegpakketjes gevuld met een gekruid mengsel van ei en gehakt. In dit vereenvoudigde recept worden loempiavellen gebruikt in plaats van zelfgemaakt deeg, waardoor het een haalbare en heerlijke snack wordt. Perfect voor een feestje of als hartige traktatie, geserveerd met atjar, sambal of zoete ketjap.
 
 ## Ingrediënten
-- 4 [[eieren]]
+- 4 [[ei|eieren]]
 - 250 gram [[gehakt]]
 - 100 gram [[prei]]
 - 50 gram [[rode ui]]
 - 1 teen [[knoflook]]
-- 1 [[lente ui]]
+- 1 [[lente-ui]]
 - [[loempiavellen]] uit de vriezer
 - schoteltje [[melk]]
 - 1 eetlepel [[olie]]
 - 15 gram verse [[gember]]
 - 1 theelepel [[ketoembar]] (korianderzaad)
-- 1/2 theelepel [[koenjit]] (geelwortel)
-- 1/2 theelepel [[jinten]] (komijnzaad)
-- 1/4 theelepel [[kardemoen]]
+- 1/2 theelepel [[kurkuma|koenjit]] (geelwortel)
+- 1/2 theelepel [[djinten]] (komijnzaad)
+- 1/4 theelepel [[kardemom]]
 - 1 theelepel [[zout]]
 
 ## Bereiding
 1. Haal de [[loempiavellen]] uit de vriezer en laat ze ontdooien. Zodra je ze één voor één los kunt trekken, leg je de stapel velletjes onder een klamme theedoek zodat ze niet uitdrogen.
 2. Bak het [[gehakt]] op in een eetlepel [[olie]] met de fijn[[gehakt]]e teen [[knoflook]], fijn[[gehakt]]e verse [[gember]] en de helft van het [[zout]]. Zorg dat het [[gehakt]] gaar is en haal het van het vuur zodat het kan afkoelen.
-3. Klop de 4 [[eieren]] goed los en voeg de fijngesneden [[prei]], [[rode ui]] en [[lente ui]] toe, samen met de [[ketoembar]], [[jinten]], [[koenjit]], [[kardemoen]] en de rest van het [[zout]].
+3. Klop de 4 [[ei|eieren]] goed los en voeg de fijngesneden [[prei]], [[rode ui]] en [[lente-ui]] toe, samen met de [[ketoembar]], [[djinten]], [[kurkuma|koenjit]], [[kardemom]] en de rest van het [[zout]].
 4. Voeg het afgekoelde [[gehakt]] toe aan het eibeslag en schep alles goed door zodat de ingrediënten goed bedekt zijn met eibeslag.
 5. Leg een loempiavelletje als een ruit op een plank. Schep met een kleine sauslepel een portie vulling iets onder het midden van de ruit.
 6. Vouw de onderste punt tot over de helft, maar niet helemaal tot bovenaan. Vouw dan de linker- en rechterkant over het midden.

@@ -35,7 +35,7 @@ status: processed
 - 150 g [[boter]], gesmolten (+ extra om in te vetten)
 - 225 g [[sinaasappelmarmelade]]
 - 60 ml [[grand marnier]] (naar keuze)
-- 3 [[eieren]]
+- 3 [[ei|eieren]]
 - 100 g bruine [[basterdsuiker]]
 - 500 ml [[slagroom]], plus extra voor erbij
 - bruine [[basterdsuiker]] of ruwe [[rietsuiker]], om te bestrooien
@@ -47,7 +47,7 @@ status: processed
 3. Schil de sinaasappels dik, zodat ook het witte vlies eraf is. Snijd boven een kom de partjes tussen de vliesjes uit en vang het sap op. Zet partjes en sap apart.
 4. Snijd de korst van het [[zuurdesembrood]], scheur het kruim in éénhapsstukjes, doe ze in de ovenschaal en overgiet met de gesmolten boter.
 5. Verwarm de [[sinaasappelmarmelade]] met het opgevangen sap en eventueel de [[grand marnier]] op laag vuur tot de marmelade gesmolten is. Giet over het brood en druk de sinaasappelpartjes ertussen.
-6. Klop de [[eieren]] met de [[basterdsuiker]], [[slagroom]] en het sinaasappelrasp door elkaar. Giet over het brood en laat 30 minuten intrekken.
+6. Klop de [[ei|eieren]] met de [[basterdsuiker]], [[slagroom]] en het sinaasappelrasp door elkaar. Giet over het brood en laat 30 minuten intrekken.
 7. Bestrooi met basterdsuiker of [[rietsuiker]] en bak de pudding ca. 40 minuten tot hij goudbruin is en de vla net stevig.
 8. Bestuif met [[poedersuiker]] en serveer met extra slagroom.
 

@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - knoflookgranulaat
+  - garlic powder
+  - garlic granules
 ---
 
 ## Eigenschappen

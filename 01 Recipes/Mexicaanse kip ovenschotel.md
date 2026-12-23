@@ -41,7 +41,7 @@ tags:
 - 1 blik (280 g) [[champignonroomsoep]]
 - 1 blik (425 g) geroosterde [[tomatenblokjes met chilipepers]]
 - 120 ml [[kippenbouillon]]
-- 480 ml geraspte [[rotisserie kip]]
+- 480 ml geraspte [[kip|rotisserie kip]]
 - 240 ml diepvries-[[maïs]]
 - 1 blik (425 g) [[zwarte bonen]], uitgelekt en gespoeld
 - 720 ml geraspte [[Monterey Jack]] of oude [[cheddar]]

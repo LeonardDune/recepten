@@ -41,7 +41,7 @@ status: processed
 - 2 theelepels [[ketoembar]] (koriander)
 - 1 theelepel [[djinten]] (komijn)
 - 1 theelepel [[gemberpoeder]]
-- 1 theelepel [[koenjit]] (kurkuma)
+- 1 theelepel [[kurkuma|koenjit]] (kurkuma)
 - 1/2 theelepel [[laos]]
 - mespuntje [[nootmuskaat]]
 - mespuntje [[kruidnagelpoeder]]
@@ -53,7 +53,7 @@ status: processed
 1. Snijd het vlees in dobbelsteentjes en doe die in een pan.
 2. Strooi de [[ketoembar]], [[djinten]], [[peper]] en [[kruidnagelpoeder]] over het vlees en meng dit goed door elkaar.
 3. Voeg 2 dl [[water]] toe en zet de pan op het vuur.
-4. Wrijf de uien, [[laos]], [[kaneel]], [[gemberpoeder]] en [[koenjit]] met [[zout]] fijn in een vijzel tot een smeuïge boemboe.
+4. Wrijf de uien, [[laos]], [[kaneel]], [[gemberpoeder]] en [[kurkuma|koenjit]] met [[zout]] fijn in een vijzel tot een smeuïge boemboe.
 5. Fruit de boemboe in een pan met een eetlepel [[olie]].
 6. Voeg de gebakken boemboe bij het kokende vlees.
 7. Breng aan de kook en laat op een gemiddeld vuurtje pruttelen (grotendeels zonder deksel) tot het vlees gaar is, ongeveer 25-30 minuten.

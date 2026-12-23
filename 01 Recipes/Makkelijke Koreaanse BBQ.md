@@ -34,9 +34,9 @@ status: processed
 > Een makkelijke versie van Koreaanse BBQ waarbij drie soorten vlees (kip, entrecote en spek) in reepjes worden gemarineerd in een smaakvolle Koreaanse marinade met peer, gember, gochujang en sesamolie. Het geroosterde vlees wordt geserveerd in blaadjes botersla met sushirijst en hoisinsaus.
 
 ## Ingrediënten
-- 500 gram [[kippendijen]]
+- 500 gram [[kippendij|kippendijen]]
 - 1 [[entrecote]]
-- 5 stuks dunne [[speklapjes]]
+- 5 stuks dunne [[speklap|speklapjes]]
 - 1 [[peer]]
 - 1 [[citroen]]
 - 5 cm [[gember]]
@@ -49,7 +49,7 @@ status: processed
 - 1 grote krop [[botersla]]
 - [[hoisinsaus]]
 - [[sushirijst]] (voor 4-5 personen)
-- [[sesamzaadjes]] als topping
+- [[sesamzaad|sesamzaadjes]] als topping
 
 ## Bereiding
 1. Kook [[sushirijst]] voor 4-5 personen.

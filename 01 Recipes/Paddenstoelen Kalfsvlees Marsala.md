@@ -34,12 +34,12 @@ tags:
 > Een snel en elegant gerecht met mals kalfsvlees, gemengde paddenstoelen en een rijke Marsala-roomsaus. Perfect voor doordeweeks of voor gasten in het weekend. Heerlijk geserveerd met knoflookpuree en groene groenten zoals sperziebonen of gesauteerde rapini.
 
 ## Ingrediënten
-- 225–280 g schoongemaakte, dun gesneden gemengde [[paddenstoelen]]
+- 225–280 g schoongemaakte, dun gesneden gemengde [[paddenstoel|paddenstoelen]]
 - 4 el [[olie]], verdeeld
 - 2 el ongezouten [[boter]]
 - 8 dunne plakken [[kalfsoester]] (ca. 675 g), geklopt tot gelijke dikte
 - [[bloem]], gekruid met zout en peper
-- 120 ml zoete [[marsala wijn]]
+- 120 ml zoete [[marsala]]
 - 240 ml [[kippenbouillon]]
 - 120 ml [[slagroom]]
 - ½ tl verse [[tijm]]
@@ -47,11 +47,11 @@ tags:
 
 ## Bereiding
 1. Kruid de [[bloem]] met [[zout]] en [[peper]]. Doe de gekruide bloem in een plastic zak, voeg de [[kalfsoester]]s toe en schud tot ze goed bedekt zijn. Zet apart.
-2. Verhit in een grote koekenpan de helft van de [[olie]] met de [[boter]] tot het begint te bruisen. Voeg de [[paddenstoelen]] toe en bak goudbruin, ca. 15 minuten. Verwijder naar een apart bord.
-3. Voeg de resterende [[olie]] toe. Zodra heet, bak de [[kalfsoester]]s één minuut per kant. Verwijder naar het bord met de [[paddenstoelen]].
-4. Voeg de [[marsala wijn]] toe en blus de pan af, waarbij je de aangebakken stukjes van de bodem schraapt.
+2. Verhit in een grote koekenpan de helft van de [[olie]] met de [[boter]] tot het begint te bruisen. Voeg de [[paddenstoel|paddenstoelen]] toe en bak goudbruin, ca. 15 minuten. Verwijder naar een apart bord.
+3. Voeg de resterende [[olie]] toe. Zodra heet, bak de [[kalfsoester]]s één minuut per kant. Verwijder naar het bord met de [[paddenstoel|paddenstoelen]].
+4. Voeg de [[marsala]] toe en blus de pan af, waarbij je de aangebakken stukjes van de bodem schraapt.
 5. Voeg de [[kippenbouillon]], [[slagroom]] en verse [[tijm]] toe. Kook op hoog vuur tot de saus tot de helft is ingekookt en ingedikt. Breng op smaak met [[zout]] en [[peper]].
-6. Doe de [[paddenstoelen]] en het kalfsvlees terug in de pan om op te warmen. Serveer met een flinke lepel paddenstoelen-marsalasaus.
+6. Doe de [[paddenstoel|paddenstoelen]] en het kalfsvlees terug in de pan om op te warmen. Serveer met een flinke lepel paddenstoelen-marsalasaus.
 
 ## Notities
 

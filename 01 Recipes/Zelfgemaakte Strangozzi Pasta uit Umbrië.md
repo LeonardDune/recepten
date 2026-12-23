@@ -27,7 +27,7 @@ tags:
 > Strangozzi is een traditionele pasta uit Umbrië, met name uit de gebieden Foligno, Spoleto en Terni in de provincie Perugia. Het is een lange, rechthoekige pastareep gemaakt van alleen bloem en water, zonder ei. Heerlijk bij bekende Umbrische gerechten zoals pasta alla Norcina, pasta met Umbrische linzen en worst, en Umbrische pesto.
 
 ## Ingrediënten
-- 300 g zachte [[tarwebloem]] (Italiaanse '00' bloem of gewone bloem)
+- 300 g zachte [[bloem|tarwebloem]] (Italiaanse '00' bloem of gewone bloem)
 - 120-150 ml [[water]] (lauwwarm of op kamertemperatuur)
 - 1 snufje [[zout]]
 - 1 eetlepel extra vergine [[olijfolie]] (optioneel)

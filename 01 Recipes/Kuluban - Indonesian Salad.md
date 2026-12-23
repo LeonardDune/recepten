@@ -45,7 +45,7 @@ status: processed
 - 1 eetlepel [[olie]]
 - 2 gehakte teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]] (chilisalsa met garnalenpasta)
-- 1/2 theelepel Kaempferia galanga ([[kencur]])
+- 1/2 theelepel Kaempferia galanga ([[kentjoer]])
 - 1 theelepel [[javaanse suiker]]
 - [[zout]] naar smaak
 
@@ -54,7 +54,7 @@ status: processed
 2. Kook de [[sperziebonen]] en [[andijvie]] gaar.
 3. Kook de [[spinazie]] niet langer dan 2 tot 3 minuten, of stoom het samen met de rijst.
 4. Giet kokend water over de [[taugé]].
-5. Stamp [[knoflook]], sambal, [[kencur]], suiker en [[zout]] samen tot een pasta en bak dit in de [[olie]].
+5. Stamp [[knoflook]], sambal, [[kentjoer]], suiker en [[zout]] samen tot een pasta en bak dit in de [[olie]].
 6. Rasp het witte vruchtvlees van de kokosnoot fijn. Je kunt ook [[kokosrasp]] gebruiken gemengd met 2 eetlepels geraspte santen opgelost in 2 tot 3 eetlepels water.
 7. Meng het kruidenmengsel met de geraspte kokos en voeg de uitgelekte groenten toe.
 

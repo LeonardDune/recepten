@@ -35,7 +35,7 @@ status: processed
 - 300 ml [[slagroom]]
 - 25 g [[parmezaanse kaas]], geraspt, plus extra voor erbij
 - 400 g [[spaghetti]] of [[fettuccine]]
-- 2 el fijngesneden [[bladpeterselie]]
+- 2 el fijngesneden [[peterselie|bladpeterselie]]
 - [[zout]] en [[peper]]
 
 ## Bereiding
@@ -44,7 +44,7 @@ status: processed
 3. Klop de [[eidooier|eidooiers]], [[slagroom]] en [[parmezaanse kaas]] door elkaar. Breng pittig op smaak met [[zout]] en [[peper]] en zet apart.
 4. Kook intussen de [[spaghetti]] in ruim kokend water met zout volgens de verpakking. Giet af en doe terug in de pan.
 5. Roer de chorizoballetjes en het roommengsel erdoor en schep goed om; het ei wordt gaar door de hitte van de pasta.
-6. Schep de [[bladpeterselie]] erdoor en serveer met extra [[parmezaanse kaas]].
+6. Schep de [[peterselie|bladpeterselie]] erdoor en serveer met extra [[parmezaanse kaas]].
 
 ## Notities
 - Verse chorizoworstjes zijn te koop bij Spaanse delicatessenwinkels en goed gesorteerde slagers.

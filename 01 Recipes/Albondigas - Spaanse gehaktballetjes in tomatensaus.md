@@ -37,7 +37,7 @@ tags:
 - snuf [[oregano]]
 - 2 teentjes [[knoflook]]
 - bosje verse [[peterselie]]
-- 500 ml [[gezeefde tomaten]]
+- 500 ml [[tomatenpassata|gezeefde tomaten]]
 - 2 [[sjalot|sjalotjes]]
 - 1 theelepel [[suiker]]
 - [[peper]] en [[zout]]

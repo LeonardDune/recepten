@@ -63,7 +63,7 @@ tags:
 2. Marineer alle [[tofu]]blokjes gedurende 1 uur in lauwwarm [[water]] met 1 eetlepel [[zout]] en twee gekneusd teentjes [[knoflook]].
 3. Bereid ondertussen de vulling door 1 ui, 1 teentje [[knoflook]], 1 [[wortel]], wat [[kool]] en [[selderij]] fijn te malen met een halve theelepel [[zout]] en [[sambal]]. Maak het zo fijn mogelijk zodat het makkelijk in de [[tofu]] te drukken is.
 4. Bak de vulling kort in een beetje olie. Dit duurt slechts even, maar helpt de smaken samen te binden.
-5. Rooster de [[kemiri noten]] en maal of stamp ze fijn in een cobek (vijzel). Voeg de [[koriander]], [[kurkuma]], [[zout]] en gekneusd teentje [[knoflook]] toe.
+5. Rooster de [[kemirinoten]] en maal of stamp ze fijn in een cobek (vijzel). Voeg de [[koriander]], [[kurkuma]], [[zout]] en gekneusd teentje [[knoflook]] toe.
 6. Maak een pasta van deze kruiden met het [[rijstmeel]] en [[water]]. Zorg dat het dik blijft, zoals saladedressing, zodat het goed aan de [[tofu]] blijft plakken.
 7. Vul de [[tofu]]blokjes met de vulling en druk goed aan.
 8. Verhit een royale laag [[zonnebloemolie]] in een pan en bak de gevulde [[tofu]]stukjes, gedoopt in het beslag, goudbruin en knapperig.

@@ -37,11 +37,11 @@ tags:
 - 4 eetlepels [[mayonaise]]
 - 6 [[maïskolf|maïskolven]]
 - 2 [[limoen]]en, geraspt en uitgeperst
-- 1 theelepel [[gerookt paprikapoeder]]
+- 1 theelepel [[gerookte paprikapoeder]]
 - 2 verse [[jalapeño]]s, steeltjes verwijderd, in plakjes
 - 1 kleine [[rode ui]], fijngehakt
 - grote hand [[koriander]], gehakt
-- 120 ml [[cotija]] of [[fetakaas]]
+- 120 ml [[cotija]] of [[feta]]
 
 ## Bereiding
 

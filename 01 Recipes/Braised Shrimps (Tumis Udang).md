@@ -36,13 +36,13 @@ tags:
 - 1 kleine [[tomaat]]
 - 1 kop [[water]]
 - 2 eetlepels [[olie]]
-- 3 eetlepels gehakte [[uien]]
+- 3 eetlepels gehakte [[ui|uien]]
 - 1 theelepel [[sambal terasi]] (garnalenpasta chilisaus)
 - 1 eetlepel verse of 1 theelepel gedroogde [[basilicum]]
 
 ## Bereiding
 1. Snijd de [[tomaat]] in plakjes.
-2. Meng [[tomaat]], [[uien]] en sambal en bak dit in de [[olie]].
+2. Meng [[tomaat]], [[ui|uien]] en sambal en bak dit in de [[olie]].
 3. Voeg dan de [[garnalen]] toe.
 4. Giet het [[water]] met de [[basilicum]] erover.
 5. Laat een tijdje sudderen.

@@ -6,6 +6,9 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - shaoxing wine
+  - chinese rice wine
 ---
 
 ## Eigenschappen

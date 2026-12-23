@@ -32,24 +32,24 @@ tags:
 > Bumbu Bali Telor is een eenvoudig en smaakvol Indonesisch eiergerechtje in een pittige zoetzure saus. De bumbu (kruidenpasta) van ui, knoflook, sambal terasi en gember geeft het gerecht een rijke smaak. Uitstekend voor vegetariërs (zonder trassi). Gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch kookboek.
 
 ## Ingrediënten
-- 4 [[eieren]]
+- 4 [[ei|eieren]]
 - 1 dl [[water]]
 - 2 eetlepels [[olie]]
-- 3 eetlepels gehakte [[uien]]
+- 3 eetlepels gehakte [[ui|uien]]
 - 1 gehakt teentje [[knoflook]]
 - 1 theelepel [[sambal terasi]] (chilisalsa met garnalenpasta)
 - 2 theelepels gemalen [[gember]]
 - 1 eetlepel [[azijn]]
-- 1 eetlepel [[kecap manis]] (zoete sojasaus)
+- 1 eetlepel [[ketjap manis|kecap manis]] (zoete sojasaus)
 - [[zout]] naar smaak
 
 ## Bereiding
-1. Kook de [[eieren]] 3,5 tot 4 minuten. Pel ze na het koken.
-2. Maal de [[uien]], [[knoflook]], [[sambal terasi]] en [[gember]] samen fijn in een vijzel (cobek).
+1. Kook de [[ei|eieren]] 3,5 tot 4 minuten. Pel ze na het koken.
+2. Maal de [[ui|uien]], [[knoflook]], [[sambal terasi]] en [[gember]] samen fijn in een vijzel (cobek).
 3. Verhit 2 eetlepels [[olie]] in een pan en bak het kruidenmengsel tot de uien geel worden.
-4. Voeg de gekookte [[eieren]] toe aan de pan en bak ze 1 à 2 minuten mee in de bumbu.
-5. Voeg het [[water]], de [[kecap manis]] en de [[azijn]] toe.
-6. Laat het geheel 5 minuten sudderen totdat de [[eieren]] lichtbruin zijn en de saus is ingekookt tot de helft. Serveer direct.
+4. Voeg de gekookte [[ei|eieren]] toe aan de pan en bak ze 1 à 2 minuten mee in de bumbu.
+5. Voeg het [[water]], de [[ketjap manis|kecap manis]] en de [[azijn]] toe.
+6. Laat het geheel 5 minuten sudderen totdat de [[ei|eieren]] lichtbruin zijn en de saus is ingekookt tot de helft. Serveer direct.
 
 ## Notities
 

@@ -42,20 +42,20 @@ tags:
 - 400g blik [[kidneybonen]]
 - 400g blik [[zwarte bonen]]
 - 400g blik [[pintobonen]]
-- 2 tl [[chilipoeier]]
-- 1 el [[gerookt paprikapoeder]]
-- 1 tl [[knoflookgranulaat]]
-- 1 tl [[gemalen komijn]]
-- ½ tl [[gemalen koriander]]
+- 2 tl [[chilipoeder]]
+- 1 el [[gerookte paprikapoeder]]
+- 1 tl [[knoflookpoeder|knoflookgranulaat]]
+- 1 tl [[djinten|gemalen komijn]]
+- ½ tl [[ketoembar|gemalen koriander]]
 - 2 tl [[gedroogde gemengde kruiden]]
 - 2 el [[tomatenpuree]]
-- 2 x 400g blik [[gehakte tomaten]]
-- handje [[korianderblaadjes]] om te serveren
+- 2 x 400g blik [[tomatenblokjes|gehakte tomaten]]
+- handje [[koriander|korianderblaadjes]] om te serveren
 
 ## Bereiding
 
-1. Doe de [[ui]] en [[paprika]]'s in de slowcooker. Voeg alle bonen met hun vocht toe en meng de [[chilipoeier]], [[gerookt paprikapoeder]], [[knoflookgranulaat]], [[gemalen komijn]], [[gemalen koriander]] en [[gedroogde gemengde kruiden]] erdoor. Voeg de [[tomatenpuree]] en [[gehakte tomaten]] toe en meng alles goed.
-2. Kook op hoog gedurende 3–4 uur, of totdat de ui en paprika's zacht zijn en de saus is ingedikt. Bestrooi met [[korianderblaadjes]] voor het serveren.
+1. Doe de [[ui]] en [[paprika]]'s in de slowcooker. Voeg alle bonen met hun vocht toe en meng de [[chilipoeder]], [[gerookte paprikapoeder]], [[knoflookpoeder|knoflookgranulaat]], [[djinten|gemalen komijn]], [[ketoembar|gemalen koriander]] en [[gedroogde gemengde kruiden]] erdoor. Voeg de [[tomatenpuree]] en [[tomatenblokjes|gehakte tomaten]] toe en meng alles goed.
+2. Kook op hoog gedurende 3–4 uur, of totdat de ui en paprika's zacht zijn en de saus is ingedikt. Bestrooi met [[koriander|korianderblaadjes]] voor het serveren.
 
 ## Notities
 

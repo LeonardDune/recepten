@@ -36,7 +36,7 @@ tried: false
 
 ## Ingrediënten
 - 255 g [[lasagnevellen]] (vers, gedroogd met of zonder ei)
-- 400 g [[gecannede gepelde tomaten]] (bijv. datterini)
+- 400 g [[gepelde tomaten]] (bijv. datterini)
 - 100 g [[tomatenpassata]] (bijv. Cirio passata rustica)
 - 2-3 grote [[aubergine]]s
 - 2-3 teentjes [[knoflook]], gepeld

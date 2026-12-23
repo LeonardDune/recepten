@@ -6,6 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - jalapeños
+  - jalapeño pepper
+  - jalapeñopeper
+  - jalapeñopepers
+  - jalapeno
+  - jalapenopeper
+  - jalapeno pepper
 ---
 
 ## Eigenschappen

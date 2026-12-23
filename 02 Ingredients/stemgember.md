@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - stem gember
+  - stem ginger
+  - gember op siroop
 ---
 
 ## Eigenschappen

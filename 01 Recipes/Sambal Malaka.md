@@ -45,7 +45,7 @@ tags:
 - 6 teentjes gesnipperde [[knoflook]]
 - 2 theelepels [[laos]]
 - 1 spriet [[sereh]] in vieren geknipt
-- [[asem]] ter grootte van een walnoot
+- [[tamarinde|asem]] ter grootte van een walnoot
 - 1/8 blok [[santen]]
 - 4 eetlepels [[olie]]
 - [[zout]]
@@ -55,8 +55,8 @@ tags:
 1. Wrijf ui, [[knoflook]], [[laos]], [[sereh]], [[terasi]] en [[zout]] tesamen fijn.
 2. Bak ze in de [[olie]] tot de uien geel zijn.
 3. Stamp intussen de [[lombok]] fijn.
-4. Maak [[asem]]water van de [[asem]] en 4 eetlepels warm water.
-5. Voeg de fijngestampte [[lombok]] en het [[asem]]water aan de massa toe.
+4. Maak [[tamarinde|asem]]water van de [[tamarinde|asem]] en 4 eetlepels warm water.
+5. Voeg de fijngestampte [[lombok]] en het [[tamarinde|asem]]water aan de massa toe.
 6. Roer er een blokje [[santen]] doorheen.
 7. Kook de sambal door tot de uien gaar zijn en de [[olie]] uit de [[santen]] boven drijft.
 8. Schep de sambal loeiheet in een goed schoongemaakte jampot en doe direct het deksel erop voor langere houdbaarheid.

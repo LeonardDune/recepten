@@ -37,11 +37,11 @@ tags:
 
 - 75 gram [[droge vis]]
 - 700 gram [[lamsvlees]] zonder bot, in blokjes
-- 2 [[bouillonblokjes]]
+- 2 [[bouillonblokje|bouillonblokjes]]
 - 4 eetlepels [[palmolie]]
 - 1 [[ui]], gesnipperd
 - 1 [[madame jeanette]], fijngehakt (heel laten voor minder pit)
-- 20 gram [[crayfish]], gemalen
+- 20 gram [[rivierkreeft]], gemalen
 - 70 gram [[tomatenpuree]]
 - 1 kilo [[yam]], geschild en in blokjes
 - 400 gram [[spinazie]], grof gehakt

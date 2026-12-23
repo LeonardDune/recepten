@@ -39,19 +39,19 @@ tags:
 - 60 ml verse [[sinaasappelsap]] (ongeveer 1 sinaasappel)
 - 2 eetlepels vers [[limoensap]] (ongeveer 1 limoen)
 - 4 teentjes [[knoflook]]
-- 3 [[chipotle pepers in adobosaus]]
+- 3 [[chipotlepepers in adobosaus]]
 - 2 eetlepels [[adobosaus]]
-- ½ middelgrote [[gele ui]], grof gesneden
+- ½ middelgrote [[ui|gele ui]], grof gesneden
 - 2 eetlepels [[olijfolie]]
 - 1 eetlepel [[witte wijnazijn]]
-- ½ eetlepel [[ancho chilipoeier]]
-- 2 theelepels gemalen [[komijn]]
+- ½ eetlepel [[ancho chilipoeder]]
+- 2 theelepels gemalen [[djinten|komijn]]
 - 2 theelepels gedroogde [[oregano]]
 - 2 theelepels koosjer [[zout]]
 - 900 g - 1,35 kg [[kippenbouten]] zonder bot en vel
 
 ## Bereiding
-1. Doe het [[sinaasappelsap]], [[limoensap]], [[knoflook]], chipotle pepers, [[adobosaus]], ui, [[olijfolie]], azijn, [[ancho chilipoeier]], [[komijn]], [[oregano]] en [[zout]] in een blender of keukenmachine. Blend tot een gladde marinade.
+1. Doe het [[sinaasappelsap]], [[limoensap]], [[knoflook]], chipotle pepers, [[adobosaus]], ui, [[olijfolie]], azijn, [[ancho chilipoeder]], [[djinten|komijn]], [[oregano]] en [[zout]] in een blender of keukenmachine. Blend tot een gladde marinade.
 2. Doe de kip en de marinade in een grote ziplock-zak of ovenschaal en meng goed door elkaar. Sluit de zak of dek de schaal af met plasticfolie en zet 2 tot 10 uur in de koelkast. (Marineer niet langer dan 10 uur. Het [[limoensap]] is zuur en breekt de kipvezels af bij te lang marineren, waardoor de textuur papperig wordt. Wil je de kip langer marineren, zoals 24 uur, voeg het [[limoensap]] dan pas 8 uur voor het koken toe.)
 3. Haal de kip uit de marinade en gril of bak tot de kerntemperatuur 75°C bereikt op een vleesthermometer.
 4. Op de grill: Verwarm de grill voor op middelhoog vuur. Gril 5-6 minuten per kant.

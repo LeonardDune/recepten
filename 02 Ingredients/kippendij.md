@@ -6,6 +6,12 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - kippendijen
+  - kippendijtjes
+  - chicken thighs
+  - chicken thigh
+  - bone-in
 ---
 
 ## Eigenschappen

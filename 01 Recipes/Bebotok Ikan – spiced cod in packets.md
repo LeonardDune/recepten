@@ -37,7 +37,7 @@ tags:
 - 1/10 blok [[santen]] (kokosroom)
 - 1 kop [[water]]
 - 1 eetlepel [[olie]]
-- 3 eetlepels gehakte [[uien]]
+- 3 eetlepels gehakte [[ui|uien]]
 - 1 theelepel [[sambal oelek]]
 - 2 theelepels [[ketoembar]] (koriander)
 - 1 theelepel [[djinten]] (komijn)

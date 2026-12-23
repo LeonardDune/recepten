@@ -6,6 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - ketumbar
+  - korianderpoeder
+  - gemalen koriander
+  - ground coriander
+  - coriander powder
+  - coriander seed
+  - coriander seeds
 ---
 
 ## Eigenschappen

@@ -33,7 +33,7 @@ status: processed
 > Telor Gambuang is een simpele maar smaakvolle Indische omelet uit Padang (Sumatra), afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek. Door de toevoeging van sambal oelek krijgt deze omelet direct een heerlijk Indisch karakter. Klaar in slechts 10 minuten.
 
 ## Ingrediënten
-- 4 [[eieren]]
+- 4 [[ei|eieren]]
 - 4 eetlepels [[water]]
 - 2 eetlepels [[olie]] of boter
 - 1 eetlepel gesnipperde ui
@@ -43,7 +43,7 @@ status: processed
 - zout
 
 ## Bereiding
-1. Klop de [[eieren]] met [[zout]], [[peper]] en het [[water]].
+1. Klop de [[ei|eieren]] met [[zout]], [[peper]] en het [[water]].
 2. Roer de gesnipperde ui, de [[sambal oelek]] en de [[bieslook]] erdoor.
 3. Bak een omelet aan beide kanten gaar (of bak op één zijde en rol op in de pan zodat de omelet smeuïg blijft van binnen).
 4. Rol de omelet op en snijd haar in schuine, 4 à 5 cm dikke repen.

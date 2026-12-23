@@ -36,16 +36,16 @@ tags:
 - 1 kg [[makreel]]
 - 2 dl [[water]]
 - 2 eetlepels [[gebakken uitjes]] (bawang goreng)
-- 5 eetlepels gehakte [[uien]]
+- 5 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
 - 2 theelepels [[sambal oelek]]
-- 1/2 theelepel [[koenjit]] (kurkuma/geelwortel)
-- [[asem]] (tamarinde) ter grootte van een walnoot
+- 1/2 theelepel [[kurkuma|koenjit]] (kurkuma/geelwortel)
+- [[tamarinde|asem]] (tamarinde) ter grootte van een walnoot
 - [[peper]]
 - [[zout]]
 
 ## Bereiding
-1. Wrijf uien, [[knoflook]], sambal, asem (zonder zaden en vezels), [[zout]], [[peper]] en [[koenjit]] samen tot een pasta.
+1. Wrijf uien, [[knoflook]], sambal, asem (zonder zaden en vezels), [[zout]], [[peper]] en [[kurkuma|koenjit]] samen tot een pasta.
 2. Wrijf de vis in met dit mengsel en marineer een uur lang.
 3. Breng het [[water]] aan de kook.
 4. Voeg de gemarineerde vis en het uitgelekte visvocht toe.

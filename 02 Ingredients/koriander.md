@@ -6,6 +6,15 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - cilantro
+  - verse koriander
+  - korianderblaadjes
+  - coriander
+  - coriander leaf
+  - coriander leaves
+  - fresh coriander
+  - grote handvol koriander
 ---
 
 ## Eigenschappen

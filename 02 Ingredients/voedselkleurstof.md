@@ -6,6 +6,13 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - voedselkleurstoffen
+  - kleurstof
+  - natuurlijke kleurstoffen
+  - natuurlijke voedselkleurstof
+  - food coloring
+  - food colouring
 ---
 
 ## Eigenschappen

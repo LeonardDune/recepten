@@ -36,8 +36,8 @@ status: processed
 
 ## Ingrediënten
 
-- 675 g verse [[asperges]], bijgesneden en diagonaal in stukken van 5 cm gesneden
-- 475 g rijpe [[cherrytomaatjes]], gehalveerd
+- 675 g verse [[asperge|asperges]], bijgesneden en diagonaal in stukken van 5 cm gesneden
+- 475 g rijpe [[kerstomaatjes|cherrytomaatjes]], gehalveerd
 - 1 kleine [[rode ui]], in dunne reepjes gesneden
 - 3 el [[rode wijnazijn]]
 - 1 el [[honing]]
@@ -49,10 +49,10 @@ status: processed
 
 ## Bereiding
 
-1. Breng een grote pan water aan de kook. Kook de [[asperges]] tot ze zacht maar nog knapperig zijn, ongeveer 3 tot 5 minuten.
-2. Giet de [[asperges]] af en leg ze direct in een kom met ijswater om het kookproces te stoppen en de felgroene kleur te behouden.
-3. Giet de [[asperges]] opnieuw af en dep ze droog.
-4. Doe de [[asperges]], [[cherrytomaatjes]] en [[rode ui]] in een grote schaal.
+1. Breng een grote pan water aan de kook. Kook de [[asperge|asperges]] tot ze zacht maar nog knapperig zijn, ongeveer 3 tot 5 minuten.
+2. Giet de [[asperge|asperges]] af en leg ze direct in een kom met ijswater om het kookproces te stoppen en de felgroene kleur te behouden.
+3. Giet de [[asperge|asperges]] opnieuw af en dep ze droog.
+4. Doe de [[asperge|asperges]], [[kerstomaatjes|cherrytomaatjes]] en [[rode ui]] in een grote schaal.
 5. Klop in een kleine kom de [[rode wijnazijn]], [[honing]], [[zout]], peper, [[oregano]] en [[olijfolie]] door elkaar tot een gladde dressing.
 6. Giet de dressing over de salade en schep alles goed door.
 7. Schik de salade op een serveerschaal en strooi de [[gorgonzola]]kruimels en het geroosterde [[amandelschaafsel]] erover.

@@ -63,9 +63,9 @@ tags:
 3. Voeg het vlees toe en bak het aan alle kanten bruin.
 4. Voeg de [[taugé]] en de [[witte kool]] toe en bak maximaal 2 minuten mee.
 5. Voeg de gekookte [[rijst]] toe en meng alles goed door elkaar.
-6. Klop 2 [[eieren]] los met een beetje zout en roer ze door de warme massa totdat ze stollen.
-7. Maak van de overige 2 [[eieren]] een omelet, gebakken aan beide kanten. Rol de omelet op en snijd in dunne reepjes.
-8. Breng de nasi goreng op smaak met [[sojasaus]] en eventueel [[mononatriumglutamaat]] (vetsin).
+6. Klop 2 [[ei|eieren]] los met een beetje zout en roer ze door de warme massa totdat ze stollen.
+7. Maak van de overige 2 [[ei|eieren]] een omelet, gebakken aan beide kanten. Rol de omelet op en snijd in dunne reepjes.
+8. Breng de nasi goreng op smaak met [[sojasaus]] en eventueel [[vetsin|mononatriumglutamaat]] (vetsin).
 9. Serveer de nasi goreng gegarneerd met reepjes omelet, gehakte [[ham]], [[selderij]] en [[bieslook]].
 
 ## Notities

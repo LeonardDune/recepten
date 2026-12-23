@@ -34,18 +34,18 @@ status: processed
 > Roti kukus is een traditionele Indische stoomcake, luchtig en zacht van structuur. Dit beproefde familierecept garandeert een perfect gerezen cake dankzij het gebruik van een vergiet met veel gaatjes. Heerlijk warm gegeten met roomboter, maar ook de volgende dag nog uitstekend als ontbijtplakje.
 
 ## Ingrediënten
-- 4 [[eieren]]
+- 4 [[ei|eieren]]
 - 150 gram [[basterdsuiker]] (wit of bruin)
 - 150 gram [[zelfrijzend bakmeel]]
 - 2 zakjes [[vanillesuiker]]
 - mespuntje [[zout]]
 - optioneel: 80-100 ml [[7-up]] voor extra luchtigheid
-- optioneel: [[pandan]] of chocola voor marmering
+- optioneel: [[pandanblad|pandan]] of chocola voor marmering
 
 ## Bereiding
 1. Zet een grote pan op het vuur met voldoende water om ruim 25 minuten te kunnen stomen. Het water mag het vergiet niet raken.
 2. Zorg voor een vergiet met veel gaatjes dat perfect in de pan past en een dunne zakdoek om het beslag in te gieten.
-3. Doe de [[eieren]], alle suiker en het [[zout]] bij elkaar en mix op hoge stand tot het beslag luchtig is en lichtgeel van kleur (ongeveer 5 minuten mixen).
+3. Doe de [[ei|eieren]], alle suiker en het [[zout]] bij elkaar en mix op hoge stand tot het beslag luchtig is en lichtgeel van kleur (ongeveer 5 minuten mixen).
 4. Zeef de bloem en schep deze met een spatel rustig door het beslag (geen mixer gebruiken, anders sla je de lucht eruit).
 5. Breng het water in de pan aan de kook. Zet het vergiet op de pan en leg de zakdoek erin.
 6. Giet voorzichtig het beslag in de zakdoek.

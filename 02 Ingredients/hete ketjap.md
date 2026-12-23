@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - ketjap pedis
+  - pittige ketjap saus
+  - pittige zoete sojasaus
 ---
 
 ## Eigenschappen

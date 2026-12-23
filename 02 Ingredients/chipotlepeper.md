@@ -1,0 +1,24 @@
+---
+title: chipotlepeper
+tags:
+  - ingredient
+category: 
+season: 
+smoke_point: 
+origin: 
+aliases:
+  - chipotle pepers
+  - chipotle pepper
+---
+
+## Eigenschappen
+
+## Gebruik in recepten
+
+```dataview
+LIST FROM "01 Recipes"
+WHERE contains(file.outlinks, this.file.link)
+```
+
+## Notities
+

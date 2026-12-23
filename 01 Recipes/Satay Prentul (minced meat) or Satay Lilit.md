@@ -38,21 +38,21 @@ status: processed
 - 1/10 coconut cream
 - 1 tablespoon of shredded onions
 - 2 shredded cloves of garlic
-- 1 teaspoon [[sambal trassi]] (chili salsa with shrimp paste)
+- 1 teaspoon [[sambal terasi]] (chili salsa with shrimp paste)
 - 1/2 teaspoon [[laos]] (galangal)
-- 1 teaspoon [[ketumbar]] (coriander)
-- 1/2 teaspoon [[jinten]] (cumin)
-- 1/2 teaspoon [[kunjit]] (yellow root)
+- 1 teaspoon [[ketoembar]] (coriander)
+- 1/2 teaspoon [[djinten]] (cumin)
+- 1/2 teaspoon [[kurkuma]] (yellow root)
 - 1/2 teaspoon of ginger powder
-- pinch of [[kencur]]
-- piece of [[asem]] (tamarind) the size of a walnut (deseeded and skins taken out)
+- pinch of [[kentjoer]]
+- piece of [[tamarinde|asem]] (tamarind) the size of a walnut (deseeded and skins taken out)
 - 1 stalk of [[sereh]] (lemongrass)
 - pepper
 - salt
 
 ## Bereiding
 1. Rub the lemongrass ([[sereh]]) with salt until fine.
-2. Add the other herbs: onions, garlic, [[sambal trassi]], [[laos]] (galangal), [[ketumbar]] (coriander), [[jinten]] (cumin), [[kunjit]] (yellow root), ginger powder, [[kencur]] and [[asem]] (tamarind). Work into a nice paste.
+2. Add the other herbs: onions, garlic, [[sambal terasi]], [[laos]] (galangal), [[ketoembar]] (coriander), [[djinten]] (cumin), [[kurkuma]] (yellow root), ginger powder, [[kentjoer]] and [[tamarinde|asem]] (tamarind). Work into a nice paste.
 3. Mix the minced meat well with the coconut cream and knead until the coconut cream is almost completely dissolved into the meat.
 4. Shape the meat mixture around lemongrass stalks, or make balls with a diameter of approximately 2.5 cm and place them on wooden or bamboo skewers.
 5. Grill the satay on a BBQ or grill plate for about 15 to 20 minutes until the minced meat is cooked through.

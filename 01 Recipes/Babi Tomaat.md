@@ -34,24 +34,24 @@ tags:
 - 1/2 kg [[schouderkarbonade]] in blokjes van 3 cm gesneden
 - 4 eetlepels [[olie]]
 - 2 eetlepels [[water]]
-- 3-4 [[tomaten]]
+- 3-4 [[tomaat|tomaten]]
 - 1 eetlepel [[tomatenpuree]]
-- 10 eetlepels gesnipperde [[uien]]
+- 10 eetlepels gesnipperde [[ui|uien]]
 - 4 gesnipperde teentjes [[knoflook]]
 - 1/2 theelepel [[peper]]
 - 3 theelepels [[gemberpoeder]]
 - 2 eetlepels fijngehakte [[bakgember]]
-- 1 eetlepel [[gembervocht]]
+- 1 eetlepel [[gember|gembervocht]]
 - 2 eetlepels [[limoensap]]
-- 4 eetlepels [[zoete ketjap]]
+- 4 eetlepels [[ketjap manis|zoete ketjap]]
 - [[zout]]
 
 ## Bereiding
 1. Bestrooi het vlees met [[peper]], [[gemberpoeder]] en [[zout]] en laat dit een uurtje intrekken.
-2. Braad het vlees daarna in de [[olie]] tot het lichtbruin is, bak ook de [[uien]] en [[knoflook]] even mee.
-3. Snij de [[tomaten]] in partjes (best groot) en bak ze mee.
+2. Braad het vlees daarna in de [[olie]] tot het lichtbruin is, bak ook de [[ui|uien]] en [[knoflook]] even mee.
+3. Snij de [[tomaat|tomaten]] in partjes (best groot) en bak ze mee.
 4. Voeg ook de [[tomatenpuree]] toe.
-5. Voeg een scheut [[water]] toe, de gesneden [[bakgember]] en het [[gembervocht]], [[limoensap]] en de [[zoete ketjap]].
+5. Voeg een scheut [[water]] toe, de gesneden [[bakgember]] en het [[gember|gembervocht]], [[limoensap]] en de [[ketjap manis|zoete ketjap]].
 6. Laat het gerecht doorsudderen tot het vlees zacht is en de saus een beetje indikt.
 
 ## Notities

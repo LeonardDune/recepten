@@ -35,7 +35,7 @@ tags:
 - 6 eetlepels [[olie]]
 - 1/2 blik [[tomatenpuree]]
 - 1/4 liter [[water]]
-- 3 eetlepels gehakte [[uien]]
+- 3 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]]
 - 2 theelepels gemalen [[gember]]
@@ -45,7 +45,7 @@ tags:
 ## Bereiding
 1. Snijd de [[kip]] in stukken en wrijf in met [[zout]].
 2. Verhit de [[olie]] en bak de [[kip]] hierin goudbruin.
-3. Wrijf [[uien]], [[knoflook]], [[sambal terasi]] en [[gember]] tot een pasta en bak tot de [[uien]] geel zijn.
+3. Wrijf [[ui|uien]], [[knoflook]], [[sambal terasi]] en [[gember]] tot een pasta en bak tot de [[ui|uien]] geel zijn.
 4. Voeg de [[tomatenpuree]], de [[sereh]] en een scheutje [[water]] toe en laat de [[kip]] sudderen in deze saus tot gaar (circa 25 minuten op laag vuur).
 
 ## Notities

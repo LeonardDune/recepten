@@ -38,9 +38,9 @@ status: processed
 - 90 gram [[pure chocolade]]
 - 40 gram [[chocolade]] met smaak (bijv. met sinaasappelschil of frambozen)
 - 40 gram ongezouten [[boter]]
-- 2 [[eieren]]
+- 2 [[ei|eieren]]
 - 1 [[eidooier]]
-- 40 gram fijne [[kristalsuiker]]
+- 40 gram fijne [[suiker|kristalsuiker]]
 - 30 gram [[bloem]]
 - 1 theelepel [[vanillesuiker]]
 - snufje [[zout]]
@@ -48,7 +48,7 @@ status: processed
 
 ## Bereiding
 1. Smelt de 90 gram [[pure chocolade]] samen met de [[boter]] au bain-marie (in een kom boven heet water). Voeg de fijngehakte [[chilipeper]] toe aan de gesmolten [[chocolade]].
-2. Klop de [[eieren]], suiker, [[vanillesuiker]] en het snufje [[zout]] op hoge stand op tot het mengsel super luchtig en lichtgekleurd is (ongeveer 3-5 minuten).
+2. Klop de [[ei|eieren]], suiker, [[vanillesuiker]] en het snufje [[zout]] op hoge stand op tot het mengsel super luchtig en lichtgekleurd is (ongeveer 3-5 minuten).
 3. Laat het [[chocolade]]-[[boter]]mengsel een paar minuten afkoelen en voeg het daarna toe aan het eimengsel. Schep het er voorzichtig doorheen met een spatel (gebruik geen garde meer).
 4. Zeef de [[bloem]] en schep deze in twee porties door het beslag met een spatel.
 5. Vet 5 vormpjes in met [[boter]] en vul ze met het beslag. Leg eventueel een stukje gearomatiseerde [[pure chocolade]] in het midden van elk vormpje.

@@ -53,11 +53,11 @@ tags:
 - zout
 
 ## Bereiding
-1. Wrijf uien, [[knoflook]], sambal, [[galangal]], suiker en [[zout]] samen tot een pasta.
+1. Wrijf uien, [[knoflook]], sambal, [[laos]], suiker en [[zout]] samen tot een pasta.
 2. Bak het [[spek]] op laag vuur in de [[olie]] zodat het vet eruit kan komen zonder het [[spek]] te hard te maken.
 3. Verwijder het knapperige [[spek]] uit de pan.
 4. Voeg het kruidenmengsel toe aan het resterende vet in de pan en bak tot de uien geel zijn.
-5. Voeg de uitgelekte bonen, de kokosroom ([[santen]]), asemwater ([[tamarinde]]) gemaakt van een stuk asem ter grootte van een walnoot met 4 lepels kokend water, het [[salamblad]] en de [[citroengras]] toe.
+5. Voeg de uitgelekte bonen, de kokosroom ([[santen]]), asemwater ([[tamarinde]]) gemaakt van een stuk asem ter grootte van een walnoot met 4 lepels kokend water, het [[salamblad]] en de [[sereh|citroengras]] toe.
 6. Laat sudderen totdat de [[olie]] van de [[santen]] bovenop drijft.
 7. Roer het [[spek]] er aan het einde doorheen.
 

@@ -32,8 +32,8 @@ status: processed
 > Een eenvoudige en knapperige Indonesische ovenschotel van kippengehakt met nootmuskaat, ui, knoflook en aardappelen, afgedekt met ei en paneermeel. Een klassiek recept uit Beb Vuyk's Groot Indonesisch kookboek, lekker met witte rijst en sambal.
 
 ## Ingrediënten
-- 500 gram gehakt [[kippengehakt]]
-- 2 grote gekookte [[aardappelen]], in kleine stukjes gesneden
+- 500 gram gehakt [[kipgehakt]]
+- 2 grote gekookte [[aardappel|aardappelen]], in kleine stukjes gesneden
 - 3 eetlepels gesnipperde ui
 - 1 teentje [[knoflook]], fijngehakt
 - 1 eetlepel gehakte [[selderij]]
@@ -47,9 +47,9 @@ status: processed
 
 ## Bereiding
 1. Verwarm de oven voor op 180 graden Celsius.
-2. Meng het [[kippengehakt]] met de gesnipperde ui, [[knoflook]], gehakte [[selderij]], [[zout]], [[peper]] en [[nootmuskaat]] in een kom.
+2. Meng het [[kipgehakt]] met de gesnipperde ui, [[knoflook]], gehakte [[selderij]], [[zout]], [[peper]] en [[nootmuskaat]] in een kom.
 3. Voeg ongeveer 3 eetlepels [[bouillon]] toe aan het mengsel zodat het malser wordt.
-4. Snijd de gekookte [[aardappelen]] in kleine stukjes en schep ze door het vleesmengsel.
+4. Snijd de gekookte [[aardappel|aardappelen]] in kleine stukjes en schep ze door het vleesmengsel.
 5. Doe het mengsel in een ovenschaal en verdeel het gelijkmatig (laag van ongeveer 5 centimeter).
 6. Giet het losgeklopte ei over het vleesmengsel.
 7. Bestrooi het geheel met [[paneermeel]] en leg er een paar klontjes [[boter]] op.

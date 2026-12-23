@@ -53,13 +53,13 @@ status: processed
 - Sojasaus
 
 ## Bereiding
-1. Maak de [[pangsit]]/wontons zoals beschreven in recept 539, gebruik ronde of vierkante deegvellen met een vulling van [[gehakt]] (rund en varken), [[knoflook]], [[peterselie]], [[oestersaus]] en [[sojasaus]].
+1. Maak de [[wontonvellen|pangsit]]/wontons zoals beschreven in recept 539, gebruik ronde of vierkante deegvellen met een vulling van [[gehakt]] (rund en varken), [[knoflook]], [[peterselie]], [[oestersaus]] en [[sojasaus]].
 2. Breng 1 liter sterke bouillon (kip, varken of rund) aan de kook.
-3. Voeg eventueel [[salam blad]] en [[kaffir limoenblad]]en toe aan de bouillon voor extra smaak.
-4. Voeg de [[pangsit]]s (10 tot 12 stuks per liter bouillon) voorzichtig toe aan de kokende bouillon.
-5. Laat de [[pangsit]]s circa 10 minuten zachtjes sudderen. De vulling hoeft niet vooraf gekookt te worden.
+3. Voeg eventueel [[salamblad]] en [[jeruk purut|kaffir limoenblad]]en toe aan de bouillon voor extra smaak.
+4. Voeg de [[wontonvellen|pangsit]]s (10 tot 12 stuks per liter bouillon) voorzichtig toe aan de kokende bouillon.
+5. Laat de [[wontonvellen|pangsit]]s circa 10 minuten zachtjes sudderen. De vulling hoeft niet vooraf gekookt te worden.
 6. Roer een eetlepel fijn[[gehakt]]e [[selderij]] (of [[peterselie]]) en een eetlepel gesneden [[prei]] door de soep.
-7. Serveer de [[pangsit]]s per 3 stuks en bestrooi met wat [[peterselie]].
+7. Serveer de [[wontonvellen|pangsit]]s per 3 stuks en bestrooi met wat [[peterselie]].
 
 ## Notities
 

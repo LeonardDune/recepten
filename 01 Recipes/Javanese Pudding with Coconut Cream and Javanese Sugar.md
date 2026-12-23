@@ -35,8 +35,8 @@ status: processed
 ## Ingrediënten
 - 1/2 liter dikke [[santen]] (kokosroom of kokosmelk)
 - 40 gram [[maizena]] (cornflour)
-- 2 [[eiwitten]], stijfgeklopt
-- 50 gram Javaanse suiker ([[gula jawa]])
+- 2 [[eiwit|eiwitten]], stijfgeklopt
+- 50 gram Javaanse suiker ([[javaanse suiker|gula jawa]])
 - 50 ml [[water]]
 - [[mango]] of ananas (uit blik) om te serveren
 
@@ -44,7 +44,7 @@ status: processed
 1. Smelt de suiker in 50 ml [[water]] en zeef het mengsel.
 2. Breng de [[santen]] met de [[maizena]] aan de kook tot een dikke massa. Blijf goed roeren.
 3. Laat het mengsel iets afkoelen terwijl je blijft roeren zodat het niet klontert.
-4. Meng de vloeibare suiker en de stijfgeklopte [[eiwitten]] door het kokosmelkmengsel.
+4. Meng de vloeibare suiker en de stijfgeklopte [[eiwit|eiwitten]] door het kokosmelkmengsel.
 5. Maak een puddingvorm nat met koud [[water]] zodat de pudding er later makkelijker uitkomt.
 6. Giet de pudding in de vorm en tik de vorm zachtjes op het aanrecht zodat de lucht eruit komt.
 7. Laat de pudding volledig afkoelen in de koelkast.

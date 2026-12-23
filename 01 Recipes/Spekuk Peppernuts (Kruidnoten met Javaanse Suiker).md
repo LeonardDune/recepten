@@ -37,10 +37,10 @@ status: processed
 
 ## Ingrediënten
 - 250 gram [[zelfrijzend bakmeel]]
-- 125 gram [[gula jawa]]
+- 125 gram [[javaanse suiker|gula jawa]]
 - 150 gram [[margarine]] of boter (kamertemperatuur)
 - 50 ml [[melk]]
-- 5 gram [[vijfkruidenmix]] (zwarte peper, kruidnagel, kaneel, gember en anijs)
+- 5 gram [[5-kruidenpoeder|vijfkruidenmix]] (zwarte peper, kruidnagel, kaneel, gember en anijs)
 - 1 theelepel [[kardemom]]
 - 1 theelepel [[nootmuskaat]]
 - halve theelepel [[zout]]

@@ -31,7 +31,7 @@ tags:
 > Een Indonesische kokostaart (Kue Kelapa) met een chewy textuur van binnen en een knapperige buitenlaag. Dit recept is een aangepaste versie van een origineel recept uit Beb Vuyk's Groot Indonesisch Kookboek, zodat de taart altijd lekker sappig blijft.
 
 ## Ingrediënten
-- 100 gram [[geraspte kokos]]
+- 100 gram [[kokosrasp|geraspte kokos]]
 - 100 gram [[suiker]]
 - 1 eetlepel [[bloem]]
 - 3 eetlepels [[melk]]
@@ -40,7 +40,7 @@ tags:
 
 ## Bereiding
 1. Doe [[suiker]], [[bloem]], [[zout]], [[melk]] en het [[ei]] in een kom en mix met een mixer tot een lichtgeel beslag, ongeveer 2 minuten.
-2. Schep de [[geraspte kokos]] met een lepel door het beslag. Als het beslag te droog is, voeg dan een of twee eetlepels [[melk]] toe.
+2. Schep de [[kokosrasp|geraspte kokos]] met een lepel door het beslag. Als het beslag te droog is, voeg dan een of twee eetlepels [[melk]] toe.
 3. Bekleed een lage ovenschaal (diameter 20 cm) met bakpapier.
 4. Giet het beslag in de schaal en verdeel het gelijkmatig.
 5. Bak in een voorverwarmde oven op 175 graden Celsius gedurende ongeveer 30 minuten.

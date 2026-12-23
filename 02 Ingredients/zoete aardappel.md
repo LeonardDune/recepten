@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - zoete aardappelen
+  - sweet potato
+  - sweet potatoes
+  - big sweet potato
 ---
 
 ## Eigenschappen

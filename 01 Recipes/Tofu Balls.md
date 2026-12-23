@@ -35,7 +35,7 @@ status: processed
 
 ## Ingrediënten
 - 1/2 blok [[tofu]]
-- 2 [[eieren]]
+- 2 [[ei|eieren]]
 - 1 middelgrote [[prei]], gesneden
 - 8 eetlepels [[olie]]
 - 2 teentjes [[knoflook]]
@@ -50,7 +50,7 @@ status: processed
 1. Kook de [[tofu]] in een beetje water met een theelepel [[zout]]. Laat het water aan de kook komen en laat 2 minuten sudderen.
 2. Verkruimel de [[tofu]].
 3. Snijd de [[prei]] in kleine stukjes.
-4. Meng de verkruimelde [[tofu]] met de [[eieren]], [[prei]], [[knoflook]], [[selderij]], [[peper]], [[zout]], [[nootmuskaat]] en een eetlepel [[paneermeel]].
+4. Meng de verkruimelde [[tofu]] met de [[ei|eieren]], [[prei]], [[knoflook]], [[selderij]], [[peper]], [[zout]], [[nootmuskaat]] en een eetlepel [[paneermeel]].
 5. Vorm balletjes ter grootte van een walnoot.
 6. Bak de balletjes in de [[olie]] tot ze goudbruin en gaar zijn, ongeveer 15 minuten.
 7. Giet twee eetlepels zoete [[sojasaus]] (ketjap ABC) over de balletjes en laat de [[tofu]] de saus opnemen.

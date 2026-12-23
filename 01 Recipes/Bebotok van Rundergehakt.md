@@ -37,18 +37,18 @@ tags:
 - 2 eetlepels [[olie]]
 - 1/6 blok [[santen]]
 - aluminiumfolie
-- 3 eetlepels gesnipperde [[uien]]
+- 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal terasi]]
 - 4 theelepels [[ketoembar]]
 - 2 theelepels [[djinten]]
 - 5 gepofte [[kemirinoten]]
-- mespuntje [[kencur]] (kentjoer)
-- 1 eetlepel asemwater, gemaakt van [[asem]] ter grootte van 1/2 walnoot
+- mespuntje [[kentjoer]] (kentjoer)
+- 1 eetlepel asemwater, gemaakt van [[tamarinde|asem]] ter grootte van 1/2 walnoot
 - [[zout]]
 
 ## Bereiding
-1. Wrijf [[uien]], [[knoflook]], sambal, [[ketoembar]], [[djinten]], [[kemirinoten]], [[kencur]] en [[zout]] met elkaar fijn (of meng met een staafmixer) en bak ze in de [[olie]] tot ze bijna droog zijn.
+1. Wrijf [[ui|uien]], [[knoflook]], sambal, [[ketoembar]], [[djinten]], [[kemirinoten]], [[kentjoer]] en [[zout]] met elkaar fijn (of meng met een staafmixer) en bak ze in de [[olie]] tot ze bijna droog zijn.
 2. Meng de gebakken boemboe met het asemwater door het [[rundergehakt]].
 3. Snijd een aantal stukken aluminiumfolie van ongeveer 12x15 cm.
 4. Leg in het midden van ieder stuk 2 eetlepels van het gehaktmengsel en druk het vlees plat tot een dikte van ruim 1 cm.

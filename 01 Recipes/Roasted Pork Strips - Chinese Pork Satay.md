@@ -39,7 +39,7 @@ status: processed
 - 1/2 eetlepel [[olie]]
 - 2 eetlepels gehakte uien
 - 2 fijngehakte teentjes [[knoflook]]
-- 4 plakjes [[gemberwortel]]
+- 4 plakjes [[gember|gemberwortel]]
 - 4 eetlepels [[sojasaus]]
 - 2 eetlepels [[sherry]]
 - 1 eetlepel [[suiker]]

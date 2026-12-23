@@ -34,7 +34,7 @@ tags:
 
 ## Ingrediënten
 
-- 300 gram [[wortels]], geschild en in blokjes
+- 300 gram [[wortel|wortels]], geschild en in blokjes
 - 300 gram [[zoete aardappel]], geschild en in blokjes
 - 100 gram [[kikkererwten]] (uit blik, afgespoeld)
 - 2 eetlepels [[olijfolie]]
@@ -42,7 +42,7 @@ tags:
 - 400 gram [[roomkaas]] naturel
 - 1 theelepel [[citroensap]]
 - Een scheutje [[chili-olie]]
-- [[zeezoutvlokken]] (bijv. Maldon), voor garnering
+- [[zout|zeezoutvlokken]] (bijv. Maldon), voor garnering
 - [[stokbrood]], voor erbij
 
 ## Bereiding

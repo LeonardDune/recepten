@@ -42,7 +42,7 @@ status: processed
 - 200 gram [[zoete aardappel]]
 - 2 eetlepels [[mirin]]
 - 2 eetlepels zoute [[sojasaus]] (bijvoorbeeld Kikkoman)
-- platte peterselie of een [[lenteuitje]]
+- platte peterselie of een [[lente-ui|lenteuitje]]
 
 ## Bereiding
 1. Snij het [[speklap]]je of karbonade in blokjes.
@@ -52,7 +52,7 @@ status: processed
 5. Verdeel het vlees boven op de [[rijst]] en bouillon.
 6. Snij de [[zoete aardappel]] in stukken (niet te klein) en leg die op het vlees.
 7. Snij de [[tofu]] en [[shiitake]] paddestoelen in blokjes en voeg dat ook toe.
-8. Snij de [[lenteuitje]]s in fijne stukjes; die gaan er pas bij als de [[rijst]] klaar is.
+8. Snij de [[lente-ui|lenteuitje]]s in fijne stukjes; die gaan er pas bij als de [[rijst]] klaar is.
 9. Zet de pan in de [[rijst]]stomer en kook de kayaku gohan op normale instelling (witte [[rijst]]/quick rice) gaar.
 10. Als de [[rijst]] klaar is en op warmhoudstand staat, haal dan de pan uit de [[rijst]]stomer en schep alles door.
 11. Serveer in een mooie schaal met wat stukjes lenteui erover.

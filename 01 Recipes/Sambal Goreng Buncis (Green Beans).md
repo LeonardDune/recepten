@@ -56,7 +56,7 @@ status: processed
 3. Fruit de kruidenpasta in de [[olie]] tot de uien geel zijn.
 4. Voeg de rauwe [[sperziebonen]] toe en bak ze een à twee minuten mee.
 5. Voeg 1 dl [[water]] en de [[santen]] toe en laat de [[santen]] langzaam oplossen.
-6. Voeg de [[petai bonen]], [[sereh]] en het [[salamblad]] toe.
+6. Voeg de [[petehbonen]], [[sereh]] en het [[salamblad]] toe.
 7. Laat het gerecht op laag vuur sudderen totdat de bonen half gaar zijn – zeker niet helemaal doorgekookt.
 8. Laat het geheel nog 5 à 6 minuten sudderen totdat de [[olie]] uit de [[santen]] komt.
 9. Verwijder de [[sereh]] en het [[salamblad]] voor het serveren.

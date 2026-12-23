@@ -34,31 +34,31 @@ tags:
 
 ## Ingrediënten
 - 2 [[kipfilet]]s
-- 5 eetlepels gehakte [[uien]]
+- 5 eetlepels gehakte [[ui|uien]]
 - 2 teentjes [[knoflook]]
 - 100-150 ml [[kokosmelk]]
 - 1,5 cm [[laos]] (galangal), schoongemaakt en gehakt
-- 1 cm [[koenjit]] (kurkuma)
+- 1 cm [[kurkuma|koenjit]] (kurkuma)
 - 1 theelepel [[ketoembar]] (koriander)
 - 1/2 theelepel [[djinten]] (komijn)
-- 1 stengel [[citroengras]]
+- 1 stengel [[sereh|citroengras]]
 - 2 [[chilipeper]]s
 - 1 theelepel [[zout]]
 - heet [[water]]
-- [[verse koriander]]
+- [[koriander|verse koriander]]
 - [[olie]]
 - [[limoensap]]
 
 ## Bereiding
-1. Voeg de uien, [[knoflook]], [[laos]], [[koenjit]], ketoembar, djinten en een halve theelepel [[zout]] in een beker en blend het met een staafmixer (of in een machine). Voeg wat [[olie]] toe om het mengsel te smeren. De kruidenpasta wordt mooi glad.
+1. Voeg de uien, [[knoflook]], [[laos]], [[kurkuma|koenjit]], ketoembar, djinten en een halve theelepel [[zout]] in een beker en blend het met een staafmixer (of in een machine). Voeg wat [[olie]] toe om het mengsel te smeren. De kruidenpasta wordt mooi glad.
 2. Snijd de [[kipfilet]]s in stukken van 2 cm. Voeg een halve theelepel [[zout]] toe en bak ze kort (3 minuten) in de pan met wat [[olie]].
 3. Haal de kip uit de pan en bak de kruidenpasta in de pan totdat de uien geel worden.
 4. Voeg eventueel een in stukjes gesneden [[chilipeper]] toe aan de kruidenpasta in de pan voor extra pit.
 5. Voeg de kip toe en meng alles goed door elkaar.
 6. Voeg ongeveer 100 ml [[kokosmelk]] en heet [[water]] toe totdat de kipstukjes bijna bedekt zijn met het kokosnat, maar niet helemaal.
-7. Voeg het [[citroengras]] toe nadat je het in tweeën hebt gesneden en met iets zwaars hebt gekneusd.
+7. Voeg het [[sereh|citroengras]] toe nadat je het in tweeën hebt gesneden en met iets zwaars hebt gekneusd.
 8. Laat nog 5 minuten sudderen. Of breng aan de kook, dek de pan af en zet het gas uit. De volgende dag (of een paar uur later) is de kip gaar en super mals.
-9. Sprenkel vlak voor het serveren een paar druppels [[limoensap]] over de ayam kari en strooi wat gehakte [[verse koriander]] erover.
+9. Sprenkel vlak voor het serveren een paar druppels [[limoensap]] over de ayam kari en strooi wat gehakte [[koriander|verse koriander]] erover.
 
 ## Notities
 

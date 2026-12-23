@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - tomaten
+  - tomato
+  - tomatoes
 ---
 
 ## Eigenschappen
@@ -16,3 +20,4 @@ origin:
 LIST FROM [[]]
 ```
 ## Notities
+Verse tomaten als smaakmaker of basis voor sauzen.

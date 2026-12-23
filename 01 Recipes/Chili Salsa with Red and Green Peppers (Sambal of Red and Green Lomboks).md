@@ -32,9 +32,9 @@ tags:
 > Een authentiek Indonesisch sambalrecept met rode en groene lomboks, gekookt met trassiwater. Deze sambal lijkt op sambal trassi maar wordt bereid met trassiwater, waardoor hij lang sudderen kan en maandenlang buiten de koelkast bewaard kan worden. Ideaal om groente- of visgerechten mee op te peppen.
 
 ## Ingrediënten
-- 5 gehakte [[rode lomboks]]
-- 5 gehakte [[groene lomboks]]
-- 2 theelepels [[trassi]]
+- 5 gehakte [[rode lombok|rode lomboks]]
+- 5 gehakte [[groene lombok|groene lomboks]]
+- 2 theelepels [[terasi]]
 - 1 eetlepel [[olie]]
 - [[zout]]
 - 4 eetlepels warm [[water]]
@@ -42,7 +42,7 @@ tags:
 ## Bereiding
 1. Wrijf de lomboks goed in met [[zout]].
 2. Bak ze in de [[olie]] (of blend de chilipepers met een staafmixer voor een grotere hoeveelheid).
-3. Maak [[trassi]]water door de [[trassi]] voorzichtig te wrijven in 4 eetlepels warm [[water]].
+3. Maak [[terasi|trassi]]water door de [[terasi]] voorzichtig te wrijven in 4 eetlepels warm [[water]].
 4. Voeg het trassiwater toe aan de lomboks.
 5. Laat de sambal sudderen totdat hij voldoende is ingedikt; blijf roeren om aanbranden te voorkomen.
 6. Wanneer het meeste [[water]] is verdampt en de saus iets donkerder wordt, vul dan schone potten.

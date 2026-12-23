@@ -48,7 +48,7 @@ status: processed
 2. Wrijf uien, [[knoflook]] en sambal met het [[zout]] tot een brij.
 3. Fruit dit in de [[olie]] tot de uien geel worden.
 4. Voeg het [[vlees]] of de [[kip]] er aan toe en bak dit even mee.
-5. Doe er daarna het [[asemwater]] bij en laat dit alles enkele minuten (5 à 6 minuten) stoven.
+5. Doe er daarna het [[tamarinde|asemwater]] bij en laat dit alles enkele minuten (5 à 6 minuten) stoven.
 6. Voeg er dan de suiker en de [[azijn]] bij en kook alles door tot de suiker opgelost is.
 
 ## Notities

@@ -40,9 +40,9 @@ status: processed
 - 5 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
 - 2 theelepels [[laos]]
-- 1/2 theelepel fijne [[zwarte peper]]
+- 1/2 theelepel fijne [[peper|zwarte peper]]
 - 1 spriet [[sereh]]
-- stukje [[asem]] ter grootte van een walnoot
+- stukje [[tamarinde|asem]] ter grootte van een walnoot
 - 1 [[pandanblad]] (of salamblad)
 - [[zout]]
 - 3 eetlepels water (voor asemwater)
@@ -53,8 +53,8 @@ status: processed
 3. Voeg de gewreven kruiden, de [[sereh]], het salamblad en het [[zout]] toe aan het kokende [[water]].
 4. Snijd de [[kip]] in stukken en doe deze bij het kokende mengsel.
 5. Laat de [[kip]] zachtjes koken tot ze gaar is en de saus ingedikt is, ongeveer 20 minuten.
-6. Maak [[asem]][[water]] door de [[asem]] te verdunnen met 3 eetlepels [[water]].
-7. Voeg het [[asem]][[water]] toe aan het gerecht en serveer.
+6. Maak [[tamarinde|asem]][[water]] door de [[tamarinde|asem]] te verdunnen met 3 eetlepels [[water]].
+7. Voeg het [[tamarinde|asem]][[water]] toe aan het gerecht en serveer.
 
 ## Notities
 

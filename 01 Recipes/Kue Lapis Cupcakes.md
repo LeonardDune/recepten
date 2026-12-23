@@ -39,12 +39,12 @@ status: processed
 - [[rijstmeel]]
 - [[tapiocameel]]
 - [[olijfolie]] (voor invetten van de vormpjes)
-- Indonesische [[voedselkleurstoffen]] (bijv. rood/rozenwater, groen/pandan)
+- Indonesische [[voedselkleurstof|voedselkleurstoffen]] (bijv. rood/rozenwater, groen/pandan)
 
 ## Bereiding
 1. Vet de siliconen cupcakevormpjes goed in met olie. Doe een druppel olie in elk vormpje en wrijf de binnenkant grondig in met schone vingers, inclusief alle randen, hoeken en de bovenkant.
 2. Bereid het kue lapis beslag voor volgens het basisrecept (rijst- en [[tapiocameel]]).
-3. Experimenteer met kleuren door Indonesische [[voedselkleurstoffen]] toe te voegen aan het beslag. Houd er rekening mee dat de kleur donkerder wordt tijdens het stomen.
+3. Experimenteer met kleuren door Indonesische [[voedselkleurstof|voedselkleurstoffen]] toe te voegen aan het beslag. Houd er rekening mee dat de kleur donkerder wordt tijdens het stomen.
 4. Stoom de lagen in de cupcakevormpjes. Pas de stoomtijd aan per laag en stoom de laatste laag 7 minuten.
 5. Haal de cupcakes uit de stomer en laat ze 5 minuten afkoelen.
 6. Zet een bord klaar met een dunne laag olie en pop de cupcakes er voorzichtig uit.

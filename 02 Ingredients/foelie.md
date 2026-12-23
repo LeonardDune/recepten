@@ -6,6 +6,9 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - mace
+  - piece of mace herb
 ---
 
 ## Eigenschappen

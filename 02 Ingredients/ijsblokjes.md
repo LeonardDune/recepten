@@ -6,6 +6,9 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - ice cubes
+  - ice
 ---
 
 ## Eigenschappen

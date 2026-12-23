@@ -32,7 +32,7 @@ status: processed
 > Een Indonesische omelet met krab (of Hollandse garnalen als alternatief), op smaak gebracht met gemberpoeder en selderij. Gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. De omelet wordt opgerold en in reepjes gesneden, geserveerd met chilisaus.
 
 ## Ingrediënten
-- 4 [[eieren]]
+- 4 [[ei|eieren]]
 - 2 eetlepels ingeblikte [[krab]] (of Hollandse garnalen)
 - 4 eetlepels water
 - 2 eetlepels olie
@@ -42,7 +42,7 @@ status: processed
 - zout
 
 ## Bereiding
-1. Klop de [[eieren]] met [[water]], [[peper]], [[zout]], [[gemberpoeder]], [[selderij]] en [[krab]]vlees (of [[garnalen]]) in een kom en meng goed met een vork.
+1. Klop de [[ei|eieren]] met [[water]], [[peper]], [[zout]], [[gemberpoeder]], [[selderij]] en [[krab]]vlees (of [[garnalen]]) in een kom en meng goed met een vork.
 2. Verhit twee eetlepels [[olie]] in een pan op laag vuur.
 3. Giet het eimengsel in de pan en laat langzaam garen op laag vuur.
 4. Draai de omelet niet om; laat de binnenkant sappig blijven.

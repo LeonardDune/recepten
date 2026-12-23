@@ -35,7 +35,7 @@ tags:
 ## Ingrediënten
 - 750 gram vastkokende [[aardappel|aardappels]]
 - 150 gram [[veldsla]]
-- 400 gram gekookte, geraspte [[rode biet|bietjes]]
+- 400 gram gekookte, geraspte [[biet|bietjes]]
 - 1 blik [[zwarte bonen]] (400 gram)
 - 175 gram [[gerookte kipfilet]] (gluten- en lactosevrij)
 - 5-10 zoetzure [[augurk|augurken]]

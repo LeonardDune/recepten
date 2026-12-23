@@ -35,13 +35,13 @@ status: processed
 - 1 kleine [[tomaat]]
 - 1 dl [[water]]
 - 2 eetlepels [[olie]]
-- 3 eetlepels gesnipperde [[uien]]
+- 3 eetlepels gesnipperde [[ui|uien]]
 - 1 theelepel [[sambal terasi]]
 - 1 eetlepel verse of 1 theelepel gedroogde [[basilicum]]
 
 ## Bereiding
 1. Snijd de [[tomaat]] in plakken.
-2. Meng [[tomaat]], [[uien]] en sambal door elkaar en bak ze op in de [[olie]].
+2. Meng [[tomaat]], [[ui|uien]] en sambal door elkaar en bak ze op in de [[olie]].
 3. Bak ook even de [[garnalen]] mee.
 4. Voeg het [[water]] en de [[basilicum]] toe en stoof het gerecht nog even door.
 

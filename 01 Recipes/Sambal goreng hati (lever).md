@@ -43,7 +43,7 @@ status: processed
 - 1 theelepel [[laos]] (galangal)
 - 1 dl asemwater gemaakt van een stuk asem ter grootte van een walnoot ([[tamarinde]])
 - 1 theelepel [[javaanse suiker]]
-- 1 stengel sereh ([[citroengras]])
+- 1 stengel sereh ([[sereh|citroengras]])
 - 1 [[salamblad]] (Aziatisch laurierblad)
 - 1/8 blok [[santen]] (kokosroom)
 - 4 eetlepels [[olie]]

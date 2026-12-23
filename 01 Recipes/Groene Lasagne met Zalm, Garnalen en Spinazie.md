@@ -36,7 +36,7 @@ status: processed
 
 ### Pastadeeg
 - 300 g [[bloem]] type 00, plus extra om te bestuiven
-- 3 [[eieren]], op kamertemperatuur
+- 3 [[ei|eieren]], op kamertemperatuur
 - 200 g uitgelekte geslonken [[spinazie]], fijngesneden
 - 1 el [[olijfolie]] extra vergine
 - ½ tl [[zout]]
@@ -46,7 +46,7 @@ status: processed
 - 1 l [[volle melk]]
 - 3 [[laurierblad|laurierblaadjes]]
 - 4 takjes [[tijm]]
-- 8 [[zwarte peperkorrels]]
+- 8 [[peperkorrels|zwarte peperkorrels]]
 - ½ bosje [[selderij]]
 - 1 teen [[knoflook]], fijngesneden
 - 400 g [[spinazie]]
@@ -67,7 +67,7 @@ status: processed
 1. Verwarm de oven voor op 180 °C.
 2. Maak het deeg volgens [[Groene Spinaziepasta]], met de hoeveelheden uit dit recept. Wikkel in plasticfolie en laat ca. 30 minuten rusten.
 3. Pel de [[garnalen]] en verwijder het darmkanaal. Houd koppen en pantsers apart en rooster de koppen ca. 15 minuten in de oven.
-4. Verwarm de [[volle melk]] tot vlak onder het kookpunt. Roer de garnalenkoppen erdoor en voeg [[laurierblad|laurier]], [[tijm]], [[zwarte peperkorrels]] en [[selderij]] toe. Laat ca. 20 minuten op heel laag vuur trekken en zeef de melk.
+4. Verwarm de [[volle melk]] tot vlak onder het kookpunt. Roer de garnalenkoppen erdoor en voeg [[laurierblad|laurier]], [[tijm]], [[peperkorrels|zwarte peperkorrels]] en [[selderij]] toe. Laat ca. 20 minuten op heel laag vuur trekken en zeef de melk.
 5. Verdeel het deeg in tweeën, rol beide delen op een met bloem bestoven werkblad redelijk dun uit en snijd er rechthoeken van 10 x 20 cm uit. Kook de vellen in ca. 5 minuten beetgaar in water met zout en laat ze drogen op een schone theedoek.
 6. Bechamel: smelt de [[boter]] op middelhoog vuur, roer de [[bloem]] erdoor en bak ca. 3 minuten. Schenk de garnalenmelk erbij en roer glad met een garde. Laat ca. 20 minuten op laag vuur staan, af en toe roeren. Breng op smaak met [[tomatenpuree]], [[emmentaler]], 1 el [[citroen]]sap, [[zout]] en [[peper]].
 7. Verhit een scheutje [[olijfolie]] in een grote koekenpan, fruit de [[knoflook]] en laat de [[spinazie]] al roerend slinken. Breng op smaak met zout en peper en druk zoveel mogelijk vocht eruit.

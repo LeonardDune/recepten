@@ -6,6 +6,12 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - kippenborst
+  - chicken breast
+  - chicken breasts
+  - chicken fillets
+  - kippenvlees
 ---
 
 ## Eigenschappen

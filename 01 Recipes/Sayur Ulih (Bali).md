@@ -40,8 +40,8 @@ status: processed
 - 3 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
 - 1 theelepel [[sambal terasi]] (garnalenpasta)
-- 2 geroosterde [[kemiri]] noten
-- 1/2 theelepel [[kencur]]
+- 2 geroosterde [[kemirinoten|kemiri]] noten
+- 1/2 theelepel [[kentjoer]]
 - 2 [[salamblad]]en
 - sap van 1/2 [[citroen]]
 - [[zout]]
@@ -50,7 +50,7 @@ status: processed
 1. Spoel de [[taugé]] af.
 2. Kook de [[sperziebonen]] tot ze half gaar zijn (ongeveer 6 minuten).
 3. Maak kokosmelk van de [[santen]] met 1/2 liter water (ongeveer 160 ml).
-4. Maal de [[knoflook]], sambal, geroosterde [[kemiri]] en de [[kencur]] samen fijn in een vijzel of keukenmachine en bak dit mengsel (bumbu) aan op laag vuur. Voeg ook de [[salamblad]]en toe.
+4. Maal de [[knoflook]], sambal, geroosterde [[kemirinoten|kemiri]] en de [[kentjoer]] samen fijn in een vijzel of keukenmachine en bak dit mengsel (bumbu) aan op laag vuur. Voeg ook de [[salamblad]]en toe.
 5. Giet de [[santen]] bij de bumbu zodat de bumbu goed oplost in de bouillon.
 6. Voeg de half gare bonen toe en laat alles op laag vuur sudderen zodat de smaken goed mengen. Zorg dat de bonen knapperig blijven.
 7. Voeg op het laatste moment de uitgelekte [[taugé]] toe en roer door het gerecht. De warmte van de bonen zal de [[taugé]] direct zacht maken.

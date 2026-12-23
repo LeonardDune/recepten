@@ -65,7 +65,7 @@ tags:
 8. Laat de soep 2 à 3 minuten koken.
 9. Voeg de visballetjes toe om ze weer op te warmen.
 10. Roer de fijngehakte [[selderij]] (of verse koriander) door de soep.
-11. Serveer met zoete [[sojasaus]], een paar druppels [[citroen]]sap en [[bawang goreng]].
+11. Serveer met zoete [[sojasaus]], een paar druppels [[citroen]]sap en [[gebakken uitjes|bawang goreng]].
 
 ## Notities
 

@@ -53,10 +53,10 @@ tried: false
 - 1 kleine rode ui, in dunne ringen
 
 ## Bereiding
-1. Verwarm de grill voor. Leg de [[tomaten]] (met de snijkant naar boven), uienplakken, [[jalapeño]]s en [[knoflook]] op een met aluminiumfolie beklede bakplaat. Breng op smaak met [[zout]] en grill 8 minuten, of totdat alles zwart geblakerd is.
+1. Verwarm de grill voor. Leg de [[tomaat|tomaten]] (met de snijkant naar boven), uienplakken, [[jalapeño]]s en [[knoflook]] op een met aluminiumfolie beklede bakplaat. Breng op smaak met [[zout]] en grill 8 minuten, of totdat alles zwart geblakerd is.
 2. Doe alles behalve de [[knoflook]] in een blender of keukenmachine samen met de chipotle, 240 ml [[water]], 1 tl [[zout]], het [[limoen]]sap en de [[koriander]]. Pel de [[knoflook]] en voeg deze toe aan de blender. Blend tot een gladde saus. Giet het mengsel in een koekenpan.
 3. Verwarm de oven voor op 200°C en leg de [[tortillachips]] op een bakplaat. Bak 5 minuten om op te warmen.
-4. Verhit ondertussen de [[plantaardige olie]] in een koekenpan op hoog vuur tot zeer heet. Breek voorzichtig de [[eieren]] erin en bak ze met de dooier naar boven (spiegel[[eieren]]) totdat het eiwit gestold is. Breng op smaak. Haal van het vuur en zet apart.
+4. Verhit ondertussen de [[plantaardige olie]] in een koekenpan op hoog vuur tot zeer heet. Breek voorzichtig de [[ei|eieren]] erin en bak ze met de dooier naar boven (spiegel[[ei|eieren]]) totdat het eiwit gestold is. Breng op smaak. Haal van het vuur en zet apart.
 5. Verwarm de pan met salsa op laag vuur en voeg de [[tortillachips]] toe. Schep voorzichtig om totdat de chips volledig bedekt zijn met de salsa. Houd warm op laag vuur.
 6. Verdeel de chilaquiles over vier borden. Leg op elk bord een spiegelei en garneer met [[queso fresco]], [[koriander]], [[avocado]] en [[rode ui]].
 

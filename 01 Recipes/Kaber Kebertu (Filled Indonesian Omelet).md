@@ -42,10 +42,10 @@ status: processed
 - 2 tablespoons oil
 - 1/8 block of [[santen]] (coconut cream)
 - 2 tablespoons chopped onions
-- 1/2 teaspoon [[ketumbar]] (coriander seeds)
-- 1/4 teaspoon [[jinten]] (cumin)
-- 1 teaspoon [[sambal ulek]] (chili salsa)
-- 1/2 teaspoon [[kunyit]] (turmeric)
+- 1/2 teaspoon [[ketoembar]] (coriander seeds)
+- 1/4 teaspoon [[djinten]] (cumin)
+- 1 teaspoon [[sambal oelek]] (chili salsa)
+- 1/2 teaspoon [[kurkuma]] (turmeric)
 - 1/2 teaspoon [[terasi]] (fermented shrimp paste)
 - pepper
 - salt
@@ -53,7 +53,7 @@ status: processed
 - spring onions (optional)
 
 ## Bereiding
-1. Grind the onions with the [[ketumbar]], [[jinten]], [[sambal ulek]], [[kunyit]], [[terasi]], salt and pepper into a smooth bumbu (spice paste), using a mortar or immersion blender.
+1. Grind the onions with the [[ketoembar]], [[djinten]], [[sambal oelek]], [[kurkuma]], [[terasi]], salt and pepper into a smooth bumbu (spice paste), using a mortar or immersion blender.
 2. Add the bumbu to a wok and sauté it in a few tablespoons of oil.
 3. Add the finely chopped meat, chicken, fish or shrimp and cook for about a minute.
 4. Add the [[santen]] and 3 tablespoons of water and let everything simmer until the filling is almost done and most of the moisture has evaporated.

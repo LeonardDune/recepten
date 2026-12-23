@@ -4,6 +4,8 @@ tags:
   - ingredient
   - cuisine/indonesisch
   - cuisine/westers
+aliases:
+  - pork
 ---
 
 # Varkensvlees

@@ -3,6 +3,11 @@ type: ingredient
 tags:
   - ingredient
   - cuisine/indonesisch
+aliases:
+  - trassi
+  - trasi
+  - shrimp paste
+winkelnaam: trassi
 ---
 
 # Terasi

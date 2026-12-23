@@ -33,13 +33,13 @@ status: processed
 
 ## Ingrediënten
 - 100ml [[witte wijnazijn]]
-- 1 el [[kristalsuiker]]
+- 1 el [[suiker|kristalsuiker]]
 - 1 [[wortel]], in dunne reepjes gesneden
 - 1 stengel [[bleekselderij]], dun gesneden
 - 100g [[bloemkool]], in kleine roosjes gesneden
-- 1 kleine [[groene chilipeper]], dun gesneden
+- 1 kleine [[groene lombok|groene chilipeper]], dun gesneden
 - 1 teentje [[knoflook]], dun gesneden
-- ½ tl [[zwarte peperkorrels]]
+- ½ tl [[peperkorrels|zwarte peperkorrels]]
 - ½ tl [[venkelzaad]]
 - 2 el extra vergine [[olijfolie]] (voor giardiniera)
 - 100g [[groene olijven]], ontpit

@@ -31,20 +31,20 @@ status: processed
 > Een licht beslag omhult stukjes artisjok voordat ze worden gefrituurd tot goudbruin in dit Toscaanse recept. Knapperig van buiten en zacht van binnen, perfect als voorgerecht of bijgerecht bij vlees, gevogelte of zeevruchten.
 
 ## Ingrediënten
-- 6-8 kleine [[artisjokken]], schoongemaakt en in vieren gesneden
+- 6-8 kleine [[artisjok|artisjokken]], schoongemaakt en in vieren gesneden
 - 1/2 [[citroen]]
 - 1 extra groot ei, geklopt
 - 60 tot 120 ml [[bloem]] (voor alle doeleinden)
-- [[zeezout]]
+- [[zout|zeezout]]
 - [[plantaardige olie]] om in te frituren
 
 ## Bereiding
-1. Maak de [[artisjokken]] schoon. Doe de schoongemaakte [[artisjokken]] in een kom met het sap van een halve [[citroen]].
-2. Giet de [[artisjokken]] af en dep ze droog met keukenpapier.
-3. Doe de [[artisjokken]] in een kom met het geklutste ei en roer zodat ze goed bedekt zijn.
-4. Roer er net genoeg [[bloem]] en een snufje zout door om een beslag te maken dat aan de [[artisjokken]] blijft kleven.
-5. Verhit de olie tot 190°C en frituur de [[artisjokken]] tot ze goudbruin zijn.
-6. Schep de [[artisjokken]] met een schuimspaan uit de olie en leg ze op een bord bekleed met keukenpapier om uit te lekken.
+1. Maak de [[artisjok|artisjokken]] schoon. Doe de schoongemaakte [[artisjok|artisjokken]] in een kom met het sap van een halve [[citroen]].
+2. Giet de [[artisjok|artisjokken]] af en dep ze droog met keukenpapier.
+3. Doe de [[artisjok|artisjokken]] in een kom met het geklutste ei en roer zodat ze goed bedekt zijn.
+4. Roer er net genoeg [[bloem]] en een snufje zout door om een beslag te maken dat aan de [[artisjok|artisjokken]] blijft kleven.
+5. Verhit de olie tot 190°C en frituur de [[artisjok|artisjokken]] tot ze goudbruin zijn.
+6. Schep de [[artisjok|artisjokken]] met een schuimspaan uit de olie en leg ze op een bord bekleed met keukenpapier om uit te lekken.
 7. Serveer direct, bestrooid met extra zout.
 
 ## Notities

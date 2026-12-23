@@ -38,7 +38,7 @@ status: processed
 - 1/2 eetlepel [[olie]]
 - 2 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
-- 4 schijfjes [[gemberwortel]]
+- 4 schijfjes [[gember|gemberwortel]]
 - 4 eetlepels soya (zoute ketjap)
 - 2 eetlepels [[sherry]]
 - 1 eetlepel [[suiker]]

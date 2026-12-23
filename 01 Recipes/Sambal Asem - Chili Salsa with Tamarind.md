@@ -35,7 +35,7 @@ status: processed
 > Sambal Asem is een authentieke Indonesische zoet-zure chili salsa gemaakt met tamarinde en Javaanse suiker. Dit recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek. De sambal is vegetarisch en veganistisch (geen trassi) en heeft een heerlijk gelaagde smaak: eerst zuur, dan zoet en dan pittig.
 
 ## Ingrediënten
-- 10 chopped [[chili peppers]]
+- 10 chopped [[chilipeper|chili peppers]]
 - 100 grams of chopped onions
 - Asem (tamarind) in the size of 2 walnuts
 - 2 tablespoons of Javanese sugar (gula Jawa)
@@ -44,8 +44,8 @@ status: processed
 
 ## Bereiding
 1. Week de asem ([[tamarinde]]) in 1 dl water. Wrijf het door een zeef en kook het zachtjes met de [[javaanse suiker]] totdat alle suiker is gesmolten. Proef de saus - deze moet goed gebalanceerd zoet-zuur zijn.
-2. Snijd de [[uien]] en pepers grof en doe ze in een beker met een theelepel [[zout]]. Blend ze met een staafmixer tot een gladde massa.
-3. Bak het gemengde ui-chili mengsel in een eetlepel [[olie]]. Bak een minuut of twee totdat de [[uien]] geel worden.
+2. Snijd de [[ui|uien]] en pepers grof en doe ze in een beker met een theelepel [[zout]]. Blend ze met een staafmixer tot een gladde massa.
+3. Bak het gemengde ui-chili mengsel in een eetlepel [[olie]]. Bak een minuut of twee totdat de [[ui|uien]] geel worden.
 4. Voeg eventueel extra (gele) paprika stukken toe die niet geblend zijn, zodat ze zichtbaar blijven in de sambal.
 5. Voeg de asem-suiker saus toe aan de pittige sambal en blijf roeren op middelhoog vuur.
 6. Laat de sambal sudderen gedurende ongeveer 15 minuten totdat het mengsel donkerder en dikker wordt. Zorg dat het niet aanbrandt.

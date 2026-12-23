@@ -34,8 +34,8 @@ status: processed
 > Ketoprak is een veganistische Indische salade uit Beb Vuyk's Groot Indonesisch Kookboek. De basis bestaat uit knapperig gebakken tahoe, knapperige rauwe kool en taugé, omhuld in een hartige pindakaasdressing met ketjap, azijn en sambal. Afgewerkt met gebakken uitjes en bieslook als garnering.
 
 ## Ingrediënten
-- 1 blok [[tahoe]]
-- 100 gram [[taogé]] (taugé)
+- 1 blok [[tofu|tahoe]]
+- 100 gram [[taugé]] (taugé)
 - 100 gram fijngesneden [[kool]] (witte, savooye- of groene [[kool]])
 - 1 eetlepel [[pindakaas]]
 - [[olie]]
@@ -46,18 +46,18 @@ status: processed
 - 1 theelepel [[javaanse suiker]]
 - 2 eetlepels [[ketjap]]
 - [[zout]]
-- 1 eetlepel fijngehakte [[selderie]]
+- 1 eetlepel fijngehakte [[selderij]]
 - 1/2 eetlepel fijngehakte [[bieslook]]
 
 ## Bereiding
-1. Was de [[taogé]] schoon, dompel haar even in kokend water en laat haar uitlekken.
-2. Snijd de [[tahoe]] in dobbelsteentjes, bestrooi met een halve theelepel [[zout]] en bak die in de [[olie]] geelbruin (ca. 20 minuten in een laagje [[olie]], met antispatdeksel op de pan).
+1. Was de [[taugé]] schoon, dompel haar even in kokend water en laat haar uitlekken.
+2. Snijd de [[tofu|tahoe]] in dobbelsteentjes, bestrooi met een halve theelepel [[zout]] en bak die in de [[olie]] geelbruin (ca. 20 minuten in een laagje [[olie]], met antispatdeksel op de pan).
 3. Bak in het restant [[olie]] de helft van de uien als strooisel voor garnering.
 4. Wrijf de rest van de uien met de [[knoflook]], de sambal en suiker (en eventueel een halve theelepel [[zout]]) tot een brij, bijvoorbeeld met een staafmixer.
 5. Meng de [[pindakaas]] door de brij en fruit deze op in de [[olie]] op laag vuur.
 6. Leng de massa aan met de [[ketjap]] en [[azijn]] tot een saus; proef en breng op smaak (balans zoet, [[zout]] en zuur).
-7. Meng de uitgebakken [[tahoe]] goed door de saus (zet het vuur uit).
-8. Voeg daarna de [[kool]], [[taogé]] en [[selderie]] toe en schep alles goed door elkaar.
+7. Meng de uitgebakken [[tofu|tahoe]] goed door de saus (zet het vuur uit).
+8. Voeg daarna de [[kool]], [[taugé]] en [[selderij]] toe en schep alles goed door elkaar.
 9. Dien het gerecht op bestrooid met de gebakken uien en de gehakte [[bieslook]].
 
 ## Notities

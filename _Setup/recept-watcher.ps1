@@ -30,7 +30,7 @@ function Invoke-Recept {
 INSTRUCTIES:
 
 1. FRONTMATTER — vul alle velden in op basis van de tekst:
-   - title: gebruik de bestaande waarde uit de frontmatter
+   - title: gebruik de bestaande waarde uit de frontmatter, vertaald naar het Nederlands als die in een andere taal is
    - source: gebruik de bestaande waarde uit de frontmatter
    - date_added: gebruik de bestaande waarde uit de frontmatter
    - cuisine: bepaal zelf (lowercase, bijv: spaans, italiaans, nederlands, grieks, aziatisch)
@@ -50,6 +50,8 @@ INSTRUCTIES:
    - Als de wikilink-naam verschilt van de weergavenaam: [[wikilink|weergavenaam]]
    - Voorbeelden: "500 gr [[gehakt]]", "2 [[sjalot|sjalotjes]]", "snuf [[paprikapoeder]]"
    - Water en zout/peper hoeven geen wikilink
+   - Gebruik als wikilink-naam een hoofdnaam uit de lijst BEKENDE INGREDIENTEN. Achter elke hoofdnaam staan de synoniemen; link nooit naar een synoniem. Verzin alleen een nieuwe naam als er niets past
+   - Is het recept Engelstalig: vertaal alles naar het Nederlands en reken alle maten en oventemperaturen om volgens OMREKENEN. Kijk eerst of het recept Amerikaans of Brits is
    - Groepen met **vetgedrukte** titel als het recept secties heeft
 
 3. BEREIDING — genummerde lijst van stappen, duidelijk Nederlands, geen reclame.
@@ -60,14 +62,23 @@ INSTRUCTIES:
    - Navigatie, reclame, stemmen, kookstand-tips, voedingswaarden, uitgebreide tips van de site
    - Dubbele content
 
-5. Sluit af met een lege ## Notities sectie gevolgd door <!-- verwerkt -->
+5. Sluit af met een lege ## Notities sectie gevolgd door <!-- verwerkt -->. Was het recept Engelstalig, zet daar dan onder: <!-- engels: hoofdnaam = english name; hoofdnaam = english name --> met alle ingredienten
 
 6. BRON — zet direct onder de frontmatter een regel: **Bron:** [naam van de site](source-URL)
 
 OUTPUT: uitsluitend schone Obsidian markdown, begin direct met ---, geen uitleg, geen codeblock.
 '@
 
-    $prompt = "Je verwerkt een ruwe, geclipte recept-pagina naar een schone Obsidian markdown note.`n`nRUWE INPUT:`n$content`n`n$instructies"
+    # Bekende ingredienten met hun synoniemen, zodat er geen dubbele namen bij komen
+    $bekend = (Get-ChildItem -LiteralPath $ingDir -Filter "*.md" | ForEach-Object {
+        $t = [System.IO.File]::ReadAllText($_.FullName, [System.Text.Encoding]::UTF8)
+        $m = [regex]::Match($t, '(?m)^aliases:[ \t]*\r?\n((?:[ \t]+- .*(?:\r?\n|$))+)')
+        $syn = if ($m.Success) { ([regex]::Matches($m.Groups[1].Value, '(?m)^[ \t]+- (.+?)[ \t\r]*$') | ForEach-Object { $_.Groups[1].Value.Trim('"') }) -join ', ' } else { '' }
+        if ($syn) { "$($_.BaseName) ($syn)" } else { $_.BaseName }
+    }) -join "`n"
+    $maten = [System.IO.File]::ReadAllText("$vaultPath\_Setup\Maten omrekenen.md", [System.Text.Encoding]::UTF8)
+
+    $prompt = "Je verwerkt een ruwe, geclipte recept-pagina naar een schone Obsidian markdown note.`n`nRUWE INPUT:`n$content`n`nBEKENDE INGREDIENTEN:`n$bekend`n`nOMREKENEN:`n$maten`n`n$instructies"
 
     $body = [ordered]@{
         model      = "claude-sonnet-4-6"

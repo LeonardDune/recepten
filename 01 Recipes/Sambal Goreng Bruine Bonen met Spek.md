@@ -41,8 +41,8 @@ status: processed
 - 1 theelepel [[laos]]
 - 1 theelepel [[javaanse suiker]]
 - 1 spriet [[sereh]]
-- 1 [[salamblaadje]]
-- [[asem]] ter grootte van een walnoot
+- 1 [[salamblad|salamblaadje]]
+- [[tamarinde|asem]] ter grootte van een walnoot
 - 1/8 blok [[santen]]
 - 1 eetlepel [[olie]]
 - [[zout]]
@@ -53,7 +53,7 @@ status: processed
 3. Haal het knapperige spek uit de pan.
 4. Voeg aan het restant [[olie]] en spekvet de kruiden toe en bak ze tot de uien geel zijn.
 5. Bak daarna ook de uitgelekte [[bruine bonen]] mee.
-6. Doe er de [[santen]] bij, het [[asem]]water gemaakt van het stukje [[asem]] met 4 lepels kookwater, de [[sereh]] en salam.
+6. Doe er de [[santen]] bij, het [[tamarinde|asem]]water gemaakt van het stukje [[tamarinde|asem]] met 4 lepels kookwater, de [[sereh]] en salam.
 7. Stoof dit tot de [[olie]] uit de [[santen]] boven komt drijven.
 8. Roer er voor het opdoen het gebakken spek doorheen.
 

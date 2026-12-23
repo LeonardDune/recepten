@@ -3,6 +3,14 @@ type: ingredient
 tags:
   - ingredient
   - cuisine/indonesisch
+aliases:
+  - laospoeder
+  - laos poeder
+  - laospoeier
+  - lengkuas
+  - galanga
+  - galangal
+  - galangapoeder
 ---
 
 # Laos
@@ -16,3 +24,4 @@ LIST FROM [[]]
 ```
 
 ## Notities
+Galangal (laos/galanga), zie ook: laos. Scherpe aromatische wortelknol.

@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - basilicumblaadjes
+  - basil
+  - fresh basil
 ---
 
 ## Eigenschappen

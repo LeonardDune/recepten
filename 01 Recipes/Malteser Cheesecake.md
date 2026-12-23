@@ -38,7 +38,7 @@ tags:
 - 75 g [[malted milk poeder]] (bijv. Horlicks)
 - 100 g [[pure chocolade]], gesmolten en afgekoeld
 - 75 g [[melkchocolade]], gesmolten en afgekoeld
-- 175 g fijne [[kristalsuiker]]
+- 175 g fijne [[suiker|kristalsuiker]]
 - 400 ml [[slagroom]], op kamertemperatuur
 - 200 ml slagroom (voor decoratie)
 - 1 eetlepel malted milk poeder (voor decoratie)

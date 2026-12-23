@@ -44,7 +44,7 @@ status: processed
 - 3 theelepels [[sesamolie]]
 - 1 ui
 - 2 teentjes [[knoflook]]
-- [[sesamzaadjes]]
+- [[sesamzaad|sesamzaadjes]]
 - [[hoisinsaus]] (om te serveren)
 - [[olie]] (om in te bakken)
 - Zout en peper
@@ -57,7 +57,7 @@ status: processed
 5. Voeg de rauwe [[spinazie]] toe en meng op laag vuur totdat de [[spinazie]] iets geslonken is.
 6. Maak ondertussen roerei van de 2 eieren met wat zout en peper.
 7. Voeg het roerei toe aan het noodlemengsel.
-8. Serveer met [[hoisinsaus]] en bestrooi met [[sesamzaadjes]].
+8. Serveer met [[hoisinsaus]] en bestrooi met [[sesamzaad|sesamzaadjes]].
 
 ## Notities
 

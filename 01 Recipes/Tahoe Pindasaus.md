@@ -33,7 +33,7 @@ status: processed
 > Een heerlijke veganistische Indische tahoe pindasaus waarbij knapperig gebakken tahoeblokjes worden gecombineerd met een smaakvolle pindasaus op basis van pindakaas, ketjap, sambal en Javaanse suiker. Afgemaakt met gebakken uitjes, citroensap en selderie.
 
 ## Ingrediënten
-- 1 blok [[tahoe]]
+- 1 blok [[tofu|tahoe]]
 - 3 eetlepels [[pindakaas]]
 - 8 eetlepels [[olie]]
 - sap van 1 [[citroen]]
@@ -42,16 +42,16 @@ status: processed
 - 2 theelepels [[sambal oelek]]
 - 2 theelepels [[javaanse suiker]]
 - 3 eetlepels [[ketjap]]
-- 1 eetlepel gehakte [[selderie]]
+- 1 eetlepel gehakte [[selderij]]
 - [[zout]]
 
 ## Bereiding
-1. Snijd de [[tahoe]] in dobbelsteenjes.
+1. Snijd de [[tofu|tahoe]] in dobbelsteenjes.
 2. Bak de uien goudbruin en knappend in de [[olie]]; laat ze uitlekken.
-3. Bak de [[tahoe]]blokjes ook in dezelfde [[olie]] en laat ze uitlekken.
+3. Bak de [[tofu|tahoe]]blokjes ook in dezelfde [[olie]] en laat ze uitlekken.
 4. Wrijf [[knoflook]], sambal, [[javaanse suiker]] en [[pindakaas]] met elkaar tot een brij en bak die in het restje [[olie]] op een laag pitje even goed door en door.
-5. Maak de saus af met de [[ketjap]] en roer er dan de [[tahoe]]blokjes doorheen.
-6. Maak het geheel af met het [[citroen]]sap en bestrooi het gerecht bij het opdoen met de gebakken uien en de gehakte [[selderie]].
+5. Maak de saus af met de [[ketjap]] en roer er dan de [[tofu|tahoe]]blokjes doorheen.
+6. Maak het geheel af met het [[citroen]]sap en bestrooi het gerecht bij het opdoen met de gebakken uien en de gehakte [[selderij]].
 
 ## Notities
 

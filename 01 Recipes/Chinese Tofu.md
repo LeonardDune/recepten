@@ -38,7 +38,7 @@ tags:
 - 150 gram [[taugé]]
 - 8 eetlepels [[olie]]
 - sap van 1 [[citroen]]
-- 3 eetlepels gehakte [[uien]]
+- 3 eetlepels gehakte [[ui|uien]]
 - 3 gehakte teentjes [[knoflook]]
 - 2 eetlepels [[ketjap]] (kecap manis)
 - snufje [[vetsin]] (mononatriumglutamaat)
@@ -46,7 +46,7 @@ tags:
 ## Bereiding
 1. Snijd de [[tofu]] in plakken van ongeveer 2 cm dik en snijd elke plak nogmaals in vieren.
 2. Bak de [[tofu]] in de [[olie]] goudbruin en laat ze uitlekken op keukenpapier.
-3. Bak in dezelfde [[olie]] de [[uien]] en [[knoflook]], voeg dan de [[prei]] toe en tot slot de [[taugé]].
+3. Bak in dezelfde [[olie]] de [[ui|uien]] en [[knoflook]], voeg dan de [[prei]] toe en tot slot de [[taugé]].
 4. Maak de saus af met [[ketjap]], [[citroen]]sap en [[vetsin]] en roer de [[tofu]] erdoor.
 5. Schep alles in een schaal en giet het [[citroen]]sap en de [[ketjap]] erover. Laat 5 minuten intrekken voor het serveren.
 

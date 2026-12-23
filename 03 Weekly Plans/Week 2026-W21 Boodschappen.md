@@ -12,56 +12,56 @@ date_created: 2026-05-14
 
 **Groenten & Fruit**
 
-- [ ] [[cherrytomaatjes]] (4-5 stuks)
-- [ ] [[citroengras]] (5 stengels)
-- [x] [[groene chilipeper]] (8 stuks)
+- [ ] [[kerstomaatjes|cherrytomaatjes]] (4-5 stuks)
+- [ ] [[sereh|citroengras]] (5 stengels)
+- [x] [[groene lombok|groene chilipeper]] (8 stuks)
 - [x] [[groene lombok]] (4 stuks)
 - [ ] [[knoflook]] (1 bol)
 - [ ] [[komkommer]] (1 stuk)
 - [ ] [[kool]] (1/4 kg)
-- [ ] [[lente-uitjes]] (4 stuks)
+- [ ] [[lente-ui|lente-uitjes]] (4 stuks)
 - [ ] [[limoen]] (1 stuk)
-- [x] [[rode chilipeper]] (1 stuk)
+- [x] [[rode lombok|rode chilipeper]] (1 stuk)
 - [x] [[rode lombok]] (1 stuk)
 - [ ] [[sla]] (1 zakje)
 - [ ] [[sperziebonen]] (200 g)
 - [ ] [[taugé]] (100 g)
-- [ ] [[taogé]] (100 g)
-- [ ] [[uien]] (10 stuks)
-- [ ] [[verse koriander]] (1 bosje)
+- [ ] [[taugé]] (100 g)
+- [ ] [[ui|uien]] (10 stuks)
+- [ ] [[koriander|verse koriander]] (1 bosje)
 - [ ] [[witte kool]] (200 g)
-- [ ] [[wortelen]] (100 g)
+- [ ] [[wortel|wortelen]] (100 g)
 
 **Vlees & Vis**
 
 - [ ] [[garnalen]] (100 g, gekookt)
 - [ ] [[kabeljauw]] (1 kg filets)
 - [ ] [[kipfilet]] (2 stuks)
-- [ ] [[varkenskoteletten]] (500 g, met been)
+- [ ] [[varkenskarbonade|varkenskoteletten]] (500 g, met been)
 
 **Zuivel & Eieren**
 
-- [ ] [[eieren]] (3 stuks)
+- [ ] [[ei|eieren]] (3 stuks)
 
 **Droog & Conserven**
 
 - [ ] [[azijn]] (1 fles)
 - [x] [[bouillonblokje]] (1 stuk)
-- [ ] [[gember op siroop]] (1 pot)
-- [ ] [[geraspte kokos]] (200 g)
+- [ ] [[stemgember|gember op siroop]] (1 pot)
+- [ ] [[kokosrasp|geraspte kokos]] (200 g)
 - [ ] [[hoisinsaus]] (1 fles)
-- [x] [[kemirie]] (8 stuks)
+- [x] [[kemirinoten]] (8 stuks)
 - [x] [[ketjap]] (1 fles)
 - [x] [[ketjap manis]] (1 fles)
 - [ ] [[kleefrijstmeel]] (75 g)
 - [x] [[kokosmelk]] (2 blikjes)
 - [x] [[mirin]] (1 fles)
-- [x] [[palmsuiker]] (250 g)
+- [x] [[javaanse suiker|palmsuiker]] (250 g)
 - [ ] [[peterselie]] (1 bosje)
 - [ ] [[rijstmeel]] (100 g)
 - [ ] [[salamblad]] (2 stuks)
 - [ ] [[santen]] (1/8 blok)
-- [ ] [[soba noedels]] (1/2 pak)
+- [ ] [[sobanoedels]] (1/2 pak)
 - [ ] [[tomatenpuree]] (1 klein blikje)
 - [ ] [[tofu]] (1/2 blok)
 - [x] [[vissaus]] (1 flesje)
@@ -71,14 +71,14 @@ date_created: 2026-05-14
 
 **Kruiden & Specerijen**
 
-- [ ] [[djeroek poeroet]] blad (een handvol)
+- [ ] [[jeruk purut]] blad (een handvol)
 - [x] [[djinten]]
 - [x] [[gemberpoeder]] (1 zakje)
 - [x] [[ketoembar]]
-- [x] [[koenjit]]
+- [x] [[kurkuma|koenjit]]
 - [x] [[laos]]
-- [ ] [[pandan extract]]
-- [ ] [[pandanbladeren]] (een handvol)
+- [ ] [[pandanextract]]
+- [ ] [[pandanblad|pandanbladeren]] (een handvol)
 - [ ] [[peper]]
 - [ ] [[rozensiroop]] (1 flesje)
 - [x] [[sambal terasi]] (1 potje)
@@ -88,7 +88,7 @@ date_created: 2026-05-14
 - [x] [[suiker]] (500 g)
 - [x] [[tamarinde]] (een stukje)
 - [x] [[terasi]] (1 blokje)
-- [x] [[trassi]]
+- [x] [[terasi]]
 - [x] [[vanillesuiker]] (1 zakje)
 - [ ] [[voedselkleurstof]] (1 flesje)
 - [ ] [[zout]]

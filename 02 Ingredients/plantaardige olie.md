@@ -6,6 +6,9 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - vegetable oil
+  - vegetable oil for frying
 ---
 
 ## Eigenschappen

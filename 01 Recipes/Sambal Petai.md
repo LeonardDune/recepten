@@ -41,23 +41,23 @@ status: processed
 - 3 tablespoons of chopped onions
 - 40 grams of [[santen]] (coconut cream)
 - 1 teaspoon of [[laos]] (galangal)
-- 1.5 teaspoons of [[trassi]] (shrimp paste)
-- 1 teaspoon [[asem]] (tamarind) mixed with 2-3 tablespoons water
+- 1.5 teaspoons of [[terasi]] (shrimp paste)
+- 1 teaspoon [[tamarinde|asem]] (tamarind) mixed with 2-3 tablespoons water
 - 1 [[sereh]] (lemongrass) stalk
 - 50 ml of [[water]]
 - 2 tablespoons of vegetable oil
 - 1.5 teaspoon salt
 
 ## Bereiding
-1. Voeg de [[chilipepers]], [[knoflook]] en uien in een kom en blend tot een gladde massa. Houd je gezicht weg van de damp tijdens het blenden.
+1. Voeg de [[chilipeper|chilipepers]], [[knoflook]] en uien in een kom en blend tot een gladde massa. Houd je gezicht weg van de damp tijdens het blenden.
 2. Voeg het [[laos]]poeder toe aan het gemixte mengsel en roer door.
-3. Snijd de [[trassi]] in kleinere stukjes zodat het goed oplost in de wok.
-4. Verhit twee eetlepels [[plantaardige olie]] in de wok en voeg het chilimengsel samen met de [[trassi]] toe.
+3. Snijd de [[terasi]] in kleinere stukjes zodat het goed oplost in de wok.
+4. Verhit twee eetlepels [[plantaardige olie]] in de wok en voeg het chilimengsel samen met de [[terasi]] toe.
 5. Roerbak de sambal goed en blijf roeren. Na een paar minuten verdampt een deel van het vocht.
-6. Voeg de [[santen]], [[sereh]] en de [[asem]] (verdund met twee eetlepels [[water]]) toe.
+6. Voeg de [[santen]], [[sereh]] en de [[tamarinde|asem]] (verdund met twee eetlepels [[water]]) toe.
 7. Roer de sambal totdat alle [[santen]] gesmolten is en voeg de 50 ml [[water]] en het [[zout]] toe. Proef de sambal.
-8. Snijd 2/3 van de [[petai bonen]] in de lengte in drie plakjes en laat de rest heel.
-9. Voeg de [[petai bonen]] toe aan de sambal en laat nog 5 minuten sudderen.
+8. Snijd 2/3 van de [[petehbonen]] in de lengte in drie plakjes en laat de rest heel.
+9. Voeg de [[petehbonen]] toe aan de sambal en laat nog 5 minuten sudderen.
 10. Controleer af en toe de dikte van de saus en pas aan naar wens.
 11. Bewaar de sambal in een goed schoongemaakte pot die eerst gespoeld is met kokend [[water]]. De sambal is wekenlang houdbaar.
 

@@ -33,7 +33,7 @@ status: processed
 > Een heerlijke Indonesische goelai van gepocheerde eieren uit Bandjarmasin. Het eiwit zuigt alle smaak van de kruiden op en de santen zorgt voor een romige zoetheid die perfect samengaat met het eigeel. Klaar in 20 minuten.
 
 ## Ingrediënten
-- 4 [[eieren]]
+- 4 [[ei|eieren]]
 - 1/8 blok [[santen]]
 - 2 dl [[water]] of bouillon
 - 3 eetlepels gesnipperde uien
@@ -42,10 +42,10 @@ status: processed
 - zout
 
 ## Bereiding
-1. Kook het [[water]] met het [[zout]], het blokje [[santen]] en de [[koenjit]].
-2. Voeg wanneer de [[santen]] is opgelost, de [[uien]] en de [[lombok]] aan toe.
-3. Pocheer in deze saus voorzichtig één voor één de [[eieren]].
-4. Laat de [[eieren]] ongeveer 5 tot 10 minuten zachtjes meepruttelen in de saus.
+1. Kook het [[water]] met het [[zout]], het blokje [[santen]] en de [[kurkuma|koenjit]].
+2. Voeg wanneer de [[santen]] is opgelost, de [[ui|uien]] en de [[lombok]] aan toe.
+3. Pocheer in deze saus voorzichtig één voor één de [[ei|eieren]].
+4. Laat de [[ei|eieren]] ongeveer 5 tot 10 minuten zachtjes meepruttelen in de saus.
 
 ## Notities
 

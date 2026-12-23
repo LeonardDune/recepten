@@ -6,6 +6,13 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - cardamom
+  - cardemon
+  - kardemoen
+  - kardemon
+  - kardemompeulen
+  - cardamom pods
 ---
 
 ## Eigenschappen

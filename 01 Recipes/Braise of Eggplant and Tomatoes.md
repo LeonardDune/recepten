@@ -32,18 +32,18 @@ tags:
 
 ## Ingrediënten
 - 1 middelgrote [[aubergine]]
-- 2 grote [[tomaten]]
+- 2 grote [[tomaat|tomaten]]
 - 3 eetlepels [[olie]]
 - een paar druppels [[citroensap]]
-- 1 eetlepel gehakte [[uien]]
+- 1 eetlepel gehakte [[ui|uien]]
 - 1 theelepel [[sambal oelek]]
-- 1 theelepel [[gula jawa]] (Javaanse suiker)
+- 1 theelepel [[javaanse suiker|gula jawa]] (Javaanse suiker)
 - 1 eetlepel [[sojasaus]]
 - [[zout]]
 
 ## Bereiding
 1. Snijd de [[aubergine]] met schil in dikke plakken, bestrooi met [[zout]] en bak aan beide kanten bruin. Haal ze eruit voordat ze helemaal gaar zijn.
-2. Wrijf uien, sambaloelek en suiker samen met de gepelde [[tomaten]].
+2. Wrijf uien, sambaloelek en suiker samen met de gepelde [[tomaat|tomaten]].
 3. Bak het tomatenmengsel in de resterende [[olie]] en laat de saus iets indikken.
 4. Meng [[sojasaus]] en [[citroensap]] door het mengsel en verdeel het over de [[aubergine]]plakken.
 5. Tip: om tomaten te pellen, maak kleine insnijdingen in de schil en leg ze ongeveer 10 minuten in heet water. De schil laat dan gemakkelijk los.

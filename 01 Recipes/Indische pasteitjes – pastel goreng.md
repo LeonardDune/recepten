@@ -38,14 +38,14 @@ status: processed
 
 ## Ingrediënten
 - 550 gram [[bloem]]
-- 3 [[eieren]]
+- 3 [[ei|eieren]]
 - 150 ml [[water]]
 - halve theelepel [[zout]] (voor het deeg)
 - 1 grote ui
-- 2 [[winterwortel]]s
+- 2 [[wortel|winterwortel]]s
 - 1 uitgeperst teentje [[knoflook]]
 - 350 gram half-om-half [[gehakt]]
-- 50 gram [[diepvrieserwten]]
+- 50 gram [[doperwt|diepvrieserwten]]
 - een handvol [[glasmie]] (rijstmie)
 - 1,5 theelepel zout (voor de vulling)
 - 1,5 theelepel peper
@@ -53,10 +53,10 @@ status: processed
 - olie (voor frituren)
 
 ## Bereiding
-1. Doe 550 gram [[bloem]] in een deegschaal, breek de 3 [[eieren]] erboven en voeg een halve theelepel [[zout]] toe.
+1. Doe 550 gram [[bloem]] in een deegschaal, breek de 3 [[ei|eieren]] erboven en voeg een halve theelepel [[zout]] toe.
 2. Kneed het deeg met de hand en voeg beetje bij beetje het [[water]] toe totdat het deeg mooi glimt. Voeg extra [[water]] toe als het deeg nog te droog is.
 3. Verpak het deeg in f[[olie]] en laat het een uur rusten in de koelkast.
-4. Maak ondertussen de vulling: doe het [[gehakt]] in een schaal en voeg de 2 geraspte [[winterwortel]]s, de diepvrieserwtjes (nog bevroren), de gesnipperde ui, de uitgeperste [[knoflook]], 1,5 theelepel [[zout]] en 1,5 theelepel [[peper]] toe.
+4. Maak ondertussen de vulling: doe het [[gehakt]] in een schaal en voeg de 2 geraspte [[wortel|winterwortel]]s, de diepvrieserwtjes (nog bevroren), de gesnipperde ui, de uitgeperste [[knoflook]], 1,5 theelepel [[zout]] en 1,5 theelepel [[peper]] toe.
 5. Giet kokend [[water]] over de [[glasmie]] en laat een paar minuten staan. Giet af, snij klein en meng door het [[gehakt]]mengsel.
 6. Bestrooi het aanrecht met [[bloem]] en rol het deeg uit tot een dikte van ongeveer een halve centimeter.
 7. Steek rondjes uit het deeg met een plastic bakje of uitsteker. Kneed het resterende deeg opnieuw samen met een beetje [[water]] en rol opnieuw uit.

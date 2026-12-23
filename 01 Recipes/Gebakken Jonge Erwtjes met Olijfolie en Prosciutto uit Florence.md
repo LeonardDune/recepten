@@ -31,18 +31,18 @@ status: processed
 > Florentijnse erwtjes, gesmoord in olijfolie met knoflook, blokjes prosciutto en peterselie. Met verse erwten of diepvrieserwten.
 
 ## Ingrediënten
-- 1 kg ongedopte verse jonge [[doperwten|erwtjes]] of 300 g [[diepvrieserwten]], ontdooid
+- 1 kg ongedopte verse jonge [[doperwt|erwtjes]] of 300 g [[doperwt|diepvrieserwten]], ontdooid
 - 2 geschilde tenen [[knoflook]]
 - 2 el extra vergine [[olijfolie]]
 - 2 el [[prosciutto]] of [[pancetta]] (minder zout), in blokjes van ½ cm
 - 2 el zeer fijn gehakte [[peterselie]]
-- [[zwarte peper]] uit de molen
+- [[peper|zwarte peper]] uit de molen
 - [[zout]]
 
 ## Bereiding
 1. Verse erwtjes: dop ze en verwijder uit een paar peulen het binnenste vlies, zodat die mee kunnen koken (zie p. 91 van het boek). Gebruik een handjevol peulen. Diepvrieserwten: ga door naar stap 2.
 2. Fruit de [[knoflook]] in de [[olijfolie]] in een braadpan op halfhoog vuur tot hij licht notenkleurig is. Haal hem eruit en voeg de [[prosciutto]] toe.
-3. Roer een paar keer, voeg de erwtjes (met de peulen) toe en schep om. Voeg [[peterselie]], [[zwarte peper]] en, bij verse erwtjes, 4 el water toe.
+3. Roer een paar keer, voeg de erwtjes (met de peulen) toe en schep om. Voeg [[peterselie]], [[peper|zwarte peper]] en, bij verse erwtjes, 4 el water toe.
 4. Temper het vuur tot matig en leg een deksel op de pan. Diepvrieserwten: 5 minuten sudderen. Verse erwtjes: 15-30 minuten, afhankelijk van hoe oud en vers ze zijn; voeg zo nodig 1-2 el water toe. Er mag geen water meer in de pan zitten als de erwtjes gaar zijn; laat overtollig vocht zonder deksel op hoog vuur verdampen.
 5. Proef op [[zout]], roer door, schep over in een warme schaal en serveer direct.
 

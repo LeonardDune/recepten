@@ -36,7 +36,7 @@ tags:
 ## Ingrediënten
 - 200 g [[zelfrijzend bakmeel]]
 - 1 tl [[bakpoeder]]
-- 1½ tl [[gemengde spezerijen]]
+- 1½ tl [[gemengde specerijen|gemengde spezerijen]]
 - 100 g [[boter]]
 - 85 g lichte [[muscovadosuiker]]
 - 100 g gemengd [[gedroogd fruit]]
@@ -45,8 +45,8 @@ tags:
 - [[demerara suiker]] of grof geknipte suikerklontjes, om te bestrooien
 
 ## Bereiding
-1. Verwarm de oven voor op 180°C (160°C hetelucht). Bekleed een bakplaat met bakpapier. Doe het bakmeel, [[bakpoeder]] en 1 tl [[gemengde spezerijen]] in een kom. Voeg de [[boter]] toe, in kleine stukjes gesneden. Wrijf de [[boter]] door het meel totdat het mengsel fijne kruimels vormt (of doe dit in een keukenmachine).
-2. Roer de [[muscovadosuiker]] en het gedroogde fruit erdoor, voeg dan het ei en de [[melk]] toe. Meng tot een vrij stevig deeg. Schep 10 ruwe hoopjes van het mengsel op de bakplaat, met voldoende ruimte ertussen voor enige uitloop. Meng de suiker met de resterende [[gemengde spezerijen]] en strooi dit over de koekjes. Bak 20-25 minuten tot ze goudbruin zijn.
+1. Verwarm de oven voor op 180°C (160°C hetelucht). Bekleed een bakplaat met bakpapier. Doe het bakmeel, [[bakpoeder]] en 1 tl [[gemengde specerijen|gemengde spezerijen]] in een kom. Voeg de [[boter]] toe, in kleine stukjes gesneden. Wrijf de [[boter]] door het meel totdat het mengsel fijne kruimels vormt (of doe dit in een keukenmachine).
+2. Roer de [[muscovadosuiker]] en het gedroogde fruit erdoor, voeg dan het ei en de [[melk]] toe. Meng tot een vrij stevig deeg. Schep 10 ruwe hoopjes van het mengsel op de bakplaat, met voldoende ruimte ertussen voor enige uitloop. Meng de suiker met de resterende [[gemengde specerijen|gemengde spezerijen]] en strooi dit over de koekjes. Bak 20-25 minuten tot ze goudbruin zijn.
 
 ## Notities
 

@@ -5,17 +5,22 @@ brain.py — Lokale vault-intelligentie voor de Obsidian recepten-vault.
 Gebruik:
   python brain.py --gaps               # ingrediënten zonder eigen note (gesorteerd op frequentie)
   python brain.py --gaps --create      # zelfde + maak de ontbrekende stubs meteen aan
+  python brain.py --namen              # nieuwe, dubbele en Engelse ingrediëntnamen (tegen de aliases in 02 Ingredients)
+  python brain.py --namen --koppel     # zelfde + zet bekende synoniemen meteen om naar de hoofdnaam
   python brain.py --stats              # overzicht van de vault
   python brain.py --query "..."        # open vraag aan Claude met je recepten als context
 """
 
 import argparse
+import difflib
 import json
 import re
 import sys
+import unicodedata
 import urllib.request
 import urllib.error
 from collections import Counter
+from datetime import date, timedelta
 from pathlib import Path
 
 # Forceer UTF-8 output op Windows (anders cp1252 in cmd/PowerShell)
@@ -51,10 +56,41 @@ def existing_ingredient_names() -> set[str]:
     return {f.stem.lower() for f in ING_DIR.glob("*.md")}
 
 
+def nfc(s: str) -> str:
+    return unicodedata.normalize("NFC", s).strip().lower()
+
+
+def read_aliases() -> tuple[dict[str, str], dict[str, Path]]:
+    """Geeft ({naam of synoniem: hoofdnaam}, {hoofdnaam: bestand}). De bestandsnaam is de hoofdnaam."""
+    notes = {nfc(f.stem): f for f in sorted(ING_DIR.glob("*.md"))}
+    names = {n: n for n in notes}
+    for n, f in notes.items():
+        fm = FRONTMATTER_RE.match(f.read_text(encoding="utf-8").replace("\r\n", "\n"))
+        blok = re.search(r"^aliases:[ \t]*(\[.*\])?[ \t]*\n?((?:[ \t]*- .*(?:\n|$))*)", fm.group(1), re.M) if fm else None
+        if not blok:
+            continue
+        ruw = blok.group(1)[1:-1].split(",") if blok.group(1) else [r.strip()[2:] for r in blok.group(2).splitlines()]
+        for a in ruw:
+            a = nfc(a.strip().strip("\"'"))
+            if a:
+                names.setdefault(a, n)
+    return names, notes
+
+
+def add_alias(path: Path, alias: str) -> None:
+    t = path.read_text(encoding="utf-8").replace("\r\n", "\n")
+    regel = f"  - {json.dumps(alias, ensure_ascii=False) if re.search(r'[^\w -]', alias) or alias[0].isdigit() else alias}\n"
+    if re.search(r"^aliases:[ \t]*\n", t, re.M):
+        t = re.sub(r"^aliases:[ \t]*\n", lambda m: m.group(0) + regel, t, count=1, flags=re.M)
+    else:
+        t = re.sub(r"\n---", lambda m: f"\naliases:\n{regel}---", t, count=1)
+    path.write_text(t, encoding="utf-8")
+
+
 def ingredient_stub(naam: str) -> str:
     return (
         f"---\ntitle: {naam}\ntags:\n  - ingredient\n"
-        "category: \nseason: \nsmoke_point: \norigin: \n---\n\n"
+        "category: \nseason: \nsmoke_point: \norigin: \naliases:\n---\n\n"
         "## Eigenschappen\n\n"
         "## Gebruik in recepten\n\n"
         "```dataview\n"
@@ -99,14 +135,14 @@ def call_claude(prompt: str) -> str:
 def cmd_gaps(create: bool) -> None:
     """Ingrediënten die in recepten worden gebruikt maar geen eigen note hebben."""
     recipes   = load_recipes()
-    existing  = existing_ingredient_names()
+    existing  = set(read_aliases()[0]) | {nfc(n[:-3]) for n in recipes}
 
     # Tel hoe vaak elk ingredient voorkomt (over alle recepten)
     counts: Counter = Counter()
     sources: dict[str, list[str]] = {}   # ingredient → lijst van recepten
     for name, text in recipes.items():
         for link in extract_wikilinks(text):
-            link_lower = link.strip().lower()
+            link_lower = nfc(link)
             counts[link_lower] += 1
             sources.setdefault(link_lower, [])
             if name not in sources[link_lower]:
@@ -134,6 +170,81 @@ def cmd_gaps(create: bool) -> None:
             path.write_text(ingredient_stub(ing), encoding="utf-8")
             print(f"  ✓ {path.name}")
         print("Klaar.")
+
+
+HOEVEEL_RE = re.compile(
+    r"^(?:ca\.?|ongeveer|circa|een|an?|some|half|halve|snufje|snuf|handvol|handje|pinch of)?\b\s*(?:[\d½¼¾⅓⅔⅛.,/ –-]|à |tot |to )*\s*"
+    r"(?:(?:gram|gr|g|kg|kilo|ml|milliliters?|dl|cl|l|liter|el|eetlepels?|tl|theelepels?|tsp|tbsp|teaspoons?|tablespoons?|cups?|oz|ounces?|lbs?|pounds?"
+    r"|teentjes?|tenen|teen|cloves?|blikje|blik|cans?|zakjes?|bosje|takjes?|plakjes?|stengels?|stuks?|cm|snufjes?)\.?\s+)?(?:of |van |de |het )*", re.I)
+
+
+def cmd_namen(koppel: bool, dagen: int = 0) -> None:
+    """Vergelijkt de ingrediëntnamen in de recepten met de hoofdnamen en synoniemen in 02 Ingredients."""
+    names, notes = read_aliases()
+    recipes = load_recipes()
+    titels = {nfc(n[:-3]) for n in recipes}
+    synoniem, nieuw, tekst, engels = {}, {}, {}, []
+    vanaf = (date.today() - timedelta(days=dagen)).isoformat()
+
+    for bestand, t in recipes.items():
+        nl = t.replace("\r\n", "\n")
+
+        def vervang(m: re.Match) -> str:
+            doel, toon = nfc(m.group(1)), m.group(2)
+            hoofd = names.get(doel)
+            if hoofd and hoofd != doel:
+                synoniem.setdefault((doel, hoofd), set()).add(bestand)
+                toon = toon or m.group(1)
+                return f"[[{hoofd}]]" if nfc(toon) == hoofd else f"[[{hoofd}|{toon}]]"
+            return m.group(0)
+
+        om = re.sub(r"\[\[([^\]|#\n]+)(?:\|([^\]\n]+))?\]\]", vervang, nl)
+        if koppel and om != nl:
+            (RECIPES_DIR / bestand).write_text(om, encoding="utf-8")
+        datum = re.search(r"^date_added:\s*[\"']?(\d{4}-\d{2}-\d{2})", nl, re.M)
+        recent = not dagen or bool(datum and datum.group(1) >= vanaf)
+        deel = re.search(r"^## Ingredi.*?\n(.*?)(?=^## |\Z)", nl, re.S | re.M)
+        for regel in re.findall(r"^\s*[-*] (.+)$", deel.group(1), re.M) if deel else []:
+            links = extract_wikilinks(regel)
+            for n in map(nfc, links):
+                if n not in names and n not in titels:
+                    nieuw.setdefault(n, set()).add(bestand)
+            if not links and recent:
+                n = nfc(HOEVEEL_RE.sub("", re.sub(r"\(.*?\)|,.*$|\s+[-–] .*$|\*\*", "", regel), count=1))
+                if n and not n.endswith(":") and not any(w in names for w in (n, *(n.split(" ", i)[-1] for i in (1, 2)))):
+                    tekst.setdefault(n, set()).add(bestand)
+        # Bij het vertalen genoteerde namen: <!-- engels: koriander = cilantro; ui = onion -->
+        for blok in re.findall(r"<!--\s*engels:(.*?)-->", nl, re.S):
+            for paar in blok.split(";"):
+                h, _, e = (nfc(x) for x in paar.partition("="))
+                if h and e and names.get(h) and e not in names:
+                    engels.append((e, names[h]))
+                    if koppel:
+                        add_alias(notes[names[h]], e)
+                        names[e] = names[h]
+
+    def toon_lijst(kop: str, d: dict, naam) -> None:
+        print(f"\n{kop}: {len(d)}")
+        for k, b in sorted(d.items(), key=lambda x: str(x[0])):
+            print(f"  {naam(k)}   ({', '.join(sorted(x[:-3] for x in b)[:2])})")
+
+    def lijkt(n: str) -> str:
+        dicht = dict.fromkeys(names[x] for x in difflib.get_close_matches(n, names, 4, 0.75))
+        dicht.update(dict.fromkeys(names[w] for w in n.split() if w in names))
+        return f"{n}" + (f"   lijkt op: {', '.join(list(dicht)[:4])}" if dicht else "")
+
+    toon_lijst("Synoniem gebruikt" + (", omgezet naar de hoofdnaam" if koppel else ""), synoniem, lambda k: f"{k[0]} -> {k[1]}")
+    toon_lijst("Nieuwe naam, nog geen notitie", nieuw, lijkt)
+    toon_lijst("Regel zonder link en zonder bekende naam", tekst, lijkt)
+    print(f"\nEngelse naam {'toegevoegd als' if koppel else 'nog geen'} synoniem: {len(engels)}")
+    for e, h in engels:
+        print(f"  {e} -> {h}")
+    print("\nZelf gekozen winkelproducten (aanwijzing voor synoniemen en winkelnamen):")
+    p = VAULT / "_Setup" / "Winkelproducten.md"
+    for r in p.read_text(encoding="utf-8").splitlines() if p.exists() else []:
+        if r.startswith("|") and not r.startswith(("| Ingr", "|--")):
+            c = [x.strip() for x in r.strip("|").split("|")]
+            print(f"  {c[0]} -> {c[2]} ({c[1]}, {c[5]})")
 
 
 def cmd_stats() -> None:
@@ -231,18 +342,24 @@ def main() -> None:
             "Voorbeelden:\n"
             "  python brain.py --gaps\n"
             "  python brain.py --gaps --create\n"
+            "  python brain.py --namen --koppel --dagen 8\n"
             "  python brain.py --stats\n"
             '  python brain.py --query "Welke recepten zijn geschikt voor een doordeweekse avond?"\n'
         ),
     )
     parser.add_argument("--gaps",   action="store_true", help="toon ingrediënten zonder note")
+    parser.add_argument("--namen",  action="store_true", help="vergelijk ingrediëntnamen met de synoniemen in 02 Ingredients")
+    parser.add_argument("--koppel", action="store_true", help="zet bekende synoniemen om naar de hoofdnaam (samen met --namen)")
+    parser.add_argument("--dagen",  type=int, default=0, metavar="N", help="losse tekstregels alleen bekijken in recepten van de laatste N dagen (samen met --namen)")
     parser.add_argument("--create", action="store_true", help="maak ontbrekende stubs aan (gebruik samen met --gaps)")
     parser.add_argument("--stats",  action="store_true", help="vault-statistieken")
     parser.add_argument("--query",  metavar="VRAAG",    help="open vraag aan Claude")
 
     args = parser.parse_args()
 
-    if args.gaps:
+    if args.namen:
+        cmd_namen(koppel=args.koppel, dagen=args.dagen)
+    elif args.gaps:
         cmd_gaps(create=args.create)
     elif args.stats:
         cmd_stats()

@@ -49,7 +49,7 @@ status: processed
 - Romana [[sla]] (of een ander soort)
 - [[avocado]]
 - [[komkommer]]
-- [[lente-uitjes]]
+- [[lente-ui|lente-uitjes]]
 - [[taugé]]
 - [[koriander]]
 - [[munt]]
@@ -63,7 +63,7 @@ status: processed
 - hoisinsaus
 
 ## Bereiding
-1. Snijd de [[lente-uitjes]], [[komkommer]], [[sla]], [[avocado]] en [[rode peper]] in dunne reepjes (julienne).
+1. Snijd de [[lente-ui|lente-uitjes]], [[komkommer]], [[sla]], [[avocado]] en [[rode peper]] in dunne reepjes (julienne).
 2. Was de [[koriander]]- en [[munt]]blaadjes en selecteer de mooiste en grootste bladeren.
 3. Snijd het [[rundvlees]] in dunne reepjes en bak ze in hete [[olie]] met [[zout]] en [[peper]].
 4. Giet kokend heet water over de [[rijstnoedels]] en laat ze een paar minuten weken. Giet af en spoel met koud water.

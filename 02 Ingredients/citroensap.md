@@ -5,6 +5,12 @@ tags:
   - citrus
   - zuur
   - vers
+aliases:
+  - lemon juice
+  - few drops of lemon juice
+  - citroen- of limoensap
+koop_als: citroen
+koop_per: 3 el
 ---
 
 # Citroensap

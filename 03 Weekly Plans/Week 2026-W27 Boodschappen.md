@@ -12,11 +12,11 @@ date_created: 2026-06-27
 
 **Groenten & Fruit**
 
-- [x] [[bananen]] (400 g)
-- [x] [[cherrytomaatjes]] (±20 stuks)
+- [x] [[banaan|bananen]] (400 g)
+- [x] [[kerstomaatjes|cherrytomaatjes]] (±20 stuks)
 - [x] groene bonen (100 g)
 - [x] [[knoflook]] (1 bol)
-- [x] [[lente-uitjes]] (2 stuks)
+- [x] [[lente-ui|lente-uitjes]] (2 stuks)
 - [x] [[limoen]] (1 stuk)
 - [ ] [[lombok]]s (12 stuks)
 - [x] [[peterselie]] (1 bosje)
@@ -24,7 +24,7 @@ date_created: 2026-06-27
 - [x] [[sla]] (1 krop)
 - [x] [[spinazie]] (200 g)
 - [x] taugé (100 g)
-- [x] [[uien]] (±6 stuks)
+- [x] [[ui|uien]] (±6 stuks)
 - [x] witte kool (100 g)
 - [x] andijvie (100 g)
 - [x] wortel
@@ -43,7 +43,7 @@ date_created: 2026-06-27
 
 **Zuivel & Eieren**
 
-- [ ] [[eieren]] (4 stuks)
+- [ ] [[ei|eieren]] (4 stuks)
 - [x] [[melk]] (¼ liter)
 - [x] [[parmezaanse kaas]] (125 ml geraspt + extra naar wens)
 
@@ -52,12 +52,12 @@ date_created: 2026-06-27
 **Droog & Conserven**
 
 - [x] [[aluminiumfolie]]
-- [x] [[asem]] (kleine hoeveelheid)
+- [x] [[tamarinde|asem]] (kleine hoeveelheid)
 - [x] [[bloem]] (250 g)
 - [x] [[farfalle]] (450 g)
-- [x] [[gula jawa]] (100 g)
+- [x] [[javaanse suiker|gula jawa]] (100 g)
 - [x] [[hoisinsaus]] (1 flesje)
-- [x] [[ketan rijst]] (100-125 g)
+- [x] [[kleefrijst]] (100-125 g)
 - [x] [[ketjap manis]] (1 fles)
 - [x] [[kokosmelk]] (400 ml)
 - [x] [[kokosrasp]] (±200 g)
@@ -68,7 +68,7 @@ date_created: 2026-06-27
 - [x] [[pijnboompitten]] (60 ml)
 - [x] [[santen]] (1 blok)
 - [x] [[sesamolie]] (1 flesje)
-- [x] [[soba noedels]] (½ pak)
+- [x] [[sobanoedels]] (½ pak)
 - [x] [[sojasaus]] (1 fles)
 - [x] [[suiker]] (80 g)
 - [x] [[tamarinde]] (kleine hoeveelheid)
@@ -86,21 +86,21 @@ date_created: 2026-06-27
 
 - [x] [[bakpoeder]] (1 zakje)
 - [x] [[baking soda]]
-- [x] [[cardemonextract]]
+- [x] [[kardemomextract]]
 - [x] [[djinten]]
 - [x] [[ketoembar]]
-- [x] [[kemiri]]noten (±10 stuks)
-- [x] [[kencur]]
+- [x] [[kemirinoten|kemiri]]noten (±10 stuks)
+- [x] [[kentjoer]]
 - [x] [[laos]]
 - [x] [[olie]] (1 fles)
-- [x] [[rode pepervlokken]]
+- [x] [[chilivlokken|rode pepervlokken]]
 - [x] [[rijstolie]] (100 ml)
 - [x] [[sambal oelek]]
 - [x] [[sambal terasi]]
 - [x] [[sesamzaad]]
 - [x] [[stemgember]]
-- [x] [[trassi]]
-- [x] [[verse gember]] (een stuk)
+- [x] [[terasi]]
+- [x] [[gember|verse gember]] (een stuk)
 - [x] [[zout]]
 
 ---

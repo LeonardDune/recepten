@@ -42,8 +42,8 @@ status: processed
 ## Ingrediënten
 - 100 gram [[spinazie]]
 - 100 gram [[kool]]
-- 150 gram [[boontjes]] (of peultjes)
-- 100 gram [[taogé]]
+- 150 gram [[sperziebonen|boontjes]] (of peultjes)
+- 100 gram [[taugé]]
 - 1 gekookte [[aardappel]]
 - 5 eetlepels [[pindakaas]]
 - 2 theelepels [[sambal oelek]]
@@ -55,10 +55,10 @@ status: processed
 ## Bereiding
 1. Maak de [[pindakaas]]dressing: maal de gekookte [[aardappel]] fijn en vermeng met de [[pindakaas]], [[sambal oelek]], [[kentjoer]], keuken[[tamarinde]] en [[zout]].
 2. Voeg 1 à 2 eetlepels [[water]] toe aan de dressing zodat het goed te roeren is. Proef en pas eventueel het [[zout]] aan.
-3. Kook de [[kool]] en de [[boontjes]] kort in ge[[zout]]en [[water]], ongeveer 3 minuten, zodat ze knapperig blijven.
-4. Giet de [[kool]] en [[boontjes]] af en spoel direct na met koud [[water]] om de kleur te bewaren.
-5. Bewaar het hete kooknat en dompel de [[spinazie]] en [[taogé]] er kort in onder tot ze slap worden.
-6. Spoel ook de [[spinazie]] en [[taogé]] af met koud [[water]] en meng ze met de [[kool]] en [[boontjes]].
+3. Kook de [[kool]] en de [[sperziebonen|boontjes]] kort in ge[[zout]]en [[water]], ongeveer 3 minuten, zodat ze knapperig blijven.
+4. Giet de [[kool]] en [[sperziebonen|boontjes]] af en spoel direct na met koud [[water]] om de kleur te bewaren.
+5. Bewaar het hete kooknat en dompel de [[spinazie]] en [[taugé]] er kort in onder tot ze slap worden.
+6. Spoel ook de [[spinazie]] en [[taugé]] af met koud [[water]] en meng ze met de [[kool]] en [[sperziebonen|boontjes]].
 7. Meng de uitgelekte groenten voorzichtig door de [[pindakaas]]dressing totdat alles goed bedekt is.
 8. Serveer eventueel met grote kokosvlokken erover als garnering.
 

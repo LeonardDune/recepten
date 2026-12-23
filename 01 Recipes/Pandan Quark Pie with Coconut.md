@@ -36,21 +36,21 @@ status: processed
 - 200 gram gezeefde [[bloem]]
 - 200 gram [[kwark]]
 - 150 gram [[suiker]]
-- 3 [[eieren]]
+- 3 [[ei|eieren]]
 - 1 theelepel [[vanillesuiker]]
 - 1 zakje [[bakpoeder]] (15 gram)
 - 1 theelepel [[pandanextract]]
 - halve theelepel [[zout]]
-- +/- 50 gram [[geraspte kokos]] (voor de bovenkant)
+- +/- 50 gram [[kokosrasp|geraspte kokos]] (voor de bovenkant)
 
 ## Bereiding
-1. Meng de drie [[eieren]] en [[suiker]] met de mixer totdat het beslag mooi licht van kleur is.
+1. Meng de drie [[ei|eieren]] en [[suiker]] met de mixer totdat het beslag mooi licht van kleur is.
 2. Voeg [[vanillesuiker]], [[zout]] en [[pandanextract]] toe.
 3. Voeg de [[kwark]] toe en stop met mixen; roer het er met een spatel door.
 4. Roer de [[bloem]] er voorzichtig in delen met een spatel door.
 5. Voeg de [[kokosmelk]] toe. Het beslag is dun, dat is goed want het maakt de cake lekker vochtig.
 6. Vet de bakvorm in en leg bakpapier op de bodem.
-7. Giet het beslag in de vorm en bestrooi met de [[geraspte kokos]].
+7. Giet het beslag in de vorm en bestrooi met de [[kokosrasp|geraspte kokos]].
 8. Bak in een voorverwarmde oven op 175 graden gedurende 35 minuten.
 9. Controleer met een satéprikker of de cake gaar is. Als er nog beslag aan kleeft, bak dan nog 5 minuten extra.
 

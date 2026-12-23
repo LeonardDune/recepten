@@ -4,6 +4,11 @@ tags:
   - ingredient
   - cuisine/westers
   - cuisine/indonesisch
+aliases:
+  - geraspte kip
+  - chicken
+  - rotisserie kip
+  - store-bought rotisserie chicken
 ---
 
 # Kip

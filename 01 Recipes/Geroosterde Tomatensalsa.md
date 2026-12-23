@@ -35,8 +35,8 @@ status: processed
 > Een snelle en eenvoudige geroosterde tomatensalsa gemaakt met tomaten, uien, jalapeños, knoflook, koriander en limoensap. Het grillen van de groenten tot ze geblakerd zijn geeft de salsa een diepe, rokerige smaak. Klaar in slechts 15 minuten!
 
 ## Ingrediënten
-- 6 middelgrote [[roma-tomaten]]
-- 2 [[jalapeñopepers]], steeltjes verwijderd
+- 6 middelgrote [[roma-tomaat|roma-tomaten]]
+- 2 [[jalapeño|jalapeñopepers]], steeltjes verwijderd
 - 1 kleine [[witte ui]], gehalveerd
 - 1 theelepel [[olijfolie]]
 - 3 teentjes [[knoflook]]

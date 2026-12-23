@@ -48,7 +48,7 @@ status: processed
 ## Bereiding
 1. Maak een sausje van de [[tamarinde]] (asem), [[zout]] en een lepel koud [[water]] en wrijf dit over het vlees.
 2. Laat het vlees minimaal een uur marineren.
-3. Maal [[knoflook]], [[koriander]], [[komijn]] en [[kurkuma]] samen tot een pasta.
+3. Maal [[knoflook]], [[koriander]], [[djinten|komijn]] en [[kurkuma]] samen tot een pasta.
 4. Bak de pasta in de [[olie]].
 5. Los de santen ([[kokosroom]]) op in het [[water]] en kook het vlees in dit vocht samen met de gebakken specerijen.
 

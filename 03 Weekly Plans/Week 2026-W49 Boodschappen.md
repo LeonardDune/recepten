@@ -23,9 +23,9 @@ date_created: 2026-11-27
 - [ ] [[pompoen|hokkaido-pompoenen]], klein (2 stuks, ca. 800 g per stuk)
 - [ ] [[venkel|venkelknollen]] (2 stuks, met groen indien verkrijgbaar)
 - [ ] [[gember]], vers (60 g)
-- [ ] [[taogé]] (100 g)
-- [ ] [[sperzieboontjes]] (100 g)
-- [ ] [[worteltjes]] (100 g)
+- [ ] [[taugé]] (100 g)
+- [ ] [[sperziebonen|sperzieboontjes]] (100 g)
+- [ ] [[wortel|worteltjes]] (100 g)
 - [ ] [[komkommer]] (½ stuk)
 - [ ] [[groene lombok]] (4 stuks)
 - [ ] [[rode lombok]] (1 stuk)
@@ -36,10 +36,10 @@ date_created: 2026-11-27
 
 **Verse kruiden**
 
-- [ ] [[bladpeterselie]] (1 bosje, ca. 40 g)
+- [ ] [[peterselie|bladpeterselie]] (1 bosje, ca. 40 g)
 - [ ] [[munt]] (30 g)
 - [ ] [[koriander]] (30 g)
-- [ ] [[basilicumblaadjes]] (15 g)
+- [ ] [[basilicum|basilicumblaadjes]] (15 g)
 - [ ] [[rozemarijn]] (1 bosje)
 - [ ] [[tijm]] (1 bosje)
 - [ ] [[salie]] (1 bosje)
@@ -57,7 +57,7 @@ date_created: 2026-11-27
 - [ ] [[boter]] (260 g + extra om in te vetten)
 - [ ] [[slagroom]] (1,05 liter)
 - [ ] [[volle melk]] (1,25 liter)
-- [ ] [[eieren]] (7 stuks; van de 4 eiwitten uit de carbonara gaan er 2 in het ijs)
+- [ ] [[ei|eieren]] (7 stuks; van de 4 eiwitten uit de carbonara gaan er 2 in het ijs)
 - [ ] [[cheddar]] of [[belegen kaas]] (100 g)
 - [ ] [[parmezaanse kaas]] (ca. 50 g)
 - [ ] gemarineerde [[feta]]
@@ -74,7 +74,7 @@ date_created: 2026-11-27
 - [ ] [[havermout]] (50 g)
 - [ ] [[suiker]] (ca. 250 g)
 - [ ] bruine [[basterdsuiker]] (140 g)
-- [ ] [[gula jawa]] (250 g)
+- [ ] [[javaanse suiker|gula jawa]] (250 g)
 - [ ] [[poedersuiker]]
 - [ ] [[custardpoeder]] (6 el)
 - [ ] [[gist]], gedroogd (1 tl)
@@ -93,18 +93,18 @@ date_created: 2026-11-27
 - [ ] maraschino-cocktailkersjes
 - [ ] [[groentebouillon]] (2,1 liter)
 - [ ] [[runderbouillon]] (250 ml)
-- [ ] [[kippenbouillonblokjes]] (1–3 stuks)
+- [ ] [[kippenbouillonblokje|kippenbouillonblokjes]] (1–3 stuks)
 - [ ] [[tomatenketchup]] (3 el)
 - [ ] [[balsamicoazijn]] (1½ tl)
 - [ ] [[azijn]] (8 el)
-- [ ] [[pandan extract]]
+- [ ] [[pandanextract]]
 - [ ] [[rozensiroop]]
 
 **Noten, Kokos & Chocolade**
 
 - [ ] [[pijnboompitten]] (100 g)
 - [ ] [[kemirinoten]] (19 stuks)
-- [ ] [[geraspte kokos]] (100 g)
+- [ ] [[kokosrasp|geraspte kokos]] (100 g)
 - [ ] donkere [[rozijnen]] (50 g)
 - [ ] [[amandelschaafsel]] (20 g)
 - [ ] [[pure chocolade]] (100 g)
@@ -113,9 +113,9 @@ date_created: 2026-11-27
 **Specerijen**
 
 - [ ] [[kaneel]] (2 tl)
-- [ ] [[komijnpoeder]] / [[djinten]] (2 tl)
+- [ ] [[djinten|komijnpoeder]] / [[djinten]] (2 tl)
 - [ ] [[ketoembar]] (1 tl)
-- [ ] [[kurkuma]] / [[koenjit]] (2¼ tl)
+- [ ] [[kurkuma]] / [[kurkuma|koenjit]] (2¼ tl)
 - [ ] [[gemberpoeder]] (3½ tl)
 - [ ] [[laos]] (1 tl)
 - [ ] [[paprikapoeder]], mild (½ tl)
@@ -124,7 +124,7 @@ date_created: 2026-11-27
 - [ ] [[sumak]]
 - [ ] [[sambal terasi]] (1 tl)
 - [ ] [[salamblad]] (1 stuk)
-- [ ] [[djeroek poeroet]] (1 blad)
+- [ ] [[jeruk purut]] (1 blad)
 
 **Brood**
 
@@ -134,5 +134,5 @@ date_created: 2026-11-27
 
 - [ ] [[olijfolie]] extra vierge (ca. 200 ml)
 - [ ] [[zonnebloemolie]] / [[olie]] (ca. 100 ml)
-- [ ] [[zeezout]] en [[zout]]
-- [ ] [[zwarte peper]]
+- [ ] [[zout|zeezout]] en [[zout]]
+- [ ] [[peper|zwarte peper]]

@@ -38,22 +38,22 @@ tags:
 - 170 gr [[guanciale]] of [[pancetta]], in blokjes gesneden
 - 115 gr [[nduja]], op kamertemperatuur
 - 6 grote [[eidooier|eidooiers]], op kamertemperatuur
-- 60 ml geraspte [[pecorino romano]]
+- 60 ml geraspte [[pecorino|pecorino romano]]
 - 1 tl gebarsten zwarte [[peper]]
 - 80 ml fijngehakte verse [[peterselie]]
 - 450 gr [[spaghetti]] of [[bucatini]]
-- extra geraspte [[pecorino romano]], om te serveren
+- extra geraspte [[pecorino|pecorino romano]], om te serveren
 
 ## Bereiding
 1. Breng een grote pan lichtgezouten water aan de kook voor de pasta.
 2. Verhit de [[olijfolie]] in een grote koekenpan op middelhoog vuur tot de olie licht begint te roken. Bak de [[guanciale]] of [[pancetta]] knapperig, ongeveer 6 minuten.
 3. Roer de [[nduja]] door het spekmensel en meng goed. Houd warm.
 4. Voeg de pasta toe aan het kokende water en kook al dente volgens de aanwijzingen op de verpakking.
-5. Verwarm ondertussen een grote serveerschaal. Doe de [[eidooiers]] samen met de geraspte kaas en de gemalen peper in de schaal. Klop alles goed door elkaar met een garde.
+5. Verwarm ondertussen een grote serveerschaal. Doe de [[eidooier|eidooiers]] samen met de geraspte kaas en de gemalen peper in de schaal. Klop alles goed door elkaar met een garde.
 6. Giet de pasta af en bewaar een klein kopje van het pastawater. Doe de pasta terug in de pan.
 7. Voeg het warme [[guanciale]]- of [[pancetta]]mensel met [[nduja]] toe aan de pasta en schep goed door.
-8. Doe de hete, dampende pasta in de schaal met de [[eidooiers]], voeg een scheutje pastawater toe en schep krachtig door zodat een romige saus ontstaat zonder dat de eieren schiften. Voeg indien nodig nog wat pastawater toe.
-9. Bestrooi met de fijngehakte [[peterselie]] en extra geraspte [[pecorino romano]] en serveer direct.
+8. Doe de hete, dampende pasta in de schaal met de [[eidooier|eidooiers]], voeg een scheutje pastawater toe en schep krachtig door zodat een romige saus ontstaat zonder dat de eieren schiften. Voeg indien nodig nog wat pastawater toe.
+9. Bestrooi met de fijngehakte [[peterselie]] en extra geraspte [[pecorino|pecorino romano]] en serveer direct.
 
 ## Notities
 

@@ -42,20 +42,20 @@ tags:
 - 80 gram [[suiker]]
 - 1 theelepel [[bakpoeder]]
 - 1/4 theelepel [[baking soda]]
-- 4 [[eieren]]
-- 400 gram [[bananen]] (zonder schil)
+- 4 [[ei|eieren]]
+- 400 gram [[banaan|bananen]] (zonder schil)
 - sap van een halve [[limoen]]
-- 1 eetlepel gemberwortel/[[babygember]]
-- 20 gram [[verse gember]]
-- 1/2 theelepel [[kardemom extract]]
+- 1 eetlepel gemberwortel/[[gember|babygember]]
+- 20 gram [[gember|verse gember]]
+- 1/2 theelepel [[kardemomextract]]
 - 100 milliliter [[rijstolie]]
 - 1/2 theelepel [[zout]]
 
 ## Bereiding
-1. Doe de [[bananen]], [[verse gember]], [[babygember]] en het sap van een halve [[limoen]] in een maatbeker en mix fijn met een staafmixer of keukenmachine.
-2. Doe de [[eieren]], [[suiker]], [[zout]], [[kardemom extract]], [[bakpoeder]] en [[baking soda]] in een kom en mix met een hand- of standmixer tot het luchtig is (ongeveer 5 minuten).
+1. Doe de [[banaan|bananen]], [[gember|verse gember]], [[gember|babygember]] en het sap van een halve [[limoen]] in een maatbeker en mix fijn met een staafmixer of keukenmachine.
+2. Doe de [[ei|eieren]], [[suiker]], [[zout]], [[kardemomextract]], [[bakpoeder]] en [[baking soda]] in een kom en mix met een hand- of standmixer tot het luchtig is (ongeveer 5 minuten).
 3. Voeg de olie toe en spatel dit voorzichtig door het beslag (gebruik geen mixer meer).
-4. Voeg het [[bananen]]mengsel toe en spatel dit door het beslag.
+4. Voeg het [[banaan|bananen]]mengsel toe en spatel dit door het beslag.
 5. Zeef de [[bloem]] en voeg deze in 3 porties toe aan het beslag en spatel voorzichtig door.
 6. Vet de pan van de rijstkoker in.
 7. Giet het beslag in de rijstkoker.

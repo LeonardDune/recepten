@@ -52,14 +52,14 @@ status: processed
 
 ## Bereiding
 1. Haal het brood uit de [[melk]] en knijp het droog.
-2. Meng het brood met het gehakt, [[nootmuskaat]], [[komijn]], ui en ei.
+2. Meng het brood met het gehakt, [[nootmuskaat]], [[djinten|komijn]], ui en ei.
 3. Breng op smaak met [[zout]] en [[peper]] en vorm het mengsel tot ongeveer 20 kleine balletjes.
 4. Verhit de olie in een grote koekenpan en bak de gehaktballen langzaam rondom bruin. Zet apart.
 5. Smelt voor de saus de [[boter]] in de pan en klop de [[bloem]] erdoor tot de saus lichtbruin is.
 6. Voeg langzaam het [[water]] of de [[bouillon]], de room en de kruiden toe en laat de saus sudderen tot hij indikt.
 7. Roer de gehaktballen door de saus, voeg de [[dille]] toe en laat nog vijf minuten sudderen.
-8. Kook de [[eiernoodles]] en zet apart.
-9. Serveer de gehaktballen over de [[eiernoodles]] met lingonberry- of [[cranberrysaus]].
+8. Kook de [[eiernoedels]] en zet apart.
+9. Serveer de gehaktballen over de [[eiernoedels]] met lingonberry- of [[cranberrysaus]].
 
 ## Notities
 

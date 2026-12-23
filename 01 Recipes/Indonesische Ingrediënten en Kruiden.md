@@ -29,20 +29,20 @@ status: processed
 
 ## Ingrediënten
 - djahé ([[gember]])
-- lombok ([[chili peper]])
-- djinten / jinten ([[komijn]])
+- lombok ([[chilipeper]])
+- djinten / jinten ([[djinten|komijn]])
 - [[laos]] (vers of poeder)
 - ketoembar (gemalen [[koriander]]zaadjes)
 - koenjit / kunyit (geelwortel / [[kurkuma]], vers of poeder)
-- [[kencur]] (vers)
-- [[pandanbladeren]] (vers)
+- [[kentjoer]] (vers)
+- [[pandanblad|pandanbladeren]] (vers)
 - [[bananenblad]] (diepvries)
 
 ## Bereiding
 1. Vervang waar mogelijk poederkruiden door verse kruiden voor een diepere en warmere smaak.
 2. Gebruik verse [[laos]] in plaats van [[laos]]poeder voor een rauwe sambal.
 3. Gebruik verse koenjit (kunyit) in nasi kuning voor een diepere, aardse smaak.
-4. Bezoek een toko voor verse kruiden zoals [[kencur]], [[pandanbladeren]] en [[bananenblad]].
+4. Bezoek een toko voor verse kruiden zoals [[kentjoer]], [[pandanblad|pandanbladeren]] en [[bananenblad]].
 5. Gebruik [[bananenblad]] bij het bereiden van lontong voor extra smaak.
 
 ## Notities

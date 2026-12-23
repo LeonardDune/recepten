@@ -33,31 +33,31 @@ tags:
 
 ## Ingrediënten
 - 600 gram magere [[runderlappen]]
-- 10 [[salamblaadjes]]
+- 10 [[salamblad|salamblaadjes]]
 - 4 teentjes [[knoflook]]
-- 4 middelgrote [[uien]]
-- 2 [[tomaten]]
-- 1 theelepel [[laospoeder]]
-- 1 theelepel [[ketumbar]] (koriander)
+- 4 middelgrote [[ui|uien]]
+- 2 [[tomaat|tomaten]]
+- 1 theelepel [[laos|laospoeder]]
+- 1 theelepel [[ketoembar]] (koriander)
 - 1,5 theelepel [[zout]]
 - 1/2 [[limoen]]
-- 1/4 schijf [[gula jawa]] (of 2 theelepels suiker)
-- 2 [[rode pepers]]
+- 1/4 schijf [[javaanse suiker|gula jawa]] (of 2 theelepels suiker)
+- 2 [[rode peper|rode pepers]]
 - 1 theelepel [[tamarinde]]
-- 4 cm [[gemberwortel]]
+- 4 cm [[gember|gemberwortel]]
 - 2 eetlepels [[zonnebloemolie]]
 
 ## Bereiding
 1. Snijd het vlees schuin in plakken van 2-3 cm dikte.
 2. Doe de stukken vlees in een pan en zet net onder water. Voeg de helft van het [[zout]] toe.
-3. Voeg 2 gesneden [[uien]], 2 fijngevijzelde [[knoflook]]teentjes, 1 theelepel [[tamarinde]], 4 cm [[gemberwortel]] (doormidden), 5 [[salamblaadjes]], 1 hele [[rode pepers|rode peper]], 1/2 theelepel [[laospoeder]] en 1/2 theelepel [[ketumbar]] toe.
+3. Voeg 2 gesneden [[ui|uien]], 2 fijngevijzelde [[knoflook]]teentjes, 1 theelepel [[tamarinde]], 4 cm [[gember|gemberwortel]] (doormidden), 5 [[salamblad|salamblaadjes]], 1 hele [[rode peper]], 1/2 theelepel [[laos|laospoeder]] en 1/2 theelepel [[ketoembar]] toe.
 4. Breng aan de kook en laat met deksel 1,5 tot 2 uur zachtjes sudderen.
-5. Maak ondertussen de saus: snijd 2 [[uien]] met de vezelrichting mee in halve maandjes.
-6. Vijzel de helft van de gesneden [[uien]] samen met 2 [[knoflook]]teentjes en 1 [[rode pepers|rode peper]] fijn. Voeg de rest van het [[zout]] toe tijdens het vijzelen.
-7. Ontvel de [[tomaten]] door er heet water over te schenken, 1 minuut te laten staan en het velletje los te trekken.
+5. Maak ondertussen de saus: snijd 2 [[ui|uien]] met de vezelrichting mee in halve maandjes.
+6. Vijzel de helft van de gesneden [[ui|uien]] samen met 2 [[knoflook]]teentjes en 1 [[rode peper]] fijn. Voeg de rest van het [[zout]] toe tijdens het vijzelen.
+7. Ontvel de [[tomaat|tomaten]] door er heet water over te schenken, 1 minuut te laten staan en het velletje los te trekken.
 8. Fruit de inhoud van de vijzel in [[zonnebloemolie]] totdat de uitjes geel kleuren.
-9. Voeg de rest van de [[uien]], de [[salamblaadjes]], de kruidenpoeders en de [[gula jawa]] toe. Laat zachtjes smelten.
-10. Voeg de [[tomaten]] toe en laat een paar minuten pruttelen tot het meeste vocht is verdampt. Zet het gas uit.
+9. Voeg de rest van de [[ui|uien]], de [[salamblad|salamblaadjes]], de kruidenpoeders en de [[javaanse suiker|gula jawa]] toe. Laat zachtjes smelten.
+10. Voeg de [[tomaat|tomaten]] toe en laat een paar minuten pruttelen tot het meeste vocht is verdampt. Zet het gas uit.
 11. Haal het gegaarde vlees voorzichtig uit de bouillon en laat 10 minuten afkoelen.
 12. Sla de stukken vlees voorzichtig iets platter met een houten lepel.
 13. Verhit [[zonnebloemolie]] in een klein pannetje en frituur de stukjes vlees per 1 of 2 tegelijk gedurende 30 seconden tot ze knapperig en donkerbruin zijn.

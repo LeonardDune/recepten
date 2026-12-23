@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - kecap asin
+  - zoute ketjap
+  - zoute sojasaus
+  - ketjapsaus
 ---
 
 ## Eigenschappen

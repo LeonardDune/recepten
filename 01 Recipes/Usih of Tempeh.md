@@ -42,19 +42,19 @@ status: processed
 - 2 gehakte teentjes [[knoflook]]
 - 1/2 theelepel [[kurkuma]]
 - 1 theelepel [[sambal terasi]]
-- 1 theelepel [[galangal]]
+- 1 theelepel [[laos]]
 - 1 theelepel ketumbar ([[koriander]])
-- 1/2 theelepel jinten ([[komijn]])
-- 2 stengels sereh ([[citroengras]])
+- 1/2 theelepel jinten ([[djinten|komijn]])
+- 2 stengels sereh ([[sereh|citroengras]])
 - 2 kaffir limoenblaadjes (jeruk purut)
 - [[zout]]
 
 ## Bereiding
 1. Snijd de [[tempeh]] in blokjes.
-2. Wrijf ui, [[knoflook]], sambal, [[kurkuma]], [[galangal]], [[koriander]], [[komijn]] en [[zout]] tot een pasta in een vijzel.
+2. Wrijf ui, [[knoflook]], sambal, [[kurkuma]], [[laos]], [[koriander]], [[djinten|komijn]] en [[zout]] tot een pasta in een vijzel.
 3. Breng het [[water]] aan de kook met de [[santen]] en laat de kokosroom volledig oplossen.
-4. Voeg de gekruide pasta, het [[citroengras]] en de kaffir limoenblaadjes toe.
-5. Breek het [[citroengras]] en sla het een paar keer in de vijzel zodat de vezels meer smaak afgeven.
+4. Voeg de gekruide pasta, het [[sereh|citroengras]] en de kaffir limoenblaadjes toe.
+5. Breek het [[sereh|citroengras]] en sla het een paar keer in de vijzel zodat de vezels meer smaak afgeven.
 6. Voeg de [[tempeh]]blokjes toe en laat alles sudderen totdat de saus indikt, ongeveer 5-6 minuten.
 7. Serveer zodra de saus voldoende is ingedikt en de blokjes zichtbaar zijn.
 

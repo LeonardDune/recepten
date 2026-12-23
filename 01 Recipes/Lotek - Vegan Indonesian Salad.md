@@ -37,20 +37,20 @@ status: processed
 ## Ingrediënten
 - 100 gram [[spinazie]]
 - 100 gram [[kool]]
-- 150 gram [[bonen]] (of sneeuwerwten)
+- 150 gram [[sperziebonen|bonen]] (of sneeuwerwten)
 - 100 gram [[taugé]]
 - 1 gekookte [[aardappel]]
 - 5 eetlepels [[pindakaas]]
-- 2 theelepels [[sambal ulek]]
-- 1/2 theelepel [[kencur]]
+- 2 theelepels [[sambal oelek]]
+- 1/2 theelepel [[kentjoer]]
 - 2 eetlepels keuken [[tamarinde]] (asem)
 - 1-2 eetlepels [[water]]
 - [[zout]] naar smaak
 - eventueel Javaanse [[suiker]] (gula Jawa) of witte [[suiker]] naar smaak
 
 ## Bereiding
-1. Kook de groenten ([[kool]] en [[bonen]]) een paar minuten in ge[[zout]]en [[water]]; de [[bonen]] iets langer. Dompel de [[taugé]] kort onder in het hete [[water]]. Spoel alles af met koud [[water]] om de kleuren levendig te houden.
-2. Stamp de [[aardappel]] fijn en meng deze met de [[pindakaas]], [[sambal ulek]], [[kencur]] en [[tamarinde]].
+1. Kook de groenten ([[kool]] en [[sperziebonen|bonen]]) een paar minuten in ge[[zout]]en [[water]]; de [[sperziebonen|bonen]] iets langer. Dompel de [[taugé]] kort onder in het hete [[water]]. Spoel alles af met koud [[water]] om de kleuren levendig te houden.
+2. Stamp de [[aardappel]] fijn en meng deze met de [[pindakaas]], [[sambal oelek]], [[kentjoer]] en [[tamarinde]].
 3. Voeg 1 à 2 eetlepels [[water]] toe aan het [[pindakaas]]mengsel en roer goed door tot een gladde dressing. Breng op smaak met [[zout]] en eventueel [[suiker]].
 4. Meng de uitgelekte groenten door de [[pindakaas]]dressing en roer voorzichtig maar goed door.
 5. Serveer eventueel met grote kokosschilfers als garnering.

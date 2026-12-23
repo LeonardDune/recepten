@@ -43,7 +43,7 @@ status: processed
 - wat [[maizena]] om het deeg uit te rollen
 - [[pindaolie]]
 - 4-5 eetlepels fijngehakte [[kool]]
-- 100 gram [[gehakt rundvlees]]
+- 100 gram [[rundvlees|gehakt rundvlees]]
 - handvol [[garnalen]]
 - 8-10 takjes [[zeekraal]] (marsh samphire)
 - 5 cm [[gember]]

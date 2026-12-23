@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - beef
+  - gehakt rundvlees
+  - mutton or beef
 ---
 
 ## Eigenschappen

@@ -5,6 +5,9 @@ tags:
   - specerij
   - mexicaans
   - peper
+aliases:
+  - árbol-pepers
+  - chile de árbol
 ---
 
 # árbol-peper

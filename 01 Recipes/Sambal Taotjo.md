@@ -37,21 +37,21 @@ status: processed
 - 10 fijngesneden [[lombok]]s
 - 100 gram fijngesneden ui
 - 3 teentjes fijngesneden [[knoflook]]
-- 5 stuks [[kemiri]]
+- 5 stuks [[kemirinoten|kemiri]]
 - 1 theelepel [[javaanse suiker]]
 - 1 theelepel [[terasi]]
 - 2 eetlepels [[taotjo]]
-- [[asem]] ter grootte van een walnoot
+- [[tamarinde|asem]] ter grootte van een walnoot
 - 3 eetlepels [[olie]]
 - [[zout]]
 
 ## Bereiding
-1. Stamp de gepofte [[kemiri]] fijn.
-2. Wrijf uien, [[knoflook]], [[terasi]], [[zout]] en suiker samen met de [[kemiri]] in de vijzel (cobek) fijn.
+1. Stamp de gepofte [[kemirinoten|kemiri]] fijn.
+2. Wrijf uien, [[knoflook]], [[terasi]], [[zout]] en suiker samen met de [[kemirinoten|kemiri]] in de vijzel (cobek) fijn.
 3. Braad dit mengsel in de [[olie]] op.
 4. Voeg er, als de uien geel zijn, de [[lombok]] en de [[taotjo]] aan toe.
-5. Maak [[asem]]water van de [[asem]] met 3 eetlepels warm water.
-6. Afmaken met het [[asem]]water. De sambal moet enigszins vochtig blijven.
+5. Maak [[tamarinde|asem]]water van de [[tamarinde|asem]] met 3 eetlepels warm water.
+6. Afmaken met het [[tamarinde|asem]]water. De sambal moet enigszins vochtig blijven.
 7. Laat de sambal nog een paar minuten indikken.
 8. Vul een goed uitgekookt, heet potje met de hete sambal zodat er vacuüm ontstaat.
 

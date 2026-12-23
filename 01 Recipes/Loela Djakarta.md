@@ -33,27 +33,27 @@ status: processed
 > Loela Djakarta is een klassiek Indonesisch gerecht gemaakt van schapenvlees (of lamsvlees) en kokosmelk. Het is een perfect alternatief voor rendang: niet pittig, mals en romig, en klaar in een half uur. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten
-- 1/2 kg mals [[schapevlees]]
+- 1/2 kg mals [[schapenvlees]]
 - 1/4 blok [[santen]]
 - 1 eetlepel [[boter]]
 - 2 eetlepels [[kokosmeel]]
 - 1/4 l [[water]]
-- 1 eetlepel gesnipperde [[uien]]
+- 1 eetlepel gesnipperde [[ui|uien]]
 - 1 theelepel [[ketoembar]]
 - 1/2 theelepel [[djinten]]
 - 1/2 theelepel [[terasi]]
 - 1 theelepel [[javaanse suiker]]
-- 1 [[salamblaadje]]
+- 1 [[salamblad|salamblaadje]]
 - [[peper]]
 - [[zout]]
 
 ## Bereiding
 1. Snijd het vlees in dobbelsteentjes.
 2. Los de [[santen]] op in 5 eetlepels warm [[water]].
-3. Wrijf [[uien]], [[ketoembar]], [[djinten]], [[terasi]], suiker, [[peper]] en [[zout]] met elkaar fijn.
+3. Wrijf [[ui|uien]], [[ketoembar]], [[djinten]], [[terasi]], suiker, [[peper]] en [[zout]] met elkaar fijn.
 4. Meng dit door het [[kokosmeel]] en kneed de dobbelsteentjes vlees hiermee.
 5. Braad dit alles op in de [[boter]].
-6. Doe er dan de opgeloste [[santen]] en het [[salamblaadje]] bij.
+6. Doe er dan de opgeloste [[santen]] en het [[salamblad|salamblaadje]] bij.
 7. Laat het geheel doorstoven tot het vlees gaar is en de saus dik.
 
 ## Notities

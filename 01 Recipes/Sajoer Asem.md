@@ -38,7 +38,7 @@ status: processed
 
 ## Ingrediënten
 - 100 gram gesneden [[spitskool]]
-- 100 gram gebroken [[prinsessebonen]]
+- 100 gram gebroken [[sperziebonen|prinsessebonen]]
 - 100 gram gedopte [[tuinbonen]]
 - 1 kleine [[paprika]] in repen gesneden
 - 1 kleine [[aubergine]]
@@ -48,15 +48,15 @@ status: processed
 - 1 gesnipperd teentje [[knoflook]]
 - 1 theelepel [[sambal terasi]]
 - 1 theelepel [[laos]]
-- 2 eetlepels [[asemwater]] gemaakt van een stukje asem ter grootte van 1 walnoot
+- 2 eetlepels [[tamarinde|asemwater]] gemaakt van een stukje asem ter grootte van 1 walnoot
 - 1 theelepel Javaanse suiker
 - 1 salamblaadje
 - zout
 
 ## Bereiding
-1. Breng de [[bouillon]] aan de kook met het [[salamblaadje]] en het [[vlees]].
-2. Stamp alle kruiden samen en maak [[asemwater]].
-3. Voeg de gekruide [[bouillon]] en het [[asemwater]] toe aan de kokende [[bouillon]].
+1. Breng de [[bouillon]] aan de kook met het [[salamblad|salamblaadje]] en het [[vlees]].
+2. Stamp alle kruiden samen en maak [[tamarinde|asemwater]].
+3. Voeg de gekruide [[bouillon]] en het [[tamarinde|asemwater]] toe aan de kokende [[bouillon]].
 4. Doe er ook de prinsesse- en de [[tuinbonen]] bij en laat die ongeveer 10 minuten meekoken.
 5. Voeg er daarna de [[spitskool]] aan toe en als die slap begint te worden de [[paprika]].
 6. Voeg vervolgens de [[aubergine]] toe, die slechts even mag meekoken.

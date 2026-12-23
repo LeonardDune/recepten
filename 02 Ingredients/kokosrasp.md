@@ -6,6 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - kokos
+  - geraspte kokos
+  - gemalen kokos
+  - kokosschaafsel
+  - kokosrasp om te paneren
+  - grated coconut
+  - desiccated coconut
 ---
 
 ## Eigenschappen

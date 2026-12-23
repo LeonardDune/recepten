@@ -47,8 +47,8 @@ status: processed
 
 ## Bereiding
 1. Was de rijst drie keer.
-2. Maal de [[kunyit]] (kurkuma) fijn met een beetje [[kokosmelk]] tot een gele vloeistof.
-3. Doe in de pan van de elektrische stomer de rijst, het gemalen [[kunyit]]mengsel, de rest van de kokosroom of [[kokosmelk]], de blaadjes (salam en [[jeruk purut]]), de [[sereh]] (citroengras), één lang [[pandanblad]] en een halve theelepel [[zout]].
+2. Maal de [[kurkuma]] (kurkuma) fijn met een beetje [[kokosmelk]] tot een gele vloeistof.
+3. Doe in de pan van de elektrische stomer de rijst, het gemalen [[kurkuma|kunyit]]mengsel, de rest van de kokosroom of [[kokosmelk]], de blaadjes (salam en [[jeruk purut]]), de [[sereh]] (citroengras), één lang [[pandanblad]] en een halve theelepel [[zout]].
 4. Voeg [[water]] toe totdat de vloeistof één vingerkootje boven de rijst staat (gebruik de pinktruuc: zet je pink net onder het [[water]]oppervlak, als je de rijst voelt met alleen je vingertop is er genoeg [[water]]).
 5. Plaats de kom in de stomer en stoom op de normale instelling (duurt ongeveer 20 minuten).
 6. Laat de rijst na het stomen nog 20-30 minuten in de rijstkoker staan op de 'warm houden' stand.

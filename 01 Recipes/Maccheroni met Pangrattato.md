@@ -23,7 +23,7 @@ tags:
 
 ## Ingrediënten
 
-- 350 g gedroogde gladde [[maccheroni]]
+- 350 g gedroogde gladde [[macaroni|maccheroni]]
 - 2 droge witte [[witbrood|boterhammen]], zonder korst
 - 50 g [[parmezaanse kaas]], geraspt
 - [[boter]]

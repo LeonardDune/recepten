@@ -6,6 +6,12 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - sneeuwerwten
+  - sneeuwerwtjes
+  - snow peas
+  - snow pea
+  - mangetout
 ---
 
 ## Eigenschappen

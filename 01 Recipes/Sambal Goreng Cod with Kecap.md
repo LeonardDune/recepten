@@ -36,16 +36,16 @@ status: processed
 - 5 eetlepels [[olie]]
 - 2 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
-- 2 theelepels [[sambal ulek]]
-- 2 eetlepels [[kecap manis]] (zoete sojasaus)
+- 2 theelepels [[sambal oelek]]
+- 2 eetlepels [[ketjap manis|kecap manis]] (zoete sojasaus)
 - sap van een halve [[citroen]]
 
 ## Bereiding
 1. Bak de visfilets snel in hete [[olie]] tot ze goudbruin zijn.
 2. Laat de filets uitlekken en leg ze op een bord.
-3. Meng ui, [[knoflook]] en [[sambal ulek]] samen.
+3. Meng ui, [[knoflook]] en [[sambal oelek]] samen.
 4. Bak het kruidenmengsel in hete [[olie]] tot de uien geel worden.
-5. Voeg de [[kecap manis]] en het [[citroen]]sap toe.
+5. Voeg de [[ketjap manis|kecap manis]] en het [[citroen]]sap toe.
 6. Giet de warme saus over de gebakken filets en serveer direct.
 
 ## Notities

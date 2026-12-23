@@ -40,10 +40,10 @@ tags:
 - 1 bundel [[prei]] (meestal 3 tot 4 stuks)
 - [[olijfolie]]
 - Koosjer [[zout]]
-- Versgemalen [[zwarte peper]]
+- Versgemalen [[peper|zwarte peper]]
 - 3 teentjes [[knoflook]], twee dun gesneden, één fijngehakt
 - 1 kop (200 gram) gedroogde Puy-[[linzen]], gespoeld
-- 1 bundel [[lente-uitjes]] (meestal 4 tot 6), dun gesneden (wit en groen deel)
+- 1 bundel [[lente-ui|lente-uitjes]] (meestal 4 tot 6), dun gesneden (wit en groen deel)
 - Fijn geraspte schil en sap van 1 grote [[citroen]]
 - 3 kopjes (710 ml) [[groentebouillon]]
 - 1 kop (230 gram) gewone, ongezoete [[yoghurt]]
@@ -55,7 +55,7 @@ tags:
 3. Verhit een paar eetlepels [[olijfolie]] op middelhoog vuur in een grote (3 tot 4 liter) ovenbestendige pan met deksel.
 4. Voeg de [[prei]]ringen toe, breng op smaak met [[zout]] en peper, en bak ze 4 tot 5 minuten tot de onderkant bruin is. Draai de ringen om en bak nog 3 tot 4 minuten.
 5. Strooi de gesneden [[knoflook]] en de gedroogde [[linzen]] over de [[prei]]. Giet de bouillon er voorzichtig bij zodat de [[linzen]] van de [[prei]] af spoelen en gelijkmatig in de pan liggen.
-6. Strooi de [[citroen]]rasp en [[lente-uitjes]] erover en breng op smaak met [[zout]] en peper. Breng aan de kook en dek de pan af.
+6. Strooi de [[citroen]]rasp en [[lente-ui|lente-uitjes]] erover en breng op smaak met [[zout]] en peper. Breng aan de kook en dek de pan af.
 7. Zet de pan in de oven en laat 40 tot 45 minuten garen, of totdat de [[prei]] zacht is en de [[linzen]] gaar zijn.
 8. Meng ondertussen in een kleine kom de [[yoghurt]] met 1 eetlepel [[citroen]]sap, 1 fijngehakt teentje [[knoflook]], [[zout]] en peper naar smaak.
 9. Klop in een grote kom 2 eetlepels [[citroen]]sap met 3 tot 4 eetlepels [[olijfolie]] en breng op smaak met [[zout]] en peper. Schep de [[rucola]] door de dressing.

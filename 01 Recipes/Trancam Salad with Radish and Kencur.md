@@ -48,8 +48,8 @@ status: processed
 - 2 tablespoons of shredded [[santen]] (coconut cream)
 - 2 tablespoons of chopped onions
 - 1 chopped clove of garlic
-- 1 teaspoon [[sambal ulek]] (or 1/2 chili pepper finely chopped)
-- pinch of [[kencur]]
+- 1 teaspoon [[sambal oelek]] (or 1/2 chili pepper finely chopped)
+- pinch of [[kentjoer]]
 - 2 tablespoons kitchen tamarind
 - 1 tablespoon of fresh basil (or Thai basil)
 - salt
@@ -60,7 +60,7 @@ status: processed
 1. Wash the vegetables, cut them finely and let them drain.
 2. Rinse the bean sprouts under cold water. All vegetables remain raw in this dish (except sweet potato if used as substitute).
 3. If using sweet potato instead of carrots, peel and cut into strips (young carrot size) and cook until just done but still slightly crunchy.
-4. Rub onion, garlic, [[sambal ulek]] and [[kencur]] into a paste using a mortar.
+4. Rub onion, garlic, [[sambal oelek]] and [[kentjoer]] into a paste using a mortar.
 5. Add the [[santen]] (coconut cream) and grated coconut to the paste and mix well.
 6. Stir in the tamarind and salt (about 1 teaspoon total). If using regular tamarind, add a teaspoon of sugar.
 7. Mix the thick sauce through the raw vegetables until everything is well coated.

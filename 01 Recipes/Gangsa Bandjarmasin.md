@@ -51,7 +51,7 @@ status: processed
 
 ## Bereiding
 1. Meng de [[tamarinde]], [[zout]] en een schepje [[water]] en wrijf dit in het vlees. Laat het minstens een uur marineren.
-2. Wrijf uien, [[chilipeper]]s, [[koriander]], [[kurkuma]] en [[kencur]] samen tot een pasta.
+2. Wrijf uien, [[chilipeper]]s, [[koriander]], [[kurkuma]] en [[kentjoer]] samen tot een pasta.
 3. Bak de pasta in de [[olie]], die niet te heet mag zijn.
 4. Voeg het [[water]] toe en het vlees dat in blokjes is gesneden en laat het sudderen totdat het vlees mals is (lam circa 45 minuten, [[rundvlees]] minstens 3 uur).
 

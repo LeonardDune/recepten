@@ -42,7 +42,7 @@ tags:
 - 1 tl [[zout]]
 
 ## Bereiding
-1. Snijd de [[aardappelen]] in blokjes van ongeveer 2,5 cm. Breng een pan gezouten water aan de kook en kook de aardappelen 6-8 minuten tot ze beetgaar zijn. Giet af en laat ze 5 minuten uitstomen in de vergiet.
+1. Snijd de [[aardappel|aardappelen]] in blokjes van ongeveer 2,5 cm. Breng een pan gezouten water aan de kook en kook de aardappelen 6-8 minuten tot ze beetgaar zijn. Giet af en laat ze 5 minuten uitstomen in de vergiet.
 2. Verwarm de oven voor op 200°C (180°C hetelucht). Leg de aardappelen op een met bakpapier beklede bakplaat, besprenkel met 4 eetlepels [[olijfolie]] en bak 40 minuten tot ze knapperig zijn. Alternatief: airfryer op 180°C gedurende 15-20 minuten.
 3. Verhit de resterende 2 eetlepels olie in een grote koekenpan en bak de [[knoflook]] 2 minuten tot hij geurig is. Roer de [[chilipasta]] erdoor en bak nog een minuut mee.
 4. Voeg de gebakken aardappelen toe aan de pan en schep goed om tot ze bedekt zijn met de saus. Haal van het vuur en knijp het sap van de [[citroen]] erover uit. Bestrooi met de [[koriander]] en 1 tl [[zout]] voor het serveren.

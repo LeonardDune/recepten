@@ -48,7 +48,7 @@ tags:
 - [[varkensvlees]] (schouderkarbonades)
 - geiten- of [[schapenvlees]] (alternatief voor saté kambing)
 - [[vis]] (voor pepesan en [[vis]]balletjes)
-- [[rijstvelletjes]]
+- [[rijstvellen|rijstvelletjes]]
 - [[avocado]]
 - [[hoisinsaus]]
 - [[rundergehakt]]
@@ -56,12 +56,12 @@ tags:
 - [[nootmuskaat]]
 - [[aardappel]]
 - [[garnalen]]
-- [[udon noodles]]
+- [[udonnoedels]]
 - kikkoman (zoute [[ketjap]])
 - [[mie]]
 - [[visballetjes]] (bakso)
 - [[tamarinde]] (asem)
-- [[salamblaadjes]] (Aziatische laurier)
+- [[salamblad|salamblaadjes]] (Aziatische laurier)
 - zomergroenten
 - andijvie
 - kokosmeel
@@ -76,15 +76,15 @@ tags:
 
 ## Bereiding
 1. Maak Indonesische Saté Babi: marineer schouderkarbonades en grill op de BBQ.
-2. Maak Indonesische Pepesan: bereid een kruidenmengsel, wikkel [[vis]] in aluminiumfolie of [[bananen]]blad en stoom de pakketjes.
-3. Maak Vietnamese loempia's: rol verse ingrediënten inclusief [[avocado]] in [[rijstvelletjes]] en serveer met [[hoisinsaus]].
+2. Maak Indonesische Pepesan: bereid een kruidenmengsel, wikkel [[vis]] in aluminiumfolie of [[banaan|bananen]]blad en stoom de pakketjes.
+3. Maak Vietnamese loempia's: rol verse ingrediënten inclusief [[avocado]] in [[rijstvellen|rijstvelletjes]] en serveer met [[hoisinsaus]].
 4. Maak Indonesische Frikadel: meng [[rundergehakt]] en [[varkensgehakt]] met [[nootmuskaat]] en [[aardappel]], vorm balletjes en bak ze.
-5. Maak Japanse [[udon noodles]]: kook udon 10 minuten, combineer met [[garnalen]] en [[avocado]], maak op smaak met kikkoman en [[hoisinsaus]].
+5. Maak Japanse [[udonnoedels]]: kook udon 10 minuten, combineer met [[garnalen]] en [[avocado]], maak op smaak met kikkoman en [[hoisinsaus]].
 6. Maak Chinese [[mie]]-soep met [[visballetjes]] (Bakso-[[mie]]): bereid [[visballetjes]], kook [[mie]] en serveer in een smaakvolle soep.
-7. Maak Indonesische Sajoer Asem: combineer zomergroenten, vlees en [[tamarinde]], voeg [[salamblaadjes]] toe en serveer warm.
+7. Maak Indonesische Sajoer Asem: combineer zomergroenten, vlees en [[tamarinde]], voeg [[salamblad|salamblaadjes]] toe en serveer warm.
 8. Maak Japanse Gyoza Dumplings met [[zeekraal]]: maak deeg, vul met gehakt en [[garnalen]], vouw dumplings en bak of stoom ze.
-9. Maak Indonesische Oerapan: meng [[andijvie]] met [[kokosmeel]], kruiden en [[taogé]].
-10. Maak Kue Pisang: combineer [[bananen]], [[boter]], [[suiker]], [[vanillesuiker]] en [[bloem]] en bak de [[bananen]]koek in 30 minuten.
+9. Maak Indonesische Oerapan: meng [[andijvie]] met [[kokosmeel]], kruiden en [[taugé]].
+10. Maak Kue Pisang: combineer [[banaan|bananen]], [[boter]], [[suiker]], [[vanillesuiker]] en [[bloem]] en bak de [[banaan|bananen]]koek in 30 minuten.
 
 ## Notities
 

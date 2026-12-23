@@ -43,9 +43,9 @@ status: processed
 - 1 theelepel [[sambal oelek]]
 - 1 ei
 - 1 theelepel [[laos]]
-- 1 [[salamblaadje]]
+- 1 [[salamblad|salamblaadje]]
 - 1 theelepel [[javaanse suiker]]
-- [[asem]] ter grootte van een walnoot
+- [[tamarinde|asem]] ter grootte van een walnoot
 - 1/8 blok [[santen]] (of 100 ml kokosmelk)
 - [[zout]]
 - 4 eetlepels [[olie]]
@@ -55,11 +55,11 @@ status: processed
 1. [[zout]] het gehakt en meng het met het ei. Draai er kleine balletjes van, zo groot als soepballetjes.
 2. Snijd de [[aardappel]] in dobbelsteentjes en de [[peultjes]] in stukjes van circa 1 cm.
 3. Wrijf ui, [[knoflook]], [[sambal oelek]], [[laos]] en de [[javaanse suiker]] tot een brij (boemboe).
-4. Maak van de [[asem]] met 1 dl water [[asem]]water.
+4. Maak van de [[tamarinde|asem]] met 1 dl water [[tamarinde|asem]]water.
 5. Fruit het kruidenmengsel (boemboe) in de [[olie]] tot de ui geel is.
 6. Voeg de gehaktballetjes toe en schep ze voorzichtig om en om totdat ze rondom dichtgeschroeid zijn.
 7. Als de balletjes half gaar zijn, voeg dan de stukjes [[aardappel]] en [[peultjes]] toe en laat die enkele minuten meebakken.
-8. Voeg het [[asem]]water, de [[santen]] (of kokosmelk) en het [[salamblaadje]] toe.
+8. Voeg het [[tamarinde|asem]]water, de [[santen]] (of kokosmelk) en het [[salamblad|salamblaadje]] toe.
 9. Laat alles nog even doorstoven totdat de balletjes gaar zijn (circa 5 minuten).
 10. Zet het vuur uit en laat de balletjes afgedekt nog even de saus opslurpen voordat je alles in een schaal doet.
 

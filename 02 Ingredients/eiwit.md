@@ -6,6 +6,12 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - eiwitten
+  - egg white
+  - egg whites
+koop_als: ei
+koop_per: 1
 ---
 
 ## Eigenschappen

@@ -34,12 +34,12 @@ tags:
 - 1 teentje [[knoflook]], fijngehakt
 - grof zeezout
 - versgemalen zwarte peper
-- 1 tl [[chilivlok|chilivlokken]], plus extra naar smaak
-- 56 gr [[ansjovisfilet|ansjovisfilets]] (ca. 12 filets), uitgelekt
+- 1 tl [[chilivlokken]], plus extra naar smaak
+- 56 gr [[ansjovis|ansjovisfilets]] (ca. 12 filets), uitgelekt
 - 125-170 gr [[tomatenpuree]]
 - 350-450 gr gedroogde [[pasta]] (bucatini of spaghetti)
 - 60 gr zachte blaadjes en steeltjes [[peterselie]], fijngehakt
-- [[zeezoutvlok|zeezoutvlokken]]
+- [[zout|zeezoutvlokken]]
 
 ## Bereiding
 

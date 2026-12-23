@@ -37,7 +37,7 @@ status: processed
 - 1 blik [[bruine bonen]] (pot van ruim 700 gram)
 - 100 gram fijngesneden [[soepvlees]] of restjes tong of staartvlees
 - 4 dl sterke [[bouillon]]
-- 3 eetlepels gesnipperde [[uien]]
+- 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal terasi]]
 - 1 theelepel [[laos]]
@@ -49,9 +49,9 @@ status: processed
 ## Bereiding
 1. Laat de [[bruine bonen]] uitlekken en bewaar het bonenvocht.
 2. Breng de [[bouillon]] met het vlees, het bonenvocht, het [[salamblad]] en het asemwater aan de kook.
-3. Voeg de [[uien]], [[knoflook]], [[sambal terasi]], [[laos]] en de [[javaanse suiker]] toe.
+3. Voeg de [[ui|uien]], [[knoflook]], [[sambal terasi]], [[laos]] en de [[javaanse suiker]] toe.
 4. Voeg vervolgens de [[bruine bonen]] toe.
-5. Laat alles nog even doorstoven totdat de [[uien]] gaar zijn (ongeveer 5 minuten).
+5. Laat alles nog even doorstoven totdat de [[ui|uien]] gaar zijn (ongeveer 5 minuten).
 6. Breng op smaak met [[zout]] en serveer met witte rijst en atjar ketimoen.
 
 ## Notities

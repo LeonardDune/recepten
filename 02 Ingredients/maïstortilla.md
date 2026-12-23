@@ -6,6 +6,10 @@ category: granen
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - "maïstortilla's"
+  - corn tortillas
+  - corn tortilla
 ---
 
 ## Eigenschappen

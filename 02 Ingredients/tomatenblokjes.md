@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - gehakte tomaten
+  - goede kwaliteit gehakte tomaten
+  - chopped tomatoes
+  - diced tomatoes
 ---
 
 ## Eigenschappen

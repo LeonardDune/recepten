@@ -42,11 +42,11 @@ tags:
 - 1 eetlepel [[olie]]
 - 1 eetlepel [[boter]]
 - 1 eetlepel gehakte uien
-- 2 theelepels ketumbar ([[korianderpoeder]])
-- 1 theelepel jinten ([[komijn]])
+- 2 theelepels ketumbar ([[ketoembar|korianderpoeder]])
+- 1 theelepel jinten ([[djinten|komijn]])
 - 1 theelepel [[gemberpoeder]]
 - 1 theelepel kunjit ([[kurkuma]] of curcumine)
-- 1/2 theelepel laos ([[galanga]])
+- 1/2 theelepel laos ([[laos]])
 - snufje [[nootmuskaat]]
 - snufje [[kruidnagelpoeder]]
 - snufje [[kaneel]]
@@ -55,9 +55,9 @@ tags:
 
 ## Bereiding
 1. Snijd het vlees in blokjes en doe het in een pan.
-2. Bestrooi het vlees met [[korianderpoeder]], [[komijn]], zwarte [[peper]] en [[kruidnagelpoeder]] en meng goed door elkaar.
+2. Bestrooi het vlees met [[ketoembar|korianderpoeder]], [[djinten|komijn]], zwarte [[peper]] en [[kruidnagelpoeder]] en meng goed door elkaar.
 3. Voeg 2 dl [[water]] toe en zet de pan op het vuur.
-4. Wrijf de uien, [[galanga]], [[kaneel]], [[gemberpoeder]] en [[kurkuma]]poeder met [[zout]] fijn in een vijzel (cobek) tot een gladde pasta (bumbu).
+4. Wrijf de uien, [[laos]], [[kaneel]], [[gemberpoeder]] en [[kurkuma]]poeder met [[zout]] fijn in een vijzel (cobek) tot een gladde pasta (bumbu).
 5. Bak de bumbu in een eetlepel [[olie]].
 6. Voeg de gebakken bumbu toe aan het sudderende vlees.
 7. Breng aan de kook en laat het vlees op middelhoog vuur sudderen (grotendeels zonder deksel) tot het gaar is, ongeveer 25-30 minuten.

@@ -37,7 +37,7 @@ status: processed
 ## Ingrediënten
 - romaine [[sla]]
 - [[gember]]
-- [[citroengras]]
+- [[sereh|citroengras]]
 - [[lente-ui]]
 - [[wortel]]en
 - [[ananas]]
@@ -48,9 +48,9 @@ status: processed
 - kunjit ([[kurkuma]])
 
 ## Bereiding
-1. Bewaar de onderkanten van groenten en kruiden zoals [[sla]], [[lente-ui]], [[citroengras]], [[gember]] en [[kurkuma]].
+1. Bewaar de onderkanten van groenten en kruiden zoals [[sla]], [[lente-ui]], [[sereh|citroengras]], [[gember]] en [[kurkuma]].
 2. Week [[wortel]]s zoals [[gember]] en [[kurkuma]] een nacht in water voordat je ze in de grond plant.
-3. Laat [[lente-ui]] en [[citroengras]] eerst kleine [[wortel]]tjes ontwikkelen in water voordat je ze in verse grond plaatst.
+3. Laat [[lente-ui]] en [[sereh|citroengras]] eerst kleine [[wortel]]tjes ontwikkelen in water voordat je ze in verse grond plaatst.
 4. Plant [[gember]] direct als het al een spruit heeft gevormd.
 5. Gebruik vochtige maar niet te natte aarde en geef regelmatig kleine hoeveelheden water om de grond vochtig te houden.
 6. Zet de planten op een vensterbank met veel licht.

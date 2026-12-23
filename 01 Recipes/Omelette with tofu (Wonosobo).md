@@ -41,7 +41,7 @@ status: processed
 - 1 leek (or spring onions)
 - juice of 1 lemon
 - juice of 2 cloves of garlic
-- 1 tablespoon of [[sambal ulek]]
+- 1 tablespoon of [[sambal oelek]]
 - 3 tablespoons of sweet soy sauce (kecap manis)
 - 1/2 teaspoon of [[vetsin]] (monosodium glutamate) - optional
 - pepper
@@ -54,7 +54,7 @@ status: processed
 4. Bake the omelette slowly until the edges turn slightly dark and the bottom is lightly browned.
 5. Slide the omelette onto a plate, then flip it onto a lid and let it slide back into the pan with the unbaked side down.
 6. Fry gently for another 5 minutes until lightly brown and done.
-7. Mix the sweet soy sauce with the [[sambal ulek]] and add the lemon juice to make the sauce.
+7. Mix the sweet soy sauce with the [[sambal oelek]] and add the lemon juice to make the sauce.
 8. Slide the omelette onto a serving plate and pour the sweet and sour sauce over it.
 9. Serve with white rice and cucumber salad.
 

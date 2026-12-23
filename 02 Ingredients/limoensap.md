@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - lime juice
+koop_als: limoen
+koop_per: 2 el
 ---
 
 ## Eigenschappen

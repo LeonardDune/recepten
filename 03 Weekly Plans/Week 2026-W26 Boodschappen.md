@@ -13,21 +13,21 @@ date_created: 2026-06-20
 **Groenten & Fruit**
 
 - [ ] [[aardappel]] (1 groot)
-- [ ] [[asem]] (2 walnootgrote stukken)
-- [ ] [[bananen]] (400 g)
-- [ ] [[bieten]] (500 g)
+- [ ] [[tamarinde|asem]] (2 walnootgrote stukken)
+- [ ] [[banaan|bananen]] (400 g)
+- [ ] [[biet|bieten]] (500 g)
 - [ ] [[bloemkool]] (200 g)
 - [ ] [[citroen]] (1 stuk)
-- [ ] [[gemberwortel]] (een stuk)
+- [ ] [[gember|gemberwortel]] (een stuk)
 - [ ] [[limoen]] (1 stuk)
 - [ ] petéhbonen (naar smaak, optioneel)
 - [ ] prinsessebonen (250 g)
-- [ ] [[sjalotten]] (6 stuks)
+- [ ] [[sjalot|sjalotten]] (6 stuks)
 - [ ] [[sperziebonen]] (200 g)
-- [ ] [[tomaten]] (3-4 stuks)
-- [ ] [[uien]] (groot zakje)
-- [ ] [[verse gember]] (een stuk)
-- [ ] [[wortelen]] (200 g)
+- [ ] [[tomaat|tomaten]] (3-4 stuks)
+- [ ] [[ui|uien]] (groot zakje)
+- [ ] [[gember|verse gember]] (een stuk)
+- [ ] [[wortel|wortelen]] (200 g)
 
 **Vlees & Vis**
 
@@ -36,15 +36,15 @@ date_created: 2026-06-20
 - [ ] [[makreel]] of [[poon]] (1 kg)
 - [ ] [[nduja]] (115 g)
 - [ ] [[schouderkarbonade]] (500 g)
-- [ ] [[varkenskoteletten]] (500 g)
+- [ ] [[varkenskarbonade|varkenskoteletten]] (500 g)
 
 **Zuivel & Eieren**
 
 - [ ] [[boter]] (50 g)
-- [ ] [[eieren]] (7 stuks)
-- [ ] [[eidooiers]] (6 stuks)
+- [ ] [[ei|eieren]] (7 stuks)
+- [ ] [[eidooier|eidooiers]] (6 stuks)
 - [ ] [[gecondenseerde melk]] (1 blik, ca. 400 g)
-- [ ] [[pecorino romano]] (extra voor serveren)
+- [ ] [[pecorino|pecorino romano]] (extra voor serveren)
 
 **Droog & Conserven**
 
@@ -54,37 +54,37 @@ date_created: 2026-06-20
 - [ ] [[bloem]] (300 g)
 - [ ] [[bouillon]]blokje (1 stuk)
 - [ ] [[bucatini]] of [[spaghetti]] (450 g)
-- [ ] [[geraspte kokos]] (160 g)
-- [ ] [[kecap manis]]
+- [ ] [[kokosrasp|geraspte kokos]] (160 g)
+- [ ] [[ketjap manis|kecap manis]]
 - [ ] [[kokosrasp]] (100 g)
 - [ ] [[rijstolie]] (100 ml)
 - [ ] [[santen]] (1 blok)
 - [ ] [[suiker]]
 - [ ] [[tomatenpuree]]
 - [ ] [[vanille-extract]]
-- [ ] [[zoete ketjap]]
+- [ ] [[ketjap manis|zoete ketjap]]
 
 **Kruiden & Specerijen**
 
 - [ ] [[bakgember]]
-- [ ] [[djeroek poeroetblaadjes]] (4 stuks)
+- [ ] [[jeruk purut]] (4 stuks)
 - [ ] [[djinten]]
 - [ ] [[gemberpoeder]]
-- [ ] [[gembervocht]]
+- [ ] [[gember|gembervocht]]
 - [ ] [[javaanse suiker]]
-- [ ] [[kemiri]] (8 stuks)
+- [ ] [[kemirinoten|kemiri]] (8 stuks)
 - [ ] [[kentjoer]]
 - [ ] [[ketoembar]]
-- [ ] [[koenjit]]
-- [ ] [[kruidnagelen]] (2-3 stuks)
+- [ ] [[kurkuma|koenjit]]
+- [ ] [[kruidnagel|kruidnagelen]] (2-3 stuks)
 - [ ] [[laos]]
 - [ ] [[limoensap]]
 - [ ] [[olijfolie]]
-- [ ] [[pandan-extract]]
+- [ ] [[pandanextract]]
 - [ ] [[peper]]
 - [ ] [[peperkorrels]] (4 stuks)
 - [ ] [[peterselie]] (bosje)
-- [ ] [[salamblaadjes]]
+- [ ] [[salamblad|salamblaadjes]]
 - [ ] [[sambal oelek]]
 - [ ] [[sambal terasi]]
 - [ ] [[sereh]] (2 stengels)
@@ -93,5 +93,5 @@ date_created: 2026-06-20
 
 **Overig**
 
-- [ ] [[kardemom extract]]
+- [ ] [[kardemomextract]]
 - [ ] [[olie]]

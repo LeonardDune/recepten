@@ -39,7 +39,7 @@ status: processed
 
 ## Ingrediënten
 - 1 kilo [[bruine bonen]] uit blik met vocht
-- 200 gram [[speklapjes]]
+- 200 gram [[speklap|speklapjes]]
 - +/- 400 gram soeppakket met [[schenkel]], rundvlees en balletjes
 - 3 tenen knoflook
 - 2 rode uien
@@ -55,9 +55,9 @@ status: processed
 - 1,5 liter water
 
 ## Bereiding
-1. Snij de [[speklapjes]] in blokjes en bak in de pan zodat het vet eruit loopt.
-2. Doe voor de boemboe de [[knoflook]], 1,5 ui, de [[gember]] in stukjes, de [[chilipeper]] en de [[trassi]] in de blender en hak fijn.
-3. Bak de boemboe mee met de [[speklapjes]] tot het aangebakken is.
+1. Snij de [[speklap|speklapjes]] in blokjes en bak in de pan zodat het vet eruit loopt.
+2. Doe voor de boemboe de [[knoflook]], 1,5 ui, de [[gember]] in stukjes, de [[chilipeper]] en de [[terasi]] in de blender en hak fijn.
+3. Bak de boemboe mee met de [[speklap|speklapjes]] tot het aangebakken is.
 4. Voeg de tomaten in partjes toe samen met de halve ui in stukjes en schep goed door.
 5. Leg de [[schenkel]] en het [[rundvlees]] in de pan en overgiet alles met 1,5 liter water.
 6. Voeg de salamblaadjes toe.

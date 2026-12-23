@@ -33,7 +33,7 @@ status: processed
 ## Ingrediënten
 - 1/2 kg [[kool]] (groene of spits[[kool]])
 - 100 gram [[gehakt]]
-- 2 [[eieren]]
+- 2 [[ei|eieren]]
 - 2 eetlepels [[olie]]
 - 3 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
@@ -44,7 +44,7 @@ status: processed
 1. Snijd de [[kool]] zeer fijn.
 2. Bak het [[gehakt]] in de [[olie]], voeg de uien, [[knoflook]], [[zout]] en [[peper]] toe. Voeg iets meer [[peper]] toe dan gebruikelijk.
 3. Wanneer het vlees gaar is, voeg de [[kool]] toe en roerbak niet te lang. Het moet knapperig blijven.
-4. Klop de [[eieren]] met [[zout]] en [[peper]]. Meng dit door het vlees en de [[kool]], roer totdat het ei gestold is.
+4. Klop de [[ei|eieren]] met [[zout]] en [[peper]]. Meng dit door het vlees en de [[kool]], roer totdat het ei gestold is.
 
 ## Notities
 

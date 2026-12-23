@@ -38,7 +38,7 @@ tags:
 > Smeerproppen zijn Indonesische gefrituurde bananenfritters (pisang goreng), omhuld in een dik beslag van zelfrijzend bakmeel. Ze lijken op Nederlandse oliebollen maar zijn gevuld met banaan. Bestrooid met poedersuiker zijn ze een heerlijke snack of zelfs een ontbijttraktatie. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten
-- 6 tot 8 grote [[bananen]]
+- 6 tot 8 grote [[banaan|bananen]]
 - 300 gram [[zelfrijzend bakmeel]]
 - 3 dl [[melk]]
 - 1 ei
@@ -49,7 +49,7 @@ tags:
 
 ## Bereiding
 1. Meng het [[zelfrijzend bakmeel]], de [[melk]], het ei, de [[suiker]] en het [[zout]] tot een stevig, dik en plakkerig beslag.
-2. Snijd de [[bananen]] in grote plakken en meng ze door het beslag zodat ze goed bedekt zijn.
+2. Snijd de [[banaan|bananen]] in grote plakken en meng ze door het beslag zodat ze goed bedekt zijn.
 3. Verhit ruim [[olie]] in een pan of frituurpan.
 4. Frituur 3 à 4 fritters tegelijk in het hete [[olie]] zodat de [[olie]] niet te veel afkoelt.
 5. Keer de fritters regelmatig en frituur ze goudbruin.

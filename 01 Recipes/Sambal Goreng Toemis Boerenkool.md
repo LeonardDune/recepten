@@ -36,14 +36,14 @@ status: processed
 ## Ingrediënten
 - 250-300 gram [[boerenkool]]
 - 8 [[ansjovis]]
-- 1 eetlepel [[ansjovis olie]] (uit het potje)
-- 5 [[sherry tomaten]]
+- 1 eetlepel [[ansjovisolie]] (uit het potje)
+- 5 [[kerstomaatjes]]
 - 1 teen [[knoflook]]
 - 1 kleine ui
-- 1/2 [[chili peper]]
+- 1/2 [[chilipeper]]
 - 1 theelepel [[laos]]
-- 1 blad [[salam]]
-- halve [[citroengras]]
+- 1 blad [[salamblad]]
+- halve [[sereh|citroengras]]
 - 2 espressokopjes [[water]]
 
 ## Bereiding
@@ -51,7 +51,7 @@ status: processed
 2. Wrijf uien, [[knoflook]], [[laos]] en het pepertje fijn in de vijzel.
 3. Bak 8 [[ansjovis]] uit in olie uit hetzelfde potje in de pan.
 4. Bak de gewreven boemboe op in de pan met [[ansjovis]].
-5. Voeg de [[citroengras]] en [[salam]] toe.
+5. Voeg de [[sereh|citroengras]] en [[salamblad]] toe.
 6. Voeg twee espressokopjes [[water]] toe.
 7. Voeg de sherry tomaatjes (in stukjes) toe en bak mee.
 8. Voeg de [[boerenkool]] toe en laat het geheel op laag vuur gaar worden, zeker 15 minuten.

@@ -38,16 +38,16 @@ status: processed
 
 ## Ingrediënten
 - 3 eetlepels [[ebi]] (gedroogde garnalen)
-- 2 theelepels [[sambal ulek]]
+- 2 theelepels [[sambal oelek]]
 - 2 teentjes [[knoflook]]
-- 1/2 theelepel [[kencur]]
+- 1/2 theelepel [[kentjoer]]
 - 1/2 theelepel [[terasi]] (garnalenpasta)
-- 1 eetlepel [[witte suiker]]
+- 1 eetlepel [[suiker|witte suiker]]
 - 3 [[jeruk purut]] (bladeren van kaffir limoen)
 - 2 eetlepels [[olie]]
 
 ## Bereiding
-1. Wrijf de [[sambal ulek]], [[knoflook]], [[kencur]], [[terasi]], [[jeruk purut]] bladeren en de suiker samen fijn in een vijzel (cobek).
+1. Wrijf de [[sambal oelek]], [[knoflook]], [[kentjoer]], [[terasi]], [[jeruk purut]] bladeren en de suiker samen fijn in een vijzel (cobek).
 2. Voeg de fijngehakte [[ebi]] toe en meng alles goed door elkaar.
 3. Verhit de [[olie]] in een koekenpan of wok met dikke bodem.
 4. Haal de pan van het vuur en roer het mengsel erdoor.

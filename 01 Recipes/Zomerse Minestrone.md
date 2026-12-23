@@ -39,18 +39,18 @@ tags:
 - 240 ml gehakte [[zomerpompoen]]
 - 240 ml [[sperziebonen]], in stukjes van 5 cm
 - 720 ml gehakte bladgroenten zoals [[boerenkool]] of [[snijbiet]]
-- 1 blik (800 g) gehakte [[tomaten]]
+- 1 blik (800 g) gehakte [[tomaat|tomaten]]
 - 240 ml gehakte verse kruiden ([[basilicum]], [[peterselie]], [[tijm]] en [[oregano]])
 - 1 blik (425 g) [[witte bonen]], uitgelekt (of 240 ml [[rijst]] of 360 ml [[ditalini]])
 - [[zout]] en [[peper]] naar smaak
-- [[basilicumpesto]], extra vergine [[olijfolie]] of geraspte [[pecorino romano]], ter garnering
+- [[basilicumpesto]], extra vergine [[olijfolie]] of geraspte [[pecorino|pecorino romano]], ter garnering
 
 ## Bereiding
 1. Verhit de [[olijfolie]] op middelhoog vuur in een grote soeppan. Voeg de [[ui]], [[bleekselderij]], [[wortel]]en en [[knoflook]] toe en bak al roerend tot de groenten zacht zijn, ongeveer 5 minuten.
-2. Voeg de [[courgette]], [[zomerpompoen]], [[sperziebonen]], bladgroenten en de gehakte [[tomaten]] toe. Breng op smaak met [[zout]] en [[peper]] en roer de verse kruiden erdoor.
+2. Voeg de [[courgette]], [[zomerpompoen]], [[sperziebonen]], bladgroenten en de gehakte [[tomaat|tomaten]] toe. Breng op smaak met [[zout]] en [[peper]] en roer de verse kruiden erdoor.
 3. Voeg net genoeg water toe om de groenten te bedekken plus ongeveer 5 cm extra. Breng aan de kook, zet het vuur laag en laat de soep zachtjes koken tot de groenten goed gaar zijn, ongeveer 25 minuten.
 4. Voeg de uitgelekte [[witte bonen]] toe en kook nog 5 minuten. Proef en pas de kruiding indien nodig aan.
-5. Serveer lauwwarm met een scheutje extra vergine [[olijfolie]], een lepel [[basilicumpesto]] of geraspte [[pecorino romano]] naar keuze.
+5. Serveer lauwwarm met een scheutje extra vergine [[olijfolie]], een lepel [[basilicumpesto]] of geraspte [[pecorino|pecorino romano]] naar keuze.
 
 ## Notities
 

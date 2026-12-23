@@ -6,6 +6,12 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - schapevlees
+  - gehakt schapenvlees
+  - mutton
+  - geite- of schapevlees
+  - rund- of schapevlees
 ---
 
 ## Eigenschappen

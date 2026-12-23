@@ -38,7 +38,7 @@ status: processed
 ## Ingrediënten
 
 ### Vulling (ca. 40 wontons)
-- 40 [[wonton vellen|wontonvellen]]
+- 40 [[wontonvellen]]
 - 250 g [[groene kool]], zeer fijngesneden
 - 1 tl [[zout]] (om de kool te zouten)
 - 300 g [[varkensgehakt]] (of half-om-half)
@@ -69,7 +69,7 @@ status: processed
 1. Meng de fijngesneden [[groene kool]] met 1 tl [[zout]] en laat 15 minuten staan. Knijp de kool daarna in een schone theedoek zo droog mogelijk uit.
 2. Meng het [[varkensgehakt]] met [[sojasaus]], [[shaoxing rijstwijn|shaoxing-wijn]], [[sesamolie]], [[suiker]], [[witte peper]], [[gember]] en [[knoflook]]. Roer 2 minuten krachtig in één richting tot het mengsel kleverig wordt; dat houdt de vulling samen.
 3. Spatel de uitgeknepen kool en de [[lente-ui]] erdoor.
-4. Leg een [[wonton vellen|wontonvel]] op je hand en schep 1 volle theelepel vulling in het midden. Bevochtig de randen met water, vouw dubbel tot een driehoek en druk de lucht eruit. Breng de twee buitenste punten naar elkaar toe en plak ze met een drupje water vast. Leg de wontons op een met bloem bestoven bord, afgedekt met een vochtige doek.
+4. Leg een [[wontonvellen|wontonvel]] op je hand en schep 1 volle theelepel vulling in het midden. Bevochtig de randen met water, vouw dubbel tot een driehoek en druk de lucht eruit. Breng de twee buitenste punten naar elkaar toe en plak ze met een drupje water vast. Leg de wontons op een met bloem bestoven bord, afgedekt met een vochtige doek.
 5. Roer alle ingrediënten voor de dressing door elkaar en verdeel over 4 diepe borden.
 6. Breng een grote pan water aan de kook. Kook de wontons in 2 porties: ze zijn gaar zodra ze 1 tot 2 minuten bovendrijven (ca. 4 minuten totaal).
 7. Schep de wontons met een schuimspaan op de borden met dressing en schep om. Bestrooi met [[lente-ui]], [[sesamzaad]] en eventueel [[koriander]].

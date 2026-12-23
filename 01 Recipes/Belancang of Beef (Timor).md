@@ -34,7 +34,7 @@ tags:
 - 1/2 kg [[rundvlees]] (half vet)
 - 2 eetlepels [[olie]]
 - 1/4 liter [[water]]
-- 3 eetlepels gehakte [[uien]]
+- 3 eetlepels gehakte [[ui|uien]]
 - 1 teentje gehakte [[knoflook]]
 - 1 theelepel [[sambal terasi]]
 - 1 theelepel [[javaanse suiker]]

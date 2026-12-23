@@ -6,6 +6,9 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - sushi rijst
+  - sushi rice
 ---
 
 ## Eigenschappen

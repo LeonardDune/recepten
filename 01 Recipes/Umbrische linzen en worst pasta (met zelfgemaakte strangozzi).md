@@ -37,7 +37,7 @@ tags:
 > Een traditioneel rustiek en stevig Umbrisch pastagerecht gemaakt met linzen, worst en uien, gecombineerd met de iconische strangozzi pasta van bloem en water uit de regio. Een heerlijk voorbeeld van de eenvoudige boerenkeukens van Umbrië, vol smaak en voeding.
 
 ## Ingrediënten
-- 300 g Italiaans '00' zachte [[tarwebloem]] (of gewone bloem)
+- 300 g Italiaans '00' zachte [[bloem|tarwebloem]] (of gewone bloem)
 - 120-150 ml [[water]]
 - 1 snufje [[zout]]
 - 100 g kleine groene/bruine [[linzen]]
@@ -59,7 +59,7 @@ tags:
 7. Voeg de [[tomatenpassata]] en 3-4 eetlepels [[water]] toe. Meng alles goed en laat nog 10 minuten op laag vuur sudderen. Breng op smaak met [[zout]] en peper.
 8. Breng een grote pan ge[[zout]]en [[water]] aan de kook en kook de strangozzi al dente. Bewaar wat van het pasta[[water]]. Giet de pasta af en voeg toe aan de pan met de saus.
 9. Meng alles op laag vuur gedurende 5 minuten. Als de saus te droog lijkt, voeg dan wat pasta[[water]] toe.
-10. Voeg wat geraspte [[parmigiano reggiano]] toe en serveer direct.
+10. Voeg wat geraspte [[parmezaanse kaas]] toe en serveer direct.
 
 ## Notities
 

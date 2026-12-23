@@ -52,7 +52,7 @@ tags:
 - 3 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
 - 1 theelepel [[sambal terasi]]
-- 1 theelepel [[galangal]]
+- 1 theelepel [[laos]]
 - 2 eetlepels asemwater ([[tamarinde]]) gemaakt van een stuk [[tamarinde]] ter grootte van een walnoot
 - 1 theelepel [[javaanse suiker]]
 - 1 [[salamblad]]

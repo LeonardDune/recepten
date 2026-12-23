@@ -62,7 +62,7 @@ status: processed
 - 100 ml coconut milk
 
 ## Bereiding
-1. Plaats de [[kleefrijst]] in de onderkant van de rijstkoker samen met de [[jeruk purut blad]]eren, [[pandanblad]], [[salamblad]] en het [[citroengras]] (sla het [[citroengras]] eerst met iets zwaars om de sappen los te maken).
+1. Plaats de [[kleefrijst]] in de onderkant van de rijstkoker samen met de [[jeruk purut|jeruk purut blad]]eren, [[pandanblad]], [[salamblad]] en het [[sereh|citroengras]] (sla het [[sereh|citroengras]] eerst met iets zwaars om de sappen los te maken).
 2. Voeg de [[kokosmelk]] en 1/2 theelepel [[zout]] toe aan de rijst.
 3. Verhit de rijst op middelhoog vuur en roer goed totdat alle vocht is opgenomen door de rijst. Pas op dat de rijst niet aanbrandt.
 4. Zet het vuur uit en laat de rijst 30 minuten rusten met het deksel erop.
@@ -70,10 +70,10 @@ status: processed
 6. Breng voldoende water aan de kook in de onderpan en stoom de rijst 30 minuten met het deksel erop.
 7. Controleer na 30 minuten of de rijstkorrels helemaal gaar zijn. Stoom indien nodig nog 10 minuten extra.
 8. Giet het water uit de onderpan en schep de rijst voorzichtig door. Houd de rijst warm met het deksel erop.
-9. Breng water aan de kook voor de kip en voeg 1 theelepel [[zout]], 3 [[jeruk purut blad]]eren en 2/3 van het [[citroengras]] toe.
+9. Breng water aan de kook voor de kip en voeg 1 theelepel [[zout]], 3 [[jeruk purut|jeruk purut blad]]eren en 2/3 van het [[sereh|citroengras]] toe.
 10. Pocheer de [[kipfilet]]s een paar minuten tot ze gaar zijn. Haal ze direct uit het vocht en laat afkoelen op een rooster.
 11. Pluk de kip met de handen in draadjes wanneer het niet meer te heet is om vast te houden.
-12. Blend de gesneden uien, [[knoflook]], fijngehakt [[citroengras]], [[kemiri notenpasta]], [[kurkuma]], [[koriander]], [[komijn]], fijngehakte [[jeruk purut blad]]eren, [[zout]] en [[suiker]] tot een fijne pasta met een staafmixer.
+12. Blend de gesneden uien, [[knoflook]], fijngehakt [[sereh|citroengras]], [[kemiri notenpasta]], [[kurkuma]], [[koriander]], [[djinten|komijn]], fijngehakte [[jeruk purut|jeruk purut blad]]eren, [[zout]] en [[suiker]] tot een fijne pasta met een staafmixer.
 13. Verhit 2 eetlepels [[olie]] in een grote pan of wok en bak de bumbu (kruidenpasta) een paar minuten.
 14. Voeg de kipdraden toe en meng goed met de bumbu.
 15. Voeg de verdunde [[tamarinde]], [[kokosmelk]] en alle bladeren toe. Roer op laag vuur totdat al het vocht verdampt is. Zorg dat de kip niet aanbrandt.

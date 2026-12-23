@@ -49,7 +49,7 @@ tags:
 - 1 teaspoon of salt
 - 2 teaspoons of Javanese sugar
 - tamarind the size of two walnuts (asem)
-- 1/2 teaspoon Kaempferia galanga ([[kencur]])
+- 1/2 teaspoon Kaempferia galanga ([[kentjoer]])
 - 2 jeruk purut leaves (lemon leaves)
 - 4 salam leaves (Asian bay leaves)
 - 1 stalk of lemon grass

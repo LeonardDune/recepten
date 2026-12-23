@@ -32,20 +32,20 @@ tags:
 
 ## Ingrediënten
 - 1/2 kg varkenlapjes (met een randje vet) of half-om-half [[gehakt]]
-- 6 eetlepels kokosmeel ([[geraspte kokos]])
+- 6 eetlepels kokosmeel ([[kokosrasp|geraspte kokos]])
 - [[olie]]
-- 5 eetlepels gesnipperde [[uien]]
+- 5 eetlepels gesnipperde [[ui|uien]]
 - 5 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal terasi]]
-- 1 theelepel [[zwarte peper]]
-- 1/2 theelepel [[kencur]] (kentjoer)
+- 1 theelepel [[peper|zwarte peper]]
+- 1/2 theelepel [[kentjoer]] (kentjoer)
 - 4 gestampte [[jeruk purut]] blaadjes (citroenblad)
 - sap van 1 citroen of limoen
 - [[zout]]
 
 ## Bereiding
 1. Kook de varkenlapjes met een weinig water en [[zout]] op en braad ze als het water verdampt is even aan in hun eigen vet. Draai ze daarna door de vleesmolen (of gebruik direct gehakt).
-2. Wrijf de helft van de uien en [[knoflook]] samen met de sambal, [[kencur]], peper en fijn gestampte [[jeruk purut]] blad tot een brij (of gebruik een staafmixer om een gladde pasta te maken).
+2. Wrijf de helft van de uien en [[knoflook]] samen met de sambal, [[kentjoer]], peper en fijn gestampte [[jeruk purut]] blad tot een brij (of gebruik een staafmixer om een gladde pasta te maken).
 3. Smeer een koekepan (bij voorkeur een gietijzeren pan) in met een lepel [[olie]] en braad daarin onder voortdurend roeren het kokosmeel tot het lichtgeel/goudbruin ziet. Pas op dat het niet aanbrandt.
 4. Fruit de kruidentpasta (bumbu) in een weinig [[olie]] in dezelfde pan. Voeg de resterende uien en [[knoflook]] toe en roerbak totdat de uitjes geel zijn.
 5. Meng de geroosterde kokos door de gebakken bumbu.

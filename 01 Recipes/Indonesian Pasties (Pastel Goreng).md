@@ -37,14 +37,14 @@ status: processed
 
 ## Ingrediënten
 - 550 gram [[bloem]]
-- 3 [[eieren]]
+- 3 [[ei|eieren]]
 - 150 ml [[water]]
 - half theelepel [[zout]]
 - 1 grote ui
 - 2 grote [[wortel]]s
 - 1 teentje [[knoflook]] (geperst)
 - 350 gram [[gehakt]] (half varken, half rund)
-- 50 gram diepvries[[erwten]]
+- 50 gram diepvries[[doperwt|erwten]]
 - een handvol [[rijstvermicelli]]
 - 1,5 theelepel zout
 - 1,5 theelepel peper
@@ -52,10 +52,10 @@ status: processed
 - frituurolie
 
 ## Bereiding
-1. Doe 550 gram [[bloem]] in een kom, breek de drie [[eieren]] erboven en voeg een halve theelepel [[zout]] toe.
+1. Doe 550 gram [[bloem]] in een kom, breek de drie [[ei|eieren]] erboven en voeg een halve theelepel [[zout]] toe.
 2. Kneed het deeg langzaam met de hand en voeg beetje bij beetje het [[water]] toe totdat het deeg glanst. Voeg eventueel een extra eetlepel of twee [[water]] toe als het deeg te droog is.
 3. Wikkel het deeg in plasticfolie en leg het een uur in de koelkast.
-4. Maak ondertussen de vulling: meng het [[gehakt]] met de geraspte [[wortel]]s, diepvries[[erwten]], fijn[[gehakt]]e ui, geperste [[knoflook]], [[zout]] en [[peper]].
+4. Maak ondertussen de vulling: meng het [[gehakt]] met de geraspte [[wortel]]s, diepvries[[doperwt|erwten]], fijn[[gehakt]]e ui, geperste [[knoflook]], [[zout]] en [[peper]].
 5. Week de [[rijstvermicelli]] een paar minuten in heet [[water]] (niet koken), giet af, snijd in kleinere stukjes en meng door het vleesmengsel.
 6. Bestuif het aanrecht met [[bloem]] en rol het deeg uit tot een dikte van ongeveer een halve centimeter.
 7. Snijd cirkels van ongeveer 12 centimeter diameter uit het deeg. Kneed restjes deeg opnieuw samen met een beetje [[water]] en rol opnieuw uit.

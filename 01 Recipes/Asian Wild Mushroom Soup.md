@@ -37,17 +37,17 @@ tags:
 ## Ingrediënten
 - 300-400 gram [[wilde paddenstoelen]]
 - 250 milliliter [[kokosmelk]]
-- 1 grote hand [[aziatische basilicum]]
+- 1 grote hand [[thaise basilicum]]
 - 1 grote [[ui]]
 - 3 teentjes [[knoflook]]
 - 1 theelepel [[citroensap]]
 - 1,5 liter [[water]]
 - 8 cm verse [[gember]] (Chinese)
-- 8 cm verse [[galangal]]
-- 3 cm verse [[kencur]]
-- 1 stengel [[citroengras]]
-- 8 [[limoenblaadjes]] (jeruk purut / kaffir lime leaves)
-- 2 [[paddenstoelenbouillonblokjes]]
+- 8 cm verse [[laos]]
+- 3 cm verse [[kentjoer]]
+- 1 stengel [[sereh|citroengras]]
+- 8 [[jeruk purut|limoenblaadjes]] (jeruk purut / kaffir lime leaves)
+- 2 [[paddenstoelenbouillonblokje|paddenstoelenbouillonblokjes]]
 - 1 theelepel [[zout]]
 - 1 bosje [[paksoi]] (bijgerecht)
 - 2 teentjes [[knoflook]] voor paksoi (bijgerecht)
@@ -57,14 +57,14 @@ tags:
 ## Bereiding
 1. Schil de [[gember]] en snijd fijn.
 2. Hak de [[knoflook]] en uien.
-3. Snijd de [[galangal]] in plakjes van 1/2 cm.
-4. Fruit de uien en [[knoflook]] samen met de [[gember]], [[galangal]] en jeruk purut in een eetlepel olie in de soeppan.
+3. Snijd de [[laos]] in plakjes van 1/2 cm.
+4. Fruit de uien en [[knoflook]] samen met de [[gember]], [[laos]] en jeruk purut in een eetlepel olie in de soeppan.
 5. Voeg de paddenstoelen toe.
 6. Voeg na ongeveer 3 minuten het hete [[water]] toe.
 7. Laat dit ongeveer 5 minuten sudderen met het deksel op de pan.
-8. Voeg de [[paddenstoelenbouillonblokjes]] toe.
+8. Voeg de [[paddenstoelenbouillonblokje|paddenstoelenbouillonblokjes]] toe.
 9. Voeg de [[kokosmelk]] toe.
-10. Voeg grof gesneden [[aziatische basilicum]] toe.
+10. Voeg grof gesneden [[thaise basilicum]] toe.
 11. Kook de [[noedels]] en spoel af met koud [[water]].
 12. Roerbak de [[paksoi]] met [[knoflook]] en [[zout]], houd knapperig.
 13. Maak soepballetjes door het [[gehakt]] op smaak te brengen met [[zout]], peper, verse [[gember]] en een theelepel [[sesamolie]].

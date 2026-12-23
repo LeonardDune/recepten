@@ -47,7 +47,7 @@ tags:
 - 4 dikke stengels [[bleekselderij]], in stukjes
 - 2 eetlepels zoute [[ketjap]] (soya)
 - fijn gehakte [[peterselie]], voor garnering
-- 2 [[eieren]], geklopt (voor roerei)
+- 2 [[ei|eieren]], geklopt (voor roerei)
 
 ## Bereiding
 1. Zet de gedroogde champignons 1 uur te weken in water. Knip ze als ze zacht beginnen te worden in grove stukken.
@@ -59,7 +59,7 @@ tags:
 7. Voeg de zoute [[ketjap]] toe en vervolgens de [[bleekselderij]] en de champignons. Roer alles nog 2 minuten.
 8. Voeg de [[bouillon]] toe en laat alles nog 2 minuten koken.
 9. Meng de voorgekookte [[bami]] er doorheen (doe dit bij voorkeur in delen). Breng de massa aan de kook en serveer direct.
-10. Maak ondertussen roerei van de geklopen [[eieren]] in een aparte pan.
+10. Maak ondertussen roerei van de geklopen [[ei|eieren]] in een aparte pan.
 11. Garneer het gerecht met fijn gehakte [[peterselie]] en het roerei. Serveer eventueel met emping en rode chilisaus.
 
 ## Notities

@@ -34,13 +34,13 @@ status: processed
 
 ## Ingrediënten
 - 1 [[banaan]]
-- 15 [[wontonvelletjes]] (uit de vriezer)
-- paar eetlepels [[palmsuiker]] of bruine suiker
+- 15 [[wontonvellen|wontonvelletjes]] (uit de vriezer)
+- paar eetlepels [[javaanse suiker|palmsuiker]] of bruine suiker
 - poedersuiker
 - frituurolie
 
 ## Bereiding
-1. Ontdooi de [[wontonvelletjes]] door ze ongeveer 20 minuten ingepakt op het aanrecht te leggen.
+1. Ontdooi de [[wontonvellen|wontonvelletjes]] door ze ongeveer 20 minuten ingepakt op het aanrecht te leggen.
 2. Snij de [[banaan]] in 2 cm ronde plakjes.
 3. Trek voorzichtig een wontonvelletje los en leg het voor je als ruit (met punt naar beneden).
 4. Schep een halve theelepel suiker in het midden.

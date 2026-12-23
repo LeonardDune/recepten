@@ -35,21 +35,21 @@ status: processed
 
 ## Ingrediënten
 - 1/2 blok [[tofu]]
-- 2 hardgekookte [[eieren]]
+- 2 hardgekookte [[ei|eieren]]
 - 8 eetlepels [[olie]]
 - 2 eetlepels [[azijn]]
 - 3 teentjes [[knoflook]], geraspt
-- 1 theelepel [[sambal ulek]]
-- 3 eetlepels [[zoete sojasaus]]
+- 1 theelepel [[sambal oelek]]
+- 3 eetlepels [[ketjap manis|zoete sojasaus]]
 - [[zout]]
 
 ## Bereiding
 1. Snijd de [[tofu]] in blokjes van ongeveer 2,5 cm.
 2. Bak de [[tofu]] in de [[olie]] in twee of drie porties totdat ze goudbruin en knapperig zijn.
 3. Laat de gebakken [[tofu]] uitlekken op een keukenpapier.
-4. Pel de hardgekookte [[eieren]] en snijd ze in plakjes.
+4. Pel de hardgekookte [[ei|eieren]] en snijd ze in plakjes.
 5. Wrijf de [[knoflook]] met de sambal en een beetje [[zout]] fijn in een vijzel tot een pasta.
-6. Voeg de [[azijn]] en de [[zoete sojasaus]] toe aan de pasta en meng tot een saus.
+6. Voeg de [[azijn]] en de [[ketjap manis|zoete sojasaus]] toe aan de pasta en meng tot een saus.
 7. Leg de [[tofu]] op een schaal, decoreer met de plakjes ei en giet de saus erover.
 8. Laat het geheel ongeveer 15 minuten staan zodat de [[tofu]] de zoetzure smaken kan opnemen.
 

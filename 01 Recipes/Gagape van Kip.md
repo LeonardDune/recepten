@@ -40,14 +40,14 @@ status: processed
 - 5 eetlepels gesnipperde uien
 - 1 gesnipperd teentje [[knoflook]]
 - 2 theelepels [[laos]]
-- 1 theelepel [[koenjit]]
+- 1 theelepel [[kurkuma|koenjit]]
 - sap van 1 [[citroen]]
 - 1 spriet [[sereh]] (citroengras)
 - 1/2 theelepel [[peper]]
 - [[zout]] naar smaak
 
 ## Bereiding
-1. Snijd de [[kip]] in grove stukken en zet haar op met [[water]], [[zout]] en [[koenjit]]poeder. Laat 10-15 minuten pruttelen met de deksel op de pan tot de [[kip]] half gaar is.
+1. Snijd de [[kip]] in grove stukken en zet haar op met [[water]], [[zout]] en [[kurkuma|koenjit]]poeder. Laat 10-15 minuten pruttelen met de deksel op de pan tot de [[kip]] half gaar is.
 2. Maal ondertussen de uien, [[knoflook]], [[laos]] en [[peper]] fijn in een keukenmachine tot een brij (boemboe).
 3. Voeg als de [[kip]] half gaar is de boemboe, het blokje [[santen]] en de spriet [[sereh]] toe aan de pan. Roer goed door.
 4. Laat met de deksel op de pan alles zachtjes inkoken tot ongeveer een derde van het vocht verdampt is (circa 30 minuten).

@@ -45,8 +45,8 @@ status: processed
 - 3 eetlepels gehakte uien
 - 2 gehakte [[knoflook]]teentjes
 - 1 theelepel [[sambal terasi]]
-- 4 geroosterde [[kemirienoten]]
-- 2 eetlepels [[asemwater]] (gemaakt van een walnootgroot stuk asem)
+- 4 geroosterde [[kemirinoten]]
+- 2 eetlepels [[tamarinde|asemwater]] (gemaakt van een walnootgroot stuk asem)
 - 1 theelepel laos (galangal)
 - 1 theelepel Javaanse suiker
 - 1 salamblad
@@ -54,11 +54,11 @@ status: processed
 
 ## Bereiding
 1. Week de [[ebi]] ongeveer 1 uur in [[water]].
-2. Rooster de [[kemirienoten]].
-3. Stamp de kruiden samen met de [[ebi]] en de geroosterde [[kemirienoten]] fijn in een vijzel (cobek).
-4. Breng het [[water]], [[bouillonblokje]], [[asemwater]], [[salamblad]], de gemalen kruiden en [[ebi]] aan de kook en laat dit ongeveer 10 minuten trekken.
+2. Rooster de [[kemirinoten]].
+3. Stamp de kruiden samen met de [[ebi]] en de geroosterde [[kemirinoten]] fijn in een vijzel (cobek).
+4. Breng het [[water]], [[bouillonblokje]], [[tamarinde|asemwater]], [[salamblad]], de gemalen kruiden en [[ebi]] aan de kook en laat dit ongeveer 10 minuten trekken.
 5. Voeg de [[kool]] toe en laat de sayur sudderen totdat de [[kool]] zacht begint te worden maar nog knapperig is.
-6. Serveer de sayur [[asem]] [[kool]] warm.
+6. Serveer de sayur [[tamarinde|asem]] [[kool]] warm.
 
 ## Notities
 

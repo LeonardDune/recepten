@@ -12,17 +12,17 @@ date_created: 2026-06-06
 
 **Groenten & Fruit**
 
-- [x] [[bieten]] (500 g)
+- [x] [[biet|bieten]] (500 g)
 - [x] [[chilipeper]] (1 stuk)
 - [x] [[citroen]] (2 stuks)
-- [x] [[doperwten]] (150 g, diepvries)
+- [x] [[doperwt|doperwten]] (150 g, diepvries)
 - [x] [[komkommer]] (1 stuk)
 - [x] [[kool]] (100 g)
 - [x] [[paksoi]] (1 struik)
-- [x] [[sjalotten]] (10 stuks)
+- [x] [[sjalot|sjalotten]] (10 stuks)
 - [x] [[sperziebonen]] (250 g)
 - [x] [[taugé]] (500 g)
-- [x] [[uien]] (4 stuks)
+- [x] [[ui|uien]] (4 stuks)
 - [x] [[wilde paddenstoelen]] (400 g)
 - [x] nectarines
 - [x] ander fruit
@@ -34,7 +34,7 @@ date_created: 2026-06-06
 - [x] [[gehakt]] (250 g)
 - [x] [[kip]] (1 heel, 1000–1200 g)
 - [ ] [[makreel]] (1 kg)
-- [x] [[schouderkarbonades]] (600–700 g)
+- [x] [[schouderkarbonade|schouderkarbonades]] (600–700 g)
 
 **Zuivel & Eieren**
 
@@ -49,22 +49,22 @@ date_created: 2026-06-06
 
 - [x] [[azijn]] (5 dl)
 - [x] [[bloem]] (1 eetlepel)
-- [x] [[gemalen kokos]] (100 g)
-- [x] [[geraspte kokos]] (100 g)
+- [x] [[kokosrasp|gemalen kokos]] (100 g)
+- [x] [[kokosrasp|geraspte kokos]] (100 g)
 - [ ] [[kleefrijstmeel]] (75 g)
 - [x] [[kokosmelk]] (250 ml)
 - [ ] [[noedels]] (1 pakje Japanse dunne noedels)
 - [x] [[olijfolie]] (1 fles)
 - [ ] [[orecchiette]] (180 g)
-- [x] [[paddenstoelenbouillonblokjes]] (2 stuks)
+- [x] [[paddenstoelenbouillonblokje|paddenstoelenbouillonblokjes]] (2 stuks)
 - [x] [[bouillonblokje]] (1 stuk)
 - [x] [[santen]] (1 blok)
 - [x] [[sojasaus]] (1 fles)
 - [ ] [[tomatenpuree]] (3 eetlepels)
 - [x] [[tonijn]] (1 blik, ±130 g)
 - [x] [[wijnazijn]] (1 dl)
-- [x] [[zoete ketjap]] (4 eetlepels)
-- [x] [[zoute ketjap]] (3 eetlepels)
+- [x] [[ketjap manis|zoete ketjap]] (4 eetlepels)
+- [x] [[ketjap asin|zoute ketjap]] (3 eetlepels)
 - [x] spa rood
 - [x] spa smaakje
 - [x] navulzeep 
@@ -76,34 +76,34 @@ date_created: 2026-06-06
 
 **Kruiden & Specerijen**
 
-- [x] [[5-spices mix]]
-- [x] [[asem]] (2 stukken ter grootte van een walnoot)
+- [x] [[5-kruidenpoeder|5-spices mix]]
+- [x] [[tamarinde|asem]] (2 stukken ter grootte van een walnoot)
 - [x] [[basilicum]] (1 handje vers)
-- [x] [[basterd suiker]] (200 g)
-- [ ] [[citroenblad]] (8 blaadjes)
-- [ ] [[citroengras]] (2 stengels)
+- [x] [[basterdsuiker]] (200 g)
+- [ ] [[jeruk purut]] (8 blaadjes)
+- [ ] [[sereh|citroengras]] (2 stengels)
 - [x] [[djinten]]
-- [ ] [[extra vierge olijfolie]]
+- [ ] [[olijfolie|extra vierge olijfolie]]
 - [x] [[gember]] (een groot stuk)
 - [x] [[gemberpoeder]]
-- [x] [[gekonfijnte gember]] (2 eetlepels)
-- [x] [[gemberwortel]] (3–4 plakjes)
-- [x] [[groene peper]] (1 stuk)
+- [x] [[gekonfijte gember]] (2 eetlepels)
+- [x] [[gember|gemberwortel]] (3–4 plakjes)
+- [x] [[groene lombok|groene peper]] (1 stuk)
 - [x] [[javaanse suiker]]
-- [ ] [[kencur]] (een stuk)
+- [ ] [[kentjoer]] (een stuk)
 - [x] [[ketoembar]]
-- [ ] [[kleurstof]]
+- [ ] [[voedselkleurstof|kleurstof]]
 - [x] [[knoflook]] (1 bol)
-- [x] [[koenjit]]
-- [x] [[kruidnagels]] (2–3 stuks)
+- [x] [[kurkuma|koenjit]]
+- [x] [[kruidnagel|kruidnagels]] (2–3 stuks)
 - [x] [[laos]] (een stuk vers + laospoeder)
-- [ ] [[limoenblad]] (4 blaadjes)
+- [ ] [[jeruk purut|limoenblad]] (4 blaadjes)
 - [x] [[maizena]] (1 eetlepel)
 - [x] [[munt]] (1 handje vers)
 - [x] [[olie]] (1 fles)
-- [x] [[pandanbladeren]] (een paar)
+- [x] [[pandanblad|pandanbladeren]] (een paar)
 - [x] [[peperkorrels]] (4 stuks)
-- [ ] [[salambladen]] (5–6 stuks)
+- [ ] [[salamblad|salambladen]] (5–6 stuks)
 - [x] [[sambal oelek]]
 - [x] [[sambal terasi]]
 - [x] [[sesamolie]]
@@ -111,5 +111,5 @@ date_created: 2026-06-06
 - [ ] [[suiker]] (200 g)
 - [ ] [[tamarinde]]
 - [x] [[vanillesuiker]]
-- [x] [[zwarte peper]]
+- [x] [[peper|zwarte peper]]
 - [x] [[zout]]

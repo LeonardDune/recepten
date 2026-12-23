@@ -39,7 +39,7 @@ status: processed
 > Een zelfgemaakte hoisinsaus die eenvoudig te bereiden is en naar eigen smaak aan te passen. De saus is zoet, stroperig en wordt nog dikker als hij afkoelt. Traditioneel geserveerd bij Peking-eend, loempia's en varkensvlees in China, en als condiment bij Vietnamese loempia's of phở. Ook uitstekend als glazuur voor gegrild vlees of als dressing voor salades.
 
 ## Ingrediënten
-- 6 eetlepels [[donkerbruine suiker]]
+- 6 eetlepels [[bruine basterdsuiker|donkerbruine suiker]]
 - 3 eetlepels [[water]]
 - 3 eetlepels [[sojasaus]] (zoals kecap asin of Kikkoman)
 - 2 eetlepels [[witte wijnazijn]] (of rijstazijn)
@@ -47,7 +47,7 @@ status: processed
 - 4 theelepels [[mirin]] (Japanse zoete rijstwijn)
 - 1 theelepel [[chilisaus]] (Thaise zoete [[chilisaus]])
 - 2 geperste teentjes [[knoflook]]
-- 1/2 theelepel [[5-spices poeder]] (Chinees)
+- 1/2 theelepel [[5-kruidenpoeder|5-spices poeder]] (Chinees)
 - 1/2 theelepel [[sesamolie]]
 - 1/2 theelepel [[zout]]
 

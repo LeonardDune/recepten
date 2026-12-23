@@ -32,22 +32,22 @@ status: processed
 
 ## Ingrediënten
 - 1 kg schape- of lamslappen
-- 2 grote [[tomaten]]
+- 2 grote [[tomaat|tomaten]]
 - 2 eetlepels [[olie]]
 - 2 dl [[water]]
-- 3 eetlepels gesnipperde [[uien]]
+- 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]]
 - 1 theelepel [[laos]]
 - 1/2 theelepel [[gemberpoeder]]
 - 1 spriet [[sereh]]
-- 1 [[salamblaadje]]
+- 1 [[salamblad|salamblaadje]]
 - [[zout]]
 
 ## Bereiding
 1. Snijd het vlees in dobbelstenen en bak het in de [[olie]] lichtbruin.
-2. Wrijf [[uien]], [[knoflook]], sambal, [[gemberpoeder]] en [[laos]] samen tot een brij en bak die enkele minuten mee.
-3. Voeg de in stukken gesneden [[tomaten]] toe en laat die bakken tot ze kapot gaan.
+2. Wrijf [[ui|uien]], [[knoflook]], sambal, [[gemberpoeder]] en [[laos]] samen tot een brij en bak die enkele minuten mee.
+3. Voeg de in stukken gesneden [[tomaat|tomaten]] toe en laat die bakken tot ze kapot gaan.
 4. Maak het gerecht af met [[water]], de [[sereh]] en de salam en laat het stoven tot het vlees zacht is (ongeveer 25 minuten).
 5. Breng op smaak met [[zout]].
 

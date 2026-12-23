@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - pandan
+  - pandanbladeren
+  - pandan leaf
+  - pandan leaves
 ---
 
 ## Eigenschappen

@@ -37,7 +37,7 @@ status: processed
 - 1 liter [[rijst]]
 - 1 1/2 liter [[water]]
 - 1/4 blok [[santen]]
-- 5 eetlepels gesnipperde [[uien]]
+- 5 eetlepels gesnipperde [[ui|uien]]
 - 2 salamblaadjes
 - 2 eetlepels [[olie]]
 - [[zout]] naar smaak
@@ -48,7 +48,7 @@ status: processed
 3. Laat alles gedurende 8 minuten zachtjes koken.
 4. Schilfer het blokje [[santen]] over de [[rijst]].
 5. Breng de [[rijst]] over in de stoompan en stoom tot ze gaar is.
-6. Bak de [[uien]] in de [[olie]] goudgeel en knappend en strooi ze over de [[rijst]].
+6. Bak de [[ui|uien]] in de [[olie]] goudgeel en knappend en strooi ze over de [[rijst]].
 
 ## Notities
 

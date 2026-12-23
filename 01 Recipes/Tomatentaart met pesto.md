@@ -32,7 +32,7 @@ tags:
 
 - 1 rol [[hartige taartdeeg|deeg hartige taart]]
 - 4 middelgrote [[tomaat|tomaten]]
-- 10 [[cherrytomaatje|cherrytomaatjes]]
+- 10 [[kerstomaatjes|cherrytomaatjes]]
 - 1 handje [[basilicum]]
 - 200 gr [[roomkaas]] (Philadelphia)
 - 2 eetlepels [[pesto]]

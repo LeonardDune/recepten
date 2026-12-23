@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - condensed milk
+  - sweetened condensed milk
+  - gezoete gecondenseerde melk
 ---
 
 ## Eigenschappen

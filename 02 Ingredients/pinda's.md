@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - pinda
+  - peanuts
+  - unsalted peanuts
+  - peanut
 ---
 
 ## Eigenschappen

@@ -34,8 +34,8 @@ tags:
 ## Ingrediënten
 - 1 [[eend]] (1000 tot 1200 gram)
 - 8 eetlepels [[olie]]
-- 3 eetlepels gehakte [[uien]]
-- 6 [[kruidnagels]]
+- 3 eetlepels gehakte [[ui|uien]]
+- 6 [[kruidnagel|kruidnagels]]
 - 1 klein [[kaneelstokje]] (± 3 cm)
 - 10 zwarte [[peperkorrels]]
 - 1 eetlepel zoete [[sojasaus]] (ketjap manis)
@@ -48,7 +48,7 @@ tags:
 1. Snijd de [[eend]] in grote stukken en wrijf ze in met [[zout]] en [[nootmuskaat]].
 2. Verhit de [[olie]] en bak de stukken [[eend]] rondom bruin.
 3. Voeg de uien toe en fruit ze tot ze geel zijn.
-4. Voeg een scheutje water, de wijn, [[peperkorrels]], [[kaneelstokje]] en [[kruidnagels]] toe.
+4. Voeg een scheutje water, de wijn, [[peperkorrels]], [[kaneelstokje]] en [[kruidnagel|kruidnagels]] toe.
 5. Stoof de [[eend]] tot hij bijna gaar is.
 6. Voeg de [[sojasaus]] en [[azijn]] toe en laat het gerecht nog een tijdje sudderen.
 

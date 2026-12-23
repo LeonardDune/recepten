@@ -37,12 +37,12 @@ status: processed
 > Onde-Onde zijn kleefrijstballetjes gevuld met zoete mungbonenpasta en bedekt met sesamzaadjes. Dit populaire Aziatische snackje is bekend in heel Zuidoost-Azië en wordt in de Filipijnen 'buchi' en in Maleisië 'kuih bom' genoemd. Ze zijn knapperig van buiten, zacht van binnen en het lekkerst warm gegeten.
 
 ## Ingrediënten
-- 200 gram [[ketan meel]] (kleefrijstmeel)
+- 200 gram [[kleefrijstmeel]] (kleefrijstmeel)
 - 1,5 eetlepel (40 gram) gewone [[bloem]]
 - 2 dl (1,5 cup) [[kokosmelk]]
 - 100 gram (rauwe) [[mungbonen]]
 - 2 eetlepels [[keukenstroop]]
-- 50 gram [[sesamzaadjes]]
+- 50 gram [[sesamzaad|sesamzaadjes]]
 - 2,5 eetlepels [[vanillesuiker]]
 - 1,25 eetlepel [[zout]]
 - [[plantaardige olie]] (om te frituren)
@@ -58,7 +58,7 @@ status: processed
 8. Vorm balletjes ter grootte van een pingpongbal van het deeg.
 9. Maak een holte in elk balletje en vul het met de afgekoelde [[mungbonen]]pasta.
 10. Sluit het balletje zoals een dumpling, druk de randen goed dicht en rol het opnieuw tot een bal.
-11. Rol de gevulde balletjes door de [[sesamzaadjes]].
+11. Rol de gevulde balletjes door de [[sesamzaad|sesamzaadjes]].
 12. Verhit [[plantaardige olie]] op middelhoog vuur (niet te heet, anders barsten de balletjes).
 13. Frituur de balletjes 3 tegelijk, terwijl je ze ronddraait in de olie, gedurende precies 6 minuten. Ze zijn klaar als ze gaan drijven.
 14. Laat de onde-onde een minuut rusten op keukenpapier en serveer warm.

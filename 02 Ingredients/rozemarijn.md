@@ -6,6 +6,9 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - rosemary
+  - rosemary leaves
 ---
 
 ## Eigenschappen

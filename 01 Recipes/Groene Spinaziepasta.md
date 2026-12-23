@@ -34,13 +34,13 @@ status: processed
 - 200 g [[spinazie]]
 - 400 g [[bloem]] type 00, plus extra om te bestuiven
 - ½ tl [[zout]]
-- 3 [[eieren]], op kamertemperatuur
+- 3 [[ei|eieren]], op kamertemperatuur
 - 1 el [[olijfolie]] extra vergine
 
 ## Bereiding
 1. Verwarm de [[spinazie]] met het aanhangende waswater en een snufje [[zout]] in een pan tot ze geslonken is. Maal de nog warme spinazie heel fijn in de keukenmachine of draai haar door een passeerzeef. Laat goed uitlekken.
 2. Zeef de [[bloem]] met het zout op het aanrecht en maak een flinke kuil in het midden.
-3. Klop de [[eieren]] los met de uitgelekte spinaziepuree en de [[olijfolie]]. Schenk het mengsel in de kuil en roer met een vork of je vingers geleidelijk de bloem erdoor. Houd de bloemrand heel, anders loopt het eimengsel weg.
+3. Klop de [[ei|eieren]] los met de uitgelekte spinaziepuree en de [[olijfolie]]. Schenk het mengsel in de kuil en roer met een vork of je vingers geleidelijk de bloem erdoor. Houd de bloemrand heel, anders loopt het eimengsel weg.
 4. Kneed tot een homogene massa en daarna 10 tot 15 minuten tot het deeg soepel en elastisch is. Te droog: wat lauw water toevoegen. Te nat: wat bloem toevoegen. Het deeg is klaar als het terugveert bij induwen en fluweelzacht aanvoelt.
 5. Wikkel het deeg in plasticfolie en laat het ca. 30 minuten rusten op kamertemperatuur.
 

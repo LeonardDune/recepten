@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - chickpeas
+  - chick peas
+  - garbanzo beans
 ---
 
 ## Eigenschappen

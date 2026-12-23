@@ -31,22 +31,22 @@ tags:
 > Knapperige en sappige Babi Pangang van schouderkarbonades, gemarineerd in ketjap, gember en 5-spices, geroosterd in de oven en overgoten met een zoet-zure saus. Een klassiek Indonesisch gerecht met een heerlijke balans tussen zoet, zuur en kruidig.
 
 ## Ingrediënten
-- 600-700 gram [[schouderkarbonades]] (ongeveer 4 stuks)
-- 3 eetlepels [[zoute ketjap]] (kikkoman)
-- 4 eetlepels [[zoete ketjap]] (abc)
-- 2 eetlepels [[gekonfijnte gember]]
-- 2 centimeter [[verse gember]]
+- 600-700 gram [[schouderkarbonade|schouderkarbonades]] (ongeveer 4 stuks)
+- 3 eetlepels [[ketjap asin|zoute ketjap]] (kikkoman)
+- 4 eetlepels [[ketjap manis|zoete ketjap]] (abc)
+- 2 eetlepels [[gekonfijte gember]]
+- 2 centimeter [[gember|verse gember]]
 - 1 ui
 - 2 tenen [[knoflook]]
-- 2 theelepels [[5-spices mix]]
+- 2 theelepels [[5-kruidenpoeder|5-spices mix]]
 - 1/2 [[citroen]]
-- 200 gram [[basterd suiker]]
+- 200 gram [[basterdsuiker]]
 - 1 dl [[wijnazijn]]
 - 1 cm [[gember]]
 - 1 eetlepel [[maizena]]
 - 3 eetlepels [[tomatenpuree]]
 - 2 eetlepels [[water]]
-- 1 [[chili peper]]
+- 1 [[chilipeper]]
 - 1/2 theelepel [[zout]]
 - 1/2 theelepel [[peper]]
 - beetje [[boter]]
@@ -54,7 +54,7 @@ tags:
 ## Bereiding
 1. Snij het bot uit de karbonades.
 2. Doe de uien in stukken met de [[knoflook]] en fijngehakte [[gember]] in een kan en maal fijn met staafmixer of keukenmachine.
-3. Doe dit mengsel met de [[zoete ketjap]], [[zoute ketjap]], [[5-spices mix]] en de gekonfijte [[gember]] in een schaal.
+3. Doe dit mengsel met de [[ketjap manis|zoete ketjap]], [[ketjap asin|zoute ketjap]], [[5-kruidenpoeder|5-spices mix]] en de gekonfijte [[gember]] in een schaal.
 4. Doe de karbonades erbij en meng goed.
 5. Knijp de halve [[citroen]] erover uit en roer nog een keer om.
 6. Laat de marinade zo lang mogelijk staan – kan ook een hele nacht in de koelkast.

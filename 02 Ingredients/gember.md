@@ -4,6 +4,16 @@ tags:
   - ingredient
   - cuisine/indonesisch
   - cuisine/aziatisch
+aliases:
+  - gemberwortel
+  - verse gember
+  - cm verse gember
+  - babygember
+  - ginger
+  - fresh ginger
+  - ginger root
+  - gembersap
+  - gembervocht
 ---
 
 # Gember

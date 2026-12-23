@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - greek yogurt
+  - greek yoghurt
+  - greek yogurt to serve
 ---
 
 ## Eigenschappen

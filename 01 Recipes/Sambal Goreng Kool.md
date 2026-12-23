@@ -41,7 +41,7 @@ status: processed
 - 1 theelepel [[laos]]
 - 1 theelepel [[javaanse suiker]]
 - 1 spriet [[sereh]]
-- 1 [[salam]]blaadje
+- 1 [[salamblad|salam]]blaadje
 - 1/8 blok [[santen]] (of ca. 125 ml kokosmelk)
 - 2 eetlepels [[olie]]
 - wat [[zout]]
@@ -51,9 +51,9 @@ status: processed
 2. Wrijf (of blend met staafmixer) ui, [[knoflook]], sambal en [[laos]] met de suiker en het [[zout]] tot een brij. Gebruikt men sambal oelek, dan ook de terasi meewrijven.
 3. Fruit dit alles in twee eetlepels [[olie]] tot de uien geel en slap zijn en de smaken goed los zijn gebakken.
 4. Voeg de [[kool]] toe en roerbak een paar minuten mee tot ze slap is.
-5. Doe er vervolgens het blokje [[santen]] (of kokosmelk) bij, de [[sereh]] en het [[salam]]blad en, als de massa erg droog is, een scheutje water.
+5. Doe er vervolgens het blokje [[santen]] (of kokosmelk) bij, de [[sereh]] en het [[salamblad|salam]]blad en, als de massa erg droog is, een scheutje water.
 6. Laat het gerecht stoven met de deksel op de pan tot de [[olie]] uit de [[santen]] komt, ongeveer 5 à 6 minuten. De [[kool]] mag niet helemaal gaar worden.
-7. Verwijder voor het opdienen de [[sereh]] en het [[salam]]blaadje.
+7. Verwijder voor het opdienen de [[sereh]] en het [[salamblad|salam]]blaadje.
 
 ## Notities
 

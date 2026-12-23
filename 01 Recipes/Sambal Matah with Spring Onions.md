@@ -36,12 +36,12 @@ status: processed
 
 ## Ingrediënten
 - 2 [[lente-ui]]tjes
-- 1 stengel [[citroengras]]
+- 1 stengel [[sereh|citroengras]]
 - sap van 1/2 [[limoen]]
 - 1 teentje [[knoflook]]
 - 4 [[chilipeper]]s
 - 5 jeruk purut blaadjes (kaffir limoen)
-- 1 theelepel [[trassi]] (gefermenteerde garnalenpasta)
+- 1 theelepel [[terasi]] (gefermenteerde garnalenpasta)
 - [[zout]] (optioneel)
 - 2-3 eetlepels [[plantaardige olie]]
 

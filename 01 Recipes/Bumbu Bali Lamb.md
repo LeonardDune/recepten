@@ -34,10 +34,10 @@ tags:
 
 ## Ingrediënten
 - 1 kg [[lamsvlees]] (schapenvlees of lam)
-- 2 grote [[tomaten]]
+- 2 grote [[tomaat|tomaten]]
 - 2 eetlepels [[olie]]
 - 2 dl [[water]]
-- 3 eetlepels gehakte [[uien]]
+- 3 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]]
 - 1 theelepel [[laos]] (galangal)
@@ -48,8 +48,8 @@ tags:
 
 ## Bereiding
 1. Snijd het vlees in kleine blokjes en bak het in de [[olie]] tot lichtbruin.
-2. Wrijf [[uien]], [[knoflook]], [[sambal terasi]], [[gember]] en [[laos]] samen tot een pasta en bak dit een paar minuten.
-3. Snijd de [[tomaten]] in stukken en voeg toe aan het vlees; kook tot ze uit elkaar vallen.
+2. Wrijf [[ui|uien]], [[knoflook]], [[sambal terasi]], [[gember]] en [[laos]] samen tot een pasta en bak dit een paar minuten.
+3. Snijd de [[tomaat|tomaten]] in stukken en voeg toe aan het vlees; kook tot ze uit elkaar vallen.
 4. Voeg [[water]], [[sereh]] en [[salamblad]] toe en laat sudderen tot het vlees mals is (ongeveer 25 minuten).
 
 ## Notities

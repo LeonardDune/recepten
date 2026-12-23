@@ -34,7 +34,7 @@ status: processed
 ## Ingrediënten
 - 1 [[banaan]]
 - 50 gram [[rijstmeel]]
-- 10 gram [[tapioca-meel]]
+- 10 gram [[tapiocameel]]
 - 250 ml [[kokosmelk]]
 - 100 ml [[water]]
 - 1 eetlepel [[suiker]]

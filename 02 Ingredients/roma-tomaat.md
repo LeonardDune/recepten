@@ -6,6 +6,11 @@ category: groente
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - roma tomaat
+  - roma-tomaten
+  - roma tomatoes
+  - roma tomato
 ---
 
 ## Eigenschappen

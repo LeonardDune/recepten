@@ -36,23 +36,23 @@ tags:
 - 100 gram [[rijstmeel]]
 - 50 gram [[suiker]]
 - 1/4 theelepel [[zout]]
-- 3 [[eieren]], luchtig geklopt
+- 3 [[ei|eieren]], luchtig geklopt
 - 300 ml [[kokosmelk]]
-- 100 gram [[geraspte kokos]]
-- 250 ml [[gula jawa]] (Javaanse palmsuiker) of [[palmsuiker]]
-- [[pandan extract]] (naar smaak)
+- 100 gram [[kokosrasp|geraspte kokos]]
+- 250 ml [[javaanse suiker|gula jawa]] (Javaanse palmsuiker) of [[javaanse suiker|palmsuiker]]
+- [[pandanextract]] (naar smaak)
 - [[rozensiroop]] (naar smaak)
 - 250 ml kokend [[water]]
 - beetje [[olie]] (om in te bakken)
 
 ## Bereiding
-1. Mix door de luchtig geklopte [[eieren]] het [[rijstmeel]], de [[suiker]], de [[kokosmelk]] en twee theelepels [[geraspte kokos]].
-2. Verdeel het beslag over twee bakjes en kleur ze met kleurstof (bijv. [[pandan extract]] en [[rozensiroop]]).
-3. Giet 250 ml kokend [[water]] op twee blokken [[gula jawa]] en roer tot het een stroop wordt.
+1. Mix door de luchtig geklopte [[ei|eieren]] het [[rijstmeel]], de [[suiker]], de [[kokosmelk]] en twee theelepels [[kokosrasp|geraspte kokos]].
+2. Verdeel het beslag over twee bakjes en kleur ze met kleurstof (bijv. [[pandanextract]] en [[rozensiroop]]).
+3. Giet 250 ml kokend [[water]] op twee blokken [[javaanse suiker|gula jawa]] en roer tot het een stroop wordt.
 4. Bak de dadar in een beetje [[olie]] als dunne pannenkoekjes in een kleine pan.
 5. Rol ze op terwijl ze nog warm zijn, anders worden ze te stijf om te rollen.
-6. Serveer met [[geraspte kokos]] en giet de [[gula jawa]] siroop erover.
-7. Optioneel: vul de dadar met een beetje [[geraspte kokos]] en een flinke scheut [[suiker]]siroop voor het oprollen.
+6. Serveer met [[kokosrasp|geraspte kokos]] en giet de [[javaanse suiker|gula jawa]] siroop erover.
+7. Optioneel: vul de dadar met een beetje [[kokosrasp|geraspte kokos]] en een flinke scheut [[suiker]]siroop voor het oprollen.
 
 ## Notities
 

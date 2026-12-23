@@ -3,6 +3,8 @@ type: ingredient
 tags:
   - ingredient
   - cuisine/indonesisch
+aliases:
+  - sambal trassi
 ---
 
 # Sambal Terasi

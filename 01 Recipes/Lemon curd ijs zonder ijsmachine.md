@@ -36,7 +36,7 @@ tags:
 
 ## Ingrediënten
 - 500 ml [[room]]
-- 10 gram [[basilicumblaadjes]] (optioneel)
+- 10 gram [[basilicum|basilicumblaadjes]] (optioneel)
 - 400 ml [[gecondenseerde melk]]
 - 200 gram [[lemon curd]]
 - 5 gram basilicumblaadjes (topping)
@@ -54,8 +54,8 @@ tags:
 6. Giet de [[room]] in een koude bak en zet in de vriezer. Zet eventueel de power freeze-modus aan.
 7. Roer het ijs om na een half uur. Zet terug in de vriezer en roer na een half uur opnieuw. Herhaal dit totdat het ijs dikker is geworden.
 8. Voeg de resterende 100 gram [[lemon curd]] toe en roer voorzichtig zodat er een swirl van [[lemon curd]] in het ijs zit.
-9. Maak de basilicum[[suiker]]: meng 5 gram [[basilicumblaadjes]] met 50 gram [[suiker]] in een keukenmachine of vijzel. Zet opzij.
-10. Klop 2 [[eiwitten]] schuimig en voeg 120 gram [[suiker]] in drie delen toe. Klop de [[eiwitten]] stijf tot meringue.
+9. Maak de basilicum[[suiker]]: meng 5 gram [[basilicum|basilicumblaadjes]] met 50 gram [[suiker]] in een keukenmachine of vijzel. Zet opzij.
+10. Klop 2 [[eiwit|eiwitten]] schuimig en voeg 120 gram [[suiker]] in drie delen toe. Klop de [[eiwit|eiwitten]] stijf tot meringue.
 11. Schep bolletjes [[lemon curd]] ijs in schaaltjes of coupes. Schep de meringue op het ijs en karamelliseer met een gasbrander.
 12. Bestrooi met basilicum[[suiker]] en maak af met een cocktailkersje.
 

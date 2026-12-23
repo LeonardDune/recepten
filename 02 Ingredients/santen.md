@@ -3,6 +3,13 @@ type: ingredient
 tags:
   - ingredient
   - cuisine/indonesisch
+aliases:
+  - santen uit het blok
+  - blokje santen
+  - blok santen
+  - gesnipperde santen
+  - block of santen
+  - shredded santen
 ---
 
 # Santen

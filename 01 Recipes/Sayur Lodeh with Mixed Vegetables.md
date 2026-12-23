@@ -41,7 +41,7 @@ tags:
 - 200 gram [[bloemkool]]
 - 1/2 liter [[bouillon]] van 1 vlees[[bouillon]]blokje
 - 200 gram [[sperziebonen]]
-- 200 gram [[wortelen]]
+- 200 gram [[wortel|wortelen]]
 - asemwater van asem ([[tamarinde]]) ter grootte van een walnoot gemengd met 3 eetlepels water
 - 1 grote [[aardappel]]
 - 1/4 blok [[santen]] (kokosroom)
@@ -49,7 +49,7 @@ tags:
 - 5 eetlepels gehakte uien
 - 3 gehakte teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]]
-- 3 geroosterde [[kemiri]]es of kaarsnoten (ca. 10 minuten in de oven op 160 graden Celsius)
+- 3 geroosterde [[kemirinoten|kemiri]]es of kaarsnoten (ca. 10 minuten in de oven op 160 graden Celsius)
 - 2 theelepels [[laos]]
 - 2 theelepels [[javaanse suiker]]
 - 1 stengel [[sereh]] (citroengras)
@@ -57,8 +57,8 @@ tags:
 - [[zout]] naar smaak
 
 ## Bereiding
-1. Rooster de [[kemiri]]es in de oven op 160 graden Celsius gedurende ongeveer 10 minuten.
-2. Wrijf de [[kemiri]]es fijn samen met de andere kruiden, behalve het citroengras en het [[salamblad]].
+1. Rooster de [[kemirinoten|kemiri]]es in de oven op 160 graden Celsius gedurende ongeveer 10 minuten.
+2. Wrijf de [[kemirinoten|kemiri]]es fijn samen met de andere kruiden, behalve het citroengras en het [[salamblad]].
 3. Snijd de groenten en de [[aardappel]] in stukken.
 4. Fruit de kruiden in [[olie]] totdat de uien geel zijn.
 5. Voeg de groenten toe en bak ze mee.

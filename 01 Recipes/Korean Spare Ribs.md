@@ -40,13 +40,13 @@ status: processed
 > Korean Spare Ribs gemarineerd in een smaakvolle Koreaanse marinade van peer, knoflook, sojasaus, sesamolie en sesamzaadjes. Geïnspireerd op de Koreaanse BBQ-keuken, worden de ribs langzaam gegaard in aluminiumfolie en daarna geroosterd op de BBQ voor een sappige binnenkant en knapperige buitenkant. Geserveerd in slablaadjes met hoisinsaus.
 
 ## Ingrediënten
-- 4 [[spare ribs]]
+- 4 [[spareribs]]
 - 4/5 [[knoflook]]teentjes
 - 5 [[lente-ui]]tjes
 - 4 theelepels [[sesamolie]]
-- 3 theelepels [[sesamzaadjes]]
+- 3 theelepels [[sesamzaad|sesamzaadjes]]
 - 4 eetlepels zoute [[sojasaus]]
-- 1 eetlepel [[zoete sojasaus]]
+- 1 eetlepel [[ketjap manis|zoete sojasaus]]
 - 1 [[peer]]
 - sap van een halve [[citroen]] of 1 limoen
 - 1 krop zachte [[sla]]
@@ -59,14 +59,14 @@ status: processed
 - coleslaw (om te serveren)
 
 ## Bereiding
-1. Verwijder het witte vlies van de [[spare ribs]] (de [[sla]]ger doet dit meestal al).
+1. Verwijder het witte vlies van de [[spareribs]] (de [[sla]]ger doet dit meestal al).
 2. Rasp de [[peer]] fijn, inclusief de schil (was de [[peer]] goed van tevoren).
 3. Hak de [[knoflook]] en [[lente-ui]]tjes fijn.
-4. Voeg de geraspte [[peer]], [[knoflook]] en [[lente-ui]]tjes in een kom en voeg de [[sojasaus]], [[sesamolie]], [[citroen]]sap en [[sesamzaadjes]] toe. Voeg optioneel de Koreaanse [[chilipasta]] toe voor een pittigere versie.
-5. Marineer de [[spare ribs]] 24 uur: bedek ze goed met de marinade en wikkel ze in aluminiumfolie (gebruik minimaal 3 lagen). Bewaar de pakketjes in de koelkast.
+4. Voeg de geraspte [[peer]], [[knoflook]] en [[lente-ui]]tjes in een kom en voeg de [[sojasaus]], [[sesamolie]], [[citroen]]sap en [[sesamzaad|sesamzaadjes]] toe. Voeg optioneel de Koreaanse [[chilipasta]] toe voor een pittigere versie.
+5. Marineer de [[spareribs]] 24 uur: bedek ze goed met de marinade en wikkel ze in aluminiumfolie (gebruik minimaal 3 lagen). Bewaar de pakketjes in de koelkast.
 6. Leg de pakketjes op de BBQ (of op een houtgestookt fornuis) en kook ze ongeveer 30-40 minuten zodat het vlees gaar en sappig blijft.
-7. Haal de [[spare ribs]] uit de aluminiumfolie en rooster ze nog 10-15 minuten op de BBQ voor een knapperige buitenkant.
-8. Serveer de [[spare ribs]] door het vlees in [[sla]]blaadjes te rollen met een theelepel [[hoisinsaus]]. Voeg optioneel verse [[lente-ui]]tjes, [[koriander]] en [[kimchi]] toe.
+7. Haal de [[spareribs]] uit de aluminiumfolie en rooster ze nog 10-15 minuten op de BBQ voor een knapperige buitenkant.
+8. Serveer de [[spareribs]] door het vlees in [[sla]]blaadjes te rollen met een theelepel [[hoisinsaus]]. Voeg optioneel verse [[lente-ui]]tjes, [[koriander]] en [[kimchi]] toe.
 9. Serveer met sushi[[rijst]] en [[coleslaw]].
 
 ## Notities

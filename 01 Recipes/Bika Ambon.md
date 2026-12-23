@@ -37,21 +37,21 @@ tags:
 - 170 milliliter [[kokosmelk]]
 - 85 gram [[tapiocameel]]
 - 85 gram [[suiker]]
-- 3 grote [[eieren]]
-- 1 theelepel [[droge gist]]
-- 1/4 theelepel [[koenjit]] (kurkuma/geelwortelpoeder)
+- 3 grote [[ei|eieren]]
+- 1 theelepel [[instantgist|droge gist]]
+- 1/4 theelepel [[kurkuma|koenjit]] (kurkuma/geelwortelpoeder)
 - 1/4 theelepel [[zout]]
-- 3 [[jeruk purut bladeren]]
-- 2 [[pandanbladeren]]
+- 3 [[jeruk purut]]
+- 2 [[pandanblad|pandanbladeren]]
 
 ## Bereiding
-1. Snijd de [[pandanbladeren]] en [[jeruk purut bladeren]] in grove stukken.
-2. Breng de [[kokosmelk]] langzaam aan de kook samen met de [[pandanbladeren]] en [[jeruk purut bladeren]]. Gebruik iets meer dan 170 ml omdat er wat vocht verdampt.
-3. Klop ondertussen de drie [[eieren]] met een mixer op de hoogste stand tot ze goed schuimen.
-4. Voeg de [[suiker]] en het [[zout]] toe aan de [[eieren]] en mix een halve minuut.
+1. Snijd de [[pandanblad|pandanbladeren]] en [[jeruk purut]] in grove stukken.
+2. Breng de [[kokosmelk]] langzaam aan de kook samen met de [[pandanblad|pandanbladeren]] en [[jeruk purut]]. Gebruik iets meer dan 170 ml omdat er wat vocht verdampt.
+3. Klop ondertussen de drie [[ei|eieren]] met een mixer op de hoogste stand tot ze goed schuimen.
+4. Voeg de [[suiker]] en het [[zout]] toe aan de [[ei|eieren]] en mix een halve minuut.
 5. Meng de [[tapiocameel]] erdoor met één garde op de laagste stand.
 6. Giet de [[kokosmelk]] in een kan en laat afkoelen tot ongeveer 45 graden Celsius.
-7. Voeg de [[droge gist]] en de [[koenjit]] toe aan het beslag en mix op de laagste stand.
+7. Voeg de [[instantgist|droge gist]] en de [[kurkuma|koenjit]] toe aan het beslag en mix op de laagste stand.
 8. Giet langzaam de warme [[kokosmelk]] bij het beslag en blijf mixen op de laagste stand.
 9. Dek de kom af en zet het beslag op een warme plek (bijv. op een radiator) voor 2,5 uur. Roer na 1 uur één keer door.
 10. Na 1 uur en 50 minuten: zet de bakvorm op een bakplaat, giet er heet water in en laat de vorm langzaam opwarmen. Verwijder daarna het water.

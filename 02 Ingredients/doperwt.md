@@ -6,6 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - doperwten
+  - erwten
+  - groene erwten
+  - diepvrieserwten
+  - peas
+  - green peas
+  - frozen peas
 ---
 
 ## Eigenschappen

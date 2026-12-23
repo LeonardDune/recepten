@@ -6,6 +6,12 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - baksoda
+  - bicarbonaat
+  - bicarbonate
+  - bicarbonate of soda
+  - zuiveringszout
 ---
 
 ## Eigenschappen

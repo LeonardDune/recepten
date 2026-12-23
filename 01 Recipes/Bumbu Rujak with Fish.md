@@ -39,19 +39,19 @@ tags:
 - 1/10 blok [[santen]] (kokosroom)
 - 1 eetlepel [[olie]]
 - 2 koppen [[water]]
-- 3 eetlepels gehakte [[uien]]
+- 3 eetlepels gehakte [[ui|uien]]
 - 3 gehakte teentjes [[knoflook]]
-- 2 theelepels [[sambal trassi]] (chilisaus met garnalenpasta)
+- 2 theelepels [[sambal terasi]] (chilisaus met garnalenpasta)
 - 1 theelepel [[laos]] (galangal)
-- 1 theelepel [[gula jawa]] (Javaanse suiker)
-- 6 geroosterde [[kemiri]] noten (kemirinoten)
+- 1 theelepel [[javaanse suiker|gula jawa]] (Javaanse suiker)
+- 6 geroosterde [[kemirinoten|kemiri]] noten (kemirinoten)
 - 2 eetlepels asemwater (tamarinde ter grootte van een walnoot in [[water]])
 - 1 stengel [[sereh]] (citroengras)
 - [[zout]]
 
 ## Bereiding
 1. Maak de vis schoon en snijd in plakken. Wrijf in met het asemwater en laat circa 1 uur (of 45 minuten) marineren.
-2. Wrijf de [[uien]], [[knoflook]], chili, [[laos]], [[gula jawa]] en geroosterde [[kemiri]]noten samen tot een pasta.
+2. Wrijf de [[ui|uien]], [[knoflook]], chili, [[laos]], [[javaanse suiker|gula jawa]] en geroosterde [[kemirinoten|kemiri]]noten samen tot een pasta.
 3. Bak de pasta in de [[olie]] tot goudgeel.
 4. Breng het [[water]] met de [[sereh]] en de [[santen]] aan de kook.
 5. Voeg de vis en de pasta toe en laat circa 10 minuten sudderen op laag vuur. Schenk af en toe wat bouillon over de vis.

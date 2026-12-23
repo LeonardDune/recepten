@@ -35,7 +35,7 @@ status: processed
 
 ## Ingrediënten
 - 30-40 [[pruimen]] zonder pit
-- 5 eetlepels [[uien]] (rode [[uien]])
+- 5 eetlepels [[ui|uien]] (rode [[ui|uien]])
 - 2 teentjes [[knoflook]]
 - verse [[gember]] van ongeveer 4 cm
 - 150 gram [[suiker]]
@@ -48,8 +48,8 @@ status: processed
 - 300 milliliter [[water]]
 
 ## Bereiding
-1. Hak de [[uien]] en [[knoflook]] fijn. Schil de verse [[gember]] en snijd in kleine stukjes.
-2. Fruit de fijngehakte [[uien]] en [[knoflook]] samen met de verse [[gember]] tot de [[uien]] geel zijn.
+1. Hak de [[ui|uien]] en [[knoflook]] fijn. Schil de verse [[gember]] en snijd in kleine stukjes.
+2. Fruit de fijngehakte [[ui|uien]] en [[knoflook]] samen met de verse [[gember]] tot de [[ui|uien]] geel zijn.
 3. Voeg de kruiden en het [[zout]] toe, gevolgd door alle [[pruimen]], het [[water]], de [[suiker]] en de azijn.
 4. Laat alles op laag vuur langzaam indikken.
 5. Serveer direct of bewaar in de koelkast. De smaak verbetert naarmate de saus langer bewaard wordt.

@@ -47,8 +47,8 @@ status: processed
 - 1 salamblad
 
 ## Bereiding
-1. Meng het gehakt met het ei, [[kokosrasp]], ui, [[knoflook]], [[koriander]], [[komijn]] en asemwater.
-2. Droog het [[citroengras]] en het [[salamblad]] en maal ze tot poeder. Zeef ze en meng ze door het vlees. (Alternatief: gebruik kant-en-klaar [[citroengras]]poeder.)
+1. Meng het gehakt met het ei, [[kokosrasp]], ui, [[knoflook]], [[koriander]], [[djinten|komijn]] en asemwater.
+2. Droog het [[sereh|citroengras]] en het [[salamblad]] en maal ze tot poeder. Zeef ze en meng ze door het vlees. (Alternatief: gebruik kant-en-klaar [[sereh|citroengras]]poeder.)
 3. Vorm kleine balletjes ter grootte van een walnoot.
 4. Bak de balletjes goudbruin in de [[olie]], ongeveer 15 minuten op laag vuur, totdat ze gaar zijn.
 

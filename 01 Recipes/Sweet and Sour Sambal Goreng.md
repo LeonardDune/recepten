@@ -40,7 +40,7 @@ status: processed
 - 4 eetlepels gehakte uien
 - 2 teentjes gehakte [[knoflook]]
 - 1 theelepel [[sambal terasi]]
-- 4 eetlepels [[asemwater]], gemaakt van asem ter grootte van een walnoot
+- 4 eetlepels [[tamarinde|asemwater]], gemaakt van asem ter grootte van een walnoot
 - 3 theelepels [[javaanse suiker]]
 - 1/2 dl [[azijn]] (ongekruid)
 - [[olie]]
@@ -51,7 +51,7 @@ status: processed
 2. Maal uien, [[knoflook]] en sambal met [[zout]] tot een pasta.
 3. Fruit de pasta in [[olie]] totdat de uien geel worden.
 4. Voeg het vlees of de [[kip]] toe en bak kort mee.
-5. Voeg het [[asemwater]] toe en laat alles een paar minuten sudderen (5 tot 6 minuten).
+5. Voeg het [[tamarinde|asemwater]] toe en laat alles een paar minuten sudderen (5 tot 6 minuten).
 6. Voeg de suiker en [[azijn]] toe en kook alles totdat de suiker is opgelost.
 
 ## Notities

@@ -54,8 +54,8 @@ status: processed
 ## Bereiding
 1. Doe ui, [[knoflook]], sambal, [[laos]], suiker en [[zout]] (1 theelepel) in een blender en mix tot een pasta. Of wrijf dit tot een pasta in een vijzel (cobek).
 2. Fruit de pasta in de [[olie]] tot de uien geel zien.
-3. Voeg de [[petai bonen]], citroengras, [[jeruk purut]] bladeren, [[salamblad]] en [[santen]] toe.
-4. Voeg een half kopje [[water]] toe, breng aan de kook en laat minimaal 10 minuten sudderen (bij gebruik van bevroren [[petai bonen]]).
+3. Voeg de [[petehbonen]], citroengras, [[jeruk purut]] bladeren, [[salamblad]] en [[santen]] toe.
+4. Voeg een half kopje [[water]] toe, breng aan de kook en laat minimaal 10 minuten sudderen (bij gebruik van bevroren [[petehbonen]]).
 5. Voeg de bevroren [[garnalen]] en de [[tamarinde]] toe en kook op middelhoog vuur, af en toe roerend, totdat de [[garnalen]] roze worden.
 6. Voeg de sojabonen toe en serveer.
 

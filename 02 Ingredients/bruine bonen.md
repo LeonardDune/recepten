@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - canned brown beans
+  - brown beans
+  - can of brown beans
+  - cooked brown beans
 ---
 
 ## Eigenschappen

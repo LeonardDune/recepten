@@ -46,9 +46,9 @@ tags:
 - 1 eetlepel [[sichuan peperkorrels]]
 - 1 theelepel [[zout]]
 - ½ theelepel [[suiker]]
-- 1¼ theelepel [[gemalen peper]]
+- 1¼ theelepel [[peper|gemalen peper]]
 - 1 eetlepel [[lichte sojasaus]]
-- 1 eetlepel [[geroosterde sesamolie]] (optioneel)
+- 1 eetlepel [[sesamolie|geroosterde sesamolie]] (optioneel)
 
 ## Bereiding
 
@@ -60,7 +60,7 @@ tags:
 6. Als er veel olie in de pan zit, giet deze dan volledig af. Deze olie kun je bewaren voor noodles of salades.
 7. Zet het vuur lager en voeg de kruiden toe: [[gedroogde chilipepers]], [[sichuan peperkorrels]], [[knoflook]]plakjes, [[zout]], [[lichte sojasaus]] en [[suiker]].
 8. Blijf bakken en draai de stukken regelmatig om totdat de kippenhuid lichtgoudbruin en knapperig is.
-9. Bestrooi optioneel met geroosterde witte [[sesam]]zaadjes en besprenkel met [[geroosterde sesamolie]] voor het serveren.
+9. Bestrooi optioneel met geroosterde witte [[sesam]]zaadjes en besprenkel met [[sesamolie|geroosterde sesamolie]] voor het serveren.
 
 ## Notities
 

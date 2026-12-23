@@ -60,8 +60,8 @@ tags:
 
 ## Bereiding
 1. Kuluban: Meng gekookte of roergebakken [[groenten]] met [[kokosrasp]] en verschillende kruiden.
-2. Sayur tumis bayam: Maak een bumbu (kruidenpasta) van ui, [[knoflook]], [[chili]] salsa en [[galangal]]. Voeg de [[spinazie]] beetje bij beetje toe en roerbak tot gaar.
-3. Urapan: Meng [[andijvie]] en [[taugé]] met een saus van geraspte [[kokos]] en specerijen.
+2. Sayur tumis bayam: Maak een bumbu (kruidenpasta) van ui, [[knoflook]], [[chilipeper]] salsa en [[laos]]. Voeg de [[spinazie]] beetje bij beetje toe en roerbak tot gaar.
+3. Urapan: Meng [[andijvie]] en [[taugé]] met een saus van geraspte [[kokosrasp|kokos]] en specerijen.
 4. Karedok: Combineer rauwe [[sperziebonen]], [[aubergine]] en [[kool]]. Maak een dressing van [[pinda's]] en Indonesische specerijen en meng door de salade.
 5. Pecel: Bereid een mix van [[groenten]] en serveer met een lichte [[pindasaus]].
 6. Lalab met [[komkommer]]: Serveer verse [[komkommer]] met [[sambal]] naar keuze.

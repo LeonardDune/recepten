@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - bell pepper
+  - bell peppers
+  - red and yellow peppers
 ---
 
 ## Eigenschappen

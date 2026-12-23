@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - kippebouillon
+  - chicken broth
+  - chicken stock
+  - "/12 fl oz chicken broth"
 ---
 
 ## Eigenschappen

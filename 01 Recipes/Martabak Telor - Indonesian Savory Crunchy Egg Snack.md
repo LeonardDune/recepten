@@ -38,7 +38,7 @@ status: processed
 > Martabak Telor is een knapperig Indonesisch straatvoedselsnackje gemaakt van dunne loempiavellen gevuld met een gekruid mengsel van ei, gehakt, prei en ui. Dit recept gebruikt kant-en-klare loempiavellen als eenvoudig alternatief voor het traditioneel uitgerekte deeg. Perfect als feestelijk hapje voor kerst of oud en nieuw.
 
 ## Ingrediënten
-- 4 [[eieren]]
+- 4 [[ei|eieren]]
 - 250 gram [[gehakt]] (half varken, half rund)
 - 100 gram [[prei]]
 - 50 gram [[rode ui]]
@@ -47,16 +47,16 @@ status: processed
 - [[loempiavellen]] (uit de vriezer)
 - beetje [[melk]]
 - 15 gram verse [[gember]]
-- 1 theelepel [[ketumbar]] (korianderpoeder)
-- 1/2 theelepel [[kunjit]] (kurkuma)
-- 1/2 theelepel [[jinten]] (komijnpoeder)
+- 1 theelepel [[ketoembar]] (korianderpoeder)
+- 1/2 theelepel [[kurkuma]] (kurkuma)
+- 1/2 theelepel [[djinten]] (komijnpoeder)
 - 1/4 theelepel [[kardemom]]
 - 1 theelepel [[zout]]
 
 ## Bereiding
 1. Ontdooi de [[loempiavellen]]. Zodra je er één van de stapel kunt halen, leg je de vellen onder een vochtige doek zodat ze niet uitdrogen.
 2. Bak het [[gehakt]] in een eetlepel olie met fijn[[gehakt]]e [[knoflook]], fijn[[gehakt]]e verse [[gember]] en de helft van het [[zout]]. Zorg dat het vlees gaar is en laat het daarna afkoelen.
-3. Klop vier [[eieren]] goed los en voeg de fijngesneden [[prei]], [[rode ui]] en [[lente-ui]] toe samen met de [[ketumbar]], [[jinten]], [[kunjit]], [[kardemom]] en de rest van het [[zout]].
+3. Klop vier [[ei|eieren]] goed los en voeg de fijngesneden [[prei]], [[rode ui]] en [[lente-ui]] toe samen met de [[ketoembar]], [[djinten]], [[kurkuma]], [[kardemom]] en de rest van het [[zout]].
 4. Voeg het afgekoelde vlees toe aan het eimengsel. Zorg dat het vlees niet te warm is, anders stolt het ei al.
 5. Leg een loempiavel als een ruit op een snijplank. Schep met een kleine sauslep wat vulling net onder het midden van de ruit.
 6. Vouw het onderste punt halverwege omhoog. Vouw de linker- en rechterkant naar het midden. Bevochtig de bovenkant van het vel met wat [[melk]] als lijm. Vouw de bovenkant naar beneden en vorm een vierkant pakketje.

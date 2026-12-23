@@ -42,18 +42,18 @@ status: processed
 - 2 cm [[gember]]
 - sap van 1/2 [[limoen]]
 - 1/2 theelepel [[mirin]]
-- 1/2 theelepel [[tahini]] (sesampasta)
+- 1/2 theelepel [[tahin]] (sesampasta)
 - 1 theelepel zoute [[sojasaus]]
 - 1 theelepel [[rietsuikersiroop]] of gewone suiker
-- 1 eetlepel [[sesamzaadjes]]
+- 1 eetlepel [[sesamzaad|sesamzaadjes]]
 
 ## Bereiding
 1. Breng water aan de kook en giet het over de gedroogde [[wakame]]. Laat de [[wakame]] 5 minuten weken met een deksel op de kom.
 2. Giet de [[wakame]] af en spoel goed af met koud water. Laat uitlekken en knijp het water er een beetje uit. Snijd de [[wakame]] in kleine reepjes.
-3. Meng de [[tahini]], [[mirin]], [[rietsuikersiroop]], het sap van een halve [[limoen]] en de theelepel [[sojasaus]] in een kleine kom.
+3. Meng de [[tahin]], [[mirin]], [[rietsuikersiroop]], het sap van een halve [[limoen]] en de theelepel [[sojasaus]] in een kleine kom.
 4. Snijd de verse [[gember]] zo fijn mogelijk en pers het [[knoflook]]teentje uit. Voeg dit toe aan de dressing.
 5. Hak de gedroogde [[rawit]] fijn en snijd de [[rode ui]] in dunne ringen.
-6. Meng alles samen met de [[sesamzaadjes]] en laat het ongeveer 20 minuten rusten zodat de [[wakame]] alle smaken kan opnemen.
+6. Meng alles samen met de [[sesamzaad|sesamzaadjes]] en laat het ongeveer 20 minuten rusten zodat de [[wakame]] alle smaken kan opnemen.
 7. Serveer zoals het is of met Japanse rijst.
 
 ## Notities

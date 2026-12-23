@@ -46,9 +46,9 @@ tags:
 - 5 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]] (garnalenpasta chilisaus)
-- 3 gepufte [[kemirie]]s (kaarsnoten)
+- 3 gepufte [[kemirinoten|kemirie]]s (kaarsnoten)
 - 2 theelepels [[laos]] of galangapoeder
-- 2 theelepels Javaanse suiker ([[gula jawa]])
+- 2 theelepels Javaanse suiker ([[javaanse suiker|gula jawa]])
 - 2 eetlepels [[ebi]] (gedroogde garnalen)
 - 1 stengel [[sereh]] (citroengras)
 - 1 [[salamblad]]
@@ -57,7 +57,7 @@ tags:
 ## Bereiding
 1. Week de [[ebi]] minstens een uur van tevoren in wat lauw water.
 2. Snijd de [[kool]] in grote stukken.
-3. Rooster de [[kemirie]]s en wrijf ze fijn samen met de andere kruiden, behalve het citroengras en het [[salamblad]].
+3. Rooster de [[kemirinoten|kemirie]]s en wrijf ze fijn samen met de andere kruiden, behalve het citroengras en het [[salamblad]].
 4. Fruit het kruidenmengsel en bak tot de uien goudgeel zijn.
 5. Voeg de gewassen en uitgelekte [[kool]] toe en sauteer tot de bladeren zacht worden.
 6. Voeg 6 tot 7 dl kokend water (2,5 kopje), de [[santen]], het [[salamblad]], het citroengras, de geweekte [[ebi]] en het [[tamarinde]]water toe.

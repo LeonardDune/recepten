@@ -38,16 +38,16 @@ status: processed
 ## Ingrediënten
 - 300 gram Japanse zachte [[tofu]]
 - 100 gram [[prei]] (of 100 gram lente-uitjes)
-- 100 gram gedroogde [[zwarte fungus paddenstoelen]]
+- 100 gram gedroogde [[boomoorpaddenstoelen|zwarte fungus paddenstoelen]]
 - 3 cm [[gember]]
 - 2 teentjes [[knoflook]]
-- 2 eetlepels [[bladpeterselie]]
+- 2 eetlepels [[peterselie|bladpeterselie]]
 - 1 eetlepel lichte [[sojasaus]]
 - 1 theelepel [[sesamolie]]
 - 1/2 theelepel [[peper]]
 - 1/2 theelepel [[zout]]
 - 2 theelepels [[vissaus]] (optioneel, niet vegan)
-- [[deegvellen]] voor dumplings (20-25 stuks)
+- [[wontonvellen|deegvellen]] voor dumplings (20-25 stuks)
 - [[maizena]] (om te bestuiven)
 
 ## Bereiding

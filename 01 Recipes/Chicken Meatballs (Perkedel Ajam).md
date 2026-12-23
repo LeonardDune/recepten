@@ -31,12 +31,12 @@ tags:
 > Perkedel Ajam zijn Indonesische kipballetjes die van buiten knapperig zijn en van binnen sappig en mals. Dit klassieke recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek en combineert gehakt kippenvlees met aardappel, ui, knoflook en nootmuskaat voor een heerlijk warm smaakprofiel.
 
 ## Ingrediënten
-- 3/4 kg [[kippenborst]]
-- 2 grote gekookte [[aardappelen]]
+- 3/4 kg [[kipfilet|kippenborst]]
+- 2 grote gekookte [[aardappel|aardappelen]]
 - 1 [[ei]]
 - [[paneermeel]]
 - [[olie]]
-- 3 eetlepels gehakte [[uien]]
+- 3 eetlepels gehakte [[ui|uien]]
 - 1 gehakt teentje [[knoflook]]
 - 1 eetlepel gehakte [[selderij]]
 - [[peper]]
@@ -46,8 +46,8 @@ tags:
 ## Bereiding
 1. Snijd het vlees van het bot. Van de botten kun je kippenbouillon maken.
 2. Maal het vlees twee keer door de vleesmolen.
-3. Voeg de [[aardappelen]] toe aan de vleesmolen of prak ze fijn.
-4. Meng de [[aardappelen]] met het gemalen kippenvlees, [[uien]], [[knoflook]], [[selderij]], [[peper]], [[zout]] en [[nootmuskaat]].
+3. Voeg de [[aardappel|aardappelen]] toe aan de vleesmolen of prak ze fijn.
+4. Meng de [[aardappel|aardappelen]] met het gemalen kippenvlees, [[ui|uien]], [[knoflook]], [[selderij]], [[peper]], [[zout]] en [[nootmuskaat]].
 5. Vorm balletjes ter grootte van een pingpongbal met twee dessertlepels.
 6. Klop het [[ei]] met 1 eetlepel [[water]].
 7. Rol de balletjes door het [[paneermeel]], dan door het [[ei]] en daarna nogmaals door het [[paneermeel]].

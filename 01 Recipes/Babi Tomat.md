@@ -35,14 +35,14 @@ tags:
 - 1/2 kg [[varkensschouder]], in blokjes van 3 cm gesneden
 - 4 eetlepels [[olie]]
 - 2 eetlepels [[water]]
-- 3-4 [[tomaten]]
+- 3-4 [[tomaat|tomaten]]
 - 1 eetlepel [[tomatenpuree]]
-- 10 eetlepels gehakte [[uien]]
+- 10 eetlepels gehakte [[ui|uien]]
 - 4 gehakte teentjes [[knoflook]]
 - 1/2 theelepel [[peper]]
 - 3 theelepels [[gemberpoeder]]
 - 2 eetlepels fijngehakte [[bakgember]]
-- 1 eetlepel [[gembersap]]
+- 1 eetlepel [[gember|gembersap]]
 - 2 eetlepels [[limoensap]]
 - 4 eetlepels [[ketjap manis]]
 - [[zout]] naar smaak
@@ -51,8 +51,8 @@ tags:
 1. Bestrooi het vlees met [[peper]], [[gemberpoeder]] en [[zout]] en laat het een uur rusten.
 2. Bak het vlees in de [[olie]] tot het lichtbruin is.
 3. Voeg de uien en [[knoflook]] toe en bak samen mee.
-4. Snijd de [[tomaten]] in partjes (vrij groot) en voeg ze toe.
-5. Voeg een scheutje [[water]], de gesneden [[bakgember]], het [[gembersap]], [[limoensap]], [[ketjap manis]] en de [[tomatenpuree]] toe.
+4. Snijd de [[tomaat|tomaten]] in partjes (vrij groot) en voeg ze toe.
+5. Voeg een scheutje [[water]], de gesneden [[bakgember]], het [[gember|gembersap]], [[limoensap]], [[ketjap manis]] en de [[tomatenpuree]] toe.
 6. Laat het gerecht ongeveer 20 minuten sudderen totdat het vlees gaar is en de saus iets is ingedikt.
 
 ## Notities

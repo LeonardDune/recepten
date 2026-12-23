@@ -6,6 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - peteh
+  - peteh bonen
+  - pete bonen
+  - petai bonen
+  - petai beans
+  - stinkboontjes
+  - stinkbonen
 ---
 
 ## Eigenschappen

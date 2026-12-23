@@ -36,18 +36,18 @@ status: processed
 - 500 gram [[kipgehakt]]
 - 3 eetlepels gesnipperde uien
 - 1 gesnipperd teentje [[knoflook]]
-- 1 eetlepel gehakte [[selderie]]
+- 1 eetlepel gehakte [[selderij]]
 - 1/2 theelepel [[zout]]
 - 1 theelepel [[peper]]
 - 2 theelepels [[nootmuskaat]]
 - 3 eetlepels [[bouillon]] (van een runder[[bouillon]]blokje)
-- gekookte [[aardappelen]] (restjes, naar wens)
+- gekookte [[aardappel|aardappelen]] (restjes, naar wens)
 - 1 ei
 - [[paneermeel]]
 - enkele klontjes [[boter]]
 
 ## Bereiding
-1. Doe het [[kipgehakt]], gesnipperde ui, [[knoflook]], [[peper]], [[zout]], [[nootmuskaat]] en gehakte [[selderie]] in een schaal.
+1. Doe het [[kipgehakt]], gesnipperde ui, [[knoflook]], [[peper]], [[zout]], [[nootmuskaat]] en gehakte [[selderij]] in een schaal.
 2. Voeg ongeveer 3 eetlepels [[bouillon]] toe (gemaakt van een runder[[bouillon]]blokje opgelost in heet water) en meng alles goed door elkaar.
 3. Voeg eventueel stukjes gekookte aardappel toe en roer alles nogmaals goed door.
 4. Doe het gekruide gehaktmengsel in een vuurvaste ovenschaal (laagje van ongeveer 5 centimeter dik).

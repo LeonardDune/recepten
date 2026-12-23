@@ -6,6 +6,18 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - sperzieboontjes
+  - boontjes
+  - bonen
+  - groene bonen
+  - prinsessebonen
+  - prinsesseboontjes
+  - prinsessenbonen
+  - snij- of prinsessebonen
+  - rauwe sperziebonen
+  - green beans
+  - french beans
 ---
 
 ## Eigenschappen

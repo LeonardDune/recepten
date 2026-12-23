@@ -4,6 +4,9 @@ tags:
   - ingredient
   - cuisine/indonesisch
   - cuisine/westers
+aliases:
+  - chives
+  - bieslook of selderij
 ---
 
 # Bieslook

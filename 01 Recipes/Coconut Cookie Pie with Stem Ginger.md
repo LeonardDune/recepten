@@ -33,8 +33,8 @@ tags:
 ## Ingrediënten
 - 1 [[ei]]
 - 100 gram [[suiker]]
-- 115 gram [[geraspte kokos]]
-- 2 eetlepels fijngehakte [[stem gember]] (gekonfijte gember)
+- 115 gram [[kokosrasp|geraspte kokos]]
+- 2 eetlepels fijngehakte [[stemgember]] (gekonfijte gember)
 - 3 eetlepels [[melk]]
 - 1 eetlepel [[bloem]]
 - 1/2 theelepel [[zout]]
@@ -42,8 +42,8 @@ tags:
 ## Bereiding
 1. Verwarm de oven voor op 175 graden Celsius.
 2. Doe [[ei]], [[suiker]], [[bloem]], [[melk]] en [[zout]] in een kom en mix goed gedurende een paar minuten met een mixer totdat het mengsel lichtgeel van kleur is en luchtig.
-3. Schep voorzichtig (zonder mixer) de [[geraspte kokos]] door het beslag.
-4. Voeg twee eetlepels fijngehakte [[stem gember]] toe en meng voorzichtig.
+3. Schep voorzichtig (zonder mixer) de [[kokosrasp|geraspte kokos]] door het beslag.
+4. Voeg twee eetlepels fijngehakte [[stemgember]] toe en meng voorzichtig.
 5. Bekleed de bakvorm (diameter 20 cm) met bakpapier en verdeel het dikke beslag gelijkmatig over de bodem.
 6. Druk het beslag licht aan en zorg voor een glad oppervlak. Snijd het overtollige papier af.
 7. Bak de taart ongeveer 28-30 minuten op 175 graden Celsius totdat hij goudbruin is.

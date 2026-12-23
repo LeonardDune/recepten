@@ -36,17 +36,17 @@ status: processed
 - 90 gram [[pure chocolade]]
 - 40 gram (pure) chocolade met een smaakje (bijv. sinaasappelschil of frambozen)
 - 40 gram ongezouten [[boter]]
-- 2 [[eieren]]
-- 1 [[eigeel]]
+- 2 [[ei|eieren]]
+- 1 [[eidooier|eigeel]]
 - 40 gram [[basterdsuiker]]
 - 30 gram [[bloem]]
 - 1 theelepel [[vanillesuiker]]
 - snufje [[zout]]
-- 1 [[spaanse peper]]
+- 1 [[rode peper|spaanse peper]]
 
 ## Bereiding
 1. Smelt de 90 gram [[pure chocolade]] met de [[boter]] au bain-marie (in een kom bovenop heet water). Hak de chilipeper zo fijn mogelijk en voeg toe aan de smeltende chocolade-[[boter]]mix.
-2. Klop de [[eieren]], [[eigeel]], [[basterdsuiker]], [[vanillesuiker]] en het snufje [[zout]] op een hoge stand tot ze super luchtig en licht van kleur zijn (ongeveer 3-5 minuten).
+2. Klop de [[ei|eieren]], [[eidooier|eigeel]], [[basterdsuiker]], [[vanillesuiker]] en het snufje [[zout]] op een hoge stand tot ze super luchtig en licht van kleur zijn (ongeveer 3-5 minuten).
 3. Laat de chocolade-[[boter]]mix een paar minuten afkoelen en voeg deze daarna toe aan het eiermengsel. Schep voorzichtig door met een spatel (gebruik de garde niet meer).
 4. Zeef de [[bloem]] en schep deze in twee keer voorzichtig door het beslag.
 5. Giet het beslag in 5 vormpjes (aardewerken bakjes, metalen of glazen hittebestendige kopjes).

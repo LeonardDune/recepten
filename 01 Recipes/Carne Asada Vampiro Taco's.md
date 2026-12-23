@@ -42,7 +42,7 @@ tags:
 - 2 teentjes [[knoflook]]
 - 120 ml [[koriander]], stelen en blaadjes
 - 1 el [[limoensap]] (ca. ½ limoen)
-- 1 tl [[koosjer zout]], plus extra naar smaak
+- 1 tl [[zout|koosjer zout]], plus extra naar smaak
 
 **Guacamole**
 - 2 grote rijpe [[avocado|avocado's]]
@@ -51,18 +51,18 @@ tags:
 - 60 ml gehakte [[koriander]]
 - ¼ kleine [[witte ui]], fijn gesnipperd
 - 1 el [[limoensap]], plus extra naar smaak
-- ½ tl [[koosjer zout]], plus extra naar smaak
+- ½ tl [[zout|koosjer zout]], plus extra naar smaak
 
 **Carne asada**
-- 675–900 g [[sirloin biefstuk]], in kleine stukjes gesneden
+- 675–900 g [[biefstuk|sirloin biefstuk]], in kleine stukjes gesneden
 - 1 el [[olijfolie]]
 - 1 el [[sojasaus]]
-- 1 tl [[koosjer zout]]
+- 1 tl [[zout|koosjer zout]]
 - 1 tl [[knoflookpoeder]]
 - 1 tl [[uienpoeder]]
-- ½ tl [[zwarte peper]]
-- ¼ tl [[gerookt paprikapoeder]]
-- ¼ tl [[gemalen komijn]]
+- ½ tl [[peper|zwarte peper]]
+- ¼ tl [[gerookte paprikapoeder]]
+- ¼ tl [[djinten|gemalen komijn]]
 - ¼ tl [[chilipoeder]]
 
 **Taco's**
@@ -73,9 +73,9 @@ tags:
 
 ## Bereiding
 
-1. **Salsa verde:** Leg de [[tomatillo|tomatillo's]], [[jalapeño|jalapeños]] en [[knoflook]] op een bakplaat. Rooster 10 minuten direct onder de grill, halverwege omdraaien, tot de tomatillo's en pepers geblakerd zijn. Doe samen met [[witte ui]], [[koriander]], [[limoensap]] en [[koosjer zout]] in een blender en blend glad. Zet apart.
-2. **Guacamole:** Snijd de [[avocado|avocado's]] doormidden, verwijder de pit en schep het vruchtvlees in een kom. Prak tot gewenste consistentie. Roer [[koriander]], tomaat, [[witte ui]], [[limoensap]], [[jalapeño]] en [[koosjer zout]] erdoor. Pas kruiding aan naar smaak. Zet apart.
-3. **Carne asada:** Meng de stukjes [[sirloin biefstuk]] in een kom met [[olijfolie]], [[sojasaus]] en alle kruiden tot het vlees goed bedekt is. Bak in een grote koekenpan op middelhoog vuur, af en toe roerend, tot de vleessappen verdampt zijn en het vlees begint te karamelliseren, ca. 8–10 minuten. Zet apart.
+1. **Salsa verde:** Leg de [[tomatillo|tomatillo's]], [[jalapeño|jalapeños]] en [[knoflook]] op een bakplaat. Rooster 10 minuten direct onder de grill, halverwege omdraaien, tot de tomatillo's en pepers geblakerd zijn. Doe samen met [[witte ui]], [[koriander]], [[limoensap]] en [[zout|koosjer zout]] in een blender en blend glad. Zet apart.
+2. **Guacamole:** Snijd de [[avocado|avocado's]] doormidden, verwijder de pit en schep het vruchtvlees in een kom. Prak tot gewenste consistentie. Roer [[koriander]], tomaat, [[witte ui]], [[limoensap]], [[jalapeño]] en [[zout|koosjer zout]] erdoor. Pas kruiding aan naar smaak. Zet apart.
+3. **Carne asada:** Meng de stukjes [[biefstuk|sirloin biefstuk]] in een kom met [[olijfolie]], [[sojasaus]] en alle kruiden tot het vlees goed bedekt is. Bak in een grote koekenpan op middelhoog vuur, af en toe roerend, tot de vleessappen verdampt zijn en het vlees begint te karamelliseren, ca. 8–10 minuten. Zet apart.
 4. **Samenstellen:** Verhit in dezelfde pan 2–3 [[maïstortilla|maïstortilla's]] tegelijk op middelhoog vuur. Draai elke 1–2 minuten gedurende 10 minuten tot ze knapperig en goudbruin zijn. Strooi 60 ml geraspte [[oaxaca-kaas|kaas]] op elke tortilla en laat ca. 1 minuut smelten. Beleg met carne asada, een lepel salsa verde, een klodder guacamole, [[koriander]] en [[witte ui]]. Serveer direct.
 
 ## Notities

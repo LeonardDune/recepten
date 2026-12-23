@@ -38,31 +38,31 @@ tags:
 - 3 tenen [[knoflook]]
 - 5 cm verse [[gember]]
 - 2 cm verse [[kentjoer]] (of 1/2 theelepel [[kentjoer]]poeder)
-- 4-5 blaadjes [[djeroek poeroet]]
+- 4-5 blaadjes [[jeruk purut]]
 - 4 [[kemirinoten]]
-- 1 theelepel [[koenjit]]
+- 1 theelepel [[kurkuma|koenjit]]
 - 2 theelepels [[suiker]]
-- 2 stengels [[citroengras]]
+- 2 stengels [[sereh|citroengras]]
 - 1/2 [[komkommer]]
-- 2 [[tomaten]]
-- 2 [[chili pepers]]
+- 2 [[tomaat|tomaten]]
+- 2 [[chilipeper|chili pepers]]
 - 1 theelepel [[zout]]
-- 10 gram [[asem]] (tamarinde) uit een potje
+- 10 gram [[tamarinde|asem]] (tamarinde) uit een potje
 - [[frituurolie]]
 
 ## Bereiding
 1. Ontdooi de [[visfilet]]s en dep ze droog.
 2. Frituur de vis in een paar minuten gaar en laat uitlekken op keukenpapier.
-3. Wrijf de helft van de uien samen met [[knoflook]], [[gember]], [[kentjoer]], [[koenjit]], [[zout]], [[kemirinoten]] en [[suiker]] tot een boemboe.
+3. Wrijf de helft van de uien samen met [[knoflook]], [[gember]], [[kentjoer]], [[kurkuma|koenjit]], [[zout]], [[kemirinoten]] en [[suiker]] tot een boemboe.
 4. Schep het meeste olie uit de pan en laat een laag van ongeveer 2 eetlepels over.
-5. Bak de [[djeroek poeroet]] (citroenblaadjes) kort in de olie.
+5. Bak de [[jeruk purut]] (citroenblaadjes) kort in de olie.
 6. Voeg de gewreven boemboe toe en bak goed aan.
-7. Snij de [[komkommer]] in repen (met schil), de resterende uien in grove plakken, de [[chili pepers]] in rondjes en de [[tomaten]] in vieren.
-8. Voeg de uien, [[komkommer]], pepers en [[tomaten]] toe aan de pan.
-9. Sla het [[citroengras]] beurs, snij in drie stukken en voeg toe.
+7. Snij de [[komkommer]] in repen (met schil), de resterende uien in grove plakken, de [[chilipeper|chili pepers]] in rondjes en de [[tomaat|tomaten]] in vieren.
+8. Voeg de uien, [[komkommer]], pepers en [[tomaat|tomaten]] toe aan de pan.
+9. Sla het [[sereh|citroengras]] beurs, snij in drie stukken en voeg toe.
 10. Roer alles goed door en voeg 100 ml water toe.
-11. Laat aan de kook komen en schep de [[asem]] erbij.
-12. Laat 2 minuten rustig sudderen zodat de [[tomaten]] en [[komkommer]] een beetje zacht worden, maar niet te veel.
+11. Laat aan de kook komen en schep de [[tamarinde|asem]] erbij.
+12. Laat 2 minuten rustig sudderen zodat de [[tomaat|tomaten]] en [[komkommer]] een beetje zacht worden, maar niet te veel.
 13. Leg de gefrituurde vis in een schaal en schep de atjar met saus erover.
 
 ## Notities

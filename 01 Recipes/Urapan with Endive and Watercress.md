@@ -50,12 +50,12 @@ status: processed
 1. Giet heet water over de [[taugé]].
 2. Kook de [[andijvie]] (in stukken gesneden) een paar minuten. Het moet knapperig blijven.
 3. Snijd de gewassen [[waterkers]] (of [[veldsla]]) in stukken.
-4. Rasp de [[kokos]]. Als je [[kokos]]poeder gebruikt, los dan [[santen]] ([[kokos]]room) op in water en meng dit door het [[kokos]]poeder.
+4. Rasp de [[kokosrasp|kokos]]. Als je [[kokosrasp|kokos]]poeder gebruikt, los dan [[santen]] ([[kokosrasp|kokos]]room) op in water en meng dit door het [[kokosrasp|kokos]]poeder.
 5. Wrijf uien, sambal, Kaempferia galanga, asem en [[zout]] samen tot een pasta (bumbu). Dit kan met een vijzel of blender.
-6. Meng de kruidenpasta met de geraspte [[kokos]].
+6. Meng de kruidenpasta met de geraspte [[kokosrasp|kokos]].
 7. Kook de [[andijvie]] kort: breng water aan de kook en leg de fijngehakte [[andijvie]] er een minuut in. Spoel daarna af met koud water en laat uitlekken.
 8. Meng de [[andijvie]] met de [[veldsla]] en [[taugé]].
-9. Voeg het [[kokos]]mengsel toe en serveer direct.
+9. Voeg het [[kokosrasp|kokos]]mengsel toe en serveer direct.
 
 ## Notities
 

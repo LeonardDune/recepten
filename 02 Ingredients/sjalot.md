@@ -6,6 +6,12 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - sjalotten
+  - sjalotje
+  - sjalotjes
+  - shallot
+  - shallots
 ---
 
 ## Eigenschappen

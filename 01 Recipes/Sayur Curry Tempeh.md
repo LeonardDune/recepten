@@ -43,14 +43,14 @@ status: processed
 - 1/4 blok [[santen]] (kokosroom)
 - 5 eetlepels gehakte uien
 - 3 gehakte teentjes [[knoflook]]
-- 1,5 theelepel [[sambal ulek]]
+- 1,5 theelepel [[sambal oelek]]
 - 1,5 theelepel [[laos]] (galangal)
 - 1,5 theelepel [[kurkuma]]
 - 1,5 theelepel [[gemberpoeder]]
-- 2 theelepels [[ketumbar]]
-- 1 theelepel [[jinten]]
-- 3 theelepels Javaanse suiker ([[gula jawa]])
-- 6 geroosterde [[kemiri]]'s
+- 2 theelepels [[ketoembar]]
+- 1 theelepel [[djinten]]
+- 3 theelepels Javaanse suiker ([[javaanse suiker|gula jawa]])
+- 6 geroosterde [[kemirinoten|kemiri]]'s
 - 2 eetlepels asemwater, gemaakt van asem ter grootte van 1 walnoot ([[tamarinde]])
 - [[zout]] naar smaak
 

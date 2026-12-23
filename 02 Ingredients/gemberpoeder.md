@@ -6,6 +6,12 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - gemalen gember
+  - ground ginger
+  - ginger powder
+  - djahé
+winkelnaam: gemalen gember
 ---
 
 ## Eigenschappen

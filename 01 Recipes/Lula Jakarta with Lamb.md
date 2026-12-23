@@ -41,7 +41,7 @@ status: processed
 - 1/4 liter [[water]]
 - 1 eetlepel gehakte ui
 - 1 theelepel [[koriander]]
-- 1/2 theelepel [[komijn]]
+- 1/2 theelepel [[djinten|komijn]]
 - 1/2 theelepel [[terasi]]
 - 1 theelepel [[javaanse suiker]]
 - 1 [[salamblad]]
@@ -51,7 +51,7 @@ status: processed
 ## Bereiding
 1. Snijd het vlees in blokjes.
 2. Los de [[santen]] op in 5 eetlepels warm [[water]].
-3. Wrijf ui, [[koriander]], [[komijn]], [[terasi]], suiker, [[zout]] en [[peper]] samen fijn (in een vijzel of blender).
+3. Wrijf ui, [[koriander]], [[djinten|komijn]], [[terasi]], suiker, [[zout]] en [[peper]] samen fijn (in een vijzel of blender).
 4. Meng het vlees door de [[kokosrasp]] en kneed dit goed door.
 5. Bak het vlees in de [[boter]] aan.
 6. Voeg de opgeloste [[santen]] en het [[salamblad]] toe.

@@ -47,7 +47,7 @@ status: processed
 - zout
 
 ## Bereiding
-1. Wrijf de helft van de uien, alle [[knoflook]], de [[ketoembar]], [[djinten]], [[koenjit]] en [[gemberpoeder]] tot een brij.
+1. Wrijf de helft van de uien, alle [[knoflook]], de [[ketoembar]], [[djinten]], [[kurkuma|koenjit]] en [[gemberpoeder]] tot een brij.
 2. Fruit de kruidenbrij in de [[olie]].
 3. Snijd het vlees in dobbelstenen en meng het door de bakkende kruiden.
 4. Bak het vlees ongeveer 5 minuten mee met de kruiden.

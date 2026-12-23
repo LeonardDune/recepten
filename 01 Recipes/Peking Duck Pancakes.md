@@ -40,7 +40,7 @@ status: processed
 - [[komkommer]]
 - [[lente-ui]]tjes
 - [[chilipeper]]
-- [[hoisin saus]]
+- [[hoisinsaus]]
 - [[pruimensaus]]
 
 ## Bereiding
@@ -53,7 +53,7 @@ status: processed
 7. Wanneer alle pannenkoekjes zijn uitgerold, stoom ze nog 3-5 minuten extra.
 8. Haal de pannenkoekjes onmiddellijk van het vuur en scheid ze voorzichtig één voor één van elkaar. Leg ze op een bord of terug in het mandje.
 9. Snijd [[komkommer]] en [[lente-ui]]tjes in lange dunne reepjes.
-10. Schep een theelepel [[pruimensaus]] op een pannenkoekje, voeg eendenreepjes, [[komkommer]], [[lente-ui]] en [[chilipeper]] toe, en besprenkel met [[hoisin saus]] of [[pruimensaus]]. Rol het pannenkoekje op en serveer.
+10. Schep een theelepel [[pruimensaus]] op een pannenkoekje, voeg eendenreepjes, [[komkommer]], [[lente-ui]] en [[chilipeper]] toe, en besprenkel met [[hoisinsaus]] of [[pruimensaus]]. Rol het pannenkoekje op en serveer.
 
 ## Notities
 

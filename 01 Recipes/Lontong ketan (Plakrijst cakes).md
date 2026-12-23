@@ -36,15 +36,15 @@ status: processed
 
 ## Ingrediënten
 - 1/2 liter [[rijst]]
-- 2 eetlepels [[ketan]] (kleefrijst)
+- 2 eetlepels [[kleefrijst|ketan]] (kleefrijst)
 - 1 1/2 liter [[water]]
 - 1/2 theelepel [[zout]]
-- [[citroengras]] (optioneel)
+- [[sereh|citroengras]] (optioneel)
 - [[bananenblad]] of plasticfolie (voor de vorm)
 
 ## Bereiding
-1. Was de [[rijst]] gemengd met de [[ketan]] 2 keer.
-2. Breng de [[rijst]] met het [[water]] en een halve theelepel [[zout]] aan de kook. Voeg optioneel [[citroengras]] toe.
+1. Was de [[rijst]] gemengd met de [[kleefrijst|ketan]] 2 keer.
+2. Breng de [[rijst]] met het [[water]] en een halve theelepel [[zout]] aan de kook. Voeg optioneel [[sereh|citroengras]] toe.
 3. Draai zodra de [[rijst]] kookt het vuur laag en gebruik een warmteverdeler. Laat de [[rijst]] met de deksel op de pan nog 20 minuten zachtjes sudderen totdat al het [[water]] is opgenomen.
 4. De [[rijst]] moet zeer gaar zijn en de korrels mogen stuk koken.
 5. Was een [[bananenblad]], overgiet het met heet [[water]] zodat het gaat glimmen, en leg het in een schaal van ongeveer 5 centimeter diep. Je kunt ook plasticfolie gebruiken.

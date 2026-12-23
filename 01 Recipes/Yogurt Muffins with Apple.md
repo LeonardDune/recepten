@@ -35,7 +35,7 @@ status: processed
 ## Ingrediënten
 - 250 gram [[zelfrijzend bakmeel]]
 - 250 gram halfvolle [[yoghurt]]
-- 3 [[eieren]]
+- 3 [[ei|eieren]]
 - 150 gram witte [[basterdsuiker]]
 - 70 gram echte [[boter]]
 - 2 kleine rode [[appel]]s of 1 grote
@@ -47,7 +47,7 @@ status: processed
 1. Smelt de [[boter]] op laag vuur.
 2. Snijd de twee [[appel]]s in vieren en snijd ze in stukjes van 2 cm.
 3. Meng de [[appel]]stukjes met een eetlepel donkere [[bruine basterdsuiker]].
-4. Klop [[eieren]], suiker en [[zout]] samen met een garde.
+4. Klop [[ei|eieren]], suiker en [[zout]] samen met een garde.
 5. Voeg de [[kaneel]] toe.
 6. Voeg de gesmolten [[boter]] toe aan het eier-suikermengsel en roer met de garde.
 7. Voeg de [[yoghurt]] toe en roer door.

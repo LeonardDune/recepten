@@ -37,18 +37,18 @@ tags:
 - 1/6 blok [[santen]] (kokosroom)
 - 2 eetlepels [[olie]]
 - 1/4 liter [[water]]
-- 5 eetlepels gehakte [[uien]]
+- 5 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]] (chilisalsa met garnalenpasta)
-- 5 geroosterde [[kemiri]] noten (kemirinoten)
+- 5 geroosterde [[kemirinoten|kemiri]] noten (kemirinoten)
 - 1 theelepel [[gemberpoeder]]
 - 1 stengel [[sereh]] (citroengras)
 - sap van 1 [[citroen]]
 
 ## Bereiding
 1. Snijd de [[kip]] in grote stukken.
-2. Wrijf de [[uien]], [[knoflook]], [[sambal terasi]], geroosterde [[kemiri]]noten en [[gemberpoeder]] samen tot een pasta.
-3. Bak de pasta in de [[olie]] tot de [[uien]] geel zijn.
+2. Wrijf de [[ui|uien]], [[knoflook]], [[sambal terasi]], geroosterde [[kemirinoten|kemiri]]noten en [[gemberpoeder]] samen tot een pasta.
+3. Bak de pasta in de [[olie]] tot de [[ui|uien]] geel zijn.
 4. Voeg 1/4 liter kokend [[water]] en de [[sereh]] toe.
 5. Laat de stukken [[kip]] in dit mengsel sudderen tot ze half gaar zijn.
 6. Voeg de [[santen]] toe en laat sudderen tot de saus is ingekookt en de [[kip]] gaar is.

@@ -42,7 +42,7 @@ status: processed
 - 2 chopped cloves of garlic
 - 1 teaspoon of [[sambal terasi]]
 - 1 teaspoon of galangal
-- 4 tablespoons of [[asemwater]] (tamarind water, made from a piece of asem the size of two walnuts)
+- 4 tablespoons of [[tamarinde|asemwater]] (tamarind water, made from a piece of asem the size of two walnuts)
 - 1 teaspoon of Javanese sugar
 - 1 salam leaf (or bay leaf)
 - salt

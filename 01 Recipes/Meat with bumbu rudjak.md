@@ -50,8 +50,8 @@ status: processed
 - salt
 
 ## Bereiding
-1. Rooster 4 candlenuts ([[kemirie]]s) in een droge pan.
-2. Wrijf uien, [[knoflook]], sambal, geroosterde [[kemirie]]s, [[galangal]], suiker en wat [[zout]] samen tot een pasta in de cobek.
+1. Rooster 4 candlenuts ([[kemirinoten|kemirie]]s) in een droge pan.
+2. Wrijf uien, [[knoflook]], sambal, geroosterde [[kemirinoten|kemirie]]s, [[laos]], suiker en wat [[zout]] samen tot een pasta in de cobek.
 3. Bak de bumbu (pasta) in de [[olie]] in een pan.
 4. Voeg het vlees toe en bak het kort mee, roer goed zodat alles goed bedekt is.
 5. Voeg het [[water]], de [[santen]] en de [[sereh]] toe.

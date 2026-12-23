@@ -33,7 +33,7 @@ status: processed
 
 ## Ingrediënten
 - 2 dl [[bouillon]]
-- 2 [[sjalotten]]
+- 2 [[sjalot|sjalotten]]
 - 2 teentjes [[knoflook]]
 - 2 eetlepels [[tomatenpuree]]
 - 1 theelepel [[gemberpoeder]]
@@ -43,7 +43,7 @@ status: processed
 - 1/2 eetlepel [[maizena]]
 
 ## Bereiding
-1. Hak de [[sjalotten]] en de [[knoflook]] samen fijn en bak ze op in de [[olie]].
+1. Hak de [[sjalot|sjalotten]] en de [[knoflook]] samen fijn en bak ze op in de [[olie]].
 2. Voeg de [[gemberpoeder]] toe, de [[tomatenpuree]], de [[bouillon]] en de [[azijn]].
 3. Bind het sausje met de [[maizena]] en roer er de [[bakgember]] doorheen.
 4. Laat de saus een minuutje pruttelen zodat het verder indikt.

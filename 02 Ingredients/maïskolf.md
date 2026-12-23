@@ -2,10 +2,14 @@
 title: maïskolf
 tags:
   - ingredient
-category: 
+category: groente
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - maiskolven
+  - maïskolven
+  - corn on the cob
 ---
 
 ## Eigenschappen

@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - celery stalk
+  - celery stalks
+  - celery stick
 ---
 
 ## Eigenschappen

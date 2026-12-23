@@ -41,7 +41,7 @@ status: processed
 - sap van 1 [[citroen]]
 - 5 eetlepels gehakte ui
 - 2 gehakte [[knoflook]]teentjes
-- 2 theelepels [[sambal ulek]]
+- 2 theelepels [[sambal oelek]]
 - 2 theelepels [[javaanse suiker]]
 - 3 eetlepels [[sojasaus]]
 - 1 eetlepel gehakte [[selderij]]

@@ -42,11 +42,11 @@ status: processed
 - 1 eetlepel [[oestersaus]]
 - 1 eetlepel zoute [[sojasaus]] (Kikkoman) of zoete [[sojasaus]] (kecap manis)
 - handvol fijngehakte [[peterselie]]
-- 1/2 theelepel [[zwarte peper]]
+- 1/2 theelepel [[peper|zwarte peper]]
 
 ## Bereiding
 1. Snijd de [[garnalen]], [[knoflook]] (4 teentjes) en [[peterselie]] zeer fijn.
-2. Voeg een eetlepel [[oestersaus]] toe en 1/2 theelepel [[zwarte peper]]. Als je geen [[oestersaus]] hebt, kun je ook Aziatische vissaus gebruiken (gebruik dan 1/2 eetlepel).
+2. Voeg een eetlepel [[oestersaus]] toe en 1/2 theelepel [[peper|zwarte peper]]. Als je geen [[oestersaus]] hebt, kun je ook Aziatische vissaus gebruiken (gebruik dan 1/2 eetlepel).
 3. Voeg een eetlepel [[sojasaus]] toe. Gebruik Kikkoman voor een hartigere pangsit, of zoete [[sojasaus]] (ketjap ABC) voor een zoetere variant.
 4. Meng alles goed door elkaar.
 5. Leg een volle theelepel vulling in het midden van een deegvelletje en vouw het dicht.

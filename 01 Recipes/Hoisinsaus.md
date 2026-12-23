@@ -39,7 +39,7 @@ status: processed
 - 6 eetlepels donkerbruine [[basterdsuiker]]
 - 3 eetlepels [[water]]
 - 3 eetlepels [[sojasaus]] (kikkoman – zoute Japanse ketjap)
-- 2 eetlepels [[witte-wijnazijn]] (of rijstwijnazijn)
+- 2 eetlepels [[witte wijnazijn]] (of rijstwijnazijn)
 - 2 eetlepels [[honing]]
 - 4 theelepels [[mirin]] (Japanse kookwijn)
 - 1 theelepel [[chilisaus]] (Thaise zoete [[chilisaus]])

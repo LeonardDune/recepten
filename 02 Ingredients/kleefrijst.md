@@ -6,6 +6,12 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - ketan
+  - ketan rijst
+  - ketanrijst
+  - sticky rice
+  - glutinous rice
 ---
 
 ## Eigenschappen

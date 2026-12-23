@@ -32,7 +32,7 @@ tags:
 > Ba pao (ook wel bakpao of baozi) zijn gestoomde Aziatische broodjes gemaakt van een luchtig deeg met zowel gist als bakpoeder. Dit recept geeft een gladder en luchtiger deeg dan traditionele recepten en is klaar in ongeveer 1 uur en 45 minuten inclusief rijstijd. De broodjes kunnen gevuld worden met gehakt, vis, tempeh of paddenstoelen, of leeg gelaten worden als witte broodjes.
 
 ## Ingrediënten
-- 400 gram [[ba pao meel]] (Red Lotus Special Flour) of gewoon fijngemalen bloem
+- 400 gram [[bapaomeel]] (Red Lotus Special Flour) of gewoon fijngemalen bloem
 - 210 ml lauwwarm [[water]]
 - 50 gram [[suiker]]
 - 50 gram [[margarine]]

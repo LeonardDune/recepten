@@ -6,6 +6,12 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - mais
+  - maiskorrels
+  - maïskorrels
+  - corn
+  - sweetcorn
 ---
 
 ## Eigenschappen

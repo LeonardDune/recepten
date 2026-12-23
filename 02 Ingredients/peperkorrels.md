@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - zwarte peperkorrels
+  - peppercorns
+  - black peppercorns
 ---
 
 ## Eigenschappen

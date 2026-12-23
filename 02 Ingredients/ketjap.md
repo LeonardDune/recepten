@@ -3,6 +3,10 @@ type: ingredient
 tags:
   - ingredient
   - cuisine/indonesisch
+aliases:
+  - kecap
+  - ketjap voor het serveren
+winkelnaam: ketjap manis
 ---
 
 # Ketjap

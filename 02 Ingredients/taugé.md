@@ -6,6 +6,12 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - taoge
+  - tauge
+  - taogé
+  - bean sprouts
+  - beansprouts
 ---
 
 ## Eigenschappen
