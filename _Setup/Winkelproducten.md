@@ -32,6 +32,7 @@ Bijgehouden door de weekmenu-app. Hier wijzigen heeft geen effect; kies producte
 | kippenbouillon | Picnic | Kippenbouillon | 12 blokjes | s1016967 | voorgesteld |
 | knoflook | Picnic | Bio knoflook | 150 gram | s1015456 | voorgesteld |
 | kokosmeel | Picnic | Bio kokosmeel | 400 gram | s1006151 | voorgesteld |
+| kokosrasp | Supermarkt Mittal | Tropical Pure Kokosmelk 400ml | 400 ml | 1492 | zelf gekozen |
 | komkommer | Picnic | Bio komkommer | 1 stuk | s1015473 | voorgesteld |
 | koolsalade mix | Picnic | Koolmix | 150 gram | s1170736 | zelf gekozen |
 | koriander | Picnic | Koriander | 15 gram | s1000060 | voorgesteld |
