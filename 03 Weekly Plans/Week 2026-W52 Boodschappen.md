@@ -13,9 +13,14 @@ app: weekmenu
 
 ---
 
+**Zelf toegevoegd**
+
+- [ ] chips
+
 **Groente en fruit**
 
 - [ ] [[aubergine]] (1)
+- [ ] [[bier]]
 - [ ] [[doperwt]] (1,8 kg)
 - [ ] [[gele paprika]] (1)
 - [ ] [[knoflook]] (3 tl + 2 tenen)
