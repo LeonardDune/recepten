@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sambal-goreng-green-beans-with-shrimps/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: garnalen
+method: stoven
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

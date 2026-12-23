@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/457-smoor-with-aubergines-or-egg-plant/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: groente
+method: stoven
+time_total: 20
+time_estimated: true
 rating:
 tried: false
 tags:

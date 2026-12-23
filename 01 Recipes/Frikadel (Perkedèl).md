@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/frikadel-perkedel-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: gehakt
+method: bakken
+time_total: 75
+time_estimated: true
 rating:
 tried: false
 tags:

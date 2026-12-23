@@ -5,6 +5,8 @@ date_added: 2026-05-20
 status: processed
 cuisine: mexicaans
 course: hoofdgerecht
+main_ingredient: rund
+method: grillen
 servings: 4
 time_prep: 30 min
 time_cook: 30 min

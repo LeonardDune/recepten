@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/tjendol/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: bloem en deeg
+method: stoven
+time_total: 55
+time_estimated: true
 rating:
 tried: false
 tags:

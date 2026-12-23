@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/bruschetta-recept-toscanini/"
 date_added: 2026-06-16
 cuisine: fusion
 course: hoofdgerecht
+main_ingredient: kip
+method: oven
 servings: 2
 time_prep: "15 min"
 time_cook: "35 min"

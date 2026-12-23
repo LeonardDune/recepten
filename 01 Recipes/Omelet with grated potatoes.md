@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/omelet-with-grated-potatoes/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: ei
+method: koud bereid
+time_total: 15
+time_estimated: true
 rating:
 tried: false
 tags:

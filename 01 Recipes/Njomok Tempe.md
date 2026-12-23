@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/njomok-tempe/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: tofu en tempeh
+method: stoven
+time_total: 95
+time_estimated: true
 rating:
 tried: false
 tags:

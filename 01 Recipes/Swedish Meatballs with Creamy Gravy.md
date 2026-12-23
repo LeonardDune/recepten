@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/famous-dishes-from-around-the-world/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: gehakt
+method: stoven
+time_total: 55
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/varkentje-rund-bapao/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: gehakt
+method: stomen
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -4,6 +4,10 @@ source: "https://www.culy.nl/recepten/fruitschelpen-moederdag/"
 date_added: 2026-05-08
 cuisine: internationaal
 course: hoofdgerecht
+main_ingredient: vis
+method: oven
+time_total: 25
+time_estimated: true
 rating:
 tried: false
 tags:

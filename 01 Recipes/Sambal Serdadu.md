@@ -5,10 +5,13 @@ source: "https://pisangsusu.com/26-sambal-serdadu/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: saus
+main_ingredient: groente
+method: stoven
 servings: 4
 time_prep:
 time_cook: "20 min"
-time_total:
+time_total: 15
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/150-gangsa-bandjarmasin-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: rund
+method: stoven
+time_total: 280
+time_estimated: true
 rating:
 tried: false
 tags:

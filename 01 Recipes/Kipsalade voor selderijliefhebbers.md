@@ -5,6 +5,8 @@ date_added: 2026-05-26
 status: processed
 cuisine: Amerikaans
 course: lunch
+main_ingredient: kip
+method: oven
 servings: 4
 time_prep: 15 minuten
 time_cook: 45 minuten

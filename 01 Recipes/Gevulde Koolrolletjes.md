@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/gevulde-koolrolletjes/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: gehakt
+method: oven
+time_total: 60
+time_estimated: true
 rating:
 tried: false
 tags:

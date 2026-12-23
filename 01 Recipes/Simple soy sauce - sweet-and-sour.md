@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/461-simple-soy-sauce/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: fruit
+method: koud bereid
+time_total: 10
+time_estimated: true
 rating:
 tried: false
 tags:

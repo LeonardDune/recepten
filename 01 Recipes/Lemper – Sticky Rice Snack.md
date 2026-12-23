@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/lemper-sticky-rice-snack/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: rijst
+method: stomen
+time_total: 145
+time_estimated: true
 rating:
 tried: false
 tags:

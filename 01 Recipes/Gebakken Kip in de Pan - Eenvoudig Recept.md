@@ -4,6 +4,8 @@ source: "https://www.chinasichuanfood.com/chinese-pan-fried-chicken/"
 date_added: 2026-05-27
 cuisine: chinees
 course: hoofdgerecht
+main_ingredient: kip
+method: bakken
 servings: 2
 time_prep: "10 min"
 time_cook: "25 min"

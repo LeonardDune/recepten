@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/ube-drankje-ube-frappe-met-kokos/"
 date_added: 2026-06-13
 cuisine: amerikaans
 course: salade
+main_ingredient: groente
+method: oven
 servings: 4
 time_prep: "20 min"
 time_cook: "10 min"

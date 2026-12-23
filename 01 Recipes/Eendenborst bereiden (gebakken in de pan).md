@@ -4,6 +4,8 @@ source: ""
 date_added: 2026-06-27
 cuisine: internationaal
 course: hoofdgerecht
+main_ingredient: eend
+method: bakken
 servings: 2
 time_prep: "10 min"
 time_cook: "20 min"

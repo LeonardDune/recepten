@@ -2,6 +2,10 @@
 title: "Red Thai curry crispy chicken tacos"
 source: "https://www.culy.nl/recepten/wentelteefjes-met-pandan-en-kokos/"
 date_added: 2026-05-14
+main_ingredient: kip
+method: bakken
+time_total: 25
+time_estimated: true
 tags:
   - recipe
   - tacos

@@ -5,6 +5,8 @@ date_added: 2026-04-20
 status: processed
 cuisine: spaans
 course: hoofdgerecht
+main_ingredient: schaal- en schelpdieren
+method: koken
 servings: 2
 time_prep: 10
 time_cook: 20

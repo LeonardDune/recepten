@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/terancam-salad-with-radish-and-kencur/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: groente
+method: koud bereid
+time_total: 25
+time_estimated: true
 rating:
 tried: false
 tags:

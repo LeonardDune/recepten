@@ -5,6 +5,8 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: dessert
+main_ingredient: rijst
+method: stomen
 servings: 4
 time_prep: 10
 time_cook: 30

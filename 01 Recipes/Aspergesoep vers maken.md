@@ -5,6 +5,8 @@ source: https://www.leukerecepten.nl/recepten/aspergesoep/
 date_added: 2026-04-11
 cuisine: nederlands
 course: voorgerecht
+main_ingredient: groente
+method: koken
 servings: 4
 time_prep: "15 min"
 time_cook: "30 min"

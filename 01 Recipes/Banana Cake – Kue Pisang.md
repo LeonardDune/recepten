@@ -5,6 +5,8 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: dessert
+main_ingredient: fruit
+method: bakken
 servings: 8
 time_prep: 20
 time_cook: 55

@@ -5,6 +5,8 @@ source: "https://www.culy.nl/recepten/paddenstoelensoep-orzo-recept-alison-roman
 date_added: 2026-04-13
 cuisine: mediterraan
 course: hoofdgerecht
+main_ingredient: paddenstoelen
+method: koken
 servings: 4
 time_prep: 10 min
 time_cook: 40 min

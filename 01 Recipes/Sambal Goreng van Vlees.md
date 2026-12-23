@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sambal-goreng-vlees/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: vlees
+method: stoven
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

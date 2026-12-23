@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/lemper/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: kip
+method: stomen
+time_total: 90
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -5,6 +5,8 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: condiment
+main_ingredient: groente
+method: koken
 servings: 8
 time_prep: 20
 time_cook: 10

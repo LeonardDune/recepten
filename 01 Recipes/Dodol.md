@@ -5,6 +5,8 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: snoep
+main_ingredient: kokos
+method: koken
 servings: 50
 time_prep: 10
 time_cook: 15

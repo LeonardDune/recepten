@@ -5,6 +5,8 @@ date_added: 2026-05-16
 status: processed
 cuisine: italiaans
 course: hoofdgerecht
+main_ingredient: rund
+method: bakken
 servings: 4
 time_prep: 10 min
 time_cook: 25 min

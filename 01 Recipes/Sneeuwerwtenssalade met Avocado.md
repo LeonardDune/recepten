@@ -5,6 +5,8 @@ date_added: 2026-06-07
 status: processed
 cuisine: internationaal
 course: salade
+main_ingredient: groente
+method: oven
 servings: 2
 time_prep: "25 min"
 time_cook: "10 min"

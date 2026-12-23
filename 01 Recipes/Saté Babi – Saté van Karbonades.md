@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/197-sate-babi-sate-van-varkensvlees/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: varken
+method: grillen
+time_total: 80
+time_estimated: true
 rating:
 tried: false
 tags:

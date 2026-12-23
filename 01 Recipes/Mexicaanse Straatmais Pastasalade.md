@@ -20,6 +20,8 @@ tags:
   - course/bijgerecht
 cuisine: mexicaans
 course: bijgerecht
+main_ingredient: pasta
+method: bakken
 servings: 8
 time_prep: 10 min
 time_cook: 20 min

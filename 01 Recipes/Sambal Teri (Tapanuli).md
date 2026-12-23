@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sambal-teri-tapanuli/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: vis
+method: bakken
+time_total: 15
+time_estimated: true
 rating:
 tried: false
 tags:

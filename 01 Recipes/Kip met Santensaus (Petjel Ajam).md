@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/298-kip-met-santensaus-petjel-ajam/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: kip
+method: koken
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

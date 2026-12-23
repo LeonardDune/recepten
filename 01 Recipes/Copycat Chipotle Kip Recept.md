@@ -4,6 +4,8 @@ source: "https://smittenkitchen.com/2026/06/strawberry-chiffon-shortcake-perfect
 date_added: 2026-06-22
 cuisine: mexicaans
 course: hoofdgerecht
+main_ingredient: kip
+method: oven
 servings: 6
 time_prep: "15 min"
 time_cook: "15 min"

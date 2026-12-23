@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/rijst-koken/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: rijst
+method: stomen
+time_total: 15
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -5,10 +5,13 @@ source: "https://pisangsusu.com/99-sayur-tumis-snow-peas-shrimps/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: garnalen
+method: wokken
 servings: 4
 time_prep:
 time_cook: "20 min"
-time_total:
+time_total: 20
+time_estimated: true
 rating:
 tried: false
 tags:

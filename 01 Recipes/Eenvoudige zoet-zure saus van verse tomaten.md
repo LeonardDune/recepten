@@ -4,6 +4,8 @@ source: "https://pisangsusu.com/eenvoudige-zoet-zure-saus/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: groente
+method: koken
 rating:
 tried: false
 servings: 4

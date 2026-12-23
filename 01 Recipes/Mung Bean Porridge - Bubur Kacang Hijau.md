@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/bubur-kacang-hijau-mung-bean-porridge/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: peulvruchten
+method: stoven
+time_total: 720
+time_estimated: true
 rating:
 tried: false
 tags:

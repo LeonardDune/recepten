@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/caponata-recept-aubergine-toscanini/"
 date_added: 2026-06-18
 cuisine: brits
 course: snack
+main_ingredient: bloem en deeg
+method: oven
 servings: 10 koekjes
 time_prep: "15 min"
 time_cook: "20-25 min"

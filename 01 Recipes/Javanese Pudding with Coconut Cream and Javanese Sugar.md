@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/558-javanese-pudding/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: dessert
+main_ingredient: fruit
+method: koken
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/gestoomde-kokos-broodjes/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: bloem en deeg
+method: stomen
+time_total: 20
+time_estimated: true
 rating:
 tried: false
 tags:

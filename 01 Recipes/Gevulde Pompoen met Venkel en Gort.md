@@ -4,6 +4,8 @@ source: "Gather – Gill Meller (Good Cook), p. 171"
 date_added: 2026-11-27
 cuisine: brits
 course: hoofdgerecht
+main_ingredient: groente
+method: oven
 servings: 2
 time_prep: 20 min
 time_cook: 1 uur 10 min

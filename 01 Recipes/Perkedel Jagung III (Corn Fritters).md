@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/perkedel-jagung-iii-corn-fritters/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: groente
+method: bakken
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

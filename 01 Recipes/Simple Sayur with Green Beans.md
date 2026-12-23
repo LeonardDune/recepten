@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/simple-sayur-green-beans/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: soep
+main_ingredient: groente
+method: bakken
+time_total: 20
+time_estimated: true
 rating:
 tried: false
 tags:

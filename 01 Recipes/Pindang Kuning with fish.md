@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/220-piendang-koening-fish/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: soep
+main_ingredient: vis
+method: stoven
+time_total: 50
+time_estimated: true
 rating:
 tried: false
 tags:

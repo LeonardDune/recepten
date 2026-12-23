@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/chocolade-dadels-gevuld/"
 date_added: 2026-06-17
 cuisine: amerikaans
 course: nagerecht
+main_ingredient: fruit
+method: oven
 servings: 12
 time_prep: "40 min"
 time_cook: "25 min"

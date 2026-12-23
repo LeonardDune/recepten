@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/mango-sago/"
 date_added: 2026-06-15
 cuisine: mexicaans
 course: soep
+main_ingredient: bloem en deeg
+method: koken
 servings: 4
 time_prep: "15 min"
 time_cook: "25 min"

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/cold-carrot-soup/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: soep
+main_ingredient: groente
+method: koud bereid
+time_total: 20
+time_estimated: true
 rating:
 tried: false
 tags:

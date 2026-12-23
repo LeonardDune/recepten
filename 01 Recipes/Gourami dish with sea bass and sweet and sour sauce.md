@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/gourami-dish-with-perch-and-sweet-and-sour-sauce
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: vis
+method: bakken
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

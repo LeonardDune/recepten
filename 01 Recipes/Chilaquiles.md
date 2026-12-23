@@ -16,6 +16,8 @@ tags:
 status: processed
 cuisine: mexicaans
 course: ontbijt
+main_ingredient: ei
+method: oven
 servings: 4
 time_prep: 15
 time_cook: 25

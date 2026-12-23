@@ -2,6 +2,10 @@
 title: "Sambal Goreng Hati (Lever)"
 source: "https://pisangsusu.com/sambal-goreng-hati-liver/"
 date_added: 2026-04-27
+main_ingredient: vlees
+method: stoven
+time_total: 30
+time_estimated: true
 tags:
   - recipe
   - indonesisch

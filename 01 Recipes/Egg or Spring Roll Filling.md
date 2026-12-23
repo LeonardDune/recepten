@@ -4,6 +4,8 @@ source: "https://pisangsusu.com/egg-spring-roll-filling/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: ei
+method: oven
 rating:
 tried: false
 servings: 4

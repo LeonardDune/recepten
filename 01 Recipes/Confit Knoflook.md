@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/bruschetta-recept-toscanini/"
 date_added: 2026-06-23
 cuisine: mediterraan
 course: bijgerecht
+main_ingredient: specerijen
+method: oven
 servings: 2
 time_prep: "10 min"
 time_cook: "1 uur 20 min"

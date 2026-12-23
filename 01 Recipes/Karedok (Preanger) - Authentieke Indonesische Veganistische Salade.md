@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/karedok-vegan-salad-with-peanut-dressing/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: groente
+method: koud bereid
+time_total: 20
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -4,6 +4,8 @@ source: "https://smittenkitchen.com/2026/06/snow-pea-salad-with-avocado/"
 date_added: 2026-06-12
 cuisine: chinees
 course: hoofdgerecht
+main_ingredient: varken
+method: stoven
 servings: 2
 time_prep: "20 min"
 time_cook: "2 min"

@@ -2,6 +2,10 @@
 title: "Pasta salade met gegrilde asperges, venkelzaad & citroen met krokante prosciutto"
 source: "https://www.culy.nl/recepten/poulet-de-bastogne-gebraden-kip-bijdendijk/"
 date_added: 2026-06-01
+main_ingredient: pasta
+method: koken
+time_total: 25
+time_estimated: true
 tags:
   - recipe
   - pastasalade

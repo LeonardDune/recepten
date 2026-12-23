@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/american-pancakes-recept-met-koffie/"
 date_added: 2026-06-14
 cuisine: mexicaans
 course: nagerecht
+main_ingredient: fruit
+method: koud bereid
 servings: 6
 time_prep: "10 min"
 time_cook: "0 min"

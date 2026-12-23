@@ -5,6 +5,8 @@ date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
 course: saus
+main_ingredient: specerijen
+method: koken
 servings: 4
 time_prep: 1
 time_cook: 3

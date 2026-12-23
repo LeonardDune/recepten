@@ -4,6 +4,8 @@ source: "delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 235"
 date_added: 2026-12-11
 cuisine: internationaal
 course: bijgerecht
+main_ingredient: groente
+method: grillen
 servings: 2-3 paprika's
 time_prep: 10 min (+ 20 min afkoelen)
 time_cook: 4 min

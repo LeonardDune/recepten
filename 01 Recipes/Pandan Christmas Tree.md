@@ -5,10 +5,13 @@ source:
 date_added: 2026-04-25
 cuisine: indonesisch
 course: dessert
+main_ingredient: bloem en deeg
+method: oven
 servings: 4
 time_prep:
 time_cook: "45 min"
-time_total:
+time_total: 120
+time_estimated: true
 rating:
 tried: false
 tags:

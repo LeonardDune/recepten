@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/semur-babi-ternate/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: varken
+method: stoven
+time_total: 50
+time_estimated: true
 rating:
 tried: false
 tags:

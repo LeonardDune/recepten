@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sambalpepernoten/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: bloem en deeg
+method: oven
+time_total: 55
+time_estimated: true
 rating:
 tried: false
 tags:

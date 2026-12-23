@@ -5,6 +5,8 @@ date_added: 2026-05-20
 status: processed
 cuisine: internationaal
 course: bijgerecht
+main_ingredient: groente
+method: grillen
 servings: 4
 time_prep: 15 min
 time_cook: 30 min

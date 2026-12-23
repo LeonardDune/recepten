@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sambal-lemon/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: fruit
+method: koken
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

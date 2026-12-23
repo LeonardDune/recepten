@@ -4,6 +4,8 @@ source: "delicious. hét groenteboek! (Fontaine Uitgevers), p. 68"
 date_added: 2026-11-27
 cuisine: internationaal
 course: voorgerecht
+main_ingredient: paddenstoelen
+method: stoven
 servings: 6
 time_prep: 15 min
 time_cook: 40 min

@@ -5,6 +5,8 @@ date_added: 2026-05-01
 status: processed
 cuisine: westers
 course: hoofdgerecht
+main_ingredient: peulvruchten
+method: stoven
 servings: 2
 time_prep: 15
 time_cook: 50

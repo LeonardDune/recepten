@@ -17,6 +17,8 @@ tags:
 status: processed
 cuisine: italiaans
 course: hoofdgerecht
+main_ingredient: pasta
+method: oven
 servings: 4
 time_prep: 30
 time_cook: 40

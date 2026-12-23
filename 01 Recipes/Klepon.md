@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/klepon-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: rijst
+method: koken
+time_total: 15
+time_estimated: true
 rating:
 tried: false
 tags:

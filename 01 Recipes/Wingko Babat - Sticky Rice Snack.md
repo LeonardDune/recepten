@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/wingko-babat-rice-snack/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: rijst
+method: oven
+time_total: 85
+time_estimated: true
 rating:
 tried: false
 tags:

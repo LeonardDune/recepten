@@ -4,6 +4,8 @@ source: "Gather – Gill Meller (Good Cook)"
 date_added: 2026-11-27
 cuisine: italiaans
 course: brood
+main_ingredient: varken
+method: oven
 servings: 1 brood
 time_prep: 30 min (+ 2 uur 45 min rijzen)
 time_cook: 40 min

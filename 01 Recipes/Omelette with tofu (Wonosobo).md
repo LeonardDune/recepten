@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/omelette-with-tofu-wonosobo/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: tofu en tempeh
+method: stoven
+time_total: 25
+time_estimated: true
 rating:
 tried: false
 tags:

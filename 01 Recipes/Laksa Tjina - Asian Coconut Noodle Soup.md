@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/517-laksa-tjina-indonesian-chinese/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: soep
+main_ingredient: noedels
+method: stoven
+time_total: 40
+time_estimated: true
 rating:
 tried: false
 tags:

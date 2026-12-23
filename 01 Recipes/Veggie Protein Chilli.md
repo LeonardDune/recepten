@@ -4,6 +4,8 @@ source: "https://www.bbcgoodfood.com/recipes/how-to-cook-salmon"
 date_added: 2026-05-09
 cuisine: internationaal
 course: hoofdgerecht
+main_ingredient: peulvruchten
+method: stoven
 rating:
 tried: false
 tags:

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sambal-teri-tapanoeli/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: vis
+method: wokken
+time_total: 20
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/zoet-zure-gembersaus-i/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: groente
+method: stoven
+time_total: 15
+time_estimated: true
 rating:
 tried: false
 tags:

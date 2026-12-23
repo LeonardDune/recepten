@@ -4,6 +4,8 @@ source: ""
 date_added: 2026-06-24
 cuisine: italiaans
 course: soep
+main_ingredient: groente
+method: stoven
 servings: 6
 time_prep: "15 min"
 time_cook: "35 min"

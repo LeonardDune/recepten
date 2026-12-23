@@ -5,10 +5,13 @@ source: "https://pisangsusu.com/44-sambal-goreng-tomaat/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: groente
+method: stoven
 servings: 4
 time_prep:
 time_cook:
-time_total:
+time_total: 20
+time_estimated: true
 rating:
 tried: false
 tags:

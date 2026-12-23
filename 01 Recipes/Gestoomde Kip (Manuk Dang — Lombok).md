@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/4303-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: condiment
+main_ingredient: kip
+method: stomen
+time_total: 220
+time_estimated: true
 rating:
 tried: false
 tags:

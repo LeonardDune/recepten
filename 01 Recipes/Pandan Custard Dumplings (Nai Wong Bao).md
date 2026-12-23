@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/pandan-custard-dumplings-nai-wong-bao-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: bloem en deeg
+method: stomen
+time_total: 110
+time_estimated: true
 rating:
 tried: false
 tags:

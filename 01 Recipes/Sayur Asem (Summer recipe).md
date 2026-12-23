@@ -5,10 +5,13 @@ source: "https://pisangsusu.com/103-sayur-asem-summer-recipe/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: soep
+main_ingredient: groente
+method: koken
 servings: 4
 time_prep:
 time_cook:
-time_total:
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

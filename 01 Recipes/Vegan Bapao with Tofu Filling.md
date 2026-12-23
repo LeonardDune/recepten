@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/vegan-bapao/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: tofu en tempeh
+method: stomen
+time_total: 60
+time_estimated: true
 rating:
 tried: false
 tags:

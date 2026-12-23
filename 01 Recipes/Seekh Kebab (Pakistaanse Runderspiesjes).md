@@ -4,6 +4,8 @@ source: ""
 date_added: 2026-06-24
 cuisine: pakistaans
 course: hoofdgerecht
+main_ingredient: rund
+method: grillen
 servings: 4
 time_prep: "20 min"
 time_cook: "10 min"

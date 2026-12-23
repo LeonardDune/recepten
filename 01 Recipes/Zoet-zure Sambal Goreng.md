@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/zoet-zure-sambal-goreng/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: kip
+method: stoven
+time_total: 20
+time_estimated: true
 rating:
 tried: false
 tags:

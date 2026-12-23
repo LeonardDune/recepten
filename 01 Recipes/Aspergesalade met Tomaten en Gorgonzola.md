@@ -4,6 +4,8 @@ source: "https://www.bbcgoodfood.com/recipes/bunuelos"
 date_added: 2026-05-28
 cuisine: italiaans
 course: bijgerecht
+main_ingredient: groente
+method: koken
 servings: 4
 time_prep: "10 min"
 time_cook: "5 min"

@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/pisang-susu-straatjournaal/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: brood
+main_ingredient: fruit
 rating:
 tried: false
 tags:

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/indische-bruine-bonensoep/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: soep
+main_ingredient: peulvruchten
+method: stoven
+time_total: 110
+time_estimated: true
 rating:
 tried: false
 tags:

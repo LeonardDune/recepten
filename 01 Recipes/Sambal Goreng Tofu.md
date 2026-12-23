@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sambal-goreng-tofu/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: tofu en tempeh
+method: bakken
+time_total: 85
+time_estimated: true
 rating:
 tried: false
 tags:

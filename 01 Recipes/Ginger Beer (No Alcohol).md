@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/ginger-beer/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: fruit
+method: koken
+time_total: 720
+time_estimated: true
 rating:
 tried: false
 tags:

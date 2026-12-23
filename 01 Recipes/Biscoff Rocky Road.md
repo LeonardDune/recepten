@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/sardines-op-toast/"
 date_added: 2026-06-23
 cuisine: brits
 course: nagerecht
+main_ingredient: chocolade
+method: koken
 servings: 16
 time_prep: "20 min"
 time_cook: "0 min"

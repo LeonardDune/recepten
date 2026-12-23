@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/garnalen-balletjes-perkedel-udang/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: garnalen
+method: bakken
+time_total: 25
+time_estimated: true
 rating:
 tried: false
 tags:

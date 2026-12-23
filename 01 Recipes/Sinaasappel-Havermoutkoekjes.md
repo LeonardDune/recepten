@@ -4,6 +4,8 @@ source: "Bakbijbel – Rutger van den Broek (Carrera Culinair)"
 date_added: 2026-11-27
 cuisine: internationaal
 course: koekjes
+main_ingredient: fruit
+method: oven
 servings: 30-35 koekjes
 time_prep: 20 min (+ 1 uur rusten)
 time_cook: 14 min

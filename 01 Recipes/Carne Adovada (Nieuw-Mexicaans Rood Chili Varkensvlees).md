@@ -4,6 +4,8 @@ source: "https://italianfoodforever.com/2026/06/summer-minestrone/"
 date_added: 2026-06-29
 cuisine: mexicaans
 course: hoofdgerecht
+main_ingredient: varken
+method: stoven
 servings: 6
 time_prep: "30 min"
 time_cook: "2 uur 15 min"

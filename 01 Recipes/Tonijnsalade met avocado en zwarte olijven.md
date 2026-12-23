@@ -4,6 +4,8 @@ source: "https://sophieglutenvrij.nl/tonijnsalade-met-avocado-en-zwarte-olijven/
 date_added: 2026-06-17
 cuisine: nl
 course: lunch
+main_ingredient: vis
+method: koud bereid
 servings: 2
 time_prep: "10 min"
 time_cook: "0 min"

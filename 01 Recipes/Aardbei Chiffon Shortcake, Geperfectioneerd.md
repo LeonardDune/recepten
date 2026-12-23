@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/caponata-recept-aubergine-toscanini/"
 date_added: 2026-06-19
 cuisine: amerikaans
 course: nagerecht
+main_ingredient: fruit
+method: oven
 servings: 10-12
 time_prep: "45 min"
 time_cook: "20-25 min"

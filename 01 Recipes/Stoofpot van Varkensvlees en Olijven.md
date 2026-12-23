@@ -4,6 +4,8 @@ source: "delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 40"
 date_added: 2026-12-11
 cuisine: spaans
 course: hoofdgerecht
+main_ingredient: varken
+method: oven
 servings: 4
 time_prep: 30 min
 time_cook: 1 uur 30 min

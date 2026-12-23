@@ -5,6 +5,8 @@ date_added: 2026-04-23
 status: processed
 cuisine: nigeriaans
 course: hoofdgerecht
+main_ingredient: aardappel
+method: stoven
 servings: 4
 time_prep: 15
 time_cook: 90

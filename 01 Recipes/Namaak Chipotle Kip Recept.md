@@ -4,6 +4,8 @@ source: "https://www.bbcgoodfood.com/recipes/rock-cakes"
 date_added: 2026-06-19
 cuisine: mexicaans
 course: hoofdgerecht
+main_ingredient: kip
+method: oven
 servings: 6-8
 time_prep: "15 min"
 time_cook: "10-12 min"

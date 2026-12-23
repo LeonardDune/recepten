@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/surinaamse-nasi-goreng/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: rijst
+method: wokken
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

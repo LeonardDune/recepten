@@ -5,6 +5,8 @@ date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
 course: hoofdgerecht
+main_ingredient: eend
+method: oven
 servings: 4
 time_prep: 30
 time_cook: 25

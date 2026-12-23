@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/mulgalgal-lamb-stew-with-garlic/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: lam
+method: stoven
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

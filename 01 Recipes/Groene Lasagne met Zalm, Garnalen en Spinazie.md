@@ -4,6 +4,8 @@ source: "Pastabijbel – Roberta Pagnier (Carrera Culinair), p. 235"
 date_added: 2026-12-11
 cuisine: italiaans
 course: hoofdgerecht
+main_ingredient: vis
+method: oven
 servings: 4
 time_prep: 1 uur 15 min
 time_cook: 25 min

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/mango-sticky-rice-springroll/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: dessert
+main_ingredient: rijst
+method: stomen
+time_total: 250
+time_estimated: true
 rating:
 tried: false
 tags:

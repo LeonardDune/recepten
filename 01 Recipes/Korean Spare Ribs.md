@@ -21,6 +21,8 @@ tags:
   - course/hoofdgerecht
 cuisine: koreaans
 course: hoofdgerecht
+main_ingredient: varken
+method: grillen
 servings: 4
 time_prep: 30 min
 time_cook: 50 min

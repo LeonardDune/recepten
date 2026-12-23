@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/raisin-bread-with-spices/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: brood
+main_ingredient: specerijen
+method: oven
+time_total: 195
+time_estimated: true
 rating:
 tried: false
 tags:

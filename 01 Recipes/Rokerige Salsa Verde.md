@@ -15,6 +15,8 @@ tags:
 status: processed
 cuisine: mexicaans
 course: saus
+main_ingredient: groente
+method: oven
 servings: 6
 time_prep: 5
 time_cook: 10

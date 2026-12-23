@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/pastel-chinese/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: varken
+method: oven
+time_total: 50
+time_estimated: true
 rating:
 tried: false
 tags:

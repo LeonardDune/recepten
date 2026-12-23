@@ -5,6 +5,8 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: brood
+main_ingredient: bloem en deeg
+method: stomen
 servings: 12
 time_prep: 20
 time_cook: 15

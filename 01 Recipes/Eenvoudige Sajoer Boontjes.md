@@ -5,10 +5,13 @@ source: "https://pisangsusu.com/90-eenvoudige-sajoer-boontjes/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: groente
+method: bakken
 servings: 4
 time_prep:
 time_cook: "15 min"
-time_total:
+time_total: 20
+time_estimated: true
 rating:
 tried: false
 tags:

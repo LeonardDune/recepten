@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/indonesian-cabbage-rolls/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: groente
+method: oven
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

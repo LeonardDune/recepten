@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/gagape-van-kip/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: kip
+method: stoven
+time_total: 55
+time_estimated: true
 rating:
 tried: false
 tags:

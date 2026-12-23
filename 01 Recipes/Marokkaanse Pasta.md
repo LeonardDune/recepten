@@ -4,6 +4,8 @@ source: "delicious. het kookboek! – Valli Little (Fontaine Uitgevers)"
 date_added: 2026-11-27
 cuisine: marokkaans
 course: hoofdgerecht
+main_ingredient: pasta
+method: bakken
 servings: 4
 time_prep: 5 min
 time_cook: 15 min

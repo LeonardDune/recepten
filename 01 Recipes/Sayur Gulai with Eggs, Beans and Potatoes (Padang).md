@@ -5,10 +5,13 @@ source: "https://pisangsusu.com/115-sayur-gulai-eggs/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: ei
+method: koken
 servings: 4
 time_prep:
 time_cook:
-time_total:
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

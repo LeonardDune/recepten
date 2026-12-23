@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/pisang-pangsit-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: dessert
+main_ingredient: fruit
+method: frituren
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

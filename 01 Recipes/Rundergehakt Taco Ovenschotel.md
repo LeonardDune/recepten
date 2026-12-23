@@ -15,6 +15,8 @@ tags:
 status: processed
 cuisine: mexicaans
 course: hoofdgerecht
+main_ingredient: gehakt
+method: oven
 servings: 6
 time_prep: 15
 time_cook: 30

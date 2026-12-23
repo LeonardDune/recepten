@@ -5,6 +5,8 @@ source: "https://www.bbcgoodfood.com/recipes/slow-cooker-buffalo-chicken"
 date_added: 2026-04-16
 cuisine: amerikaans
 course: hoofdgerecht
+main_ingredient: kip
+method: slowcooker
 servings: 4
 time_prep: "5 min"
 time_cook: "4 uur"

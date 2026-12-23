@@ -4,6 +4,10 @@ source: "https://www.culy.nl/recepten/fruitschelpen-moederdag/"
 date_added: 2026-05-06
 cuisine: mexicaans
 course: hoofdgerecht
+main_ingredient: kip
+method: stomen
+time_total: 105
+time_estimated: true
 rating:
 tried: false
 tags:

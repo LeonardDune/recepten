@@ -2,6 +2,10 @@
 title: "How to Cook Asparagus"
 source: "https://www.bbcgoodfood.com/recipes/tamales"
 date_added: 2026-05-09
+main_ingredient: groente
+method: oven
+time_total: 20
+time_estimated: true
 tags:
   - recipe
   - asperges

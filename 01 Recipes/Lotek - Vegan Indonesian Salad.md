@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/lotek-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: groente
+method: koken
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

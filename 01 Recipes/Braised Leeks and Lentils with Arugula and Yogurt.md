@@ -5,6 +5,8 @@ date_added: 2026-04-17
 status: processed
 cuisine: internationaal
 course: hoofdgerecht
+main_ingredient: peulvruchten
+method: oven
 servings: 4
 time_prep: 15
 time_cook: 55

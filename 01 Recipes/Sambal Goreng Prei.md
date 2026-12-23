@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sambal-goreng-prei/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: groente
+method: stoven
+time_total: 25
+time_estimated: true
 rating:
 tried: false
 tags:

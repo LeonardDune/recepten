@@ -17,6 +17,8 @@ tags:
   - course/hoofdgerecht
 cuisine: italiaans
 course: hoofdgerecht
+main_ingredient: rund
+method: bakken
 servings: 4
 time_prep: 10 min
 time_cook: 25 min

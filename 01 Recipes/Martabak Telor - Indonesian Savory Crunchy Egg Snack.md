@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/martabak-telor-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: ei
+method: frituren
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

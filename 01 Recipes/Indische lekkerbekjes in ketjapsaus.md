@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/213-lekkerbekjes-saus/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: vis
+method: stoven
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

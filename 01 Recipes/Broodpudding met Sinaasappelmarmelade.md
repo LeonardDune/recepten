@@ -4,6 +4,8 @@ source: "delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 60"
 date_added: 2026-12-11
 cuisine: brits
 course: nagerecht
+main_ingredient: fruit
+method: oven
 servings: 4
 time_prep: 35 min (+ 30 min intrekken)
 time_cook: 40 min

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/146-vlees-met-boemboe-bali/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: vlees
+method: stoven
+time_total: 40
+time_estimated: true
 rating:
 tried: false
 tags:

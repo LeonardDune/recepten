@@ -19,6 +19,8 @@ tags:
   - course/dessert
 cuisine: amerikaans
 course: dessert
+main_ingredient: fruit
+method: oven
 servings: 16
 time_prep: 30 min
 time_cook: 50 min

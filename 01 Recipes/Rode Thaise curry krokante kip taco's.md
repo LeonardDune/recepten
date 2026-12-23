@@ -5,6 +5,8 @@ date_added: 2026-05-16
 status: processed
 cuisine: thais
 course: hoofdgerecht
+main_ingredient: kip
+method: bakken
 servings: 2
 time_prep: 10 min
 time_cook: 15 min

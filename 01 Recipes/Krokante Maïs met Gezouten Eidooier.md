@@ -18,6 +18,8 @@ tags:
   - course/snack
 cuisine: chinees
 course: snack
+main_ingredient: groente
+method: frituren
 servings: 2
 time_prep: 10 min
 time_cook: 20 min

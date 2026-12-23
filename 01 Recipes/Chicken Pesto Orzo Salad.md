@@ -5,10 +5,13 @@ source: "https://www.bbcgoodfood.com/recipes/our-favourite-food-and-wine-pairing
 date_added: 2026-04-15
 cuisine: italiaans
 course: lunch
+main_ingredient: kip
+method: koken
 servings:
 time_prep:
 time_cook:
-time_total:
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 image:

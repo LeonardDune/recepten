@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/hoe-maak-je-pindasaus/"
 date_added: 2026-06-01
 cuisine: [italiaans]
 course: [voorgerecht, bijgerecht]
+main_ingredient: groente
+method: frituren
 servings: 4
 time_prep: "15 min"
 time_cook: "15 min"

@@ -4,6 +4,8 @@ source: "Pastabijbel – Roberta Pagnier (Carrera Culinair), p. 108"
 date_added: 2026-12-11
 cuisine: italiaans
 course: deeg
+main_ingredient: groente
+method: koud bereid
 servings: 4
 time_prep: 30 min
 time_cook: 0 min

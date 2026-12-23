@@ -5,10 +5,13 @@ source: "https://pisangsusu.com/22-peanut-sambal-chili-sauce/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: saus
+main_ingredient: pepers
+method: koud bereid
 servings: 4
 time_prep:
 time_cook:
-time_total:
+time_total: 10
+time_estimated: true
 rating:
 tried: false
 tags:

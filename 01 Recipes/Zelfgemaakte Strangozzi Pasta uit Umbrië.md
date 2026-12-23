@@ -2,6 +2,10 @@
 title: "Zelfgemaakte Strangozzi Pasta uit Umbrië"
 source: "https://www.culy.nl/recepten/mango-sago/"
 date_added: 2026-06-12
+main_ingredient: pasta
+method: stoven
+time_total: 50
+time_estimated: true
 tags:
   - recipe
   - zelfgemaakte pasta

@@ -5,6 +5,8 @@ date_added: 2026-05-27
 status: processed
 cuisine: Chinees
 course: hoofdgerecht
+main_ingredient: kip
+method: bakken
 servings: 2
 time_prep: 10 minuten
 time_cook: 25 minuten

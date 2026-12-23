@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/geroosterde-varkensvlees-repen/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: condiment
+main_ingredient: varken
+method: grillen
+time_total: 150
+time_estimated: true
 rating:
 tried: false
 tags:

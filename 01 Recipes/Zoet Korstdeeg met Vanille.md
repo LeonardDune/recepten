@@ -4,6 +4,8 @@ source: "delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 235"
 date_added: 2026-12-11
 cuisine: internationaal
 course: deeg
+main_ingredient: bloem en deeg
+method: koud bereid
 servings: 6 vormpjes van 12 cm of 1 taart van 25 cm
 time_prep: 10 min (+ 30 min rusten)
 time_cook: 0 min

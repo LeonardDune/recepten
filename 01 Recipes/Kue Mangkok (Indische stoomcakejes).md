@@ -4,6 +4,8 @@ source: "https://pisangsusu.com/video-how-to-make-kue-mangkok/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: dessert
+main_ingredient: bloem en deeg
+method: stomen
 rating:
 tried: false
 tags:

@@ -4,6 +4,7 @@ source: "https://www.culy.nl/recepten/marry-me-kip-gehaktbal-orzo/"
 date_added: 2026-05-29
 cuisine: italiaans-amerikaans
 course: hoofdgerecht
+main_ingredient: kip
 servings:
 time_prep:
 time_cook:

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/krab-a-la-pisang-susu/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: schaal- en schelpdieren
+method: koken
+time_total: 45
+time_estimated: true
 rating:
 tried: false
 tags:

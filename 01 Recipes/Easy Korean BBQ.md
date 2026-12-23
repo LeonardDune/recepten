@@ -4,6 +4,8 @@ source: "https://pisangsusu.com/easy-korean-bbq/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: condiment
+main_ingredient: kip
+method: grillen
 rating:
 tried: false
 servings: 4

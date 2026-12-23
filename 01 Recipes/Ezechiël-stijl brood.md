@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/italiaanse-gehaktballetjes-in-tomatensaus-
 date_added: 2026-06-23
 cuisine: internationaal
 course: ontbijt
+main_ingredient: bloem en deeg
+method: oven
 servings: 1
 time_prep: "30 min (excl. 2-3 dagen ontkiemen)"
 time_cook: "50 min"

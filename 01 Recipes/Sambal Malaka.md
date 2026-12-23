@@ -5,10 +5,13 @@ source: "https://pisangsusu.com/35-sambal-malaka/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: saus
+main_ingredient: groente
+method: bakken
 servings: 4
 time_prep:
 time_cook:
-time_total:
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

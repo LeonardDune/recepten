@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/bloemkoolsalade/"
 date_added: 2026-05-30
 cuisine: [italiaans-amerikaans]
 course: [bijgerecht, hoofdgerecht]
+main_ingredient: pasta
+method: koken
 servings: 4
 time_prep: "15 min"
 time_cook: "10 min"

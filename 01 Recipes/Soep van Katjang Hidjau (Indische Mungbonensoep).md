@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/soep-van-katjang-hidjau/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: soep
+main_ingredient: peulvruchten
+method: koken
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

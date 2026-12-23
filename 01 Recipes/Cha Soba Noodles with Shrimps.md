@@ -5,6 +5,8 @@ date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
 course: hoofdgerecht
+main_ingredient: garnalen
+method: koken
 servings: 2
 time_prep: 5
 time_cook: 15

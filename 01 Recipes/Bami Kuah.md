@@ -5,10 +5,13 @@ source:
 date_added: 2026-04-25
 cuisine: indonesisch
 course: soep
+main_ingredient: noedels
+method: wokken
 servings: 4
 time_prep:
 time_cook: "3 min"
-time_total:
+time_total: 85
+time_estimated: true
 rating:
 tried: false
 tags:

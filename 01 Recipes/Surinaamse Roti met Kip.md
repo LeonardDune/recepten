@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/surinaamse-roti/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: brood
+main_ingredient: kip
+method: stoven
+time_total: 60
+time_estimated: true
 rating:
 tried: false
 tags:

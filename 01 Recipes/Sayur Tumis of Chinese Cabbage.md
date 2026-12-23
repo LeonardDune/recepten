@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sayur-tumis-of-chinese-cabbage/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: garnalen
+method: wokken
+time_total: 80
+time_estimated: true
 rating:
 tried: false
 tags:

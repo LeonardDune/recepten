@@ -4,6 +4,8 @@ source: "Claude (eigen recept)"
 date_added: 2026-11-23
 cuisine: indiaas
 course: hoofdgerecht
+main_ingredient: gehakt
+method: stoven
 servings: 4
 time_prep: 15 min
 time_cook: 30 min

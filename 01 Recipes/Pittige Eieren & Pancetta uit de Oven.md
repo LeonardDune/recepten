@@ -5,6 +5,8 @@ date_added: 2026-05-16
 status: processed
 cuisine: italiaans
 course: lunch
+main_ingredient: varken
+method: oven
 servings: 2
 time_prep: 10 min
 time_cook: 30 min

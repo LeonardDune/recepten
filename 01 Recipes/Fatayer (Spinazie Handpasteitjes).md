@@ -4,6 +4,8 @@ source: ""
 date_added: 2026-06-24
 cuisine: midden-oosters
 course: snack
+main_ingredient: groente
+method: oven
 servings: 8
 time_prep: "30 min"
 time_cook: "17 min"

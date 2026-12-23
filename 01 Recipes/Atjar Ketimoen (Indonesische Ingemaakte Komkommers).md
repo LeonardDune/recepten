@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: groente
 servings: 4
 time_prep:
 time_cook:

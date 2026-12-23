@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/chocolade-dadels-gevuld/"
 date_added: 2026-06-16
 cuisine: internationaal
 course: lunch
+main_ingredient: rund
+method: oven
 servings: 12
 time_prep: "40 min"
 time_cook: "3 uur"

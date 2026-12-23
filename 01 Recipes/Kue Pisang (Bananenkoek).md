@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/565-kue-pisang/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: dessert
+main_ingredient: fruit
+method: oven
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

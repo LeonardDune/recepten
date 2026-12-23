@@ -5,10 +5,13 @@ source: "https://pisangsusu.com/74-sambal-goreng-brown-beans-with-bacon/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: varken
+method: stoven
 servings: 4
 time_prep:
 time_cook:
-time_total:
+time_total: 50
+time_estimated: true
 rating:
 tried: false
 tags:

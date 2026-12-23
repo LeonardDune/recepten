@@ -17,6 +17,8 @@ tags:
   - course/soep
 cuisine: chinees
 course: soep
+main_ingredient: varken
+method: stoven
 servings: 3
 time_prep: 15 min
 time_cook: 20 min

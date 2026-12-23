@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/homemade-yogurt/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: zuivel
+method: koken
+time_total: 645
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/roasted-pork-strips-chinese-pork-satay/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: varken
+method: grillen
+time_total: 150
+time_estimated: true
 rating:
 tried: false
 tags:

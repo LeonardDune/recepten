@@ -5,6 +5,8 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: gehakt
+method: wokken
 servings: 4
 time_prep: 15
 time_cook: 20

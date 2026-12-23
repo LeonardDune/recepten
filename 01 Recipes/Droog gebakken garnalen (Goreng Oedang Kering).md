@@ -5,6 +5,8 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: garnalen
+method: bakken
 servings: 4
 time_prep: 5
 time_cook: 20

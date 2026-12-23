@@ -29,10 +29,13 @@ Elk recept in `01 Recipes/` heeft:
 | `date_added` | date | 2026-04-10 |
 | `cuisine` | text | italiaans |
 | `course` | text | hoofdgerecht |
+| `main_ingredient` | text | kip |
+| `method` | text | stoven |
 | `servings` | number | 4 |
 | `time_prep` | text | 15 min |
 | `time_cook` | text | 20 min |
 | `time_total` | text | 35 min |
+| `time_estimated` | checkbox | true (alleen als `time_total` geschat is) |
 | `rating` | number | 5 |
 | `tried` | checkbox | false |
 | `tags` | multitext | recipe, cuisine/italiaans, course/hoofdgerecht |
@@ -108,6 +111,8 @@ Als een foto van een recept wordt gedeeld (zonder andere context, of met alleen 
    - `source`: naam van boek of tijdschrift als zichtbaar in de foto, anders leeg
    - `date_added`: vandaag
    - `cuisine` / `course`: bepaal zelf op basis van het gerecht (lowercase)
+   - `main_ingredient` / `method`: hoofdingrediënt en kookmethode, bepaal zelf (lowercase); gebruik waarden die al in de vault voorkomen
+   - `time_total`: ontbreekt de tijd in de bron, schat hem dan en zet `time_estimated: true`
    - `rating`: altijd leeg laten
    - `tried`: altijd false
    - `tags`: `recipe`, `cuisine/<cuisine>`, `course/<course>`

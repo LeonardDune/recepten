@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/147-masak-kambing-gekookt-geite-schapevlees/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: lam
+method: stoven
+time_total: 40
+time_estimated: true
 rating:
 tried: false
 tags:

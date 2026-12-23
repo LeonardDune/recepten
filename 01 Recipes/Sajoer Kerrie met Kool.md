@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sajoer-kerrie/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: groente
+method: koken
+time_total: 45
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -4,6 +4,8 @@ source: ""
 date_added: 2026-06-24
 cuisine: mexicaans
 course: hoofdgerecht
+main_ingredient: kip
+method: bakken
 servings: 4
 time_prep: "15 min"
 time_cook: "20 min"

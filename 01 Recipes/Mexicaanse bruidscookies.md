@@ -13,6 +13,8 @@ tags:
 status: processed
 cuisine: mexicaans
 course: dessert
+main_ingredient: bloem en deeg
+method: oven
 servings: 40
 time_prep: 20
 time_cook: 15

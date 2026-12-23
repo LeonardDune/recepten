@@ -4,6 +4,10 @@ source: "https://www.culy.nl/recepten/kunu-aya-tijgernotenmelk/"
 date_added: 2026-05-11
 cuisine: internationaal
 course: hoofdgerecht
+main_ingredient: varken
+method: oven
+time_total: 80
+time_estimated: true
 rating:
 tried: false
 tags:

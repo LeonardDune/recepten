@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/191-stuffed-tomato/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: gehakt
+method: oven
+time_total: 25
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/vegetarische-zoete-aardappel-bami/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: noedels
+method: stoven
+time_total: 25
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/homemade-bean-sprouts/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: groente
+method: koud bereid
+time_total: 10
+time_estimated: true
 rating:
 tried: false
 tags:

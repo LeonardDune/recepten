@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/caponata-recept-aubergine-toscanini/"
 date_added: 2026-06-23
 cuisine: internationaal
 course: bijgerecht
+main_ingredient: noten
+method: koken
 servings: 4
 time_prep: "10 min"
 time_cook: "0 min"

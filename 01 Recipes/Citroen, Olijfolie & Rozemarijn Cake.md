@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/ube-drankje-ube-frappe-met-kokos/"
 date_added: 2026-06-15
 cuisine: italiaans
 course: ontbijt
+main_ingredient: fruit
+method: oven
 servings: 8
 time_prep: "15 min"
 time_cook: "50 min"

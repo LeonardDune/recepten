@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/pangsit-vulling-i-indonesisch-chinees/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: gehakt
+method: koud bereid
+time_total: 15
+time_estimated: true
 rating:
 tried: false
 tags:

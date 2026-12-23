@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/gyoza-dumplings-with/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: rund
+method: stomen
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -5,6 +5,8 @@ date_added: 2026-05-17
 status: processed
 cuisine: amerikaans
 course: nagerecht
+main_ingredient: fruit
+method: oven
 servings: 16
 time_prep: "20 min"
 time_cook: "50 min"

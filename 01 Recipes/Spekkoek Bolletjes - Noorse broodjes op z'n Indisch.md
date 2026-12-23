@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/spekkoek-bolletjes/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: bloem en deeg
+method: oven
+time_total: 120
+time_estimated: true
 rating:
 tried: false
 tags:

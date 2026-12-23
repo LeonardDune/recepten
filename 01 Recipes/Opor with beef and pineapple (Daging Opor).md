@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/175-opor-van-vlees-daging-opor/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: rund
+method: stoven
+time_total: 185
+time_estimated: true
 rating:
 tried: false
 tags:

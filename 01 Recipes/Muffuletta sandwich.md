@@ -4,6 +4,10 @@ source: "https://www.culy.nl/recepten/asian-style-panzanella/"
 date_added: 2026-05-12
 cuisine: internationaal
 course: hoofdgerecht
+main_ingredient: varken
+method: stoven
+time_total: 205
+time_estimated: true
 rating:
 tried: false
 tags:

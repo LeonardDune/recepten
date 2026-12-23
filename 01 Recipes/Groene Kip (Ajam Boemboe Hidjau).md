@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/groene-kip/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: kip
+method: koken
+time_total: 60
+time_estimated: true
 rating:
 tried: false
 tags:

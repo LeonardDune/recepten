@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/135-soto-kedoe/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: soep
+main_ingredient: lam
+method: stoven
+time_total: 45
+time_estimated: true
 rating:
 tried: false
 tags:

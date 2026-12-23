@@ -4,6 +4,10 @@ source: "https://www.bbcgoodfood.com/recipes/piri-piri-chicken-sweet-potato-fry-
 date_added: 2026-05-01
 cuisine: internationaal
 course: hoofdgerecht
+main_ingredient: kip
+method: oven
+time_total: 125
+time_estimated: true
 rating:
 tried: false
 tags:

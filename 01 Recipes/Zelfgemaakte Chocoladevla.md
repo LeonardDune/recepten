@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/chocolade-dadels-gevuld/"
 date_added: 2026-06-23
 cuisine: nl
 course: nagerecht
+main_ingredient: chocolade
+method: stoven
 servings: 6
 time_prep: "5 min"
 time_cook: "10 min"

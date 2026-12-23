@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/meat-with-bumbu-rudjak/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: rund
+method: stoven
+time_total: 225
+time_estimated: true
 rating:
 tried: false
 tags:

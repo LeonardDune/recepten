@@ -5,6 +5,8 @@ date_added: 2026-05-16
 status: processed
 cuisine: italiaans
 course: hoofdgerecht
+main_ingredient: pasta
+method: koken
 servings: 4
 time_prep: 15 min
 time_cook: 30 min

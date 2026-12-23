@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/green-chicken/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: condiment
+main_ingredient: kip
+method: koken
+time_total: 60
+time_estimated: true
 rating:
 tried: false
 tags:

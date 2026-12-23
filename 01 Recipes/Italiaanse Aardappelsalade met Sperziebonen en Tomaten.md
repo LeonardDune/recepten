@@ -4,6 +4,8 @@ source: "https://www.bbcgoodfood.com/recipes/chicken-marsala"
 date_added: 2026-06-29
 cuisine: italiaans
 course: bijgerecht
+main_ingredient: aardappel
+method: stoven
 servings: 6
 time_prep: "15 min"
 time_cook: "20 min"

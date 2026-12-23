@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sambal-kemiri/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: pepers
+method: koud bereid
+time_total: 10
+time_estimated: true
 rating:
 tried: false
 tags:

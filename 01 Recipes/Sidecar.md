@@ -5,6 +5,8 @@ date_added: 2026-04-25
 status: processed
 cuisine: internationaal
 course: cocktail
+main_ingredient: fruit
+method: koud bereid
 servings: 1
 time_prep: 3
 time_cook: 0

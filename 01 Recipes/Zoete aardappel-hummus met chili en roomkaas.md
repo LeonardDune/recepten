@@ -5,6 +5,8 @@ date_added: 2026-04-20
 status: processed
 cuisine: fusion
 course: voorgerecht
+main_ingredient: peulvruchten
+method: koken
 servings: 6
 time_prep: 10
 time_cook: 15

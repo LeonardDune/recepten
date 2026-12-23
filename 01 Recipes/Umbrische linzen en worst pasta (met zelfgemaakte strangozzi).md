@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/quiche-recept-artisjok-truffel/"
 date_added: 2026-06-12
 cuisine: italiaans
 course: hoofdgerecht
+main_ingredient: pasta
+method: stoven
 servings: 4
 time_prep: "30 min"
 time_cook: "30 min"

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/453-orak-arik-ii-with-shrimps/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: garnalen
+method: bakken
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

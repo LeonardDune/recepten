@@ -17,6 +17,8 @@ tags:
   - course/hoofdgerecht
 cuisine: chinees
 course: hoofdgerecht
+main_ingredient: varken
+method: stoven
 servings: 2
 time_prep: 10 min
 time_cook: 25 min

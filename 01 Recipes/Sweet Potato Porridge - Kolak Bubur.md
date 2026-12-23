@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sweet-potato-porridge-kolak-bubur/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: dessert
+main_ingredient: groente
+method: stoven
+time_total: 25
+time_estimated: true
 rating:
 tried: false
 tags:

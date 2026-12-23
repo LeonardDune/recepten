@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/calimocho-tinto-de-verano/"
 date_added: 2026-06-23
 cuisine: italiaans-amerikaans
 course: hoofdgerecht
+main_ingredient: kip
+method: stoven
 servings: 4
 time_prep: "15 min"
 time_cook: "30 min"

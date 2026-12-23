@@ -18,6 +18,8 @@ tags:
   - course/hoofdgerecht
 cuisine: italiaans
 course: hoofdgerecht
+main_ingredient: kaas
+method: oven
 servings: 2
 time_prep: 20 min
 time_cook: 10 min

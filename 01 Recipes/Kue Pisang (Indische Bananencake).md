@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/video-hoe-maak-je-kue-pisang/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: dessert
+main_ingredient: fruit
 rating:
 tried: false
 tags:

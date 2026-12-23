@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/italiaanse-gehaktballetjes-in-tomatensaus-
 date_added: 2026-06-23
 cuisine: internationaal
 course: hoofdgerecht
+main_ingredient: pasta
+method: koken
 servings: 4
 time_prep: "10 min"
 time_cook: "25 min"

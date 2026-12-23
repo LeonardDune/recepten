@@ -5,10 +5,13 @@ source: "https://pisangsusu.com/91-simple-sajoer-with-cabbage/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: groente
+method: stoven
 servings: 4
 time_prep:
 time_cook:
-time_total:
+time_total: 15
+time_estimated: true
 rating:
 tried: false
 tags:

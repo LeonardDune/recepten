@@ -5,6 +5,8 @@ source: "https://www.bbcgoodfood.com/recipes/slow-cooker-12-plant-minestrone"
 date_added: 2026-04-16
 cuisine: italiaans
 course: soep
+main_ingredient: groente
+method: slowcooker
 servings: 4
 time_prep: "20 min"
 time_cook: "4 uur"

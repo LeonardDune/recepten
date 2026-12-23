@@ -5,6 +5,8 @@ date_added: 2026-05-17
 status: processed
 cuisine: italiaans
 course: hoofdgerecht
+main_ingredient: kaas
+method: oven
 servings: 2
 time_prep: "15 min"
 time_cook: "10 min"

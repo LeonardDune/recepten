@@ -4,6 +4,10 @@ source: "https://www.bbcgoodfood.com/recipes/piri-piri-chicken-sweet-potato-fry-
 date_added: 2026-05-08
 cuisine: internationaal
 course: dessert
+main_ingredient: fruit
+method: oven
+time_total: 85
+time_estimated: true
 rating:
 tried: false
 tags:

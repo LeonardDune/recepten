@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/212-plaice-coconut-chili-sauce/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: vis
+method: koken
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

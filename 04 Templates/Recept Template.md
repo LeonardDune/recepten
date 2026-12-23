@@ -4,6 +4,8 @@ source:
 date_added: {{date:YYYY-MM-DD}}
 cuisine: 
 course: 
+main_ingredient: 
+method: 
 servings: 
 time_prep: 
 time_cook: 

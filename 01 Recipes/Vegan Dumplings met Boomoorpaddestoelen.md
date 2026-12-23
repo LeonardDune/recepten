@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/vegetarische-dumplings/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: lunch
+main_ingredient: tofu en tempeh
+method: stomen
+time_total: 120
+time_estimated: true
 rating:
 tried: false
 tags:

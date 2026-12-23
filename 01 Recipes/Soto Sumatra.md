@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/soto-sumatra-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: soep
+main_ingredient: kip
+method: stoven
+time_total: 50
+time_estimated: true
 rating:
 tried: false
 tags:

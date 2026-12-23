@@ -4,6 +4,8 @@ source: "https://www.bbcgoodfood.com/recipes/rock-cakes"
 date_added: 2026-06-20
 cuisine: mexicaans
 course: bijgerecht
+main_ingredient: aardappel
+method: oven
 servings: 4
 time_prep: "15 min"
 time_cook: "35-40 min"

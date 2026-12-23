@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/173-spiced-mutton-big-pieces-dish/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: lam
+method: bakken
+time_total: 90
+time_estimated: true
 rating:
 tried: false
 tags:

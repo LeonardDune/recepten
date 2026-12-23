@@ -4,6 +4,8 @@ source: ""
 date_added: 2026-06-28
 cuisine: libanees
 course: bijgerecht
+main_ingredient: aardappel
+method: oven
 servings: 4
 time_prep: "15 min"
 time_cook: "45 min"

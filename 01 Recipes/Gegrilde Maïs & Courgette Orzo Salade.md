@@ -5,6 +5,8 @@ date_added: 2026-05-18
 status: processed
 cuisine: internationaal
 course: bijgerecht
+main_ingredient: pasta
+method: grillen
 servings: 4
 time_prep: 15 min
 time_cook: 25 min

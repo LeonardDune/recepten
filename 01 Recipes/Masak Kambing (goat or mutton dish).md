@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/masak-kambing-goat-mutton-meat/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: lam
+method: stoven
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

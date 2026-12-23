@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/cupcakes-basisrecept-voor-beginners-zo-maa
 date_added: 2026-06-23
 cuisine: brits
 course: nagerecht
+main_ingredient: chocolade
+method: koud bereid
 servings: 12
 time_prep: "30 min"
 time_cook: "0 min"

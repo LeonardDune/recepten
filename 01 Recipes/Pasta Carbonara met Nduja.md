@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/bruschetta-recept-toscanini/"
 date_added: 2026-06-17
 cuisine: italiaans
 course: hoofdgerecht
+main_ingredient: pasta
+method: koken
 servings: 4
 time_prep: "10 min"
 time_cook: "15 min"

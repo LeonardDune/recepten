@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/video-hoe-maak-je-gado-gado-saus/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: groente
 rating:
 tried: false
 tags:

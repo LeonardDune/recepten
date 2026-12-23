@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/video-how-to-make-soto-ayam/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: soep
+main_ingredient: kip
 rating:
 tried: false
 tags:

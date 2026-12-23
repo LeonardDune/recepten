@@ -15,6 +15,8 @@ tags:
 status: processed
 cuisine: mexicaans
 course: bijgerecht
+main_ingredient: groente
+method: grillen
 servings: 4
 time_prep: 10
 time_cook: 10

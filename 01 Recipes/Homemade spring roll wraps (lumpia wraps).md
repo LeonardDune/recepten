@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/538-egg-rolls/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: bloem en deeg
+method: bakken
+time_total: 125
+time_estimated: true
 rating:
 tried: false
 tags:

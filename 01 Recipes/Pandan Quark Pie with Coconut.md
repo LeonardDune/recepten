@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/pandan-quark-pie-with-coconut/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: dessert
+main_ingredient: bloem en deeg
+method: oven
+time_total: 20
+time_estimated: true
 rating:
 tried: false
 tags:

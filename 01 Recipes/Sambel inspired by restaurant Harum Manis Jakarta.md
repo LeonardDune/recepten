@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sambal-inspired-by-restaurant-harum-manis-jkt/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: vis
+method: koud bereid
+time_total: 15
+time_estimated: true
 rating:
 tried: false
 tags:

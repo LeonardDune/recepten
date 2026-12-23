@@ -5,6 +5,8 @@ date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
 course: bijgerecht
+main_ingredient: bloem en deeg
+method: stomen
 servings: 4
 time_prep: 90
 time_cook: 15

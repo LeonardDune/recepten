@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/steamed-coconut-buns/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: dessert
+main_ingredient: fruit
+method: stomen
+time_total: 25
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -4,6 +4,10 @@ source: "https://www.culy.nl/recepten/salade-met-steak-avocado-citrus/"
 date_added: 2026-05-06
 cuisine: mexicaans
 course: condiment
+main_ingredient: pasta
+method: koken
+time_total: 45
+time_estimated: true
 rating:
 tried: false
 tags:

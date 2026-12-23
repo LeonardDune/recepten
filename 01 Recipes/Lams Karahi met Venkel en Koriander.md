@@ -4,6 +4,8 @@ source: ""
 date_added: 2026-06-24
 cuisine: pakistaans
 course: hoofdgerecht
+main_ingredient: lam
+method: bakken
 servings: 4
 time_prep: "15 min"
 time_cook: "1 uur 30 min"

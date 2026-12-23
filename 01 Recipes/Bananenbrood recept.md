@@ -5,6 +5,8 @@ source: "https://www.leukerecepten.nl/recepten/bananenbrood-recept/"
 date_added: 2026-04-11
 cuisine: amerikaans
 course: snack
+main_ingredient: fruit
+method: oven
 servings: 12
 time_prep: "10 min"
 time_cook: "50 min"

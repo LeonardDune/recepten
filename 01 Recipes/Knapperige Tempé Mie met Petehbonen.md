@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/knapperige-tempe-mie/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: tofu en tempeh
+method: frituren
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

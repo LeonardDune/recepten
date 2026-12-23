@@ -4,6 +4,8 @@ source: "https://www.the-pasta-project.com/lasagna-alla-norma/"
 date_added: 2026-05-28
 cuisine: mexicaans
 course: bijgerecht
+main_ingredient: groente
+method: oven
 servings: 6
 time_prep: "5 min"
 time_cook: "15 min"

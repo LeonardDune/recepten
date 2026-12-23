@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/rice-cooker-spongecake/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: dessert
+main_ingredient: bloem en deeg
+method: bakken
+time_total: 15
+time_estimated: true
 rating:
 tried: false
 tags:

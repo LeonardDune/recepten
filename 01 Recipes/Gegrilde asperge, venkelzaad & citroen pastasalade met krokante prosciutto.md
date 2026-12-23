@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/taquitos-met-kip-krokante-tacos/"
 date_added: 2026-06-01
 cuisine: [italiaans]
 course: [bijgerecht, hoofdgerecht]
+main_ingredient: pasta
+method: koken
 servings: 4
 time_prep: "15 min"
 time_cook: "25 min"

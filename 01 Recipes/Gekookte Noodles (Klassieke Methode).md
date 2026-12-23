@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/488-boil-noodles/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: noedels
+method: koken
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

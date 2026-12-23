@@ -2,6 +2,10 @@
 title: "Mexicaanse Straatmaïssalade"
 source: "https://www.bbcgoodfood.com/recipes/enchilada-casserole"
 date_added: 2026-05-26
+main_ingredient: groente
+method: grillen
+time_total: 25
+time_estimated: true
 tags:
   - recipe
   - mexicaans

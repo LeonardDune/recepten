@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/222-piendang-from-padang-with-fish/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: vis
+method: stoven
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

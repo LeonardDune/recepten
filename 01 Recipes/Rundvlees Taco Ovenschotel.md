@@ -4,6 +4,8 @@ source: "https://www.bbcgoodfood.com/recipes/mexican-wedding-cookies"
 date_added: 2026-05-28
 cuisine: mexicaans
 course: hoofdgerecht
+main_ingredient: rund
+method: oven
 servings: 6
 time_prep: "15 min"
 time_cook: "30 min"

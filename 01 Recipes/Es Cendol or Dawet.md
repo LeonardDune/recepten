@@ -4,6 +4,8 @@ source: "https://pisangsusu.com/cendol-dawet-indonesian-dessert/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: dessert
+main_ingredient: bloem en deeg
+method: stoven
 rating:
 tried: false
 servings: 4

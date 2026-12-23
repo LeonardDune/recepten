@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/video-how-to-make-a-pisang-goreng-or-fried-banan
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: fruit
 rating:
 tried: false
 tags:

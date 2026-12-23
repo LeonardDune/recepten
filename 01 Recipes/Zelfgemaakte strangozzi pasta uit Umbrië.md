@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/mango-sago/"
 date_added: 2026-06-12
 cuisine: italiaans
 course: bijgerecht
+main_ingredient: pasta
+method: stoven
 servings: 4
 time_prep: "20 min"
 time_cook: "0 min"

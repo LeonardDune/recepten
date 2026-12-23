@@ -5,10 +5,13 @@ source: "https://pisangsusu.com/84-serundeng/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: kokos
+method: bakken
 servings: 4
 time_prep:
 time_cook:
-time_total:
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

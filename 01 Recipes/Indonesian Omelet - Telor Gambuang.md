@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/indonesian-omelet/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: ei
+method: bakken
+time_total: 25
+time_estimated: true
 rating:
 tried: false
 tags:

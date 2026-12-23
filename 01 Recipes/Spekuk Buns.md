@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/spekuk-buns/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: brood
+main_ingredient: bloem en deeg
+method: oven
+time_total: 135
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -4,6 +4,8 @@ source: "delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 200"
 date_added: 2026-12-11
 cuisine: internationaal
 course: hoofdgerecht
+main_ingredient: paddenstoelen
+method: oven
 servings: 4-6
 time_prep: 50 min
 time_cook: 1 uur 45 min

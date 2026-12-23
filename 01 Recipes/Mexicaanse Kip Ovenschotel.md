@@ -2,6 +2,10 @@
 title: "Mexicaanse Kip Ovenschotel"
 source: "https://www.bbcgoodfood.com/recipes/smoky-salsa-verde"
 date_added: 2026-05-26
+main_ingredient: kip
+method: oven
+time_total: 55
+time_estimated: true
 tags:
   - recipe
   - mexicaans

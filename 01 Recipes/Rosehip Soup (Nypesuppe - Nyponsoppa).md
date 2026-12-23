@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/rosehip-soup/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: soep
+main_ingredient: fruit
+method: koken
+time_total: 85
+time_estimated: true
 rating:
 tried: false
 tags:

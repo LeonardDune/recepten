@@ -5,6 +5,8 @@ source: "https://www.leukerecepten.nl/recepten/tomatentaart-met-pesto/"
 date_added: 2026-04-11
 cuisine: italiaans
 course: lunch
+main_ingredient: groente
+method: oven
 servings: 4
 time_prep: 25 min
 time_cook: 25 min

@@ -2,6 +2,10 @@
 title: "Gegrilde asperges, venkelzaad & citroen pastasalade met krokante prosciutto"
 source: "https://www.culy.nl/recepten/taquitos-met-kip-krokante-tacos/"
 date_added: 2026-06-02
+main_ingredient: pasta
+method: koken
+time_total: 25
+time_estimated: true
 tags:
   - recipe
   - pastasalade

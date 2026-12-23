@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sambal-boeboek-kering/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: garnalen
+method: koud bereid
+time_total: 20
+time_estimated: true
 rating:
 tried: false
 tags:

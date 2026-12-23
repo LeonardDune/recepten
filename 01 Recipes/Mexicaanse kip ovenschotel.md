@@ -5,6 +5,8 @@ date_added: 2026-05-26
 status: processed
 cuisine: Mexicaans
 course: hoofdgerecht
+main_ingredient: kip
+method: oven
 servings: 4
 time_prep: 15 minuten
 time_cook: 35 minuten

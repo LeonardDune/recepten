@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/kalio-with-chicken/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: kip
+method: stoven
+time_total: 45
+time_estimated: true
 rating:
 tried: false
 tags:

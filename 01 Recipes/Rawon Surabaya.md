@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/rawon-surabaya/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: soep
+main_ingredient: rund
+method: stoven
+time_total: 220
+time_estimated: true
 rating:
 tried: false
 tags:

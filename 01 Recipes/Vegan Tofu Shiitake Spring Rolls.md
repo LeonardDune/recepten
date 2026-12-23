@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/vegan-tofu-shiitake-springroll/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: tofu en tempeh
+method: frituren
+time_total: 55
+time_estimated: true
 rating:
 tried: false
 tags:

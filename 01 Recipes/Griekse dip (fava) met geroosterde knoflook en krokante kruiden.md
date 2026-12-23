@@ -5,6 +5,8 @@ date_added: 2026-04-22
 status: processed
 cuisine: grieks
 course: voorgerecht
+main_ingredient: peulvruchten
+method: stoven
 servings: 4
 time_prep: 5
 time_cook: 25

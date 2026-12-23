@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/indonesian-pie-pastel/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: gehakt
+method: oven
+time_total: 65
+time_estimated: true
 rating:
 tried: false
 tags:

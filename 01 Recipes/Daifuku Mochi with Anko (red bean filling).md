@@ -5,6 +5,8 @@ date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
 course: dessert
+main_ingredient: rijst
+method: stomen
 servings: 10
 time_prep: 30
 time_cook: 20

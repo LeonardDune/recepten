@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/zee-egel-creme-brulee-asperge/"
 date_added: 2026-06-12
 cuisine: italiaans
 course: salade
+main_ingredient: peulvruchten
+method: koken
 servings: 8
 time_prep: "20 min"
 time_cook: "25 min"

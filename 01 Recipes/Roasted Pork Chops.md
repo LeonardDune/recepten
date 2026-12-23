@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/526-roasted-pork-chops/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: varken
+method: oven
+time_total: 160
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/450-petjel/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: groente
+method: koken
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

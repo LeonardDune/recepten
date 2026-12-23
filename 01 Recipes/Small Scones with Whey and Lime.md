@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/small-scones-with-whey-and-lime/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: ontbijt
+main_ingredient: fruit
+method: oven
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

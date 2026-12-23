@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/537-loempia-iii/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: gehakt
+method: oven
+time_total: 20
+time_estimated: true
 rating:
 tried: false
 tags:

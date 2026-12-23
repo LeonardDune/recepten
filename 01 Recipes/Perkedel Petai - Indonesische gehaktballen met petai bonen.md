@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/perkedel-petai/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: gehakt
+method: stoven
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

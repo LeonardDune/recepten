@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/vegetarische-perkedel/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: aardappel
+method: bakken
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

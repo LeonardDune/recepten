@@ -4,6 +4,8 @@ source: "https://glutenvrijlactosevrij.nl/aardappelsalade-met-biet/"
 date_added: 2026-06-17
 cuisine: nl
 course: lunch
+main_ingredient: kip
+method: bakken
 servings: 4
 time_prep: "20 min"
 time_cook: "10 min"

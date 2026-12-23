@@ -4,6 +4,7 @@ source: "https://www.foodiesmagazine.nl/recepten/chimichurri/"
 date_added: 2026-06-17
 cuisine: internationaal
 course: saus
+main_ingredient: specerijen
 servings:
 time_prep: "10 min"
 time_cook: "0 min"

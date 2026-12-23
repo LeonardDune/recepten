@@ -4,6 +4,8 @@ source: "Bakbijbel – Rutger van den Broek (Carrera Culinair), p. 412"
 date_added: 2026-11-27
 cuisine: brits
 course: dessert
+main_ingredient: fruit
+method: oven
 servings: 4-6
 time_prep: 15 min
 time_cook: 40 min

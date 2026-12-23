@@ -5,6 +5,8 @@ date_added: 2026-05-27
 status: processed
 cuisine: Mexicaans
 course: bijgerecht
+main_ingredient: groente
+method: grillen
 servings: 4
 time_prep: 10 minuten
 time_cook: 10 minuten

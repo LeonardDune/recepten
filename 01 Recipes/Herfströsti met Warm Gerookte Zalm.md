@@ -4,6 +4,8 @@ source: "delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 182"
 date_added: 2026-12-11
 cuisine: internationaal
 course: voorgerecht
+main_ingredient: vis
+method: oven
 servings: 12 stuks
 time_prep: 40 min (+ 15 min koelen)
 time_cook: 10 min

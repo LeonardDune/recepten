@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sayur-tumis-bayam-spinach/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: groente
+method: wokken
+time_total: 25
+time_estimated: true
 rating:
 tried: false
 tags:

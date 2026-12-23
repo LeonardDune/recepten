@@ -5,10 +5,13 @@ source: "https://pisangsusu.com/7-nasi-goreng-ii-chinese/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: rijst
+method: wokken
 servings: 4
 time_prep:
 time_cook: "2 min"
-time_total:
+time_total: 25
+time_estimated: true
 rating:
 tried: false
 tags:

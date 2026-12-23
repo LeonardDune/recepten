@@ -5,6 +5,8 @@ date_added: 2026-06-07
 status: processed
 cuisine: chinees
 course: hoofdgerecht
+main_ingredient: varken
+method: wokken
 servings: 2
 time_prep: "15 min"
 time_cook: "10 min"

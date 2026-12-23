@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/vegan-bapao-with-jackfruit/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: groente
+method: stomen
+time_total: 50
+time_estimated: true
 rating:
 tried: false
 tags:

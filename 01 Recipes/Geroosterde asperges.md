@@ -4,6 +4,10 @@ source: "https://www.bbcgoodfood.com/recipes/espagueti-verde-green-spaghetti"
 date_added: 2026-05-08
 cuisine: internationaal
 course: bijgerecht
+main_ingredient: groente
+method: oven
+time_total: 20
+time_estimated: true
 rating:
 tried: false
 tags:

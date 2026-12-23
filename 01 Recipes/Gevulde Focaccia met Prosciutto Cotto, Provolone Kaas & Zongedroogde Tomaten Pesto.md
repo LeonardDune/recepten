@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/american-pancakes-recept-met-koffie/"
 date_added: 2026-06-12
 cuisine: italiaans
 course: lunch
+main_ingredient: varken
+method: oven
 servings: 8
 time_prep: "30 min"
 time_cook: "25 min"

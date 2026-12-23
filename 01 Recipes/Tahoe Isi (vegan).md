@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/tahoe-isi-vegan/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: tofu en tempeh
+method: bakken
+time_total: 110
+time_estimated: true
 rating:
 tried: false
 tags:

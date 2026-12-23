@@ -4,6 +4,8 @@ source: "https://sophieglutenvrij.nl/aardappelsalade-met-radijs-paprika-en-lente
 date_added: 2026-06-17
 cuisine: nl
 course: bijgerecht
+main_ingredient: aardappel
+method: koken
 servings: 4
 time_prep: "20 min"
 time_cook: "10 min"

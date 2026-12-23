@@ -5,6 +5,8 @@ date_added: 2026-05-18
 status: processed
 cuisine: chinees
 course: hoofdgerecht
+main_ingredient: varken
+method: stoven
 servings: 2
 time_prep: 35 min
 time_cook: 20 min

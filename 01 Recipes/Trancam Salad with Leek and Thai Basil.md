@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/terancam-salad-with-leek-and-thai-basil/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: groente
+method: stomen
+time_total: 20
+time_estimated: true
 rating:
 tried: false
 tags:

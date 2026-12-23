@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/perkedel-jagung/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: groente
+method: frituren
+time_total: 40
+time_estimated: true
 rating:
 tried: false
 tags:

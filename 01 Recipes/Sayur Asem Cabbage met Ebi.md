@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sayur-asem-cabbage/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: soep
+main_ingredient: garnalen
+method: stoven
+time_total: 90
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -4,6 +4,8 @@ source: "https://www.bbcgoodfood.com/recipes/ezekiel-style-bread"
 date_added: 2026-06-23
 cuisine: aziatisch
 course: voorgerecht
+main_ingredient: vis
+method: koken
 servings: 4
 time_prep: "20 min"
 time_cook: "0 min"

@@ -5,6 +5,8 @@ date_added: 2026-06-07
 status: processed
 cuisine: italiaans
 course: voorgerecht
+main_ingredient: groente
+method: oven
 servings: 4
 time_prep: "15 min"
 time_cook: "1 uur 30 min"

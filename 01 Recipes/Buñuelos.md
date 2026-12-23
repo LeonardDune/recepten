@@ -14,6 +14,8 @@ tags:
 status: processed
 cuisine: mexicaans
 course: dessert
+main_ingredient: bloem en deeg
+method: bakken
 servings: 18
 time_prep: 25
 time_cook: 20

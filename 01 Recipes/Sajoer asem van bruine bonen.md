@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sajoer-asem-bruine-bonen/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: soep
+main_ingredient: peulvruchten
+method: stoven
+time_total: 25
+time_estimated: true
 rating:
 tried: false
 tags:

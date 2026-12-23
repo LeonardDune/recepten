@@ -5,6 +5,8 @@ source: "https://www.bbcgoodfood.com/recipes/slow-cooker-bean-chilli"
 date_added: 2026-04-16
 cuisine: mexicaans
 course: hoofdgerecht
+main_ingredient: peulvruchten
+method: slowcooker
 servings: 4
 time_prep: "10 min"
 time_cook: "4 uur"

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/kue-mangkok-sweet-steamed-cakes/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: dessert
+main_ingredient: bloem en deeg
+method: stomen
+time_total: 85
+time_estimated: true
 rating:
 tried: false
 tags:

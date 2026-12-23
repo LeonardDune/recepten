@@ -4,6 +4,8 @@ source: "Claude (eigen recept)"
 date_added: 2026-11-24
 cuisine: chinees
 course: hoofdgerecht
+main_ingredient: gehakt
+method: stoven
 servings: 4
 time_prep: 40 min
 time_cook: 10 min

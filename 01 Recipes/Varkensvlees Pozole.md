@@ -15,6 +15,8 @@ tags:
 status: processed
 cuisine: mexicaans
 course: soep
+main_ingredient: varken
+method: frituren
 servings: 6
 time_prep: 20
 time_cook: 120

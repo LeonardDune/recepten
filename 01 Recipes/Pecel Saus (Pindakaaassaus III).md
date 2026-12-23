@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/470-peanut-sauce-iii-pecel-sauce/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: groente
+method: bakken
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

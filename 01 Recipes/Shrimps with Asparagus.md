@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/503-shrimps-with-asparagus/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: garnalen
+method: bakken
+time_total: 15
+time_estimated: true
 rating:
 tried: false
 tags:

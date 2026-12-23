@@ -5,6 +5,8 @@ date_added: 2026-04-16
 status: processed
 cuisine: internationaal
 course: nagerecht
+main_ingredient: fruit
+method: bakken
 servings: 4
 time_prep: 20
 time_cook: 0

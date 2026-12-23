@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/cooked-pangsit-wonton-soup/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: soep
+main_ingredient: gehakt
+method: stoven
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

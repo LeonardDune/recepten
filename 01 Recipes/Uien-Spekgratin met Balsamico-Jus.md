@@ -4,6 +4,8 @@ source: "delicious. hét groenteboek! (Fontaine Uitgevers), p. 68"
 date_added: 2026-11-27
 cuisine: nederlands
 course: hoofdgerecht
+main_ingredient: aardappel
+method: oven
 servings: 4
 time_prep: 30 min
 time_cook: 40 min

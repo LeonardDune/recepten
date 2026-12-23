@@ -5,10 +5,13 @@ source:
 date_added: 2026-04-25
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: lam
+method: stoven
 servings: 4
 time_prep:
 time_cook: "30 min"
-time_total:
+time_total: 45
+time_estimated: true
 rating:
 tried: false
 tags:

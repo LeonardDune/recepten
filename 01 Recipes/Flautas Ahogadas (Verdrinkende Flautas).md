@@ -5,6 +5,8 @@ date_added: 2026-05-18
 status: processed
 cuisine: mexicaans
 course: hoofdgerecht
+main_ingredient: kip
+method: frituren
 servings: 4
 time_prep: 20
 time_cook: 30

@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sayur-curry-with-chicken/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: soep
+main_ingredient: kip
+method: stoven
+time_total: 75
+time_estimated: true
 rating:
 tried: false
 tags:

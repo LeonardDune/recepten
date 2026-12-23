@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/koreaanse-spareribs/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: varken
+method: grillen
+time_total: 720
+time_estimated: true
 rating:
 tried: false
 tags:

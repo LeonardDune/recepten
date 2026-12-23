@@ -5,6 +5,8 @@ source: "https://www.culy.nl/recepten/lentepasta-tonijn-limoenblad-groene-peper/
 date_added: 2026-04-13
 cuisine: italiaans
 course: hoofdgerecht
+main_ingredient: pasta
+method: koken
 servings: 2
 time_prep:
 time_cook: 20 min

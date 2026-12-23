@@ -4,6 +4,8 @@ source: ""
 date_added: 2026-06-27
 cuisine: chinees
 course: hoofdgerecht
+main_ingredient: kip
+method: stoven
 servings: 2
 time_prep: "10 min"
 time_cook: "25 min"

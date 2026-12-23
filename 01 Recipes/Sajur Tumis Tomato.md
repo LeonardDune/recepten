@@ -5,10 +5,13 @@ source: "https://pisangsusu.com/94-sajur-tumis-tomato/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: saus
+main_ingredient: groente
+method: wokken
 servings: 4
 time_prep:
 time_cook: "15 min"
-time_total:
+time_total: 25
+time_estimated: true
 rating:
 tried: false
 tags:

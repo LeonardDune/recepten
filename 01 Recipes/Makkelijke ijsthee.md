@@ -5,6 +5,8 @@ date_added: 2026-05-20
 status: processed
 cuisine: internationaal
 course: drankje
+main_ingredient: fruit
+method: koud bereid
 servings: 6
 time_prep: 15 min
 time_cook: 0 min

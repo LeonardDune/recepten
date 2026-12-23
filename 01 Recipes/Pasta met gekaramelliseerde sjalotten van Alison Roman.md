@@ -5,6 +5,8 @@ source: "https://www.culy.nl/recepten/alison-roman-sjalotten-pasta/"
 date_added: 2026-04-15
 cuisine: italiaans
 course: hoofdgerecht
+main_ingredient: pasta
+method: koken
 servings:
 time_prep: 10 min
 time_cook: 30 min

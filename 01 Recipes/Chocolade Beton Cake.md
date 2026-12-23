@@ -4,6 +4,8 @@ source: "https://www.culy.nl/recepten/caponata-recept-aubergine-toscanini/"
 date_added: 2026-06-17
 cuisine: internationaal
 course: nagerecht
+main_ingredient: chocolade
+method: oven
 servings: 16
 time_prep: "15 min"
 time_cook: "35 min"

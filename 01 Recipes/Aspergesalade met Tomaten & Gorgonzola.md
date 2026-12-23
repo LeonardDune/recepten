@@ -4,6 +4,8 @@ source: "https://italianfoodforever.com/asparagus-salad-with-tomatoes-gorgonzola
 date_added: 2026-05-27
 cuisine: italiaans
 course: voorgerecht
+main_ingredient: groente
+method: koken
 servings: 4
 time_prep: "10 min"
 time_cook: "5 min"

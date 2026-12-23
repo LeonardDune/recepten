@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/onde-onde/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: dessert
+main_ingredient: bloem en deeg
+method: frituren
+time_total: 350
+time_estimated: true
 rating:
 tried: false
 tags:

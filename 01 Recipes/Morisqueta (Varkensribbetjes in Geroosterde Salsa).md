@@ -4,6 +4,8 @@ source: "https://www.the-pasta-project.com/umbrian-lentil-and-sausage-pasta-reci
 date_added: 2026-06-12
 cuisine: mexicaans
 course: hoofdgerecht
+main_ingredient: varken
+method: grillen
 servings: 6
 time_prep: "20 min"
 time_cook: "1 uur 15 min"

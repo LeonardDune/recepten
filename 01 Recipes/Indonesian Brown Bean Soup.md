@@ -5,10 +5,13 @@ source:
 date_added: 2026-04-25
 cuisine: indonesisch
 course: soep
+main_ingredient: peulvruchten
+method: stoven
 servings: 4
 time_prep:
 time_cook: "50 min"
-time_total:
+time_total: 110
+time_estimated: true
 rating:
 tried: false
 tags:

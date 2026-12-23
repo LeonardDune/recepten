@@ -4,6 +4,8 @@ source: "https://www.foodiesmagazine.nl/recepten/courgette-sperziebonensalade-me
 date_added: 2026-06-17
 cuisine: internationaal
 course: bijgerecht
+main_ingredient: groente
+method: oven
 servings: 2
 time_prep: "20 min"
 time_cook: "10 min"

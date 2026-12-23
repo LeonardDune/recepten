@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/237-gekruide-vis-in-pakjes-bebotok-ikan/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: vis
+method: oven
+time_total: 75
+time_estimated: true
 rating:
 tried: false
 tags:

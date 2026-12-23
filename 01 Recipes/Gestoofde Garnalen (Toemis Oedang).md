@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/261-gestoofde-garnalen-toemis-oedang/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+main_ingredient: garnalen
+method: stoven
+time_total: 45
+time_estimated: true
 rating:
 tried: false
 tags:

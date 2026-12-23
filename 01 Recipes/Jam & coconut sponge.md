@@ -4,6 +4,10 @@ source: "https://www.culy.nl/recepten/kunu-aya-tijgernotenmelk/"
 date_added: 2026-05-12
 cuisine: internationaal
 course: dessert
+main_ingredient: kokos
+method: oven
+time_total: 45
+time_estimated: true
 rating:
 tried: false
 tags:

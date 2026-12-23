@@ -5,10 +5,13 @@ source:
 date_added: 2026-04-25
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: varken
+method: stoven
 servings: 4
 time_prep:
 time_cook: "2 min"
-time_total:
+time_total: 85
+time_estimated: true
 rating:
 tried: false
 tags:

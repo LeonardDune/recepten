@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/bapao-vegetarian-minced-meat/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: gehakt
+method: stomen
+time_total: 85
+time_estimated: true
 rating:
 tried: false
 tags:

@@ -4,6 +4,8 @@ source: "delicious. het kookboek! – Valli Little (Fontaine Uitgevers)"
 date_added: 2026-11-27
 cuisine: italiaans
 course: hoofdgerecht
+main_ingredient: pasta
+method: koken
 servings: 4
 time_prep: 20 min
 time_cook: 30 min

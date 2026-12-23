@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sambal-goreng-hati-liver/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: vlees
+method: stoven
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

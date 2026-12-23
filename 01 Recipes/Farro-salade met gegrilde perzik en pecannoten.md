@@ -4,6 +4,8 @@ source: "https://www.foodiesmagazine.nl/recepten/farro-salade-met-gegrilde-perzi
 date_added: 2026-06-17
 cuisine: internationaal
 course: bijgerecht
+main_ingredient: groente
+method: koken
 servings: 4
 time_prep: "25 min"
 time_cook: "20 min"

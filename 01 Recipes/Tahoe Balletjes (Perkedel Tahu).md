@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/tahoe-balletjes/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: tofu en tempeh
+method: bakken
+time_total: 40
+time_estimated: true
 rating:
 tried: false
 tags:

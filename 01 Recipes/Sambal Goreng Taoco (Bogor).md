@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sambal-goreng-taoco-bogor/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: groente
+method: stoven
+time_total: 45
+time_estimated: true
 rating:
 tried: false
 tags:

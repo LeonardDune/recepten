@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/lemon-curd/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: fruit
+method: stoven
+time_total: 25
+time_estimated: true
 rating:
 tried: false
 tags:

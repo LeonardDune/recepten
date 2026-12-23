@@ -5,6 +5,8 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: snack
+main_ingredient: vis
+method: stomen
 servings: 8
 time_prep: 60
 time_cook: 90

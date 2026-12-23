@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/martabak-telor/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: gehakt
+method: bakken
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

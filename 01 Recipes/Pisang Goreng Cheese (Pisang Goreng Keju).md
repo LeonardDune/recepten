@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/pisang-goreng-cheese/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: fruit
+method: frituren
+time_total: 20
+time_estimated: true
 rating:
 tried: false
 tags:

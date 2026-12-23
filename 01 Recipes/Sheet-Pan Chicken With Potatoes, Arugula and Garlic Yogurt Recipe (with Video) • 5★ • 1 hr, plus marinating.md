@@ -4,6 +4,7 @@ source: "https://cooking.nytimes.com/recipes/1017359-sheet-pan-chicken-with-pota
 date_added: 2026-05-11
 cuisine:
 course:
+main_ingredient: kip
 servings:
 time_prep:
 time_cook:

@@ -5,6 +5,8 @@ date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
 course: deeg
+main_ingredient: bloem en deeg
+method: stomen
 servings: 20
 time_prep: 15
 time_cook: 15

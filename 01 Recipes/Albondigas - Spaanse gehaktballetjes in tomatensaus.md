@@ -5,6 +5,8 @@ source: "https://www.leukerecepten.nl/recepten/albondigas/"
 date_added: 2026-04-10
 cuisine: spaans
 course: tapas
+main_ingredient: gehakt
+method: stoven
 servings: 4
 time_prep: "15 min"
 time_cook: "30 min"

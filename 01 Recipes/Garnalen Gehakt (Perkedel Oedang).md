@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/garnalen-gehakt-ii-perkedel-oedang/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: snack
+main_ingredient: garnalen
+method: bakken
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

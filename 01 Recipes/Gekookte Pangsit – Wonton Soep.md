@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/gekookte-pangsit-wonton-soep/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: soep
+main_ingredient: gehakt
+method: koken
+time_total: 30
+time_estimated: true
 rating:
 tried: false
 tags:

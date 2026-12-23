@@ -5,10 +5,13 @@ source: "https://pisangsusu.com/82-sambal-goreng-chicken/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: kip
+method: stoven
 servings: 4
 time_prep:
 time_cook: "5 min"
-time_total:
+time_total: 105
+time_estimated: true
 rating:
 tried: false
 tags:

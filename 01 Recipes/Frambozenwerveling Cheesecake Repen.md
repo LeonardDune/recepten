@@ -5,6 +5,8 @@ date_added: 2026-05-16
 status: processed
 cuisine: amerikaans
 course: dessert
+main_ingredient: fruit
+method: oven
 servings: 16
 time_prep: 30 min
 time_cook: 50 min

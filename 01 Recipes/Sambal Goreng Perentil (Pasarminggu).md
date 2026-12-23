@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/sambal-goreng-perentil-pasarminggu/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: gehakt
+method: stoven
+time_total: 35
+time_estimated: true
 rating:
 tried: false
 tags:

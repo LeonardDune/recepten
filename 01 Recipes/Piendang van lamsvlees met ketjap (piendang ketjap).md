@@ -4,6 +4,10 @@ source: "https://pisangsusu.com/151-piendang-rund-schapevlees-ketjap-piendang-ke
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+main_ingredient: lam
+method: stoven
+time_total: 205
+time_estimated: true
 rating:
 tried: false
 tags:

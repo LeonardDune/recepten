@@ -4,6 +4,8 @@ source: "https://pisangsusu.com/eggs-with-petis-eggs-with-shrimp-coconut-sauce/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+main_ingredient: garnalen
+method: stoven
 rating:
 tried: false
 servings: 2
