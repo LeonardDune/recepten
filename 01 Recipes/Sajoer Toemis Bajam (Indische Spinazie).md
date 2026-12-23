@@ -45,13 +45,13 @@ tags:
 - 1 theelepel [[laos]]
 - 1 [[bouillonblokje]]
 - 2 eetlepels [[olie]]
-- 1 eetlepel [[ketjap]]
+- 1 eetlepel [[ketjap manis|ketjap]]
 
 ## Bereiding
 1. Was de [[spinazie]], laat haar uitlekken en snijd haar in grove stukken.
 2. Wrijf uien, [[knoflook]], sambal en [[laos]] fijn en bak ze in de [[olie]].
 3. Voeg er als de uien geel zijn de [[spinazie]] met een handvol tegelijk aan toe en fruit die even mee.
-4. Doe er dan het [[bouillonblokje]] bij en maak de sajoer af met een lepel [[ketjap]].
+4. Doe er dan het [[bouillonblokje]] bij en maak de sajoer af met een lepel [[ketjap manis|ketjap]].
 5. De [[spinazie]] moet helgroen blijven en zo rauw mogelijk. Dien direct op.
 
 ## Notities

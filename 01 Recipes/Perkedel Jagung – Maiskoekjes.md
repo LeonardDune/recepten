@@ -58,7 +58,7 @@ status: processed
 4. Schep het [[rijstmeel]] door het mengsel. Voeg eventueel de [[chilipeper]] of rawit toe.
 5. Verhit [[olie]] in een pan op matig vuur (niet te heet, anders wordt de binnenkant niet gaar).
 6. Frituur de koekjes een paar minuten tot ze goudbruin zijn, keer ze halverwege.
-7. Serveer met [[chilisaus]] of zoete [[ketjap]] en sprenkel vlak voor het opdienen wat [[limoen]]sap over de perkedel.
+7. Serveer met [[chilisaus]] of zoete [[ketjap manis|ketjap]] en sprenkel vlak voor het opdienen wat [[limoen]]sap over de perkedel.
 
 ## Notities
 

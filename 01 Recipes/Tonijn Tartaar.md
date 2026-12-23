@@ -41,7 +41,7 @@ tags:
 - 400 g sashimi-grade geelvin[[tonijn]] blok of steak
 - 1 duimgroot stukje [[gember]], fijngeraspt
 - 2 [[knoflook]]teentjes, geperst
-- 1 [[rode lombok|rode chilipeper]], zonder zaadjes en fijngehakt
+- 1 [[rode peper|rode chilipeper]], zonder zaadjes en fijngehakt
 - klein handje [[koriander]]blad, geplukt en grof gehakt, steeltjes fijngehakt
 - 1 [[limoen]], uitgeperst, plus extra partjes om te serveren
 - 3 el [[sojasaus]]

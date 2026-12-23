@@ -43,7 +43,7 @@ status: processed
 - 1 grote ui
 - 2 theelepels [[gochujang]] (Koreaanse chilipasta)
 - 4 tenen [[knoflook]]
-- 5 eetlepels zoute [[ketjap]] (bijv. Kikkoman minder zoute versie)
+- 5 eetlepels zoute [[ketjap manis|ketjap]] (bijv. Kikkoman minder zoute versie)
 - 5 theelepels [[sesamolie]]
 - 1 eetlepel [[suiker]]
 - 1 grote krop [[botersla]]
@@ -54,7 +54,7 @@ status: processed
 ## Bereiding
 1. Kook [[sushirijst]] voor 4-5 personen.
 2. Wrijf ui, [[knoflook]], [[suiker]] en [[gember]] (in stukjes) goed fijn in een vijzel of keukenmachine/staafmixer.
-3. Voeg de fijngemalen [[peer]], [[ketjap]], [[sesamolie]], chilipasta en uitgeperste [[citroen]] toe en roer goed door.
+3. Voeg de fijngemalen [[peer]], [[ketjap manis|ketjap]], [[sesamolie]], chilipasta en uitgeperste [[citroen]] toe en roer goed door.
 4. Snij al het vlees in reepjes.
 5. Verdeel de marinade over drie schalen, giet de marinade bij het vlees en meng goed.
 6. Laat het vlees ongeveer een half uur marineren.

@@ -45,7 +45,7 @@ tags:
 - 2 dikke [[prei]]en, in stukken van 2 cm en in de lengte in sliertjes
 - 1 eetlepel gedroogde Chinese champignons ([[shiitake]]), 1 uur geweekt en in grove stukken geknipt
 - 4 dikke stengels [[bleekselderij]], in stukjes
-- 2 eetlepels zoute [[ketjap]] (soya)
+- 2 eetlepels zoute [[ketjap manis|ketjap]] (soya)
 - fijn gehakte [[peterselie]], voor garnering
 - 2 [[ei|eieren]], geklopt (voor roerei)
 
@@ -56,7 +56,7 @@ tags:
 4. Kook de [[bami]] voor, spoel af met koud water en overgiet daarna met kokend water.
 5. Verhit de [[olie]] zo heet mogelijk en schroei onder goed roeren de stukjes [[varkensvlees]] dicht in circa 2 minuten. Temper daarna het vuur.
 6. Voeg de [[prei]] toe en roer vlees en [[prei]] nogmaals 2 minuten.
-7. Voeg de zoute [[ketjap]] toe en vervolgens de [[bleekselderij]] en de champignons. Roer alles nog 2 minuten.
+7. Voeg de zoute [[ketjap manis|ketjap]] toe en vervolgens de [[bleekselderij]] en de champignons. Roer alles nog 2 minuten.
 8. Voeg de [[bouillon]] toe en laat alles nog 2 minuten koken.
 9. Meng de voorgekookte [[bami]] er doorheen (doe dit bij voorkeur in delen). Breng de massa aan de kook en serveer direct.
 10. Maak ondertussen roerei van de geklopen [[ei|eieren]] in een aparte pan.

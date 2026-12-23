@@ -36,7 +36,7 @@ status: processed
 - 1/2 kg mals [[schapenvlees]]
 - 1/4 blok [[santen]]
 - 1 eetlepel [[boter]]
-- 2 eetlepels [[kokosmeel]]
+- 2 eetlepels [[kokosrasp|kokosmeel]]
 - 1/4 l [[water]]
 - 1 eetlepel gesnipperde [[ui|uien]]
 - 1 theelepel [[ketoembar]]
@@ -51,7 +51,7 @@ status: processed
 1. Snijd het vlees in dobbelsteentjes.
 2. Los de [[santen]] op in 5 eetlepels warm [[water]].
 3. Wrijf [[ui|uien]], [[ketoembar]], [[djinten]], [[terasi]], suiker, [[peper]] en [[zout]] met elkaar fijn.
-4. Meng dit door het [[kokosmeel]] en kneed de dobbelsteentjes vlees hiermee.
+4. Meng dit door het [[kokosrasp|kokosmeel]] en kneed de dobbelsteentjes vlees hiermee.
 5. Braad dit alles op in de [[boter]].
 6. Doe er dan de opgeloste [[santen]] en het [[salamblad|salamblaadje]] bij.
 7. Laat het geheel doorstoven tot het vlees gaar is en de saus dik.

@@ -7,6 +7,9 @@ season:
 smoke_point: 
 origin: 
 aliases:
+  - ketjap voor het serveren
+  - kecap
+  - ketjap
   - kecap manis
   - zoete ketjap
   - zoete sojasaus

@@ -44,7 +44,7 @@ status: processed
 - 1 theelepel [[gemberpoeder]]
 - 1 spriet [[sereh]]
 - stukje asem ([[tamarinde]]) ter grootte van een walnoot
-- 2 eetlepels [[ketjap]]
+- 2 eetlepels [[ketjap manis|ketjap]]
 - [[zout]]
 
 ## Bereiding
@@ -53,7 +53,7 @@ status: processed
 3. Bak het uienmengsel even aan in de [[olie]] in een (gietijzeren) pan.
 4. Voeg het vlees toe aan de pan en bak even mee.
 5. Verdun de [[tamarinde]] met een beetje warm [[water]] en voeg toe aan het vlees.
-6. Maak het gerecht af met het (kokend hete) [[water]], de [[ketjap]] en de [[sereh]]. Zorg dat het vlees net niet onder staat.
+6. Maak het gerecht af met het (kokend hete) [[water]], de [[ketjap manis|ketjap]] en de [[sereh]]. Zorg dat het vlees net niet onder staat.
 7. Laat het vlees ongeveer 30 minuten ([[lamsvlees]]) tot 2,5 uur (rundvlees) zachtjes stoven op laag vuur.
 8. Serveer met bijvoorbeeld gulai telor en een lalab van tomaat.
 

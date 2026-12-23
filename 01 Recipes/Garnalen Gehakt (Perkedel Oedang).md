@@ -33,7 +33,7 @@ status: processed
 
 ## Ingrediënten
 - 250 gram [[garnalen]]
-- 200 gram [[kokosmeel]] (geraspte kokos)
+- 200 gram [[kokosrasp|kokosmeel]] (geraspte kokos)
 - 2 medium eieren
 - 1 lepel [[maizena]]
 - 5 eetlepels gesnipperde uien
@@ -48,7 +48,7 @@ status: processed
 ## Bereiding
 1. Hak de [[garnalen]] in kleine stukjes.
 2. Wrijf (of blend met staafmixer) uien, [[knoflook]], [[lombok]], [[ketoembar]], [[djinten]], [[suiker]] en [[zout]] met elkaar tot een gladde brij (boemboe).
-3. Meng de [[garnalen]] en de [[kokosmeel]] met de kruidenbrij door elkaar.
+3. Meng de [[garnalen]] en de [[kokosrasp|kokosmeel]] met de kruidenbrij door elkaar.
 4. Klop de eieren met de [[maizena]] en kneed het goed door de massa totdat alles goed gemengd en licht plakkerig is.
 5. Vorm er balletjes van (ongeveer pingpong grootte).
 6. Bak de balletjes in [[olie]] goudbruin door ze voorzichtig rondom te rollen.

@@ -39,11 +39,11 @@ tags:
 - 100 gram [[sperziebonen]]
 - 100 gram [[wortel|wortelen]]
 - 1/2 [[komkommer]] (zonder zaadjes, in stukjes gesneden)
-- 4 [[groene lombok|groene chilipeper]]s
+- 4 [[groene peper|groene chilipeper]]s
 - 8 eetlepels [[azijn]]
 - 3 eetlepels gehakte uien
 - 2 gehakte [[knoflook]]teentjes
-- 1 [[rode lombok|rode chilipeper]] (zonder zaadjes, in reepjes gesneden)
+- 1 [[rode peper|rode chilipeper]] (zonder zaadjes, in reepjes gesneden)
 - 4 geroosterde [[kemirinoten|kemirie]]s (kaarsnoten)
 - 1,5 theelepel [[gemberpoeder]]
 - 2 theelepels [[kurkuma|koenjit]] (kurkuma)
@@ -53,11 +53,11 @@ tags:
 
 ## Bereiding
 1. Was de groenten, verwijder de zaadjes uit de chilipeper en snijd alle groenten (kool, [[wortel|wortelen]], bonen) in kleine stukjes.
-2. Spoel de [[taugé]] af onder de kraan en snijd de [[groene lombok|groene chilipeper]]s in de lengte door.
+2. Spoel de [[taugé]] af onder de kraan en snijd de [[groene peper|groene chilipeper]]s in de lengte door.
 3. Kook alle groenten, behalve de [[taugé]], kort in water met wat [[zout]]. Laat ze uitlekken.
 4. Wrijf uien, [[knoflook]], [[kemirinoten|kemirie]]s, [[gemberpoeder]], [[kurkuma|koenjit]] en wat [[zout]] samen tot een pasta (bumbu).
 5. Voeg de [[azijn]] en [[suiker]] toe aan de bumbu en breng alles aan de kook. Voeg ook de [[sereh|citroengras]] toe.
-6. Voeg de voorgekookte groenten (bonen, [[wortel|wortelen]], [[groene lombok|groene chilipeper]]s en [[komkommer]]) toe, en als laatste de kool, [[taugé]] en reepjes [[rode lombok|rode chilipeper]].
+6. Voeg de voorgekookte groenten (bonen, [[wortel|wortelen]], [[groene peper|groene chilipeper]]s en [[komkommer]]) toe, en als laatste de kool, [[taugé]] en reepjes [[rode peper|rode chilipeper]].
 7. Laat dit 1 minuut koken.
 8. Giet de acar direct in een schone, hete pot en sluit de deksel onmiddellijk af zodat er een vacuüm ontstaat.
 

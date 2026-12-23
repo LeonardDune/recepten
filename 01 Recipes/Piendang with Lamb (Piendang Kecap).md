@@ -43,7 +43,7 @@ status: processed
 - 1 theelepel gemalen [[gember]]
 - 1 stengel [[sereh|citroengras]]
 - [[tamarinde]] ter grootte van een walnoot
-- 2 eetlepels [[ketjap|kecap]] (sojasaus)
+- 2 eetlepels [[ketjap manis|kecap]] (sojasaus)
 - [[zout]] naar smaak
 
 ## Bereiding

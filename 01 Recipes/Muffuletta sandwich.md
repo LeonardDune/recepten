@@ -37,7 +37,7 @@ status: processed
 - 1 [[wortel]], in dunne reepjes gesneden
 - 1 stengel [[bleekselderij]], dun gesneden
 - 100g [[bloemkool]], in kleine roosjes gesneden
-- 1 kleine [[groene lombok|groene chilipeper]], dun gesneden
+- 1 kleine [[groene peper|groene chilipeper]], dun gesneden
 - 1 teentje [[knoflook]], dun gesneden
 - ½ tl [[peperkorrels|zwarte peperkorrels]]
 - ½ tl [[venkelzaad]]

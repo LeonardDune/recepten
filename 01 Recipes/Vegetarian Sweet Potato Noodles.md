@@ -39,7 +39,7 @@ status: processed
 - [[spinazie]] (ongeveer 400 gram)
 - 1 [[courgette]]
 - 2 eieren
-- 3 eetlepels zoute (Kikkoman) [[ketjap]]
+- 3 eetlepels zoute (Kikkoman) [[ketjap manis|ketjap]]
 - 2 theelepels [[gochujang]] chilipasta (Koreaans)
 - 3 theelepels [[sesamolie]]
 - 1 ui
@@ -53,7 +53,7 @@ status: processed
 1. Breng water aan de kook en kook de [[zoete aardappelnoodles]] 5 minuten. Giet af en spoel af met koud water.
 2. Fruit de ui en [[knoflook]] met de [[courgette]] in wat [[olie]] en voeg de chilipasta toe.
 3. Voeg de noodles toe en roerbak een minuut mee.
-4. Voeg de [[ketjap]] en [[sesamolie]] toe en meng goed.
+4. Voeg de [[ketjap manis|ketjap]] en [[sesamolie]] toe en meng goed.
 5. Voeg de rauwe [[spinazie]] toe en meng op laag vuur totdat de [[spinazie]] iets geslonken is.
 6. Maak ondertussen roerei van de 2 eieren met wat zout en peper.
 7. Voeg het roerei toe aan het noodlemengsel.

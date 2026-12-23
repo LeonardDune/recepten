@@ -34,7 +34,7 @@ status: processed
 
 ## Ingrediënten
 - [[jackfruit]] (nangka), vers uit de vriezer of uit blik
-- [[ketjap]] (zoete [[ketjap]] ABC)
+- [[ketjap manis|ketjap]] (zoete [[ketjap manis|ketjap]] ABC)
 - [[tomaat]] (voor de lalab)
 - [[limoen]]
 - [[knoflook]]
@@ -43,11 +43,11 @@ status: processed
 - pittige ketjap saus
 
 ## Bereiding
-1. Bereid de nangka [[ketjap]] op dezelfde manier als babi [[ketjap]].
+1. Bereid de nangka [[ketjap manis|ketjap]] op dezelfde manier als babi [[ketjap manis|ketjap]].
 2. Als je rauwe [[jackfruit]] uit de vriezer gebruikt, laat de stukjes ongeveer 15 minuten sudderen in de saus.
 3. Als je [[jackfruit]] uit blik gebruikt, laat de stukjes ongeveer 10 minuten sudderen in de saus.
-4. Voor de lalab: maak een dressing van pittige [[ketjap]], [[limoen]], [[knoflook]] en [[terasi]].
-5. Serveer de lalab van [[tomaat]] als bijgerecht bij de nangka [[ketjap]].
+4. Voor de lalab: maak een dressing van pittige [[ketjap manis|ketjap]], [[limoen]], [[knoflook]] en [[terasi]].
+5. Serveer de lalab van [[tomaat]] als bijgerecht bij de nangka [[ketjap manis|ketjap]].
 6. Het gerecht is de volgende dag het lekkerst.
 
 ## Notities

@@ -43,7 +43,7 @@ status: processed
 - sap van 1/2 [[limoen]]
 - 1/2 theelepel [[mirin]]
 - 1/2 theelepel [[tahin]] (sesampasta)
-- 1 theelepel zoute [[ketjap]]
+- 1 theelepel zoute [[ketjap manis|ketjap]]
 - 1 theelepel [[rietsuikersiroop]] of suiker
 - 1 eetlepel [[sesamzaad|sesamzaadjes]]
 

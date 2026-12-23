@@ -69,8 +69,8 @@ status: processed
 12. Voeg de helft van de [[prei]] toe aan de soep.
 13. Voeg de [[soepballetjes]] toe.
 14. Breng de soep opnieuw aan de kook tot de balletjes gaar zijn, zet dan het gas uit.
-15. Voeg als finishing touch twee eetlepels zoete [[ketjap]] toe.
-16. Serveer met de andere helft van de [[prei]] in de kommen, gebakken uitjes, [[ketjap]] en sambal. Rijst kan er ook bij worden geserveerd.
+15. Voeg als finishing touch twee eetlepels zoete [[ketjap manis|ketjap]] toe.
+16. Serveer met de andere helft van de [[prei]] in de kommen, gebakken uitjes, [[ketjap manis|ketjap]] en sambal. Rijst kan er ook bij worden geserveerd.
 
 ## Notities
 

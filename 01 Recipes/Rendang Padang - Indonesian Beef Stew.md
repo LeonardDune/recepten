@@ -40,7 +40,7 @@ status: processed
 - 1 liter [[water]]
 - 5 eetlepels gehakte uien
 - 5 gehakte teentjes [[knoflook]]
-- 10 [[rode lombok|rode chilipeper]]s
+- 10 [[rode peper|rode chilipeper]]s
 - 1/2 theelepel [[kurkuma]]
 - 1 theelepel [[laos]]
 - 4 geroosterde [[kemirinoten|kemirie]]s (kaarsnoten)

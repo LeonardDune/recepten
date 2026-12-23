@@ -40,7 +40,7 @@ status: processed
 - [[tamarinde|asem]] ter grootte van een walnoot
 - 1 spriet [[sereh]]
 - 1 [[salamblad|salam]]blaadje
-- 1 eetlepel zoete [[ketjap]]
+- 1 eetlepel zoete [[ketjap manis|ketjap]]
 - 1/8 blok [[santen]]
 - 6 eetlepels [[olie]]
 - [[zout]]
@@ -54,7 +54,7 @@ status: processed
 5. Bak de boemboe op in [[olie]] totdat de smaken loskomen en de kruiden gaar zijn.
 6. Voeg de [[sereh]], [[santen]] en het [[salamblad|salam]]blaadje toe aan de gebakken boemboe. Voeg eventueel een paar eetlepels water toe zodat het een sausje wordt.
 7. Warm de gefrituurde [[tofu|tahoe]]blokjes op in de saus.
-8. Voeg voor het opdoen de zoete [[ketjap]] toe.
+8. Voeg voor het opdoen de zoete [[ketjap manis|ketjap]] toe.
 
 ## Notities
 

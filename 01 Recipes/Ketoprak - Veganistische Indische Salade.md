@@ -44,7 +44,7 @@ status: processed
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]
 - 1 theelepel [[javaanse suiker]]
-- 2 eetlepels [[ketjap]]
+- 2 eetlepels [[ketjap manis|ketjap]]
 - [[zout]]
 - 1 eetlepel fijngehakte [[selderij]]
 - 1/2 eetlepel fijngehakte [[bieslook]]
@@ -55,7 +55,7 @@ status: processed
 3. Bak in het restant [[olie]] de helft van de uien als strooisel voor garnering.
 4. Wrijf de rest van de uien met de [[knoflook]], de sambal en suiker (en eventueel een halve theelepel [[zout]]) tot een brij, bijvoorbeeld met een staafmixer.
 5. Meng de [[pindakaas]] door de brij en fruit deze op in de [[olie]] op laag vuur.
-6. Leng de massa aan met de [[ketjap]] en [[azijn]] tot een saus; proef en breng op smaak (balans zoet, [[zout]] en zuur).
+6. Leng de massa aan met de [[ketjap manis|ketjap]] en [[azijn]] tot een saus; proef en breng op smaak (balans zoet, [[zout]] en zuur).
 7. Meng de uitgebakken [[tofu|tahoe]] goed door de saus (zet het vuur uit).
 8. Voeg daarna de [[kool]], [[taugé]] en [[selderij]] toe en schep alles goed door elkaar.
 9. Dien het gerecht op bestrooid met de gebakken uien en de gehakte [[bieslook]].

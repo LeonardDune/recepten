@@ -37,7 +37,7 @@ status: processed
 - [[spinazie]] (ongeveer 400 gram)
 - 1 [[courgette]]
 - 2 [[ei|eieren]]
-- 3 eetlepels zoute (Kikkoman) [[ketjap]]
+- 3 eetlepels zoute (Kikkoman) [[ketjap manis|ketjap]]
 - 2 theelepels [[gochujang]] (Koreaans)
 - 3 theelepels [[sesamolie]]
 - 1 ui
@@ -51,7 +51,7 @@ status: processed
 1. Kook de [[zoete aardappelnoedels|zoete aardappel mie]] volgens de aanwijzingen op de verpakking: breng water aan de kook en laat de mie 5 minuten meekoken.
 2. Giet de mie af en spoel af met koud water.
 3. Bak de ui en [[knoflook]] samen met de [[courgette]] in wat [[olie]], voeg de chilipasta toe.
-4. Voeg de gekookte mie toe samen met de [[ketjap]] en [[sesamolie]].
+4. Voeg de gekookte mie toe samen met de [[ketjap manis|ketjap]] en [[sesamolie]].
 5. Voeg de rauwe [[spinazie]] toe en schep alles op laag vuur door totdat de [[spinazie]] slinkt.
 6. Maak ondertussen van de twee [[ei|eieren]] een roerei met [[zout]] en [[peper]].
 7. Voeg het roerei toe aan de bami.

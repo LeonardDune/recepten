@@ -53,15 +53,15 @@ status: processed
 - spekkoek (gekocht)
 
 ## Bereiding
-1. Stel het menu samen met aandacht voor kleur en smaak: wit ([[rijst]] of [[tofu|tahoe]]), zwart (smoren met [[ketjap]]), geel (nasi kuning of [[kokosrasp|kokos]]gerecht met [[kurkuma|koenjit]]), rood (sambal goreng of sambal), groen (gerecht met groene [[groenten]]).
+1. Stel het menu samen met aandacht voor kleur en smaak: wit ([[rijst]] of [[tofu|tahoe]]), zwart (smoren met [[ketjap manis|ketjap]]), geel (nasi kuning of [[kokosrasp|kokos]]gerecht met [[kurkuma|koenjit]]), rood (sambal goreng of sambal), groen (gerecht met groene [[groenten]]).
 2. Vervang trassi door [[taotjo]] voor een gefermenteerde umami-smaak in veganistische recepten.
 3. Bereid de Oesih van [[tempeh]] als basisgerecht: kruidige boemboe met [[kokosrasp|kokos]] en [[tempeh]].
-4. Maak de Lalab van tomaat: romige [[tomaat|tomaten]] overgoten met zoet-zure [[ketjap]]saus.
+4. Maak de Lalab van tomaat: romige [[tomaat|tomaten]] overgoten met zoet-zure [[ketjap manis|ketjap]]saus.
 5. Bereid de Tjarantjam salade: typisch Indische salade met Aziatische [[basilicum]].
 6. Kook de Nasi kuning: Indische gele feest[[rijst]] met [[kurkuma|koenjit]].
 7. Maak de Gado gado: geblancheerde [[groenten]] overgoten met kruidige [[pindasaus]].
 8. Bak de [[tofu|tahoe]] goreng: knapperig gebakken [[tofu|tahoe]] in een jasje van [[rijstmeel]].
-9. Bereid de Roedjak manis: Indische vruchtensalade in pittige [[ketjap]]saus.
+9. Bereid de Roedjak manis: Indische vruchtensalade in pittige [[ketjap manis|ketjap]]saus.
 10. Maak de Atjar: knapperige [[groenten]] in zuur.
 11. Rooster de Serundeng: [[kokosrasp|kokosschaafsel]] met 8 [[kruiden]].
 12. Bereid de [[pindasaus]] voor over de gado gado.

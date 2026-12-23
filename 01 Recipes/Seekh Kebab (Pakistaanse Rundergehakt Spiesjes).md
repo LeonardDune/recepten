@@ -36,7 +36,7 @@ tags:
 - 1 middelgrote [[rode ui]], zeer fijn geraspt en overtollig vocht uitgeknepen
 - 5 teentjes [[knoflook]], geperst
 - 20 g [[gember]], geraspt
-- 3 [[groene lombok|groene chilipeper]]s, zeer fijn gehakt
+- 3 [[groene peper|groene chilipeper]]s, zeer fijn gehakt
 - 30 g [[koriander|verse koriander]], fijn gehakt
 - 15 g [[munt|verse munt]]blaadjes, fijn gehakt
 - 1½ tl [[djinten|gemalen komijn]]

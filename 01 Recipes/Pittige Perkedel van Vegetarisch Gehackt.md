@@ -40,7 +40,7 @@ status: processed
 - 1/2 theelepel [[peper]]
 - 2 theelepel [[nootmuskaat]]
 - 2 eetlepels [[hete ketjap]]
-- 2 eetlepels gewone [[ketjap]]
+- 2 eetlepels gewone [[ketjap manis|ketjap]]
 - 1 eetlepel [[paneermeel]]
 - 3 eetlepels ui
 - 2 tenen [[knoflook]]
@@ -50,7 +50,7 @@ status: processed
 ## Bereiding
 1. Schil de [[zoete aardappel]], snij in blokjes van 3 cm en kook gaar.
 2. Snij de ui en [[knoflook]] fijn.
-3. Meng het [[vegetarisch gehakt]] met de [[zoete aardappel]], [[peper]], [[zout]], [[nootmuskaat]], [[hete ketjap]], gewone [[ketjap]] en [[paneermeel]]. Kneed het mengsel zo min mogelijk.
+3. Meng het [[vegetarisch gehakt]] met de [[zoete aardappel]], [[peper]], [[zout]], [[nootmuskaat]], [[hete ketjap]], gewone [[ketjap manis|ketjap]] en [[paneermeel]]. Kneed het mengsel zo min mogelijk.
 4. Draai balletjes ter grootte van een pingpongbal.
 5. Laat [[boter]] smelten in een pan met twee eetlepels [[olie]] en bak de balletjes op lage temperatuur rustig gaar tot ze een mooi korstje hebben.
 

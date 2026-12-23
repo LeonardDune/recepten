@@ -49,7 +49,7 @@ tags:
 - 1 tl [[korianderzaad]], gemalen (of gemalen koriander)
 - handvol [[koriander|verse koriander]], fijngehakt
 - 10 [[munt|muntblaadjes]], gehakt
-- 1-3 [[groene lombok|groene chilipeper]]s, fijngehakt (zonder zaadjes voor minder pit)
+- 1-3 [[groene peper|groene chilipeper]]s, fijngehakt (zonder zaadjes voor minder pit)
 - duimgroot stuk [[gember]], in kleine reepjes
 - [[naan]] of gekookte [[basmatirijst]], om te serveren
 
@@ -57,7 +57,7 @@ tags:
 1. Zet een droge pan met deksel op middelhoog vuur en bak het [[lamsvlees|lam op het bot]] samen met 4 van de gesneden [[tomaat|tomaten]], de [[knoflook]] en de [[gember]] gedurende 20-25 minuten, tot de [[tomaat|tomaten]] zijn afgebroken en het meeste vocht is verdampt. Schep het mengsel in een kom.
 2. Zet de lege pan terug op middelhoog vuur en voeg de [[ghee]] en [[plantaardige olie]] toe. Zodra het vet heet is, voeg je het [[komijnzaad]], [[venkelzaad]] en de [[peperkorrels|zwarte peperkorrels]] toe en bak 1 minuut tot ze geurig zijn. Voeg de gehakte [[gember]], [[knoflook]], [[kurkuma]] en een flinke snuf [[zout]] toe en bak ongeveer 30 seconden tot de rauwe [[knoflook]]geur verdwijnt.
 3. Doe het vleesmengsel terug in de pan en bak nog een minuut mee. Voeg de resterende [[tomaat|tomaten]], het [[chilipoeder]] en de gemalen koriander toe en bak een paar minuten tot alles geurig is. Zet het vuur op middel-laag, dek af en laat het lam ongeveer 1 uur garen tot het volledig mals is. Als het klaar is, drijft de olie bovenop het gerecht.
-4. Garneer bij het serveren met [[koriander|verse koriander]], [[munt|muntblaadjes]], gehakte [[groene lombok|groene chilipeper]]s en [[gember]]reepjes. Serveer met [[naan]] of gekookte [[basmatirijst]].
+4. Garneer bij het serveren met [[koriander|verse koriander]], [[munt|muntblaadjes]], gehakte [[groene peper|groene chilipeper]]s en [[gember]]reepjes. Serveer met [[naan]] of gekookte [[basmatirijst]].
 
 ## Notities
 

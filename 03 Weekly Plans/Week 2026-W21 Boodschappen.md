@@ -51,7 +51,7 @@ date_created: 2026-05-14
 - [ ] [[kokosrasp|geraspte kokos]] (200 g)
 - [ ] [[hoisinsaus]] (1 fles)
 - [x] [[kemirinoten]] (8 stuks)
-- [x] [[ketjap]] (1 fles)
+- [x] [[ketjap manis|ketjap]] (1 fles)
 - [x] [[ketjap manis]] (1 fles)
 - [ ] [[kleefrijstmeel]] (75 g)
 - [x] [[kokosmelk]] (2 blikjes)

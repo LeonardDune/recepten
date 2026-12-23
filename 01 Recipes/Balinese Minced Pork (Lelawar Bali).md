@@ -34,7 +34,7 @@ tags:
 
 ## Ingrediënten
 - 500 gram half varkens- half rundergehakt
-- 6 eetlepels kokosmeel ([[kokosrasp|geraspte kokos]])
+- 6 eetlepels [[kokosrasp|kokosmeel]] ([[kokosrasp|geraspte kokos]])
 - [[olie]]
 - 5 eetlepels gesnipperde [[ui|uien]]
 - 5 gesnipperde teentjes [[knoflook]]

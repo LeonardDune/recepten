@@ -42,7 +42,7 @@ status: processed
 - 1/2 [[komkommer]]
 - 100 gram jonge [[wortel|worteltjes]] (of zoete aardappel in reepjes)
 - 1/2 bosje radijsjes
-- 100 gram kokosmeel
+- 100 gram [[kokosrasp|kokosmeel]]
 - 2 eetlepels gesnipperde santen (kokoscrème)
 - 2 eetlepels gesnipperde uien
 - 1 gesnipperd teentje knoflook
@@ -59,7 +59,7 @@ status: processed
 3. Als je [[zoete aardappel]] gebruikt: snijd deze in reepjes en kook kort zodat ze beetgaar blijven.
 4. Wrijf ui, [[knoflook]], [[sambal oelek]] en [[kentjoer]] tot een brij (in een vijzel of cobek).
 5. Voeg de gesnipperde [[santen]] (kokoscrème) toe en wrijf mee.
-6. Roer het [[kokosmeel]] door de kruidenmix.
+6. Roer het [[kokosrasp|kokosmeel]] door de kruidenmix.
 7. Voeg de [[tamarinde]] en het [[zout]] toe en meng goed. Voeg eventueel een theelepel suiker toe als je gewone [[tamarinde]] gebruikt.
 8. Schep de dikke saus goed door de rauwe groenten ([[komkommer]], [[radijs|radijsjes]], [[taugé]], [[wortel|worteltjes]] of [[zoete aardappel]]).
 9. Proef op [[zout]] en zuur. Voeg eventueel enkele druppels [[citroensap]] toe.

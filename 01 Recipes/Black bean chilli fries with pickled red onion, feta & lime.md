@@ -36,7 +36,7 @@ tags:
 - 2 [[rode ui]]en, fijngehakt
 - 2 geroosterde [[rode paprika]]'s uit een pot, fijngehakt
 - 3 [[knoflook]]teentjes, fijngehakt
-- 1 [[rode lombok|rode chili]], fijngehakt
+- 1 [[rode peper|rode chili]], fijngehakt
 - 2 tsp gerookte zoete [[paprikapoeder]]
 - 2 tsp gemalen [[djinten|komijn]]
 - 1 tbsp [[chipotlepasta]]

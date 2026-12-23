@@ -36,14 +36,14 @@ status: processed
 - 1 eetlepel gesnipperde uien
 - 1 gesnipperd teentje [[knoflook]]
 - 1 gesnipperde [[lombok]] (ontpit)
-- 2 eetlepels [[ketjap]]
+- 2 eetlepels [[ketjap manis|ketjap]]
 - 1 eetlepel azijn of [[citroensap]]
 - 1 eetlepel olie
 
 ## Bereiding
 1. Wrijf ui, [[knoflook]] en [[lombok]] met elkaar tot een brij in een vijzel of cobek.
 2. Maak de [[olie]] heet en werk de brij al wrijvend erdoorheen tot de uien geel zijn.
-3. Zet het gas laag en voeg twee eetlepels [[ketjap]] toe samen met een eetlepel [[citroensap]] of [[azijn]].
+3. Zet het gas laag en voeg twee eetlepels [[ketjap manis|ketjap]] toe samen met een eetlepel [[citroensap]] of [[azijn]].
 4. Roer de saus kort en goed door en giet het dan meteen in een schaaltje zodat het niet aanbrandt.
 5. Proef de saus en voeg eventueel nog wat [[citroensap]] toe naar smaak.
 

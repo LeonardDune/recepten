@@ -40,7 +40,7 @@ status: processed
 - 2 eetlepels geraspte [[santen]] (blok)
 - 2 eetlepels [[kokosrasp]]
 - 2 dl [[bouillon]]
-- 1 eetlepel [[ketjap]] (sojasaus)
+- 1 eetlepel [[ketjap manis|ketjap]] (sojasaus)
 - [[zout]]
 - 1 theelepel [[nootmuskaat]]
 - 1/2 theelepel zout en [[peper]]
@@ -57,7 +57,7 @@ status: processed
 3. Meng het gehakt met [[nootmuskaat]], [[zout]], [[peper]], [[koriander]], [[knoflook]], gehakte ui en een ei.
 4. Verdeel het gehakt in 8 (of 6) gelijke porties en leg één portie in het midden van elk koolblad. Voeg eventueel apart wat gekookte [[aardappel]] toe.
 5. Vouw de [[kool|koolbladeren]] dicht en leg ze in een ovenschaal.
-6. Los de [[santen]] op in de [[bouillon]] en voeg 1 eetlepel [[ketjap]] toe. Giet dit mengsel over de koolrolletjes.
+6. Los de [[santen]] op in de [[bouillon]] en voeg 1 eetlepel [[ketjap manis|ketjap]] toe. Giet dit mengsel over de koolrolletjes.
 7. Bestrooi de koolrolletjes met [[kokosrasp]] en verdeel klontjes [[boter]] over het gehele oppervlak.
 8. Bak de schotel in een voorverwarmde oven op 160°C (hetelucht) gedurende 35 tot 40 minuten.
 

@@ -31,7 +31,7 @@ tags:
 - 1 el [[olijfolie]]
 - 1 teentje [[knoflook]], fijngehakt
 - 1 kleine [[sjalot]], fijngehakt
-- 1 milde [[groene lombok|groene peper]], fijngehakt
+- 1 milde [[groene peper]], fijngehakt
 - 4 [[jeruk purut|limoenblaadjes]]
 - 1 blik (± 130 gr) [[tonijn]] op olie, uitgelekt
 - versgemalen zwarte peper (veel!)
@@ -45,7 +45,7 @@ tags:
 
 ## Bereiding
 1. Kook de [[orecchiette]] in ruim gezouten water volgens de verpakking beetgaar. Bewaar een kopje van het pastawater.
-2. Verhit de [[olijfolie]] in een ruime koekenpan op matig vuur en fruit de [[knoflook]], [[sjalot]], [[groene lombok|groene peper]] en [[jeruk purut|limoenblaadjes]] tot alles zacht en geurig is.
+2. Verhit de [[olijfolie]] in een ruime koekenpan op matig vuur en fruit de [[knoflook]], [[sjalot]], [[groene peper]] en [[jeruk purut|limoenblaadjes]] tot alles zacht en geurig is.
 3. Voeg de uitgelekte [[tonijn]] toe en breng royaal op smaak met versgemalen zwarte peper. Voeg ongeveer een derde van de [[doperwt|doperwten]] toe en laat kort meewarmen. Vis de limoenblaadjes eruit.
 4. Doe ondertussen de resterende [[doperwt|doperwten]] in een maatbeker en pureer ze met de [[room]], het citroensap, een scheutje [[olijfolie|extra vierge olijfolie]] en zout en peper tot een romig papje.
 5. Schep de gekookte pasta door het tonijnmengsel en roer het doperwtenpapje erdoor. Voeg een scheutje pastawater toe om de saus iets vloeibaarder te maken.

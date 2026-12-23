@@ -39,7 +39,7 @@ tags:
 - sap van 1 [[citroen]]
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 3 gesnipperde teentjes [[knoflook]]
-- 2 eetlepels [[ketjap]] (kecap manis)
+- 2 eetlepels [[ketjap manis|ketjap]] (kecap manis)
 - snufje [[vetsin]]
 
 ## Bereiding
@@ -49,7 +49,7 @@ tags:
 4. Voeg de [[prei]] toe en bak mee tot alles lekker zacht is.
 5. Schep op het allerlaatst de [[taugé]] erdoor zonder deze echt mee te bakken.
 6. Schep alles in een schaal en leg de gebakken [[tofu|tahoe]] er bovenop.
-7. Giet het [[citroen]]sap en de [[ketjap]] over het geheel en laat dit 5 minuten intrekken.
+7. Giet het [[citroen]]sap en de [[ketjap manis|ketjap]] over het geheel en laat dit 5 minuten intrekken.
 
 ## Notities
 

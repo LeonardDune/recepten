@@ -57,14 +57,14 @@ tags:
 - [[aardappel]]
 - [[garnalen]]
 - [[udonnoedels]]
-- kikkoman (zoute [[ketjap]])
+- kikkoman (zoute [[ketjap manis|ketjap]])
 - [[mie]]
 - [[visballetjes]] (bakso)
 - [[tamarinde]] (asem)
 - [[salamblad|salamblaadjes]] (Aziatische laurier)
 - zomergroenten
 - andijvie
-- kokosmeel
+- [[kokosrasp|kokosmeel]]
 - taogé
 - bananen
 - boter
@@ -83,7 +83,7 @@ tags:
 6. Maak Chinese [[mie]]-soep met [[visballetjes]] (Bakso-[[mie]]): bereid [[visballetjes]], kook [[mie]] en serveer in een smaakvolle soep.
 7. Maak Indonesische Sajoer Asem: combineer zomergroenten, vlees en [[tamarinde]], voeg [[salamblad|salamblaadjes]] toe en serveer warm.
 8. Maak Japanse Gyoza Dumplings met [[zeekraal]]: maak deeg, vul met gehakt en [[garnalen]], vouw dumplings en bak of stoom ze.
-9. Maak Indonesische Oerapan: meng [[andijvie]] met [[kokosmeel]], kruiden en [[taugé]].
+9. Maak Indonesische Oerapan: meng [[andijvie]] met [[kokosrasp|kokosmeel]], kruiden en [[taugé]].
 10. Maak Kue Pisang: combineer [[banaan|bananen]], [[boter]], [[suiker]], [[vanillesuiker]] en [[bloem]] en bak de [[banaan|bananen]]koek in 30 minuten.
 
 ## Notities

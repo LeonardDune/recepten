@@ -32,7 +32,7 @@ tags:
 
 ## Ingrediënten
 - 1/2 kg varkenlapjes (met een randje vet) of half-om-half [[gehakt]]
-- 6 eetlepels kokosmeel ([[kokosrasp|geraspte kokos]])
+- 6 eetlepels [[kokosrasp|kokosmeel]] ([[kokosrasp|geraspte kokos]])
 - [[olie]]
 - 5 eetlepels gesnipperde [[ui|uien]]
 - 5 gesnipperde teentjes [[knoflook]]

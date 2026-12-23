@@ -44,7 +44,7 @@ status: processed
 - 1/2 cucumber
 - 100 grams of young carrots (or sweet potato as substitute)
 - 1/2 bunch of radishes
-- 100 grams of coconut flour
+- 100 grams of [[kokosrasp|coconut flour]]
 - 2 tablespoons of shredded [[santen]] (coconut cream)
 - 2 tablespoons of chopped onions
 - 1 chopped clove of garlic

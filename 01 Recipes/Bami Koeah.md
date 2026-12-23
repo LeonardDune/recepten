@@ -45,7 +45,7 @@ tags:
 - 100 gram [[prei]] (alleen het gele gedeelte)
 - 100 gram [[spitskool]]
 - 1,5 eetlepel [[maizena]]
-- 1 eetlepel soya (zoute [[ketjap]])
+- 1 eetlepel soya (zoute [[ketjap manis|ketjap]])
 - 2 eetlepels [[olie]]
 - 3/4 liter [[kippenbouillon]]
 - [[zout]] naar smaak
@@ -63,7 +63,7 @@ tags:
 10. Voeg de stukken [[kip]] toe en roerbak kort mee.
 11. Giet 3/4 liter [[kippenbouillon]] (en eventueel het weekwater van de c[[ham]]pignons) erbij.
 12. Maak de [[maizena]] aan met een weinig water en bind hiermee de saus.
-13. Breng op smaak met [[zout]]e [[ketjap]] en proef goed.
+13. Breng op smaak met [[zout]]e [[ketjap manis|ketjap]] en proef goed.
 14. Doe de [[mie]] in kommen of schaaltjes en giet de saus erover.
 15. Versier met de rest van de [[ham]].
 

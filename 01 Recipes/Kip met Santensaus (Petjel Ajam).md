@@ -35,7 +35,7 @@ status: processed
 
 ## Ingrediënten
 - 1 jonge [[kip]] van +/- 800 gram (geen diepvries [[kip]])
-- 6 eetlepels [[kokosmeel]] (of gesnipperde kokos)
+- 6 eetlepels [[kokosrasp|kokosmeel]] (of gesnipperde kokos)
 - 1/4 blok [[santen]]
 - 1/4 liter [[melk]]
 - 6 eetlepels [[olie]]
@@ -48,8 +48,8 @@ status: processed
 2. Braad de [[kip]] in de [[olie]] goudbruin.
 3. Roer de gesneden [[lombok]] en uien door elkaar en braad die op het laatst mee met de [[kip]].
 4. Breng de [[melk]] aan de kook met een weinig [[zout]] en laat het blokje [[santen]] daarin smelten zonder mee te koken.
-5. Rooster het [[kokosmeel]] (of kokossnippers) droog in een koekepan tot het egaal geel is.
-6. Roer de [[santen]] en [[melk]] door het geroosterde [[kokosmeel]].
+5. Rooster het [[kokosrasp|kokosmeel]] (of kokossnippers) droog in een koekepan tot het egaal geel is.
+6. Roer de [[santen]] en [[melk]] door het geroosterde [[kokosrasp|kokosmeel]].
 7. Doe dit mengsel bij de [[kip]] en laat het geheel warm worden maar niet meer koken.
 8. Serveer de [[kip]] in het [[melk]]bad.
 

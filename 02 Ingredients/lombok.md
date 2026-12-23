@@ -5,7 +5,6 @@ tags:
   - cuisine/indonesisch
 aliases:
   - lomboks
-winkelnaam: rode peper
 ---
 
 # Lombok

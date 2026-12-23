@@ -41,13 +41,13 @@ status: processed
 - 1 theelepel [[gemberpoeder]]
 - 1/2 theelepel [[kentjoer]]
 - 2 à 3 [[peperkorrels]]
-- 2 eetlepels [[ketjap]]
+- 2 eetlepels [[ketjap manis|ketjap]]
 - 2 eetlepels [[azijn]]
 
 ## Bereiding
 1. Wrijf [[ui|uien]], [[knoflook]], [[gemberpoeder]], [[peperkorrels]] en [[kentjoer]] samen fijn.
 2. Bak het mengsel op in de [[olie]] tot de [[ui|uien]] geel zijn.
-3. Maak het geheel af met de [[ketjap]], [[azijn]] en zo nodig wat water.
+3. Maak het geheel af met de [[ketjap manis|ketjap]], [[azijn]] en zo nodig wat water.
 4. Stoof hierin de [[lekkerbekjes]] even op tot ze warm zijn (15-20 minuten).
 
 ## Notities

@@ -41,13 +41,13 @@ status: processed
 - [[kaneel]]
 - [[zout]]
 - [[javaanse suiker]] (gula jawa)
-- [[kokosmeel]]
+- [[kokosrasp|kokosmeel]]
 - [[suiker]]
 
 ## Bereiding
 1. Maak op de gewone manier van de ingrediënten ([[zelfrijzend bakmeel]], dikke santen, ei, [[kaneel]] en [[zout]]) een flensjesbeslag. Doe alles in een beslagkom en roer stevig tot een glad beslag.
 2. Bak de flensjes in een flensjespan, maar iets dikker dan de Hollandse flensjes.
-3. Rasp er [[javaanse suiker]] overheen en rol ze op, of vul ze met een mengsel van [[kokosmeel]] en [[suiker]].
+3. Rasp er [[javaanse suiker]] overheen en rol ze op, of vul ze met een mengsel van [[kokosrasp|kokosmeel]] en [[suiker]].
 
 ## Notities
 

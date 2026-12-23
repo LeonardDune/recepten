@@ -34,7 +34,7 @@ tags:
 - 1 blok [[tempeh]], in kleine stukjes
 - 1 [[ui]]
 - 2 tenen [[knoflook]]
-- 3 eetlepels zoete [[ketjap]]
+- 3 eetlepels zoete [[ketjap manis|ketjap]]
 - 4 [[jeruk purut]] blaadjes (kaffir lime blad), heel fijn gesneden
 - handje fijngehakte [[selderij]]
 - 1 theelepel [[zout]]
@@ -44,7 +44,7 @@ tags:
 1. Fruit de [[ui]] en [[knoflook]] met wat [[olie]] in de pan.
 2. Voeg de [[tempeh]] en het [[zout]] toe.
 3. Laat de [[tempeh]] mooi opkleuren.
-4. Voeg de zoete [[ketjap]] toe en zorg ervoor dat de [[ketjap]] goed door de [[tempeh]] wordt opgenomen. Dit duurt een paar minuten.
+4. Voeg de zoete [[ketjap manis|ketjap]] toe en zorg ervoor dat de [[ketjap manis|ketjap]] goed door de [[tempeh]] wordt opgenomen. Dit duurt een paar minuten.
 5. Voeg de fijngehakte [[selderij]] toe en schep alles goed door.
 6. Zet het gas meteen uit zodat de [[selderij]] knapperig blijft.
 7. Laat de vulling volledig afkoelen voordat je de bapao vult.

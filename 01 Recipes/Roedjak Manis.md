@@ -43,14 +43,14 @@ status: processed
 - 100 gram [[kruisbessen]] (niet te rijp) of 100 gram afgeritste aalbessen
 - 2 theelepels [[sambal oelek]] of sambal terasi
 - 2 à 3 eetlepels geraspte [[javaanse suiker]]
-- 1 à 2 eetlepels zoete [[ketjap]]
+- 1 à 2 eetlepels zoete [[ketjap manis|ketjap]]
 - 1 à 2 eetlepels [[water]]
 - mespuntje [[zout]]
 - 1 eetlepel keuken-[[tamarinde]]
 
 ## Bereiding
 1. Wrijf de sambal met de suiker, [[zout]] en [[tamarinde]] tot een brij.
-2. Maak de saus af met de [[ketjap]] en een weinig [[water]].
+2. Maak de saus af met de [[ketjap manis|ketjap]] en een weinig [[water]].
 3. Schil de vruchten en de [[komkommer]].
 4. Snijd ze met uitzondering van de [[kruisbessen]] in grove schijfjes.
 5. Meng de vruchten en [[komkommer]] door de saus.

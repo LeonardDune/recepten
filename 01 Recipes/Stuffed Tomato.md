@@ -37,7 +37,7 @@ status: processed
 - 1 eetlepel [[boter]]
 - 1 kop [[bouillon]]
 - 1 ei
-- 1 eetlepel [[ketjap|kecap]] (zoete sojasaus)
+- 1 eetlepel [[ketjap manis|kecap]] (zoete sojasaus)
 - sap van 1 teentje [[knoflook]]
 - [[peper]]
 - [[zout]]
@@ -48,7 +48,7 @@ status: processed
 3. Meng het [[gehakt]] met de kruiden ([[peper]], [[zout]]) en het hele ei.
 4. Vul de [[tomaat|tomaten]] met het [[gehakt]]mengsel en laat de vulling er iets bovenuit steken.
 5. Bestrooi de [[tomaat|tomaten]] met [[paneermeel]] en leg op elke tomaat een stukje [[boter]].
-6. Verwarm de [[bouillon]] met het zaadvruchtvlees en een eetlepel [[ketjap|kecap]]. Laat ongeveer 10 minuten sudderen en zeef het mengsel.
+6. Verwarm de [[bouillon]] met het zaadvruchtvlees en een eetlepel [[ketjap manis|kecap]]. Laat ongeveer 10 minuten sudderen en zeef het mengsel.
 7. Giet de warme [[bouillon]] in een ovenschaal.
 8. Plaats de gevulde [[tomaat|tomaten]] in de schaal.
 9. Bak de [[tomaat|tomaten]] 25 minuten in een voorverwarmde oven op 200 graden Celsius.

@@ -55,7 +55,7 @@ tags:
 - [[kemirinoten|kemiri]] (notensoort/Aleurites Moluccana)
 - [[kenari]] (Javaanse amandelen)
 - Kentjoer ([[kentjoer]]/Kaempferia Galanga)
-- [[ketjap]] (Indonesische sojasaus, zoet of zout)
+- [[ketjap manis|ketjap]] (Indonesische sojasaus, zoet of zout)
 - Ketoembar (ketumbar/[[koriander]])
 - Koenjit (kunyit/[[kurkuma]]/geelwortel)
 - Koeping Tikoes (kuping tikus/gedroogde Chinese champignons)
@@ -78,7 +78,7 @@ tags:
 13. Kemangi ([[citroenbasilicum]]): gebruiken als selderie of peterselie bij bepaalde gerechten. Vervangen door basilicum als kemangi niet beschikbaar is.
 14. [[kemirinoten|kemiri]]: eerst even poffen, dan fijnwrijven en gebruiken in boemboe's en sambals als bindmiddel.
 15. Kentjoer ([[kentjoer]]): in kleine hoeveelheid gebruiken (mespuntje), in poedervorm of vers, in combinatie met andere kruiden.
-16. [[ketjap]]: zoete [[ketjap]] ([[ketjap]] manis) gebruiken in de meeste Indonesische gerechten. Zoute [[ketjap]] gebruiken als sojasaus.
+16. [[ketjap manis|ketjap]]: zoete [[ketjap manis|ketjap]] ([[ketjap manis|ketjap]] manis) gebruiken in de meeste Indonesische gerechten. Zoute [[ketjap manis|ketjap]] gebruiken als sojasaus.
 17. Ketoembar ([[koriander]]): gemalen gebruiken in combinatie met djinten ([[djinten|komijn]]), verhouding 2 delen ketoembar op 1 deel djinten.
 18. Koenjit ([[kurkuma]]): vers of in poedervorm gebruiken. Handschoenen dragen bij het snijden van verse wortel.
 19. Koeping Tikoes ([[boomoorpaddenstoel]]): gedroogde versie enige tijd weken voor gebruik in Chinese gerechten.

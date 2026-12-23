@@ -7,6 +7,8 @@ season:
 smoke_point: 
 origin: 
 aliases:
+  - rode chilipeper
+  - rode chili
   - rode pepers
   - spaanse peper
   - spaanse pepers

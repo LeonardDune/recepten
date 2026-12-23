@@ -46,7 +46,7 @@ status: processed
 - stukje [[tamarinde|asem]] ter grootte van een walnoot
 - 1 spriet [[sereh]]
 - 3 [[jeruk purut]]
-- 1 eetlepel [[ketjap]]
+- 1 eetlepel [[ketjap manis|ketjap]]
 - [[zout]]
 
 ## Bereiding
@@ -55,7 +55,7 @@ status: processed
 3. Kraak de [[kloewak]]noten, haal de pitten eruit en wrijf ze fijn met een weinig kokend [[water]]. Zeef ze en voeg het papje toe aan het mengsel van kruiden.
 4. Roer alles goed door elkaar en fruit het op in de [[olie]]. Bak de boemboe 5 tot 8 minuten op goed vuur tot de uien geel zijn en de boemboe gaar ruikt.
 5. Voeg het halfgare vlees toe met de bouillon, de [[jeruk purut]] en de [[sereh]].
-6. Maak het gerecht af met [[ketjap]] en laat het smoren tot het vlees gaar is (ongeveer 1,5 uur met deksel op de pan).
+6. Maak het gerecht af met [[ketjap manis|ketjap]] en laat het smoren tot het vlees gaar is (ongeveer 1,5 uur met deksel op de pan).
 7. Het laatste half uur de deksel van de pan halen zodat de saus wat inkookt. Rawon mag geserveerd worden als een volle, natte soep.
 
 ## Notities

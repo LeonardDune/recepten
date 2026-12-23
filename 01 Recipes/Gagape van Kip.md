@@ -35,7 +35,7 @@ status: processed
 ## Ingrediënten
 - 1 [[kip]] van 1000 á 1200 gram
 - 1/6 blok [[santen]]
-- 4 eetlepels [[kokosmeel]] (kokosschaafsel)
+- 4 eetlepels [[kokosrasp|kokosmeel]] (kokosschaafsel)
 - 250 ml [[water]]
 - 5 eetlepels gesnipperde uien
 - 1 gesnipperd teentje [[knoflook]]
@@ -51,8 +51,8 @@ status: processed
 2. Maal ondertussen de uien, [[knoflook]], [[laos]] en [[peper]] fijn in een keukenmachine tot een brij (boemboe).
 3. Voeg als de [[kip]] half gaar is de boemboe, het blokje [[santen]] en de spriet [[sereh]] toe aan de pan. Roer goed door.
 4. Laat met de deksel op de pan alles zachtjes inkoken tot ongeveer een derde van het vocht verdampt is (circa 30 minuten).
-5. Rooster ondertussen het [[kokosmeel]] (kokosschaafsel) in een pan met anti-aanbaklaag onder voortdurend roeren en omscheppen tot het geelbruin ziet. Blijf erbij, want de kokos wordt snel bruin.
-6. Zodra de [[kip]] gaar is en de saus voldoende is ingekookt, voeg het geroosterde [[kokosmeel]] toe aan de pan.
+5. Rooster ondertussen het [[kokosrasp|kokosmeel]] (kokosschaafsel) in een pan met anti-aanbaklaag onder voortdurend roeren en omscheppen tot het geelbruin ziet. Blijf erbij, want de kokos wordt snel bruin.
+6. Zodra de [[kip]] gaar is en de saus voldoende is ingekookt, voeg het geroosterde [[kokosrasp|kokosmeel]] toe aan de pan.
 7. Schep alles voorzichtig goed door zodat de saus dik wordt en de stukken [[kip]] volledig omhult.
 8. Serveer met pandanrijst, groenten en eventueel een sambal naar keuze.
 

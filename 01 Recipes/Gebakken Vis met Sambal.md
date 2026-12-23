@@ -46,7 +46,7 @@ status: processed
 2. Laat ze uitlekken en doe ze op een schotel.
 3. Meng uien, [[knoflook]] en sambal met elkaar.
 4. Doe de kruiden bij de hete [[olie]] en bak ze tot de uien geel zijn.
-5. Voeg de [[ketjap]] en het [[citroen]]sap toe.
+5. Voeg de [[ketjap manis|ketjap]] en het [[citroen]]sap toe.
 6. Giet dit sausje warm over de gebakken filets.
 
 ## Notities

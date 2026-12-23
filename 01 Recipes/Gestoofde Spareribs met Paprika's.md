@@ -36,7 +36,7 @@ status: processed
 
 ## Ingrediënten
 - 400 g [[spareribs]]
-- 8 [[groene lombok|groene chilipepers]], verdeeld in twee porties
+- 8 [[groene peper|groene chilipepers]], verdeeld in twee porties
 - 4 teentjes [[knoflook]]
 - 1 duimstuk [[gember]], in plakjes gesneden
 - 1 eetlepel lichte [[sojasaus]]

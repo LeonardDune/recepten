@@ -40,14 +40,14 @@ tags:
 - 2 eetlepels fijngehakte [[stemgember|gember op siroop]]
 - 1 eetlepel suikersiroop van de [[stemgember|gember op siroop]]
 - 2 eetlepels [[azijn]]
-- 4 eetlepels [[ketjap]]
+- 4 eetlepels [[ketjap manis|ketjap]]
 - [[zout]] naar smaak
 
 ## Bereiding
 1. Bestrooi het vlees met [[peper]], gember en [[zout]] en laat het een uur rusten.
 2. Bak het vlees in de [[olie]] tot het lichtbruin is.
 3. Bak de uien en [[knoflook]] kort mee met het vlees.
-4. Voeg een scheutje [[water]], de gehakte [[stemgember|gember op siroop]], een eetlepel suikersiroop uit het gemberpotje, [[azijn]] en [[ketjap]] toe.
+4. Voeg een scheutje [[water]], de gehakte [[stemgember|gember op siroop]], een eetlepel suikersiroop uit het gemberpotje, [[azijn]] en [[ketjap manis|ketjap]] toe.
 5. Laat het gerecht sudderen totdat het vlees gaar en mals is.
 6. Babi kecap smaakt het best als het een dag van tevoren wordt bereid.
 

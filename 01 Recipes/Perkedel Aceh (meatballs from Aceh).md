@@ -33,7 +33,7 @@ status: processed
 
 ## Ingrediënten
 - 1/2 kg minced beef
-- 5 tablespoons coconut flour (grated coconut)
+- 5 tablespoons [[kokosrasp|coconut flour]] (grated coconut)
 - 4 tablespoons oil
 - 3 tablespoons chopped onions
 - 3 chopped garlic cloves

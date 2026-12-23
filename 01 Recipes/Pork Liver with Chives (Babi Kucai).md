@@ -41,7 +41,7 @@ status: processed
 - 3 tablespoons chopped onions
 - 5 chopped cloves of garlic
 - 5 tablespoons chopped chives
-- 3 tablespoons [[ketjap|kecap]]
+- 3 tablespoons [[ketjap manis|kecap]]
 - salt
 - pepper
 - [[vetsin]] (optional)
