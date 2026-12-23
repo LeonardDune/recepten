@@ -36,7 +36,7 @@ app: weekmenu
 **Verse kruiden**
 
 - [x] [[bleekselderij]] (6)
-- [ ] [[peterselie]] (6 el)
+- [x] [[peterselie]] (6 el)
 
 **Vlees en vis**
 
@@ -50,7 +50,7 @@ app: weekmenu
 **Blik, pot, fles**
 
 - [x] [[rode wijn]] (600 ml)
-- [ ] [[sperziebonen]] (750 g)
+- [x] [[sperziebonen]] (750 g)
 
 **Nog in huis?**
 
