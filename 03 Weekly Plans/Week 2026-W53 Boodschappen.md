@@ -7,7 +7,7 @@ app: weekmenu
 # Boodschappen Week 53 (28 dec t/m 3 jan)
 
 *Weekplan: [[Week 2026-W53]]*  
-*Recepten: [[Feijoada from East-Timor]], [[Perkedel Aceh (meatballs from Aceh)]], [[Cha Soba Noodles with Shrimps]], [[Lalab with Cucumber and Sambal]], [[Tagliolini met saffraan, citroen en boter]], [[Kalfsvlees Marsala met Paddenstoelen]], [[Gebakken Jonge Erwtjes met Olijfolie en Prosciutto uit Florence]], [[Kip Smash Taco's met Koriander-Limoen Koolsalade]], [[Espagueti verde (green spaghetti)]]*
+*Recepten: [[Feijoada from East-Timor]], [[Perkedel Aceh (meatballs from Aceh)]], [[Cha Soba Noodles with Shrimps]], [[Lalab with Cucumber and Sambal]], [[Tagliolini met saffraan, citroen en boter]], [[Kalfsvlees Marsala met Paddenstoelen]], [[Gebakken Jonge Erwtjes met Olijfolie en Prosciutto uit Florence]], [[Sperziebonen met Gele Paprika, Tomaten en Rode Peper]], [[Kip Smash Taco's met Koriander-Limoen Koolsalade]], [[Espagueti verde (green spaghetti)]]*
 
 *Hoeveelheden voor 4 personen.*
 
@@ -20,6 +20,9 @@ app: weekmenu
 - [ ] [[cilantro]] (240 ml)
 - [ ] [[citroen]] (1)
 - [ ] [[doperwt]] (1 kg)
+- [ ] [[gele paprika]] (1)
+- [ ] [[jalapeño]] (1)
+- [ ] [[jalapeñopeper]] (2)
 - [ ] [[kerstomaatjes]] (10)
 - [ ] [[knoflook]] (10 tenen + 7)
 - [ ] [[komkommer]] (1)
@@ -29,12 +32,14 @@ app: weekmenu
 - [ ] [[limoensap]] (4 el)
 - [ ] [[paddenstoel]] (280 g)
 - [ ] [[poblano peppers]] (5)
+- [ ] [[pruimtomaten]] (175 g)
 - [ ] [[rode paprika]] (2)
+- [ ] [[rode peper]]
 - [ ] [[rode ui]] (1)
 - [ ] [[sereh]] (1)
 - [ ] [[sinaasappel]] (1)
 - [ ] [[sla]]
-- [ ] [[ui]] (3 el)
+- [ ] [[ui]] (3 el + 1)
 - [ ] [[witte ui]] (½)
 - [ ] [[zoete aardappel]] (1)
 
@@ -50,8 +55,6 @@ app: weekmenu
 - [ ] [[beef]] (500 g)
 - [ ] [[chorizo]] (1)
 - [ ] [[garnalen]] (200 g)
-- [ ] [[jalapeño]] (1)
-- [ ] [[jalapeñopeper]] (2)
 - [ ] [[kalfsvlees]] (8)
 - [ ] [[kippenvlees]] (450 g)
 - [ ] [[prosciutto]] (2 el)
@@ -90,6 +93,7 @@ app: weekmenu
 - [ ] [[sambal oelek]] (2 tl)
 - [ ] [[sesamolie]] (2 tl)
 - [ ] [[sojasaus]] (2 el)
+- [ ] [[sperziebonen]] (500 g)
 - [ ] [[vissaus]] (4 tl)
 - [ ] [[zwarte bonen]] (1)
 
@@ -108,7 +112,7 @@ app: weekmenu
 **Nog in huis?**
 
 - [ ] [[olie]] (8 el)
-- [ ] [[olijfolie]] (4 el + 2 tl)
+- [ ] [[olijfolie]] (7 el + 2 tl)
 - [ ] [[peper]] (3 tl)
 - [ ] [[zonnebloemolie]] (2 el)
 - [ ] [[zout]] (3 tl + 3 el)
