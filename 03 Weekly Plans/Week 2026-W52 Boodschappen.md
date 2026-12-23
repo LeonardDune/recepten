@@ -35,7 +35,7 @@ app: weekmenu
 
 **Verse kruiden**
 
-- [ ] [[bleekselderij]] (6)
+- [x] [[bleekselderij]] (6)
 - [ ] [[peterselie]] (6 el)
 
 **Vlees en vis**
