@@ -22,7 +22,7 @@ app: weekmenu
 
 **Groente en fruit**
 
-- [ ] [[aubergine]] (1½)
+- [x] [[aubergine]] (1½)
 - [ ] [[bier]]
 - [ ] [[doperwt]] (2,6 kg)
 - [x] [[gele paprika]] (1½)
@@ -54,7 +54,7 @@ app: weekmenu
 
 **Nog in huis?**
 
-- [ ] [[olijfolie]] (18 el)
+- [x] [[olijfolie]] (18 el)
 - [x] [[peper]]
 - [x] [[plantaardige olie]]
 - [x] [[zout]]
