@@ -16,29 +16,25 @@ app: weekmenu
 **Groente en fruit**
 
 - [ ] [[chilipeper]] (2)
-- [ ] [[chilipoeier]] (½ tl)
-- [ ] [[cilantro]] (240 ml)
 - [ ] [[citroen]] (1)
 - [ ] [[doperwt]] (1 kg)
 - [ ] [[gele paprika]] (1)
-- [ ] [[jalapeño]] (1)
-- [ ] [[jalapeñopeper]] (2)
+- [ ] [[jalapeño]] (3)
 - [ ] [[kerstomaatjes]] (10)
 - [ ] [[knoflook]] (10 tenen + 7)
 - [ ] [[komkommer]] (1)
 - [ ] [[koolsalade mix]] (480 ml)
 - [ ] [[lente-ui]] (4)
-- [ ] [[limoen]] (1)
-- [ ] [[limoensap]] (4 el)
+- [ ] [[limoen]] (3)
 - [ ] [[paddenstoel]] (280 g)
-- [ ] [[poblano peppers]] (5)
-- [ ] [[pruimtomaten]] (175 g)
+- [ ] [[poblano peper]] (5)
 - [ ] [[rode paprika]] (2)
 - [ ] [[rode peper]]
 - [ ] [[rode ui]] (1)
 - [ ] [[sereh]] (1)
 - [ ] [[sinaasappel]] (1)
 - [ ] [[sla]]
+- [ ] [[tamarinde]] (3 el)
 - [ ] [[ui]] (3 el + 1)
 - [ ] [[witte ui]] (½)
 - [ ] [[zoete aardappel]] (1)
@@ -46,26 +42,26 @@ app: weekmenu
 **Verse kruiden**
 
 - [ ] [[basilicum]]
-- [ ] [[koriander]] (1 tl + 200 ml)
+- [ ] [[koriander]] (1 tl + 440 ml)
 - [ ] [[peterselie]] (2 el)
 - [ ] [[tijm]] (½ tl)
 
 **Vlees en vis**
 
-- [ ] [[beef]] (500 g)
 - [ ] [[chorizo]] (1)
 - [ ] [[garnalen]] (200 g)
 - [ ] [[kalfsvlees]] (8)
-- [ ] [[kippenvlees]] (450 g)
+- [ ] [[kipgehakt]] (450 g)
 - [ ] [[prosciutto]] (2 el)
+- [ ] [[rundergehakt]] (500 g)
 
 **Zuivel en eieren**
 
 - [ ] [[boter]] (85 g + 4 el)
 - [ ] [[griekse yoghurt]] (240 ml)
 - [ ] [[kaas]] (480 ml)
-- [ ] [[parmigiano reggiano]] (55 g)
-- [ ] [[queso fresco]] (4)
+- [ ] [[parmezaanse kaas]] (55 g)
+- [ ] [[queso fresco]] (115 g)
 - [ ] [[room]] (255 ml)
 - [ ] [[roomkaas]] (1)
 - [ ] [[slagroom]] (120 ml)
@@ -73,22 +69,23 @@ app: weekmenu
 **Pasta, granen, bakken**
 
 - [ ] [[bloem]]
-- [ ] [[bloemtortilla's]] (8)
-- [ ] [[kokosmeel]] (5 el)
+- [ ] [[bloemtortilla]] (8)
+- [ ] [[kokosrasp]] (5 el)
 - [ ] [[rijst]]
-- [ ] [[soba noedels]] (1 pak)
-- [ ] [[spaghetti]] (1)
+- [ ] [[sobanoedels]] (1 pak)
+- [ ] [[spaghetti]] (455 g)
 - [ ] [[tagliolini]] (400 g)
 
 **Blik, pot, fles**
 
 - [ ] [[bouillon]] (240 ml)
+- [ ] [[gepelde tomaten]] (175 g)
 - [ ] [[groentebouillonblokje]] (1)
 - [ ] [[hoisinsaus]] (4 el)
 - [ ] [[honing]] (2 tl)
 - [ ] [[ketjap manis]] (2 el)
 - [ ] [[kippenbouillon]] (240 ml)
-- [ ] [[marsala wijn]] (120 ml)
+- [ ] [[marsala]] (120 ml)
 - [ ] [[mirin]] (4 tl)
 - [ ] [[sambal oelek]] (2 tl)
 - [ ] [[sesamolie]] (2 tl)
@@ -99,8 +96,7 @@ app: weekmenu
 
 **Specerijen**
 
-- [ ] [[asem]] (3 el)
-- [ ] [[chilipoeder]] (2 tl)
+- [ ] [[chilipoeder]] (2½ tl)
 - [ ] [[djinten]] (3½ tl)
 - [ ] [[gerookte paprikapoeder]] (3 tl)
 - [ ] [[ketoembar]] (3 tl)
