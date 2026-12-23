@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - rundvlees
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Rendang Padang | Indonesian Beef Stew
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/178-rendang-padang-beef-stew/)
 
 > Rendang Padang is een klassiek Indonesisch stoofgerecht uit de stad Padang op West-Sumatra. Dit recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek en combineert mals rundvlees met kippenlever, gestoofd in een rijke kokossaus met aromatische kruiden en specerijen. Het gerecht heeft een diepe, complexe smaak en kan meerdere dagen bewaard worden in de koelkast.
 

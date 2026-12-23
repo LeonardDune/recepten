@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambel inspired by restaurant Harum Manis Jakarta
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-inspired-by-restaurant-harum-manis-jkt/)
 
 > Een pittige rauwe sambel geïnspireerd op de sambel van restaurant Harum Manis in Jakarta. Gemaakt met groene en rode rawit, trassi, citroengras en tamarinde voor een frisse, lemony smaak. De sambel is rauw en kan een paar dagen in de koelkast bewaard worden.
 

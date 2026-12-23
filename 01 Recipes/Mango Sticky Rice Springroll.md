@@ -3,7 +3,7 @@ title: "Mango Sticky Rice Springroll"
 source: "https://pisangsusu.com/mango-sticky-rice-springroll/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: nagerecht
 main_ingredient: rijst
 method: stomen
 time_total: 250
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/nagerecht
   - indonesisch
   - beb-vuyk
   - mango
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Mango Sticky Rice Springroll
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/mango-sticky-rice-springroll/)
 
 > Een zonnig en fris zomers dessert of snack geïnspireerd op het Thaise gerecht 'mango sticky rice'. Kleefrijst gedrenkt in kokosmelk wordt samen met verse mango en muntbladeren gerold in Vietnamese rijstpapier vellen. Geserveerd met een zoete kokosmelksaus met Javaanse suiker.
 

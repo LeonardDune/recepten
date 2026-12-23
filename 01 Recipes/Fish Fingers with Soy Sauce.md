@@ -3,7 +3,7 @@ title: "Fish Fingers with Soy Sauce"
 source: "https://pisangsusu.com/209-fish-fingers-soy-sauce/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: vis
 method: bakken
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vis
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Fish Fingers with Soy Sauce
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/209-fish-fingers-soy-sauce/)
 
 > Knapperige vissticks in een zoete, licht pittige saus van sojasaus, knoflook, ui en citroensap. Een snel en smaakvol gerecht geïnspireerd op de Indonesische keuken, klaar in 15 minuten.
 

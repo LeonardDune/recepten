@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - varkensvlees
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Pork Meat Balls with Soy Sauce (Tjah Babi)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/184-gehaktballetjes-with-soy-sauce-tjah-babi/)
 
 > Tjah Babi is een klassiek Indonesisch gerecht van gehaktballen van varkensvlees in sojasaus. De gehaktballen worden eerst kort gekookt en daarna gebakken met ui en knoflook. Het is een heerlijk zoet gerecht waarbij de gehaktballen licht pittig zijn.
 

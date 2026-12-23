@@ -3,7 +3,7 @@ title: "Gestoomde Lava Cake Pedis"
 source: "https://pisangsusu.com/gestoomde-lava-cake-pedis/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: cake en gebak
 main_ingredient: chocolade
 method: stomen
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - chocolade
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Gestoomde Lava Cake Pedis
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/gestoomde-lava-cake-pedis/)
 
 > Gestoomde lava cakes met een pittige twist dankzij een Spaanse peper, gemaakt in een rijststomer of stoompan. Een eenvoudig recept dat ook op de camping te maken is, met een vloeibaar chocoladehart en een lichte kick van chili.
 

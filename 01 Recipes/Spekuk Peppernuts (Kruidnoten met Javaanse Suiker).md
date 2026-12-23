@@ -3,7 +3,7 @@ title: "Spekuk Peppernuts (Kruidnoten met Javaanse Suiker)"
 source: "https://pisangsusu.com/spekuk-peppernuts-sinterklaas-delights/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: koekjes
 main_ingredient: bloem en deeg
 method: oven
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/koekjes
   - indonesisch
   - beb-vuyk
   - Sinterklaas
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Spekuk Peppernuts (Kruidnoten met Javaanse Suiker)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/spekuk-peppernuts-sinterklaas-delights/)
 
 > Zelfgemaakte Nederlandse kruidnoten (pepernoten) voor Sinterklaas, op smaak gebracht met spekkoek-kruiden zoals vijfkruidenmix, kardemom en nootmuskaat, en gezoet met Javaanse suiker (gula Jawa). Een eenvoudig recept met een Indisch-Nederlandse twist.
 

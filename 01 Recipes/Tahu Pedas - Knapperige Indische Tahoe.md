@@ -3,7 +3,7 @@ title: "Tahu Pedas - Knapperige Indische Tahoe"
 source: "https://pisangsusu.com/tahu-pedas/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: tofu en tempeh
 method: bakken
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - tahoe
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Tahu Pedas - Knapperige Indische Tahoe
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tahu-pedas/)
 
 > Tahu Pedas is een eenvoudig gerecht van knapperig gebakken tahoe in een zoete en licht pittige ketjapsaus met chilipeper. Het gerecht past perfect in een veganistisch dieet en is ook heerlijk als bijgerecht naast bijvoorbeeld sajoer lodeh. Gebaseerd op recept #348 uit Beb Vuyk's Groot Indonesisch Kookboek.
 

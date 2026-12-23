@@ -26,6 +26,8 @@ tags:
 
 # Chicken Makassar (Boendoe-Boendoe Makasar)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/chicken-with-spices-from-makassar/)
+
 > Een sappig en smaakvol Indonesisch kipgerecht uit Makassar (de hoofdstad van Zuid-Sulawesi), bereid met kokosroom, galangal, citroengras en tamarinde. De tamarinde geeft een licht zure toets die alle zachte smaken doet uitkomen. Gebaseerd op het recept 'boendoe-boendoe Makasar' uit Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Sambal Korek
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-korek-2/)
 
 > Sambal Korek is een Indonesische rauwe chili salsa die wordt overgoten met kokend hete olie. De tomaten maken deze sambal sappig en iets minder pittig. Een eenvoudige maar smaakvolle sambal met een umami-kick van trassi, perfect als bijgerecht of smaakmaker.
 

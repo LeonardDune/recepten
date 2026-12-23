@@ -1,6 +1,6 @@
 ---
 title: "Rode Thaise curry krokante kip taco's"
-source: "https://www.culy.nl/recepten/romige-lentebowl-asperges/"
+source: "https://www.bbcgoodfood.com/recipes/red-thai-curry-crispy-chicken-tacos"
 date_added: 2026-05-16
 status: processed
 cuisine: thais
@@ -30,6 +30,8 @@ tags:
 ---
 
 # Rode Thaise curry krokante kip taco's
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/red-thai-curry-crispy-chicken-tacos)
 
 > Rode Thaise curry ontmoet krokante kip in deze pittige taco's gevuld met een romige gekruide wortel- en koolsla.
 

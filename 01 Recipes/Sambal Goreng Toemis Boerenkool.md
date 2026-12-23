@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - boerenkool
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Goreng Toemis Boerenkool
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-toemis-boerenkool/)
 
 > Boerenkool op z'n Indisch: een pittige en smaakvolle sambal goreng toemis zonder santen, gemaakt met ansjovis, boemboe van knoflook, ui en chili, en geurige kruiden als citroengras en salam. Een verrassend alternatief voor stamppot, lekker met sushirijst of pandanrijst.
 

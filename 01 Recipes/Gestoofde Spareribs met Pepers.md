@@ -1,6 +1,6 @@
 ---
 title: "Gestoofde Spareribs met Pepers"
-source: "https://www.the-pasta-project.com/easy-weeknight-pasta-recipes-from-italy/"
+source: "https://www.chinasichuanfood.com/simmered-ribs-with-peppers/"
 date_added: 2026-05-18
 status: processed
 cuisine: chinees
@@ -27,6 +27,8 @@ tags:
 ---
 
 # Gestoofde Spareribs met Pepers
+
+**Bron:** [China Sichuan Food](https://www.chinasichuanfood.com/simmered-ribs-with-peppers/)
 
 > Een eenvoudig en smaakvol gerecht uit de Hunan-keuken: gestoofde spareribs met verse groene chilipepers. De pepers geven een milde scherpte aan de rijke bouillon. Ideaal voor beginners en heerlijk gecombineerd met gestoomde rijst.
 

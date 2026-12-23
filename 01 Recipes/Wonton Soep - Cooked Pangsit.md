@@ -3,7 +3,7 @@ title: "Wonton Soep / Cooked Pangsit"
 source: "https://pisangsusu.com/cooked-pangsit-wonton-soup/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: gehakt
 method: stoven
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - wonton
@@ -31,6 +32,8 @@ status: processed
 ---
 
 # Wonton Soep / Cooked Pangsit
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/cooked-pangsit-wonton-soup/)
 
 > Een heerlijke wonton soep (cooked pangsit) gebaseerd op Beb Vuyk's recept #543 uit het Groot Indonesisch Kookboek. Pangsits gevuld met gehakt worden in een aromatische bouillon gegaard en geserveerd als voorgerecht, lunch of ontbijt. Een eenvoudig maar smaakvol gerecht met Indonesisch-Chinese roots.
 

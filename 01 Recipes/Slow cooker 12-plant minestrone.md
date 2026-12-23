@@ -4,7 +4,7 @@ title: "Slow cooker 12-plant minestrone"
 source: "https://www.bbcgoodfood.com/recipes/slow-cooker-12-plant-minestrone"
 date_added: 2026-04-16
 cuisine: italiaans
-course: soep
+course: voorgerecht
 main_ingredient: groente
 method: slowcooker
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/italiaans
-  - course/soep
+  - course/voorgerecht
   - vegan
   - vegetarisch
   - gezond
@@ -30,6 +30,8 @@ tags:
   - minestrone
   - plantaardig
 ---
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/slow-cooker-12-plant-minestrone)
 
 > Een voedzame en plantrijke minestrone soep bereid in de slowcooker, boordevol groenten, bonen en volkoren spaghetti. Dit recept bevat maar liefst 12 plantpunten en is ideaal voor een gezonde, veganistische maaltijd.
 

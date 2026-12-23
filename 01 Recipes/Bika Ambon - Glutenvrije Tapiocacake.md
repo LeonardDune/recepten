@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/bika-ambon/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: oven
 servings: 8
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/dessert
+  - course/cake-en-gebak
   - glutenvrij
   - cake
   - tapioca
@@ -27,6 +27,8 @@ tags:
 ---
 
 # Bika Ambon - Glutenvrije Tapiocacake
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/bika-ambon/)
 
 > Bika Ambon, ook wel Bingka genoemd, is een traditionele glutenvrije tapiocacake die bekend is uit Medan, Sumatra. De cake heeft een karakteristieke sponsachtige structuur met draadjes door het deeg, ontstaan door het gebruik van gist. Op smaak gebracht met pandanblad en jeruk purut blaadjes heeft de cake een tropisch, licht kruidig aroma. De kunjit geeft de cake een prachtige gele kleur. Een heerlijk dessert voor mensen die geen gluten verdragen.
 

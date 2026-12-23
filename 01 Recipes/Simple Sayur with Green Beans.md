@@ -3,7 +3,7 @@ title: "Simple Sayur with Green Beans"
 source: "https://pisangsusu.com/simple-sayur-green-beans/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: groente
 method: bakken
 time_total: 20
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -23,10 +24,13 @@ tags:
   - eenvoudig
   - sambal
   - bouillon
+  - soep
 status: processed
 ---
 
 # Simple Sayur with Green Beans
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/simple-sayur-green-beans/)
 
 > Een eenvoudige en snelle Indonesische sayur met sperziebonen, gekookt in bouillon met ui, knoflook en sambal ulek. Het gerecht is verrassend smaakvol ondanks de eenvoudige bereiding en is ideaal als bijgerecht of vegetarisch hoofdgerecht. De bonen kunnen worden vervangen door andere groenten zoals broccoli, bloemkool, wortel, peultjes of pastinaak.
 

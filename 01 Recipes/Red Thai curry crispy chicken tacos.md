@@ -1,13 +1,15 @@
 ---
 title: "Red Thai curry crispy chicken tacos"
-source: "https://www.culy.nl/recepten/wentelteefjes-met-pandan-en-kokos/"
+source: "https://www.bbcgoodfood.com/recipes/red-thai-curry-crispy-chicken-tacos"
 date_added: 2026-05-14
+course: hoofdgerecht
 main_ingredient: kip
 method: bakken
 time_total: 25
 time_estimated: true
 tags:
   - recipe
+  - course/hoofdgerecht
   - tacos
   - kip
   - Thai curry
@@ -20,6 +22,8 @@ status: processed
 ---
 
 # Red Thai curry crispy chicken tacos
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/red-thai-curry-crispy-chicken-tacos)
 
 > Red Thai curry meets crispy chicken in these punchy tacos filled with a creamy spiced carrot and cabbage slaw.
 

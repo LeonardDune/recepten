@@ -29,6 +29,8 @@ tags:
 
 # Griekse dip (fava) met geroosterde knoflook en krokante kruiden
 
+**Bron:** [Culy](https://www.culy.nl/recepten/fava-griekse-linzen-dip/)
+
 > Een Griekse dipsaus (fava) van gele linzen met geroosterde knoflook en krokante kruiden, geïnspireerd op het recept van Alison Roman uit haar kookboek *Something from Nothing*. Lekker klonterig van structuur, zonder blender of keukenmachine te maken, en heerlijk met chips, pita of rauwe groenten.
 
 ## Ingrediënten

@@ -3,7 +3,7 @@ title: "Laksa Tjina - Asian Coconut Noodle Soup"
 source: "https://pisangsusu.com/517-laksa-tjina-indonesian-chinese/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: noedels
 method: stoven
 time_total: 40
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - laksa
@@ -31,6 +32,8 @@ status: processed
 ---
 
 # Laksa Tjina - Asian Coconut Noodle Soup
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/517-laksa-tjina-indonesian-chinese/)
 
 > Laksa Tjina is een klassieke Indonesisch-Chinese noedelsoep met kokosmelk en garnalen. Dit gerecht is geïnspireerd op de beroemde Laksa uit Kuching (Maleisië) op Borneo. Een rijke, aromatische soep met een mix van Chinese en Indonesische ingrediënten, perfect als maaltijd op warme zomeravonden.
 

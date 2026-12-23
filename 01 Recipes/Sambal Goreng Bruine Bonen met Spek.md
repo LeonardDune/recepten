@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - bruine bonen
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Goreng Bruine Bonen met Spek
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/bruine-bonen-spek/)
 
 > Sambal Goreng Bruine Bonen met Spek is een klassiek Indisch recept uit het Groot Indonesisch Kookboek van Beb Vuyk. Bruine bonen worden gestoofd met knapperig gebakken spek, boemboe, santen en asemwater voor een rijke, aromatische smaak. Een ultiem wintergerecht dat klaar is in 40 minuten.
 

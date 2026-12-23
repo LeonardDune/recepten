@@ -3,7 +3,7 @@ title: "Steamed Lava Cake Pedis"
 source: "https://pisangsusu.com/steamed-lava-cake-pedis/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: stomen
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - chocolade
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Steamed Lava Cake Pedis
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/steamed-lava-cake-pedis/)
 
 > Steamed Lava Cake Pedis zijn rijke, pittige gestoomde lava cakes met pure chocolade en een vleugje chilipeper. Dit unieke recept combineert de intensiteit van pure chocolade met de warmte van chili, en kan eenvoudig worden bereid in een stoomkoker of rijstkoker. Perfect voor thuis of zelfs op de camping!
 

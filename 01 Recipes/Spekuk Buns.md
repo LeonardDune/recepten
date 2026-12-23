@@ -3,7 +3,7 @@ title: "Spekuk Buns"
 source: "https://pisangsusu.com/spekuk-buns/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: brood
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: oven
 time_total: 135
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - kaneel
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Spekuk Buns
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/spekuk-buns/)
 
 > Spekuk Buns zijn Noorse zoete kaneelbroodjes met een Indonesische twist. Door het toevoegen van spekuk-kruiden (kaneel, anijs, nootmuskaat, kardemom en kruidnagel) aan de vulling krijgen deze broodjes een diepe, warme smaak. Een derde van de bloem is vervangen door volkorenmeel, waardoor de buns stevig maar toch luchtig en zacht van binnen zijn.
 

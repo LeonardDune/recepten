@@ -3,7 +3,7 @@ title: "Tjarantjam Salade met Radijsjes"
 source: "https://pisangsusu.com/tjarantjam-salade/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: koken
 time_total: 40
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - salade
@@ -31,6 +32,8 @@ status: processed
 ---
 
 # Tjarantjam Salade met Radijsjes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tjarantjam-salade/)
 
 > Tjarantjam is een knapperige en pittige Indonesische salade gevuld met radijsjes, komkommer, taugé en Thaise basilicum. De saus is gemaakt van kokoscrème, kokosmeel en sambal, wat zorgt voor een heerlijke balans tussen romig, pittig en knapperig. Gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek.
 

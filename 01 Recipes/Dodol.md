@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/dodol/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: snoep
+course: hapje
 main_ingredient: kokos
 method: koken
 servings: 50
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/snoep
+  - course/hapje
   - dodol
   - palmsuiker
   - kokosmelk
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Dodol
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/dodol/)
 
 > Dodol is een traditionele Indonesische snack gemaakt van kokosmelk, palmsuiker en maizena. Dit recept is afkomstig uit het bakboek van Lola van Ruler (Toko Lo) en levert 50 stukjes op van 2 bij 4 centimeter. De snack heeft een rijke karamelachtige smaak en is heerlijk bij een sterke koffie.
 

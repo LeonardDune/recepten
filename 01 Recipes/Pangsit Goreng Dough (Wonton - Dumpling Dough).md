@@ -3,7 +3,7 @@ title: "Pangsit Goreng Dough (Wonton / Dumpling Dough)"
 source: "https://pisangsusu.com/pangsit-or-wonton-soup/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: deeg en basis
 main_ingredient: bloem en deeg
 method: bakken
 time_total: 55
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/deeg-en-basis
   - indonesisch
   - beb-vuyk
   - wonton
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Pangsit Goreng Dough (Wonton / Dumpling Dough)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pangsit-or-wonton-soup/)
 
 > Pangsit is de Indonesische naam voor wonton of dumplings. Dit recept beschrijft hoe je zelf het deeg maakt voor pangsit goreng (gefrituurde dumplings). Het deeg wordt gemaakt van bloem, maizena, eiwit en water, en kan worden uitgerold met een pastamachine voor een extra dun en egaal resultaat. De pangsit worden gevuld met een hartige vulling en vervolgens knapperig gebakken in olie.
 

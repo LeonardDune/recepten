@@ -26,6 +26,8 @@ tags:
 
 # Ajam Kari (Kip Curry)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/ajam-kari-huishoudbeurs-2017/)
+
 > Ajam Kari is een Indonesische kipkerrie geïnspireerd op Indiaas eten en veel gemaakt in Sumatra en West-Java. Een snel en smakelijk gerecht met een gladde kruidenpasta van verse wortels, kokosmelk en aromatische specerijen.
 
 ## Ingrediënten

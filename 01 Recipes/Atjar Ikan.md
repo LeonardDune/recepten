@@ -28,6 +28,8 @@ tags:
 
 # Atjar Ikan
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/atjar-ikan/)
+
 > Atjar Ikan is een klassiek lichtzuur en pittig visgerecht uit de Indische keuken, gebaseerd op een recept van Beb Vuyk. Gefrituurde visfilets worden overgoten met een warme, zuurzoete saus van tamarinde, komkommer, tomaat, chili en aromatische kruiden zoals citroengras en djeroek poeroet. Heerlijk geserveerd met rijst en een verse sambal.
 
 ## Ingrediënten

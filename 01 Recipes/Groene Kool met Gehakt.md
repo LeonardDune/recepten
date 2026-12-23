@@ -29,6 +29,8 @@ status: processed
 
 # Groene Kool met Gehakt
 
+**Bron:** Claude (eigen recept)
+
 > Hollandse winterpot: groene kool gestoofd met rul gebakken gehakt, ui en nootmuskaat, met gekookte aardappelen ernaast of erdoor gestampt.
 
 ## Ingrediënten

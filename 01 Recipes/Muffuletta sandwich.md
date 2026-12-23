@@ -1,6 +1,6 @@
 ---
 title: "Muffuletta sandwich"
-source: "https://www.culy.nl/recepten/asian-style-panzanella/"
+source:
 date_added: 2026-05-12
 cuisine: internationaal
 course: hoofdgerecht
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - italiaans-amerikaans
   - picknick
   - sandwich
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Muffuletta sandwich
+
+**Bron:** onbekend
 
 > De klassieke Italiaans-Amerikaanse picknick sandwich met zelfgemaakte giardiniera, olijfsalade en een royale laag vleeswaren en kaas. Door het brood te verzwaren trekt de vulling goed in het brood voor een smaakvolle, sappige sandwich.
 

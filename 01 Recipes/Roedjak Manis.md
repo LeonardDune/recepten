@@ -3,7 +3,7 @@ title: "Roedjak Manis"
 source: "https://pisangsusu.com/roedjak/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: koud bereid
 time_total: 15
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - appels
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Roedjak Manis
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/roedjak/)
 
 > Roedjak manis is een zoet-hartige mix van groenten en fruit met een licht pittig sausje. Het is heerlijk bij Indisch eten, blust goed heet eten en combineert zoet en hartig op een verrassende manier. De vruchtenvariaties zijn in Indonesië oneindig en het gerecht is de volgende dag nog lekkerder als de smaken goed zijn ingetrokken.
 

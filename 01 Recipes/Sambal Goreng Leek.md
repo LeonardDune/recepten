@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - veganistisch
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Sambal Goreng Leek
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-leek/)
 
 > Sambal Goreng Leek is een eenvoudig en veganistisch Indonesisch bijgerecht op basis van prei, gekookt in een kruidige bumbu met kokosroom. Het recept is afgeleid van Beb Vuyk's Groot Indonesisch Kookboek en kan worden gemaakt met vrijwel elke groente. Heerlijk geserveerd met gebakken ei en witte rijst.
 

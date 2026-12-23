@@ -3,7 +3,7 @@ title: "Zuur van Tomaten en Komkommer (Atjar tanpa Tjoeka – Poerwokerto)"
 source: "https://pisangsusu.com/416-zuur-van-tomaten-en-komkommer-zonder-azijn-atjar-tanpa-tjoeka-poerwokerto/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: bakken
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - atjar
@@ -33,6 +34,8 @@ status: processed
 ---
 
 # Zuur van Tomaten en Komkommer (Atjar tanpa Tjoeka – Poerwokerto)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/416-zuur-van-tomaten-en-komkommer-zonder-azijn-atjar-tanpa-tjoeka-poerwokerto/)
 
 > Een klassieke Indonesische atjar zonder azijn uit Poerwokerto (midden Java), gebaseerd op een recept van Beb Vuyk. Deze zoet-zure atjar van tomaten en komkommer is minder zuur dan een traditionele atjar met azijn, maar heerlijk fris en zacht van smaak. Gekruid met koenjit, knoflook en lombok, en op smaak gebracht met citroensap. Lekker als bijgerecht bij rijst, rendang of babi ketjap.
 

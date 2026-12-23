@@ -1,13 +1,15 @@
 ---
 title: "Pasta salade met gegrilde asperges, venkelzaad & citroen met krokante prosciutto"
-source: "https://www.culy.nl/recepten/poulet-de-bastogne-gebraden-kip-bijdendijk/"
+source:
 date_added: 2026-06-01
+course: hoofdgerecht
 main_ingredient: pasta
 method: koken
 time_total: 25
 time_estimated: true
 tags:
   - recipe
+  - course/hoofdgerecht
   - pastasalade
   - asperges
   - prosciutto
@@ -22,6 +24,8 @@ status: processed
 ---
 
 # Pasta salade met gegrilde asperges, venkelzaad & citroen met krokante prosciutto
+
+**Bron:** onbekend
 
 > Een frisse, lichte en pittige variant op pastasalade, zonder dikke of zware dressing. Laat je niet afschrikken door het koken en eten van de citroenplakjes – ze worden zacht en zorgen voor een verfrissende zuurheid.
 

@@ -27,6 +27,8 @@ tags:
 
 # Seekh Kebab (Pakistaanse Runderspiesjes)
 
+**Bron:** onbekend
+
 > Sappige Pakistaanse runderspiesjes gemaakt van vet gehakt gemengd met verse kruiden en specerijen. Gebruik gehakt met een hoog vetgehalte, want mager gehakt houdt niet goed samen. Heerlijk geserveerd met chutney, rauwe uienringen en partjes citroen.
 
 ## Ingrediënten

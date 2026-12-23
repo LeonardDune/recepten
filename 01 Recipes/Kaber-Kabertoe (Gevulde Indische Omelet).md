@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - eieren
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Kaber-Kabertoe (Gevulde Indische Omelet)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/kaber-kabertoe/)
 
 > Kaber-kabertoe is een gevulde Indonesische omelet, ook wel 'struif met vulling' genoemd. De omelet wordt gevuld met een gekruide vulling van gehakt, kip, vis of garnalen, op smaak gebracht met een boemboe van uien, ketoembar, djinten, sambal oelek, koenjit en terasi. Een rijksmakend gerecht uit Beb Vuyk's Groot Indonesisch Kookboek.
 

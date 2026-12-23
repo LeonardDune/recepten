@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - beef
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Hachee (Dutch-Indonesian Meat Stew)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/149-hachee-2/)
 
 > Een fusion recept van Beb Vuyk dat de klassieke Nederlandse hachee combineert met Indonesische invloeden. De sojasaus geeft het gerecht een licht zoete smaak, de salambladen een subtiel kaneelachtig aroma, en de laksa noodles maken het typisch Indonesisch, terwijl de aardappelen het gerecht stevig Nederlands houden.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - hoisin
@@ -31,6 +32,8 @@ status: processed
 ---
 
 # Hoisin Sauce
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/hoisin-sauce/)
 
 > Een zelfgemaakte hoisinsaus die eenvoudig te bereiden is en naar eigen smaak aan te passen. De saus is zoet, stroperig en wordt nog dikker als hij afkoelt. Traditioneel geserveerd bij Peking-eend, loempia's en varkensvlees in China, en als condiment bij Vietnamese loempia's of phở. Ook uitstekend als glazuur voor gegrild vlees of als dressing voor salades.
 

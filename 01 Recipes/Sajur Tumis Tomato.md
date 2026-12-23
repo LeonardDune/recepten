@@ -4,7 +4,7 @@ title: "Sajur Tumis Tomato"
 source: "https://pisangsusu.com/94-sajur-tumis-tomato/"
 date_added: 2026-04-26
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: wokken
 servings: 4
@@ -27,10 +27,12 @@ tags:
   - laos
   - sambal
   - cuisine/indonesisch
-  - course/saus
+  - course/bijgerecht
 ---
 
 # Sajur Tumis Tomato
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/94-sajur-tumis-tomato/)
 
 > Sajur Tumis Tomato is een snelle en gezonde Indonesische roerbakschotel van tomaten met ui, knoflook, sambal terasi en laospoeder. Het gerecht is zacht, pittig en heeft een typisch Indonesische smaak dankzij het galangapoeder. Klaar in 15 minuten en ideaal als bijgerecht.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - madurrees
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Seng Geseng - Madurese Tender Beef with Tamarind
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/seng-geseng-beef-from-madura/)
 
 > Seng Geseng is een traditioneel Madurrees gerecht uit Indonesië. Het rundvlees wordt extreem mals dankzij de tamarinde (asem) en krijgt zijn kenmerkende smaak van terasi, uien en knoflook. Het gerecht suddert langzaam tot het bijna droog is en is heerlijk te combineren met gele rijst, sambal, serundeng en atjar ketimun.
 

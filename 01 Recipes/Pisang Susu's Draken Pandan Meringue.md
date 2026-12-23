@@ -3,7 +3,7 @@ title: "Pisang Susu's Draken Pandan Meringue"
 source: "https://pisangsusu.com/pandan-meringue-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: cake en gebak
 main_ingredient: fruit
 method: oven
 time_total: 105
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - eieren
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Pisang Susu's Draken Pandan Meringue
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pandan-meringue-2/)
 
 > Luchtige, knapperige en niet te zoete pandan meringues met een prachtige groene kleur, ook wel 'Draken Meringues' genoemd. Een origineel recept van Pisang Susu, gemaakt met overgebleven eiwit. Perfect als kersttraktatie en eenvoudig te maken in circa 2 uur.
 

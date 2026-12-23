@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - garnalen
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Goreng Udang Petai (Stir-Fried Shrimp with Stinky Beans)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-udang-petai/)
 
 > Sambal Goreng Udang Petai is een klassiek Indonesisch gerecht van gebakken garnalen in een pittige chili-saus met petai bonen (stinkbonen). De garnalen blijven heerlijk sappig en de petai bonen geven het gerecht een unieke, intense umami-smaak. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek, aangevuld met extra garnalen, petai bonen, edamame en kokosroom.
 

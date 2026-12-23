@@ -3,7 +3,7 @@ title: "Vegan Tofu Shiitake Spring Rolls"
 source: "https://pisangsusu.com/vegan-tofu-shiitake-springroll/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: tofu en tempeh
 method: frituren
 time_total: 55
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - vegan
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Vegan Tofu Shiitake Spring Rolls
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/vegan-tofu-shiitake-springroll/)
 
 > Vegan loempia's gevuld met knapperige tempura tofu en hartige shiitake paddenstoelen, aangevuld met prei, komkommer en sla. De tofu wordt gebakken in een rijstmeel-knoflook beslag voor extra smaak en knapperigheid. Een heerlijk plantaardig alternatief op de klassieke loempia.
 

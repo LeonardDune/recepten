@@ -3,7 +3,7 @@ title: "Veganistische Kokostaart"
 source: "https://pisangsusu.com/kokostaart-veganistisch/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: taart
 main_ingredient: bloem en deeg
 method: oven
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/taart
   - indonesisch
   - beb-vuyk
   - veganistisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Veganistische Kokostaart
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/kokostaart-veganistisch/)
 
 > Een veganistische kokostaart gebaseerd op Nigella Lawson's lemon tendercake, aangepast met limoen in plaats van citroen en geraspte kokos. De taart is zacht, luchtig en wordt afgetopt met kokosyogurt en vossenbessen- of blauwe bessenjam.
 

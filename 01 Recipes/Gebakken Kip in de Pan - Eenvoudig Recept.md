@@ -28,6 +28,8 @@ status: processed
 
 # Gebakken Kip in de Pan - Eenvoudig Recept
 
+**Bron:** [China Sichuan Food](https://www.chinasichuanfood.com/chinese-pan-fried-chicken/)
+
 > Een eenvoudig en verslavend recept voor kip gebakken in de pan, zonder marineren of sudderen. De kip wordt langzaam drooggebakken tot hij knapperig en goudbruin is, met een rijke smaak van Sichuan peperkorrels, knoflook, gember en gedroogde chilipepers.
 
 ## Ingrediënten

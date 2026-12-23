@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - gestoomd
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Pepesan - gestoomde vispakketjes Indonesische stijl
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pepesan-indonesian/)
 
 > Pepesan is een klassiek Indonesisch recept waarbij vis gevuld met kruiden wordt gestoomd in pakketjes van aluminiumfolie (of traditioneel bananenbladeren). Het gerecht is eenvoudig te maken, ziet er prachtig uit en heeft een heerlijk kruidig aroma door de combinatie van galangal, kurkuma, sambal en tamarinde.
 

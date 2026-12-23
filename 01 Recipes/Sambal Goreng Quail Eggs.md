@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - eieren
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Goreng Quail Eggs
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-quail-eggs/)
 
 > Een smaakvol Indonesisch gerecht van kwarteleitjes gestoofd in een romige kokossaus met sambal bubuk kering, een speciale sambal vol gedroogde garnalen (ebi) en jeruk purut bladeren. Het gerecht is romig, pittig en vol smaak.
 

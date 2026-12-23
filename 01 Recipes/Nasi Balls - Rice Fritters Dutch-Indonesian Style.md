@@ -3,7 +3,7 @@ title: "Nasi Balls - Rice Fritters Dutch-Indonesian Style"
 source: "https://pisangsusu.com/nasi-balls-rice-fritters/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: hapje
 main_ingredient: rijst
 method: frituren
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - panko
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Nasi Balls - Rice Fritters Dutch-Indonesian Style
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/nasi-balls-rice-fritters/)
 
 > Nasi balls zijn knapperige gefrituurde rijstballetjes gemaakt van overgebleven nasi goreng, een ei en panko paneermeel. Dit typisch Nederlandse snackbargerecht heeft zijn roots in Indonesië en lijkt op de Italiaanse arancini. Heerlijk als snack of bijgerecht, bijvoorbeeld geserveerd met een pittige pompoensoep of koolsalade.
 

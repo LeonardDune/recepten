@@ -3,7 +3,7 @@ title: "Frikadel (Perkedèl)"
 source: "https://pisangsusu.com/frikadel-perkedel-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: gehakt
 method: bakken
 time_total: 75
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - rundvlees
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Frikadel (Perkedèl)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/frikadel-perkedel-2/)
 
 > Frikadel (Perkedèl) is een Indonesische versie van gehaktballetjes, gekruid met veel nootmuskaat en gemengd met aardappel. De aardappel maakt de balletjes minder compact en extra lekker. Dit recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek.
 

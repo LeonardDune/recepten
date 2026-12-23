@@ -1,6 +1,6 @@
 ---
 title: "Kalfsvlees Marsala met Paddenstoelen"
-source: "https://www.culy.nl/recepten/kunu-aya-tijgernotenmelk/"
+source: "https://italianfoodforever.com/2026/05/mushroom-veal-marsala/"
 date_added: 2026-05-18
 tags:
   - recipe
@@ -29,6 +29,8 @@ status: processed
 ---
 
 # Kalfsvlees Marsala met Paddenstoelen
+
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/2026/05/mushroom-veal-marsala/)
 
 > Een snel en elegant gerecht met mals kalfsvlees, gemengde paddenstoelen en een rijke Marsala-roomsaus. Perfect voor doordeweeks of voor een indrukwekkend weekenddiner. In plaats van kalfsvlees kun je ook kip, kalkoen of varkensschnitzels gebruiken.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - tempeh
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Usih of Tempeh
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/375-usih-of-tempeh/)
 
 > Usih of Tempeh is een zacht, licht pittig Indonesisch gerecht van tempeh gestoofd in een romige kokosmelksaus met aromatische kruiden zoals komijn, koriander, galangal en kaffir limoenblaadjes. Een klassiek recept uit het Groot Indonesisch Kookboek van Beb Vuyk.
 

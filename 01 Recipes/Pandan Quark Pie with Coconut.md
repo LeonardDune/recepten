@@ -3,7 +3,7 @@ title: "Pandan Quark Pie with Coconut"
 source: "https://pisangsusu.com/pandan-quark-pie-with-coconut/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: taart
 main_ingredient: bloem en deeg
 method: oven
 time_total: 20
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/taart
   - indonesisch
   - beb-vuyk
   - pandan
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Pandan Quark Pie with Coconut
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pandan-quark-pie-with-coconut/)
 
 > Een zachte en vochtige pandancake met kwark en kokos. De kwark maakt de cake lekker mals en de laag geraspte kokos zorgt voor een knapperig korstje. Van binnen is de cake zacht en enigszins vochtig, vergelijkbaar met een cheesecake. Heerlijk bij koffie of thee.
 

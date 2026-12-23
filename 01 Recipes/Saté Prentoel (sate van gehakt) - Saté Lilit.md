@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - saté
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Saté Prentoel (sate van gehakt) / Saté Lilit
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sate-prentoel/)
 
 > Saté Prentoel, ook bekend als Saté Lilit, is een Indonesische saté waarbij gekruid gehakt om een stokje of citroengras wordt geknepen en geroosterd op de BBQ of grillplaat. Het recept is afkomstig uit het Groot Indonesisch Kookboek van Beb Vuyk. Het gehakt wordt op smaak gebracht met een rijke mix van Indonesische kruiden en santen. Lekker als snack of zomers gerecht, geserveerd met pandanrijst en Indonesische chilisaus.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - curry
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Sayur Curry Tempeh
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sayur-curry-tempeh/)
 
 > Een authentieke Indonesische sayur curry op basis van runderbouillon, gevuld met sperziebonen, bruine bonen en tempeh. De tempehblokjes absorberen de rijke curry uitstekend. Dit gerecht is gebaseerd op een recept van Beb Vuyk uit het Groot Indonesisch Kookboek en is zo voedzaam en smaakvol dat het als complete maaltijd gegeten kan worden, enkel met witte rijst.
 

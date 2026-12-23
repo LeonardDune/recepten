@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - saus
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Zoet-Zure Gembersaus I
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/zoet-zure-gembersaus-i/)
 
 > Een klassiek Indisch zoet-zure saus met gember uit het Groot Indonesisch Kookboek van Beb Vuyk. De saus is gemaakt met stem- of bakgember, tomatenpuree en azijn, en wordt gebonden met maizena. Heerlijk als saus over krokant gebakken vis zoals zeebaars.
 

@@ -3,7 +3,7 @@ title: "Rempejek with minced beef - Indonesian hamburgers"
 source: "https://pisangsusu.com/rempejek-with-minced-beef/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: gehakt
 method: bakken
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - rundvlees
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Rempejek with minced beef - Indonesian hamburgers
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/rempejek-with-minced-beef/)
 
 > Rempejek is een Indonesische snack, normaal gemaakt met peanuts. In dit recept worden ze gemaakt met gehakt rundvlees en jeruk purut (kaffirlimoenblad), wat ze een frisse, bloemige en bijna aardse smaak geeft. Ze lijken op kleine Indonesische hamburgers.
 

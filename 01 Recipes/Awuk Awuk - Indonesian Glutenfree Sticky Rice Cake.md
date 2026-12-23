@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/awuk-awuk/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: rijst
 method: stomen
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/dessert
+  - course/cake-en-gebak
   - glutenvrij
   - gestoomd
   - kleefrijst
@@ -27,6 +27,8 @@ tags:
 ---
 
 # Awuk Awuk - Indonesian Glutenfree Sticky Rice Cake
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/awuk-awuk/)
 
 > Awuk Awuk is een glutenvrije kleefrijstcake gemaakt van eenvoudige ingrediënten zoals kleefrijstmeel, kokos en suiker. De cake wordt gestoomd en heeft een kleverige, stevige textuur. Optioneel kunnen pandanbladeren en voedselkleurstof worden gebruikt voor extra smaak en presentatie. Het recept is afkomstig uit de Indonesische keuken en is van nature glutenvrij.
 

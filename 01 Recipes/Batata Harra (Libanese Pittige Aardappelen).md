@@ -26,6 +26,8 @@ tags:
 
 # Batata Harra (Libanese Pittige Aardappelen)
 
+**Bron:** onbekend
+
 > Een klassieke Libanese warme mezeschotel. Dit veganistische gerecht met knapperige aardappelen, knoflook, chilipasta en koriander is perfect als onderdeel van een Midden-Oosters buffet.
 
 ## Ingrediënten

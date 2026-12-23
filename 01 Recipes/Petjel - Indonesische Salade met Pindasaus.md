@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - salade
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Petjel - Indonesische Salade met Pindasaus
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/450-petjel/)
 
 > Petjel is een traditionele Indonesische salade vergelijkbaar met gado-gado, maar zonder eieren of tempeh. De salade bestaat uit meerdere kleuren groenten: donkergroen (andijvie, spinazie), lichtgroen (boontjes, kool) en wit (taogé), overgoten met een smaakvolle pindasaus op basis van pindakaas, tamarinde en sambal terasi.
 

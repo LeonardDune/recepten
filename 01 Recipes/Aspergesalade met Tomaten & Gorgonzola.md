@@ -30,6 +30,8 @@ status: processed
 
 # Aspergesalade met Tomaten & Gorgonzola
 
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/asparagus-salad-with-tomatoes-gorgonzola/)
+
 > Een frisse en elegante lentesalade met knapperige asperges, sappige cherrytomaatjes, rode ui en romige gorgonzola, afgemaakt met een eenvoudige rode wijnazijndressing en geroosterd amandelschaafsel. Snel klaar en perfect voor een lichte lunch of als voorgerecht bij een diner.
 
 ## Ingrediënten

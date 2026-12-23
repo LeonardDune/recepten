@@ -3,7 +3,7 @@ title: "Fatayer (Spinazie Handpasteitjes)"
 source: ""
 date_added: 2026-06-24
 cuisine: midden-oosters
-course: snack
+course: hapje
 main_ingredient: groente
 method: oven
 servings: 8
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/midden-oosters
-  - course/snack
+  - course/hapje
   - vegetarisch
   - eivrij
   - spinazie
@@ -24,6 +24,8 @@ tags:
 ---
 
 # Fatayer (Spinazie Handpasteitjes)
+
+**Bron:** onbekend
 
 > Fatayer zijn hartige Midden-Oosterse pasteitjes gevuld met kaas, vlees of spinazie. Deze spinaziepasteitjes zijn veelzijdig inzetbaar: geniet ervan als ontbijt, lunch of snack. Ze zijn vegetarisch en eivrij.
 

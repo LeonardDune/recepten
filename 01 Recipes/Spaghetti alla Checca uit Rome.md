@@ -1,6 +1,6 @@
 ---
 title: "Spaghetti alla Checca uit Rome"
-source: "https://www.culy.nl/recepten/chocolade-dadels-gevuld/"
+source: "https://www.the-pasta-project.com/spaghetti-alla-checca-recipe-from-rome/"
 date_added: 2026-06-23
 cuisine: italiaans
 course: hoofdgerecht
@@ -31,6 +31,8 @@ tags:
 ---
 
 # Spaghetti alla Checca uit Rome
+
+**Bron:** [The Pasta Project](https://www.the-pasta-project.com/spaghetti-alla-checca-recipe-from-rome/)
 
 > Spaghetti alla checca is een eenvoudig maar smaakvol authentiek vegetarisch pastagerecht uit Rome. Het is fris, snel klaar en perfect voor warme dagen. De saus bestaat uit rijpe tomaten, olijven, verse kruiden en venkelzaad. Geserveerd met romige burrata wordt het een feestelijk gerecht, maar voor een veganistische of zuivelvrije versie laat je de burrata gewoon weg.
 

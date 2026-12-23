@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kale
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Stir-fry Spicy Kale – Sambal Goreng Tumis Kale
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/stir-fry-spicy-kale-sambal-goreng-tumis-kale/)
 
 > Een pittige Indonesische roerbakschotel van boerenkool met ansjovis, bumbu en citroengras. Een smaakvolle en kruidige variant op de traditionele stamppot, zonder kokosroom maar met veel Indonesische specerijen.
 

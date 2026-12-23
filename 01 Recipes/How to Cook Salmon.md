@@ -1,13 +1,15 @@
 ---
 title: "How to Cook Salmon"
-source: "https://www.culy.nl/recepten/fruitschelpen-moederdag/"
+source: "https://www.bbcgoodfood.com/recipes/how-to-cook-salmon"
 date_added: 2026-05-08
+course: hoofdgerecht
 main_ingredient: vis
 method: oven
 time_total: 25
 time_estimated: true
 tags:
   - recipe
+  - course/hoofdgerecht
   - zalm
   - vis
   - eivrij
@@ -21,6 +23,8 @@ tags:
 ---
 
 # How to Cook Salmon
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/how-to-cook-salmon)
 
 > Een eenvoudig recept om zalm in de oven te bereiden. De zalm wordt ingesmeerd met olie of boter, gekruid naar smaak en gebakken in de oven tot hij gaar en sappig is. Ook alternatieve bereidingswijzen zoals stomen, pan-bakken en stir-fry worden beschreven.
 

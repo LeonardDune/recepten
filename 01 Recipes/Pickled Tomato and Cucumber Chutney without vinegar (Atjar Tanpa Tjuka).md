@@ -3,7 +3,7 @@ title: "Pickled Tomato and Cucumber Chutney without vinegar (Atjar Tanpa Tjuka)"
 source: "https://pisangsusu.com/pickled-tomato-cucumber-chutney/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: inmaak
 main_ingredient: groente
 method: stoven
 time_total: 45
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/inmaak
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Pickled Tomato and Cucumber Chutney without vinegar (Atjar Tanpa Tjuka)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pickled-tomato-cucumber-chutney/)
 
 > Een kleurrijke Indonesische ingelegde tomaten- en komkommerchutneyuit Purwokerto (Midden-Java), gekleurd door kurkuma. Het gerecht is vegetarisch, snel klaar en gezond. Lekker als bijgerecht bij een Indonesisch vleesgerecht en witte rijst.
 

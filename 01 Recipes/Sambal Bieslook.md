@@ -33,6 +33,8 @@ tags:
 
 # Sambal Bieslook
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/24-sambal-bieslook/)
+
 > Een simpele en authentieke Indonesische sambal bieslook uit het Groot Indonesisch Kookboek van Beb Vuyk. Het is een sambal trassi met knoflook, aangevuld met verse bieslook en citroensap. De bieslook wordt niet gevijzeld maar er doorheen gemengd voor een knapperige textuur. Het citroensap geeft een frisse, lichte kleur. De sambal is niet lang houdbaar, ook niet in de koelkast.
 
 ## Ingrediënten

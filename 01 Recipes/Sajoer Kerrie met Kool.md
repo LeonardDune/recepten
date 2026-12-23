@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - veganistisch
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Sajoer Kerrie met Kool
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sajoer-kerrie/)
 
 > Een veganistische Indonesische groentencurry (sajoer kerrie) op basis van kool en tahoe in een kruidige kokosbouillon met traditionele Indonesische specerijen. Het gerecht is gebaseerd op recept #108 uit Beb Vuyk's Groot Indonesisch Kookboek en smaakt totaal anders dan de bekende kerriepoeder uit een potje.
 

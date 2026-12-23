@@ -3,7 +3,7 @@ title: "Indonesian Pasties (Pastel Goreng)"
 source: "https://pisangsusu.com/indonesian-pasties-pastel-goreng/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: hapje
 main_ingredient: gehakt
 method: frituren
 time_total: 95
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - gefrituurde snack
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Indonesian Pasties (Pastel Goreng)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/indonesian-pasties-pastel-goreng/)
 
 > Pastel goreng zijn Indonesische gefrituurde deegpakketjes gevuld met gehakt, wortel, erwten en rijstvermicelli. Dit populaire snackje is waarschijnlijk geïnspireerd op de Engelse Cornish pasty, maar heeft zijn eigen Indonesische twist. De vulling kan eenvoudig worden aangepast naar wens, bijvoorbeeld met tofu of tempeh voor een vegetarische variant. Heerlijk geserveerd met een zoetzure chilisaus.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/brood
   - indonesisch
   - beb-vuyk
   - brood
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Raisin bread with spices
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/raisin-bread-with-spices/)
 
 > Een heerlijk zelfgebakken volkorenrozijnenbrood gevuld met rozijnen en cranberries, gekruid met kaneel, kardemom, anijs, gember, kruidnagel en pimento. Het brood is heerlijk mals met een knapperige korst en de specerijen zijn aanwezig maar niet overheersend. Uitstekend te eten met een dun laagje kaas of boter.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - makreel
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Frikadel van Makreel
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/233-frikadel-van-vis/)
 
 > Een eenvoudige Indonesische frikadel van makreel uit Beb Vuyk's Groot Indonesisch Kookboek. De makreel wordt gecombineerd met aardappel, ui en knoflook en afgebakken in de oven met paneermeel en boter voor een knapperige buitenkant en sappige binnenkant.
 

@@ -3,7 +3,7 @@ title: "Puff puff met hibiscussuiker"
 source: "https://www.culy.nl/recepten/puff-puff/"
 date_added: 2026-04-28
 cuisine: internationaal
-course: hoofdgerecht
+course: hapje
 main_ingredient: bloem en deeg
 method: frituren
 time_total: 80
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - west-afrikaans
   - gefrituurde snack
   - small chops
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Puff puff met hibiscussuiker
+
+**Bron:** [Culy](https://www.culy.nl/recepten/puff-puff/)
 
 > Puff puff is een fluffy gefrituurde deegbal uit West-Afrika, kleiner dan een oliebol en heerlijk zoet. Dit basisrecept met slechts een paar ingrediënten wordt geserveerd met een friszure hibiscussuiker. Puff puff valt onder de categorie 'small chops' en is ideaal voor feestjes.
 

@@ -1,13 +1,15 @@
 ---
 title: "Zelfgemaakte Strangozzi Pasta uit Umbrië"
-source: "https://www.culy.nl/recepten/mango-sago/"
+source: "https://www.the-pasta-project.com/how-to-make-homemade-strangozzi-pasta-from-umbria/"
 date_added: 2026-06-12
+course: deeg en basis
 main_ingredient: pasta
 method: stoven
 time_total: 50
 time_estimated: true
 tags:
   - recipe
+  - course/deeg-en-basis
   - zelfgemaakte pasta
   - bloem en water pasta
   - Umbrisch
@@ -19,6 +21,8 @@ tags:
 ---
 
 # Zelfgemaakte Strangozzi Pasta uit Umbrië
+
+**Bron:** [The Pasta Project](https://www.the-pasta-project.com/how-to-make-homemade-strangozzi-pasta-from-umbria/)
 
 > Strangozzi is een traditionele pasta uit Umbrië, met name uit de gebieden Foligno, Spoleto en Terni in de provincie Perugia. Het is een lange, rechthoekige pastareep gemaakt van alleen bloem en water, zonder ei. Heerlijk bij bekende Umbrische gerechten zoals pasta alla Norcina, pasta met Umbrische linzen en worst, en Umbrische pesto.
 

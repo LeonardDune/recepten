@@ -1,9 +1,9 @@
 ---
 title: "Chochoyotes (Mexicaanse Maïsmeel Dumplings)"
-source: "https://www.culy.nl/recepten/mango-sago/"
+source: "https://www.isabeleats.com/chochoyotes/"
 date_added: 2026-06-15
 cuisine: mexicaans
-course: soep
+course: voorgerecht
 main_ingredient: bloem en deeg
 method: koken
 servings: 4
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/mexicaans
-  - course/soep
+  - course/voorgerecht
   - dumplings
   - masa harina
   - vegetarisch
@@ -24,9 +24,12 @@ tags:
   - chochoyotes
   - oaxaca
   - comfort food
+  - soep
 ---
 
 # Chochoyotes (Mexicaanse Maïsmeel Dumplings)
+
+**Bron:** [Isabel Eats](https://www.isabeleats.com/chochoyotes/)
 
 > Chochoyotes zijn zachte, luchtige Mexicaanse maïsmeel dumplings die worden gekookt in een smaakvolle groentesoep. Makkelijk te maken en in ongeveer 40 minuten klaar. Ze zijn een traditioneel gerecht uit het zuiden van Mexico, met name uit Oaxaca en Veracruz, en hebben een warme, nootachtige maïssmaak.
 

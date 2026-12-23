@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - zoetzuur
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Sweet and Sour Ginger Sauce
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/3349/)
 
 > Een zoetzure saus met gember, gebaseerd op een klassiek Indonesisch recept uit het Groot Indonesisch Kookboek van Beb Vuyk. De saus wordt gemaakt met stemgember, wat hem zacht en zoet maakt. Heerlijk om over knapperige zeebaars te gieten.
 

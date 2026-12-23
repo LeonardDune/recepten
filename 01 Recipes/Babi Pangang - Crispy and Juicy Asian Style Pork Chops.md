@@ -27,6 +27,8 @@ tags:
 
 # Babi Pangang - Crispy and Juicy Asian Style Pork Chops
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/babi-pangang-pork-chops/)
+
 > Babi Pangang is een klassiek Indonesisch-Chinees gerecht van knapperige, goed gemarineerde schouderkarbonades geserveerd met een zoet-zure saus. Het vlees wordt gemarineerd in ketjap, gekonfijnte gember en een 5-spices mix, daarna dichtgeschroeid en in de oven geroosterd tot knapperig van buiten en sappig van binnen. Traditioneel geserveerd met witte rijst, komkommeracar en krupuk.
 
 ## Ingrediënten

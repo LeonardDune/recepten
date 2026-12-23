@@ -3,7 +3,7 @@ title: "Sayur Tumis with Cabbage"
 source: "https://pisangsusu.com/sayur-tumis-with-cabbage/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: wokken
 time_total: 15
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - kool
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Sayur Tumis with Cabbage
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sayur-tumis-with-cabbage/)
 
 > Een authentiek en eenvoudig Indonesisch recept voor sayur tumis met kool. De sambal terasi en laos (galangal) geven dit gerecht een heerlijke Indonesische smaak. Klaar in slechts 15 minuten en naar wens pittig te maken.
 

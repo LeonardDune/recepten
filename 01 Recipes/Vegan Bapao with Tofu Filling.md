@@ -3,7 +3,7 @@ title: "Vegan Bapao with Tofu Filling"
 source: "https://pisangsusu.com/vegan-bapao/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: tofu en tempeh
 method: stomen
 time_total: 60
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - vegan
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Vegan Bapao with Tofu Filling
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/vegan-bapao/)
 
 > Kleine vegan bapao gevuld met gekruide tofu, gemarineerd in zelfgemaakte hoisin saus en kecap manis. Het deeg is 100% veganistisch door boter te vervangen door plantaardige olie. Deze mini bapao passen in de palm van je hand en zijn perfect als snack of hapje.
 

@@ -28,6 +28,8 @@ tags:
 
 # Zoete aardappel-hummus met chili en roomkaas
 
+**Bron:** [Culy](https://www.culy.nl/recepten/oranje-dip-stokbroodje/)
+
 > Een feestelijke oranje dip van zoete aardappel en wortel met kikkererwten, gecombineerd met luchtige roomkaas en chili-olie. Perfect voor de borreltafel — serveer met stokbrood.
 
 ## Ingrediënten

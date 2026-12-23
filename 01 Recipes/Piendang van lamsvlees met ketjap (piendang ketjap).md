@@ -3,7 +3,7 @@ title: "Piendang van lamsvlees met ketjap (piendang ketjap)"
 source: "https://pisangsusu.com/151-piendang-rund-schapevlees-ketjap-piendang-ketjap/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: lam
 method: stoven
 time_total: 205
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - stoofgerecht
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Piendang van lamsvlees met ketjap (piendang ketjap)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/151-piendang-rund-schapevlees-ketjap-piendang-ketjap/)
 
 > Piendang ketjap is een klassiek Indonesisch stoofgerecht van lamsvlees (of rund- of schapevlees) met een aromatische boemboe van uien, knoflook, sambal terasi, laos, gember, tamarinde en zoete ketjap. Het gerecht stamt uit Beb Vuyk's Groot Indonesisch kookboek en heeft een licht zoete, kruidige smaak. Het vlees wordt heerlijk mals door het langzame stoven met tamarinde en ketjap.
 

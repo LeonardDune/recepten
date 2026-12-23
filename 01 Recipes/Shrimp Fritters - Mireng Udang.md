@@ -3,7 +3,7 @@ title: "Shrimp Fritters | Mireng Udang"
 source: "https://pisangsusu.com/402-mireng-udang-shrimp-fritters/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: garnalen
 method: bakken
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - glutenvrij
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Shrimp Fritters | Mireng Udang
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/402-mireng-udang-shrimp-fritters/)
 
 > Mireng Udang zijn knapperige Indonesische garnalenfritters gemaakt van rijstmeel en geurige kruiden zoals gember, koriander, kurkuma en laos. De fritters zijn van nature glutenvrij, snel klaar en heerlijk als snack of bijgerecht bij witte rijst.
 

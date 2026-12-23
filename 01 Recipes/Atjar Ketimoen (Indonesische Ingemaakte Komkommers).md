@@ -27,6 +27,8 @@ tags:
 
 # Atjar Ketimoen (Indonesische Ingemaakte Komkommers)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/video-hoe-maak-zelf-atjar/)
+
 > Atjar ketimoen is een lang houdbare zuur van komkommers. Het is een klassiek Indonesisch bijgerecht dat onmisbaar is bij Indisch eten.
 
 ## Ingrediënten

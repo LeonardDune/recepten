@@ -1,9 +1,9 @@
 ---
 title: "Rotskoekjes"
-source: "https://www.culy.nl/recepten/caponata-recept-aubergine-toscanini/"
+source: "https://www.bbcgoodfood.com/recipes/rock-cakes"
 date_added: 2026-06-18
 cuisine: brits
-course: snack
+course: koekjes
 main_ingredient: bloem en deeg
 method: oven
 servings: 10 koekjes
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/brits
-  - course/snack
+  - course/koekjes
   - traditioneel
   - brits
   - bakken
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Rotskoekjes
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/rock-cakes)
 
 > Rotskoekjes zijn een traditioneel Brits gebak met een kenmerkend hobbelig, rotsachtig uiterlijk. Dit eenvoudige recept met gedroogd fruit is een ideale middagmailsnack die iedereen lekker vindt en gemakkelijk te maken is met basisingrediënten uit de voorraadkast.
 

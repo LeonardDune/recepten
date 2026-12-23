@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - sambal goreng
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Sambal Goreng of Meat
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-meat/)
 
 > Een authentiek Indonesisch recept voor sambal goreng met vlees. Het gerecht is romig door de kokosroom en pittig naar smaak. De citroenbladeren, citroengras en tamarinde geven het gerecht een lichte en frisse smaak, terwijl het zuur in deze kruiden het vlees extra mals maakt.
 

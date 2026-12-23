@@ -29,6 +29,8 @@ tags:
 
 # Atjar Tahoe
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/atjar-tahoe/)
+
 > Atjar Tahoe is een heerlijk veganistisch Indonesisch gerecht waarbij gefrituurde tahoe wordt overgoten met een zure, kruidige saus vol groenten zoals komkommer, tomaat en ui. Een smakelijke vervanger van de klassieke Atjar Ikan, perfect geserveerd met witte rijst.
 
 ## Ingrediënten

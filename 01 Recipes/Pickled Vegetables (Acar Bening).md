@@ -3,7 +3,7 @@ title: "Pickled Vegetables (Acar Bening)"
 source: "https://pisangsusu.com/420-pickled-vegetables-atjar-bening/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: stoven
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Pickled Vegetables (Acar Bening)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/420-pickled-vegetables-atjar-bening/)
 
 > Acar Bening is een frisse, knapperige Indonesische zure groenteschotel in een heldere saus. Het gerecht is volledig vegetarisch, super eenvoudig te maken en klaar in 30 minuten. Het is een heerlijk bijgerecht naast pittige Indonesische gerechten zoals kip bumboe Bali of rendang.
 

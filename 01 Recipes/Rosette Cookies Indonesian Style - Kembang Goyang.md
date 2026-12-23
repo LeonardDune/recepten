@@ -3,7 +3,7 @@ title: "Rosette Cookies Indonesian Style - Kembang Goyang"
 source: "https://pisangsusu.com/rosette-cookies-indonesian-style-glutenfree/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: koekjes
 main_ingredient: bloem en deeg
 method: bakken
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/koekjes
   - indonesisch
   - beb-vuyk
   - glutenvrij
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Rosette Cookies Indonesian Style - Kembang Goyang
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/rosette-cookies-indonesian-style-glutenfree/)
 
 > Kembang Goyang, wat 'schommelende bloem' betekent, zijn knapperige gefrituurde wafeltjeskoekjes uit de Indonesische keuken. Gemaakt met rijstmeel en kokosmelk zijn ze van nature glutenvrij, lichter en knapperiger dan de Scandinavische variant. Met een speciaal wafelijzer worden ze in hete olie gebakken en kunnen optioneel worden gearomatiseerd met pandanextract voor een groene kleur en smaak.
 

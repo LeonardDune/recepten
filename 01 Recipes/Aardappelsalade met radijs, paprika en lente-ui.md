@@ -27,6 +27,8 @@ tags:
 
 # Aardappelsalade met radijs, paprika en lente-ui
 
+**Bron:** [Sophie Glutenvrij](https://sophieglutenvrij.nl/aardappelsalade-met-radijs-paprika-en-lente-ui/)
+
 > Een frisse, glutenvrije en lactosevrije aardappelsalade met radijs, paprika en lente-ui — lekker bij de barbecue of als buffetgerecht.
 
 ## Ingrediënten

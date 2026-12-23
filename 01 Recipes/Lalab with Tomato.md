@@ -3,7 +3,7 @@ title: "Lalab with Tomato"
 source: "https://pisangsusu.com/442-lalab-with-tomato/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: koken
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - salade
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Lalab with Tomato
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/442-lalab-with-tomato/)
 
 > Lalab with tomato is een lauwwarme, zoete en pittige Indonesische salade uit het klassieke kookboek van Beb Vuyk. Gepelde tomaten worden overgoten met een zoetzure saus van sambal trassi, citroensap, ketjap manis en knoflook. Een eenvoudig maar smaakvol bijgerecht dat in slechts 10 minuten klaar is.
 

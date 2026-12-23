@@ -3,7 +3,7 @@ title: "Lemper - klassieke kleefrijstsnack met kip"
 source: "https://pisangsusu.com/lemper/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: kip
 method: stomen
 time_total: 90
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - snack
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Lemper - klassieke kleefrijstsnack met kip
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/lemper/)
 
 > Lemper is een klassieke Indonesische kleefrijstsnack gevuld met zoete, kruidige kipflos. De kokoszachte ketanrijst wordt gestoomd met pandanblad, salam en jeruk purut, en gevuld met een aromatische bumbu van kip met kunjit, komijn, koriander en tamarinde. Een arbeidsintensieve maar heerlijke snack die ook goed in te vriezen is.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - peking eend
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Peking Duck Pancakes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/peking-duck-pancakes/)
 
 > Dunne gestoomde pannenkoekjes voor Peking eend, gevuld met knapperige groenten zoals komkommer en lente-uitjes, geserveerd met hoisin saus en pruimensaus. Eenvoudig te maken maar vergt wat tijd, in totaal ongeveer 45 minuten voor circa 20 pannenkoekjes.
 

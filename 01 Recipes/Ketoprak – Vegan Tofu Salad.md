@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - vegan
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Ketoprak – Vegan Tofu Salad
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/ketoprak-vegan-tofu-salad/)
 
 > Ketoprak is een veganistische Indonesische tofusalade uit Beb Vuyk's Groot Indonesisch Kookboek. De basis bestaat uit gebakken tofu met een pittige pindasaus, aangevuld met knapperige groenten zoals taugé en kool. Een smakelijk en licht pittig gerecht.
 

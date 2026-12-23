@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Jeruk (Lemon)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-lemon/)
 
 > Een eenvoudige Indonesische chili pasta (sambal) die pittig, fris en zuur is. De citroen geeft de sambal een mooie helderrode kleur. Past goed bij soto ajam. Gebaseerd op recept #19 uit het Groot Indonesisch Kookboek van Beb Vuyk.
 

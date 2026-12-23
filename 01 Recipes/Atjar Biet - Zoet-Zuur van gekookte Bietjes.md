@@ -28,6 +28,8 @@ tags:
 
 # Atjar Biet - Zoet-Zuur van gekookte Bietjes
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/ajar-biet/)
+
 > Atjar Biet is een Indonesisch zoet-zuur bijgerecht van rode bietjes in zelfgemaakt kruidenazijn. De azijn wordt tropisch van smaak door verse gember en salamblad (Aziatisch laurier). Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek. De atjar is heerlijk naast rijsttafelgerechten zoals rendang en wordt met de tijd alleen maar lekkerder.
 
 ## Ingrediënten

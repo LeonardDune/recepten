@@ -3,7 +3,7 @@ title: "Pangsit Vulling I (Indonesisch - Chinees)"
 source: "https://pisangsusu.com/pangsit-filling-i/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: deeg en basis
 main_ingredient: gehakt
 method: bakken
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/deeg-en-basis
   - indonesisch
   - beb-vuyk
   - chinees
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Pangsit Vulling I (Indonesisch - Chinees)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pangsit-filling-i/)
 
 > Pangsit goreng is een heerlijk, vers gebakken Aziatisch hapje, ook wel wonton of dumplings genoemd. Dit recept is voor de vulling van pangsit, gebaseerd op het klassieke recept van Beb Vuyk. De combinatie van gehakt en garnalen zorgt voor een perfecte hartige smaak. De pangsit kan zowel gebakken als in soep worden gebruikt.
 

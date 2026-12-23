@@ -36,6 +36,8 @@ tags:
 
 # Sambal Goreng Boontjes (met petéhbonen)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/41-sambal-goreng-boontjes-petehbonen/)
+
 > Sambal goreng boontjes is een klassiek Indisch bijgerecht waarbij sperziebonen worden geroerbakt in een boemboe van knoflook, ui, laos en suiker, en vervolgens beetgaar gestoofd in een kokosbouillon. Optioneel worden petehbonen (stinkboontjes) toegevoegd voor extra smaak. Recept gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten

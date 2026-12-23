@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/10-zomerse-gerechten/"
 date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
-course: divers
+course: artikel
 servings: 
 time_prep: 
 time_cook: 
@@ -34,9 +34,12 @@ tags:
   - makkelijk
   - cuisine/aziatisch
   - cuisine/indonesisch
+  - course/artikel
 ---
 
 # 10 beste zomerse gerechten (Aziatisch)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/10-zomerse-gerechten/)
 
 > Een overzicht van de 10 beste zomerse Aziatische gerechten, perfect voor een picknick op het strand of als bijgerecht of hoofdgerecht bij de BBQ. Alle gerechten hebben een Aziatische of Indonesische twist en zijn gezond, makkelijk te maken en heerlijk van smaak.
 

@@ -3,7 +3,7 @@ title: "Spring Rolls with Duck – Lumpia Bebek"
 source: "https://pisangsusu.com/spring-rolls-with-duck-lumpia-bebek/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: eend
 method: frituren
 time_total: 40
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - loempia
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Spring Rolls with Duck – Lumpia Bebek
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/spring-rolls-with-duck-lumpia-bebek/)
 
 > Lumpia Bebek is een Indonesisch-geïnspireerde loempia gevuld met knapperige eend, komkommer, lente-uitjes, taugé en chilipeper – zonder noedels, zodat de loempia licht en krokant blijft. Geserveerd met zelfgemaakte hoisinsaus. Gebaseerd op Peking-eend in loempiavorm, ideaal als feesthapje.
 

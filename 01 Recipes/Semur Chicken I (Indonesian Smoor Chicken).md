@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Semur Chicken I (Indonesian Smoor Chicken)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/265-smoor-chicken/)
 
 > Een klassiek Indonesisch smoor kipgerecht gebaseerd op het recept van Beb Vuyk uit het Groot Indonesisch Kookboek. De kip wordt gemarineerd in asempasta voor extra malsheid en vervolgens langzaam gestoofd in een saus van sojasaus en citroensap. Heerlijk geserveerd met een frisse salade of sajoer lodeh.
 

@@ -3,7 +3,7 @@ title: "Feestelijke Aardappelsalade met Biet, Gerookte kip en Augurk"
 source: "https://glutenvrijlactosevrij.nl/aardappelsalade-met-biet/"
 date_added: 2026-06-17
 cuisine: nl
-course: lunch
+course: ontbijt en lunch
 main_ingredient: kip
 method: bakken
 servings: 4
@@ -17,7 +17,7 @@ status: processed
 tags:
   - recipe
   - cuisine/nl
-  - course/lunch
+  - course/ontbijt-en-lunch
   - aardappelsalade
   - biet
   - kip
@@ -27,6 +27,8 @@ tags:
 ---
 
 # Feestelijke Aardappelsalade met Biet, Gerookte kip en Augurk
+
+**Bron:** [Glutenvrij Lactosevrij](https://glutenvrijlactosevrij.nl/aardappelsalade-met-biet/)
 
 > Een frisse, vullende en kleurrijke aardappelsalade met rode biet, gerookte kip en augurk — perfect voor een feestje of als lichte maaltijd.
 

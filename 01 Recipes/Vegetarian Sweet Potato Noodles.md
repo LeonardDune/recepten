@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Vegetarian Sweet Potato Noodles
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/vegetarian-sweet-potato-noodles/)
 
 > Een vegetarisch Koreaans geïnspireerd gerecht met zoete aardappelnoodles, spinazie, courgette en roerei. De noodles hebben een stevigere structuur dan gewone noodles en zijn ook koud lekker. Klaar in slechts 20 minuten.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - pindakaas
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Simple Peanut Sauce (Beb Vuyk)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/469-simple-peanut-sauce-ii/)
 
 > Een eenvoudige en snelle pindasaus op basis van het klassieke recept van Beb Vuyk uit het Groot Indonesisch kookboek. De saus wordt koud geserveerd en heeft een frisse smaak door de combinatie van tamarinde en azijn, met diepte dankzij sambal oelek en verse knoflook. Perfect als saus over sateh of als diopsaus bij groenten.
 

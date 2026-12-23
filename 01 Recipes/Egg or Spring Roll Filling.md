@@ -3,7 +3,7 @@ title: "Egg or Spring Roll Filling"
 source: "https://pisangsusu.com/egg-spring-roll-filling/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: deeg en basis
 main_ingredient: ei
 method: oven
 rating:
@@ -27,10 +27,12 @@ tags:
   - taugé
   - Beb Vuyk
   - cuisine/indonesisch
-  - course/snack
+  - course/deeg-en-basis
 ---
 
 # Egg or Spring Roll Filling
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/egg-spring-roll-filling/)
 
 > Een knapperige en rijke vulling voor loempia's of egg rolls, gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. De combinatie van varkensvlees en garnalen geeft een heerlijke smaak waarbij de garnalen het vlees zouten. Prei en taugé zorgen voor een knapperige bite. Ideaal als kerstsnack.
 

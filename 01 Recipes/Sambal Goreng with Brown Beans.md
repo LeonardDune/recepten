@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - sambal goreng
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Goreng with Brown Beans
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-brown-beans/)
 
 > Een authentiek Indonesisch recept voor sambal goreng met bruine bonen. De bonen worden gekookt in een romige bouillon van sambal trassi, salamblad en sereh. Een pittig en verwarmend gerecht, perfect voor koud weer.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Sambal Teri (Tapanoeli) - Sambal Ansjovis
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-teri-tapanoeli/)
 
 > Sambal Teri (Tapanoeli) is een traditionele Indonesische sambal uit de regio Tapanuli in Noord-Sumatra, afkomstig uit Beb Vuyk's Groot Indonesisch kookboek. De sambal is gevuld met knapperige, gezouten gedroogde ansjovis (ikan teri) gecombineerd met rode pepers, ui, citroengras en tomatenpuree. De smaken zijn eenvoudig maar krachtig, waarbij de ikan teri een heerlijke zoute kick geeft die perfect in balans is met de overige ingrediënten.
 

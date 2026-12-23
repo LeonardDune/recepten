@@ -1,9 +1,9 @@
 ---
 title: "Ezechiël-stijl brood"
-source: "https://www.culy.nl/recepten/italiaanse-gehaktballetjes-in-tomatensaus-toscanini/"
+source: "https://www.bbcgoodfood.com/recipes/ezekiel-style-bread"
 date_added: 2026-06-23
 cuisine: internationaal
-course: ontbijt
+course: brood
 main_ingredient: bloem en deeg
 method: oven
 servings: 1
@@ -25,10 +25,12 @@ tags:
   - zelfgebakken brood
   - traditioneel
   - cuisine/internationaal
-  - course/ontbijt
+  - course/brood
 ---
 
 # Ezechiël-stijl brood
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/ezekiel-style-bread)
 
 > Probeer dit traditionele brood met deeg dat ontkiemde granen bevat. Door de granen eerst te laten ontkiemen, ontsluit je hun natuurlijke zoetheid en voedingsprofiel. Het brood is zuivelvrij, eivrij, laag in suiker en vegetarisch.
 

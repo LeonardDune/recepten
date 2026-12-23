@@ -3,11 +3,12 @@ title: "Indische Barbecue Recepten - Salades, Sauzen en Grills"
 source: "https://pisangsusu.com/indische-barbecue-recepten/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: artikel
 rating:
 tried: false
 tags:
   - recipe
+  - course/artikel
   - indonesisch
   - beb-vuyk
   - barbecue
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Indische Barbecue Recepten - Salades, Sauzen en Grills
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/indische-barbecue-recepten/)
 
 > Een verzameling Indische barbecuerecepten geïnspireerd op het Groot Indonesisch Kookboek van Beb Vuyk. Met gerechten zoals pepesan (zalm in bananenblad), saté lilit met citroengras en klassieke saté babi of kambing met een zoet-zure ketjapsaus. Inclusief tips voor marineren en barbecueën.
 

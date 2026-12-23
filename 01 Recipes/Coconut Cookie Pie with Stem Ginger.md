@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/coconut-cookie-cake-with-baby-ginger/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: dessert
+course: taart
 main_ingredient: bloem en deeg
 method: oven
 servings: 8
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/dessert
+  - course/taart
   - kokos
   - gember
   - taart
@@ -25,6 +25,8 @@ tags:
 ---
 
 # Coconut Cookie Pie with Stem Ginger
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/coconut-cookie-cake-with-baby-ginger/)
 
 > Een knapperige kokoskoekjestaart die van buiten krokant en van binnen zacht en chewy is, met de pittige zoetheid van gekonfijte stem gember. Dit recept heeft geen boter, room of deegbodem nodig en is eenvoudig te maken. De taart is heerlijk vers maar ook de volgende dag nog lekker.
 

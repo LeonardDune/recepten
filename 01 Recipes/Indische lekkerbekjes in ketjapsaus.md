@@ -3,7 +3,7 @@ title: "Indische lekkerbekjes in ketjapsaus"
 source: "https://pisangsusu.com/213-lekkerbekjes-saus/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: vis
 method: stoven
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - indisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Indische lekkerbekjes in ketjapsaus
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/213-lekkerbekjes-saus/)
 
 > Echte Indische lekkerbekjes gestoofd in een saus van ketjap, knoflook, gember en kentjoer. Zoet, zoutig en gezond. Recept gebaseerd op #213 uit Beb Vuyk's Groot Indonesisch Kookboek.
 

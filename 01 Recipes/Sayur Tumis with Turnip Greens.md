@@ -33,6 +33,8 @@ tags:
 
 # Sayur Tumis with Turnip Greens
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/97-sayur-tumis-with-turnip-greens/)
+
 > Een klassieke Dutch-Indonesische sayur tumis gemaakt met raapstelen. De raapstelen worden kort roergebakken in een mengsel van ui, knoflook, laos en sambal terasi, en afgemaakt met wat citroensap. Snel, eenvoudig en gezond.
 
 ## Ingrediënten

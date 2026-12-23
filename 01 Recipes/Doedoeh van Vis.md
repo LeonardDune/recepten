@@ -28,6 +28,8 @@ tags:
 
 # Doedoeh van Vis
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/232-doedoeh-van-vis/)
+
 > Doedoeh van Vis is een authentiek Javaans gerecht uit het Groot Indonesisch Kookboek van Beb Vuyk. 'Doedoeh' betekent saus, jus of sap in het Javaans. De vis wordt gemarineerd in asem en zout, gebakken en vervolgens gestoofd in een romige kokossaus met een rijke kruidenpasta van onder andere laos, koenjit, ketoembar en djinten. Een bijzonder visgerecht met een volle, romige smaak en een lichte pit van de sambal.
 
 ## Ingrediënten

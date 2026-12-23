@@ -3,11 +3,12 @@ title: "Indische Kookworkshops Amsterdam - Manis & Streetfood"
 source: "https://pisangsusu.com/workshop-indisch-koken-amsterdam/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: artikel
 rating:
 tried: false
 tags:
   - recipe
+  - course/artikel
   - indonesisch
   - beb-vuyk
   - kookworkshop
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Indische Kookworkshops Amsterdam - Manis & Streetfood
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/workshop-indisch-koken-amsterdam/)
 
 > Twee Indische kookworkshops in Amsterdam (Jordaan) georganiseerd door Pauline samen met Eat2Gather. Op 23 mei staat de zoete Indische keuken (manis) centraal met gerechten zoals klepon, kue lapis, roti kukus en wajik. Op 30 mei draait het om Indonesische streetfood zoals martabak, hartige bapao, lemper en pangsiet. Kosten: €60 per persoon inclusief btw per workshop. Locatie: Laurierstraat 250, Amsterdam. Tijd: 18:00 – 21:00 uur.
 

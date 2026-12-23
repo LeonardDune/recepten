@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/acar-timor-pickled-vegetables/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: condiment
+course: bijgerecht
 main_ingredient: groente
 method: stoven
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/condiment
+  - course/bijgerecht
   - acar
   - ingelegde groenten
   - pittig
@@ -27,6 +27,8 @@ tags:
 ---
 
 # Acar from Timor (pickled vegetables)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/acar-timor-pickled-vegetables/)
 
 > Een authentiek Indonesisch recept voor ingelegde groenten (acar) uit Timor. De taugé en kool blijven heerlijk fris in het gember-azijnsap. De acar is pittig van smaak, heeft een frisse gemberaroma en is wekenlang, zelfs maandenlang houdbaar. Heerlijk als bijgerecht naast rendang of sayur lodeh.
 

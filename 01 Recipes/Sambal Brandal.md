@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Brandal
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-brandal/)
 
 > Sambal Brandal is een zeer scherpe Indonesische sambal waarbij pepers de hoofdrol spelen. De naam betekent 'dief' of 'deugniet' in het Indonesisch. Het recept is afkomstig uit het Groot Indonesisch Kookboek van Beb Vuyk (#28, pagina 62). De sambal kan in gesteriliseerde jampotjes worden bewaard en is dan zeker een maand houdbaar op een koele, donkere plek.
 

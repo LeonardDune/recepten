@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - saus
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sweet and Sour Satay Soy Sauce
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sweet-and-sour-satay-soy-sauce/)
 
 > Een eenvoudige maar heerlijke zoet-zure satésaus op basis van kecap manis (zoete sojasaus) en tamarinde, met een vleugje komijn. Perfect als condiment bij gegrilde satay. Het recept is gebaseerd op het Groot Indonesisch Kookboek van Beb Vuyk.
 

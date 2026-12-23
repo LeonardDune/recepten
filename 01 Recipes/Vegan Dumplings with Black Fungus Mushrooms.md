@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegan
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Vegan Dumplings with Black Fungus Mushrooms
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/vegan-dumplings/)
 
 > Vegan dumplings gevuld met zachte Japanse tofu, gedroogde zwarte fungus paddenstoelen, prei, gember en knoflook. De dumplings worden gestoomd en geserveerd met chilisaus en sojasaus. Onderdeel van de dim sum traditie, waarbij je kiest wat je hart begeert.
 

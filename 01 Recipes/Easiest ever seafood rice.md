@@ -1,6 +1,6 @@
 ---
 title: "Easiest ever seafood rice"
-source: "https://www.bbcgoodfood.com/recipes/the-best-food-and-wine-pairings-right-now"
+source:
 date_added: 2026-04-20
 status: processed
 cuisine: spaans
@@ -26,6 +26,8 @@ tags:
 ---
 
 # Easiest ever seafood rice
+
+**Bron:** onbekend
 
 > Geïnspireerd op het Valenciaanse gerecht paella, geeft dit eenvoudige eenpansgerecht je een smaak van Spanje vanuit je eigen keuken. Door gebruik te maken van voorgekookte gemengde zeevruchten is dit gezonde rijstgerecht heel eenvoudig samen te stellen.
 

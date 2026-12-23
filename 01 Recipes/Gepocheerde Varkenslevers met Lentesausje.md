@@ -1,6 +1,6 @@
 ---
 title: "Gepocheerde Varkenslevers met Lentesausje"
-source: "https://www.culy.nl/recepten/hot-honey-maken/"
+source: "https://www.chinasichuanfood.com/poached-pork-liver/"
 date_added: 2026-06-07
 status: processed
 cuisine: chinees
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Gepocheerde Varkenslevers met Lentesausje
+
+**Bron:** [China Sichuan Food](https://www.chinasichuanfood.com/poached-pork-liver/)
 
 > Een eenvoudige en heerlijke Chinese bereiding van varkenslever, waarbij de lever zacht en mals wordt door de suddermethode. Geserveerd met een aromatische saus van lente-ui, oestersaus en sojasaus. Een populair gerecht uit de Kantonese keuken.
 

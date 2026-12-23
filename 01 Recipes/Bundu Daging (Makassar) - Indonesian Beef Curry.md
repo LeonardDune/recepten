@@ -29,6 +29,8 @@ tags:
 
 # Bundu Daging (Makassar) - Indonesian Beef Curry
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/167-bundu-daging-makassar/)
+
 > Bundu Daging is een eenvoudige Indonesische curry uit Makassar. Omdat het niet veel santen (kokosroom) bevat, is het een licht gerecht dat niet pittig is, maar super lekker. Het vlees absorbeert de galangal, salam en kokos volledig: comfort food op zijn best. Lekker geserveerd met sambal of verse lombok aan de zijkant.
 
 ## Ingrediënten

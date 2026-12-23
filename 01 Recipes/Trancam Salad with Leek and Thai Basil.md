@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - veganistisch
@@ -31,6 +32,8 @@ status: processed
 ---
 
 # Trancam Salad with Leek and Thai Basil
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/terancam-salad-with-leek-and-thai-basil/)
 
 > Een frisse en knapperige Indonesische trancam salade met prei en Thaise basilicum, gebaseerd op een recept van Beb Vuyk. De salade wordt aangekleed met een pittige dressing van geraspte kokos en santen. Volledig veganistisch en klaar in 20 minuten.
 

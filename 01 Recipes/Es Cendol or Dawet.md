@@ -3,7 +3,7 @@ title: "Es Cendol or Dawet"
 source: "https://pisangsusu.com/cendol-dawet-indonesian-dessert/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: drankje
 main_ingredient: bloem en deeg
 method: stoven
 rating:
@@ -29,10 +29,12 @@ tags:
   - vegetarisch
   - vegan
   - cuisine/indonesisch
-  - course/dessert
+  - course/drankje
 ---
 
 # Es Cendol or Dawet
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/cendol-dawet-indonesian-dessert/)
 
 > Es Cendol (of Dawet) is een populair Indonesisch dessert/drankje bestaande uit groene pandan vermicelli (cendol), kokosmelk en Javaanse palmsuikersiroop. De groene 'wormpjes' worden gemaakt van mungbonenmeel, rijstmeel en/of tapioca en zijn van nature glutenvrij. Geserveerd met ijsblokjes in een cocktailglas is het een verfrissend dessert of tussendoortje.
 

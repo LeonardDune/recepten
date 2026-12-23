@@ -3,7 +3,7 @@ title: "Javanese Pudding with Coconut Cream and Javanese Sugar"
 source: "https://pisangsusu.com/558-javanese-pudding/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: nagerecht
 main_ingredient: fruit
 method: koken
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/nagerecht
   - indonesisch
   - beb-vuyk
   - kokos
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Javanese Pudding with Coconut Cream and Javanese Sugar
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/558-javanese-pudding/)
 
 > Een klassieke Javaanse pudding die meer op een mousse of bavarois lijkt dan op een traditionele pudding. De kokosmelk geeft een romige smaak, de maizena zorgt voor binding en de stijfgeklopte eiwitten maken de pudding luchtig. De gula jawa voegt een warme, karamelachtige zoetheid toe. Heerlijk geserveerd met verse mango of ananas.
 

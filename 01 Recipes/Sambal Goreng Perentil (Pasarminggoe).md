@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - sambal goreng
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Sambal Goreng Perentil (Pasarminggoe)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-perentil-pasarminggoe/)
 
 > Sambal Goreng Perentil is een authentiek Indonesisch gerecht van kleine gehaktballetjes gekookt in een pittige kokossaus met aardappel en peultjes. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek en is gebaseerd op een recept uit de wijk Pasarminggoe in Zuid-Jakarta. Een romig, warm en smaakvol wintergerecht.
 

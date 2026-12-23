@@ -25,6 +25,8 @@ tags:
 
 # Eendenborst bereiden (gebakken in de pan)
 
+**Bron:** onbekend
+
 > Een perfect bereide, in de pan gebakken eendenborst met een knapperige, goudbruine huid en sappig rosé vlees. Dit recept legt uit hoe je dit vlees op de juiste manier voorbereidt en bereidt.
 
 ## Ingrediënten
@@ -40,7 +42,5 @@ tags:
 6. Laat de [[eendenborst]] 10 minuten rusten voor het aansnijden.
 
 ## Notities
-
-> Bron-URL was foutief gekoppeld door de clipper en verwijderd.
 
 <!-- verwerkt -->

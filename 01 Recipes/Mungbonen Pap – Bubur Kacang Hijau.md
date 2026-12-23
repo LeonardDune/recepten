@@ -3,7 +3,7 @@ title: "Mungbonen Pap – Bubur Kacang Hijau"
 source: "https://pisangsusu.com/bubur-kacang-hijau-mungbonen-pap/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: nagerecht
 main_ingredient: peulvruchten
 method: stoven
 time_total: 720
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/nagerecht
   - indonesisch
   - beb-vuyk
   - mungbonen
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Mungbonen Pap – Bubur Kacang Hijau
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/bubur-kacang-hijau-mungbonen-pap/)
 
 > Bubur Kacang Hijau is een authentieke Indonesische mungbonenpap gemaakt van zacht gekookte mungbonen met gula Jawa, pandan en kokosmelk. Een zoete, voedzame pap die zowel warm als koud heerlijk is, perfect voor koude winterdagen maar ook voor warme zomers.
 

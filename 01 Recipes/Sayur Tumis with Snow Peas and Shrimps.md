@@ -33,6 +33,8 @@ tags:
 
 # Sayur Tumis with Snow Peas and Shrimps
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/99-sayur-tumis-snow-peas-shrimps/)
+
 > Een klassiek Indisch-Nederlands gerecht (sayur tumis) met knapperige snow peas en garnalen, gebaseerd op recept #99 uit Beb Vuyk's Groot Indonesisch kookboek. Snel klaar in 20 minuten en heerlijk als bijgerecht. De grote ongepelde garnalen geven het gerecht een extra smaakdimensie.
 
 ## Ingrediënten

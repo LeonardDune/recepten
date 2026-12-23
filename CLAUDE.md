@@ -40,6 +40,10 @@ Elk recept in `01 Recipes/` heeft:
 | `tried` | checkbox | false |
 | `tags` | multitext | recipe, cuisine/italiaans, course/hoofdgerecht |
 
+**Categorieën (`course`)**, precies één per recept: voorgerecht, hoofdgerecht, bijgerecht, nagerecht, brood, taart, cake en gebak, koekjes, cocktail, drankje, hapje, ontbijt en lunch, saus, inmaak, deeg en basis. Verzamelartikelen zonder eigen recept krijgen `artikel`. Soep is `voorgerecht` met de extra tag `soep`. In de tag worden spaties koppeltekens: `course/cake-en-gebak`.
+
+**Bron:** elke recept-note heeft onder de titel een regel `**Bron:**`, gelijk aan `source`. Website: `[Naam van de site](url naar het originele recept)`. Boek: titel, auteur en pagina. Niet te achterhalen: `source` leeg en `**Bron:** onbekend`. Zet nooit een link neer die niet bij het recept hoort.
+
 Ingrediënten worden als `[[wikilinks]]` geschreven zodat ze linken naar notes in `02 Ingredients/`.
 
 ## Dataview Queries
@@ -110,7 +114,7 @@ Als een foto van een recept wordt gedeeld (zonder andere context, of met alleen 
    - `title`: vertaalde Nederlandse titel
    - `source`: naam van boek of tijdschrift als zichtbaar in de foto, anders leeg
    - `date_added`: vandaag
-   - `cuisine` / `course`: bepaal zelf op basis van het gerecht (lowercase)
+   - `cuisine` / `course`: bepaal zelf op basis van het gerecht (lowercase); `course` alleen uit de lijst categorieën hierboven
    - `main_ingredient` / `method`: hoofdingrediënt en kookmethode, bepaal zelf (lowercase); gebruik waarden die al in de vault voorkomen
    - `time_total`: ontbreekt de tijd in de bron, schat hem dan en zet `time_estimated: true`
    - `rating`: altijd leeg laten

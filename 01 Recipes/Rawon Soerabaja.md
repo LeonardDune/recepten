@@ -3,7 +3,7 @@ title: "Rawon Soerabaja"
 source: "https://pisangsusu.com/rawon-soerabaja/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: voorgerecht
 main_ingredient: rund
 method: stoven
 time_total: 220
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - kloewak
@@ -20,10 +21,13 @@ tags:
   - klassiek
   - rawon
   - Soerabaja
+  - soep
 status: processed
 ---
 
 # Rawon Soerabaja
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/rawon-soerabaja/)
 
 > Rawon Soerabaja is een klassiek Indonesisch rundvleesgerecht met een kenmerkende gitzwarte kleur en diepe smaak, afkomstig van de gefermenteerde kloewaknoten. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek en wordt geserveerd als een rijke, natte stoofpot of soep.
 

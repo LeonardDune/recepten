@@ -29,6 +29,8 @@ status: processed
 
 # Pompoen-Preitaart met Gebakken Paddenstoelen
 
+**Bron:** delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 200
+
 > Hartige taart met een gladde vulling van geroosterde pompoen, prei, room, ei, tijm en gruyère, geserveerd met in boter en witte wijn gebakken paddenstoelen.
 
 ## Ingrediënten

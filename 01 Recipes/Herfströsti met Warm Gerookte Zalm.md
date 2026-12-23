@@ -26,6 +26,8 @@ status: processed
 
 # Herfströsti met Warm Gerookte Zalm
 
+**Bron:** delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 182
+
 > Knapperige röstikoekjes van zoete aardappel, aardappel, wortel en pastinaak met tijm en nootmuskaat, met crème fraîche met citroenrasp, warm gerookte zalm en bieslook. Hapje voor 12 stuks.
 
 ## Ingrediënten

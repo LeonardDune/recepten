@@ -21,6 +21,8 @@ tags:
 
 # Lentepasta met tonijn, limoenblad en groene peper
 
+**Bron:** [Culy](https://www.culy.nl/recepten/lentepasta-tonijn-limoenblad-groene-peper/)
+
 > Een verrassende lentepasta met orecchiette, tonijn uit blik, limoenblad en groene peper. Het gerecht wordt opgefrist met munt en basilicum en krijgt een romige basis van gepureerde doperwten met room en citroensap. Snel en makkelijk op tafel, met veel ingrediënten uit de voorraadkast.
 
 ## Ingrediënten

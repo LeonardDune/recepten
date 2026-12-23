@@ -3,11 +3,12 @@ title: "Kookboeken Top 10 - Pinda Magazine"
 source: "https://pisangsusu.com/kookboeken-top-10/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: artikel
 rating:
 tried: false
 tags:
   - recipe
+  - course/artikel
   - indonesisch
   - beb-vuyk
   - kookboeken
@@ -21,6 +22,8 @@ status: processed
 ---
 
 # Kookboeken Top 10 - Pinda Magazine
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/kookboeken-top-10/)
 
 > Een persoonlijke top 10 van kookboeken samengesteld door Pauline Chavannes de Senerpont Domis voor het eenmalige magazine Pinda. De lijst bevat Indonesische, Indische en Chinese kookboeken die haar culinaire inspiratie vormen, van klassiekers zoals Beb Vuyk's Groot Indonesisch Kookboek tot bijzondere persoonlijke aanwinsten.
 

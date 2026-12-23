@@ -4,7 +4,7 @@ title: "Sayur Asem (Summer recipe)"
 source: "https://pisangsusu.com/103-sayur-asem-summer-recipe/"
 date_added: 2026-04-26
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: groente
 method: koken
 servings: 4
@@ -31,10 +31,12 @@ tags:
   - sayur
   - soep
   - cuisine/indonesisch
-  - course/soep
+  - course/voorgerecht
 ---
 
 # Sayur Asem (Summer recipe)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/103-sayur-asem-summer-recipe/)
 
 > Sayur Asem is een zuur Indonesisch groentegerecht met tamarinde. Het is een soort relish, maar warm en met vlees. De salambladen geven het gerecht een diepe, kaneelachtige smaak. Het gerecht kan een dag van tevoren worden bereid en wordt traditioneel geserveerd met pandanrijst.
 

@@ -3,7 +3,7 @@ title: "Tahoe Lengko - Tofu Bean Sprout Salad"
 source: "https://pisangsusu.com/tofu-lengko-tofu-bean-sprout-salad/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: tofu en tempeh
 method: bakken
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - salade
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Tahoe Lengko - Tofu Bean Sprout Salad
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tofu-lengko-tofu-bean-sprout-salad/)
 
 > Tahoe Lengko is een Indonesische salade uit Tegal met gebakken tofu, taogé en komkommer, overgoten met een zoetzure sojasaus met een vleugje pittigheid. Het gerecht combineert knapperige texturen van de gefrituurde tofu en verse taogé met zachte gekarameliseerde uien. Geschikt voor een veganistisch dieet en heerlijk geserveerd met witte rijst.
 

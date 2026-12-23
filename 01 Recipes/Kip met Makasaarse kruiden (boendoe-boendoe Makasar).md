@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Kip met Makasaarse kruiden (boendoe-boendoe Makasar)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/kip-makasaarse-kruiden-boendoe-boendoe-makasar/)
 
 > Een sappig kipgerecht uit Makassar (Zuid-Celebes) bereid met kokoscreme, tamarinde en aromatische kruiden zoals sereh, laos en salamblad. De tamarinde geeft een licht zure smaak die alle zachte smaken naar voren brengt. Gebaseerd op recept #292 uit Beb Vuyk's Groot Indonesisch kookboek.
 

@@ -3,7 +3,7 @@ title: "Koude Wortel Soep (Wortel Gazpacho)"
 source: "https://pisangsusu.com/koude-wortel-soep/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: groente
 method: koud bereid
 time_total: 20
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - wortels
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Koude Wortel Soep (Wortel Gazpacho)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/koude-wortel-soep/)
 
 > Een eenvoudige en verfrissende koude wortelsoep geïnspireerd op het Japanse kookprogramma 'Dining with the Chef'. Vergelijkbaar met een gazpacho, maar gemaakt met wortel, melk en suiker. Snel klaar dankzij de magnetron en veelzijdig te variëren met gember, chilipeper of koriander.
 

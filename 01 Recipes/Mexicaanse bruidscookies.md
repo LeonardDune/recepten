@@ -1,9 +1,10 @@
 ---
 title: "Mexicaanse bruidscookies"
-source: "https://www.culy.nl/recepten/smashed-tacos-yuzu-pinda/"
+source: "https://www.bbcgoodfood.com/recipes/mexican-wedding-cookies"
 date_added: 2026-05-26
 tags:
   - recipe
+  - course/koekjes
   - vegetarisch
   - koekjes
   - feestelijk
@@ -12,7 +13,7 @@ tags:
   - bakken
 status: processed
 cuisine: mexicaans
-course: dessert
+course: koekjes
 main_ingredient: bloem en deeg
 method: oven
 servings: 40
@@ -24,6 +25,8 @@ tried: false
 ---
 
 # Mexicaanse bruidscookies
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/mexican-wedding-cookies)
 
 > Delicate pecannoten-koekjes die vaak worden gemaakt voor speciale feestelijkheden in Mexico. Als je wilt, kun je walnoten gebruiken in plaats van pecannoten.
 

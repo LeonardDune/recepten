@@ -26,6 +26,8 @@ tags:
 
 # Daging Setan (Devilish Beef)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/152-daging-setan-or-devilish-beef/)
+
 > Daging Setan, oftewel 'duivels rundvlees', is een klassiek Indonesisch recept uit Beb Vuyk's Groot Indonesisch kookboek. Het vlees wordt gemarineerd in een kruidige pasta van ui, knoflook, sambal en mosterd, en vervolgens langzaam gesmoord in sojasaus, water en azijn tot het boterzacht en vol van smaak is.
 
 ## Ingrediënten

@@ -1,9 +1,10 @@
 ---
 title: "Pasta Carbonara met Asperges en Pecorino Kaas"
-source: "https://www.bbcgoodfood.com/recipes/beef-taco-casserole"
+source: "https://italianfoodforever.com/2023/06/pasta-carbonara-with-asparagus-pecorino-cheese/"
 date_added: 2026-05-26
 tags:
   - recipe
+  - course/hoofdgerecht
   - pasta
   - carbonara
   - asperges
@@ -27,6 +28,8 @@ tried: false
 ---
 
 # Pasta Carbonara met Asperges en Pecorino Kaas
+
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/2023/06/pasta-carbonara-with-asparagus-pecorino-cheese/)
 
 > Een romige, op ei gebaseerde saus op smaak gebracht met kaas, guanciale, asperges en veel zwarte peper. Een frisse lentevariatie op de klassieke Italiaanse pasta carbonara.
 

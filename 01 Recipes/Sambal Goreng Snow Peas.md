@@ -31,6 +31,8 @@ tags:
 
 # Sambal Goreng Snow Peas
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/43-sambal-goreng-snow-peas/)
+
 > Sambal Goreng Snow Peas is een Indonesisch bijgerecht van knapperige peultjes gebakken in een pittige kruidenpasta met kokosroom, citroengras en salamblad. Het gerecht kan naar wens pittiger worden gemaakt en is heerlijk als bijgerecht bij rijst of een zoet vleesgerecht.
 
 ## Ingrediënten

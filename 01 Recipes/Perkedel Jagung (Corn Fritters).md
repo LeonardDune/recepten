@@ -3,7 +3,7 @@ title: "Perkedel Jagung (Corn Fritters)"
 source: "https://pisangsusu.com/perkedel-jagung-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: groente
 method: bakken
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - maïs
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Perkedel Jagung (Corn Fritters)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/perkedel-jagung-2/)
 
 > Perkedel Jagung zijn Indonesische maïskoekjes die knapperig en vol van smaak zijn. Dit recept gebruikt ingeblikte maïs, rijstmeel als bindmiddel en wortel voor extra body en zoetheid. Ze zijn heerlijk als snack, als onderdeel van een Indonesische maaltijd of zelfs als ontbijt.
 

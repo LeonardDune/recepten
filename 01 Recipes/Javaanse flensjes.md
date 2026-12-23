@@ -3,7 +3,7 @@ title: "Javaanse flensjes"
 source: "https://pisangsusu.com/569-javaanse-flensjes/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: hapje
 main_ingredient: bloem en deeg
 method: bakken
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - Gula Jawa
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Javaanse flensjes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/569-javaanse-flensjes/)
 
 > Javaanse pannenkoekjes gemaakt met kokosmelk in plaats van gewone melk en zelfrijzend bakmeel, waardoor ze iets dikker worden. Geserveerd met geraspte Javaanse suiker (gula jawa) of gevuld met een mengsel van kokosmeel en suiker. Een eenvoudig en smeuïg Indisch recept uit Beb Vuyk's Groot Indonesisch kookboek.
 

@@ -3,11 +3,12 @@ title: "Vegetarische Sambals"
 source: "https://pisangsusu.com/vegetarische-sambals/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: artikel
 rating:
 tried: false
 tags:
   - recipe
+  - course/artikel
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -22,6 +23,8 @@ status: processed
 ---
 
 # Vegetarische Sambals
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/vegetarische-sambals/)
 
 > Een verzameling van 8 vegetarische sambals gebaseerd op recepten van Beb Vuyk uit haar vegetarisch Indonesisch kookboek uit 1996. De sambals zijn afgeleid van het Groot Indonesisch Kookboek (1973) en aangepast voor een vegetarisch dieet door trassi weg te laten of te vervangen door taotjo.
 

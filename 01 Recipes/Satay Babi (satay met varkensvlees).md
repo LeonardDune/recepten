@@ -3,7 +3,7 @@ title: "Satay Babi (satay met varkensvlees)"
 source: "https://pisangsusu.com/satay-babi/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: varken
 method: grillen
 time_total: 80
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - satay
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Satay Babi (satay met varkensvlees)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/satay-babi/)
 
 > Satay Babi is een klassiek Indonesisch recept van varkensvlees op een stokje, gemarineerd in zoete sojasaus, knoflook en citroensap. Het geheim zit in de zoete ketjap manis. Heerlijk van de grill of houtskoolbarbecue.
 

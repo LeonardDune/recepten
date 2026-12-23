@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sayur Ulih (Bali)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sayur-ulih/)
 
 > Sayur Ulih is een Balinees Indonesisch groentegerecht met sperziebonen en taugé in een kruidige kokosmelksaus. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek. Door de garnalenpasta weg te laten is het gerecht veganistisch. Geserveerd met lontong en gekookte eieren is het een complete maaltijd.
 

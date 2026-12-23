@@ -1,6 +1,6 @@
 ---
 title: "Geroosterde asperges (met alternatieve bereidingswijzen)"
-source: "https://www.bbcgoodfood.com/recipes/espagueti-verde-green-spaghetti"
+source:
 date_added: 2026-05-07
 cuisine: internationaal
 course: bijgerecht
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - asperges
   - vegan
   - vegetarisch
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Geroosterde asperges (met alternatieve bereidingswijzen)
+
+**Bron:** onbekend
 
 > Een eenvoudig recept voor het bereiden van asperges in de oven, met als resultaat een sappig interieur en knapperig exterieur. Naast roosteren worden ook andere bereidingswijzen beschreven: blancheren, grillen, bakken in de pan, stomen en rauw als lintjes.
 

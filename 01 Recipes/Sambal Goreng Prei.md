@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - sambal goreng
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Goreng Prei
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-prei/)
 
 > Sambal goreng prei is een klassiek Indonesisch bijgerecht waarbij prei wordt gestoofd in een aromatische boemboe van ui, knoflook, sambal en laos met kokoscrème. Een makkelijk en veelzijdig recept uit Beb Vuyk's Groot Indonesisch Kookboek. Laat de terasi weg voor een veganistische versie.
 

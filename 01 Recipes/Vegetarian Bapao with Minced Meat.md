@@ -3,7 +3,7 @@ title: "Vegetarian Bapao with Minced Meat"
 source: "https://pisangsusu.com/bapao-vegetarian-minced-meat/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: gehakt
 method: stomen
 time_total: 85
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Vegetarian Bapao with Minced Meat
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/bapao-vegetarian-minced-meat/)
 
 > Een eenvoudig recept voor mini bapao (Aziatische gestoomde broodjes) gevuld met vegetarisch gehakt, ui, knoflook, zoete sojasaus en verse kruiden. Zonder vlees, vol van smaak en perfect te invriezen.
 

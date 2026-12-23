@@ -4,7 +4,7 @@ title: "Sambal Goreng White Beans with Bacon"
 source: "https://pisangsusu.com/76-sambal-goreng-white-beans-with-bacon/"
 date_added: 2026-04-26
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: varken
 method: stoven
 servings: 4
@@ -28,10 +28,12 @@ tags:
   - makkelijk
   - winter
   - cuisine/indonesisch
-  - course/saus
+  - course/bijgerecht
 ---
 
 # Sambal Goreng White Beans with Bacon
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/76-sambal-goreng-white-beans-with-bacon/)
 
 > Een klassiek Indonesisch recept van Beb Vuyk voor sambal goreng met witte bonen en knapperig gebakken bacon. De bonen worden gestoofd in een aromatische kruidenpasta met kokosroom, tamarinde en citroengras, aangevuld met een vleugje tomatenpuree. Eenvoudig te bereiden en klaar in 40 minuten.
 

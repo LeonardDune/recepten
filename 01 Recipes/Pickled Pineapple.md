@@ -3,7 +3,7 @@ title: "Pickled Pineapple"
 source: "https://pisangsusu.com/pickled-pineapple/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: fruit
 method: bakken
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - ananas
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Pickled Pineapple
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pickled-pineapple/)
 
 > Zoetzure ingelegde ananas met chilipepers, gebaseerd op recept #421 uit Beb Vuyk's Groot Indonesisch Kookboek. Dit condiment is heerlijk als bijgerecht bij een uitgebreid Indonesisch diner of bij een eenvoudig varkensgerecht. De ananas heeft een paar dagen nodig om de smaken volledig te laten ontwikkelen.
 

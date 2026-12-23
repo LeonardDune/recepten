@@ -1,6 +1,6 @@
 ---
 title: "Knapperige Jicama Frietjes (Oven of Airfryer)"
-source: "https://www.bbcgoodfood.com/recipes/rock-cakes"
+source: "https://www.isabeleats.com/baked-jicama-fries/"
 date_added: 2026-06-20
 cuisine: mexicaans
 course: bijgerecht
@@ -33,6 +33,8 @@ tags:
 ---
 
 # Knapperige Jicama Frietjes (Oven of Airfryer)
+
+**Bron:** [Isabel Eats](https://www.isabeleats.com/baked-jicama-fries/)
 
 > Knapperige gebakken jicama frietjes gemaakt met slechts 5 ingrediënten. Een koolhydraatarme, keto-vriendelijke vervanger voor gewone frietjes, met instructies voor zowel de oven als de airfryer. Van buiten knapperig, van binnen zacht en vol smaak dankzij gerookt paprikapoeder en knoflook.
 

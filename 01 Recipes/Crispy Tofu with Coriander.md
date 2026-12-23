@@ -27,6 +27,8 @@ tags:
 
 # Crispy Tofu with Coriander
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/crispy-tofu-with-coriander/)
+
 > Krokante tofu met koriander is een heerlijk veganistisch Indonesisch recept. De tofu wordt gedompeld in een beslag van rijstmeel, knoflook, kemiri noten, ketumbar en verse koriander, en vervolgens goudbruin gebakken. Perfect als vleesvervanging of als bijgerecht bij rijst en sayur lodeh.
 
 ## Ingrediënten

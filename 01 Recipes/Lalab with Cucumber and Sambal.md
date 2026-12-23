@@ -3,7 +3,7 @@ title: "Lalab with Cucumber and Sambal"
 source: "https://pisangsusu.com/433-lalab-cucumber-sambal/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: koud bereid
 time_total: 10
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Lalab with Cucumber and Sambal
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/433-lalab-cucumber-sambal/)
 
 > Lalab is een eenvoudig Indonesisch gerecht van rauwe komkommer geserveerd met sambal. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek. De komkommer wordt gedoopt in sambal ulek of sambal terasi voor een heerlijke combinatie van fris en pittig. Het lekkerst met zeer jonge komkommers die nog geen zaadjes hebben.
 

@@ -1,9 +1,10 @@
 ---
 title: "Lasagne alla Norma (vegetarische aubergine lasagne)"
-source: "https://www.bbcgoodfood.com/recipes/bunuelos"
+source: "https://www.the-pasta-project.com/lasagna-alla-norma/"
 date_added: 2026-05-26
 tags:
   - recipe
+  - course/hoofdgerecht
   - vegetarisch
   - italiaans
   - siciliaans
@@ -28,6 +29,8 @@ tried: false
 ---
 
 # Lasagne alla Norma (vegetarische aubergine lasagne)
+
+**Bron:** [The Pasta Project](https://www.the-pasta-project.com/lasagna-alla-norma/)
 
 > Een heerlijke gebakken lasagne gebaseerd op het klassieke Siciliaanse recept pasta alla Norma uit Catania. Deze vleesloze lasagne combineert verse tomatensaus, gebakken aubergine en zoute ricotta salata met een romige ricottacrème en dunne eierpastavel. Perfect als zomers voor- of hoofdgerecht.
 

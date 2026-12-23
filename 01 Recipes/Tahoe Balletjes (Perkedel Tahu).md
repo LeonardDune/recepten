@@ -3,7 +3,7 @@ title: "Tahoe Balletjes (Perkedel Tahu)"
 source: "https://pisangsusu.com/tahoe-balletjes/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hapje
 main_ingredient: tofu en tempeh
 method: bakken
 time_total: 40
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Tahoe Balletjes (Perkedel Tahu)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tahoe-balletjes/)
 
 > Tahoe balletjes (perkedel tahu) is een vegetarisch Indonesisch recept gebaseerd op een recept van Beb Vuyk. Uitgeperste tahoe wordt gemengd met prei, peterselie, knoflook en kruiden, gebonden met paneermeel en ei, en gebakken tot knapperige balletjes. Geserveerd met zoete ketjap manis.
 

@@ -3,7 +3,7 @@ title: "Pandan Sponge Cake"
 source: "https://pisangsusu.com/pandan-sponge-cake/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: oven
 time_total: 70
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - pandan
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Pandan Sponge Cake
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pandan-sponge-cake/)
 
 > Een luchtige, botervrije Indonesische pandan sponge cake met een mooie groene kleur. Het geheim van deze cake is het zorgvuldig mengen van eiwit en eidooier, en het afkoelen van de cake ondersteboven zodat hij niet inzakt. De cake is heerlijk licht en veerkrachtig, en kan worden gegeten met poedersuiker, slagroom en vers fruit, of marshmallow meringue.
 

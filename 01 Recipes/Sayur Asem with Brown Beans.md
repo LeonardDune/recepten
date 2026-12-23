@@ -3,7 +3,7 @@ title: "Sayur Asem with Brown Beans"
 source: "https://pisangsusu.com/sayur-asem-with-brown-beans/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: peulvruchten
 method: stoven
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - sayur
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sayur Asem with Brown Beans
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sayur-asem-with-brown-beans/)
 
 > Sayur asem met bruine bonen is een Indonesisch gerecht afkomstig uit Bogor (voorheen Buitenzorg). Het is een smaakvolle soep/sayur gemaakt met bruine bonen, gehakt, tamarinde, sambal trassi en Javaanse suiker. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch kookboek.
 

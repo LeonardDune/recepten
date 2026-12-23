@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vis
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Gekruide Vis in Pakjes (Bebotok Ikan)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/237-gekruide-vis-in-pakjes-bebotok-ikan/)
 
 > Bebotok Ikan is een traditioneel Indonesisch gerecht waarbij gekruide kabeljauwfilets worden ingepakt in aluminiumfolie (of bananenblad) en gestoofd in een aromatische kruidenmix (boemboe) met santen. De vis wordt heerlijk mals en romig door de kokos, terwijl de djinten, ketoembar en asemwater een dieprijke smaak geven.
 

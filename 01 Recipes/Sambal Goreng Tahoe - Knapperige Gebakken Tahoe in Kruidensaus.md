@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - tahoe
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Sambal Goreng Tahoe - Knapperige Gebakken Tahoe in Kruidensaus
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-tahoe/)
 
 > Sambal Goreng Tahoe is een knapperige gebakken tahoe in een kruidige, pittige saus. Een perfect vegetarisch gerecht (als je de trassi weglaat) uit Beb Vuyk's Groot Indonesisch Kookboek. De tahoe wordt gemarineerd in tamarinde, gefrituurd en vervolgens opgewarmd in een aromatische kruidensaus met santen en ketjap.
 

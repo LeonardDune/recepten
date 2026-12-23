@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - bibimbap
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Koreaanse Bibimbap met Zalm en Ei
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/koreaanse-bibimbap/)
 
 > Koreaanse bibimbap is een beroemd rijstgerecht waarbij 'bibim' een mix van ingrediënten betekent en 'bap' rijst. Deze simpele versie wordt gemaakt met verse zalm, groenten en een rauw eigeel. Vlak voor het eten roer je alles door elkaar. Geserveerd met een pittige rode saus op basis van chili en gefermenteerde sojabonenpasta.
 

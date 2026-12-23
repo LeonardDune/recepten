@@ -3,7 +3,7 @@ title: "Martabak Telor - Indonesian Savory Crunchy Egg Snack"
 source: "https://pisangsusu.com/martabak-telor-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: ei
 method: frituren
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - straatvoedsel
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Martabak Telor - Indonesian Savory Crunchy Egg Snack
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/martabak-telor-2/)
 
 > Martabak Telor is een knapperig Indonesisch straatvoedselsnackje gemaakt van dunne loempiavellen gevuld met een gekruid mengsel van ei, gehakt, prei en ui. Dit recept gebruikt kant-en-klare loempiavellen als eenvoudig alternatief voor het traditioneel uitgerekte deeg. Perfect als feestelijk hapje voor kerst of oud en nieuw.
 

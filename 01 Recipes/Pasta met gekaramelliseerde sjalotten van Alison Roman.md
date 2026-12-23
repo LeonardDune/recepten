@@ -22,6 +22,8 @@ tags:
 
 # Pasta met gekaramelliseerde sjalotten van Alison Roman
 
+**Bron:** [Culy](https://www.culy.nl/recepten/alison-roman-sjalotten-pasta/)
+
 > De beroemde virale pasta van Alison Roman met diep gekaramelliseerde sjalotten, ansjovis en tomatenpuree. Een eenvoudig recept uit de voorraadkast dat wereldwijd miljoenen keren is gekookt. De ansjovis lost volledig op en geeft rijke umami, terwijl de tomatenpuree karamelliseert tot een diepe, kleverige saus.
 
 ## Ingrediënten

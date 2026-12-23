@@ -1,9 +1,9 @@
 ---
 title: "Aardbei Chiffon Shortcake, Geperfectioneerd"
-source: "https://www.culy.nl/recepten/caponata-recept-aubergine-toscanini/"
+source: "https://smittenkitchen.com/2026/06/strawberry-chiffon-shortcake-perfected/"
 date_added: 2026-06-19
 cuisine: amerikaans
-course: nagerecht
+course: taart
 main_ingredient: fruit
 method: oven
 servings: 10-12
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/amerikaans
-  - course/nagerecht
+  - course/taart
   - zomer
   - aardbeien
   - chiffon cake
@@ -29,6 +29,8 @@ tags:
 ---
 
 # Aardbei Chiffon Shortcake, Geperfectioneerd
+
+**Bron:** [Smitten Kitchen](https://smittenkitchen.com/2026/06/strawberry-chiffon-shortcake-perfected/)
 
 > Een vereenvoudigde en verbeterde versie van de klassieke aardbei chiffon shortcake uit 2007. Deze luchtige, melt-in-your-mouth zomertaart bestaat uit vier dunne chiffon cakelagen gevuld met gestabiliseerde slagroom en verse aardbeien. Dankzij slimme aanpassingen — gewone bloem, gewone suiker, een gelijk aantal eieren en geen wijnsteen — is dit recept veel toegankelijker geworden zonder in te leveren op het resultaat.
 

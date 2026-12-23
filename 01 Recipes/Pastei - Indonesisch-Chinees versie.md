@@ -3,7 +3,7 @@ title: "Pastei | Indonesisch-Chinees versie"
 source: "https://pisangsusu.com/pastei-chinees-indonesisch-versie/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: varken
 method: oven
 time_total: 50
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - aardappel
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Pastei | Indonesisch-Chinees versie
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pastei-chinees-indonesisch-versie/)
 
 > Een Indonesisch-Chinese pastei uit Beb Vuyk's Groot Indonesisch Kookboek (recept #460, pagina 370). De pastei bevat bijzondere ingrediënten zoals koeping tikoes (muizenoortjes, een soort gedroogde paddestoel) en sedep malam (gedroogde bloemen van de tuberoos). De vulling van saucijsjes, groenten en paddenstoelen wordt afgedekt met een laag aardappelpuree en paneermeel en in de oven gebakken tot een knapperig korstje.
 

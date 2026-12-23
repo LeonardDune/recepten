@@ -1,9 +1,11 @@
 ---
 title: "Exclusieve weekendrecepten collectie"
-source: "https://www.culy.nl/recepten/poulet-de-bastogne-gebraden-kip-bijdendijk/"
+source:
 date_added: 2026-06-01
+course: artikel
 tags:
   - recipe
+  - course/artikel
   - weekend
   - exclusief
   - gebraad
@@ -16,6 +18,8 @@ status: processed
 ---
 
 # Exclusieve weekendrecepten collectie
+
+**Bron:** onbekend
 
 > Een collectie van 123 exclusieve weekendrecepten van Good Food, waaronder stevige gebraadstukken, ontspannen brunchfavorieten en onweerstaanbare desserts die de extra moeite waard zijn. De recepten variëren van hartige hoofdgerechten tot zoete desserts en zijn geschikt voor een gezellig weekend.
 

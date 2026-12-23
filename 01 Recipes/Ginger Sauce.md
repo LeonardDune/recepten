@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - gember
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Ginger Sauce
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/ginger-sauce/)
 
 > Een eenvoudige Indonesische gembersaus klaar in 30 minuten, perfect voor bij vlees van de barbecue, maar ook heerlijk over krokant gebakken tempé, tofu of eieren. Het recept is gebaseerd op recept #481 uit het Groot Indonesisch Kookboek van Beb Vuyk.
 

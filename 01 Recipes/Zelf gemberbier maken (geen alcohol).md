@@ -3,7 +3,7 @@ title: "Zelf gemberbier maken (geen alcohol)"
 source: "https://pisangsusu.com/gemberbier-maken/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: drankje
 main_ingredient: fruit
 method: koken
 time_total: 720
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/drankje
   - indonesisch
   - beb-vuyk
   - gemberbier
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Zelf gemberbier maken (geen alcohol)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/gemberbier-maken/)
 
 > Een simpel recept voor zelfgemaakt gemberbier zonder alcohol, klaar in 24 uur. De smaak is verrukkelijk sterk en fris. Belangrijk: gebruik een plastic fles, want een glazen fles kan knappen door de hoge druk die door de gist wordt opgebouwd.
 

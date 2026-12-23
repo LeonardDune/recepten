@@ -33,6 +33,8 @@ tags:
 
 # Eenvoudige zoet-zure saus van verse tomaten
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/eenvoudige-zoet-zure-saus/)
+
 > Een super simpele en verse zoet-zure saus op basis van verse tomaten, lomboks en tamarinde. Zonder olie of vet, lekker licht en perfect als dipsaus bij snacks of bij de BBQ. Gebaseerd op recept #473 uit Beb Vuyk's Groot Indonesisch kookboek.
 
 ## Ingrediënten

@@ -25,6 +25,8 @@ tags:
 
 # Chinese Soy-Vinegar Sauce
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/chinese-soy-vinegar-sauce/)
+
 > Een eenvoudige Chinese soja-azijnsaus die in slechts 3 minuten klaar is. De saus is gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek en maakt komkommer, tomaten of taugé direct bijzonder. Ondanks de simpele ingrediënten heeft de saus een complexe smaak door de combinatie van zoet, zout en zuur.
 
 ## Ingrediënten

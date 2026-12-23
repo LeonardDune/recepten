@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - aubergine
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Semur Terong (Semur of Eggplant)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/457-smoor-with-aubergines-or-egg-plant/)
 
 > Semur Terong is een eenvoudige Indonesische groenteroerbak met aubergine, gestoofde in een licht zure en licht pittige bouillon met sojasaus en citroensap. Het recept is afkomstig uit het Groot Indonesisch Kookboek van Beb Vuyk. Heerlijk als bijgerecht bij witte rijst en een vleesgerecht.
 

@@ -3,7 +3,7 @@ title: "Gekookte Noodles (Klassieke Methode)"
 source: "https://pisangsusu.com/488-boil-noodles/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: deeg en basis
 main_ingredient: noedels
 method: koken
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/deeg-en-basis
   - indonesisch
   - beb-vuyk
   - noodles
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Gekookte Noodles (Klassieke Methode)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/488-boil-noodles/)
 
 > Een klassieke methode voor het koken van noodles, gebaseerd op het recept van Beb Vuyk uit haar Groot Indonesisch Kookboek (1973). Met handige tips voor het beste resultaat: voeg de noodles langzaam toe, trek ze uit elkaar tijdens het koken en spoel ze direct af met koud water om kleven te voorkomen.
 

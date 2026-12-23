@@ -1,6 +1,6 @@
 ---
 title: "Carne Asada Vampiro Taco's"
-source: "https://italianfoodforever.com/2026/05/grilled-vegetable-salad-with-goat-cheese-crumbles/"
+source: "https://www.isabeleats.com/vampiro-tacos/"
 date_added: 2026-05-20
 status: processed
 cuisine: mexicaans
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Carne Asada Vampiro Taco's
+
+**Bron:** [Isabel Eats](https://www.isabeleats.com/vampiro-tacos/)
 
 > Vampiro taco's, ook wel bekend als volcanes, zijn knapperige maïstortilla's belegd met gesmolten kaas en toppings zoals carne asada, salsa verde en guacamole. Ze zijn een kruising tussen een straattaco, een tostada en een quesadilla, en zijn een geliefd straatgerecht uit de Mexicaanse staat Sinaloa.
 

@@ -27,6 +27,8 @@ tags:
 
 # Chili Salsa with Red and Green Peppers (Sambal of Red and Green Lomboks)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/chili-salsa-red-green-peppers/)
+
 > Een authentiek Indonesisch sambalrecept met rode en groene lomboks, gekookt met trassiwater. Deze sambal lijkt op sambal trassi maar wordt bereid met trassiwater, waardoor hij lang sudderen kan en maandenlang buiten de koelkast bewaard kan worden. Ideaal om groente- of visgerechten mee op te peppen.
 
 ## Ingrediënten

@@ -3,11 +3,12 @@ title: "Indonesian Barbecue Recipes (Pepesan & Saté Lilit)"
 source: "https://pisangsusu.com/indonesian-barbecue-recipes/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: artikel
 rating:
 tried: false
 tags:
   - recipe
+  - course/artikel
   - indonesisch
   - beb-vuyk
   - barbecue
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Indonesian Barbecue Recipes (Pepesan & Saté Lilit)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/indonesian-barbecue-recipes/)
 
 > Een Indonesische barbecue-inspiratie met twee hoofdrecepten: pepesan (zalm in bananenblad op de BBQ) en saté lilit (gehaktspiesjes op citroengras). Inclusief tips voor marinades met sojasaus, knoflook, gember en Chinese sherry voor extra umami en diepte van smaak.
 

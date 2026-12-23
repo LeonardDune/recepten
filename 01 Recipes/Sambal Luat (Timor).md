@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Luat (Timor)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-luat-timor-chili-salsa/)
 
 > Sambal Luat is een authentieke Indonesische chilisalsa uit Timor. De sambal is licht zoet door de suiker en fris door het citroensap. De groene kleur komt van verse bieslook die op het laatste moment door de sambal wordt gemengd. Het recept is gebaseerd op het Groot Indonesisch kookboek van Beb Vuyk. De sambal kan maandenlang worden bewaard in een vacuüm afgesloten, gesteriliseerde pot.
 

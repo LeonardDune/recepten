@@ -1,6 +1,6 @@
 ---
 title: "Buffelmelk Mozzarella & Burrata Pizza"
-source: "https://www.culy.nl/recepten/zobo-hibiscusthee/"
+source: "https://italianfoodforever.com/2026/05/buffalo-mozzarella-burrata-pizza/"
 date_added: 2026-05-17
 status: processed
 cuisine: italiaans
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Buffelmelk Mozzarella & Burrata Pizza
+
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/2026/05/buffalo-mozzarella-burrata-pizza/)
 
 > Een eenvoudige maar bijzondere Margherita-pizza met verse tomatensaus, buffelmelk mozzarella en verse basilicum, afgewerkt met romige burrata die direct na het bakken over de hete pizza wordt gelepeld. De warmte van de pizza verwarmt de burrata zonder hem echt te koken, waardoor een heerlijk romige, kaasachtige topping ontstaat.
 

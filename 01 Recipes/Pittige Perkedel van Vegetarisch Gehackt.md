@@ -3,7 +3,7 @@ title: "Pittige Perkedel van Vegetarisch Gehackt"
 source: "https://pisangsusu.com/vegetarische-perkedel/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hapje
 main_ingredient: aardappel
 method: bakken
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Pittige Perkedel van Vegetarisch Gehackt
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/vegetarische-perkedel/)
 
 > Pittige vegetarische perkedel gemaakt van vegetarisch gehackt en zoete aardappel, gekruid met nootmuskaat en ketjap. Een heerlijk Indisch bijgerecht dat perfect past bij pandanrijst, sajoer en sambal.
 

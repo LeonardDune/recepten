@@ -3,7 +3,7 @@ title: "Pisang Goreng Cheese (Pisang Goreng Keju)"
 source: "https://pisangsusu.com/pisang-goreng-cheese/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: fruit
 method: frituren
 time_total: 20
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - bananen
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Pisang Goreng Cheese (Pisang Goreng Keju)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pisang-goreng-cheese/)
 
 > Pisang Goreng Cheese (Pisang Goreng Keju) zijn Indonesische bananenfritters met kaas. Het klinkt misschien vreemd, maar de combinatie van zoet en hartig is heerlijk: het zout van de kaas versterkt de zoetheid van het beslag en de banaan. Het recept is gebaseerd op 'smeerproppen' uit Beb Vuyk's Groot Indonesisch Kookboek en kan worden gemaakt met verschillende soorten kaas zoals Hollandse kaas, geitenkaas of Noorse bruine kaas.
 

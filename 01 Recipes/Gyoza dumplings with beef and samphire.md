@@ -3,7 +3,7 @@ title: "Gyoza dumplings with beef and samphire"
 source: "https://pisangsusu.com/gyoza-dumplings-with/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: rund
 method: stomen
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - gyoza
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Gyoza dumplings with beef and samphire
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/gyoza-dumplings-with/)
 
 > Zelfgemaakte Japanse gyoza dumplings gevuld met een smaakvolle combinatie van gehakt rundvlees, garnalen en zeekraal. Het deeg wordt eerst kort gebakken voor een goudbruine onderkant en vervolgens gestoomd voor een perfecte textuur. Een heerlijke snack of ontbijt met een vleugje zee dankzij de zeekraal.
 

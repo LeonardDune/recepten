@@ -27,6 +27,8 @@ tags:
 
 # Black bean chilli fries with pickled red onion, feta & lime
 
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/black-bean-chilli-fries-with-pickled-red-onion-feta-lime)
+
 > Een voedzame maar toch verwennerij-achtige doordeweekse maaltijd van knapperige zoete aardappelfrietjes belegd met een rijke zwarte bonen chili, romige feta, ingelegde rode uien en verse koriander. Pas de kruidigheid aan naar smaak.
 
 ## Ingrediënten

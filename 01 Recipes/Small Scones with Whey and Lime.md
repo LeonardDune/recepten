@@ -3,7 +3,7 @@ title: "Small Scones with Whey and Lime"
 source: "https://pisangsusu.com/small-scones-with-whey-and-lime/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: ontbijt
+course: cake en gebak
 main_ingredient: fruit
 method: oven
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - scones
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Small Scones with Whey and Lime
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/small-scones-with-whey-and-lime/)
 
 > Luchtige kleine scones gemaakt met wei van zelfgemaakte yoghurt en limoensap. Een eenvoudig recept dat in 30 minuten klaar is en perfect is als ontbijt of bij de thee. De wei zorgt voor de benodigde zuurgraad in het deeg, als alternatief voor de traditionele karnemelk.
 

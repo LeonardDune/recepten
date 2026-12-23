@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - tempé
@@ -32,6 +33,8 @@ status: processed
 ---
 
 # Knapperige Tempé Mie met Petehbonen
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/knapperige-tempe-mie/)
 
 > Een snel en gezond gerecht met knapperig gefrituurde tempé in tempurabeslag, Japanse mie (Cha Soba en Somen), roergebakken prei, knoflook en stinkboontjes (petehbonen). Een heerlijke combinatie van Indonesische en Japanse smaken.
 

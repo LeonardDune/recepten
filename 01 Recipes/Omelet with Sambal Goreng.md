@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - omelet
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Omelet with Sambal Goreng
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/omelet-with-sambal-goreng/)
 
 > Een omelet gevuld met sambal goreng, ideaal als restjesrecept. Snel klaar in 20 minuten en perfect als vegetarisch avondmaal. De omelet wordt gevuld met sambal goreng naar keuze, opgerold en in diagonale reepjes gesneden. Lekker geserveerd met witte rijst en extra sambal.
 

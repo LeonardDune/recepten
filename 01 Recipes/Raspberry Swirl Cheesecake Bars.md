@@ -1,9 +1,9 @@
 ---
 title: "Raspberry Swirl Cheesecake Bars"
-source: "https://www.bbcgoodfood.com/recipes/piri-piri-chicken-sweet-potato-fry-traybake"
+source: "https://smittenkitchen.com/2026/05/raspberry-swirl-cheesecake-bars/"
 date_added: 2026-05-08
 cuisine: internationaal
-course: dessert
+course: taart
 main_ingredient: fruit
 method: oven
 time_total: 85
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/taart
   - cheesecake
   - framboos
   - bars
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Raspberry Swirl Cheesecake Bars
+
+**Bron:** [Smitten Kitchen](https://smittenkitchen.com/2026/05/raspberry-swirl-cheesecake-bars/)
 
 > Romige, licht citroensmaak cheesecake bars met een knapperige graham cracker korst en een prachtige frambozenwerveling. Eenvoudig te maken en perfect voor picknicks, potlucks of feestjes.
 

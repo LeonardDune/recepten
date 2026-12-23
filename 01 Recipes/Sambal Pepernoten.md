@@ -3,7 +3,7 @@ title: "Sambal Pepernoten"
 source: "https://pisangsusu.com/sambalpepernoten/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: koekjes
 main_ingredient: bloem en deeg
 method: oven
 time_total: 55
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/koekjes
   - indonesisch
   - beb-vuyk
   - sinterklaas
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Sambal Pepernoten
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambalpepernoten/)
 
 > Pittige sambal pepernoten met een kick van chilipoeder. De smaak start zoet en hartig door de specerijen en eindigt met een aangename pittigheid. Perfect als Sinterklaas traktatie.
 

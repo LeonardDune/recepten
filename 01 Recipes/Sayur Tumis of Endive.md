@@ -33,6 +33,8 @@ tags:
 
 # Sayur Tumis of Endive
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/96-sajoer-toemis-endive/)
+
 > Een klassiek Nederlands-Indonesisch bijgerecht van Beb Vuyk. De andijvie wordt kort roergebakken met kruiden en specerijen, waardoor de bittere ondertoon verdwijnt en een licht gekruid, zout groentegerecht ontstaat. Niet te lang koken zodat de andijvie knapperig blijft.
 
 ## Ingrediënten

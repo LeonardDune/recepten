@@ -3,11 +3,12 @@ title: "Upcycle Food Scraps"
 source: "https://pisangsusu.com/upcycle-food-scraps/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: artikel
 rating:
 tried: false
 tags:
   - recipe
+  - course/artikel
   - indonesisch
   - beb-vuyk
   - upcycling
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Upcycle Food Scraps
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/upcycle-food-scraps/)
 
 > Een handleiding voor het hergebruiken van groente- en kruidenresten zoals sla, gember, citroengras, lente-ui en basilicum. Door de onderkanten van deze groenten en kruiden opnieuw te planten in vochtige aarde op een lichte vensterbank, kun je ze laten hergroeien voor hergebruik in de keuken.
 

@@ -29,6 +29,8 @@ tags:
 
 # Yam porridge
 
+**Bron:** [Culy](https://www.culy.nl/recepten/yam-porridge/)
+
 > Een makkelijk Nigeriaans eenpansgerecht vol comfort en smaak. Stukken yam worden gekookt in een rijke saus van tomatenpuree, bouillon, gedroogde vis en palmolie, samen met mals lamsvlees. Een deel van de yam wordt fijngeprakt tot een smeuïge puree terwijl de rest heel blijft. Afgewerkt met spinazie is dit een voedzaam gerecht rechtstreeks uit de Nigeriaanse keuken.
 
 ## Ingrediënten

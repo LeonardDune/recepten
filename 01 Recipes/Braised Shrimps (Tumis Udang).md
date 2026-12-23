@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/braised-shrimps-toemis-oedang/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: bijgerecht
+course: hoofdgerecht
 main_ingredient: garnalen
 method: wokken
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/bijgerecht
+  - course/hoofdgerecht
   - garnalen
   - snel
   - pittig
@@ -25,6 +25,8 @@ tags:
 ---
 
 # Braised Shrimps (Tumis Udang)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/braised-shrimps-toemis-oedang/)
 
 > Tumis Udang is een snel Indonesisch gerecht van gestoofde garnalen met tomaat, ui en sambal terasi. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek. De tomaat en ui geven zoetheid aan het gerecht, terwijl de sambal terasi voor pittige diepte zorgt. Heerlijk als bijgerecht.
 

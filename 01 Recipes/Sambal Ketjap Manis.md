@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Ketjap Manis
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-ketjap-manis/)
 
 > Een zelfgemaakte sambal ketjap manis op basis van sambal ui, gebakken in de pan en afgemaakt met zoete ketjap en limoensap. De combinatie van zoete ketjap en hete pepers zorgt voor een saus die eerst zoet smaakt en daarna heerlijk pittig wordt. De limoen brengt alle smaken in balans.
 

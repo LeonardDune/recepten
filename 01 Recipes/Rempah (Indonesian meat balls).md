@@ -3,7 +3,7 @@ title: "Rempah (Indonesian meat balls)"
 source: "https://pisangsusu.com/181-rempah-indonesian-meat-balls/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: bijgerecht
+course: hapje
 main_ingredient: gehakt
 method: stoven
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - gehaktballetjes
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Rempah (Indonesian meat balls)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/181-rempah-indonesian-meat-balls/)
 
 > Rempah zijn Indonesische gehaktballetjes waarbij kokosrasp en komijn (jinten) de balletjes hun bijzondere smaak en textuur geven. Lekker als kleine hapjes, klaar in 30 minuten.
 

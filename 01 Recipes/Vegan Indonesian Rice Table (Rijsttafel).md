@@ -3,11 +3,12 @@ title: "Vegan Indonesian Rice Table (Rijsttafel)"
 source: "https://pisangsusu.com/vegan-indonesian-rice-table/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: artikel
 rating:
 tried: false
 tags:
   - recipe
+  - course/artikel
   - indonesisch
   - beb-vuyk
   - vegan
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Vegan Indonesian Rice Table (Rijsttafel)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/vegan-indonesian-rice-table/)
 
 > Een uitgebreide veganistische Indonesische rijsttafel bestaande uit 17 gerechten, samengesteld voor 40 personen. De rijsttafel is opgebouwd rondom usih of tempé en bevat een zorgvuldige balans van kleuren (wit, zwart, geel, rood, groen) en smaken. Trassi wordt vervangen door taotjo voor een veganistische umami-kick.
 

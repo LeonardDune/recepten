@@ -1,6 +1,6 @@
 ---
 title: "Mexicaanse straatmaïssalade"
-source: "https://www.bbcgoodfood.com/recipes/enchilada-casserole"
+source: "https://www.bbcgoodfood.com/recipes/mexican-street-corn-salad"
 date_added: 2026-05-27
 status: processed
 cuisine: Mexicaans
@@ -26,6 +26,8 @@ tags:
 ---
 
 # Mexicaanse straatmaïssalade
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/mexican-street-corn-salad)
 
 > Geniet van alle smaken van Mexicaanse maïs van de kolf in deze salade (ook wel esquites genoemd). Gegrilde maïs wordt van de kolf gesneden en gemengd met pittige limoen, chili en zoute kaas.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - sambal goreng
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Sambal Goreng van Vlees
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-vlees/)
 
 > Een klassiek Indonesisch basisrecept voor sambal goreng van vlees, gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek. Smeuïg door de kokos, pittig door de sambal en lekker fris door citroengras, citroenblaadjes en tamarinde. Het zuur zorgt ook voor extra mals vlees. Klaar in 40 minuten en geschikt voor elk soort vlees.
 

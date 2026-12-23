@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - ei
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Sambal Goreng Omelet (Dadar)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-omelet/)
 
 > Sambal Goreng Omelet (Dadar) is an Indonesian dish based on the classic egg sambal goreng, but made with a rolled omelet cut into strips instead of whole eggs. The spiced coconut sauce is poured over the omelet rather than simmering the egg in it. Without trassi it is also a delicious vegetarian dish.
 

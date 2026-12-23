@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - omelet
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Indonesian Omelet with Crab
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/indonesian-omelet-with-crab/)
 
 > Een Indonesische omelet met krab (of Hollandse garnalen als alternatief), op smaak gebracht met gemberpoeder en selderij. Gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. De omelet wordt opgerold en in reepjes gesneden, geserveerd met chilisaus.
 

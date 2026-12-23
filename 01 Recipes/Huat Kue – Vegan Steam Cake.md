@@ -3,7 +3,7 @@ title: "Huat Kue – Vegan Steam Cake"
 source: "https://pisangsusu.com/huat-kue-vegan-steam-cake/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: cake en gebak
 main_ingredient: chocolade
 method: stomen
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - vegan
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Huat Kue – Vegan Steam Cake
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/huat-kue-vegan-steam-cake/)
 
 > Huat Kue is een traditionele Chinese gestoomde cake die gegeten wordt met Chinees Nieuwjaar. Dit veganistische recept is verrijkt met kokosmelk en pure chocolade voor een romige smaak. Dankzij rijstmeel rijzen de cakejes snel op en bloeien ze open als bloemen na 12 minuten stomen. Klaar in slechts 20 minuten.
 

@@ -1,9 +1,9 @@
 ---
 title: "Confit Knoflook"
-source: "https://www.culy.nl/recepten/bruschetta-recept-toscanini/"
+source:
 date_added: 2026-06-23
 cuisine: mediterraan
-course: bijgerecht
+course: inmaak
 main_ingredient: specerijen
 method: oven
 servings: 2
@@ -27,10 +27,12 @@ tags:
   - olijfolie
   - mediterraan
   - cuisine/mediterraan
-  - course/bijgerecht
+  - course/inmaak
 ---
 
 # Confit Knoflook
+
+**Bron:** onbekend
 
 > Confit knoflook is ontzettend veelzijdig – smeer het door knoflookboter, pastasauzen, over vlees en vis, of gewoon op goed brood. Gebruik de knoflookachtige, kruidige olie in dressings en marinades of als finishing touch over gerechten.
 

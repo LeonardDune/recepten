@@ -3,7 +3,7 @@ title: "Pandan Custard Dumplings (Nai Wong Bao)"
 source: "https://pisangsusu.com/pandan-custard-dumplings-nai-wong-bao-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: bloem en deeg
 method: stomen
 time_total: 110
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - pandan
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Pandan Custard Dumplings (Nai Wong Bao)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pandan-custard-dumplings-nai-wong-bao-2/)
 
 > Nai Wong Bao zijn zachte gestoomde broodjes gevuld met zelfgemaakte pandancustard. Het deeg is luchtig en licht door de combinatie van gist, bakpoeder en kokosmelk. De pandancustard geeft een heerlijk groene kleur en een aromatische smaak. Perfect als snack of dessert na een dim sum maaltijd.
 

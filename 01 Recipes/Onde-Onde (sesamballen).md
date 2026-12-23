@@ -3,7 +3,7 @@ title: "Onde-Onde (sesamballen)"
 source: "https://pisangsusu.com/onde-onde/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: nagerecht
 main_ingredient: bloem en deeg
 method: frituren
 time_total: 350
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/nagerecht
   - indonesisch
   - beb-vuyk
   - mungbonen
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Onde-Onde (sesamballen)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/onde-onde/)
 
 > Onde-Onde zijn krokante sesamballen gemaakt van kleefrijstmeel, gevuld met een zoete groene bonenpasta van mungbonen. Dit klassieke Aziatische hapje is van oorsprong Chinees en is populair in heel Zuid-Oost-Azië. De balletjes worden gefrituurd tot ze goudbruin en knapperig zijn van buiten, met een zachte, zoete vulling van binnen.
 

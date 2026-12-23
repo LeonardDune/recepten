@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Kalio with Chicken (Kalio Ajam – Padang)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/kalio-with-chicken/)
 
 > Kalio met kip is een sappig kipgerecht uit Padang, Sumatra, bereid in een licht pittige kokossaus. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Cookbook. De romige en licht kruidige kokossaus maakt dit gerecht heerlijk. Ideaal geserveerd met witte rijst.
 

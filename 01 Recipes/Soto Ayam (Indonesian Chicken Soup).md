@@ -4,7 +4,7 @@ title: "Soto Ayam (Indonesian Chicken Soup)"
 source:
 date_added: 2026-04-25
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: kip
 method: stoven
 servings: 4
@@ -25,10 +25,12 @@ tags:
   - glutenvrij
   - lactosevrij
   - cuisine/indonesisch
-  - course/soep
+  - course/voorgerecht
 ---
 
 # Soto Ayam (Indonesian Chicken Soup)
+
+**Bron:** onbekend
 
 > Soto Ayam is een verse, zoute Indonesische kippensoep met een typische geur zoals in oma's keuken. Het recept is gebaseerd op het originele recept van Beb Vuyk uit het Groot Indonesisch Kookboek. De soep wordt geserveerd met noedels, taugé, eieren, aardappelen en verse kruiden.
 

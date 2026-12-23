@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/spicy-egg-recipe/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: bijgerecht
+course: hoofdgerecht
 main_ingredient: ei
 method: stoven
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/bijgerecht
+  - course/hoofdgerecht
   - vegetarisch
   - eieren
   - sambal
@@ -25,6 +25,8 @@ tags:
 ---
 
 # Belado with Eggs
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/spicy-egg-recipe/)
 
 > Belado with Eggs is een eenvoudig en snel Indonesisch recept waarbij hardgekookte eieren worden gesauteerd in een pittige tomatensaus met ui, knoflook en sambal. Het gerecht is vegetarisch, klaar in 20 minuten en kan naar wens pittiger of milder worden gemaakt.
 

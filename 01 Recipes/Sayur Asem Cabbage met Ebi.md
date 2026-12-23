@@ -3,7 +3,7 @@ title: "Sayur Asem Cabbage met Ebi"
 source: "https://pisangsusu.com/sayur-asem-cabbage/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: garnalen
 method: stoven
 time_total: 90
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - sayur
@@ -31,6 +32,8 @@ status: processed
 ---
 
 # Sayur Asem Cabbage met Ebi
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sayur-asem-cabbage/)
 
 > Sayur Asem Kool is een Indonesische groenteschotel met ebi (gedroogde garnalen) die een intense garnalensmak geeft aan het gerecht. De kool wordt gekookt in een aromatische bouillon met asemwater, sambal terasi, laos en Javaanse suiker. Het gerecht is klaar in ongeveer 20 minuten en heeft een heerlijk sterke, zure en pittige smaak. Optioneel kunnen tomaten en Coleus Amboinicus (Cubaanse oregano) worden toegevoegd voor extra kleur en smaak.
 

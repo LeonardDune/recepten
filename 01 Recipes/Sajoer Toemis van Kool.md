@@ -3,7 +3,7 @@ title: "Sajoer Toemis van Kool"
 source: "https://pisangsusu.com/sajoer-toemis-kool/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: stoven
 time_total: 15
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - indisch
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Sajoer Toemis van Kool
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sajoer-toemis-kool/)
 
 > Een klassiek Indisch recept van Beb Vuyk voor geroerbakte kool met sambal trassi en laoswortel. Snel klaar in 15 minuten en perfect als bijgerecht bij witte rijst. De sambal trassi en laos geven dit eenvoudige groentegerecht een typisch Indische smaak.
 

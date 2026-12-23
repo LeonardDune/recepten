@@ -3,7 +3,7 @@ title: "Appelcrumble"
 source: "Bakbijbel – Rutger van den Broek (Carrera Culinair), p. 412"
 date_added: 2026-11-27
 cuisine: brits
-course: dessert
+course: nagerecht
 main_ingredient: fruit
 method: oven
 servings: 4-6
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/brits
-  - course/dessert
+  - course/nagerecht
   - dessert
   - crumble
   - appel
@@ -31,6 +31,8 @@ status: processed
 ---
 
 # Appelcrumble
+
+**Bron:** Bakbijbel – Rutger van den Broek (Carrera Culinair), p. 412
 
 > Basisrecept: appelvulling met rozijnen, kaneel en custardpoeder onder een krokante kruimellaag van bruine suiker, havermout en amandelschaafsel. Weinig werk, in drie kwartier klaar.
 

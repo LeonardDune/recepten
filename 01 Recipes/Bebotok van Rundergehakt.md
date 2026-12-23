@@ -28,6 +28,8 @@ tags:
 
 # Bebotok van Rundergehakt
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/bebotok-rund/)
+
 > Bebotok is een klassiek Indonesisch gerecht uit het kookboek van Beb Vuyk. Rundergehakt wordt gekruid met een aromatische boemboe van uien, knoflook, sambal terasi, ketoembar, djinten, kemiries en kentjoer, gemengd met tamarinde en vervolgens in aluminiumfolie pakjes gestoomd met santen. Door het stomen blijven de sappen en de romige kokossmaak goed bewaard.
 
 ## Ingrediënten

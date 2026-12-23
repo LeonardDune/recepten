@@ -3,7 +3,7 @@ title: "Gestoofde Garnalen (Toemis Oedang)"
 source: "https://pisangsusu.com/261-gestoofde-garnalen-toemis-oedang/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: bijgerecht
+course: hoofdgerecht
 main_ingredient: garnalen
 method: stoven
 time_total: 45
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - garnalen
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Gestoofde Garnalen (Toemis Oedang)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/261-gestoofde-garnalen-toemis-oedang/)
 
 > Gestoofde garnalen (Toemis Oedang) is een snel en klassiek Indonesisch gerecht uit Beb Vuyk's Groot Indonesisch Kookboek. De combinatie van tomaat, ui en sambal terasi geeft het gerecht een zoetige en licht pittige smaak, afgerond met verse basilicum.
 

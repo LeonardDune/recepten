@@ -3,7 +3,7 @@ title: "Roti Kukus die altijd lukt"
 source: "https://pisangsusu.com/roti-kukus-die-altijd-lukt/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: stomen
 time_total: 60
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - indisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Roti Kukus die altijd lukt
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/roti-kukus-die-altijd-lukt/)
 
 > Roti kukus is een traditionele Indische stoomcake, luchtig en zacht van structuur. Dit beproefde familierecept garandeert een perfect gerezen cake dankzij het gebruik van een vergiet met veel gaatjes. Heerlijk warm gegeten met roomboter, maar ook de volgende dag nog uitstekend als ontbijtplakje.
 

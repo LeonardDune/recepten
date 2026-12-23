@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Gulai Telor II (Aceh)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/327-gulai-telor-ii-aceh/)
 
 > Gulai Telor is een klassiek Indonesisch (Aceh) gerecht waarbij eieren worden gepocheerd in een pittige, zure saus op basis van tamarinde en citroensap. Het gerecht is vegetarisch en staat bekend om zijn verrassend lekkere zure smaak die goed in balans is.
 

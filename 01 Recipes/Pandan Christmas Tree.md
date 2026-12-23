@@ -4,7 +4,7 @@ title: "Pandan Christmas Tree"
 source:
 date_added: 2026-04-25
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: oven
 servings: 4
@@ -26,10 +26,12 @@ tags:
   - aziatisch
   - feestelijk
   - cuisine/indonesisch
-  - course/dessert
+  - course/cake-en-gebak
 ---
 
 # Pandan Christmas Tree
+
+**Bron:** onbekend
 
 > Een prachtige eetbare kerstboom gemaakt van pandan meringue schijven, opgestapeld van groot naar klein en bestrooid met poedersuiker. Pandan geeft de meringue een unieke smaak en een lichtgroene kleur. Dit glutenvrije dessert is een echte blikvanger op de kersttafel en kan een week van tevoren worden bereid.
 

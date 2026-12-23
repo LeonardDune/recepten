@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Goang with Kencur
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goang-with-kencur/)
 
 > Sambal Goang is een pittige Indonesische chili salsa gemaakt met rawit en Madame-jeanette pepers, knoflook en kencur. De sambal wordt afgemaakt met hete olie die erover gegoten wordt, zodat de smaken goed samensmelten. Perfect als basis voor een bumbu of als bijgerecht bij vis of groenten.
 

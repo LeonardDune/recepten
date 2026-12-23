@@ -3,7 +3,7 @@ title: "Japanese Carrot Gazpacho"
 source: "https://pisangsusu.com/cold-carrot-soup/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: groente
 method: koud bereid
 time_total: 20
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - koud
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Japanese Carrot Gazpacho
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/cold-carrot-soup/)
 
 > Een eenvoudige en verfrissende koude wortelsoep geïnspireerd op de Japanse keuken, vergelijkbaar met gazpacho maar zoeter en romiger. Gebaseerd op een recept van chef Rika Yukimasa van het NHK-programma 'Dining with the Chef'. Perfect als voorgerecht, lunch of bijgerecht.
 

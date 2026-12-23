@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - knoflook
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Mulgalgal - Lamb Stew with Garlic
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/mulgalgal-lamb-stew-with-garlic/)
 
 > Mulgalgal is een eenvoudig en puur Indonesisch vleesgerecht van lams- of kalfsvlees met veel knoflook, citroensap en zwarte peper. Het pure vlees komt volledig tot zijn recht en maakt het gerecht romig en smaakvol.
 

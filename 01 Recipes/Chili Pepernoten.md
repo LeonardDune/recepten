@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/chili-pepernoten-dutch-sinterklaas-spicy-cookie/
 date_added: 2026-04-27
 status: processed
 cuisine: westers
-course: koekje
+course: koekjes
 main_ingredient: bloem en deeg
 method: oven
 servings: 30
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/westers
-  - course/koekje
+  - course/koekjes
   - sinterklaas
   - pepernoten
   - chili
@@ -26,6 +26,8 @@ tags:
 ---
 
 # Chili Pepernoten
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/chili-pepernoten-dutch-sinterklaas-spicy-cookie/)
 
 > Chili Pepernoten zijn een pittige variant op de traditionele Nederlandse Sinterklaas lekkernij. De pepernoten zijn gemaakt met klassieke speculaaskruiden aangevuld met chilipoeder voor een extra kick. Het deeg wordt bij voorkeur een nacht in de koelkast bewaard zodat de kruiden goed intrekken.
 

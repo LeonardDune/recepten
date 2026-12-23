@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Kip met Santensaus (Petjel Ajam)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/298-kip-met-santensaus-petjel-ajam/)
 
 > Petjel Ajam is een klassiek Indisch gerecht waarbij kip wordt geserveerd in een warme, romige saus van melk en kokosmelk. De geroosterde kokossnippers geven het gerecht een tropische en nootachtige smaak. Sappig, zacht en pittig, gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek.
 

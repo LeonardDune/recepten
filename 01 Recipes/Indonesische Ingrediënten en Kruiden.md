@@ -3,11 +3,12 @@ title: "Indonesische Ingrediënten en Kruiden"
 source: "https://pisangsusu.com/indonesische-kruiden-overzicht/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: artikel
 rating:
 tried: false
 tags:
   - recipe
+  - course/artikel
   - indonesisch
   - beb-vuyk
   - kruiden
@@ -21,6 +22,8 @@ status: processed
 ---
 
 # Indonesische Ingrediënten en Kruiden
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/indonesische-kruiden-overzicht/)
 
 > Een informatief artikel over Indonesische ingrediënten en kruiden, geschreven door Pauline Chavannes de Senerpont Domis. Het artikel legt uit dat veel Indonesische kruiden al bekend zijn onder andere namen (zoals djahé = gember, lombok = chili peper), en bespreekt het verschil tussen verse en gedroogde/poederkruiden in de Indonesische keuken.
 

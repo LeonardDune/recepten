@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Menadonese kip (Ajam boemboe Menado)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/menadonese-kip/)
 
 > Menadonese kip is een boterzacht gerecht waarin kip gaart in een simpele bouillon van pepers en gemberpoeder. Daarna wordt de ajam boemboe menado overgoten met een saus van een rauw ei met prei, bieslook en basilicum. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek. Het gerecht is fris, smaakvol en het vlees valt van het bot.
 

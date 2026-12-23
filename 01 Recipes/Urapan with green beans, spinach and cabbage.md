@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - salade
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Urapan with green beans, spinach and cabbage
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/urapan-with-green-beans-spinach-and-cabbage/)
 
 > Urapan #II is an Indonesian salad with green beans, spinach, cabbage and bean sprouts, covered in a warm dressing of coconut cream and grated coconut. The dressing is flavored with sambal terasi, kencur and kaffir lime leaf, giving it an intense umami and fresh flavor. This dish is packed with fibers and minerals.
 

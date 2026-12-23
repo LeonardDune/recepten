@@ -3,7 +3,7 @@ title: "Satay Prentul (minced meat) or Satay Lilit"
 source: "https://pisangsusu.com/satay-prentul-minced-meat-or-satay-lilit/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: gehakt
 method: grillen
 time_total: 40
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - satay
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Satay Prentul (minced meat) or Satay Lilit
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/satay-prentul-minced-meat-or-satay-lilit/)
 
 > Satay Prentul, also known as Satay Lilit, is an Indonesian grilled minced meat dish seasoned with a rich blend of spices and coconut cream. The meat is shaped around lemongrass stalks or bamboo skewers and grilled until cooked through. The lemongrass adds a lovely citrus flavor to the meat.
 

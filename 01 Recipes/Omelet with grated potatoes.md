@@ -3,7 +3,7 @@ title: "Omelet with grated potatoes"
 source: "https://pisangsusu.com/omelet-with-grated-potatoes/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: ei
 method: koud bereid
 time_total: 15
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Omelet with grated potatoes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/omelet-with-grated-potatoes/)
 
 > Een vegetarische omelet met geraspte aardappelen, luchtig en knapperig van structuur. Gebaseerd op recept #337 uit Beb Vuyk's Groot Indonesisch Kookboek. De omelet wordt op de traditionele 'drie-in-de-pan' manier gebakken en heeft een pittige smaak dankzij sambal en knoflook.
 

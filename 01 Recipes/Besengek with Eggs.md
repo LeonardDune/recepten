@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/323-besengek-with-eggs/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: bijgerecht
+course: hoofdgerecht
 main_ingredient: ei
 method: stoven
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/bijgerecht
+  - course/hoofdgerecht
   - vegetarisch
   - eieren
   - kokosmelk
@@ -26,6 +26,8 @@ tags:
 ---
 
 # Besengek with Eggs
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/323-besengek-with-eggs/)
 
 > Besengek met eieren is een klassiek Nederlands-Indonesisch gerecht uit Beb Vuyk's Groot Indonesisch Kookboek. De eieren worden geserveerd in een romige, kruidige currysaus op basis van kokosmelk. Het gerecht is klaar in 20 minuten en kan zo pittig gemaakt worden als gewenst. Laat de trassi weg voor een 100% vegetarische versie.
 

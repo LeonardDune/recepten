@@ -3,7 +3,7 @@ title: "Oelang-Oelang (Ambon)"
 source: "https://pisangsusu.com/oelang-oelang-ambon/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: koud bereid
 time_total: 20
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - salade
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Oelang-Oelang (Ambon)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/oelang-oelang-ambon/)
 
 > Oelang-Oelang is een heerlijk knisperige en licht pittige Indonesische salade afkomstig uit Ambon, gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. De salade bestaat uit rauwe groenten zoals aubergine, komkommer, kool en taogé, gebonden met een pittige boemboe van knoflook, ui, sambal terasi en azijn. Door de trassi weg te laten is het gerecht ook veganistisch.
 

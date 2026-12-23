@@ -1,13 +1,14 @@
 ---
 title: "High-Protein Meal Plan"
-source: "https://www.bbcgoodfood.com/recipes/how-to-cook-salmon"
+source:
 date_added: 2026-05-06
 cuisine: internationaal
-course: hoofdgerecht
+course: artikel
 rating:
 tried: false
 tags:
   - recipe
+  - course/artikel
   - high-protein
   - maaltijdplan
   - gezond
@@ -23,6 +24,8 @@ status: processed
 ---
 
 # High-Protein Meal Plan
+
+**Bron:** onbekend
 
 > Een gevarieerd high-protein maaltijdplan bestaande uit zeven avondmaaltijden, inclusief vlees-, vegetarische en veganistische gerechten. Het plan maakt een eiwitrijk dieet eenvoudig, betaalbaar en gevarieerd – zonder saaie, smakeloze maaltijden. De recepten zijn getest door een expert voedselteam en leveren veel smaak en voedingsstoffen.
 

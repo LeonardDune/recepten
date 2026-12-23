@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - varkensvlees
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Roasted Pork Strips - Chinese Pork Satay
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/roasted-pork-strips-chinese-pork-satay/)
 
 > Geroosterde varkensreepjes op spiesen met een typisch Chinese marinade van verse gember, sherry en sojasaus. Een variant op satay waarbij het vlees in lange reepjes wordt gesneden in plaats van blokjes. De suiker en sojasaus zorgen voor een mooie kleur en de sherry geeft een extra umami smaakkick.
 

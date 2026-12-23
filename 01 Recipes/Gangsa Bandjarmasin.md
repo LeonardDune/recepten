@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kalimantan
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Gangsa Bandjarmasin
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/150-gangsa-bandjarmasin-2/)
 
 > Gangsa is een traditioneel gerecht uit Kalimantan (Bandjarmasin) waarbij vlees wordt gestoofd in een aromatische pasta van kencur, koriander en kurkuma, gemarineerd in tamarinde. Het gerecht heeft een mooie geel-oker kleur en een rijke smaak door de combinatie van koriander en kencur. Oorspronkelijk gemaakt met rund- of schapenvlees, maar ook heerlijk met mals lamsvlees.
 

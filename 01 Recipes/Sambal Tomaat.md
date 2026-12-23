@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Tomaat
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-tomaat/)
 
 > Een klassiek en simpel recept van Beb Vuyk voor sambal tomaat. Door een theelepel tomatenpuree toe te voegen aan sambal oelek of sambal terasi ontstaat een heerlijk romige sambal. Kies bij voorkeur voor een zachte Italiaanse tomatenpuree van pomodori tomaten. Lekker bij nasi kuning en geroerbakte kool.
 

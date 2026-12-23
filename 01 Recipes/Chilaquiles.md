@@ -1,9 +1,10 @@
 ---
 title: "Chilaquiles"
-source: "https://www.bbcgoodfood.com/recipes/pork-pozole"
+source: "https://www.bbcgoodfood.com/recipes/chilaquiles"
 date_added: 2026-05-26
 tags:
   - recipe
+  - course/ontbijt-en-lunch
   - mexicaans
   - ontbijt
   - brunch
@@ -15,7 +16,7 @@ tags:
   - makkelijk
 status: processed
 cuisine: mexicaans
-course: ontbijt
+course: ontbijt en lunch
 main_ingredient: ei
 method: oven
 servings: 4
@@ -27,6 +28,8 @@ tried: false
 ---
 
 # Chilaquiles
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/chilaquiles)
 
 > Chilaquiles is een klassiek Mexicaans ontbijt- of brunchgerecht van knapperige tortillachips gedrenkt in een zelfgemaakte rokerige salsa roja, geserveerd met spiegeleieren, avocado en verse toppings.
 

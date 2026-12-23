@@ -1,9 +1,9 @@
 ---
 title: "Biscoff Rocky Road"
-source: "https://www.culy.nl/recepten/sardines-op-toast/"
+source:
 date_added: 2026-06-23
 cuisine: brits
-course: nagerecht
+course: cake en gebak
 main_ingredient: chocolade
 method: koken
 servings: 16
@@ -23,10 +23,12 @@ tags:
   - makkelijk
   - middagthee
   - cuisine/brits
-  - course/nagerecht
+  - course/cake-en-gebak
 ---
 
 # Biscoff Rocky Road
+
+**Bron:** onbekend
 
 > Een eenvoudige en heerlijke Biscoff rocky road die je naar wens kunt aanpassen met je favoriete toevoegingen, zoals gemberkoekjes, gekonfijte kersen of een paar pretzels.
 

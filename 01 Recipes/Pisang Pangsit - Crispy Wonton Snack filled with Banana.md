@@ -3,7 +3,7 @@ title: "Pisang Pangsit - Crispy Wonton Snack filled with Banana"
 source: "https://pisangsusu.com/pisang-pangsit-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: nagerecht
 main_ingredient: fruit
 method: frituren
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/nagerecht
   - indonesisch
   - beb-vuyk
   - banaan
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Pisang Pangsit - Crispy Wonton Snack filled with Banana
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pisang-pangsit-2/)
 
 > Pisang Pangsit zijn knapperige wontons gevuld met banaan en palmsuiker. Een eenvoudig en snel te maken zoete snack of dessert, perfect voor een warme dag. De wontons zijn niet te zoet van smaak en combineren heerlijk met kokosijs of worden geserveerd met poedersuiker.
 

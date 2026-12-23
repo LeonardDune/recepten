@@ -3,7 +3,7 @@ title: "Mung Bean Porridge - Bubur Kacang Hijau"
 source: "https://pisangsusu.com/bubur-kacang-hijau-mung-bean-porridge/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: nagerecht
 main_ingredient: peulvruchten
 method: stoven
 time_total: 720
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/nagerecht
   - indonesisch
   - beb-vuyk
   - mungbonen
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Mung Bean Porridge - Bubur Kacang Hijau
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/bubur-kacang-hijau-mung-bean-porridge/)
 
 > Bubur Kacang Hijau is een traditionele Indonesische mungbonenbrij gemaakt met gula Jawa, pandanbladeren, gember en kokosmelk. Het is een zoete, romige en voedzame pap die zowel warm als koud heerlijk is. Door het voorweken van de bonen en het langzaam sudderen krijgt de pap een zachte, smeuïge textuur met een rijke smaak van Javaanse suiker en pandan.
 

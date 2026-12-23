@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - stoofgerecht
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Piendang with Lamb (Piendang Kecap)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/piendang-with-beef-or-mutton-and-soy-sauce-piendang-kecap/)
 
 > Piendang Kecap is een klassiek Indonesisch gerecht van gestoofde lam- of rundvlees met sojasaus, tamarinde en aromatische kruiden zoals laos, gember en citroengras. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch kookboek en levert een mals, geurig en licht zoet stoofgerecht op.
 

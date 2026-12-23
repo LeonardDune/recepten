@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Sambal Ananas
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-ananas/)
 
 > Een zoetzure sambal van opgebakken sambal ui met ananas. De zoetigheid van de ananas drukt de hitte van de pepers, wat zorgt voor een heerlijke combinatie van zoet, hartig en pittig. De trassi voegt umami toe en de ananas karameliseert licht tijdens het bakken.
 

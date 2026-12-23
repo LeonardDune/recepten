@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - veganistisch
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Tahoe Pindasaus
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tahoe-pindasaus/)
 
 > Een heerlijke veganistische Indische tahoe pindasaus waarbij knapperig gebakken tahoeblokjes worden gecombineerd met een smaakvolle pindasaus op basis van pindakaas, ketjap, sambal en Javaanse suiker. Afgemaakt met gebakken uitjes, citroensap en selderie.
 

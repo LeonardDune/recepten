@@ -1,9 +1,9 @@
 ---
 title: "Zomerse Minestrone"
-source: ""
+source: "https://italianfoodforever.com/2026/06/summer-minestrone/"
 date_added: 2026-06-24
 cuisine: italiaans
-course: soep
+course: voorgerecht
 main_ingredient: groente
 method: stoven
 servings: 6
@@ -15,14 +15,17 @@ tried: false
 tags:
   - recipe
   - cuisine/italiaans
-  - course/soep
+  - course/voorgerecht
   - zomer
   - groenten
   - vegetarisch
   - makkelijk
+  - soep
 ---
 
 # Zomerse Minestrone
+
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/2026/06/summer-minestrone/)
 
 > Een gezonde, stevige Italiaanse groentesoep boordevol verse zomergroenten zoals courgette, sperziebonen en boerenkool. Geïnspireerd op een klassiek Milanees recept, geserveerd lauwwarm met een scheutje olijfolie en geraspte kaas.
 

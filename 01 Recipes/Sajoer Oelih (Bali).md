@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sajoer Oelih (Bali)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sajoer-oelih-bali/)
 
 > Sajoer Oelih is een traditioneel Balinees groentegerecht met sperziebonen, taogé en een aromatische kokosboemboe van kemiri, kentjoer en sambal terasi. Het gerecht is klaar in 45 minuten en kan eenvoudig veganistisch gemaakt worden door de trassi weg te laten. Geserveerd met rijst of lontong en eventueel gekookte eieren is dit een complete, gezonde maaltijd.
 

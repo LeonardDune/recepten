@@ -4,7 +4,7 @@ title: "Smeerproppen (Pisang Goreng / Fried Banana Fritters)"
 source:
 date_added: 2026-04-25
 cuisine: indonesisch
-course: dessert
+course: nagerecht
 main_ingredient: fruit
 method: frituren
 servings: 4
@@ -28,10 +28,12 @@ tags:
   - beb vuyk
   - indisch
   - cuisine/indonesisch
-  - course/dessert
+  - course/nagerecht
 ---
 
 # Smeerproppen (Pisang Goreng / Fried Banana Fritters)
+
+**Bron:** onbekend
 
 > Smeerproppen zijn Indonesische gefrituurde bananenfritters (pisang goreng), omhuld in een dik beslag van zelfrijzend bakmeel. Ze lijken op Nederlandse oliebollen maar zijn gevuld met banaan. Bestrooid met poedersuiker zijn ze een heerlijke snack of zelfs een ontbijttraktatie. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek.
 

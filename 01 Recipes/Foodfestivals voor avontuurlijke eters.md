@@ -3,11 +3,12 @@ title: "Foodfestivals voor avontuurlijke eters"
 source: "https://pisangsusu.com/avontuurlijke-eters/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: artikel
 rating:
 tried: false
 tags:
   - recipe
+  - course/artikel
   - indonesisch
   - beb-vuyk
   - foodfestival
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Foodfestivals voor avontuurlijke eters
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/avontuurlijke-eters/)
 
 > Een verslag van drie foodfestivals in Noord-Holland: de Amusetour in Enkhuizen, Eten op Rolletjes in Haarlem en Haarlem Culinair. Met aandacht voor de laatste foodtrends, prijs-kwaliteit verhouding en de avontuurlijker wordende eetgewoontes van Nederlanders. Hoogtepunten zijn de verfijnde gerechten van sterrenzaak Ratatouille en de Voodoo Wings van restaurant Louisiana.
 

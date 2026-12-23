@@ -3,7 +3,7 @@ title: "Soto Madoera"
 source: "https://pisangsusu.com/133-soto-madoera/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: kip
 method: koken
 time_total: 75
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - aardappels
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Soto Madoera
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/133-soto-madoera/)
 
 > Soto Madoera is een geurige en romige Indonesische soep met kip, gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. Het kleine beetje santen brengt het geheel bij elkaar en de kentjoer geeft het gerecht een unieke, zoete smaak. Geserveerd met laksa, taogé, hardgekookte eieren, aardappelen en diverse verse kruiden.
 

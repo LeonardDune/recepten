@@ -30,6 +30,8 @@ status: processed
 
 # Bandh Gobhi Keema - Indiase Kool met Gehakt
 
+**Bron:** Claude (eigen recept)
+
 > Noord-Indiase keema van gehakt en fijngesneden groene kool in een masala van ui, tomaat, gember en knoflook. De kool kookt zacht in de kruiden en neemt alle smaak op. Lekker met naan, roti of basmatirijst.
 
 ## Ingrediënten

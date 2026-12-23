@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - koreaans
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Makkelijke Koreaanse BBQ
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/makkelijke-koreaanse-bbq/)
 
 > Een makkelijke versie van Koreaanse BBQ waarbij drie soorten vlees (kip, entrecote en spek) in reepjes worden gemarineerd in een smaakvolle Koreaanse marinade met peer, gember, gochujang en sesamolie. Het geroosterde vlees wordt geserveerd in blaadjes botersla met sushirijst en hoisinsaus.
 

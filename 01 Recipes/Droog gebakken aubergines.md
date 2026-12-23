@@ -27,6 +27,8 @@ tags:
 
 # Droog gebakken aubergines
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/droog-gebakken-aubergines/)
+
 > Droog gebakken aubergines (gorengan terong) is een eenvoudig en snel Indonesisch recept waarbij plakjes aubergine worden omhuld in een licht beslag van ei en bloem en vervolgens knapperig gebakken in boter. Klaar in 20 minuten en perfect als onderdeel van een vegetarische rijsttafel, bijvoorbeeld gecombineerd met gebakken tahoe, komkommersalade en witte rijst.
 
 ## Ingrediënten

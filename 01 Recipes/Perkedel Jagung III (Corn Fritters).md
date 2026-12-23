@@ -3,7 +3,7 @@ title: "Perkedel Jagung III (Corn Fritters)"
 source: "https://pisangsusu.com/perkedel-jagung-iii-corn-fritters/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: groente
 method: bakken
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - maïs
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Perkedel Jagung III (Corn Fritters)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/perkedel-jagung-iii-corn-fritters/)
 
 > Perkedel Jagung zijn klassieke Indonesische maïsfritters, perfect als snack bij de thee of als onderdeel van een uitgebreid Indonesisch diner. Dit recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek en biedt twee kruidenvarianten: versie 1 met kencur, ketumbar en jinten, en versie 2 met prei en selderij. Beide versies worden gemaakt van blikmaïs met bloem als bindmiddel.
 

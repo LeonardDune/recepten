@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - garnalen
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Goreng Udang Pete with Snow Peas
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-udang-pete-with-snow-peas/)
 
 > Sambal Goreng Udang Pete met peultjes is een snel en smaakvol Indonesisch gerecht met garnalen, pete bonen en peultjes. De helft van de pete bonen wordt door de bumbu gemalen voor een intensere smaak. Klaar in 20 minuten en perfect geserveerd met witte rijst of noodles.
 

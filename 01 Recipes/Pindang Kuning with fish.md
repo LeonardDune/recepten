@@ -3,7 +3,7 @@ title: "Pindang Kuning with fish"
 source: "https://pisangsusu.com/220-piendang-koening-fish/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: vis
 method: stoven
 time_total: 50
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - vis
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Pindang Kuning with fish
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/220-piendang-koening-fish/)
 
 > Pindang Kuning is een prachtig geel gekleurd Indonesisch visgerecht. De combinatie van kurkuma, gember en jeruk purut geeft dit zachte, soepachtige visgerecht een heerlijke smaak. Een traditioneel recept uit Beb Vuyk's Groot Indonesisch Kookboek, waarbij de vis wordt gekookt in een kruidenbouillon met tamarinde.
 

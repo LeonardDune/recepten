@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Sambal Asem Kemamah (Aceh) - Sambal Stockfish
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-asem-kemamah-aceh/)
 
 > Sambal Asem Kemamah is een traditionele Acehse sambal met stokvis als hoofdingrediënt. De stokvis wordt gecombineerd met chilipepers, uien, knoflook, tamarinde en kokosroom voor een umami-rijke, pittige chili salsa. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek (1973).
 

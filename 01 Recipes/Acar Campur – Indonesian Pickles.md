@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/acar-campur-indonesian-pickles/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: condiment
+course: bijgerecht
 main_ingredient: groente
 method: koken
 servings: 8
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/condiment
+  - course/bijgerecht
   - veganistisch
   - vegetarisch
   - ingelegde groenten
@@ -27,6 +27,8 @@ tags:
 ---
 
 # Acar Campur – Indonesian Pickles
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/acar-campur-indonesian-pickles/)
 
 > Acar Campur is een Indonesische zuurkool van gemengde groenten, gebaseerd op recept nummer 418 uit Beb Vuyk's Groot Indonesisch Kookboek. Dit 100% veganistische bijgerecht combineert knapperige groenten met een pittig-zoetzure azijnsaus op basis van bumbu-kruiden. Het past perfect als zuur condiment bij Indonesische maaltijden en kan tot twee maanden worden bewaard in een afgesloten pot.
 

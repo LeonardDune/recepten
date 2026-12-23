@@ -3,7 +3,7 @@ title: "Pisang Susu's Dragon Pandan Meringue"
 source: "https://pisangsusu.com/pandan-meringue/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: cake en gebak
 main_ingredient: fruit
 method: oven
 time_total: 105
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - eieren
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Pisang Susu's Dragon Pandan Meringue
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pandan-meringue/)
 
 > Dragon Pandan Meringues zijn luchtige, niet te zoete meringues op smaak gebracht met pandan extract, wat ze een mooie groene kleur en subtiele smaak geeft. Bedacht door Pauline en haar dochter Loulou. Als variatie kan gula jawa (Javaanse palmsuiker) worden gebruikt in plaats van witte suiker voor een champagnekleurige meringue met een rijke palmsukersmaak.
 

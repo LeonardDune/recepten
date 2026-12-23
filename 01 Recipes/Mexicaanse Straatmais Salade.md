@@ -1,9 +1,10 @@
 ---
 title: "Mexicaanse Straatmais Salade"
-source: "https://www.bbcgoodfood.com/recipes/enchilada-casserole"
+source: "https://www.bbcgoodfood.com/recipes/mexican-street-corn-salad"
 date_added: 2026-05-26
 tags:
   - recipe
+  - course/bijgerecht
   - mexicaans
   - salade
   - mais
@@ -26,6 +27,8 @@ tried: false
 ---
 
 # Mexicaanse Straatmais Salade
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/mexican-street-corn-salad)
 
 > Geniet van alle smaken van Mexicaanse mais van de kolf in deze salade (ook wel esquites genoemd). Gegrilde mais wordt van de kolf gesneden en gemengd met pittige limoen, chili en zoute kaas.
 

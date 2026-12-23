@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - veganistisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Tahoe-tempe met Roedjak-kruiden
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tofu-tempeh-with-rujak-sauce/)
 
 > Een heerlijk veganistisch gerecht van tahoe en tempe in een romige, licht pittige roedjak-saus op basis van santen. De bumbu bestaat uit ui, knoflook, sambal, laos, kemiri en Javaanse suiker, aangevuld met sereh en salamblad. Klaar in ongeveer 40 minuten en gebaseerd op een recept uit Beb Vuyk's Groot Indonesische Kookboek.
 

@@ -3,7 +3,7 @@ title: "Wingko Babat with Pandan - Indonesian Coconut Cake"
 source: "https://pisangsusu.com/wingko-babat-with-pandan/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: oven
 time_total: 55
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - kokos
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Wingko Babat with Pandan - Indonesian Coconut Cake
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/wingko-babat-with-pandan/)
 
 > Wingko Babat is een traditionele Indonesische kokostaart gemaakt van kleefrijstmeel, afkomstig uit de stad Babat in Indonesië. Deze lichte variant wordt bereid zonder kokosmelk of boter, maar met kokoswater en pandan voor een heerlijk aromatische smaak. De cake is stevig en vullend, traditioneel gegeten als snack bij sterke zwarte thee of espresso.
 

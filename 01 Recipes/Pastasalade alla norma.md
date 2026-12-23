@@ -1,9 +1,9 @@
 ---
 title: "Pastasalade alla norma"
-source: "https://www.culy.nl/recepten/taquitos-met-kip-krokante-tacos/"
+source:
 date_added: 2026-06-01
 cuisine: [italiaans]
-course: [hoofdgerecht, bijgerecht]
+course: hoofdgerecht
 main_ingredient: pasta
 method: oven
 servings: 4
@@ -27,6 +27,8 @@ status: processed
 ---
 
 # Pastasalade alla norma
+
+**Bron:** onbekend
 
 > Deze pastasalade is geïnspireerd op het Siciliaanse gerecht pasta alla norma, met geroosterde aubergine en stukjes zuurdesembrood die dienst doen als een soort pangrattato. Een smakelijke vegetarische salade met een romige ricottadressing.
 

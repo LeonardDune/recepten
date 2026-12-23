@@ -1,9 +1,10 @@
 ---
 title: "8 Gerechten om te Proberen in Ahmedabad, India"
-source: "https://www.bbcgoodfood.com/recipes/mexican-chicken-casserole"
+source:
 date_added: 2026-05-26
 tags:
   - recipe
+  - course/artikel
   - indiaas
   - gujarati
   - streetfood
@@ -16,7 +17,7 @@ tags:
   - kikkererwtenmeel
 status: processed
 cuisine: indiaas
-course: snack
+course: artikel
 servings: 
 time_prep: 
 time_cook: 
@@ -26,6 +27,8 @@ tried: false
 ---
 
 # 8 Gerechten om te Proberen in Ahmedabad, India
+
+**Bron:** onbekend
 
 > Een culinaire reisgids met acht iconische streetfood- en restaurantgerechten uit Ahmedabad, de grootste stad van de Indiase staat Gujarat. Van knapperige gefrituurde hapjes zoals bhajiya en fafda tot zoete lekkernijen zoals mohanthal en uitgebreide thali-maaltijden met wel 40 gerechtjes.
 

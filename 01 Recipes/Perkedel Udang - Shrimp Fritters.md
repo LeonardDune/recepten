@@ -3,7 +3,7 @@ title: "Perkedel Udang | Shrimp Fritters"
 source: "https://pisangsusu.com/perkedel-udang-shrimp-fritters/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: garnalen
 method: bakken
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - garnalen
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Perkedel Udang | Shrimp Fritters
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/perkedel-udang-shrimp-fritters/)
 
 > Knapperige garnalenkroketjes gevuld met een eenvoudige mix van garnalen, aardappel, selderij, knoflook, ei en peper. Gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. Heerlijk te serveren met een roerbakgerecht van taugé, sambal manis en serundeng.
 

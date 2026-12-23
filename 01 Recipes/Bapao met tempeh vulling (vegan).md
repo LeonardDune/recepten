@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/bakbao-vegetarian/"
 date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
-course: bijgerecht
+course: hapje
 main_ingredient: tofu en tempeh
 method: stomen
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/aziatisch
-  - course/bijgerecht
+  - course/hapje
   - vegan
   - vegetarisch
   - tempeh
@@ -25,6 +25,8 @@ tags:
 ---
 
 # Bapao met tempeh vulling (vegan)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/bakbao-vegetarian/)
 
 > Een eenvoudige veganistische vulling voor bapao (gestoomde Chinese broodjes) op basis van tempeh. Tempeh is een traditioneel Indonesisch sojaproduct dat de sojasaus goed opneemt. De vulling wordt extra geurig door fijngehakte jeruk purut (kaffir limoenbladeren).
 

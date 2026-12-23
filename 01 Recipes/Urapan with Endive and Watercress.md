@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Urapan with Endive and Watercress
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/448-oerapan-i-2/)
 
 > Urapan is een Indonesische salade van andijvie en waterkers (of veldsla) gemengd met taugé en een dressing van geraspte kokos en kruiden zoals kencur, sambal en tamarinde. Een frisse, knapperige en smaakvolle vegetarische salade.
 

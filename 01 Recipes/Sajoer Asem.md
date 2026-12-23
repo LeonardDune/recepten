@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - sajoer
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Sajoer Asem
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sajoer-asem/)
 
 > Sajoer Asem is een klassiek Indonesisch zuur groentegerecht met vlees, gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. Door de zomergroenten is het bij uitstek een zomerrecept, maar het kan ook warm gegeten worden in de winter. De salamblaadjes geven het gerecht een diepe, kruidige smaak.
 

@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/dumpling-deeg/"
 date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
-course: deeg
+course: deeg en basis
 main_ingredient: bloem en deeg
 method: stomen
 servings: 20
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/aziatisch
-  - course/deeg
+  - course/deeg-en-basis
   - dumplings
   - gyoza
   - potstickers
@@ -27,6 +27,8 @@ tags:
 ---
 
 # Dumpling Deeg
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/dumpling-deeg/)
 
 > Zelfgemaakt dumpling deeg van bloem, heet water en zout. Het hete water zorgt voor een stevig en soepel deeg dat perfect is voor gestoomde of gebakken dumplings zoals gyoza of potstickers. De velletjes zijn ook goed in te vriezen.
 

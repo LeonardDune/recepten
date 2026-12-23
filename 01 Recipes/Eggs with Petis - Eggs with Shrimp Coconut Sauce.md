@@ -31,6 +31,8 @@ tags:
 
 # Eggs with Petis - Eggs with Shrimp Coconut Sauce
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/eggs-with-petis-eggs-with-shrimp-coconut-sauce/)
+
 > Eggs with Petis is een romig en umami-rijk Indonesisch gerecht waarbij zachtgekookte eieren worden gestoofd in een dikke kokossaus met petis udang (garnalenpasta). De petis geeft het gerecht een diepe, hartige smaak die mooi in balans wordt gehouden door de frisheid van sereh en citroen. Heerlijk geserveerd over witte rijst met serundeng.
 
 ## Ingrediënten

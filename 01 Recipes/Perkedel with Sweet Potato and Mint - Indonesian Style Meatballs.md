@@ -3,7 +3,7 @@ title: "Perkedel with Sweet Potato and Mint - Indonesian Style Meatballs"
 source: "https://pisangsusu.com/perkedel-with-sweet-potato-and-mint/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: gehakt
 method: stoven
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - gehaktballetjes
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Perkedel with Sweet Potato and Mint - Indonesian Style Meatballs
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/perkedel-with-sweet-potato-and-mint/)
 
 > Perkedel zijn Indonesische gehaktballetjes gekruid met nootmuskaat en knoflook. In dit recept worden ze gemaakt met zoete aardappel en verse munt voor een frisse en licht zoete twist op het klassieke recept. Ze worden gebakken in boter, net als traditionele Nederlandse gehaktballen, maar zijn kleiner van formaat.
 

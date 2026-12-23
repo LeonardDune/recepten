@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - jasmijnrijst
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Nasi Keboeli - Gekruide rijst
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/nasi-keboeli/)
 
 > Nasi Keboeli is een geurende witte rijst met een boemboe van warme kruiden zoals kaneel, nootmuskaat en kruidnagelen. Het gerecht is oorspronkelijk afkomstig uit Arabië en heeft een specifieke, bijna kerstachtige geur door de combinatie van specerijen. De rijst wordt traditioneel in een geitenbouillon gekookt, maar in dit recept wordt water gebruikt. Ideaal als bijgerecht bij Indonesische gerechten.
 

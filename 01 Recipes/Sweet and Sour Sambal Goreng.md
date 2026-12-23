@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - zoetzuur
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Sweet and Sour Sambal Goreng
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sweet-and-sour-sambal-goreng/)
 
 > Een zoetzure sambal goreng van Euraziatische oorsprong, afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek. Dit gerecht is snel klaar en kan gemaakt worden met overgebleven gekookt vlees of verse kip. De combinatie van asem, Javaanse suiker en azijn geeft het gerecht een heerlijke zoetzure smaak.
 

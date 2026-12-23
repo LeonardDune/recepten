@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/324-bumbu-bali-with-eggs/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: bijgerecht
+course: hoofdgerecht
 main_ingredient: ei
 method: stoven
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/bijgerecht
+  - course/hoofdgerecht
   - eieren
   - vegetarisch
   - pittig
@@ -26,6 +26,8 @@ tags:
 ---
 
 # Bumbu Bali Telor (egg)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/324-bumbu-bali-with-eggs/)
 
 > Bumbu Bali Telor is een eenvoudig en smaakvol Indonesisch eiergerechtje in een pittige zoetzure saus. De bumbu (kruidenpasta) van ui, knoflook, sambal terasi en gember geeft het gerecht een rijke smaak. Uitstekend voor vegetariërs (zonder trassi). Gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch kookboek.
 

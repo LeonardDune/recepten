@@ -26,6 +26,8 @@ tags:
 
 # Seekh Kebab (Pakistaanse Rundergehakt Spiesjes)
 
+**Bron:** onbekend
+
 > Sappige Pakistaanse rundergehakt spiesjes op basis van een traditioneel recept. Gebruik gehakt met een hoog vetgehalte zodat de kebabs goed aan de spies blijven. Serveer met chutney, rauwe uienringen en partjes citroen.
 
 ## Ingrediënten
@@ -57,7 +59,5 @@ tags:
 ## Notities
 
 Variant van "Seekh Kebab (Pakistaanse Runderspiesjes)"; behouden als variant, niet verwijderd.
-
-> Bron-URL was foutief gekoppeld door de clipper en verwijderd.
 
 <!-- verwerkt -->

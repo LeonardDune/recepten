@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/acar-beetroot/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: condiment
+course: bijgerecht
 main_ingredient: groente
 method: stoven
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/condiment
+  - course/bijgerecht
   - ingemaakte groenten
   - acar
   - bieten
@@ -26,6 +26,8 @@ tags:
 ---
 
 # Acar Beetroot – Pickled Beet
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/acar-beetroot/)
 
 > Acar Beetroot is een Indonesisch ingemaakte bietenschotel gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch kookboek. Bietenblokjes worden ingemaakt in een gekruide azijn met gember, kruidnagel, peperkorrels en salambladen. De acar is heerlijk als condiment naast rijke, pittige gerechten zoals rendang en wordt beter naarmate hij langer trekt.
 

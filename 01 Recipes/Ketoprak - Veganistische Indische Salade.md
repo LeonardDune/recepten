@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - veganistisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Ketoprak - Veganistische Indische Salade
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/ketoprak/)
 
 > Ketoprak is een veganistische Indische salade uit Beb Vuyk's Groot Indonesisch Kookboek. De basis bestaat uit knapperig gebakken tahoe, knapperige rauwe kool en taugé, omhuld in een hartige pindakaasdressing met ketjap, azijn en sambal. Afgewerkt met gebakken uitjes en bieslook als garnering.
 

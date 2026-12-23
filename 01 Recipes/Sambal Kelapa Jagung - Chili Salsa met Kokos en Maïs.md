@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Kelapa Jagung - Chili Salsa met Kokos en Maïs
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-kelapa-jagung/)
 
 > Sambal Kelapa Jagung is een authentieke Indonesische sambal die heel anders is dan de meeste andere sambals. Het is geen gladde pasta, maar eerder een sterk gekruide geraspte kokos 'salade' met maïs en bieslook. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch kookboek. De sambal gaat goed samen met roergebakken groenten of als extra smaakmaker bij een sambal goreng met bruine bonen.
 

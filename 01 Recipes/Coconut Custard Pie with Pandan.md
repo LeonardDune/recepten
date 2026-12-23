@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/coconut-custard-pie-with-pandan/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: dessert
+course: taart
 main_ingredient: bloem en deeg
 method: oven
 servings: 12
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/dessert
+  - course/taart
   - kokos
   - pandan
   - taart
@@ -27,6 +27,8 @@ tags:
 ---
 
 # Coconut Custard Pie with Pandan
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/coconut-custard-pie-with-pandan/)
 
 > Een eenvoudige en heerlijke kokos custard taart met pandan-extract voor een mooie groene kleur en subtiele smaak. Het beslag wordt in de blender gemengd en in de oven gebakken, waarbij de kokos bovenop een knapperig laagje vormt. Geschikt voor 12 personen en klaar in ongeveer een uur.
 

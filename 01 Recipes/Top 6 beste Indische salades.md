@@ -3,11 +3,12 @@ title: "Top 6 beste Indische salades"
 source: "https://pisangsusu.com/top-zes-beste-indische-zomersalades/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: artikel
 rating:
 tried: false
 tags:
   - recipe
+  - course/artikel
   - indonesisch
   - beb-vuyk
   - indisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Top 6 beste Indische salades
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/top-zes-beste-indische-zomersalades/)
 
 > Een overzicht van de zes beste Indische salades, perfect voor warme dagen en bij de BBQ. De salades variëren van Koeloeban met kokos en kentjoer, Sajoer Toemis Bajam met spinazie, Oerapan met andijvie en kokos, de veganistische Karedok met pindasaus, Petjel met groenten en pindasaus, tot een eenvoudige Lalab van Komkommer met sambal. Lichtverteerbaar, voedzaam en ideaal bij tropische temperaturen.
 

@@ -1,6 +1,6 @@
 ---
 title: "Gegrilde Groentesalade met Geitenkaas Kruimels"
-source: "https://www.culy.nl/recepten/kunu-aya-tijgernotenmelk/"
+source: "https://italianfoodforever.com/2026/05/grilled-vegetable-salad-with-goat-cheese-crumbles/"
 date_added: 2026-05-20
 status: processed
 cuisine: internationaal
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Gegrilde Groentesalade met Geitenkaas Kruimels
+
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/2026/05/grilled-vegetable-salad-with-goat-cheese-crumbles/)
 
 > Een kleurrijke zomerse salade van gegrilde groenten zoals courgette, paprika, ui en mais, afgemaakt met verse kruiden, balsamicoazijn en romige geitenkaas kruimels. Door het grillen karamelliseren de natuurlijke suikers van de groenten, wat zorgt voor een diepe, rokerige smaak. Heerlijk als bijgerecht bij gegrild vlees, vis of worstjes, en smaakt de volgende dag nog beter.
 

@@ -3,7 +3,7 @@ title: "Indische Bruine Bonensoep"
 source: "https://pisangsusu.com/indische-bruine-bonensoep/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: peulvruchten
 method: stoven
 time_total: 110
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - bruine bonen
@@ -31,6 +32,8 @@ status: processed
 ---
 
 # Indische Bruine Bonensoep
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/indische-bruine-bonensoep/)
 
 > Een pittige Indische versie van de klassieke bruine bonensoep, bereid met een zelfgemaakte bouillon van schenkel en rundvlees, een kruidige boemboe van knoflook, gember, chilipeper en trassi, en afgemaakt met zoete ketjap en verse prei. Een echte opwarmer voor koude herfst- en winterdagen.
 

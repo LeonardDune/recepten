@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - lemongrass
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Thai Mango Salad with Lemongrass
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/mango-salad/)
 
 > A delicious Thai mango salad with the perfect balance between sweet, sour and spicy. Made with fresh mango, lemongrass, red onion, chili pepper and a flavorful dressing of sesame oil, fish sauce, rice vinegar and soy sauce. Can be made with ripe or unripe mango. Optionally vegetarian by leaving out the fish sauce.
 

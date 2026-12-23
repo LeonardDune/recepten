@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - varkensvlees
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Semur Babi
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/137-braise-pork-babi-semoer-ii/)
 
 > Semur Babi is een Indonesische varkensstoofpot met nootmuskaat en foelie. Het woord 'semur' is afgeleid van het Nederlandse woord 'smoor'. Door de grote hoeveelheid zoete sojasaus krijgt het vlees een mooie donkere kleur en een zoete, kleverige saus. Het citroensap zorgt ervoor dat het vlees lekker mals blijft. Het gerecht is ook uitstekend geschikt om in te vriezen.
 

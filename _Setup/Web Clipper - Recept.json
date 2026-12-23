@@ -3,7 +3,7 @@
   "id": "recepten-second-brain-v1",
   "name": "Recept",
   "behavior": "create",
-  "noteContentFormat": "![]({{image}})\n\n> {{description}}\n\n---\n\n## Ingrediënten\n\n{{selector:.wprm-recipe-ingredients-container}}\n{{selector:.tasty-recipe-ingredients}}\n{{selector:.recipe-ingredients}}\n{{selector:.ingredients-list}}\n\n## Bereiding\n\n{{selector:.wprm-recipe-instructions-container}}\n{{selector:.tasty-recipe-instructions}}\n{{selector:.recipe-instructions}}\n\n---\n\n*Volledig artikel*\n\n{{content}}\n\n---\n## Notities\n\n",
+  "noteContentFormat": "**Bron:** [{{domain}}]({{url}})\n\n![]({{image}})\n\n> {{description}}\n\n---\n\n## Ingrediënten\n\n{{selector:.wprm-recipe-ingredients-container}}\n{{selector:.tasty-recipe-ingredients}}\n{{selector:.recipe-ingredients}}\n{{selector:.ingredients-list}}\n\n## Bereiding\n\n{{selector:.wprm-recipe-instructions-container}}\n{{selector:.tasty-recipe-instructions}}\n{{selector:.recipe-instructions}}\n\n---\n\n*Volledig artikel*\n\n{{content}}\n\n---\n## Notities\n\n",
   "properties": [
     { "name": "title",      "value": "{{title}}",              "type": "text" },
     { "name": "source",     "value": "{{url}}",                "type": "text" },

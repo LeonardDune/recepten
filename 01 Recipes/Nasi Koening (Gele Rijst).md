@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - rijst
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Nasi Koening (Gele Rijst)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/nasi-kuning/)
 
 > Nasi koening (nasi kuning) is gele rijst uit Indonesië. Het is een feestrijst die geserveerd wordt bij feesten, ceremonies en om gasten welkom te heten. De rijst heeft een symbolische betekenis en staat voor een berg goud, wat geluk, welvaart, rijkdom en waardigheid brengt. Dit recept is klaar in ongeveer 60 minuten en wordt bereid in een elektrische rijststomer.
 

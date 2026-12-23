@@ -25,6 +25,8 @@ status: processed
 
 # Broodpudding met Sinaasappelmarmelade
 
+**Bron:** delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 60
+
 > Winterse broodpudding van zuurdesembrood met boter, gesmolten sinaasappelmarmelade, sinaasappelpartjes en een vla van eieren, room en sinaasappelrasp. Goudbruin gebakken en geserveerd met extra slagroom.
 
 ## Ingrediënten

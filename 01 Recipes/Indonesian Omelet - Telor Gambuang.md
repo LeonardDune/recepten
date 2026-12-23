@@ -3,7 +3,7 @@ title: "Indonesian Omelet - Telor Gambuang"
 source: "https://pisangsusu.com/indonesian-omelet/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: ei
 method: bakken
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - omelet
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Indonesian Omelet - Telor Gambuang
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/indonesian-omelet/)
 
 > Telor Gambuang is een traditionele Indonesische omelet uit Padang (Sumatra), afkomstig uit het Groot Indonesisch Kookboek van Beb Vuyk. Dit eenvoudige gerecht is klaar in 10 minuten en krijgt zijn typisch Indonesische karakter dankzij de sambal ulek. Lekker geserveerd met witte rijst en zelfgemaakte sambal.
 

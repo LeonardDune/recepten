@@ -26,6 +26,8 @@ tags:
 
 # Braise of Eggplant and Tomatoes
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/458-braise-egg-plant-tomatos/)
+
 > Een gezond Indonesisch bijgerecht waarbij aubergine wordt behandeld als vlees: gebakken tot goudbruin en bedekt met een heerlijke knapperige tomatensaus met sambal en gula jawa. Gebaseerd op recept #458 uit Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten

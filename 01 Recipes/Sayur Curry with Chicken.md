@@ -3,7 +3,7 @@ title: "Sayur Curry with Chicken"
 source: "https://pisangsusu.com/sayur-curry-with-chicken/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: kip
 method: stoven
 time_total: 75
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - curry
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Sayur Curry with Chicken
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sayur-curry-with-chicken/)
 
 > Een smaakvolle Indonesische sayur curry met kip, bloemkool, wortel en aardappel in een rijke kokosmelkbouillon met aromatische kruiden. Een warm en troostend gerecht gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. Ook te maken als veganistische versie met tempeh of tofu.
 

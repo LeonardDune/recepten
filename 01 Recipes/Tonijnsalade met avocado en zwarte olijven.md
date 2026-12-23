@@ -3,7 +3,7 @@ title: "Tonijnsalade met avocado en zwarte olijven"
 source: "https://sophieglutenvrij.nl/tonijnsalade-met-avocado-en-zwarte-olijven/"
 date_added: 2026-06-17
 cuisine: nl
-course: lunch
+course: ontbijt en lunch
 main_ingredient: vis
 method: koud bereid
 servings: 2
@@ -17,7 +17,7 @@ status: processed
 tags:
   - recipe
   - cuisine/nl
-  - course/lunch
+  - course/ontbijt-en-lunch
   - tonijnsalade
   - vis
   - glutenvrij
@@ -26,6 +26,8 @@ tags:
 ---
 
 # Tonijnsalade met avocado en zwarte olijven
+
+**Bron:** [Sophie Glutenvrij](https://sophieglutenvrij.nl/tonijnsalade-met-avocado-en-zwarte-olijven/)
 
 > Makkelijk, snel en lekker — een verse tonijnsalade met avocado en zwarte olijven die je niet meer kant-en-klaar wil kopen.
 

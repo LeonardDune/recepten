@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegan
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Goreng Tempeh
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-tempeh/)
 
 > Sambal Goreng Tempeh is een klassiek Indonesisch gerecht van gefrituurde gefermenteerde sojabonenblokjes in een pittige, romige kokossaus met tamarinde. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch kookboek. Door de trassi weg te laten is het gerecht volledig vegan.
 

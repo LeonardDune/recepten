@@ -3,7 +3,7 @@ title: "Indonesian Pork Stew - Dayak Pork Stew with Tomato"
 source: "https://pisangsusu.com/143-pork-stew-tomato-dayak/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: varken
 method: stoven
 time_total: 90
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - varkensvlees
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Indonesian Pork Stew - Dayak Pork Stew with Tomato
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/143-pork-stew-tomato-dayak/)
 
 > Een authentiek Indonesisch varkensstoofgerecht afkomstig van de Dayaks, de oorspronkelijke bewoners van Borneo. Het vlees wordt gemarineerd met ui, knoflook, sambal, bieslook en citroensap en vervolgens zachtjes gestoofd met tomaten. Eenvoudig te bereiden en klaar in ongeveer 30 minuten (exclusief marineren).
 

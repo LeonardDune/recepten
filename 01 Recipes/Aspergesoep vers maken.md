@@ -19,6 +19,9 @@ tags:
   - cuisine/nederlands
   - course/voorgerecht
 ---
+
+**Bron:** [Leuke Recepten](https://www.leukerecepten.nl/recepten/aspergesoep/)
+
 ![](https://www.leukerecepten.nl/app/uploads/2020/04/aspergesoep-recept.jpg)
 
 > Heerlijk en makkelijk basisrecept voor aspergesoep met reepjes ham en ei.

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Zoet-zure Sambal Goreng
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/zoet-zure-sambal-goreng/)
 
 > Een zoet-zure sambal goreng van Indische oorsprong uit Beb Vuyk's Groot Indonesisch Kookboek. Een handig recept om restjes gaar vlees of kip op te maken. De combinatie van asem, Javaanse suiker en azijn (of citroensap) geeft het gerecht een heerlijke zoet-zure smaak. Klaar in 30 minuten en genoeg voor 3 personen.
 

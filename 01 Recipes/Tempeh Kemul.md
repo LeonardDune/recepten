@@ -4,7 +4,7 @@ title: "Tempeh Kemul"
 source:
 date_added: 2026-04-25
 cuisine: indonesisch
-course: bijgerecht
+course: hapje
 main_ingredient: tofu en tempeh
 method: wokken
 servings: 4
@@ -29,10 +29,12 @@ tags:
   - knapperig
   - fritters
   - cuisine/indonesisch
-  - course/bijgerecht
+  - course/hapje
 ---
 
 # Tempeh Kemul
+
+**Bron:** onbekend
 
 > Tempeh Kemul is een knapperige Oost-Javaanse snack waarbij plakjes tempeh worden gedompeld in een kokosbeslag met knoflook, koriander en kurkuma, en vervolgens worden gebakken tot goudbruine fritters. Het recept is afkomstig uit het Groot Indonesisch Kookboek van Beb Vuyk.
 

@@ -1,6 +1,6 @@
 ---
 title: "Chipotle Kip (Copycat Recept)"
-source: "https://www.bbcgoodfood.com/recipes/chocolate-crunch"
+source: "https://www.isabeleats.com/chipotle-chicken-recipe/"
 date_added: 2026-06-20
 cuisine: mexicaans
 course: hoofdgerecht
@@ -30,6 +30,8 @@ tags:
 ---
 
 # Chipotle Kip (Copycat Recept)
+
+**Bron:** [Isabel Eats](https://www.isabeleats.com/chipotle-chicken-recipe/)
 
 > Dit copycat Chipotle kip recept smaakt net als de gerookte, citrusachtige kip van het restaurant. Een eenvoudige marinade van sinaasappelsap, limoen, chipotle pepers en Mexicaanse kruiden maakt sappige kip die perfect is voor taco's, burritos en bowls.
 

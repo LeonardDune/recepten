@@ -1,9 +1,9 @@
 ---
 title: "Chocolade Beton Cake"
-source: "https://www.culy.nl/recepten/caponata-recept-aubergine-toscanini/"
+source:
 date_added: 2026-06-17
 cuisine: internationaal
-course: nagerecht
+course: cake en gebak
 main_ingredient: chocolade
 method: oven
 servings: 16
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/internationaal
-  - course/nagerecht
+  - course/cake-en-gebak
   - chocolade
   - cake
   - bakken
@@ -27,6 +27,8 @@ tags:
 ---
 
 # Chocolade Beton Cake
+
+**Bron:** onbekend
 
 > Een heerlijke chocolade beton cake voor als je zin hebt in iets zoets. Smaakt geweldig bij een kopje thee of koffie.
 

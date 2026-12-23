@@ -3,7 +3,7 @@ title: "Wingko Babat - Sticky Rice Snack"
 source: "https://pisangsusu.com/wingko-babat-rice-snack/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: cake en gebak
 main_ingredient: rijst
 method: oven
 time_total: 85
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - glutenvrij
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Wingko Babat - Sticky Rice Snack
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/wingko-babat-rice-snack/)
 
 > Wingko babat is een glutenvrije kleefrijstsnack afkomstig van de noordkust van Java, Indonesië. Deze kerstversie bevat boter, kokosmelk en een ei, waardoor de cake licht rijst in de oven, knapperig wordt van buiten en zacht en kleverig van binnen. De snack wordt gemaakt van ketanmeel (kleefrijstmeel) en is van nature 100% glutenvrij.
 

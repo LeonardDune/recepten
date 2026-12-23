@@ -1,9 +1,9 @@
 ---
 title: "Aardbeien Chiffon Shortcake, Geperfectioneerd"
-source: "https://www.culy.nl/recepten/chocolade-dadels-gevuld/"
+source: "https://smittenkitchen.com/2026/06/strawberry-chiffon-shortcake-perfected/"
 date_added: 2026-06-17
 cuisine: amerikaans
-course: nagerecht
+course: taart
 main_ingredient: fruit
 method: oven
 servings: 12
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/amerikaans
-  - course/nagerecht
+  - course/taart
   - zomer
   - aardbeien
   - chiffon cake
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Aardbeien Chiffon Shortcake, Geperfectioneerd
+
+**Bron:** [Smitten Kitchen](https://smittenkitchen.com/2026/06/strawberry-chiffon-shortcake-perfected/)
 
 > Een vereenvoudigde en verbeterde versie van de klassieke aardbeien chiffon shortcake: luchtig licht, gevuld met verse aardbeien en gestabiliseerde slagroom. Gemaakt met gewone bloem en kristalsuiker, zonder wijnsteen of zeven. De cakelagen blijven tot 5 à 6 dagen goed op kamertemperatuur, en de volledig opgebouwde taart houdt het meerdere dagen in de koelkast.
 

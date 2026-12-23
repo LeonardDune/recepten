@@ -31,6 +31,8 @@ tags:
   - bonen
 ---
 
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/slow-cooker-bean-chilli)
+
 > Een eenvoudige en voedzame veganistische chilli boordevol bonen, bereid in de slowcooker. De bonen zijn een goedkope manier om het gerecht te vullen en te verrijken met eiwitten. Gezond, vezelrijk en laag in calorieën.
 
 ## Ingrediënten

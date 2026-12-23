@@ -26,6 +26,8 @@ tags:
 
 # Babi Tomat
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/babi-tomat/)
+
 > Babi Tomat is een smakelijke variant op babi kecap, waarbij tomaten worden toegevoegd voor een umami smaak met een warme zuurheid. Het recept is gebaseerd op een familierecept van de Indonesische grootvader van de auteur en is geïnspireerd op een recept van Beb Vuyk. Het gerecht smaakt nog beter als het een dag van tevoren wordt bereid.
 
 ## Ingrediënten

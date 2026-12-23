@@ -1,6 +1,6 @@
 ---
 title: "Tagliolini met saffraan, citroen en boter"
-source: "https://www.bbcgoodfood.com/recipes/mexican-chicken-casserole"
+source: "https://www.the-pasta-project.com/saffron-lemon-and-butter-pasta-recipe/"
 date_added: 2026-05-28
 cuisine: italiaans
 course: hoofdgerecht
@@ -29,6 +29,8 @@ status: processed
 ---
 
 # Tagliolini met saffraan, citroen en boter
+
+**Bron:** [The Pasta Project](https://www.the-pasta-project.com/saffron-lemon-and-butter-pasta-recipe/)
 
 > Een prachtig en eenvoudig pasta recept uit Umbrië waarbij verse tagliolini linten worden gecombineerd met een romige saus van gesmolten boter, saffraan, citroenrasp, Parmigiano en room. De saffraan geeft de pasta een prachtige zonnige gele kleur. Klaar in slechts 25 minuten, perfect voor door de week of een speciale gelegenheid.
 

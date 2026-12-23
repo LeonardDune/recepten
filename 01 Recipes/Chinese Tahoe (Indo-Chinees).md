@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/chinese-tahoe-indo-chinees/"
 date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
-course: bijgerecht
+course: hoofdgerecht
 main_ingredient: tofu en tempeh
 method: bakken
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/aziatisch
-  - course/bijgerecht
+  - course/hoofdgerecht
   - tahoe
   - tofu
   - veganistisch
@@ -26,6 +26,8 @@ tags:
 ---
 
 # Chinese Tahoe (Indo-Chinees)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/chinese-tahoe-indo-chinees/)
 
 > Chinese Tahoe is een heerlijk, simpel en veganistisch Indo-Chinees recept van Beb Vuyk. Een mix van prei, ui en knoflook met ketjap en citroensap zorgt voor een heerlijk zoet-zuur smaakje, afgemaakt met knapperig gebakken tahoe. Perfect geserveerd met rijst.
 

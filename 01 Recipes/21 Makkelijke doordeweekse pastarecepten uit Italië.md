@@ -1,10 +1,10 @@
 ---
 title: "21 Makkelijke Doordeweekse Pastarecepten uit Italië"
-source: "https://www.culy.nl/recepten/romige-lentebowl-asperges/"
+source: "https://www.the-pasta-project.com/easy-weeknight-pasta-recipes-from-italy/"
 date_added: 2026-05-19
 status: processed
 cuisine: italiaans
-course: hoofdgerecht
+course: artikel
 servings: 4
 time_prep: 10
 time_cook: 20
@@ -14,7 +14,7 @@ tried: false
 tags:
   - recipe
   - cuisine/italiaans
-  - course/hoofdgerecht
+  - course/artikel
   - doordeweeks
   - snel
   - pasta
@@ -27,6 +27,8 @@ tags:
 ---
 
 # 21 Makkelijke Doordeweekse Pastarecepten uit Italië
+
+**Bron:** [The Pasta Project](https://www.the-pasta-project.com/easy-weeknight-pasta-recipes-from-italy/)
 
 > Een verzameling van 21 snelle en makkelijke doordeweekse pastarecepten uit Italië, klaar in 30 tot 60 minuten. Met opties voor vlees, vegetarisch en vis, perfect voor drukke huishoudens.
 

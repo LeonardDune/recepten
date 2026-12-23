@@ -30,6 +30,8 @@ tags:
 
 # Bumbu Bali with Fish
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/221-bumbu-bali-fish/)
+
 > Bumbu Bali met vis is een klassiek Nederlands-Indonesisch gerecht gebaseerd op een recept van Beb Vuyk. De vis wordt gestoofd in een pittige tomatensaus met Indonesische kruiden en specerijen zoals sambal terasi, galangal, citroengras en kaffirlimoenblad. Het resultaat is een smaakvolle, malse vis in een aromatische currysaus.
 
 ## Ingrediënten

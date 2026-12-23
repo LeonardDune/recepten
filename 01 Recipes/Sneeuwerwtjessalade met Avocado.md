@@ -1,9 +1,9 @@
 ---
 title: "Sneeuwerwtjessalade met Avocado"
-source: "https://www.culy.nl/recepten/ube-drankje-ube-frappe-met-kokos/"
+source: "https://smittenkitchen.com/2026/06/snow-pea-salad-with-avocado/"
 date_added: 2026-06-13
 cuisine: amerikaans
-course: salade
+course: bijgerecht
 main_ingredient: groente
 method: oven
 servings: 4
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/amerikaans
-  - course/salade
+  - course/bijgerecht
   - salade
   - sneeuwerwtjes
   - avocado
@@ -29,6 +29,8 @@ tags:
 ---
 
 # Sneeuwerwtjessalade met Avocado
+
+**Bron:** [Smitten Kitchen](https://smittenkitchen.com/2026/06/snow-pea-salad-with-avocado/)
 
 > Een frisse, knapperige salade van dun gesneden rauwe sneeuwerwtjes, romige avocado en geroosterde walnoten, aangekleed met een dressing van citroen, olijfolie en rode pepervlokken. Ideaal als lichte maaltijd of bijgerecht op warme dagen.
 

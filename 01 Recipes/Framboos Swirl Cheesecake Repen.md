@@ -1,6 +1,6 @@
 ---
 title: "Framboos Swirl Cheesecake Repen"
-source: "https://www.culy.nl/recepten/romige-lentebowl-asperges/"
+source: "https://smittenkitchen.com/2026/05/raspberry-swirl-cheesecake-bars/"
 date_added: 2026-05-17
 tags:
   - recipe
@@ -16,9 +16,9 @@ tags:
   - picknick
   - make-ahead
   - cuisine/amerikaans
-  - course/dessert
+  - course/taart
 cuisine: amerikaans
-course: dessert
+course: taart
 main_ingredient: fruit
 method: oven
 servings: 16
@@ -31,6 +31,8 @@ status: processed
 ---
 
 # Framboos Swirl Cheesecake Repen
+
+**Bron:** [Smitten Kitchen](https://smittenkitchen.com/2026/05/raspberry-swirl-cheesecake-bars/)
 
 > Romige, licht citroensmaakige cheesecake repen met een knapperige graham cracker bodem en een prachtige framboos swirl. Eenvoudig te maken en perfect voor picknicks, potlucks of feestjes. De zoet-zure frambozenpuree zorgt voor een verbluffend marmerpatroon dat er indrukwekkend uitziet maar heel eenvoudig te maken is.
 

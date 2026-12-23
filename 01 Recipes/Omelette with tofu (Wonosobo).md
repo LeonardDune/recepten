@@ -3,7 +3,7 @@ title: "Omelette with tofu (Wonosobo)"
 source: "https://pisangsusu.com/omelette-with-tofu-wonosobo/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: tofu en tempeh
 method: stoven
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Omelette with tofu (Wonosobo)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/omelette-with-tofu-wonosobo/)
 
 > Een heerlijk vegetarisch recept uit Midden-Java (Wonosobo). Deze omelet met tofu heeft eenvoudige ingrediënten, maar de zoetzure saus die er aan het einde overheen wordt gegoten bepaalt de smaak van het hele gerecht. De fijnverkruimelde tofu geeft de omelet een luchtige, wolkachtige textuur. Gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch kookboek.
 

@@ -3,11 +3,12 @@ title: "Veganistische Rijsttafel"
 source: "https://pisangsusu.com/veganistische-rijsttafel/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: artikel
 rating:
 tried: false
 tags:
   - recipe
+  - course/artikel
   - indonesisch
   - beb-vuyk
   - veganistisch
@@ -23,6 +24,8 @@ status: processed
 ---
 
 # Veganistische Rijsttafel
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/veganistische-rijsttafel/)
 
 > Een hoofdzakelijk veganistische rijsttafel met 17 gerechten, samengesteld voor 40 personen. Het menu is opgebouwd rondom de Oesih van Tempé en bevat een gevarieerde mix van smaken en kleuren typisch voor de Indische keuken. Trassi wordt vervangen door taotjo voor een veganistische umami-smaak.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - veganistisch
@@ -32,6 +33,8 @@ status: processed
 ---
 
 # Karedok (Preanger) - Veganistische Salade met Pindadressing
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/karedok-preanger/)
 
 > Karedok is een traditionele Sundanese (west-Java) rauwe groentesalade met een romige pindasaus. De salade bevat rauwe boontjes, aubergine, kool, komkommer en taogé, allemaal fijngesneden en gemengd met een kruidige dressing van pindakaas, tamarinde, kentjoer en sambal. Het gerecht is 100% veganistisch, boordevol vezels en antioxidanten, en klaar in slechts 30 minuten.
 

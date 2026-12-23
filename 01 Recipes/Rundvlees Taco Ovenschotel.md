@@ -1,6 +1,6 @@
 ---
 title: "Rundvlees Taco Ovenschotel"
-source: "https://www.bbcgoodfood.com/recipes/mexican-wedding-cookies"
+source: "https://www.bbcgoodfood.com/recipes/beef-taco-casserole"
 date_added: 2026-05-28
 cuisine: mexicaans
 course: hoofdgerecht
@@ -28,6 +28,8 @@ status: processed
 ---
 
 # Rundvlees Taco Ovenschotel
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/beef-taco-casserole)
 
 > Een makkelijke rundvlees taco ovenschotel die je van tevoren kunt bereiden. Gemaakt met potjesalsa en tacokruiden, afgetopt met knapperige tortillachips en gesmolten kaas. Perfect voor een doordeweekse maaltijd met Mexicaanse smaken.
 

@@ -3,7 +3,7 @@ title: "Rempeyek (Peyek) - Hartige Javaanse Cracker"
 source: "https://pisangsusu.com/rempeyek-peyek-hartige-javaanse-cracker/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: bijgerecht
+course: hapje
 main_ingredient: bloem en deeg
 method: oven
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - javaans
@@ -34,6 +35,8 @@ status: processed
 ---
 
 # Rempeyek (Peyek) - Hartige Javaanse Cracker
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/rempeyek-peyek-hartige-javaanse-cracker/)
 
 > Rempeyek (of peyek) is een heerlijke knapperige en licht pittige Javaanse cracker met pinda's, gemaakt van rijstmeel en tapiocameel beslag met een kruidenpasta van koenjit, kentjoer, knoflook en koriander. Het gebruik van jeruk purut (kaffir lime blad) geeft de cracker een unieke, frisse smaak. Traditioneel geserveerd als krupuk bij een Indische maaltijd.
 

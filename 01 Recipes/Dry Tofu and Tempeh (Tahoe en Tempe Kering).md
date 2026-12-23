@@ -29,6 +29,8 @@ tags:
 
 # Dry Tofu and Tempeh (Tahoe en Tempe Kering)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/365-dry-tofu-tempe/)
+
 > Een droog Indonesisch gerecht van gefrituurde tofu en tempeh, geglazuurd met een zoete en pittige siroop van Javaanse suiker (gula jawa), tamarinde en chilipepers. Volledig veganistisch en gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - traybake
   - piri-piri
   - kip
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Piri-piri chicken & sweet potato fry traybake
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/piri-piri-chicken-sweet-potato-fry-traybake)
 
 > Een makkelijke alles-in-één traybake met gemarineerde piri-piri kippendijen, geroosterde paprika's, rode ui en knapperige zoete aardappelfriet. Alles wordt vlak voor het serveren gemengd zodat de friet knapperig blijft en de kip en groenten lekker sappig zijn.
 

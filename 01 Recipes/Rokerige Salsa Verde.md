@@ -1,9 +1,10 @@
 ---
 title: "Rokerige Salsa Verde"
-source: "https://www.culy.nl/recepten/%e2%81%a0polenta-radijsjes-doperwten/"
+source: "https://www.bbcgoodfood.com/recipes/smoky-salsa-verde"
 date_added: 2026-05-26
 tags:
   - recipe
+  - course/saus
   - vegetarisch
   - mexicaans
   - salsa
@@ -26,6 +27,8 @@ tried: false
 ---
 
 # Rokerige Salsa Verde
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/smoky-salsa-verde)
 
 > Je eigen zelfgemaakte rokerige salsa verde maken is niet alleen eenvoudig, maar ook zeer aan te raden. Serveer hem bij al je favoriete Mexicaanse gerechten.
 

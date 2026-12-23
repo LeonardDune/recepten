@@ -1,6 +1,6 @@
 ---
 title: "Morisqueta (Varkensribbetjes in Geroosterde Salsa)"
-source: "https://www.the-pasta-project.com/umbrian-lentil-and-sausage-pasta-recipe/"
+source: "Isabel Eats"
 date_added: 2026-06-12
 cuisine: mexicaans
 course: hoofdgerecht
@@ -29,6 +29,8 @@ tags:
 ---
 
 # Morisqueta (Varkensribbetjes in Geroosterde Salsa)
+
+**Bron:** Isabel Eats
 
 > Morisqueta is een traditioneel Mexicaans troostgerecht uit de staat Michoacán, opgebouwd uit lagen luchtige witte rijst, romige pintobonen en malse varkensribbetjes gestoofde in een zelfgemaakte geroosterde salsa. Een eenvoudig maar ontzettend smaakvol en bevredigend gerecht.
 

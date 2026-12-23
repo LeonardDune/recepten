@@ -3,7 +3,7 @@ title: "Pangsit Goreng"
 source: "https://pisangsusu.com/pangsit/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: hapje
 main_ingredient: bloem en deeg
 method: bakken
 time_total: 55
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - chinees
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Pangsit Goreng
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pangsit/)
 
 > Pangsit Goreng zijn Indonesisch-Chinese gevulde deegjes (dumplings/wontons) waarvan het deeg helemaal zelf gemaakt wordt van bloem, maizena, eiwit en water. Het recept is gebaseerd op Beb Vuyk's klassieke recept uit het Groot Indonesisch Kookboek. De pangsit worden gevuld met een hartige vulling van gehakt, garnalen, knoflook en peterselie, en vervolgens gefrituurd tot ze goudbruin en knapperig zijn. Ze worden geserveerd als snack met een zoete chilisaus.
 

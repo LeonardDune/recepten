@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - sambal goreng
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Goreng Cabbage with Liver
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-cabbage-with-liver/)
 
 > Sambal Goreng Cabbage with Liver is a delicious Indonesian dish combining finely chopped cabbage and tender liver cubes cooked in a fragrant spice paste (bumbu) with coconut cream, lemongrass, salam leaf and asem water. A flavorful alternative to plain fried livers, inspired by Beb Vuyk's Groot Indonesisch Kookboek.
 

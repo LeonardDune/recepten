@@ -4,7 +4,7 @@ title: "Indonesische kruiden en ingrediënten gids"
 source:
 date_added: 2026-04-25
 cuisine: indonesisch
-course: saus
+course: artikel
 servings: 4
 time_prep:
 time_cook:
@@ -29,10 +29,12 @@ tags:
   - boemboe
   - curry
   - cuisine/indonesisch
-  - course/saus
+  - course/artikel
 ---
 
 # Indonesische kruiden en ingrediënten gids
+
+**Bron:** onbekend
 
 > Een uitgebreide gids over Indonesische kruiden en ingrediënten, gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek. De gids beschrijft de herkomst, smaak, gebruik en verkrijgbaarheid van essentiële Indonesische keukeningrediënten zoals tamarinde, gember, kokosmelk, ketjap, kurkuma en vele andere kruiden en specerijen die kenmerkend zijn voor de Indonesische en Indische keuken.
 

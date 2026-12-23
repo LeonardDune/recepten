@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - vegan
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Vegan Sambal Peteh
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/vegan-sambal-peteh/)
 
 > Een veganistische versie van sambal peteh, een Indonesische chilisalsa met petai bonen. In plaats van trassi (gefermenteerde garnalen) wordt miso gebruikt voor de umami-smaak. Heerlijk op een pindakaasboterham, eventueel met komkommer.
 

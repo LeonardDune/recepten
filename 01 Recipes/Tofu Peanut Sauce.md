@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegan
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Tofu Peanut Sauce
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tofu-peanut-sauce/)
 
 > Een eenvoudig en smaakvol veganistisch Indonesisch gerecht van knapperige tofu in een rijke pindasaus met sambal. Het gerecht heeft een krachtige umami-smaak en is klaar in 30-40 minuten. Gebaseerd op recept #350 uit Beb Vuyk's Groot Indonesisch Kookboek.
 

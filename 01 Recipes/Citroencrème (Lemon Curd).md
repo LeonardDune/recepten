@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/citroen-creme/"
 date_added: 2026-04-27
 status: processed
 cuisine: westers
-course: conserve
+course: inmaak
 main_ingredient: fruit
 method: stoven
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/westers
-  - course/conserve
+  - course/inmaak
   - citroen
   - lemon curd
   - zoet
@@ -25,6 +25,8 @@ tags:
 ---
 
 # Citroencrème (Lemon Curd)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/citroen-creme/)
 
 > Een makkelijke en romige citroencrème (lemon curd) gemaakt van eigeel, boter, citroensap en suiker. Bereid au bain marie en bewaard in jampotten. Heerlijk als vulling voor taartjes, over ijs of door de yoghurt.
 

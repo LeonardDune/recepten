@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - salade
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Kuluban - Indonesian Salad
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/446-kuluban-purwokerto/)
 
 > Kuluban is een Indonesische salade vergelijkbaar met Urapan: een mix van groenten met kokosrasp en verschillende kruiden en specerijen. Het gerecht is afkomstig uit Purwokerto en bevat kencur (Kaempferia galanga), wat een kenmerkende sterke smaak geeft. Het kan vegetarisch worden gemaakt door gewone chilisalsa te gebruiken in plaats van sambal terasi.
 

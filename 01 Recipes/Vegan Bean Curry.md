@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegan
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Vegan Bean Curry
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/vegan-bean-curry/)
 
 > Een volledig veganistische bonencurry met zelfgemaakte currypasta op basis van verse kruiden en specerijen. De curry is romig door de santen en vol van smaak door de aromatische pasta. Heerlijk te serveren met witte rijst, brood of zoete ovenfriet.
 

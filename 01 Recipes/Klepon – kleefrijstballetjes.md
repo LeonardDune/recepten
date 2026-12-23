@@ -3,7 +3,7 @@ title: "Klepon – kleefrijstballetjes"
 source: "https://pisangsusu.com/klepon/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: rijst
 method: koken
 time_total: 15
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - kleefrijst
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Klepon – kleefrijstballetjes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/klepon/)
 
 > Klepon zijn traditionele Indonesische kleefrijstballetjes gevuld met gula jawa (palmsuiker) en gerold door kokosrasp. Ze zijn groen van kleur door het pandanextract en geven bij het bijten een verrassende warme suikerstroop vrij. In 45 minuten op tafel: warm, zoet en spannend.
 

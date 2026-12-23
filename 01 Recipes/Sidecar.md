@@ -29,6 +29,8 @@ tags:
 
 # Sidecar
 
+**Bron:** [Smitten Kitchen](https://smittenkitchen.com/2026/04/sidecar/)
+
 > Een klassieke 1920s cocktail met cognac, sinaasappellikeur en citroensap. Sterk, fris en licht zoet — een Franse neef van de margarita. Optioneel geserveerd met een gesuikerde rand van ruw suiker.
 
 ## Ingrediënten

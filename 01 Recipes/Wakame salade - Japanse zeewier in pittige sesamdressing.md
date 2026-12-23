@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - vegan
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Wakame salade - Japanse zeewier in pittige sesamdressing
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/wakame-salade/)
 
 > Een pittige Japanse wakamesalade met een sesamdressing op basis van tahin, mirin en ketjap, aangevuld met verse gember, knoflook, rawit en rode ui. De salade is vegan, vol van smaak en perfect als bijgerecht bij sushi of Japanse rijst.
 

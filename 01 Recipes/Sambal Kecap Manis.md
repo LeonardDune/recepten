@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Kecap Manis
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-kecap/)
 
 > Sambal kecap manis is een zoete Indonesische sambal op basis van ketjap manis, gebakken sambal-ui en afgemaakt met limoensap. De saus is heerlijk zoet met een pittige nasmaak. Ideaal te combineren met vis of knapperig gebakken tempeh.
 

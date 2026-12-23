@@ -3,7 +3,7 @@ title: "Homemade Bean Sprouts"
 source: "https://pisangsusu.com/homemade-bean-sprouts/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: bijgerecht
+course: deeg en basis
 main_ingredient: groente
 method: koud bereid
 time_total: 10
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/deeg-en-basis
   - indonesisch
   - beb-vuyk
   - taugé
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Homemade Bean Sprouts
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/homemade-bean-sprouts/)
 
 > Zelf taugé kweken is leuk en eenvoudig. Met gedroogde mung bonen, een keukenrol en een plastic bakje heb je binnen vier dagen verse taugé. Afhankelijk van de lichtomstandigheden worden ze groen of wit. Ideaal als topping voor noedelgerechten of soto ajam.
 

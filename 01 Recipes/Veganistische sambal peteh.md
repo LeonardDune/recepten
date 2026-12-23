@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - veganistisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Veganistische sambal peteh
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/veganistische-sambal-peteh/)
 
 > Een veganistische versie van sambal peteh waarbij trassi (gefermenteerde garnalen) vervangen wordt door miso voor de umamismaak. De sambal is klaar in 30 minuten en heerlijk op een broodje pindakaas met komkommer.
 

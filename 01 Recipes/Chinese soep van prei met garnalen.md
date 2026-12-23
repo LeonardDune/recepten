@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/chinese-soup-of-leek-with-shrimps/"
 date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
-course: soep
+course: voorgerecht
 main_ingredient: garnalen
 method: koken
 servings: 4
@@ -16,15 +16,18 @@ tried: false
 tags:
   - recipe
   - cuisine/aziatisch
-  - course/soep
+  - course/voorgerecht
   - garnalen
   - prei
   - noedels
   - snel
   - licht
+  - soep
 ---
 
 # Chinese soep van prei met garnalen
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/chinese-soup-of-leek-with-shrimps/)
 
 > Een eenvoudige en snelle Chinese soep van prei en garnalen, op smaak gebracht met Chinese sherry (Shaohsing wijn) en sojasaus. De soep is zeer licht en klaar in 25 minuten. Gebaseerd op recept #122 uit Beb Vuyk's Groot Indonesisch Kookboek.
 

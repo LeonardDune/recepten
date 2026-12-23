@@ -1,10 +1,10 @@
 ---
 status: processed
 title: "Bakso - Chinese noodle soup with fish balls"
-source:
+source: "https://pisangsusu.com/129-chinese-mie-soep-met-visballetjes-bakso-mie/"
 date_added: 2026-04-25
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: vis
 method: stoven
 servings: 4
@@ -30,10 +30,12 @@ tags:
   - lunch
   - bawang goreng
   - cuisine/indonesisch
-  - course/soep
+  - course/voorgerecht
 ---
 
 # Bakso - Chinese noodle soup with fish balls
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/129-chinese-mie-soep-met-visballetjes-bakso-mie/)
 
 > Bakso is een Indonesische noedelsoep met visballetjes, gebaseerd op een recept van Beb Vuyk. De visballetjes worden gemaakt van zalm en scholvis, gemengd met knoflook, peper, zout en maizena, en gekookt in een smaakvolle visbouillon. De balletjes zijn fris, sappig en licht gekruid. Een heerlijke en snelle lunch.
 

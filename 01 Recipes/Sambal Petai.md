@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Petai
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-petai/)
 
 > Sambal petai is een Indonesische chili salsa boordevol petai bonen, ook wel bekend als bittere bonen of stinkbonen. De sambal heeft een uitgesproken, bijzondere smaak en geur en is heerlijk bij vis, garnalen en groentegerechten.
 

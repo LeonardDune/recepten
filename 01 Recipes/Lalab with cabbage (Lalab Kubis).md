@@ -3,7 +3,7 @@ title: "Lalab with cabbage (Lalab Kubis)"
 source: "https://pisangsusu.com/lalab-with-cabbage-lalab/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: koken
 time_total: 10
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Lalab with cabbage (Lalab Kubis)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/lalab-with-cabbage-lalab/)
 
 > Lalab Kubis is een eenvoudig Indonesisch vegetarisch bijgerecht van gestoofde koolbladeren met sambal. Het gerecht is klaar in 20 minuten en past perfect bij niet-pittige gerechten zoals Babi Ketjap.
 

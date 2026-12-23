@@ -3,7 +3,7 @@ title: "Pickled raw tomatoes (acar tomat mentah)"
 source: "https://pisangsusu.com/429-pickled-raw-tomatoes-atjar-tomat-mentah/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: koud bereid
 time_total: 40
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Pickled raw tomatoes (acar tomat mentah)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/429-pickled-raw-tomatoes-atjar-tomat-mentah/)
 
 > Een frisse Indonesische rauwe tomatensalade (acar tomat mentah) uit het kookboek van Beb Vuyk. De combinatie van sambal, zoete sojasaus en bieslook maakt dit een pittig en verfrissend gerecht. Eenvoudig te bereiden en maximaal 1 à 2 dagen houdbaar.
 

@@ -1,10 +1,10 @@
 ---
 title: "Sneeuwerwtenssalade met Avocado"
-source: "https://www.culy.nl/recepten/quiche-recept-artisjok-truffel/"
+source: "https://smittenkitchen.com/2026/06/snow-pea-salad-with-avocado/"
 date_added: 2026-06-07
 status: processed
 cuisine: internationaal
-course: salade
+course: bijgerecht
 main_ingredient: groente
 method: oven
 servings: 2
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/internationaal
-  - course/salade
+  - course/bijgerecht
   - sneeuwerwten
   - avocado
   - vegetarisch
@@ -29,6 +29,8 @@ tags:
 ---
 
 # Sneeuwerwtenssalade met Avocado
+
+**Bron:** [Smitten Kitchen](https://smittenkitchen.com/2026/06/snow-pea-salad-with-avocado/)
 
 > Een frisse, knapperige salade van dun gesneden rauwe sneeuwerwten, geroosterde walnoten en zachte avocado, omhuld in een dressing van citroen, olijfolie en rode pepervlokken. Perfect voor warme dagen of wanneer je een snelle, lichte maaltijd wilt.
 

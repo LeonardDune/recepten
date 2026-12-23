@@ -1,9 +1,9 @@
 ---
 title: "Citroen, Olijfolie & Rozemarijn Cake"
-source: "https://www.culy.nl/recepten/ube-drankje-ube-frappe-met-kokos/"
+source:
 date_added: 2026-06-15
 cuisine: italiaans
-course: ontbijt
+course: cake en gebak
 main_ingredient: fruit
 method: oven
 servings: 8
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/italiaans
-  - course/ontbijt
+  - course/cake-en-gebak
   - cake
   - olijfolie
   - citroen
@@ -27,6 +27,8 @@ tags:
 ---
 
 # Citroen, Olijfolie & Rozemarijn Cake
+
+**Bron:** onbekend
 
 > Een vochtige, rustieke cake met de frisse smaken van citroen en rozemarijn, gebakken met olijfolie en een deel volkoren speltmeel. Heerlijk als ontbijt of brunch, geserveerd met vers fruit, een lepel yoghurt en een scheutje honing.
 

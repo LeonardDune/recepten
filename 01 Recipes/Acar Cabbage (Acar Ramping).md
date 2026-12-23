@@ -28,6 +28,8 @@ tags:
 
 # Acar Cabbage (Acar Ramping)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/acar-cabbage-with-bean-sprouts/)
+
 > Acar Ramping is een warm en zuur Indonesisch koolgerecht met taugé. Het is een warme variant van de klassieke acar (ingelegde Indonesische groenten) en is 100% veganistisch. Het gerecht wordt gekruid met een zelfgemaakte bumbu van uien, knoflook, kemiries, kurkuma en gemberpoeder, en heeft een friszure smaak door de azijn. Heerlijk geserveerd met witte rijst en sambal.
 
 ## Ingrediënten

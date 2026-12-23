@@ -1,6 +1,6 @@
 ---
 title: "Boursin Pasta"
-source: "https://www.culy.nl/recepten/italiaanse-gehaktballetjes-in-tomatensaus-toscanini/"
+source:
 date_added: 2026-06-23
 cuisine: internationaal
 course: hoofdgerecht
@@ -27,6 +27,8 @@ tags:
 ---
 
 # Boursin Pasta
+
+**Bron:** onbekend
 
 > Geef de virale gebakken feta pasta een kruidig tintje met romige Boursin kaas. Met spinazie, rode ui en kerstomaatjes is dit een makkelijke doordeweekse maaltijd voor het hele gezin.
 

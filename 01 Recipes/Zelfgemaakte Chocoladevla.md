@@ -1,6 +1,6 @@
 ---
 title: "Zelfgemaakte Chocoladevla"
-source: "https://www.culy.nl/recepten/chocolade-dadels-gevuld/"
+source:
 date_added: 2026-06-23
 cuisine: nl
 course: nagerecht
@@ -26,6 +26,8 @@ tags:
 ---
 
 # Zelfgemaakte Chocoladevla
+
+**Bron:** onbekend
 
 > Giet deze romige chocoladevla over je favoriete pudding voor het ultieme troostende dessert. Serveer warm of op kamertemperatuur.
 

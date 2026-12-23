@@ -3,7 +3,7 @@ title: "Es Tjendol of Dawet"
 source: "https://pisangsusu.com/tjendol/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: drankje
 main_ingredient: bloem en deeg
 method: stoven
 time_total: 55
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/drankje
   - indonesisch
   - beb-vuyk
   - glutenvrij
@@ -34,6 +35,8 @@ status: processed
 ---
 
 # Es Tjendol of Dawet
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tjendol/)
 
 > Tjendol Dawet is een populair Indonesisch/Aziatisch toetje of drankje bestaande uit groene rijstsliertjes (tjendol) gemaakt van mungboon- en/of rijstmeel, geserveerd met kokosmelk en Javaanse suikerstroop (gula jawa) over ijs. Er zijn drie varianten: met alleen mungboonmeel, met mungboon- en rijstmeel, of met mungboon-, rijst- en tapiocameel. Het recept is glutenvrij en kan worden aangevuld met bonen, jackfruit, lychees of jonge kokosnoot.
 

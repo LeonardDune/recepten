@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vis
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Lekkerbekjes in saus (Indonesisch visgerecht)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/lekkerbekjes-sauce/)
 
 > Een klassiek Indonesisch visgerecht uit het Groot Indonesisch kookboek van Beb Vuyk. Knoflook, sojasaus, gember en kentjur maken dit gerecht tot een echte Indonesische traktatie. Zoet, zout en zeer gezond. De vis wordt gestoofd in de kruiden en specerijen en neemt alle smaken goed op.
 

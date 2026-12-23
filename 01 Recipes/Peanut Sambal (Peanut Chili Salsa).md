@@ -32,6 +32,8 @@ tags:
 
 # Peanut Sambal (Peanut Chili Salsa)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/22-peanut-sambal-chili-sauce/)
+
 > Een authentieke Indonesische pindakaas sambal die in slechts 5 minuten klaar is. Sticky, pittig en perfect als BBQ-saus voor warme zomeravonden. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten

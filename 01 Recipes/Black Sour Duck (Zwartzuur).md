@@ -27,6 +27,8 @@ tags:
 
 # Black Sour Duck (Zwartzuur)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/316-black-acid-duck/)
+
 > Zwartzuur is een klassiek Nederlands-Indonesisch gerecht van eend gestoofd in rode wijn met kruidnagel, kaneel, zoete sojasaus en azijn. Het gerecht heeft een uitgesproken, donkere smaak door de combinatie van specerijen en wijn, en is gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten

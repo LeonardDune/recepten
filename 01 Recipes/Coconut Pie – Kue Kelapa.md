@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/coconut-cake/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: dessert
+course: taart
 main_ingredient: bloem en deeg
 method: oven
 servings: 8
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/dessert
+  - course/taart
   - kokos
   - taart
   - zoet
@@ -24,6 +24,8 @@ tags:
 ---
 
 # Coconut Pie – Kue Kelapa
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/coconut-cake/)
 
 > Een Indonesische kokostaart (Kue Kelapa) met een chewy textuur van binnen en een knapperige buitenlaag. Dit recept is een aangepaste versie van een origineel recept uit Beb Vuyk's Groot Indonesisch Kookboek, zodat de taart altijd lekker sappig blijft.
 

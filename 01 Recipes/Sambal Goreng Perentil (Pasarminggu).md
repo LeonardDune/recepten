@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kokos
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Sambal Goreng Perentil (Pasarminggu)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-perentil-pasarminggu/)
 
 > Sambal Goreng Perentil is een authentiek Indonesisch gerecht uit Pasarminggu (Zuid-Jakarta), bestaande uit kleine gehaktballetjes gestoofd in een pittige kokossaus met aardappel en peultjes. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek.
 

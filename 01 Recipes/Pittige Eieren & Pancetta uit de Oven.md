@@ -1,10 +1,10 @@
 ---
 title: "Pittige Eieren & Pancetta uit de Oven"
-source: "https://smittenkitchen.com/2026/05/raspberry-swirl-cheesecake-bars/"
+source: "https://italianfoodforever.com/2026/05/spicy-egg-pancetta-bake/"
 date_added: 2026-05-16
 status: processed
 cuisine: italiaans
-course: lunch
+course: ontbijt en lunch
 main_ingredient: varken
 method: oven
 servings: 2
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/italiaans
-  - course/lunch
+  - course/ontbijt-en-lunch
   - eieren
   - pancetta
   - tomatensaus
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Pittige Eieren & Pancetta uit de Oven
+
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/2026/05/spicy-egg-pancetta-bake/)
 
 > Eieren gebakken in een pittige tomatensaus met pancetta, knoflook en verse kruiden. Een eenvoudig en smaakvol gerecht dat perfect is als lunch, brunch of lichte avondmaaltijd. Serveer met knapperig Italiaans brood.
 

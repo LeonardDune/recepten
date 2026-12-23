@@ -1,9 +1,9 @@
 ---
 title: "Jam & coconut sponge"
-source: "https://www.culy.nl/recepten/kunu-aya-tijgernotenmelk/"
+source:
 date_added: 2026-05-12
 cuisine: internationaal
-course: dessert
+course: cake en gebak
 main_ingredient: kokos
 method: oven
 time_total: 45
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - vegetarisch
   - cake
   - kokosnoot
@@ -23,6 +24,8 @@ status: processed
 ---
 
 # Jam & coconut sponge
+
+**Bron:** onbekend
 
 > Elevate this retro recipe with fresh raspberries and toasted desiccated coconut. Using coconut milk in the batter results in a sponge with a moist, tender crumb.
 

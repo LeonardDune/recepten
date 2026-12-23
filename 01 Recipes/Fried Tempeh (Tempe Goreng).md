@@ -3,7 +3,7 @@ title: "Fried Tempeh (Tempe Goreng)"
 source: "https://pisangsusu.com/367-tempe-goreng-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: tofu en tempeh
 method: bakken
 time_total: 75
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - tempeh
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Fried Tempeh (Tempe Goreng)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/367-tempe-goreng-2/)
 
 > Een eenvoudig en smakelijk basisrecept voor gebakken tempeh (tempe goreng), gebaseerd op het recept van Beb Vuyk uit het Groot Indonesisch Kookboek. De tempeh wordt gemarineerd in tamarindewater en daarna knapperig gebakken. Een heerlijk vegetarisch bijgerecht of snack.
 

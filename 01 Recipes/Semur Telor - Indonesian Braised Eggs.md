@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Semur Telor - Indonesian Braised Eggs
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/semur-telor-braised-eggs/)
 
 > Semur Telor is een klassiek Indonesisch gerecht van gebakken eieren gestoofd in een zoete sojasaus met nootmuskaat. Het woord 'semur' is afgeleid van het Nederlandse woord 'smoor' (braiseren). Nootmuskaat is een essentieel ingrediënt in elk semur-gerecht. Een eenvoudig maar smaakvol vegetarisch recept.
 

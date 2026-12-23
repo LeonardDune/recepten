@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Ternataanse Kip
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/ternataanse-kip/)
 
 > Een romig maar ook pittig kipgerecht in een ingedikte saus, afkomstig van het Noord-Molukse eiland Ternate. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch kookboek. De kruidenmix (boemboe) van ui, knoflook, sambal terasi, kemiries en gember geeft dit gerecht een rijke, pittige smaak, afgerond met kokoscreme en citroensap.
 

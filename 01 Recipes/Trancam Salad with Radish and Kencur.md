@@ -3,7 +3,7 @@ title: "Trancam Salad with Radish and Kencur"
 source: "https://pisangsusu.com/terancam-salad-with-radish-and-kencur/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: koud bereid
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - salade
@@ -32,6 +33,8 @@ status: processed
 ---
 
 # Trancam Salad with Radish and Kencur
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/terancam-salad-with-radish-and-kencur/)
 
 > Trancam is a crispy and spicy Indonesian salad packed with radish, cucumber, bean sprouts and Thai basil. The dressing is made from coconut cream, grated coconut, sambal and kencur, giving it a rich, creamy and spicy flavor. A recipe translated from Beb Vuyk's Groot Indonesisch Kookboek.
 

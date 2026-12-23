@@ -3,7 +3,7 @@ title: "Vegan Dumplings met Boomoorpaddestoelen"
 source: "https://pisangsusu.com/vegetarische-dumplings/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: lunch
+course: ontbijt en lunch
 main_ingredient: tofu en tempeh
 method: stomen
 time_total: 120
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/ontbijt-en-lunch
   - indonesisch
   - beb-vuyk
   - vegan
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Vegan Dumplings met Boomoorpaddestoelen
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/vegetarische-dumplings/)
 
 > Vegan dumplings gevuld met zachte Japanse tahoe, boomoorpaddestoelen, prei, gember en knoflook. De vulling wordt gestoomd in een bamboe stoommandje en geserveerd met chili en zoute ketjapsaus. De dumplings zijn ook prima in te vriezen met rauwe vulling.
 

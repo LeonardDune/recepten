@@ -3,7 +3,7 @@ title: "Varkentje Rund Bapao - Zelfgemaakte Stoombroodjes met Gehaktvulling"
 source: "https://pisangsusu.com/varkentje-rund-bapao/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hapje
 main_ingredient: gehakt
 method: stomen
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - bapao
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Varkentje Rund Bapao - Zelfgemaakte Stoombroodjes met Gehaktvulling
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/varkentje-rund-bapao/)
 
 > Varkentje Rund Bapao zijn schattige Chinese stoombroodjes gevuld met een smaakvolle half-om-half gehaktvulling met ketjap manis en ketjap pedis. De broodjes zijn gevormd als kleine varkentjes met oortjes, een neus en sesamzaadjes als oogjes. Het luchtige deeg met gist en bakpoeder wordt gestoomd voor een zachte, luchtige textuur. Een heerlijk comfortfood met een zoete en volle smaak.
 

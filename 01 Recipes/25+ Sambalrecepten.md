@@ -4,7 +4,7 @@ title: "25+ Sambalrecepten"
 source: "https://pisangsusu.com/25-eenvoudige-sambals-om-zelf-te-maken/"
 date_added: 2026-04-26
 cuisine: indonesisch
-course: saus
+course: artikel
 servings: 4
 time_prep:
 time_cook: "5 min"
@@ -30,10 +30,12 @@ tags:
   - vijzel
   - trassi
   - cuisine/indonesisch
-  - course/saus
+  - course/artikel
 ---
 
 # 25+ Sambalrecepten
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/25-eenvoudige-sambals-om-zelf-te-maken/)
 
 > Een uitgebreide verzameling van 25+ authentieke Indonesische sambalrecepten, gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek. De recepten variëren van basisrecepten zoals sambal oelek en sambal trassi tot complexere varianten met garnalen, kokos, fruit en groenten. Sambals zijn onderverdeeld in twee categorieën: sambals die lang bewaard kunnen worden (gebakken in de wok) en verse sambals die per maaltijd gemaakt worden.
 

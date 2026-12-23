@@ -3,7 +3,7 @@ title: "Pandan Sponscake"
 source: "https://pisangsusu.com/pandan-sponscake/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: oven
 time_total: 70
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - pandan
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Pandan Sponscake
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pandan-sponscake/)
 
 > Een luchtige Indische pandan sponscake zonder boter, met een mooie groene kleur door pandanextract. Dit is een basiscake die perfect is als basis voor taarten of heerlijk te eten met poedersuiker, slagroom, vers fruit of marshmallow meringue. Het geheim zit in het voorzichtig mengen van eiwit en eigeel en het omgekeerd laten afkoelen zodat de cake niet inzakt.
 

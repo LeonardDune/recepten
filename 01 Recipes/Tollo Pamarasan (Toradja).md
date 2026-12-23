@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - toradja
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Tollo Pamarasan (Toradja)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tollo-pamarasan-toradja/)
 
 > Tollo Pamarasan is een traditioneel gerecht uit Toradja, een gebied in Zuid-Celebes (Sulawesi), Indonesië. Het gerecht wordt bereid met half vet varkensvlees en een eenvoudige maar smaakvolle boemboe van uien, knoflook, sambal en peper. Kenmerkend is het gebruik van kloewaknoten (of petehbonen als alternatief), die een bijzondere, diepe smaak geven. Afgewerkt met knapperige prei en bieslook is dit een authentiek Indisch gerecht.
 

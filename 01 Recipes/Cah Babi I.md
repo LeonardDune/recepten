@@ -25,6 +25,8 @@ tags:
 
 # Cah Babi I
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/527-cah-babi-i/)
+
 > Cah Babi is een klassiek Indonesisch varkensvleesgerecht uit het kookboek van Beb Vuyk. Het is een eenvoudig en snel gerecht met weinig ingrediënten, klaar in 25 minuten. De zoete ketjap maakt het vlees mals en geeft een heerlijke saus.
 
 ## Ingrediënten

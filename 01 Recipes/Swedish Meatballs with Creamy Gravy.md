@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - zweedse gehaktballen
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Swedish Meatballs with Creamy Gravy
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/famous-dishes-from-around-the-world/)
 
 > Zweedse gehaktballen gemaakt van kalkoengehakt, zacht gemaakt met in melk geweekt witbrood en gekruid met nootmuskaat en komijn. Geserveerd in een romige saus met Dijon mosterd en verse dille, over eiernoodles met lingonberry- of cranberrysaus.
 

@@ -27,6 +27,8 @@ tags:
 
 # Cha Soba Noodles with Shrimps
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/cha-soba-noodles-with-shrimps/)
+
 > Een licht, gezond en snel Aziatisch noedelgerecht met Japanse cha soba noedels en garnalen. De noedels hebben een subtiele groene theesmaak en worden gecombineerd met een heerlijke mix van hoisin, mirin, vissaus en sesamolie. Klaar in 20 minuten, perfect als lunch of snelle doordeweekse maaltijd.
 
 ## Ingrediënten

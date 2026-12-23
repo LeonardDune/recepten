@@ -3,7 +3,7 @@ title: "Tahoe Isi (vegan)"
 source: "https://pisangsusu.com/tahoe-isi-vegan/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: tofu en tempeh
 method: bakken
 time_total: 110
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - tahoe
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Tahoe Isi (vegan)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tahoe-isi-vegan/)
 
 > Tahoe Isi is een klassiek Indonesisch gerecht van gevulde en gefrituurde tahoe (tofu). De tahoe wordt uitgehold, gevuld met een gekruide groentevulling van wortel, kool en selderie, en vervolgens gedompeld in een knapperig rijstmeelbeslag met knoflook en kemirinoten. Geserveerd met zoete ketjap is dit een heerlijk vegan bijgerecht.
 

@@ -3,7 +3,7 @@ title: "Perkedel with Fish (Indonesian Mackerel from the Oven)"
 source: "https://pisangsusu.com/frikadel-with-fish/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: vis
 method: oven
 time_total: 45
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - vis
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Perkedel with Fish (Indonesian Mackerel from the Oven)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/frikadel-with-fish/)
 
 > Perkedel met vis is een klassiek Indonesisch gerecht gebaseerd op een recept van Beb Vuyk. Het bestaat uit gekookte makreel gemengd met aardappelpuree, ui, knoflook en ei, gebakken in de oven met een knapperig paneermeel korstje. Het gerecht is van buiten krokant en van binnen sappig en smaakvol.
 

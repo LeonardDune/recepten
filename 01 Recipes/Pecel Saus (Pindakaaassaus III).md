@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - pindakaas
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Pecel Saus (Pindakaaassaus III)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/470-peanut-sauce-iii-pecel-sauce/)
 
 > Een klassieke Indonesische pecel saus op basis van pindakaas, gebaseerd op het recept van Beb Vuyk. Deze saus onderscheidt zich van een gado-gado saus doordat er geen kokosmelk in wordt gebruikt, maar wel kencur (Kaempferia galanga) en tamarinde. De kencur geeft de saus een typisch Aziatisch aroma. Heerlijk bij licht gekookte groenten zoals bloemkool, broccoli, sugarsnaps en komkommer, of als onderdeel van een Indonesische salade (pecel).
 

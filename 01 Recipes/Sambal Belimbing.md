@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Belimbing
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-belimbing/)
 
 > Sambal Belimbing is een Indonesische sambal gemaakt met stervrucht (belimbing) en ansjovis. De combinatie van zoet-zuur fruit met hete pepers en de umamismaak van ansjovis en trassi maakt deze sambal bijzonder smaakvol. Lekker als smaakmaker bij gebakken tahoe, vleesgerechten of op een boterham met pindakaas.
 

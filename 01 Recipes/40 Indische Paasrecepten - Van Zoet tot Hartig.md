@@ -4,7 +4,7 @@ title: "40 Indische Paasrecepten - Van Zoet tot Hartig"
 source: "https://pisangsusu.com/40-indische-paasrecepten/"
 date_added: 2026-04-26
 cuisine: indonesisch
-course: soep
+course: artikel
 servings: 4
 time_prep:
 time_cook:
@@ -30,10 +30,12 @@ tags:
   - feestdagen
   - rijsttafel
   - cuisine/indonesisch
-  - course/soep
+  - course/artikel
 ---
 
 # 40 Indische Paasrecepten - Van Zoet tot Hartig
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/40-indische-paasrecepten/)
 
 > Een verzameling van 40 Indische paasrecepten, samengesteld door Pauline Chavannes de Senerpont Domis. De lijst bevat een mix van zoete en hartige gerechten, van populaire blogposts tot minder bekende gerechten. Recepten zijn afkomstig van zowel Beb Vuyk als de auteur zelf, en omvatten soepen, snacks, hoofdgerechten en desserts.
 

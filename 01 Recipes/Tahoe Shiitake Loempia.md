@@ -3,7 +3,7 @@ title: "Tahoe Shiitake Loempia"
 source: "https://pisangsusu.com/tahoe-shiitake-loempia/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: tofu en tempeh
 method: frituren
 time_total: 55
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - tahoe
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Tahoe Shiitake Loempia
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tahoe-shiitake-loempia/)
 
 > Knapperige loempia's gevuld met gefrituurde tahoe in een gekruid rijstmeelbeslag en hartige gebakken shiitake paddestoelen, aangevuld met verse groenten zoals prei, komkommer en sla. Een vegetarische variant op de klassieke loempia, vol smaak en textuur.
 

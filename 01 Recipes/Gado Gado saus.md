@@ -9,6 +9,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - gado gado
@@ -23,6 +24,8 @@ status: processed
 ---
 
 # Gado Gado saus
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/video-hoe-maak-je-gado-gado-saus/)
 
 > Een klassieke Indonesische Gado Gado saus gemaakt met kokosmelk en pindakaas, bereid volgens een traditioneel Indisch recept.
 

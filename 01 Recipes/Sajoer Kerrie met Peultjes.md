@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - sajoer
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sajoer Kerrie met Peultjes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sajoer-kerrie-2/)
 
 > Sajoer Kerrie met Peultjes is een rijke Indonesische groentecurry gebaseerd op een recept van Beb Vuyk. De smaakvolle kruidige saus combineert peultjes, worteltjes en aardappel met garnalen in een aromatische bouillon met santen en tamarinde. Het gerecht is klaar in 40 minuten en kan eenvoudig veganistisch gemaakt worden door de garnalen weg te laten.
 

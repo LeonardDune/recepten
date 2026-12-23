@@ -1,10 +1,10 @@
 ---
 status: processed
 title: "Chicken Pesto Orzo Salad"
-source: "https://www.bbcgoodfood.com/recipes/our-favourite-food-and-wine-pairings-right-now"
+source:
 date_added: 2026-04-15
 cuisine: italiaans
-course: lunch
+course: ontbijt en lunch
 main_ingredient: kip
 method: koken
 servings:
@@ -18,10 +18,12 @@ image:
 tags:
   - recipe
   - cuisine/italiaans
-  - course/lunch
+  - course/ontbijt-en-lunch
 ---
 
 # Chicken Pesto Orzo Salad
+
+**Bron:** onbekend
 
 > Een verfrissende lentepastasalade met zelfgemaakte kruidenpesto en geschaafde amandelen, aangevuld met seizoensasperges. Een lichte en smaakvolle upgrade van de klassieke pastasalade.
 

@@ -3,7 +3,7 @@ title: "Garnalen Gehakt (Perkedel Oedang)"
 source: "https://pisangsusu.com/garnalen-gehakt-ii-perkedel-oedang/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: garnalen
 method: bakken
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - garnalen
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Garnalen Gehakt (Perkedel Oedang)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/garnalen-gehakt-ii-perkedel-oedang/)
 
 > Perkedel Oedang zijn gehaktballetjes gemaakt van garnalen en geraspte kokos, gekruid met een Indonesische boemboe van uien, knoflook, lombok, ketoembar en djinten. Een klassiek Indonesisch recept uit Beb Vuyk's Groot Indonesisch Kookboek, lekker als bijgerecht bij bijvoorbeeld sajoer lodeh.
 

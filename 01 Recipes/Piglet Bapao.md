@@ -3,7 +3,7 @@ title: "Piglet Bapao"
 source: "https://pisangsusu.com/piglet-bapao/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: gehakt
 method: stomen
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - bapao
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Piglet Bapao
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/piglet-bapao/)
 
 > Schattige gestoomde Chinese broodjes (bapao) in de vorm van biggetjes, gevuld met een smakelijk mengsel van half-om-half gehakt (varken en rund), ui, knoflook en zoete sojasaus. Het deeg wordt gemaakt met zowel bakpoeder als gist voor een extra luchtig resultaat. Een populair en feestelijk comfort food recept.
 

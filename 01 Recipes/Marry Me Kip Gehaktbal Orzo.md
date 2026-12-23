@@ -24,6 +24,8 @@ status: processed
 
 # Marry Me Kip Gehaktbal Orzo
 
+**Bron:** [Culy](https://www.culy.nl/recepten/marry-me-kip-gehaktbal-orzo/)
+
 > Geef de favoriete 'Marry Me' kip een levendige twist met citroengehaktballen en orzo. Lentebladeren zorgen voor bite, maar je kunt ook spinazie toevoegen als je dat liever hebt.
 
 ## Ingrediënten

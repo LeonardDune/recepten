@@ -1,9 +1,9 @@
 ---
 title: "Kleurrijke Linzensalade met Verse Kruiden"
-source: "https://www.culy.nl/recepten/zee-egel-creme-brulee-asperge/"
+source: "https://italianfoodforever.com/2026/06/colorful-lentil-salad-with-fresh-herbs/"
 date_added: 2026-06-12
 cuisine: italiaans
-course: salade
+course: bijgerecht
 main_ingredient: peulvruchten
 method: koken
 servings: 8
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/italiaans
-  - course/salade
+  - course/bijgerecht
   - linzen
   - salade
   - verse kruiden
@@ -32,6 +32,8 @@ tags:
 ---
 
 # Kleurrijke Linzensalade met Verse Kruiden
+
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/2026/06/colorful-lentil-salad-with-fresh-herbs/)
 
 > Een kleurrijke en smaakvol linzensalade boordevol verse kruiden, knapperige paprika, granaatappelzaadjes en geroosterde walnoten. Afgemaakt met een frisse appelciderazijn-vinaigrette met een vleugje Dijon-mosterd. Geïnspireerd op de Umbrische keuken uit Italië, waar linzen een vaste plek hebben in de dagelijkse kookkunst. De salade is tot drie dagen houdbaar in de koelkast en is ideaal om mee te nemen naar een picknick of potluck.
 

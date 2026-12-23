@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/black-lemper-with-tuna/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: vis
 method: stomen
 servings: 8
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/snack
+  - course/hapje
   - kleefrijst
   - tonijn
   - glutenvrij
@@ -26,6 +26,8 @@ tags:
 ---
 
 # Black Lemper with Tuna - Indonesian Glutinous (sticky) Rice Snack
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/black-lemper-with-tuna/)
 
 > Black Lemper with Tuna is een Indonesische kleefrijst-snack gevuld met een zoete en goed gekruide tonijnvulling. De rijst is gemaakt van een mix van zwarte en witte kleefrijst, wat een prachtige paarse kleur geeft. De rijst wordt op smaak gebracht met kokosmelk en Indonesische kruiden, terwijl de tonijnvulling wordt gekruid met citroengras, kurkuma, koriander en komijn. De lempers worden ingepakt in bananenbladeren voor een authentieke presentatie.
 

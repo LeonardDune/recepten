@@ -3,7 +3,7 @@ title: "Koreaanse spareribs"
 source: "https://pisangsusu.com/koreaanse-spareribs/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: varken
 method: grillen
 time_total: 720
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - varkensvlees
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Koreaanse spareribs
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/koreaanse-spareribs/)
 
 > Koreaanse spareribs gemarineerd in een smaakvolle marinade van geraspte peer, knoflook, lente-uitjes, ketjap, sesamolie en sesamzaad. De ribs worden 24 uur gemarineerd, vervolgens gegaard in zilverpapier op de BBQ en daarna krokant geroosterd. Geserveerd in slablaadjes met hoisinsaus, geïnspireerd op de Koreaanse BBQ-traditie.
 

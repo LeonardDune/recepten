@@ -33,6 +33,8 @@ tags:
 
 # Sayur Lodeh with Mixed Vegetables
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/112-sayur-lodeh-mixed-vegetables/)
+
 > Sayur Lodeh is een klassiek Indonesisch gerecht van knapperige groenten in een kokosmelkbouillon. Het recept is vertaald uit het Groot Indonesisch Kookboek van Beb Vuyk. Heerlijk als hoofdgerecht met of zonder witte rijst, en eventueel met een gepocheerd ei erop. Lekker zowel in de zomer als in de winter, bijvoorbeeld naast een pittige rendang.
 
 ## Ingrediënten

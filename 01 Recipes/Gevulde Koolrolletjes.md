@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kool
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Gevulde Koolrolletjes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/gevulde-koolrolletjes/)
 
 > Indonesische gevulde koolrolletjes gevuld met gekruid gehakt van schapevlees, bereid in de oven met een santen-bouillonsaus en kokosmeel. Een klassiek recept gebaseerd op Beb Vuyk's Groot Indonesisch kookboek.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - makreel
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Zure Makreel – Asem Ikan
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/zure-vis/)
 
 > Zure Makreel (Asem Ikan) is een Indonesisch gerecht waarbij makreel wordt gemarineerd in tamarinde en zout, en vervolgens gestoofd in een kruidige boemboe met azijn. De romige smaak van de makreel combineert heerlijk met de zure saus van tamarinde en azijn. Een authentiek recept uit Beb Vuyk's Groot Indonesisch Kookboek.
 

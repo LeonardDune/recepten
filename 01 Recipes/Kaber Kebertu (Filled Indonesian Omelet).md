@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - omelet
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Kaber Kebertu (Filled Indonesian Omelet)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/kaber-kebertu/)
 
 > Kaber Kebertu is a traditional Indonesian stuffed omelet from Beb Vuyk's Groot Indonesisch Kookboek. The omelet is filled with a spiced mixture of meat, chicken, fish or shrimp seasoned with a fragrant bumbu of coriander, cumin, turmeric, sambal and terasi, enriched with coconut cream. The result is a juicy omelet with a rich and aromatic filling.
 

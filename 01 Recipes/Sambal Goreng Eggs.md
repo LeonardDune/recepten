@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - sambal goreng
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Sambal Goreng Eggs
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-egg/)
 
 > Sambal Goreng Egg is an Indonesian dish of hard boiled eggs simmered in a rich, spiced sambal sauce with coconut cream, lemongrass and galangal. It is a quick, easy and flavorful meat-free side dish that pairs perfectly with white rice or as part of a larger rice table (rijsttafel).
 

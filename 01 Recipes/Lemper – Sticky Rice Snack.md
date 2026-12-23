@@ -3,7 +3,7 @@ title: "Lemper – Sticky Rice Snack"
 source: "https://pisangsusu.com/lemper-sticky-rice-snack/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: rijst
 method: stomen
 time_total: 145
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - kleefrijst
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Lemper – Sticky Rice Snack
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/lemper-sticky-rice-snack/)
 
 > Lemper is een klassieke Indonesische snack van kleverige kokosrijst gevuld met gekruide kipdraden (ayam suwir). De rijst wordt op smaak gebracht met pandanblad, jeruk purut en salamblad, terwijl de vulling een rijke bumbu heeft van citroengras, kurkuma, koriander en komijn. De lempers worden opgerold in keukenfoelie en zijn perfect als snack, lunch of zelfs ontbijt.
 

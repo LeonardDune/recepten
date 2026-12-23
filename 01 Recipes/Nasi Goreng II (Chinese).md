@@ -4,7 +4,7 @@ title: "Nasi Goreng II (Chinese)"
 source: "https://pisangsusu.com/7-nasi-goreng-ii-chinese/"
 date_added: 2026-04-26
 cuisine: indonesisch
-course: bijgerecht
+course: hoofdgerecht
 main_ingredient: rijst
 method: wokken
 servings: 4
@@ -33,10 +33,12 @@ tags:
   - omelet
   - Beb Vuyk
   - cuisine/indonesisch
-  - course/bijgerecht
+  - course/hoofdgerecht
 ---
 
 # Nasi Goreng II (Chinese)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/7-nasi-goreng-ii-chinese/)
 
 > Een Chinese nasi goreng uit het Groot Indonesisch Kookboek van Beb Vuyk. Dit recept verschilt duidelijk van de Javaanse variant: er wordt reuzel (of eendenvet) gebruikt en het gerecht wordt afgemaakt met reepjes omelet, ham, selderij en bieslook. Een complete maaltijd zoals geserveerd in Chinese restaurants, met een licht rokerige smaak wanneer eendenvet wordt gebruikt.
 

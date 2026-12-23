@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/droog-gebakken-garnalen/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: bijgerecht
+course: hoofdgerecht
 main_ingredient: garnalen
 method: bakken
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/bijgerecht
+  - course/hoofdgerecht
   - garnalen
   - droogbakken
   - kokos
@@ -26,6 +26,8 @@ tags:
 ---
 
 # Droog gebakken garnalen (Goreng Oedang Kering)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/droog-gebakken-garnalen/)
 
 > Droog gebakken garnalen, ook wel Goreng Oedang Kering, is een klassiek recept uit Beb Vuyks Groot Indonesisch Kookboek. Met simpele ingrediënten zoals cocktailgarnalen, kokosmeel, uien en tamarinde wordt een verrassend smaakvol gerecht gemaakt. Door het droogbakken concentreert de smaak zich en geeft de geroosterde kokos een heerlijk zoet accent.
 

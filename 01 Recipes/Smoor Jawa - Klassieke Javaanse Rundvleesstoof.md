@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - javaans
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Smoor Jawa - Klassieke Javaanse Rundvleesstoof
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/138-smoor-jawa-classic-meat-dish-javanese-way/)
 
 > Smoor Jawa is een klassiek Javaans stoofgerecht van rundvlees uit het Groot Indonesisch Kookboek van Beb Vuyk. Het vlees wordt eerst 2,5 uur gesmoord in water met kruiden en specerijen, daarna gebakken in boter en vervolgens gestoofde in de bouillon met sojasaus en citroensap. Het resultaat is mals, smaakvol en licht pittig vlees.
 

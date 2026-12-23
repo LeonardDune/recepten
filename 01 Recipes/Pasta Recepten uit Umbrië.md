@@ -1,9 +1,9 @@
 ---
 title: "Pasta Recepten uit Umbrië"
-source: "https://www.culy.nl/recepten/chocolade-dadels-gevuld/"
+source: "https://www.the-pasta-project.com/pasta-recipes-from-umbria/"
 date_added: 2026-06-19
 cuisine: italiaans
-course: hoofdgerecht
+course: artikel
 servings:
 time_prep:
 time_cook:
@@ -13,7 +13,7 @@ tried: false
 tags:
   - recipe
   - cuisine/italiaans
-  - course/hoofdgerecht
+  - course/artikel
   - collectie
   - umbrië
   - pasta
@@ -34,6 +34,8 @@ tags:
 ---
 
 # Pasta Recepten uit Umbrië
+
+**Bron:** [The Pasta Project](https://www.the-pasta-project.com/pasta-recipes-from-umbria/)
 
 > Een verzameling van 12 traditionele pastarecepten uit Umbrië, de groene hartstreek van Italië. De gerechten zijn rustiek, aards en seizoensgebonden, gebaseerd op lokale ingrediënten zoals berglinzen, Trasimeno bonen, Roveja wilde erwten, zwarte truffels, Norcia worst en saffraan. Van hartige pastagerechten en gnocchi tot een unieke zoete pastataart met chocolade en walnoten.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - mango
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Mangosalade met verse Citroengras
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/mangosalade/)
 
 > Een frisse en pittige mangosalade met de perfecte balans tussen zoet, zuur en pittig. Geïnspireerd op de Thaise keuken, met verse citroengras, rode ui, koriander en een umami-rijke dressing. Heerlijk als bijgerecht bij rijst en een curry-gerecht.
 

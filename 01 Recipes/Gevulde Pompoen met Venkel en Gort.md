@@ -27,6 +27,8 @@ status: processed
 
 # Gevulde Pompoen met Venkel en Gort
 
+**Bron:** Gather – Gill Meller (Good Cook), p. 171
+
 > Kleine uitgeholde pompoenen, samen met venkelpartjes zacht geroosterd en daarna gevuld met parelgort, geroosterde venkel, kaas, boter en knoflook. Pompoen en venkel geven zoetheid, de gort karakter.
 
 ## Ingrediënten

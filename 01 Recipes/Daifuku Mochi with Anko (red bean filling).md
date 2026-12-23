@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/daifuku-mochi-with-anko-bean-filling/"
 date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
-course: dessert
+course: nagerecht
 main_ingredient: rijst
 method: stomen
 servings: 10
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/aziatisch
-  - course/dessert
+  - course/nagerecht
   - glutenvrij
   - vegetarisch
   - japans
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Daifuku Mochi with Anko (red bean filling)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/daifuku-mochi-with-anko-bean-filling/)
 
 > Daifuku mochi is een Japans kleefrijstgebakje gevuld met zoete rode bonenpasta (anko). Dit eenvoudige recept gebruikt azuki bonen uit blik, zoet gemaakt met gula jawa, en ketan meel voor het mochideeg, snel bereid in de magnetron. Het resultaat zijn zachte, taaie mochi-pakketjes gevuld met een rijke, zoete bonenvulling — een geliefd Japans traktatie dat traditioneel met Nieuwjaar wordt genoten.
 

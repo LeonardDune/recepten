@@ -3,7 +3,7 @@ title: "Kue Lapis Cupcakes"
 source: "https://pisangsusu.com/kue-lapis-cupcakes-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: stomen
 time_total: 50
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - glutenvrij
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Kue Lapis Cupcakes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/kue-lapis-cupcakes-2/)
 
 > Kue lapis cupcakes zijn Indonesische gestoomde cakejes gemaakt van rijst- en tapiocameel. Ze zijn romig, zoet en zacht van smaak. Door gebruik te maken van siliconen cupcakevormpjes krijgen ze een leuke vorm. De Indonesische voedselkleurstoffen geven ze ook een extra smaakje, zoals rozenwater (rood) of pandan (groen). Heerlijk als snack of dessert bij groene thee of kokosijs.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - japans
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Kayaku Gohan - Japanese Rice
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/japanese-rice-kayaku-gohan/)
 
 > Kayaku Gohan is een Japanse rijstschotel bereid in een rijststomer met varkensbuik, shiitake paddenstoelen, tofu en zoete aardappel. De rijst wordt op smaak gebracht met dashi en mirin, wat een heerlijke umami-smaak geeft. Een eenvoudig gerecht waarbij je alles in de stomer doet en het resultaat verrassend smaakvol is.
 

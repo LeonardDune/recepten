@@ -31,6 +31,8 @@ tags:
 
 # Sambal Ulek
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/15-sambal-oelek-chili-sauce/)
+
 > Sambal ulek is de basis van veel Indonesische chilisauzen (sambals). Het is een eenvoudige sambal gemaakt door chilipepers en zout samen te wrijven. Het kan als basis dienen voor andere sambals zoals sambal trassi of sambal badjak, of gewoon als gewone sambal worden gegeten.
 
 ## Ingrediënten

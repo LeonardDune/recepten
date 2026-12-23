@@ -27,6 +27,8 @@ status: processed
 
 # Champignonsoep met Groene Kool en Gember
 
+**Bron:** delicious. hét groenteboek! (Fontaine Uitgevers), p. 68
+
 > Romige champignonsoep op basis van gekaramelliseerde ui en knoflook, met rozemarijn, verse gember en reepjes groene kool die er pas op het laatst in gaan. Lunch- of voorgerecht.
 
 ## Ingrediënten

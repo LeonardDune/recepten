@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vis
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sour Mackerel – Asem Ikan
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sour-mackerel/)
 
 > Een zuur en pittig Indonesisch visgerecht waarbij makreel wordt gestoofd in een kruidenpasta van knoflook, sambal, kemirie en kurkuma, met azijn en tamarinde voor een frisse, zure smaak. Het vette vlees van de makreel maakt de saus romig en de zuurheid zorgt voor een licht en fris gerecht. Gebaseerd op recept #217 uit Beb Vuyk's Groot Indonesisch Kookboek.
 

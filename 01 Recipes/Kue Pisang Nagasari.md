@@ -3,7 +3,7 @@ title: "Kue Pisang Nagasari"
 source: "https://pisangsusu.com/kue-pisang/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: cake en gebak
 main_ingredient: fruit
 method: stomen
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - bananen
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Kue Pisang Nagasari
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/kue-pisang/)
 
 > Kue Pisang Nagasari zijn traditionele Indische bananencakejes gemaakt van rijstmeel, tapiocameel en kokosmelk, gevuld met stukjes banaan en gestoomd in bananenblad of zilverpapier. Een heerlijke snack of toetje met een romig zachte textuur en licht zoete smaak.
 

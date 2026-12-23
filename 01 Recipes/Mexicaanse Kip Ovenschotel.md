@@ -1,13 +1,15 @@
 ---
 title: "Mexicaanse Kip Ovenschotel"
-source: "https://www.bbcgoodfood.com/recipes/smoky-salsa-verde"
+source: "https://www.bbcgoodfood.com/recipes/mexican-chicken-casserole"
 date_added: 2026-05-26
+course: hoofdgerecht
 main_ingredient: kip
 method: oven
 time_total: 55
 time_estimated: true
 tags:
   - recipe
+  - course/hoofdgerecht
   - mexicaans
   - ovenschotel
   - kip
@@ -19,6 +21,8 @@ tags:
 ---
 
 # Mexicaanse Kip Ovenschotel
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/mexican-chicken-casserole)
 
 > Een eenvoudige Mexicaanse ovenschotel geïnspireerd op nachos. Rotisserie kip maakt het gerecht snel klaar en zorgt voor een sappig resultaat. Ideaal voor een doordeweekse maaltijd.
 

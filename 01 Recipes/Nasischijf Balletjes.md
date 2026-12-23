@@ -3,7 +3,7 @@ title: "Nasischijf Balletjes"
 source: "https://pisangsusu.com/nasischijf-a-la-pisang-susu/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: hapje
 main_ingredient: rijst
 method: frituren
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - rijst
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Nasischijf Balletjes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/nasischijf-a-la-pisang-susu/)
 
 > Een Hollandse snackbar klassieker zelfgemaakt: knapperige nasischijf-balletjes van overgebleven nasi goreng, gepaneerd met Japanse panko en gebakken in frituurolie. Heerlijk als snack of bijgerecht bij soep of salade.
 

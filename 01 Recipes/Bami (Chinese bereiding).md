@@ -33,6 +33,8 @@ tags:
 
 # Bami (Chinese bereiding)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/bami-chinese-bereiding/)
+
 > Een klassieke Chinese bami-bereiding gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek. Met dunne eiermie, mager varkensvlees, prei, bleekselderij en gedroogde shiitake-paddenstoelen, op smaak gebracht met zoute ketjap. Snel klaar en heerlijk als lunch of hoofdgerecht.
 
 ## Ingrediënten

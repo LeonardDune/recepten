@@ -3,7 +3,7 @@ title: "Geroosterde Paprika (Basisrecept)"
 source: "delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 235"
 date_added: 2026-12-11
 cuisine: internationaal
-course: bijgerecht
+course: deeg en basis
 main_ingredient: groente
 method: grillen
 servings: 2-3 paprika's
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/internationaal
-  - course/bijgerecht
+  - course/deeg-en-basis
   - basis
   - paprika
   - vegetarisch
@@ -23,6 +23,8 @@ status: processed
 ---
 
 # Geroosterde Paprika (Basisrecept)
+
+**Bron:** delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 235
 
 > Rode paprika's onder de grill geblakerd en ontveld. Met olijfolie 5 dagen houdbaar in de koelkast.
 

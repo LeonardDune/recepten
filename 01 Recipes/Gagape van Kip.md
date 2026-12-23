@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Gagape van Kip
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/gagape-van-kip/)
 
 > Gagape van kip (gagape ajam) is een mild Indonesisch kipgerecht waarbij de saus op het einde dik en smaakvol wordt door geroosterd kokosmeel. Het gerecht smaakt als een zachte curry en is afkomstig uit Beb Vuyk's Groot Indonesisch kookboek. Geen chili peper in het recept zelf, maar een sambal erbij is een aanrader.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Lembaran of Chicken - Spicy Indonesian Chicken Dish
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/lembaran-of-chicken/)
 
 > Lembaran of Chicken is a spicy Indonesian chicken dish inspired by chicken kalio. It is rich in flavor thanks to sambal terasi (fermented shrimp paste) and tamarind water, which give it a deep umami taste with a fresh, tangy note. The chicken is cooked in coconut cream with aromatic spices and leaves, resulting in a tender and flavorful dish. It can also be prepared a day in advance for even more tenderness.
 

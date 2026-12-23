@@ -3,11 +3,12 @@ title: "Wat kan je maken met een elektrische rijststomer?"
 source: "https://pisangsusu.com/wat-kan-je-maken-met-een-elektrische-rijststomer/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: artikel
 rating:
 tried: false
 tags:
   - recipe
+  - course/artikel
   - indonesisch
   - beb-vuyk
   - rijststomer
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Wat kan je maken met een elektrische rijststomer?
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/wat-kan-je-maken-met-een-elektrische-rijststomer/)
 
 > Een overzicht van gerechten die je kunt bereiden met een elektrische rijststomer, van gekruide Indonesische rijstvarianten zoals nasi kuning, nasi keboeli en nasi goerih, tot Japanse gemengde rijst, yoghurt, cake en een pandan cream cheese taart.
 

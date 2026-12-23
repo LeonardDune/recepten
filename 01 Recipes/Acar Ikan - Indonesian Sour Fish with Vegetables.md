@@ -29,6 +29,8 @@ tags:
 
 # Acar Ikan - Indonesian Sour Fish with Vegetables
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/acar-ikan-indonesian-sour-fish-with-vegetables/)
+
 > Acar Ikan is een klassiek Indonesisch gerecht van gebakken visfilet overgoten met een licht zure, pittige en hartige saus van groenten, bumbu en tamarinde. Het gerecht combineert zachte vis met knapperige [[komkommer]], sappige [[tomaten]] en een aromatische kruidenpasta voor een perfecte zomermaaltijd.
 
 ## Ingrediënten

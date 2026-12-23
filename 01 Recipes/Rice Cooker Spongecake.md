@@ -3,7 +3,7 @@ title: "Rice Cooker Spongecake"
 source: "https://pisangsusu.com/rice-cooker-spongecake/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: bakken
 time_total: 15
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - rijstkoker
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Rice Cooker Spongecake
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/rice-cooker-spongecake/)
 
 > Een luchtige basisspongecake gebakken in de rijstkoker, zonder boter. Ideaal als basis voor verjaardagstaarten of om te decoreren met botercrème en fondant. Het recept is eenvoudig en lui te bereiden, waarbij de rijstkoker het meeste werk doet.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - lamsvlees
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Magadip (Madoerees gerecht)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/magadip-madoerees-gerecht/)
 
 > Magadip is een traditioneel Madoerees gerecht van gestoofd rund-, geit- of lamsvlees in een rijke kruidenmix van kaneel, gember, nootmuskaat en kruidnagel. Het gerecht heeft een diepe, warme smaak die doet denken aan een Marokkaanse tajine. Perfect voor koude winteravonden en ideaal als onderdeel van een rijsttafel of kerstdiner.
 

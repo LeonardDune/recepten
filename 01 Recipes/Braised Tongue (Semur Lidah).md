@@ -27,6 +27,8 @@ tags:
 
 # Braised Tongue (Semur Lidah)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/140-braised-tongue-semur-lidah/)
+
 > Semur Lidah is een klassiek Nederlands-Indonesisch recept van gestoofde kalfstong uit het Groot Indonesisch Kookboek van Beb Vuyk. De tong wordt eerst gekookt, daarna in boter gebakken en gestoofd met tomaten, uien, knoflook, sambal oelek en zoete sojasaus. De kecap manis geeft het vlees een zoete smaak en de tomaten zorgen voor extra malsheid.
 
 ## Ingrediënten

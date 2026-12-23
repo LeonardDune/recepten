@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - bbq
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Spicy Tomato Soy Sauce (Tomaat en Kecap Saus)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/spicy-tomato-soy-sauce/)
 
 > Een Indonesische pittige tomaten-sojasaus die perfect is als BBQ-saus bij gegrilde of gebakken vis. De saus combineert zoete, zure, hartige en pittige smaken dankzij kecap manis, azijn, sambal en galangal. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek (recept #477).
 

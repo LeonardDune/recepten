@@ -9,6 +9,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -21,6 +22,8 @@ status: processed
 ---
 
 # Sambal Ketjap
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pasar-colors-huishoudbeurs/)
 
 > Een zelfgemaakte sambal ketjap gemaakt van twee basissambals: sambal oelek en sambal trassi, gecombineerd met ketjap manis. Dit recept werd gedemonstreerd op de Pasar Colours tijdens de Huishoudbeurs 2020.
 

@@ -27,6 +27,8 @@ tags:
 
 # Duck with Chinese Pancakes
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/duck-with-chinese-pancakes/)
+
 > Een heerlijk recept vergelijkbaar met Peking-eend, gemaakt met wilde eend, een kruidenrub van 5-spices en gember, geserveerd in zelfgemaakte Chinese pannenkoekjes met knapperige groenten en hoisin- en pruimensaus. Perfect voor de kerst.
 
 ## Ingrediënten

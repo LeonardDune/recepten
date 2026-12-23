@@ -4,7 +4,7 @@ title: "Sayur Gulai with Eggs, Beans and Potatoes (Padang)"
 source: "https://pisangsusu.com/115-sayur-gulai-eggs/"
 date_added: 2026-04-26
 cuisine: indonesisch
-course: bijgerecht
+course: hoofdgerecht
 main_ingredient: ei
 method: koken
 servings: 4
@@ -29,10 +29,12 @@ tags:
   - comfort food
   - glutenvrij
   - cuisine/indonesisch
-  - course/bijgerecht
+  - course/hoofdgerecht
 ---
 
 # Sayur Gulai with Eggs, Beans and Potatoes (Padang)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/115-sayur-gulai-eggs/)
 
 > Een authentieke Indonesische Padangse sayur gulai gevuld met aardappelen, sperziebonen en gepocheerde eieren in een romige kokosmelkbouillon. Een complete maaltijd wanneer geserveerd met witte rijst en eventueel sambal.
 

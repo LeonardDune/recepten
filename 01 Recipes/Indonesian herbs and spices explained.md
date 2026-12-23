@@ -8,6 +8,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/artikel
   - indonesisch
   - beb-vuyk
   - kruiden
@@ -21,6 +22,8 @@ status: processed
 ---
 
 # Indonesian herbs and spices explained
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/indonesian-herbs-and-spices-explained-1/)
 
 > Een uitgebreide gids over Indonesische kruiden en specerijen, samengesteld op basis van Beb Vuyk's culinaire meesterwerk 'Groot Indonesisch Kookboek'. De gids behandelt essentiële Indonesische kruiden en specerijen, elk met hun unieke verhaal en kenmerkende smaak, zoals Jahe (gember) en Keluwak.
 

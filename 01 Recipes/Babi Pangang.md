@@ -26,6 +26,8 @@ tags:
 
 # Babi Pangang
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/babi-pangang/)
+
 > Knapperige en sappige Babi Pangang van schouderkarbonades, gemarineerd in ketjap, gember en 5-spices, geroosterd in de oven en overgoten met een zoet-zure saus. Een klassiek Indonesisch gerecht met een heerlijke balans tussen zoet, zuur en kruidig.
 
 ## Ingrediënten

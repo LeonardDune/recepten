@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Djeroek (Citroen)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-djeroek-citroen/)
 
 > Een makkelijke, verse en zurige sambal citroen op basis van sambal oelek of sambal trassi, aangevuld met citroensap. Recept nummer 19 uit het Groot Indonesisch Kookboek van Beb Vuyk (pagina 58). Heerlijk als bijgerecht bij bijvoorbeeld soto ajam. Door de citroen kleurt de sambal felrood.
 

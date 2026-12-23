@@ -1,6 +1,6 @@
 ---
 title: "Geroosterde Bietensalade met Burrata"
-source: "https://www.culy.nl/recepten/american-pancakes-recept-met-koffie/"
+source: "https://italianfoodforever.com/2026/06/roasted-beet-salad-with-burrata/"
 date_added: 2026-06-07
 status: processed
 cuisine: italiaans
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Geroosterde Bietensalade met Burrata
+
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/2026/06/roasted-beet-salad-with-burrata/)
 
 > Aardse, zoete geroosterde bieten vormen een perfecte combinatie met romige burrata in deze kleurrijke en smaakvolle salade. Eenvoudig te bereiden maar indrukwekkend op tafel, ideaal als starter of lichte maaltijd.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - indisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Pepesan - Gestoomde Vis in Pakjes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/238-gestoomde-vis-pakjes-pepesan/)
 
 > Pepesan is een Indische klassieker: vispakketjes gevuld met een kruidig mengsel van uien, knoflook, sambal, laos en koenjit, gestoomd in aluminiumfolie of bananenblad. Simpel, smaakvol en prachtig om te serveren. Heerlijk met witte rijst.
 

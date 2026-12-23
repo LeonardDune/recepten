@@ -26,6 +26,8 @@ tags:
 
 # Courgette-sperziebonensalade met chimichurri
 
+**Bron:** [Foodies Magazine](https://www.foodiesmagazine.nl/recepten/courgette-sperziebonensalade-met-chimichurri/)
+
 > Een frisse, vegetarische salade van courgettelinten en sperziebonen met een kruidige chimichurri-dressing, walnoten en feta. Snel klaar.
 
 ## Ingrediënten

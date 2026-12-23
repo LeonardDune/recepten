@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - lamsvlees
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Vlees met Boemboe Bali
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/146-vlees-met-boemboe-bali/)
 
 > Vlees met Boemboe Bali is een licht en fris Indonesisch gerecht dat heerlijk is in de zomer. Tomaten maken het vlees zacht en geven het gerecht een mooie kleur. Je kunt elk soort vlees gebruiken, of tofu als alternatief. Gebaseerd op recept #146 uit Beb Vuyk's Groot Indonesisch Kookboek.
 

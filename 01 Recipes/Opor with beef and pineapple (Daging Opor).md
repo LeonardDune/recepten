@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - stoofgerecht
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Opor with beef and pineapple (Daging Opor)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/175-opor-van-vlees-daging-opor/)
 
 > Een authentiek Indonesisch rundvleesstoof gerecht met ananas en aardappelen. De combinatie van kokosroom, kruiden en ananas zorgt voor een rijke, tropische smaak. Het gerecht heeft geduld nodig maar is het zeker waard: het vlees wordt heerlijk mals door het lange sudderen en de ananas.
 

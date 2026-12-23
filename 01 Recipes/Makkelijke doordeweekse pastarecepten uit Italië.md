@@ -1,6 +1,6 @@
 ---
 title: "Makkelijke doordeweekse pastarecepten uit Italië"
-source: "https://www.culy.nl/recepten/kunu-aya-tijgernotenmelk/"
+source: "https://www.the-pasta-project.com/easy-weeknight-pasta-recipes-from-italy/"
 date_added: 2026-05-17
 tags:
   - recipe
@@ -16,9 +16,9 @@ tags:
   - gezin
   - bewaarrecepten
   - cuisine/italiaans
-  - course/hoofdgerecht
+  - course/artikel
 cuisine: italiaans
-course: hoofdgerecht
+course: artikel
 servings: 4
 time_prep: 10 min
 time_cook: 30 min
@@ -29,6 +29,8 @@ status: processed
 ---
 
 # Makkelijke doordeweekse pastarecepten uit Italië
+
+**Bron:** [The Pasta Project](https://www.the-pasta-project.com/easy-weeknight-pasta-recipes-from-italy/)
 
 > Een verzameling van 21 makkelijke doordeweekse pastarecepten uit Italië, klaar in minder dan een uur. Met opties voor vlees, vegetarisch en zeevruchten, allemaal gebaseerd op eenvoudige ingrediënten die vaak al in de keukenkast staan.
 

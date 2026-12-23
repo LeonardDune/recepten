@@ -4,7 +4,7 @@ title: "6 beste Indonesische Zomersalades"
 source: "https://pisangsusu.com/6-best-indonesian-summer-salads/"
 date_added: 2026-04-26
 cuisine: indonesisch
-course: bijgerecht
+course: artikel
 servings: 4
 time_prep:
 time_cook:
@@ -28,10 +28,12 @@ tags:
   - andijvie
   - glutenvrij
   - cuisine/indonesisch
-  - course/bijgerecht
+  - course/artikel
 ---
 
 # 6 beste Indonesische Zomersalades
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/6-best-indonesian-summer-salads/)
 
 > Een verzameling van de 6 beste Indonesische zomersalades, waaronder kuluban, sayur tumis bayam, urapan, karedok, pecel en lalab met komkommer. Allemaal gezond, smaakvol en perfect als bijgerecht bij de BBQ op warme zomerdagen.
 

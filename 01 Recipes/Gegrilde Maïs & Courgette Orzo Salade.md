@@ -1,6 +1,6 @@
 ---
 title: "Gegrilde Maïs & Courgette Orzo Salade"
-source: "https://www.culy.nl/recepten/kunu-aya-tijgernotenmelk/"
+source: "https://italianfoodforever.com/2026/05/grilled-corn-zucchini-orzo-salad/"
 date_added: 2026-05-18
 status: processed
 cuisine: internationaal
@@ -31,6 +31,8 @@ tags:
 ---
 
 # Gegrilde Maïs & Courgette Orzo Salade
+
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/2026/05/grilled-corn-zucchini-orzo-salad/)
 
 > Een kleurrijke en smaakvolle orzo salade met gegrilde maïs en courgette, verse kruiden en een frisse limoendressing, afgemaakt met romige geitenkaaskruimels. Perfect als bijgerecht bij de barbecue of voor een picknick.
 

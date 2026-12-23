@@ -28,6 +28,8 @@ tags:
 
 # Braised Indonesian mackerel (Bau Peapi from Mandar)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/braised-fish-with-spices-bau-peapi-from-mandar/)
+
 > Bau Peapi is een klassiek Indonesisch recept uit Mandar (West-Sulawesi). Gemarineerde makreel wordt zachtjes gestoofd in water met een kruidenpasta van ui, knoflook, sambal, tamarinde en kurkuma. Het gerecht heeft een licht zure smaak door de tamarinde, gecombineerd met de pittigheid van knoflook en sambal. Heerlijk geserveerd met rijst en een Indonesische sayur.
 
 ## Ingrediënten

@@ -3,7 +3,7 @@ title: "Sajoer asem van bruine bonen"
 source: "https://pisangsusu.com/sajoer-asem-bruine-bonen/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: peulvruchten
 method: stoven
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - indisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sajoer asem van bruine bonen
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sajoer-asem-bruine-bonen/)
 
 > Sajoer asem van bruine bonen is een Indisch gerecht afkomstig uit Bogor (het vroegere Buitenzorg) in Indonesië, waar veel bruine bonen werden verbouwd. Het recept combineert bruine bonen met uien, knoflook en sambal terasi, en wordt zuur gemaakt met tamarinde. Het resultaat is een warme, smeuïge halfsoep die heerlijk smaakt als comfort food, geserveerd met witte rijst.
 

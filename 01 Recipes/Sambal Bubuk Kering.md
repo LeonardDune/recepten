@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Sambal Bubuk Kering
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-bubuk-kering/)
 
 > Sambal Bubuk Kering is een authentieke Indonesische chili salsa gemaakt van gedroogde garnalen (ebi) en chilipepers. De sambal heeft een rijke, complexe smaak dankzij de toevoeging van kencur, terasi en jeruk purut bladeren. Het resultaat is een heerlijk geurige sambal met een mooie balans tussen pittigheid en zoetheid.
 

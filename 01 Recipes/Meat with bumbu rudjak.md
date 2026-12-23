@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vlees
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Meat with bumbu rudjak
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/meat-with-bumbu-rudjak/)
 
 > Een heerlijk Indonesisch gerecht van lamsvlees of rundvlees gestoofd in een kruidige bumbu rudjak met kokosroom, tamarinde en galangal. Het recept is vertaald uit Beb Vuyk's Groot Indonesisch Kookboek en is ideaal voor feestdagen zoals Kerst.
 

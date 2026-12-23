@@ -27,6 +27,8 @@ tags:
 
 # Batata Harra (Libanese pittige aardappelen)
 
+**Bron:** onbekend
+
 > Een klassiek Libanees warm mezegerecht. Deze veganistische aardappelschotel met knoflook, chilipasta en koriander is perfect als onderdeel van een Midden-Oosters buffet.
 
 ## Ingrediënten

@@ -3,7 +3,7 @@ title: "Soto Kedu"
 source: "https://pisangsusu.com/soto-kedu/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: lam
 method: stoven
 time_total: 70
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - soep
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Soto Kedu
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/soto-kedu/)
 
 > Soto Kedu is een traditionele Indonesische soep uit Midden-Java, gemaakt met een rijke bouillon van lamsvlees en tempeh. De combinatie van kruiden zoals koriander, galanga en gember maakt dit een verwarmende en troostende soep. Het recept is afkomstig uit het Groot Indonesisch kookboek van Beb Vuyk.
 

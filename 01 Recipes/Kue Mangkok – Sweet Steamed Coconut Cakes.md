@@ -3,7 +3,7 @@ title: "Kue Mangkok – Sweet Steamed Coconut Cakes"
 source: "https://pisangsusu.com/kue-mangkok-sweet-steamed-cakes/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: stomen
 time_total: 85
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - gestoomd
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Kue Mangkok – Sweet Steamed Coconut Cakes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/kue-mangkok-sweet-steamed-cakes/)
 
 > Kue Mangkok, wat 'cake in een kom' betekent, zijn traditionele Indonesische gestoomde cakejes gemaakt met kokosmelk. Ze bevatten geen eieren of boter en worden gekleurd met pandan- of rozenextract. De cakejes barsten tijdens het stomen bovenaan open als tulpen en worden bestrooid met geraspte kokos.
 

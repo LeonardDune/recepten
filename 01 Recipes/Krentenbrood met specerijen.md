@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/brood
   - indonesisch
   - beb-vuyk
   - krentenbrood
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Krentenbrood met specerijen
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/krentenbrood-met-specerijen/)
 
 > Een zelfgebakken volkoren krentenbrood gevuld met rozijnen en cranberries, op smaak gebracht met kaneel, cardemon, anijs, gemberpoeder, kruidnagelgruis en pimento. Het brood is heerlijk zacht met een knapperig korstje. De kruiden zijn aanwezig maar niet overheersend, waardoor het brood zowel met boter als met kaas heerlijk smaakt.
 

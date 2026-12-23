@@ -1,10 +1,10 @@
 ---
 title: "Kipsalade voor selderijliefhebbers"
-source: "https://www.bbcgoodfood.com/recipes/mexican-chicken-casserole"
+source: "https://smittenkitchen.com/2026/05/chicken-salad-for-celery-enthusiasts/"
 date_added: 2026-05-26
 status: processed
 cuisine: Amerikaans
-course: lunch
+course: ontbijt en lunch
 main_ingredient: kip
 method: oven
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/amerikaans
-  - course/lunch
+  - course/ontbijt-en-lunch
   - kipsalade
   - sandwich
   - bleekselderij
@@ -26,6 +26,8 @@ tags:
 ---
 
 # Kipsalade voor selderijliefhebbers
+
+**Bron:** [Smitten Kitchen](https://smittenkitchen.com/2026/05/chicken-salad-for-celery-enthusiasts/)
 
 > Een kipsalade met opvallend veel bleekselderij voor een heerlijke crunch, sappige kip van kipfilets met bot en vel, en een lichte dressing van Dijonmosterd en mayonaise. Optioneel te serveren met knapperig gebakken kipvel als topping op geroosterde broodjes.
 

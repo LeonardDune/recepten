@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Minced Chicken in Oven Dish
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/minced-chicken-oven-dish/)
 
 > Een eenvoudige en knapperige Indonesische ovenschotel van kippengehakt met nootmuskaat, ui, knoflook en aardappelen, afgedekt met ei en paneermeel. Een klassiek recept uit Beb Vuyk's Groot Indonesisch kookboek, lekker met witte rijst en sambal.
 

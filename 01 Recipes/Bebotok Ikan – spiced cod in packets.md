@@ -27,6 +27,8 @@ tags:
 
 # Bebotok Ikan – spiced cod in packets
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/spiced-cod-indonesian/)
+
 > Bebotok Ikan is een traditioneel Indonesisch gerecht waarbij kabeljauwfilets worden gemarineerd in een aromatische kruidenpasta van ui, sambal, koriander, komijn en galanga, gecombineerd met tamarinde en kokosroom. De vis wordt vervolgens in aluminiumfolie verpakt en in de oven gegaard, zodat hij stooft in de smaakvolle pasta. Het resultaat is een sappig, gezond en heerlijk geurig gerecht.
 
 ## Ingrediënten

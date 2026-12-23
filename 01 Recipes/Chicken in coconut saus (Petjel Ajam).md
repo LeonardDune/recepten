@@ -26,6 +26,8 @@ tags:
 
 # Chicken in coconut saus (Petjel Ajam)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/chicken-coconut-saus-petjel-ajam/)
+
 > Petjel Ajam is een klassiek Indonesisch kipgerecht waarbij de kip geserveerd wordt in een warme, romige bad van melk en kokosmelk. Het gerecht is sappig, mals en licht pittig. De geroosterde kokosrasp geeft het gerecht een tropisch uiterlijk en een heerlijke nootachtige smaak. Gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten

@@ -3,7 +3,7 @@ title: "Yogurt Muffins with Apple"
 source: "https://pisangsusu.com/yogurt-muffins-with-apple/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: cake en gebak
 main_ingredient: fruit
 method: oven
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - muffins
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Yogurt Muffins with Apple
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/yogurt-muffins-with-apple/)
 
 > Eenvoudige en luchtige yoghurtmuffins met appel die heerlijk fris smaken en meerdere dagen zacht en vochtig blijven. Het recept is veelzijdig en kan worden aangepast met verschillende toppings of kruiden.
 

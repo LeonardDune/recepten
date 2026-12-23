@@ -3,7 +3,7 @@ title: "Sambal Goreng Hati (Lever)"
 source: "https://pisangsusu.com/sambal-goreng-hati-liver/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: vlees
 method: stoven
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - lever
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Sambal Goreng Hati (Lever)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-hati-liver/)
 
 > Sambal Goreng Hati is een klassiek Indonesisch gerecht van gebakken lever in een pittige sambal-kokossaus. De santen (kokosroom) tempert de hitte van de pepers en zorgt voor een rijke, smeuïge saus. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek. Kippenlever werkt bijzonder goed vanwege de zachte smaak en gemakkelijke bereikbaarheid.
 

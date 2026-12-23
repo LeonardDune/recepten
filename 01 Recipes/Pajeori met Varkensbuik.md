@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - koreaans
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Pajeori met Varkensbuik
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/koreaans-eten/)
 
 > Pajeori is een pittige Koreaanse salade van lenteuitjes die traditioneel wordt geserveerd bovenop gebakken varkensbuik. Het geheel wordt aan tafel bereid op een brander en gegeten in perilla- of slablaadjes gevuld met rijst, tahoe, knoflook en gefermenteerde sojasaus.
 

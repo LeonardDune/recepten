@@ -3,7 +3,7 @@ title: "Nasi Goerih"
 source: "https://pisangsusu.com/nasi-goerih/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: bijgerecht
 main_ingredient: rijst
 method: stomen
 time_total: 20
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - rijst
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Nasi Goerih
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/nasi-goerih/)
 
 > Nasi Goerih is een klassiek Indonesisch rijstgerecht op smaak gebracht met santen (kokos), salamblad en zout. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek. De rijst wordt eerst gekookt en daarna gestoomd, en afgemaakt met knapperig gebakken uitjes. Heerlijk te combineren met sambal goreng boontjes, seroendeng, gebakken kip of saté.
 

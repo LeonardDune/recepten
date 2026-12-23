@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - feijoada
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Feijoada from East-Timor
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/feijoada-from-east-timor-bean-recipe/)
 
 > Een snelle, Indonesisch geïnspireerde versie van de klassieke Portugese feijoada uit Oost-Timor. Klaar in 15 minuten, met zwarte bonen, chorizo, zoete aardappel en een mix van kruiden. Kan eenvoudig vegetarisch of veganistisch worden gemaakt door de chorizo te vervangen door een plantaardige worst.
 

@@ -3,7 +3,7 @@ title: "Green Chicken (Ajam Bumbu Hidjau)"
 source: "https://pisangsusu.com/green-chicken/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: condiment
+course: hoofdgerecht
 main_ingredient: kip
 method: koken
 time_total: 60
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Green Chicken (Ajam Bumbu Hidjau)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/green-chicken/)
 
 > Groene kip (ajam bumbu hidjau) is een klassiek Padangs recept van Beb Vuyk. De groene kleur komt van groene chilipepers (lombok). Het gerecht heeft een romige, frisse smaak dankzij de kemirie-noten en groene pepers, en is opvallend genoeg bereid zonder knoflook. De kip wordt langzaam gegaard totdat het vlees van het bot valt.
 

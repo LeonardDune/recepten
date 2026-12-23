@@ -1,6 +1,6 @@
 ---
 title: "Hunan Sesamscharrel met Groene Pepers"
-source: ""
+source: "https://www.chinasichuanfood.com/hunan-chicken-with-green-peppers/"
 date_added: 2026-06-27
 cuisine: chinees
 course: hoofdgerecht
@@ -23,6 +23,8 @@ tags:
 
 # Hunan Sesamscharrel met Groene Pepers
 
+**Bron:** [China Sichuan Food](https://www.chinasichuanfood.com/hunan-chicken-with-green-peppers/)
+
 > Een eenvoudig maar verrassend smaakvol Hunan-stijl gerecht met gestoofde kip, verse chilipepers en sesamolie. De kip is vol van smaak door de combinatie van sesamolie en chilipepers, maar niet overdreven heet. De heerlijke bouillon is perfect als dipsaus bij brood, gestoomde broodjes, rijst of noedels.
 
 ## Ingrediënten
@@ -44,7 +46,5 @@ tags:
 ## Notities
 
 Variant van "Hunan Sesamkip met Groene Pepers" ("sesamscharrel" = scharrelkip-vertaling van *sesame chicken*); inhoudelijk vrijwel identiek recept, behouden als variant.
-
-> Bron-URL was foutief gekoppeld door de clipper en verwijderd.
 
 <!-- verwerkt -->

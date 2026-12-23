@@ -28,6 +28,8 @@ tags:
 
 # Ayam Terik
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/ayam-terik/)
+
 > Ayam Terik is een klassiek Indonesisch gerecht waarbij kippenbouten sudderen in een romige kokossaus met een bumbu van kemiri noten, knoflook, ketumbar en jinten. Dit recept van Malou en Selina is eenvoudig van bereiding maar levert een heerlijk malse kip op met een rijke, nootachtige saus.
 
 ## Ingrediënten

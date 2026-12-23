@@ -3,7 +3,7 @@ title: "Easy Korean BBQ"
 source: "https://pisangsusu.com/easy-korean-bbq/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: condiment
+course: hoofdgerecht
 main_ingredient: kip
 method: grillen
 rating:
@@ -32,10 +32,12 @@ tags:
   - zomer
   - wrap
   - cuisine/indonesisch
-  - course/condiment
+  - course/hoofdgerecht
 ---
 
 # Easy Korean BBQ
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/easy-korean-bbq/)
 
 > Een eenvoudige en smaakvolle Koreaanse BBQ waarbij drie soorten vlees (kip, entrecote en varkensbuik) worden gemarineerd in een aromatische marinade van peer, gember, gochujang en sesamolie. Het vlees wordt gegrild op de BBQ en geserveerd in blaadjes botersla met sushi rijst, hoisin saus en optioneel coleslaw.
 

@@ -1,6 +1,6 @@
 ---
 title: "Kip Smash Taco's met Koriander-Limoen Koolsalade"
-source: ""
+source: "Isabel Eats"
 date_added: 2026-06-24
 cuisine: mexicaans
 course: hoofdgerecht
@@ -25,6 +25,8 @@ tags:
 ---
 
 # Kip Smash Taco's met Koriander-Limoen Koolsalade
+
+**Bron:** Isabel Eats
 
 > Knapperige kip smash taco's met gekruid gehakt kippenvlees dat direct op een bloemtortilla wordt aangedrukt en goudbruin gebakken. Afgetopt met gesmolten kaas en een frisse koriander-limoen koolsalade. Klaar in 35 minuten.
 

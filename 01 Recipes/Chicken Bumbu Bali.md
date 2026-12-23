@@ -26,6 +26,8 @@ tags:
 
 # Chicken Bumbu Bali
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/294-chicken-boemboe-bali/)
+
 > Chicken Bumbu Bali (Ayam Bumbu Bali) is een authentiek Indonesisch recept uit Bali waarbij kip wordt gestoofd in een pittige saus van uien, knoflook, sambal terasi, gember en tomatenpuree. Het gerecht is eenvoudig te bereiden en kan een dag van tevoren worden klaargemaakt, waardoor de kip extra mals en smaakvol wordt.
 
 ## Ingrediënten

@@ -3,7 +3,7 @@ title: "Surinaamse Roti met Kip"
 source: "https://pisangsusu.com/surinaamse-roti/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: brood
+course: hoofdgerecht
 main_ingredient: kip
 method: stoven
 time_total: 60
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - aardappels
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Surinaamse Roti met Kip
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/surinaamse-roti/)
 
 > Een goeie en simpele Surinaamse roti met kip, kippendijen, aardappels, sperziebonen en eieren, gekruid met garam massala en andere Surinaamse specerijen. Geserveerd met opgebakken rotivellen, gekookte eieren en optioneel sambal en chutney.
 

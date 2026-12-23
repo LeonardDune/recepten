@@ -1,9 +1,10 @@
 ---
 title: "Gebakken Kip - Makkelijk Recept"
-source: "https://www.the-pasta-project.com/lasagna-alla-norma/"
+source: "https://www.chinasichuanfood.com/chinese-pan-fried-chicken/"
 date_added: 2026-05-26
 tags:
   - recipe
+  - course/hoofdgerecht
   - kip
   - gebakken
   - Sichuan
@@ -28,6 +29,8 @@ tried: false
 ---
 
 # Gebakken Kip - Makkelijk Recept
+
+**Bron:** [China Sichuan Food](https://www.chinasichuanfood.com/chinese-pan-fried-chicken/)
 
 > Knapperig gebakken kip op zijn makkelijkst: geen marineren, geen sudderen. Door de kip langzaam te bakken in de pan ontstaat een heerlijk goudbruin korstje met een rijke, aromatische smaak van Sichuan peperkorrels, knoflook en gedroogde chilipepers. Een snel en verslavend lekker gerecht voor drukke dagen.
 

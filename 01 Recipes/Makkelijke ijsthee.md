@@ -1,6 +1,6 @@
 ---
 title: "Makkelijke ijsthee"
-source: "https://www.culy.nl/recepten/smashed-tacos-yuzu-pinda/"
+source:
 date_added: 2026-05-20
 status: processed
 cuisine: internationaal
@@ -27,6 +27,8 @@ tags:
 ---
 
 # Makkelijke ijsthee
+
+**Bron:** onbekend
 
 > Verfrissende ijsthee voor zomerse dagen: een subtiele theesmaak met sinaasappel, citroen en munt maakt het een uitstekend alcoholvrij feestdrankje.
 

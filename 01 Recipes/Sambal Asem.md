@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Asem
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-asem/)
 
 > Sambal Asem is een klassiek zoet-zuur recept van Beb Vuyk. De sambal combineert de zure smaak van tamarinde (asem) met de zoetheid van Javaanse suiker en de pittigheid van lombok. Een uitstekende begeleider bij groentegerechten en vegetarische maaltijden, zonder trassi.
 

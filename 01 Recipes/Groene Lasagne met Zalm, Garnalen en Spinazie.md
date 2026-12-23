@@ -28,6 +28,8 @@ status: processed
 
 # Groene Lasagne met Zalm, Garnalen en Spinazie
 
+**Bron:** Pastabijbel – Roberta Pagnier (Carrera Culinair), p. 235
+
 > Lasagne met zelfgemaakte groene spinaziepasta, gerookte zalm, garnalen en spinazie, in een bechamel op basis van melk die getrokken is met geroosterde garnalenkoppen. Gewoon pastadeeg of kant-en-klare lasagnevellen kan ook.
 
 ## Ingrediënten

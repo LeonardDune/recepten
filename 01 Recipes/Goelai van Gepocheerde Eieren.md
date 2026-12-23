@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - eieren
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Goelai van Gepocheerde Eieren
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/328-goelai-van-gepocheerde-eieren-iii/)
 
 > Een heerlijke Indonesische goelai van gepocheerde eieren uit Bandjarmasin. Het eiwit zuigt alle smaak van de kruiden op en de santen zorgt voor een romige zoetheid die perfect samengaat met het eigeel. Klaar in 20 minuten.
 

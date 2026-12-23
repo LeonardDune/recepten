@@ -3,7 +3,7 @@ title: "Javaanse Omelet met Santen en Kentjoer"
 source: "https://pisangsusu.com/javanese-omelet-with-coconut-cream-and-kencur/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: ei
 method: stoven
 time_total: 45
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - eieren
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Javaanse Omelet met Santen en Kentjoer
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/javanese-omelet-with-coconut-cream-and-kencur/)
 
 > Een dikke, luchtige en smaakvolle Javaanse omelet met santen (kokosroom) en kentjoer. Perfect als bijgerecht naast een pittig groentegerecht en rijst. Het recept is gebaseerd op recept #334 uit Beb Vuyk's Groot Indonesisch kookboek.
 

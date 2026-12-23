@@ -32,6 +32,8 @@ tags:
 
 # Braised Leeks and Lentils with Arugula and Yogurt
 
+**Bron:** [Smitten Kitchen](https://smittenkitchen.com/2026/04/braised-leeks-and-lentils-with-arugula-and-yogurt/)
+
 > Een eenvoudig, vegetarisch eenpansgerecht van gestoofde prei en Puy-linzen, afgemaakt met een knoflook-yoghurtsaus en een overdressed rucola salade. Lekker voor doordeweeks en nog beter als restje de volgende dag.
 
 ## Ingrediënten

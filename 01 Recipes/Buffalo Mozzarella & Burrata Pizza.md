@@ -1,6 +1,6 @@
 ---
 title: "Buffalo Mozzarella & Burrata Pizza"
-source: "https://www.bbcgoodfood.com/recipes/red-thai-curry-crispy-chicken-tacos"
+source: "https://italianfoodforever.com/2026/05/buffalo-mozzarella-burrata-pizza/"
 date_added: 2026-05-16
 tags:
   - recipe
@@ -30,6 +30,8 @@ status: processed
 ---
 
 # Buffalo Mozzarella & Burrata Pizza
+
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/2026/05/buffalo-mozzarella-burrata-pizza/)
 
 > Een klassieke Margherita pizza met verse tomatensaus, buffalo mozzarella en verse basilicum, afgewerkt met romige burrata die direct na het bakken over de hete pizza wordt gelepeld. De warmte van de pizza verwarmt de burrata zonder hem echt te garen, waardoor een heerlijk romige, kaasachtige topping ontstaat. Geïnspireerd op een pizza die in Umbrië werd gezien, simpel maar bijzonder dankzij de kwaliteit van de ingrediënten.
 

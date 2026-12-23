@@ -26,6 +26,8 @@ tags:
 
 # Balinees Varkensvlees I (Lelawar Bali)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/balinees-varkensvlees-lelawar-bali/)
+
 > Lelawar Bali is een klassiek Baliinees gerecht uit Beb Vuyk's Groot Indonesisch Kookboek. Gekruid varkensvlees of gehakt wordt gebakken met geroosterde kokos, kencur, jeruk purut en een smaakvolle bumbu van uien, knoflook en sambal terasi. Een eenvoudig maar zeer smakelijk Indisch gerecht met een zachte kokosnasmaak.
 
 ## Ingrediënten

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - tempe
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Njomok Tempe
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/njomok-tempe/)
 
 > Njomok tempe is een makkelijk Indonesisch gerecht waarbij tempe wordt gemarineerd in tamarinde en gestoofd in een gekruide santensaus met djinten, laos, ketoembar en koenjit. De asem (tamarinde) zorgt voor een zoetzure smaak. Het gerecht is optioneel vegan als de trassi uit de sambal wordt weggelaten.
 

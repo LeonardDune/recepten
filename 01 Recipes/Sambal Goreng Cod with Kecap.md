@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kabeljauw
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Sambal Goreng Cod with Kecap
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/indonesian-sauteed-fish-sambal/)
 
 > Een snelle en gezonde Indonesische gebakken kabeljauw met sambal en zoete kecap manis. Gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. Heerlijk geserveerd met jasmijnrijst en komkommeraugurken.
 

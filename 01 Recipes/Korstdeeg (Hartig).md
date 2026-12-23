@@ -3,7 +3,7 @@ title: "Korstdeeg (Hartig)"
 source: "delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 235"
 date_added: 2026-12-11
 cuisine: internationaal
-course: deeg
+course: deeg en basis
 main_ingredient: bloem en deeg
 method: koud bereid
 servings: 1 taart van 25 cm
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/internationaal
-  - course/deeg
+  - course/deeg-en-basis
   - basis
   - korstdeeg
   - taartdeeg
@@ -23,6 +23,8 @@ status: processed
 ---
 
 # Korstdeeg (Hartig)
+
+**Bron:** delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 235
 
 > Basisrecept voor hartig korstdeeg uit de keukenmachine, voor een taart van 25 cm.
 

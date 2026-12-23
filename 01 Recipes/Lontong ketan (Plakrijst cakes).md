@@ -3,7 +3,7 @@ title: "Lontong ketan (Plakrijst cakes)"
 source: "https://pisangsusu.com/lontong-ketan/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: bijgerecht
 main_ingredient: rijst
 method: stoven
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - kleefrijst
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Lontong ketan (Plakrijst cakes)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/lontong-ketan/)
 
 > Lontong ketan is een Indonesische plakrijstcake gemaakt van gewone rijst gemengd met kleefrijst (ketan). De rijst wordt gaar gekookt, uitgestort in een met bananenblad beklede schaal, afgekoeld en daarna in repen gesneden. Het recept is gebaseerd op Lontong II uit Beb Vuyk's Indonesisch kookboek. Lekker geserveerd met sajoer lodeh, pindasaus, petjelsaus, saté, gado-gado of droge sambelans.
 

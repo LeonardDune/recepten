@@ -4,7 +4,7 @@ title: "Bakso - Chinese mie soep met visballetjes"
 source: "https://pisangsusu.com/129-chinese-mie-soep-met-visballetjes-bakso-mie/"
 date_added: 2026-04-26
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: vis
 method: stoven
 servings: 4
@@ -29,10 +29,12 @@ tags:
   - lunch
   - Beb Vuyk
   - cuisine/indonesisch
-  - course/soep
+  - course/voorgerecht
 ---
 
 # Bakso - Chinese mie soep met visballetjes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/129-chinese-mie-soep-met-visballetjes-bakso-mie/)
 
 > Bakso is een klassieke Indonesisch-Chinese miesoep met visballetjes. In dit recept worden zalm en scholfilets gebruikt voor smaakvolle, sappige visballetjes die worden gekookt in een visbouillon en geserveerd met mie, selderie, ketjap en citroen. Een heerlijke en frisse lunch.
 

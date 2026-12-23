@@ -27,6 +27,8 @@ status: processed
 
 # Pipe Rigate met Pompoencrème, Salie en Pancetta
 
+**Bron:** Pastabijbel – Roberta Pagnier (Carrera Culinair), p. 326
+
 > Herfstig comfortfood: pasta op een romige crème van flespompoen in kippenbouillon, zonder room, met knapperige pancetta, salie en pecorino.
 
 ## Ingrediënten

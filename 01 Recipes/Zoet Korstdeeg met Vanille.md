@@ -3,7 +3,7 @@ title: "Zoet Korstdeeg met Vanille"
 source: "delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 235"
 date_added: 2026-12-11
 cuisine: internationaal
-course: deeg
+course: deeg en basis
 main_ingredient: bloem en deeg
 method: koud bereid
 servings: 6 vormpjes van 12 cm of 1 taart van 25 cm
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/internationaal
-  - course/deeg
+  - course/deeg-en-basis
   - basis
   - korstdeeg
   - taartdeeg
@@ -24,6 +24,8 @@ status: processed
 ---
 
 # Zoet Korstdeeg met Vanille
+
+**Bron:** delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 235
 
 > Basisrecept voor zoet korstdeeg met vanillemerg, voor 6 vormpjes van 12 cm of een taart van 25 cm.
 

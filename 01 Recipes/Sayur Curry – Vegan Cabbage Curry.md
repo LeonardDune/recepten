@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegan
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sayur Curry – Vegan Cabbage Curry
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sayur-curry-vegan-cabbage-curry/)
 
 > Sayur Curry is een heerlijke vegan Indonesische groentesoep/curry met kool en tahoe of tempeh in een kruidige kokosboullion. Het gerecht is gebaseerd op recept #108 uit Beb Vuyk's Groot Indonesisch Kookboek. De tempeh absorbeert de smaakvolle currybouillon uitstekend. Klaar in 40 minuten en genoeg voor 2 tot 3 personen.
 

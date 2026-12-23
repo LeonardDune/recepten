@@ -3,7 +3,7 @@ title: "Indonesische pastei (pastel)"
 source: "https://pisangsusu.com/indonesian-pie-pastel/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: gehakt
 method: oven
 time_total: 65
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - ovenschotel
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Indonesische pastei (pastel)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/indonesian-pie-pastel/)
 
 > Een klassieke Indonesische pastei (pastel) uit het Groot Indonesisch Kookboek van Beb Vuyk. Een ovenschotel met een laag gekruid gehakt met prei, wortelen, doperwten en laksa-noedels, afgedekt met hardgekookte eieren en een laag aardappelpuree met een knapperig paneermeel-korstje. Oorspronkelijk bedacht als restjesgerecht.
 

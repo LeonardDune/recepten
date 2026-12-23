@@ -3,7 +3,7 @@ title: "Gekookte Pangsit – Wonton Soep"
 source: "https://pisangsusu.com/gekookte-pangsit-wonton-soep/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: gehakt
 method: koken
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - chinees
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Gekookte Pangsit – Wonton Soep
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/gekookte-pangsit-wonton-soep/)
 
 > Een klassiek recept van Beb Vuyk (#543) voor gekookte pangsit of wontonsoep. Zelfgemaakte of gekochte wontons gevuld met rauw gehakt worden 10 minuten gekookt in een smaakvolle bouillon en afgemaakt met selderie of peterselie en prei. Heerlijk als voorgerecht, lunch of zelfs ontbijt.
 

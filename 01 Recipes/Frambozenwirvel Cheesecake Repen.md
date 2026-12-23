@@ -1,10 +1,10 @@
 ---
 title: "Frambozenwirvel Cheesecake Repen"
-source: "https://www.culy.nl/recepten/wentelteefjes-met-pandan-en-kokos/"
+source: "https://smittenkitchen.com/2026/05/raspberry-swirl-cheesecake-bars/"
 date_added: 2026-05-17
 status: processed
 cuisine: amerikaans
-course: nagerecht
+course: taart
 main_ingredient: fruit
 method: oven
 servings: 16
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/amerikaans
-  - course/nagerecht
+  - course/taart
   - cheesecake
   - frambozen
   - repen
@@ -30,6 +30,8 @@ tags:
 ---
 
 # Frambozenwirvel Cheesecake Repen
+
+**Bron:** [Smitten Kitchen](https://smittenkitchen.com/2026/05/raspberry-swirl-cheesecake-bars/)
 
 > Romige, licht citroensmaakige cheesecake repen met een boterkoekbodem en een prachtige frambozenwirvel. Zo eenvoudig als een berry-kaas Deens gebakje, maar opgemaakt als een picknick-, potluck- of feestklare reep. Zachte frambozen werken hier perfect: hun donkerdere, inktachtige kleur komt prachtig tot zijn recht in de wirvel.
 

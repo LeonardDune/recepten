@@ -28,6 +28,8 @@ tags:
 
 # Duduh with Fish
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/duduh-with-fish/)
+
 > Duduh is een Javaans woord voor saus, jus of bouillon. Dit authentieke Javaanse visgerecht wordt gemaakt met makreel of rode poon in een rijke, romige kokossaus vol aromatische kruiden zoals kurkuma, galangal, koriander en komijn, met een pittige kick van sambal.
 
 ## Ingrediënten

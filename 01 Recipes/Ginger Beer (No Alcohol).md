@@ -3,7 +3,7 @@ title: "Ginger Beer (No Alcohol)"
 source: "https://pisangsusu.com/ginger-beer/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: drankje
 main_ingredient: fruit
 method: koken
 time_total: 720
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/drankje
   - indonesisch
   - beb-vuyk
   - gember
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Ginger Beer (No Alcohol)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/ginger-beer/)
 
 > Een frisse en licht pittige zelfgemaakte ginger beer zonder alcohol, klaar in 24 uur. De verse gember geeft een heerlijk scherpe smaak, terwijl de gist zorgt voor bruisende bubbels. Gebruik een plastic fles vanwege de hoge druk die de gist opbouwt. Perfect als verfrissend drankje op ijs of als basis voor een cocktail met gin of wodka.
 

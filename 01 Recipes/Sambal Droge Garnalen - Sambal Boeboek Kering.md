@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Sambal Droge Garnalen - Sambal Boeboek Kering
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-boeboek-kering/)
 
 > Sambal Boeboek Kering is een authentieke Indonesische sambal met gedroogde garnalen (ebi), kentjoer en djeroek poeroetblaadjes. De sambal heeft een volle, geurige smaak met een knapperige textuur van de ebi en een aangename zoetigheid van de suiker. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek.
 

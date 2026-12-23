@@ -1,6 +1,6 @@
 ---
 title: "Buffel Mozzarella & Burrata Pizza"
-source: "https://www.bbcgoodfood.com/recipes/red-thai-curry-crispy-chicken-tacos"
+source: "https://italianfoodforever.com/2026/05/buffalo-mozzarella-burrata-pizza/"
 date_added: 2026-05-16
 status: processed
 cuisine: italiaans
@@ -29,6 +29,8 @@ tags:
 ---
 
 # Buffel Mozzarella & Burrata Pizza
+
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/2026/05/buffalo-mozzarella-burrata-pizza/)
 
 > Een eenvoudige maar bijzondere Margherita pizza met verse buffel mozzarella, ongekookte tomatensaus en verse basilicum. Het geheim zit in de romige burrata die direct na het bakken over de hete pizza wordt gelepeld, zodat de warmte de kaas zacht verwarmt zonder hem te koken. Gebruik uitsluitend ingrediënten van de beste kwaliteit voor het beste resultaat.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - komkommer
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Indonesian Stuffed Cucumber
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/189-stuffed-cucumbers/)
 
 > Indonesische gevulde komkommer is een klassiek gerecht uit Beb Vuyk's Groot Indonesisch Kookboek. Komkommers worden geblancheerd, gevuld met gekruid gehakt en vervolgens in de oven gebakken in een bouillon met kokosroom en kecap manis. Het resultaat is een smaakvol gerecht met mals vlees en een licht knapperig korstje. Ook geschikt als fingerfood voor een feestje.
 

@@ -1,10 +1,10 @@
 ---
 status: processed
 title: "Rijst in stoompan (Indonesische stoomrijst)"
-source:
+source: "https://pisangsusu.com/1-rice-in-steam-pan/"
 date_added: 2026-04-26
 cuisine: indonesisch
-course: bijgerecht
+course: deeg en basis
 main_ingredient: rijst
 method: stomen
 servings: 4
@@ -27,10 +27,12 @@ tags:
   - jasmine rijst
   - bijgerecht
   - cuisine/indonesisch
-  - course/bijgerecht
+  - course/deeg-en-basis
 ---
 
 # Rijst in stoompan (Indonesische stoomrijst)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/1-rice-in-steam-pan/)
 
 > Dit is het klassieke recept van Beb Vuyk uit haar beroemde Groot Indonesisch Kookboek voor het stomen van rijst. Rijst is het basisgerecht van de Indonesische keuken en moet droog gekookt worden waarbij het originele graan nog duidelijk zichtbaar is. De rijst wordt eerst kort gekookt en daarna gestoomd voor het perfecte resultaat.
 

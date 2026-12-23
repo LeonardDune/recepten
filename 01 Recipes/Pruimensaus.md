@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - pruimen
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Pruimensaus
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pruimensaus/)
 
 > Een hartige en zoete Aziatische pruimenchutney met uien, knoflook, verse gember, suiker, kaneel en rijstazijn. Heerlijk als dun laagje bij pekingeend pannenkoekjes of oveneend. Klaar in 30 minuten en goed te bewaren in de koelkast of vriezer.
 

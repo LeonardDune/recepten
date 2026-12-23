@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - sambal goreng
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Goreng Taoco (Bogor)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-taoco-bogor/)
 
 > Sambal Goreng Taoco is a spicy Indonesian dish from Bogor with a deep umami flavor derived from fermented yellow bean sauce (taoco). The dish combines meat, green beans, chili peppers and coconut cream into a rich, savory stew that is best served with white rice.
 

@@ -3,7 +3,7 @@ title: "Lemon Curd Tart with Pandan Meringue"
 source: "https://pisangsusu.com/lemon-curd-tart-with-pandan-meringue/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: taart
 main_ingredient: fruit
 method: oven
 time_total: 80
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/taart
   - indonesisch
   - beb-vuyk
   - pandan
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Lemon Curd Tart with Pandan Meringue
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/lemon-curd-tart-with-pandan-meringue/)
 
 > Een zelfgemaakte citroentaart met een knapperige zanddeegbodem, zelfgemaakte lemon curd en een luchtige gemarmerde pandanmeringue. De combinatie van zuur, zoet en de subtiele smaak van pandan maakt dit een bijzonder en feestelijk dessert.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - gember
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Gembersaus
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/gembersaus/)
 
 > Een eenvoudige en snelle Indonesische gembersaus uit Beb Vuyk's Groot Indonesisch Kookboek. Perfect om bij vlees op de barbecue te serveren, maar ook heerlijk over knapperig geroosterde tempé of tahoe. De saus is zoet-zuur van smaak en volledig vegan te maken met groentenbouillon.
 

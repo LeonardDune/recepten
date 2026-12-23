@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/bananen-cake-kue-pisang/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: fruit
 method: stomen
 servings: 8
@@ -25,10 +25,12 @@ tags:
   - gember
   - kindvriendelijk
   - cuisine/indonesisch
-  - course/dessert
+  - course/cake-en-gebak
 ---
 
 # Bananencake – Kue Pisang
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/bananen-cake-kue-pisang/)
 
 > Een heerlijke bananencake (Kue Pisang) die gemaakt wordt in een elektrische rijststomer. Supergemakkelijk te maken en verukkelijk van smaak, met verse gember, stemgember en cardamon voor een Indonesisch tintje. Ook leuk om samen met kinderen te maken, want er is geen oven nodig.
 

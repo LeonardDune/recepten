@@ -1,9 +1,10 @@
 ---
 title: "Rundergehakt Taco Ovenschotel"
-source: "https://www.bbcgoodfood.com/recipes/mexican-street-corn-salad"
+source: "https://www.bbcgoodfood.com/recipes/beef-taco-casserole"
 date_added: 2026-05-26
 tags:
   - recipe
+  - course/hoofdgerecht
   - mexicaans
   - ovenschotel
   - gehakt
@@ -26,6 +27,8 @@ tried: false
 ---
 
 # Rundergehakt Taco Ovenschotel
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/beef-taco-casserole)
 
 > Een makkelijke ovenschotel met rundergehakt, zwarte bonen, salsa en gesmolten kaas, afgetopt met knapperige tortillachips. Perfect voor te bereiden en ideaal als je van taco's houdt maar iets wilt maken dat je van tevoren klaar kunt zetten.
 

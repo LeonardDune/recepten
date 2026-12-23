@@ -1,6 +1,6 @@
 ---
 title: "Gochujang-esdoorn kip taco's met sesam kool & limoen mayo"
-source: "https://www.culy.nl/recepten/bruschetta-recept-toscanini/"
+source:
 date_added: 2026-06-16
 cuisine: fusion
 course: hoofdgerecht
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Gochujang-esdoorn kip taco's met sesam kool & limoen mayo
+
+**Bron:** onbekend
 
 > Maak optimaal gebruik van ingrediënten uit de voorraadkast zoals gochujang, esdoornsiroop en sojasaus voor deze heerlijke kip taco's. Geserveerd met sesam kool en limoen mayo.
 

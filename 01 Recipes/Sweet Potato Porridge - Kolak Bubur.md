@@ -3,7 +3,7 @@ title: "Sweet Potato Porridge - Kolak Bubur"
 source: "https://pisangsusu.com/sweet-potato-porridge-kolak-bubur/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: nagerecht
 main_ingredient: groente
 method: stoven
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/nagerecht
   - indonesisch
   - beb-vuyk
   - zoete aardappel
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sweet Potato Porridge - Kolak Bubur
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sweet-potato-porridge-kolak-bubur/)
 
 > Kolak bubur is een traditionele Indonesische pap van zoete aardappelen gestoofd in kokosmelk en Javaanse suiker. Het gerecht is romig, zoet en licht karamelachtig van smaak. Een kleine kom is meer dan genoeg; ideaal als dessert bij een kopje koffie of thee.
 

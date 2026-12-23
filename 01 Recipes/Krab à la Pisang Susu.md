@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - krab
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Krab à la Pisang Susu
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/krab-a-la-pisang-susu/)
 
 > Een Indisch-Indonesisch krabrecept waarbij verse krabben worden gekookt in een aromatische bouillon van kokosmelk, gember, Spaanse pepers en trassi. Het gerecht is geïnspireerd op de Indische keuken en wordt afgemaakt met verse koriander en limoensap.
 

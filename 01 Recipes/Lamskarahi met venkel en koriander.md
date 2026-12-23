@@ -27,6 +27,8 @@ tags:
 
 # Lamskarahi met venkel en koriander
 
+**Bron:** onbekend
+
 > Een authentieke Karachi-stijl curry met lam op het bot, venkel en koriander. Het bot geeft de saus extra diepte en de restjes smaken de volgende dag nog beter doordat het vet de kruiden prachtig opneemt.
 
 ## Ingrediënten

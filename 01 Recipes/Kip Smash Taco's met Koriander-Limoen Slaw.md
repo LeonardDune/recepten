@@ -1,6 +1,6 @@
 ---
 title: "Kip Smash Taco's met Koriander-Limoen Slaw"
-source: ""
+source: "Isabel Eats"
 date_added: 2026-06-24
 cuisine: mexicaans
 course: hoofdgerecht
@@ -25,6 +25,8 @@ tags:
 ---
 
 # Kip Smash Taco's met Koriander-Limoen Slaw
+
+**Bron:** Isabel Eats
 
 > Knapperige kip smash taco's waarbij gekruid kippengehakt dun op een bloemtortilla wordt uitgespreid en direct in een hete pan wordt gebakken tot een goudbruin, krokant korstje. Afgetopt met gesmolten kaas en een frisse koriander-limoen slaw. Klaar in ongeveer 35 minuten.
 

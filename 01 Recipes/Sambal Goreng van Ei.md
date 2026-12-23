@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - eieren
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Goreng van Ei
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-ei/)
 
 > Sambal Goreng van Ei is een authentiek Indonesisch gerecht uit Beb Vuyk's Groot Indonesisch Kookboek. Hardgekookte eieren worden gestoofd in een aromatische sambal-kokossaus met sereh en salam. Een eenvoudig, snel en smaakvol alternatief voor vlees, perfect als onderdeel van een rijsttafel.
 

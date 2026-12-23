@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - garnalen
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Goreng Udang Peteh - Garnalen met Petehbonen
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-udang-peteh/)
 
 > Sambal Goreng Udang Peteh is een klassiek Indonesisch gerecht van in sambal gebakken garnalen met petehbonen (stinkbonen). De garnalen blijven super sappig en de petehbonen geven een extreem umami smaak aan het gerecht. Het recept is gebaseerd op een recept van Beb Vuyk, aangevuld met petehbonen, extra garnalen, sojabonen en santen voor een heerlijke bouillon.
 

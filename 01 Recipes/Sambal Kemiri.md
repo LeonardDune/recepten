@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Kemiri
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-kemiri/)
 
 > Sambal Kemiri is een Indonesische sambal gemaakt met kemirinoten, chilipepers, knoflook en zout. De kemirinoten geven de sambal een vettige textuur en maken hem iets minder heet. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch kookboek en is binnen 10 minuten klaar.
 

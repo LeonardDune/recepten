@@ -32,6 +32,8 @@ tags:
 
 # Eenvoudige Sajoer Boontjes
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/90-eenvoudige-sajoer-boontjes/)
+
 > Een eenvoudig en snel Indisch groentegerecht van prinsessebonen gekookt in bouillon met gebakken ui, knoflook en sambal. Dit basisrecept is vegetarisch, klaar in 15 minuten en ideaal als bijgerecht bij een Indonesische maaltijd. Zorg dat de bonen knapperig blijven.
 
 ## Ingrediënten

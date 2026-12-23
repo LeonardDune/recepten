@@ -1,9 +1,9 @@
 ---
 title: "Geroosterde Tomatensalsa"
-source: "https://www.the-pasta-project.com/lasagna-alla-norma/"
+source:
 date_added: 2026-05-28
 cuisine: mexicaans
-course: bijgerecht
+course: saus
 main_ingredient: groente
 method: oven
 servings: 6
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/mexicaans
-  - course/bijgerecht
+  - course/saus
   - salsa
   - gegrild
   - vegetarisch
@@ -29,6 +29,8 @@ status: processed
 ---
 
 # Geroosterde Tomatensalsa
+
+**Bron:** onbekend
 
 > Een snelle en eenvoudige geroosterde tomatensalsa gemaakt met tomaten, uien, jalapeños, knoflook, koriander en limoensap. Het grillen van de groenten tot ze geblakerd zijn geeft de salsa een diepe, rokerige smaak. Klaar in slechts 15 minuten!
 

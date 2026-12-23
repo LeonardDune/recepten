@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - beef
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Perkedel Aceh (meatballs from Aceh)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/meatballs-from-aceh/)
 
 > Perkedel Aceh are Indonesian meatballs from the Aceh region. Minced beef is mixed with roasted grated coconut and shaped into balls, then fried and served with a fragrant spice sauce made from onion, garlic, sambal, coriander, turmeric, tamarind and lemongrass.
 

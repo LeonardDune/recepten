@@ -4,7 +4,7 @@ title: "Bami Kuah"
 source:
 date_added: 2026-04-25
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: noedels
 method: wokken
 servings: 4
@@ -28,10 +28,12 @@ tags:
   - 30 minuten
   - noedelschotel
   - cuisine/indonesisch
-  - course/soep
+  - course/voorgerecht
 ---
 
 # Bami Kuah
+
+**Bron:** onbekend
 
 > Bami Kuah is een Indonesisch-Chinese noedelschotel waarbij 'kuah' bouillon betekent. In tegenstelling tot een gewone bami soep, wordt de bouillon hier ingedikt met maizena tot een saus. Het resultaat is een heerlijke bami die duidelijk anders smaakt dan de gewone Javaanse bami. Het gerecht is klaar in 30 minuten en is ook koud of als meeneemmaaltijd te eten.
 

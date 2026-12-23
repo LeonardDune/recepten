@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Gado-Gado
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/451-gado-gado-2/)
 
 > Gado-Gado is een klassiek Nederlands-Indonesisch gerecht dat letterlijk 'gemengd' betekent. Het bestaat uit een verscheidenheid aan groenten, tofu, tempeh en hardgekookte eieren, overgoten met een heerlijke, licht zure pindasaus op basis van kokosmelk. Het gerecht wordt gegarneerd met emping en krupuk.
 

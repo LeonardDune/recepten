@@ -3,7 +3,7 @@ title: "Onde-Onde (Sesame Seed Balls)"
 source: "https://pisangsusu.com/onde-onde-or-sesame-seed-balls/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: nagerecht
 main_ingredient: bloem en deeg
 method: frituren
 time_total: 350
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/nagerecht
   - indonesisch
   - beb-vuyk
   - onde-onde
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Onde-Onde (Sesame Seed Balls)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/onde-onde-or-sesame-seed-balls/)
 
 > Onde-Onde zijn kleefrijstballetjes gevuld met zoete mungbonenpasta en bedekt met sesamzaadjes. Dit populaire Aziatische snackje is bekend in heel Zuidoost-Azië en wordt in de Filipijnen 'buchi' en in Maleisië 'kuih bom' genoemd. Ze zijn knapperig van buiten, zacht van binnen en het lekkerst warm gegeten.
 

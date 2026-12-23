@@ -3,7 +3,7 @@ title: "Indische pasteitjes – pastel goreng"
 source: "https://pisangsusu.com/indische-pasteitjes/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: hapje
 main_ingredient: gehakt
 method: frituren
 time_total: 95
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - indisch
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Indische pasteitjes – pastel goreng
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/indische-pasteitjes/)
 
 > Indische pasteitjes (pastel goreng) zijn gefrituurde hartige hapjes van zelfgemaakt deeg gevuld met een mengsel van half-om-half gehakt, wortel, ui, knoflook, erwten en glasmie. Dit recept maakt zo'n 20-25 stuks en is gebaseerd op een klassiek Indisch basisrecept. De pasteitjes zijn goed in te vriezen en worden geserveerd met zoet-zure chilisaus.
 

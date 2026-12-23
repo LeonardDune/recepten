@@ -28,6 +28,8 @@ tags:
 
 # Bebotok with minced veal
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/bebotok-with-minced-veal/)
+
 > Bebotok zijn pakketjes gekruid gehakt kalfsvlees gewikkeld in koolbladeren, gestoomd tot ze gaar zijn. Een klassiek recept van Beb Vuyk uit haar Groot Indonesisch Kookboek (1973). De santen maakt het gehakt romig en licht zoet, terwijl kencur, koriander en komijn voor een heerlijk aromatisch geheel zorgen.
 
 ## Ingrediënten

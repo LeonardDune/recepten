@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Sambal Belimbing - Indonesian Chili Salsa with Star Fruit
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-belimbing-2/)
 
 > Sambal Belimbing is een Indonesische chilisalsa gemaakt met sterfruit (carambola). De combinatie van zoet-zuur sterfruit, hete chilipepers, umami-rijke ansjovis en trassi maakt deze sambal bijzonder smaakvol. Heerlijk als bijgerecht bij gebakken tofu, vleesgerechten of zelfs op een boterham met pindakaas.
 

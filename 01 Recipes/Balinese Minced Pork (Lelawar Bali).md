@@ -27,6 +27,8 @@ tags:
 
 # Balinese Minced Pork (Lelawar Bali)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/balinese-pork-lelawar-bali/)
+
 > Lelawar Bali is een authentiek Balinees gehaktgerecht met een rijke kruidenpasta van kencur, jeruk purut, trassi en chilipeper, gecombineerd met geroosterde kokos. Het gerecht is eenvoudig te bereiden maar heeft een complexe, pittige en aromatische smaak. Gebaseerd op een recept van Beb Vuyk.
 
 ## Ingrediënten

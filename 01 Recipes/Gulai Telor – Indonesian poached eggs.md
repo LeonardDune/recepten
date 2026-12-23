@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - eieren
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Gulai Telor – Indonesian poached eggs
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/indonesian-poached-eggs/)
 
 > Gulai Telor is een klassiek Indonesisch recept van gepocheerde eieren in een romige kokossaus met kurkuma, ui en chilipepers. De eieren nemen alle smaken van de kruiden op, terwijl de santen een romige zoetheid geeft die perfect samengaat met de zachte eidooier.
 

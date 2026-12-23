@@ -29,6 +29,8 @@ tags:
 
 # Atjar Tjampoer - Indisch zuur van groenten
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/atjar-tjampoer/)
+
 > Atjar Tjampoer is een klassiek Indisch gemengd zuur van groenten, gebaseerd op recept 418 uit Beb Vuyk's Groot Indonesisch Kookboek. De groenten worden kort gekookt en vervolgens gecombineerd met een kruidige azijnsaus op basis van uien, knoflook, kemiries, gemberpoeder en koenjit. Het resultaat is een licht zuur, zoet-zuur bijgerecht dat zowel warm als koud gegeten kan worden en in een goed afgesloten pot langer houdbaar is.
 
 ## Ingrediënten

@@ -3,7 +3,7 @@ title: "Tofu Balls"
 source: "https://pisangsusu.com/tofu-balls/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: tofu en tempeh
 method: stoven
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Tofu Balls
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tofu-balls/)
 
 > Traditionele Indonesische vegetarische tofuballetjes op basis van een recept van Beb Vuyk. De balletjes worden gemengd met prei, knoflook en selderij, gebakken tot goudbruin en afgemaakt met zoete sojasaus voor extra smaak.
 

@@ -1,6 +1,6 @@
 ---
 title: "Garlic bread hot dog with cheesy rosemary & truffle fries"
-source: "https://www.culy.nl/recepten/kunu-aya-tijgernotenmelk/"
+source:
 date_added: 2026-05-11
 cuisine: internationaal
 course: hoofdgerecht
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - hotdog
   - frietjes
   - truffelolie
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Garlic bread hot dog with cheesy rosemary & truffle fries
+
+**Bron:** onbekend
 
 > Upgrade je hotdog-avond met boterachtige knoflookbroodbroodjes en een bijgerecht van knapperige rozemarijnfrietjes afgewerkt met geraspte kaas en een scheutje truffelolie.
 

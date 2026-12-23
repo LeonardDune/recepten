@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kokos
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Omelet with Coconut
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/omelet-with-coconut/)
 
 > Een omelet met geraspte kokos; deze uiterst eenvoudige omelet is heerlijk en knapperig door de krokante kokosvlokken. Het recept is vertaald uit Beb Vuyk's Groot Indonesisch Kookboek en kan optioneel pittig gemaakt worden met sambal of een chilipeper.
 

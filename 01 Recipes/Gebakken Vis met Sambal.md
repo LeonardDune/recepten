@@ -3,7 +3,7 @@ title: "Gebakken Vis met Sambal"
 source: "https://pisangsusu.com/206-gebakken-vis-met-sambal/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: vis
 method: bakken
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kabeljauw
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Gebakken Vis met Sambal
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/206-gebakken-vis-met-sambal/)
 
 > Een snelle en kruidige Indische gebakken vis met sambal, gebaseerd op een recept van Beb Vuyk. In minder dan 30 minuten op tafel en perfect gecombineerd met witte rijst en atjar.
 

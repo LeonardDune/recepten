@@ -24,6 +24,8 @@ tags:
 
 # Chimichurri
 
+**Bron:** [Foodies Magazine](https://www.foodiesmagazine.nl/recepten/chimichurri/)
+
 > Een klassieke rauwe saus uit Zuid-Amerika: alle ingrediënten worden vers gesneden en fijngehakt, niets wordt gekookt. Lekker bij gegrild vlees of vis.
 
 ## Ingrediënten

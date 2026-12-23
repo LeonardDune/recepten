@@ -3,7 +3,7 @@ title: "Spekkoek Bolletjes - Noorse broodjes op z'n Indisch"
 source: "https://pisangsusu.com/spekkoek-bolletjes/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: oven
 time_total: 120
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - spekkoek
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Spekkoek Bolletjes - Noorse broodjes op z'n Indisch
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/spekkoek-bolletjes/)
 
 > Spekkoek bolletjes zijn Noorse zoete kaneelbroodjes (kanelknuter) op z'n Indisch, gemaakt met spekkoekkruiden zoals kaneel, anijs, nootmuskaat, kardemon en kruidnagelgruis. Door de combinatie van volkoren meel en bloem zijn ze luchtig maar stevig, en de rijke spekkoekkruidenvulling maakt ze bijzonder van smaak. Na een dag zijn de kruiden er nog dieper ingetrokken en smaken ze nog lekkerder.
 

@@ -1,10 +1,10 @@
 ---
 title: "Frambozenzwirl Cheesecake Repen"
-source: "https://www.culy.nl/recepten/wentelteefjes-met-pandan-en-kokos/"
+source: "https://smittenkitchen.com/2026/05/raspberry-swirl-cheesecake-bars/"
 date_added: 2026-05-17
 status: processed
 cuisine: amerikaans
-course: nagerecht
+course: taart
 main_ingredient: fruit
 method: oven
 servings: 16
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/amerikaans
-  - course/nagerecht
+  - course/taart
   - cheesecake
   - frambozen
   - repen
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Frambozenzwirl Cheesecake Repen
+
+**Bron:** [Smitten Kitchen](https://smittenkitchen.com/2026/05/raspberry-swirl-cheesecake-bars/)
 
 > Romige, licht citroensmaakige cheesecake repen met een knapperige graham cracker bodem en een prachtige frambozenzwirl. Zo eenvoudig als een berry-kaas Deens gebakje, maar opgemaakt als een feestelijke traktatie voor picknick, potluck of feestje.
 

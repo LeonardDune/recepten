@@ -1,6 +1,6 @@
 ---
 title: "Gepocheerde Varkenslevers met Lente-uitjessaus"
-source: "https://smittenkitchen.com/2026/06/snow-pea-salad-with-avocado/"
+source: "https://www.chinasichuanfood.com/poached-pork-liver/"
 date_added: 2026-06-12
 cuisine: chinees
 course: hoofdgerecht
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Gepocheerde Varkenslevers met Lente-uitjessaus
+
+**Bron:** [China Sichuan Food](https://www.chinasichuanfood.com/poached-pork-liver/)
 
 > Een eenvoudige en heerlijke Chinese bereiding van varkenslever waarbij de lever wordt gesuderd tot hij ongelooflijk mals is en geserveerd wordt met een aromatische lente-uitjessaus van oestersaus en sojasaus. Een populair gerecht uit de Kantonese keuken.
 

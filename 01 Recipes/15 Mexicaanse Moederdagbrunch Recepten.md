@@ -1,10 +1,10 @@
 ---
 title: "15 Mexicaanse Moederdagbrunch Recepten"
-source: "https://italianfoodforever.com/2026/05/buffalo-mozzarella-burrata-pizza/"
+source:
 date_added: 2026-05-16
 status: processed
 cuisine: mexicaans
-course: brunch
+course: artikel
 servings:
 time_prep:
 time_cook:
@@ -14,7 +14,7 @@ tried: false
 tags:
   - recipe
   - cuisine/mexicaans
-  - course/brunch
+  - course/artikel
   - moederdag
   - make-ahead
   - hartig
@@ -27,6 +27,8 @@ tags:
 ---
 
 # 15 Mexicaanse Moederdagbrunch Recepten
+
+**Bron:** onbekend
 
 > Een verzameling van 15 Mexicaanse en Mexicaans geïnspireerde recepten voor een moederdagbrunch, van hartige hoofdgerechten tot zoete lekkernijen en verfrissende drankjes. Inclusief make-ahead opties zoals ovenschotels en tres leches taart, zodat de ochtend zelf ontspannen verloopt.
 

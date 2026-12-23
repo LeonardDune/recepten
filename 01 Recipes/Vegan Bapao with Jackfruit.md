@@ -3,7 +3,7 @@ title: "Vegan Bapao with Jackfruit"
 source: "https://pisangsusu.com/vegan-bapao-with-jackfruit/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: groente
 method: stomen
 time_total: 50
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - vegan
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Vegan Bapao with Jackfruit
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/vegan-bapao-with-jackfruit/)
 
 > Vegan bapao (Chinese gestoomde broodjes) gevuld met gekruide jackfruit (nangka) als vleesvervanging. Het deeg is tweekleurig gemaakt door een deel te kleuren met pandanextract, waardoor de broodjes een prachtig groen-wit uiterlijk krijgen. De jackfruit wordt gemarineerd in drie soorten sojasaus voor een rijke, hartige smaak.
 

@@ -3,7 +3,7 @@ title: "Rosehip Soup (Nypesuppe / Nyponsoppa)"
 source: "https://pisangsusu.com/rosehip-soup/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: fruit
 method: koken
 time_total: 85
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - rozenbottel
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Rosehip Soup (Nypesuppe / Nyponsoppa)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/rosehip-soup/)
 
 > Rozenbottelsoep is een traditionele Scandinavische soep (bekend als nypesuppe in Noorwegen en nyponsoppa in Zweden) gemaakt van verse rozenbottels. De soep is rijk aan vitamine C en kan zowel warm als koud worden gegeten. Hij wordt geserveerd met een klodder room of crème fraîche en eventueel amandelschaafsel of macarons.
 

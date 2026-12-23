@@ -31,6 +31,8 @@ status: processed
 
 # Sinaasappel-Havermoutkoekjes
 
+**Bron:** Bakbijbel – Rutger van den Broek (Carrera Culinair)
+
 > Knapperig vanbuiten, zacht vanbinnen, kruidig en toch fris. Rozijnen trekken een uur in ei met kaneel en sinaasappelrasp voordat ze door het deeg gaan.
 
 ## Ingrediënten

@@ -1,7 +1,7 @@
 ---
 status: processed
 title: "Magadip – Lamb in Christmas Sauce"
-source:
+source: "https://pisangsusu.com/magadip-madoerees-gerecht/"
 date_added: 2026-04-25
 cuisine: indonesisch
 course: hoofdgerecht
@@ -30,6 +30,8 @@ tags:
 ---
 
 # Magadip – Lamb in Christmas Sauce
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/magadip-madoerees-gerecht/)
 
 > Magadip is een Madoerees gerecht van gestoofde lam, schaap of geit in een rijke 'kerstkruiden' saus met kaneel, gember, nootmuskaat en kruidnagel. De combinatie van warme specerijen maakt dit gerecht tot een echte feestmaaltijd, perfect voor koude winteravonden. Serveer met gele of witte rijst, sambal en acar.
 

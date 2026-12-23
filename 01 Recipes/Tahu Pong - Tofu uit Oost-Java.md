@@ -3,7 +3,7 @@ title: "Tahu Pong - Tofu uit Oost-Java"
 source: "https://pisangsusu.com/tahu-pong-tahu-tofu-from-east-java/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: tofu en tempeh
 method: bakken
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - tofu
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Tahu Pong - Tofu uit Oost-Java
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tahu-pong-tahu-tofu-from-east-java/)
 
 > Tahu Pong is een traditioneel tofugerecht uit Oost-Java, overgoten met een zoetzure saus van knoflook, sambal, zoete sojasaus en azijn, en gegarneerd met hardgekookte eieren. Het is een perfect vegetarisch gerecht voor warm weer met typisch Indonesische smaken.
 

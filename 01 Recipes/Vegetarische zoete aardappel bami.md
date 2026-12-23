@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - bami
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Vegetarische zoete aardappel bami
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/vegetarische-zoete-aardappel-bami/)
 
 > Een vegetarische bami gemaakt met zoete aardappel mie, spinazie, courgette en ei, gekruid met Koreaanse gochujang chilipasta, ketjap en sesamolie. Gebaseerd op een Koreaans gerecht, maar op eigen wijze bereid. Ook koud heerlijk te eten.
 

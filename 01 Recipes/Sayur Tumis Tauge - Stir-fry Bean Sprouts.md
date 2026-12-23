@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - taugé
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Sayur Tumis Tauge | Stir-fry Bean Sprouts
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sayur-tumis-tauge-stir-fry-bean-sprouts/)
 
 > Sayur Tumis Tauge is een snelle Indonesische roerbakschotel van taugé met een kruidige bumbu van ui, knoflook, sambal terasi, laos en gember. Het gerecht is in 20 minuten klaar en moet direct worden gegeten, omdat taugé snel fermenteert en van smaak verandert.
 

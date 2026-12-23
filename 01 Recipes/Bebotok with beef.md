@@ -27,6 +27,8 @@ tags:
 
 # Bebotok with beef
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/192-bebotok-with-minced-beef/)
+
 > Bebotok is een klassiek Indonesisch gerecht waarbij gekruid rundergehakt in aluminiumfolie wordt gestoomd met kokosroom. De kokosroom zorgt voor een romige textuur en de combinatie van kruiden geeft een explosie van smaken. Lekker geserveerd met groenten en witte rijst.
 
 ## Ingrediënten

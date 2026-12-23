@@ -35,6 +35,8 @@ tags:
 
 # Sambal Badjak
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/29-sambal-badjak/)
+
 > Sambal Badjak is een authentieke, milde Indonesische sambal met citroengras (sereh) en kokoscrème (santen). Door het bakken en koken is de sambal lang houdbaar in afgesloten jampotjes. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek en levert voldoende voor circa 8 mini jampotjes.
 
 ## Ingrediënten

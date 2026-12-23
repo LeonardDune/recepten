@@ -3,7 +3,7 @@ title: "Pastel Chinese"
 source: "https://pisangsusu.com/pastel-chinese/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: varken
 method: oven
 time_total: 50
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - pastei
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Pastel Chinese
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pastel-chinese/)
 
 > Pastel Chinese is een Indonesisch-Chinese ovenschotel (pastei) gevuld met gebakken worstjes, geweekte Chinese paddenstoelen (koeping tikoes), sedep malam (gedroogde tuberoos bloemen), laksa, prei en hardgekookte eieren, afgedekt met een laag aardappelpuree en paneermeel. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek.
 

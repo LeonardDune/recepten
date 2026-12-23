@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/303-chicken-meat-balls-perkedel-ajam/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: bijgerecht
+course: hapje
 main_ingredient: kip
 method: bakken
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/bijgerecht
+  - course/hapje
   - kip
   - gehaktballen
   - perkedel
@@ -25,6 +25,8 @@ tags:
 ---
 
 # Chicken Meatballs (Perkedel Ajam)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/303-chicken-meat-balls-perkedel-ajam/)
 
 > Perkedel Ajam zijn Indonesische kipballetjes die van buiten knapperig zijn en van binnen sappig en mals. Dit klassieke recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek en combineert gehakt kippenvlees met aardappel, ui, knoflook en nootmuskaat voor een heerlijk warm smaakprofiel.
 

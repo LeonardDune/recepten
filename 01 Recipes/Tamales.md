@@ -1,6 +1,6 @@
 ---
 title: "Tamales"
-source: "https://www.culy.nl/recepten/fruitschelpen-moederdag/"
+source: "https://www.bbcgoodfood.com/recipes/tamales"
 date_added: 2026-05-06
 cuisine: mexicaans
 course: hoofdgerecht
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - mexicaans
   - gestoomd
   - maïs
@@ -23,6 +24,8 @@ status: processed
 ---
 
 # Tamales
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/tamales)
 
 > The smell of steaming corn masa and smokey salsa verde will make your kitchen smell like a Mexican restaurant. Tamales are fun to make and although they take some time to prepare, it's worth every minute.
 

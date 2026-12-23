@@ -27,6 +27,8 @@ tags:
 
 # Beef Stew from Aceh (Semur Daging Aceh)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/beef-stew-from-aceh/)
+
 > Een rijke en aromatische Indonesische rundvleesstoofpot uit Aceh, gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. Het vlees suddert urenlang in een geurige bouillon van kokosmelk, kurkuma en Indonesische kruiden, wat resulteert in een heerlijk mals gerecht met een mooie gele kleur. Ideaal voor feestelijke gelegenheden zoals Kerst.
 
 ## Ingrediënten

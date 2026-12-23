@@ -3,11 +3,12 @@ title: "Nieuw mes - Tips voor mesonderhoud"
 source: "https://pisangsusu.com/nieuw-mes/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: artikel
 rating:
 tried: false
 tags:
   - recipe
+  - course/artikel
   - indonesisch
   - beb-vuyk
   - mesonderhoud
@@ -19,6 +20,8 @@ status: processed
 ---
 
 # Nieuw mes - Tips voor mesonderhoud
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/nieuw-mes/)
 
 > Dit is geen recept maar een tip over het gebruik en onderhoud van een keukenmes. Een scherp mes is veiliger dan een bot mes. Het aanzetstaal maakt het mes niet scherper, maar haalt eventuele butsen eruit zodat het mes soepeler snijdt.
 

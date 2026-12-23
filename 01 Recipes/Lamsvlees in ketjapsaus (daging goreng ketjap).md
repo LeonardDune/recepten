@@ -3,7 +3,7 @@ title: "Lamsvlees in ketjapsaus (daging goreng ketjap)"
 source: "https://pisangsusu.com/vlees-ketjapsaus-daging-goreng-ketjap/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: lam
 method: stoven
 time_total: 40
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - ketjap
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Lamsvlees in ketjapsaus (daging goreng ketjap)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/vlees-ketjapsaus-daging-goreng-ketjap/)
 
 > Een klassiek Indonesisch gerecht van lamsvlees gestoofd in een eenvoudige ketjapsaus met uien, knoflook, citroen en boter. Uit Beb Vuyk's Groot Indonesisch Kookboek. Simpel van ingrediënten maar rijk van smaak.
 

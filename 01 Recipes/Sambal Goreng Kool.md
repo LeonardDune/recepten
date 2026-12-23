@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Goreng Kool
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-kool/)
 
 > Een basis sambal goreng kool gerecht uit Beb Vuyk's Groot Indonesisch Kookboek. Licht pittig, umami en heerlijk knapperig. Te maken met witte, groene, savooye- of spitskool. Zonder sambal trassi ook volledig veganistisch.
 

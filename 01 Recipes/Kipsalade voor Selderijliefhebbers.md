@@ -1,9 +1,10 @@
 ---
 title: "Kipsalade voor Selderijliefhebbers"
-source: "https://www.bbcgoodfood.com/recipes/chilaquiles"
+source: "https://smittenkitchen.com/2026/05/chicken-salad-for-celery-enthusiasts/"
 date_added: 2026-05-26
 tags:
   - recipe
+  - course/ontbijt-en-lunch
   - kipsalade
   - selderij
   - broodbeleg
@@ -14,7 +15,7 @@ tags:
   - amerikaans
 status: processed
 cuisine: amerikaans
-course: lunch
+course: ontbijt en lunch
 main_ingredient: kip
 method: oven
 servings: 4
@@ -26,6 +27,8 @@ tried: false
 ---
 
 # Kipsalade voor Selderijliefhebbers
+
+**Bron:** [Smitten Kitchen](https://smittenkitchen.com/2026/05/chicken-salad-for-celery-enthusiasts/)
 
 > Een kipsalade met opvallend veel bleekselderij voor een heerlijke crunch, sappige kip van kippenborsten met bot en vel, lente-uitjes, Dijonmosterd en een lichte laag mayonaise. Ideaal als broodbeleg op geroosterde zachte broodjes met sla, augurk of rode ingelegde ui.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - salade
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Ulang-Ulang (Ambon) - Slightly Spicy Indonesian Salad
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/ulang-ulang-ambon/)
 
 > Ulang-Ulang is een heerlijke knapperige en licht pittige Indonesische salade uit Ambon, gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. De salade bestaat uit rauwe groenten zoals aubergine, komkommer, kool en taugé, aangemaakt met een pittige bumbu van sambal terasi, knoflook, ui en Javaanse suiker. Door de trassi weg te laten is het gerecht ook veganistisch.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Gulai Telor (Gulai met gekookte eieren)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/326-gulai-with-boiled-eggs/)
 
 > Een authentiek Indonesisch vegetarisch gerecht van Beb Vuyk: zachtgekookte eieren in een romige, goed gekruide kokossaus op basis van bouillon. Klaar in 30 minuten en vol van smaak dankzij de combinatie van gember, galangal, kurkuma en tamarinde.
 

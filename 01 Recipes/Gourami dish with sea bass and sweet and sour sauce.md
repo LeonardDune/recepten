@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vis
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Gourami dish with sea bass and sweet and sour sauce
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/gourami-dish-with-perch-and-sweet-and-sour-sauce/)
 
 > A crispy whole sea bass (or perch) fried golden brown with a light flour coating, topped with a sweet and sour ginger sauce. Based on recipe #216 from Beb Vuyk's Groot Indonesisch Kookboek, this Indonesian-inspired fish dish is ready in 30 minutes and serves 6 as a side dish.
 

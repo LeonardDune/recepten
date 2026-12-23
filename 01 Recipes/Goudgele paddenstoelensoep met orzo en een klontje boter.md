@@ -4,7 +4,7 @@ title: "Goudgele paddenstoelensoep met orzo en een klontje boter"
 source: "https://www.culy.nl/recepten/paddenstoelensoep-orzo-recept-alison-roman/"
 date_added: 2026-04-13
 cuisine: mediterraan
-course: hoofdgerecht
+course: voorgerecht
 main_ingredient: paddenstoelen
 method: koken
 servings: 4
@@ -17,10 +17,13 @@ image:
 tags:
   - recipe
   - cuisine/mediterraan
-  - course/hoofdgerecht
+  - course/voorgerecht
+  - soep
 ---
 
 # Goudgele paddenstoelensoep met orzo en een klontje boter
+
+**Bron:** [Culy](https://www.culy.nl/recepten/paddenstoelensoep-orzo-recept-alison-roman/)
 
 > Een goudgele, aardse paddenstoelensoep met orzo van Alison Roman uit haar kookboek 'Something From Nothing'. De soep is eenvoudig maar vol umami-smaak dankzij een mix van paddenstoelen, knoflook, kurkuma en vissaus. Een verfijnde, robuuste bouillon die doet denken aan een heerlijke paddenstoelenthee.
 

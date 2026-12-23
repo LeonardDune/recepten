@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Sambal Ui
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-ui/)
 
 > Een klassiek en super simpel Indisch sambal recept van Beb Vuyk uit haar Groot Indonesisch kookboek. Sambal ui is in slechts 5 minuten klaar en wordt gemaakt door lomboks, knoflook, terasi en ui samen te wrijven in een vijzel. Verser kan niet. De sambal kan pittiger gemaakt worden door een scherpere peper te gebruiken.
 

@@ -3,7 +3,7 @@ title: "Masak Habang from Bandjarmasin (Beef Stew)"
 source: "https://pisangsusu.com/masak-habang-from-bandjarmasin/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: rund
 method: stoven
 time_total: 100
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - rundvlees
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Masak Habang from Bandjarmasin (Beef Stew)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/masak-habang-from-bandjarmasin/)
 
 > Masak Habang is een traditioneel Indonesisch rundvleesstoofgerecht uit Bandjarmasin, de hoofdstad van Zuid-Kalimantan op het eiland Borneo. De naam 'habang' betekent rood, verwijzend naar de donkerrode kleur van het gerecht door de chilipepers. Het vlees wordt gemarineerd in tamarinde en gestoofd met een aromatische pasta van ui, knoflook, sambal terasi, kemiri noten en palmsuiker, wat resulteert in een heerlijk mals gerecht met een zoet-zure smaak.
 

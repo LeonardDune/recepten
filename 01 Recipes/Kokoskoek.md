@@ -3,7 +3,7 @@ title: "Kokoskoek"
 source: "https://pisangsusu.com/568-kokoskoek/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: bakken
 time_total: 40
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - kokos
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Kokoskoek
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/568-kokoskoek/)
 
 > Een eenvoudige Indonesische kokoskoek zonder boter, knapperig van buiten en taai-zacht van binnen. Gebaseerd op een recept van Beb Vuyk, aangepast voor de perfecte smeuïge textuur. Klaar in slechts 45 minuten.
 

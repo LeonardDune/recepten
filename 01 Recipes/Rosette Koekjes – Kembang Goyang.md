@@ -3,7 +3,7 @@ title: "Rosette Koekjes – Kembang Goyang"
 source: "https://pisangsusu.com/rosette-koekjes-kembang-goyang/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: koekjes
 main_ingredient: bloem en deeg
 method: stoven
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/koekjes
   - indonesisch
   - beb-vuyk
   - glutenvrij
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Rosette Koekjes – Kembang Goyang
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/rosette-koekjes-kembang-goyang/)
 
 > Rosette koekjes, ook wel Kembang Goyang genoemd (Indonesisch voor 'schommelende bloem'), zijn flinterdunne, knapperige gefrituurde koekjes gemaakt met rijstmeel en kokosmelk. Ze zijn van origine zowel Scandinavisch als Indonesisch en zijn van nature glutenvrij. Door het gebruik van rijstmeel en kokosmelk worden ze extra knapperig en luchtig.
 

@@ -27,6 +27,8 @@ tags:
 
 # Dendeng Blado
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/dendeng-blado-2/)
+
 > Dendeng Blado is een authentiek, knapperig en pittig rundvleesgerecht uit Sumatra, afkomstig van de Minangkabau uit Padang. Het vlees wordt eerst gekookt in een kruidige bouillon, daarna platgeslagen en knapperig gebakken. Een droge saus van uien, chilipepers, tomaten en Javaanse suiker wordt erover geserveerd.
 
 ## Ingrediënten

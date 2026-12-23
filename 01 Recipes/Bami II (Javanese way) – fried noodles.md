@@ -26,6 +26,8 @@ tags:
 
 # Bami II (Javanese way) – fried noodles
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/493-bami-ii-javanese-way-noodles/)
+
 > Bami Jawa is een klassiek Indonesisch gebakken noedelgerecht op Javaanse wijze, bereid met kip en garnalen. De garnalen geven het gerecht een heerlijk aroma en extra smaak. Dit is een snel en makkelijk gerecht dat je kunt maken met ingrediënten die je vaak al in huis hebt, perfect voor onverwachte gasten.
 
 ## Ingrediënten

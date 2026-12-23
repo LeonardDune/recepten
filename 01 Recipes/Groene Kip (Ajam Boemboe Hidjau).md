@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Groene Kip (Ajam Boemboe Hidjau)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/groene-kip/)
 
 > Groene kip, ook wel ajam boemboe hidjau, is een klassiek recept uit Padang afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek. Het gerecht dankt zijn groene kleur aan groene chili pepers. Opvallend is dat er geen knoflook in zit, wat zorgt voor een frisse, romige smaak en een unieke geur. De kemirienoten zorgen voor een smeuïge, gebonden saus.
 

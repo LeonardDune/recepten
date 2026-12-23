@@ -28,6 +28,8 @@ tags:
 
 # Bonencurry (veganistisch)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/bonencurry/)
+
 > Een veganistische bonencurry met zelfgemaakte currypasta van verse kruiden en specerijen. Het gerecht combineert drie soorten bonen met prei, rode ui en kokoscrème voor een smaakvol en vullend gerecht. De resterende currypasta is minstens een week houdbaar in de koelkast en veel langer in de vriezer.
 
 ## Ingrediënten

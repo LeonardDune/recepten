@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - eieren
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Foe Joeng Hay - Chinese Gevulde Omelet
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/foe-joeng-hay/)
 
 > Foe Joeng Hay (Fu Yong Hai) is een klassiek Chinees-Indonesisch omeletgerecht uit de Kantonese keuken. Een grote gevulde omelet met garnalen, spek, prei en doperwten, overgoten met een aromatische gembersaus. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek.
 

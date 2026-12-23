@@ -27,6 +27,8 @@ tags:
 
 # Duivelse Kip (Ajam Setan)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/devilish-chicken/)
+
 > Duivelse Kip, ook wel Ajam Setan genoemd, is een Indonesisch kipgerecht op basis van mosterd, sambal en citroensap. De kip wordt gemarineerd in mosterd en zout, gebakken en vervolgens gestoofd in een smaakvolle bumbu van ui, knoflook en sambal. Het gerecht is mild van smaak, romig en umami door de mosterd, en kan naar wens pittiger worden gemaakt met extra sambal.
 
 ## Ingrediënten

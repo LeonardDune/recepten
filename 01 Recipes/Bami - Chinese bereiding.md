@@ -1,7 +1,7 @@
 ---
 status: processed
 title: "Bami - Chinese bereiding"
-source:
+source: "https://pisangsusu.com/bami-chinese-bereiding/"
 date_added: 2026-04-25
 cuisine: indonesisch
 course: hoofdgerecht
@@ -33,6 +33,8 @@ tags:
 ---
 
 # Bami - Chinese bereiding
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/bami-chinese-bereiding/)
 
 > Een klassieke Chinese bereidingswijze van bami (noedels) uit Beb Vuyk's Groot Indonesisch Kookboek. Het gerecht combineert dunne eiNoedels met mager varkensvlees, prei, bleekselderij en gedroogde shiitake paddenstoelen, op smaak gebracht met zoute sojasaus. Snel klaar en heerlijk als lunch of hoofdmaaltijd, geserveerd met emping en rode chilisaus.
 

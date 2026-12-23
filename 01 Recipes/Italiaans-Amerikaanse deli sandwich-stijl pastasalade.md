@@ -1,6 +1,6 @@
 ---
 title: "Italiaans-Amerikaanse deli sandwich-stijl pastasalade"
-source: "https://www.culy.nl/recepten/bloemkoolsalade/"
+source:
 date_added: 2026-05-30
 cuisine: italiaans-amerikaans
 course: bijgerecht
@@ -26,6 +26,8 @@ status: processed
 ---
 
 # Italiaans-Amerikaanse deli sandwich-stijl pastasalade
+
+**Bron:** onbekend
 
 > Geïnspireerd op de gevulde Italiaans-Amerikaanse broodjes, staat deze pastasalade boordevol ingelegde groenten, vleeswaren en kaas. Vervang gerust ingrediënten door je eigen favorieten – wat geschaafde parmezaan is heerlijk, of gehakte giardiniera augurken.
 

@@ -1,6 +1,6 @@
 ---
 title: "Gebakken Kip - Makkelijke Versie"
-source: "https://www.the-pasta-project.com/lasagna-alla-norma/"
+source: "https://www.chinasichuanfood.com/chinese-pan-fried-chicken/"
 date_added: 2026-05-27
 status: processed
 cuisine: Chinees
@@ -29,6 +29,8 @@ tags:
 ---
 
 # Gebakken Kip - Makkelijke Versie
+
+**Bron:** [China Sichuan Food](https://www.chinasichuanfood.com/chinese-pan-fried-chicken/)
 
 > Knapperig gebakken kip op zijn makkelijkst: geen marineren, geen sudderen. Door de kip langzaam te bakken in de pan ontstaat een heerlijk knapperige korst met een rijke, aromatische smaak van Sichuan peperkorrels, knoflook en gedroogde chilipepers. Vergelijkbaar met Chongqing kip, maar minder pittig en veel eenvoudiger te maken.
 

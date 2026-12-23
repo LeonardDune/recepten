@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Kipgehakt in Vuurvaste Schotel
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/kipgehakt-vuurvaste-schotel/)
 
 > Een eenvoudige Indonesisch geïnspireerde ovenschotel van gekruid kipgehakt met nootmuskaat, peper en selderie, afgedekt met een knapperig korstje van paneermeel en boter. Gebaseerd op recept #304 uit Beb Vuyk's Groot Indonesisch Kookboek.
 

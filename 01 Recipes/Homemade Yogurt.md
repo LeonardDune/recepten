@@ -3,7 +3,7 @@ title: "Homemade Yogurt"
 source: "https://pisangsusu.com/homemade-yogurt/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: deeg en basis
 main_ingredient: zuivel
 method: koken
 time_total: 645
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/deeg-en-basis
   - indonesisch
   - beb-vuyk
   - yoghurt
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Homemade Yogurt
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/homemade-yogurt/)
 
 > Een eenvoudig recept voor zelfgemaakte yoghurt met een yogurtmachine. Door halfvolle melk te fermenteren met Griekse yoghurt als starter krijg je een lichte, milde yoghurt. Optioneel kun je de yoghurt uitlekken voor een dikkere, Griekse variant.
 

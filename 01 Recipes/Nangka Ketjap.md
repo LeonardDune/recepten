@@ -3,7 +3,7 @@ title: "Nangka Ketjap"
 source: "https://pisangsusu.com/huishoudbeurs-pasar-colors/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: groente
 method: stoven
 time_total: 40
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - jackfruit
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Nangka Ketjap
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/huishoudbeurs-pasar-colors/)
 
 > Nangka Ketjap is een traditioneel gerecht uit Midden Java waarbij jackfruit (nangka) wordt bereid in een zoete ketjapsaus, vergelijkbaar met babi ketjap. Jackfruit wordt gebruikt als vleesvervanger en is van nature geschikt voor hartige gerechten. Geserveerd met een Indonesische lalab van tomaat met een pittige ketjap-limoendressing.
 

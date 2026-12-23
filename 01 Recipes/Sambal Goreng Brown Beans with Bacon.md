@@ -32,6 +32,8 @@ tags:
 
 # Sambal Goreng Brown Beans with Bacon
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/74-sambal-goreng-brown-beans-with-bacon/)
+
 > Een klassiek Indonesisch recept van Beb Vuyk voor bruine bonen met spek, bereid op de Indonesische manier met sambal, galangal, santen en tamarinde. Een stevig wintergerecht dat verrassend snel klaar is.
 
 ## Ingrediënten

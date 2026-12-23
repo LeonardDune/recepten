@@ -35,6 +35,8 @@ tags:
 
 # Sambal Malaka
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/35-sambal-malaka/)
+
 > Sambal Malaka is een authentieke sambal uit Atjeh (Indonesië), gebaseerd op recept #35 uit Beb Vuyk's Groot Indonesisch kookboek. Door de grote hoeveelheid uien en knoflook is deze sambal zoet van smaak, met een romige toets van santen en een lichte zuurheid van asem. De trassi geeft een heerlijk aromatische diepte. De sambal is niet al te heet en goed voor twee volle jampotten. Mits vacuüm afgesloten is hij langer houdbaar dan gewone zelfgemaakte sambal.
 
 ## Ingrediënten

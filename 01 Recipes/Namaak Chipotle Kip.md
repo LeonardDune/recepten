@@ -1,6 +1,6 @@
 ---
 title: "Namaak Chipotle Kip"
-source: "https://www.bbcgoodfood.com/recipes/rock-cakes"
+source: "https://www.isabeleats.com/chipotle-chicken-recipe/"
 date_added: 2026-06-19
 cuisine: mexicaans
 course: hoofdgerecht
@@ -29,6 +29,8 @@ tags:
 ---
 
 # Namaak Chipotle Kip
+
+**Bron:** [Isabel Eats](https://www.isabeleats.com/chipotle-chicken-recipe/)
 
 > Dit namaak Chipotle kip recept smaakt net als de rokerige, citrusachtige kip van het restaurant. Een eenvoudige marinade van sinaasappelsap, limoen, chipotle pepers en Mexicaanse kruiden maakt sappige kip die perfect is voor taco's, burritos en bowls.
 

@@ -30,6 +30,8 @@ tags:
 
 # Bumbu Rujak with Fish
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/226-bumbu-rujak-with-fish/)
+
 > Bumbu Rujak is een klassiek Nederlands-Indonesisch visgerecht waarbij vis wordt gemarineerd in tamarinde water en vervolgens gesmoord in een smaakvolle pasta van ui, knoflook, sambal trassi, galangal en kemiri, gecombineerd met kokosroom en sereh. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten

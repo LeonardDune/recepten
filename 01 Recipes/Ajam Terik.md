@@ -25,6 +25,8 @@ tags:
 
 # Ajam Terik
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/ajam-terik/)
+
 > Ajam Terik is een heerlijk Indisch kipgerecht waarbij kippenpoten sudderen in een romige kokossaus met een boemboe van kemirinoten, knoflook, ketoembar en djinten. Het recept is simpel maar smaakvol: de noten zorgen voor een zachte saus en de uitjes maken de kip super mals. Een recept van nicht Malou, gebaseerd op een recept van een Indische vriendin.
 
 ## Ingrediënten

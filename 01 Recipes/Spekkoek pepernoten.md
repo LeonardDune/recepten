@@ -3,7 +3,7 @@ title: "Spekkoek pepernoten"
 source: "https://pisangsusu.com/pepernoten/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: koekjes
 main_ingredient: bloem en deeg
 method: oven
 time_total: 65
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/koekjes
   - indonesisch
   - beb-vuyk
   - sinterklaas
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Spekkoek pepernoten
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pepernoten/)
 
 > Zelfgemaakte kruidnoten (pepernoten) met spekkoekkruiden, donkerbruine basterdsuiker en stroop. Heerlijk knapperig van buiten en een beetje zacht van binnen, perfect voor Sinterklaas.
 

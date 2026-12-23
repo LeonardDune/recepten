@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - zuur
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Sayur Asem
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/103-sayur-asem-summer-recipe/)
 
 > Sayur Asem is een Indonesisch zuur groentegerecht met tamarinde. Het is een soort warme relish die geserveerd wordt met vlees. De salambladen geven het gerecht een diepe, kaneelachtige smaak. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek.
 

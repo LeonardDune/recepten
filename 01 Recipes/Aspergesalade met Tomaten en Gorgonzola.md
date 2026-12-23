@@ -1,6 +1,6 @@
 ---
 title: "Aspergesalade met Tomaten en Gorgonzola"
-source: "https://www.bbcgoodfood.com/recipes/bunuelos"
+source: "https://italianfoodforever.com/asparagus-salad-with-tomatoes-gorgonzola/"
 date_added: 2026-05-28
 cuisine: italiaans
 course: bijgerecht
@@ -28,6 +28,8 @@ status: processed
 ---
 
 # Aspergesalade met Tomaten en Gorgonzola
+
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/asparagus-salad-with-tomatoes-gorgonzola/)
 
 > Een frisse en elegante lentesalade met knapperige asperges, sappige cherrytomaatjes, rode ui en romige gorgonzola, afgemaakt met een eenvoudige rode wijnazijndressing en geroosterd amandelschaafsel.
 

@@ -34,6 +34,8 @@ tags:
 
 # Sambal Serdadu
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/26-sambal-serdadu/)
+
 > Sambal Serdadu, wat 'soldatensambal' betekent, is een klassieke Indonesische chilisaus op basis van chilipepers, uien en terasi (garnalenpasta). Het is een eenvoudige maar smaakvolle gebakken sambal uit het Groot Indonesisch Kookboek van Beb Vuyk. De sambal is pittig, aromatisch en klaar in slechts 20 minuten.
 
 ## Ingrediënten

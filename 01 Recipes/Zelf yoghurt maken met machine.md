@@ -3,7 +3,7 @@ title: "Zelf yoghurt maken met machine"
 source: "https://pisangsusu.com/zelf-yogurt-maken/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: deeg en basis
 main_ingredient: zuivel
 method: koken
 time_total: 720
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/deeg-en-basis
   - indonesisch
   - beb-vuyk
   - yoghurt
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Zelf yoghurt maken met machine
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/zelf-yogurt-maken/)
 
 > Zelfgemaakte halfvolle yoghurt bereid met een yoghurtmachine. Het resultaat is een lichte, milde yoghurt die niet te dik en niet te zuur is. Door de melk eerst te verhitten tot 80 graden en daarna te fermenteren met startyoghurt op 40 graden ontstaat een heerlijke verse yoghurt. Optioneel kan de yoghurt worden uitgelekt voor een dikkere, Griekse variant.
 

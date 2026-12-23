@@ -3,7 +3,7 @@ title: "Roti Kukus"
 source: "https://pisangsusu.com/tested-proven-roti-kukus-recipe/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: stomen
 time_total: 60
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - gestoomd
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Roti Kukus
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tested-proven-roti-kukus-recipe/)
 
 > Roti Kukus is een Indonesische gestoomde cake die luchtig, licht en niet te zoet is. Dit recept is gebaseerd op een oud familierecept en is klaar in slechts 40 minuten. De cake wordt gestoomd in een doek in een vergiet, wat zorgt voor een prachtig gerezen, fluffy resultaat.
 

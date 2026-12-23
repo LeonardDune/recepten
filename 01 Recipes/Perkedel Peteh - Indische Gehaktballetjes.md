@@ -3,7 +3,7 @@ title: "Perkedel Peteh - Indische Gehaktballetjes"
 source: "https://pisangsusu.com/perkedel-peteh/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: gehakt
 method: stoven
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - perkedel
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Perkedel Peteh - Indische Gehaktballetjes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/perkedel-peteh/)
 
 > Perkedel Peteh zijn Indische gehaktballetjes gemaakt van rundergehakt met zoete aardappel en petehbonen (stinkboontjes). Een variant op het klassieke perkedel recept, gebaseerd op Beb Vuyk's basisrecept, met een rijke smaak van nootmuskaat, knapperige uitjes en de karakteristieke smaak van petehbonen.
 

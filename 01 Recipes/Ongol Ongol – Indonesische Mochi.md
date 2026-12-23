@@ -3,7 +3,7 @@ title: "Ongol Ongol – Indonesische Mochi"
 source: "https://pisangsusu.com/ongol-ongol/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: nagerecht
 main_ingredient: rijst
 method: stomen
 time_total: 45
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/nagerecht
   - indonesisch
   - beb-vuyk
   - mochi
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Ongol Ongol – Indonesische Mochi
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/ongol-ongol/)
 
 > Ongol Ongol is een super zachte en zoete Indonesische snack, vergelijkbaar met mochi. Gemaakt van tapiocameel en ketanmeel met gula jawa als zoetstof, afgewerkt met geraspte kokos voor een knapperig contrast. Heerlijk bij koffie of thee.
 

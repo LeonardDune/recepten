@@ -33,6 +33,8 @@ tags:
 
 # Sajoer Toemis Bajam (Indische Spinazie)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/95-sajoer-toemis-bajambayam-spinazie/)
+
 > Sajoer Toemis Bajam is een snel Indisch roerbakgerecht van spinazie met ui, knoflook, sambal terasi en laos. Het gerecht is gebaseerd op recept #95 uit Beb Vuyk's groot Indonesisch kookboek en is in slechts 10 minuten klaar. De spinazie wordt kort roergebakken zodat hij helgroen en knapperig blijft.
 
 ## Ingrediënten

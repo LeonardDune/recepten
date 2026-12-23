@@ -1,6 +1,6 @@
 ---
 title: "Hunan Sesam Kip met Groene Pepers"
-source: "https://www.bbcgoodfood.com/recipes/rock-cakes"
+source: "https://www.chinasichuanfood.com/hunan-chicken-with-green-peppers/"
 date_added: 2026-06-20
 cuisine: chinees
 course: hoofdgerecht
@@ -27,6 +27,8 @@ tags:
 ---
 
 # Hunan Sesam Kip met Groene Pepers
+
+**Bron:** [China Sichuan Food](https://www.chinasichuanfood.com/hunan-chicken-with-green-peppers/)
 
 > Een eenvoudige en verrassend smaakvolle Hunan-stijl sesamkip met verse chilipepers. In plaats van bakken wordt de kip gesuderd, wat zorgt voor een rijke, geurige bouillon met een mooie gele kleur. Niet erg pittig, maar vol van smaak door de combinatie van sesamolie en chilipepers. Heerlijk geserveerd met gestoomd brood, rijst of noedels.
 

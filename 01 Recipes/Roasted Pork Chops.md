@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - varkensvlees
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Roasted Pork Chops
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/526-roasted-pork-chops/)
 
 > Een klassiek Indonesisch-Chinees recept voor geroosterde varkenskoteletjes uit de oven, gemarineerd in sojasaus, sherry, knoflook en gember. De koteletjes zijn sappig van binnen en knapperig van buiten dankzij een suikerlaagje aan het einde van het bakproces. Gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek.
 

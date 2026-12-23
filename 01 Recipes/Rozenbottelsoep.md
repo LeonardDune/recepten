@@ -3,7 +3,7 @@ title: "Rozenbottelsoep"
 source: "https://pisangsusu.com/rozenbottelsoep/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: fruit
 method: koken
 time_total: 85
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - rozenbottels
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Rozenbottelsoep
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/rozenbottelsoep/)
 
 > Rozenbottelsoep (Nyponsoppa) is een Scandinavische soep gemaakt van verse rozenbottels, rijk aan vitamine C. De soep kan zowel warm als koud worden gegeten en wordt geserveerd met room of crème fraiche. Optioneel met bitterkoekjes of amandelschaafsel.
 

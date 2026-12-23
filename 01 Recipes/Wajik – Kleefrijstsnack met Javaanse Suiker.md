@@ -3,7 +3,7 @@ title: "Wajik – Kleefrijstsnack met Javaanse Suiker"
 source: "https://pisangsusu.com/wajik/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: rijst
 method: stomen
 time_total: 415
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - kleefrijst
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Wajik – Kleefrijstsnack met Javaanse Suiker
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/wajik/)
 
 > Wajik is een traditionele Indonesische zoete kleefrijstsnack gemaakt van ketanrijst, kokosmelk en Javaanse suiker (gula jawa). De snack is voedzaam, plakkerig en heeft een heerlijke warme smaak door de palmsuiker en de geur van pandan en citroengras. Perfect bij een kop sterke thee.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - saus
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Simple soy sauce | sweet-and-sour
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/461-simple-soy-sauce/)
 
 > Een eenvoudige zoet-zure sojasaus gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. Klaar in vijf minuten en heerlijk bij gegrilde varkenskotelet of vis. Door het gebruik van zoete sojasaus (zoals ABC) krijgt de saus een zoet-zure smaak. Met limoen smaakt de saus net even anders maar ook erg lekker.
 

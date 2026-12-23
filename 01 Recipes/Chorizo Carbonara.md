@@ -24,6 +24,8 @@ status: processed
 
 # Chorizo Carbonara
 
+**Bron:** delicious. het kookboek! – Valli Little (Fontaine Uitgevers)
+
 > Carbonara met kleine balletjes van verse chorizo in plaats van spek. De romige saus van eidooiers, room en Parmezaanse kaas wordt gaar door de hitte van de pasta.
 
 ## Ingrediënten

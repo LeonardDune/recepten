@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Sambal Onion (Sambal Ui)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-onion/)
 
 > Een supersnel en authentiek Indonesisch recept voor sambal ui (sambal met ui), gebaseerd op een recept van Beb Vuyk. Deze frisse chilisambal met lente-ui en terasi is in slechts 5 minuten klaar en heerlijk als bijgerecht bij bijvoorbeeld een Aziatische noedelsoep. De sambal kan pittiger worden gemaakt door een sterkere peper te gebruiken.
 

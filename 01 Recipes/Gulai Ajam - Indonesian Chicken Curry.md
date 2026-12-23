@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Gulai Ajam - Indonesian Chicken Curry
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/gulai-ajam/)
 
 > Gulai Ajam is een Indonesisch gerecht van kip in een rijke, curry-achtige saus op basis van kokosroom, gearomatiseerd met laos, ketumbar en kunjit. De saus is romig, zacht en vol van smaak, perfect geserveerd met rijst.
 

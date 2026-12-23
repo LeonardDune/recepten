@@ -1,9 +1,10 @@
 ---
 title: "Varkensvlees Pozole"
-source: "https://www.culy.nl/recepten/rijstepap-witte-chocolade-miso/"
+source: "https://www.bbcgoodfood.com/recipes/pork-pozole"
 date_added: 2026-05-26
 tags:
   - recipe
+  - course/voorgerecht
   - mexicaans
   - stoofpot
   - soep
@@ -14,7 +15,7 @@ tags:
   - glutenvrij
 status: processed
 cuisine: mexicaans
-course: soep
+course: voorgerecht
 main_ingredient: varken
 method: frituren
 servings: 6
@@ -26,6 +27,8 @@ tried: false
 ---
 
 # Varkensvlees Pozole
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/pork-pozole)
 
 > Een troostend, langzaam gestoofd Mexicaans klassiek gerecht dat het midden houdt tussen soep en stoofpot. Een perfect gerecht om van tevoren te maken voor feestjes.
 

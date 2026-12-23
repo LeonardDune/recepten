@@ -31,6 +31,8 @@ status: processed
 
 # Wontons met Kool en Gehakt in Chili-olie (Hong You Chao Shou)
 
+**Bron:** Claude (eigen recept)
+
 > Sichuan-klassieker: gekookte wontons gevuld met varkensgehakt en fijne groene kool, geserveerd in een plas pittige chili-olie met zwarte azijn, soja en knoflook. De kool wordt eerst gezouten en uitgeknepen, zodat de vulling sappig blijft maar het deeg niet doorweekt.
 
 ## Ingrediënten

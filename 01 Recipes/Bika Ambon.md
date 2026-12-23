@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/bika-ambon-2/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: oven
 servings: 8
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/dessert
+  - course/cake-en-gebak
   - glutenvrij
   - cake
   - tapioca
@@ -27,6 +27,8 @@ tags:
 ---
 
 # Bika Ambon
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/bika-ambon-2/)
 
 > Bika Ambon is een traditionele Indonesische gistcake met een karakteristieke sponsachtige structuur vol kleine luchtbubbels. De cake is gearomatiseerd met pandanblad en jeruk purut (citroenbladeren) en heeft een mooie gele kleur dankzij kurkuma. Hoewel de naam verwijst naar Ambon, is de cake het meest bekend uit Medan, Sumatra. Dit recept maakt een ronde cake van 20 cm doorsnede en is glutenvrij.
 

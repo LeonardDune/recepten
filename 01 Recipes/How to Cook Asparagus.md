@@ -1,13 +1,15 @@
 ---
 title: "How to Cook Asparagus"
-source: "https://www.bbcgoodfood.com/recipes/tamales"
+source:
 date_added: 2026-05-09
+course: bijgerecht
 main_ingredient: groente
 method: oven
 time_total: 20
 time_estimated: true
 tags:
   - recipe
+  - course/bijgerecht
   - asperges
   - vegan
   - vegetarisch
@@ -23,6 +25,8 @@ tags:
 ---
 
 # How to Cook Asparagus
+
+**Bron:** onbekend
 
 > Leer hoe je asperges klaarmaakt en kookt met dit eenvoudige recept. De focus ligt op het roosteren van asperges in de oven, maar er worden ook andere methoden beschreven zoals koken, grillen, bakken in de pan en stomen. Asperges zijn seizoensgebonden en doorgaans beschikbaar van eind april tot juni.
 

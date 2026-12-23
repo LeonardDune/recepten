@@ -27,6 +27,8 @@ tags:
 
 # Chicken from Ternate
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/chicken-from-ternate/)
+
 > Een romige maar pittige kip in een ingekookte kokossaus, origineel afkomstig van het Noord-Molukse eiland Ternate. Dit authentieke recept uit Beb Vuyk's Groot Indonesisch Kookboek bevat een geurige bumbu (kruidenpasta) met sambal terasi, kemirinoten en citroengras, gestoofde in rijke kokosroom. Serveer met witte rijst en een komkommersalade.
 
 ## Ingrediënten

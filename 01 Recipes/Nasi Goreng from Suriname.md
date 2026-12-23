@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - nasi goreng
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Nasi Goreng from Suriname
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/fried-rice-from-suriname/)
 
 > Nasi Goreng Surinaamse stijl is een smaakvolle gebakken rijst geïnspireerd op de Javaanse gemeenschap in Suriname. Het gerecht onderscheidt zich van de Indonesische variant door het gebruik van tomatenpuree, piment en basmatirijst, en heeft een rijke, diepe smaak. Geserveerd met augurken, banaan en een dun gesneden omelet.
 

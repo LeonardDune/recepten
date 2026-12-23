@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - chinees
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Fu Yong Hai - Chinese Omelet
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/fu-yong-hai-chinese-omelet/)
 
 > Fu Yong Hai (Foe Joeng Hay) is een klassieke Chinees-Indonesische omelet gevuld met garnalen, spek, prei en groenten, overgoten met een aromatische gembersaus. Het gerecht is afkomstig uit de Kantonese keuken en betekent letterlijk 'hibiscusbloem ei'. Dit recept is gebaseerd op variant #1 uit het Groot Indonesisch Kookboek van Beb Vuyk.
 

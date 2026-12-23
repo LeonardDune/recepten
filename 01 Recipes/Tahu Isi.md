@@ -4,7 +4,7 @@ title: "Tahu Isi"
 source:
 date_added: 2026-04-25
 cuisine: indonesisch
-course: saus
+course: hapje
 main_ingredient: tofu en tempeh
 method: bakken
 servings: 4
@@ -28,10 +28,12 @@ tags:
   - kemiri
   - sambal
   - cuisine/indonesisch
-  - course/saus
+  - course/hapje
 ---
 
 # Tahu Isi
+
+**Bron:** onbekend
 
 > Tahu Isi is een Indonesisch gerecht van gevulde gefrituurde tofu. De tofublokjes worden gemarineerd in gezouten knoflookwater, gevuld met een fijne groentevulling van ui, wortel, kool en selderij met sambal, en vervolgens gedoopt in een gekruid rijstmeelbeslag met kemiri, koriander en kurkuma. Geserveerd met zoete sojasaus, rijst en een Indonesische salade.
 

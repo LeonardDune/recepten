@@ -26,6 +26,8 @@ tags:
 
 # Belancang of Beef (Timor)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/142-belantjang-with-beef-timor/)
+
 > Belancang of Beef is een traditioneel gerecht van het Indonesische eiland Timor, afkomstig uit het Groot Indonesisch kookboek van Beb Vuyk. Rundvlees wordt gemarineerd in zout, peper en Javaanse suiker, aangebakken en vervolgens langzaam gesmoord met sojasaus, sambal terasi, ui en knoflook. De sojasaus geeft het gerecht een prachtige donkerbruine kleur en een zoete smaak. Lekker geserveerd met witte rijst en een frisse komkommersalade.
 
 ## Ingrediënten

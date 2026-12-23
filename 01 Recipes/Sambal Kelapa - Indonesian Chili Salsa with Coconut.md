@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Kelapa - Indonesian Chili Salsa with Coconut
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-kelapa-2/)
 
 > Sambal Kelapa is a traditional Indonesian chili salsa made with grated coconut and a blend of aromatic spices including galangal, coriander, kencur, and shrimp paste. Unlike typical red chili sambals, this version resembles serundeng — a dry, spiced, toasted coconut condiment with a spicy kick. It pairs wonderfully with nasi goreng, Indonesian fish dishes, or sayur lodeh.
 

@@ -1,13 +1,15 @@
 ---
 title: "Gegrilde asperges, venkelzaad & citroen pastasalade met krokante prosciutto"
-source: "https://www.culy.nl/recepten/taquitos-met-kip-krokante-tacos/"
+source:
 date_added: 2026-06-02
+course: hoofdgerecht
 main_ingredient: pasta
 method: koken
 time_total: 25
 time_estimated: true
 tags:
   - recipe
+  - course/hoofdgerecht
   - pastasalade
   - asperges
   - prosciutto
@@ -22,6 +24,8 @@ status: processed
 ---
 
 # Gegrilde asperges, venkelzaad & citroen pastasalade met krokante prosciutto
+
+**Bron:** onbekend
 
 > Een frisse, lichte en pittige pastasalade zonder dikke, kleverige dressing. Laat je niet afschrikken door het koken en eten van de citroenplakjes – ze worden zacht en geven een verfrissende zuurheid aan het gerecht.
 

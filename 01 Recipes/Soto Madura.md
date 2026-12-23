@@ -3,7 +3,7 @@ title: "Soto Madura"
 source: "https://pisangsusu.com/soto-madoera/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: kip
 method: stoven
 time_total: 75
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - taugé
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Soto Madura
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/soto-madoera/)
 
 > Soto Madura is een klassieke Indonesische soep uit het kookboek van Beb Vuyk. Een geurige, romige kippensoep met kokosroom en kencur, geserveerd met noedels, taugé, aardappelen en eieren. De combinatie van ingrediënten maakt deze soep bijzonder smaakvol en aromatisch.
 

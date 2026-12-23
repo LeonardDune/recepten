@@ -3,7 +3,7 @@ title: "Gestoomde Kip (Manuk Dang — Lombok)"
 source: "https://pisangsusu.com/4303-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: condiment
+course: hoofdgerecht
 main_ingredient: kip
 method: stomen
 time_total: 220
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Gestoomde Kip (Manuk Dang — Lombok)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/4303-2/)
 
 > Een sappige gestoomde kip uit Lombok, gemarineerd in een kruidenpasta van sambal terasi, laos, gemberpoeder, koenjit, kentjoer en tamarinde. Door de kip volledig in aluminiumfolie in te pakken en te stomen blijven alle sappen behouden. Een gezond en smaakvol alternatief voor gebraden kip, gebaseerd op een klassiek recept uit Beb Vuyk's Groot Indonesisch Kookboek.
 

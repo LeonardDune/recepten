@@ -27,6 +27,8 @@ tags:
 
 # Dendeng Blado - Authentiek West-Sumatraanse Padang Rundvlees
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/dendeng-blado/)
+
 > Dendeng Blado is een authentiek West-Sumatraans Padang gerecht van de Minangkabau. Knapperig gefrituurd rundvlees wordt overgoten met een pittige, droge saus van ui, pepers en tomaten. Het 'gedroogde' vlees was traditioneel lang houdbaar en werd meegenomen op reizen. Serveer met witte rijst, een goelai van gekookte eieren en een zure atjar.
 
 ## Ingrediënten

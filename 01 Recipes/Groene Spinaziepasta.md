@@ -3,7 +3,7 @@ title: "Groene Spinaziepasta"
 source: "Pastabijbel – Roberta Pagnier (Carrera Culinair), p. 108"
 date_added: 2026-12-11
 cuisine: italiaans
-course: deeg
+course: deeg en basis
 main_ingredient: groente
 method: koud bereid
 servings: 4
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/italiaans
-  - course/deeg
+  - course/deeg-en-basis
   - pasta
   - pastadeeg
   - spinazie
@@ -25,6 +25,8 @@ status: processed
 ---
 
 # Groene Spinaziepasta
+
+**Bron:** Pastabijbel – Roberta Pagnier (Carrera Culinair), p. 108
 
 > Basisrecept voor groen pastadeeg met spinazie. Breekt sneller dan andere gekleurde pasta's, dus niet geschikt voor dunne, smalle vormen. Reken op wat extra bloem tijdens het kneden om het vocht van de spinazie op te vangen.
 

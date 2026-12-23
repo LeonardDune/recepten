@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Smoor Chicken II (Braised Chicken II)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/266-braised-chicken-ii/)
 
 > Een klassiek Nederlands-Indonesisch recept van Beb Vuyk uit haar Groot Indonesisch Kookboek. Gestoofde kip gemarineerd in tamarinde en bereid met sojasaus, gember, laos en citroen. Een smaakvolle smoor met zachte, malse kip.
 

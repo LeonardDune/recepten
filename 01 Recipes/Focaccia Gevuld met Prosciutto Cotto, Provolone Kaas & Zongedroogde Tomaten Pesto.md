@@ -1,9 +1,9 @@
 ---
 title: "Focaccia Gevuld met Prosciutto Cotto, Provolone Kaas & Zongedroogde Tomaten Pesto"
-source: "https://www.culy.nl/recepten/american-pancakes-recept-met-koffie/"
+source: "https://italianfoodforever.com/2026/06/focaccia-stuffed-with-prosciutto-cotto-provolone-cheese-sun-dried-tomato-pesto/"
 date_added: 2026-06-12
 cuisine: italiaans
-course: lunch
+course: brood
 main_ingredient: varken
 method: oven
 servings: 8
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/italiaans
-  - course/lunch
+  - course/brood
   - focaccia
   - gevuld brood
   - italiaans brood
@@ -30,6 +30,8 @@ tags:
 ---
 
 # Focaccia Gevuld met Prosciutto Cotto, Provolone Kaas & Zongedroogde Tomaten Pesto
+
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/2026/06/focaccia-stuffed-with-prosciutto-cotto-provolone-cheese-sun-dried-tomato-pesto/)
 
 > Een gevulde Italiaanse focaccia met een laag zelfgemaakte zongedroogde tomatenpesto, gekookte ham en scherpe provolone kaas. Perfect voor een lunch, picknick of als snack. De focaccia kan ook worden ingevroren en later opgewarmd worden in de oven.
 

@@ -4,7 +4,7 @@ title: "Tomatentaart met pesto"
 source: "https://www.leukerecepten.nl/recepten/tomatentaart-met-pesto/"
 date_added: 2026-04-11
 cuisine: italiaans
-course: lunch
+course: ontbijt en lunch
 main_ingredient: groente
 method: oven
 servings: 4
@@ -17,8 +17,10 @@ image: "https://www.leukerecepten.nl/app/uploads/2024/12/tomatentaart.jpg"
 tags:
   - "recipe"
   - "cuisine/italiaans"
-  - "course/lunch"
+  - course/ontbijt-en-lunch
 ---
+
+**Bron:** [Leuke Recepten](https://www.leukerecepten.nl/recepten/tomatentaart-met-pesto/)
 
 ![Tomatentaart met pesto](https://www.leukerecepten.nl/app/uploads/2024/12/tomatentaart.jpg)
 

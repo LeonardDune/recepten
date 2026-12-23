@@ -1,6 +1,6 @@
 ---
 title: "Flautas Ahogadas (Verdrinkende Flautas)"
-source: "https://italianfoodforever.com/2026/05/grilled-corn-zucchini-orzo-salad/"
+source: "https://www.isabeleats.com/flautas-ahogadas/"
 date_added: 2026-05-18
 status: processed
 cuisine: mexicaans
@@ -29,6 +29,8 @@ tags:
 ---
 
 # Flautas Ahogadas (Verdrinkende Flautas)
+
+**Bron:** [Isabel Eats](https://www.isabeleats.com/flautas-ahogadas/)
 
 > Flautas ahogadas zijn knapperige, goudbruine kipflautas overgoten met een pittige zelfgemaakte salsa roja en afgewerkt met verse toppings zoals geraspte sla, Mexicaanse crema en cotija-kaas. Een populair Mexicaans straatgerecht waarbij de salsa de buitenkant van de flautas licht zacht maakt, wat zorgt voor een heerlijk contrast van knapperig en sappig in elke hap.
 

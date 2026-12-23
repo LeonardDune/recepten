@@ -1,9 +1,9 @@
 ---
 title: "Espagueti verde (green spaghetti)"
-source: "https://www.culy.nl/recepten/salade-met-steak-avocado-citrus/"
+source: "https://www.bbcgoodfood.com/recipes/espagueti-verde-green-spaghetti"
 date_added: 2026-05-06
 cuisine: mexicaans
-course: condiment
+course: hoofdgerecht
 main_ingredient: pasta
 method: koken
 time_total: 45
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - mexicaans
   - pasta
   - poblano
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Espagueti verde (green spaghetti)
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/espagueti-verde-green-spaghetti)
 
 > Een warmgekruide Mexicaanse geroosterde poblano pasta. De combinatie van geroosterde poblano paprika's en een romige saus klinkt ongewoon maar is heerlijk. Voeg garnalen, kip of chorizo toe voor een nog betere versie.
 

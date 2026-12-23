@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - nasi goreng
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Fried rice with bacon and soybeans (Nasi Goreng)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/fried-rice-with-bacon-and-soybeans/)
 
 > Een eenvoudige versie van nasi goreng (gebakken rijst) met spekblokjes en sojabonen. Een snel en makkelijk basisgerecht dat perfect is voor restjes rijst van de dag ervoor. De bumbu bestaat uit ui, knoflook, trassi en sojasaus. Het gerecht kan aangevuld worden met groenten zoals courgette, prei of wortelen.
 

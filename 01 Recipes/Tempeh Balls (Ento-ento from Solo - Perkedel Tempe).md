@@ -3,7 +3,7 @@ title: "Tempeh Balls (Ento-ento from Solo / Perkedel Tempe)"
 source: "https://pisangsusu.com/tempeh-balls/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: tofu en tempeh
 method: frituren
 time_total: 20
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - tempeh
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Tempeh Balls (Ento-ento from Solo / Perkedel Tempe)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tempeh-balls/)
 
 > Perkedel tempe, ook wel ento-ento uit Solo (Indonesië) genoemd, zijn knapperige gefrituurde tempehballetjes gekruid met een aromatische pasta van ui, knoflook, sambal, koriander en komijn. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek. De warme kruiden geven de balletjes een smaak die doet denken aan vers geroosterde noten. Ideaal als bijgerecht bij nasi kuning of als vegetarische snack.
 

@@ -3,7 +3,7 @@ title: "Pandan Extract"
 source: "https://pisangsusu.com/pandan-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: deeg en basis
 main_ingredient: pandan
 method: koud bereid
 time_total: 720
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/deeg-en-basis
   - indonesisch
   - beb-vuyk
   - pandan
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Pandan Extract
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pandan-2/)
 
 > Zelfgemaakt pandanextract van verse pandanbladeren. Pandan (Pandanus amaryllifolius) staat bekend als de 'Vanille van Azië' en geeft een warme, nootachtige smaak met vanilletonen aan gerechten. Het extract kleurt gerechten ook lichtgroen en kan worden gebruikt in desserts, cakes en hartige gerechten.
 

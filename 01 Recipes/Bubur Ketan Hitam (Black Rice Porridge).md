@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/553-bubur-ketan-hitam-black-rice-porridge/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: dessert
+course: nagerecht
 main_ingredient: rijst
 method: stoven
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/dessert
+  - course/nagerecht
   - zwarte rijst
   - ketan
   - kokosmelk
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Bubur Ketan Hitam (Black Rice Porridge)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/553-bubur-ketan-hitam-black-rice-porridge/)
 
 > Bubur ketan hitam is een klassieke Indonesische zwarte kleefrijstpap gemaakt van zwarte ketan rijst, Javaanse suiker en water. Het gerecht wordt geserveerd met dikke kokosmelk met een snufje zout. De pap kan zowel warm als koud gegeten worden en heeft een prachtige diepe paarse kleur. Voor een romigere versie kan kokosmelk en een pandanblad worden toegevoegd tijdens het koken.
 

@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/bami-koeah/"
 date_added: 2026-04-27
 status: processed
 cuisine: chinees
-course: soep
+course: voorgerecht
 main_ingredient: noedels
 method: wokken
 servings: 4
@@ -28,10 +28,12 @@ tags:
   - bouillon
   - beb vuyk
   - cuisine/chinees
-  - course/soep
+  - course/voorgerecht
 ---
 
 # Bami Koeah
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/bami-koeah/)
 
 > Bami Koeah (of Bami Kuah) is een Indonesisch-Chinees miegerecht waarbij een kippenbouillon wordt ingedikt met maizena tot een sausje. Het gerecht is gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek en smaakt heel anders dan een gewone Javaanse bami. Klaar in 30 minuten en ook koud heerlijk te eten.
 

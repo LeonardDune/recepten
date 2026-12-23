@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/ba-pao-buns-with-yeast-and-baking-powder/"
 date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
-course: bijgerecht
+course: deeg en basis
 main_ingredient: bloem en deeg
 method: stomen
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/aziatisch
-  - course/bijgerecht
+  - course/deeg-en-basis
   - ba pao
   - gestoomd
   - broodjes
@@ -26,6 +26,8 @@ tags:
 ---
 
 # Ba Pao buns met gist en bakpoeder
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/ba-pao-buns-with-yeast-and-baking-powder/)
 
 > Ba pao (ook wel bakpao of baozi) zijn gestoomde Aziatische broodjes gemaakt van een luchtig deeg met zowel gist als bakpoeder. Dit recept geeft een gladder en luchtiger deeg dan traditionele recepten en is klaar in ongeveer 1 uur en 45 minuten inclusief rijstijd. De broodjes kunnen gevuld worden met gehakt, vis, tempeh of paddenstoelen, of leeg gelaten worden als witte broodjes.
 

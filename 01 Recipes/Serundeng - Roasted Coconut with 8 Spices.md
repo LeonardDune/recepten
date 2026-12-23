@@ -33,6 +33,8 @@ tags:
 
 # Serundeng | Roasted Coconut with 8 Spices
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/84-serundeng/)
+
 > Serundeng is een traditioneel Indonesisch bijgerecht van geroosterde geraspte kokos met 8 verschillende specerijen en pinda's. Het wordt gebruikt als smaakmaker, vergelijkbaar met gebakken uitjes. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch kookboek en levert genoeg voor één grote weckpot. De serundeng is minder zoet dan de kant-en-klare versies en de smaak van de kruiden komt goed naar voren. Het wordt beter naarmate het langer bewaard wordt.
 
 ## Ingrediënten

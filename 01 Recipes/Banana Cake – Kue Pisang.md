@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/banana-cake-kue-pisang/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: fruit
 method: bakken
 servings: 8
@@ -27,10 +27,12 @@ tags:
   - zonder oven
   - zoet
   - cuisine/indonesisch
-  - course/dessert
+  - course/cake-en-gebak
 ---
 
 # Banana Cake – Kue Pisang
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/banana-cake-kue-pisang/)
 
 > Een eenvoudige en heerlijke Indonesische bananencake (Kue Pisang) die gemaakt wordt in een rijstkoker. De cake is luchtig, smaakvol en bevat twee soorten gember en kardemom voor een bijzonder aroma. Ideaal om samen met kinderen te maken, zonder oven.
 

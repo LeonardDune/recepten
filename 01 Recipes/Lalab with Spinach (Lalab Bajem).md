@@ -3,7 +3,7 @@ title: "Lalab with Spinach (Lalab Bajem)"
 source: "https://pisangsusu.com/436-lalab-with-spinach/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: stomen
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - salade
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Lalab with Spinach (Lalab Bajem)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/436-lalab-with-spinach/)
 
 > Lalab Bajem is een eenvoudige Indonesische salade van licht gestoomde spinazie, geserveerd met sambal. De spinazie wordt niet geblancheerd maar in een plastic zak boven hete rijst gelegd, waardoor hij iets malser wordt maar toch knapperig blijft. Een typisch Indonesisch bijgerecht uit het Groot Indonesisch Kookboek van Beb Vuyk.
 

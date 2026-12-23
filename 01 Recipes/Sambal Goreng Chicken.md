@@ -31,6 +31,8 @@ tags:
 
 # Sambal Goreng Chicken
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/82-sambal-goreng-chicken/)
+
 > Een klassiek en eenvoudig Indonesisch recept van Beb Vuyk voor sambal goreng kip. De kip wordt gemarineerd in tamarinde, waarna het wordt gesauteerd met een aromatische bumbu van ui, knoflook, sambal en specerijen zoals komijn en koriander. Het gerecht is licht vochtig en vol van smaak.
 
 ## Ingrediënten

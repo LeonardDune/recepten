@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - rijst
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Nasi Kuning – Indonesian Yellow Party Rice
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/nasi-kuning-indonesian-yellow-rice/)
 
 > Nasi kuning is gele rijst die in Indonesië gegeten wordt tijdens feestelijke gelegenheden zoals verjaardagen, bruiloften en jubilea. De rijst wordt op smaak gebracht met kokosroom, kurkuma, salam, pandan, jeruk purut, citroengras en zout. Dit eenvoudige recept wordt bereid in een elektrische rijststomer en is klaar in 60 minuten.
 

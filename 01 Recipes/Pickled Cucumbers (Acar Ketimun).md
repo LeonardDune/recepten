@@ -3,7 +3,7 @@ title: "Pickled Cucumbers (Acar Ketimun)"
 source: "https://pisangsusu.com/413-pickled-cucumbers-atjar-ketimun/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: stoven
 time_total: 20
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - ingelegde groenten
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Pickled Cucumbers (Acar Ketimun)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/413-pickled-cucumbers-atjar-ketimun/)
 
 > Een klassiek Indonesisch recept voor ingelegde komkommers (Acar Ketimun) met sjalotten, knoflook, chilipepers en kurkuma. Dit frisse en knapperige bijgerecht is gezond, eenvoudig te maken en klaar in 40 minuten. Het kan warm of koud worden geserveerd en is heerlijk naast pittig eten.
 

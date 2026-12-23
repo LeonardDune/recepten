@@ -3,7 +3,7 @@ title: "Steamed Coconut Buns (Pisang Susu)"
 source: "https://pisangsusu.com/steamed-coconut-buns/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: fruit
 method: stomen
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - coconut
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Steamed Coconut Buns (Pisang Susu)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/steamed-coconut-buns/)
 
 > Snelle en eenvoudige gestoomde kokosbroodjes zonder boter of suiker in het deeg. Klaar in slechts 10 minuten, gemarmerd met kleurrijke aroma's zoals pandan en rozenstroop. Optioneel te vullen met Gula Jawa of pisang susu. Kunnen worden ingevroren en snel opgewarmd in de magnetron.
 

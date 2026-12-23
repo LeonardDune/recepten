@@ -3,7 +3,7 @@ title: "Mung Bean Soup (Kacang Hidjau)"
 source: "https://pisangsusu.com/mung-bean-soup-kacang-hidjau/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: peulvruchten
 method: stoven
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - mung bonen
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Mung Bean Soup (Kacang Hidjau)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/mung-bean-soup-kacang-hidjau/)
 
 > Een authentieke Indonesische mung bonensoep (Kacang Hidjau) die eenvoudig te maken is met simpele ingrediënten maar grote smaken. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch kookboek. De soep is licht van smaak, klaar in 45 minuten en voldoende voor minimaal 5 personen.
 

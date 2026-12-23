@@ -28,6 +28,8 @@ tags:
 
 # Colo-Colo sauce with eggplant and zucchini
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/colo-colo-sauce-with-eggplant-and-zucchini/)
+
 > Colo-colo is een traditionele Molukse saus gemaakt van uien, knoflook, sambal en zoete sojasaus. In dit recept wordt de saus gecombineerd met rauwe, flinterdun gesneden aubergine en courgette voor een frisse, veganistische salade die perfect werkt als bijgerecht, vergelijkbaar met een acar.
 
 ## Ingrediënten

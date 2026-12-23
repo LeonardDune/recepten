@@ -1,6 +1,6 @@
 ---
 title: "Kip Marsala"
-source: "https://www.culy.nl/recepten/calimocho-tinto-de-verano/"
+source: "https://www.bbcgoodfood.com/recipes/chicken-marsala"
 date_added: 2026-06-23
 cuisine: italiaans-amerikaans
 course: hoofdgerecht
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Kip Marsala
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/chicken-marsala)
 
 > Een Amerikaans-Italiaans klassiek gerecht: knapperige kipfilet met een romige marsalasaus. Een heerlijk troostend avondmaal dat je kunt serveren met rijst, aardappelpuree of pasta.
 

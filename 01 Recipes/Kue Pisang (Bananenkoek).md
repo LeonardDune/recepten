@@ -3,7 +3,7 @@ title: "Kue Pisang (Bananenkoek)"
 source: "https://pisangsusu.com/565-kue-pisang/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: fruit
 method: oven
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - indisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Kue Pisang (Bananenkoek)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/565-kue-pisang/)
 
 > Kue pisang is een klassiek Indisch dessert van Beb Vuyk met licht gekarameliseerde bananen in een eibeslag. De bananen smelten in de oven en als je met je lepel door de buitenkant breekt, sijpelt de warme, zoete saus naar boven. Een heerlijk zoet dessert dat in slechts 30 minuten klaar is en ook een uitstekende bestemming is voor overrijpe bananen.
 

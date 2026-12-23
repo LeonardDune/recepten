@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - veganistisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Wakame Salad
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/wakame-salad/)
 
 > Een pittige en smaakvolle wakame salade gemaakt van gedroogd zeewier met een Aziatisch-Indonesisch geïnspireerde dressing van tahini, mirin, sojasaus en rawit. Perfect als veganistische bijgerecht bij sushi of Japanse rijst.
 

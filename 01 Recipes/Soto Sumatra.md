@@ -3,7 +3,7 @@ title: "Soto Sumatra"
 source: "https://pisangsusu.com/soto-sumatra-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: kip
 method: stoven
 time_total: 50
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Soto Sumatra
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/soto-sumatra-2/)
 
 > Soto Sumatra is een rijke, kruidige Indonesische kippensoep met kokosmelk, geserveerd met rijst, taugé, hardgekookte eieren, aardappelen en verse tomaten. Het onderscheidt zich van de gewone soto ajam door de toevoeging van santen en extra specerijen zoals steranijs, kaneel, kardemom en kruidnagels. Geserveerd met emping.
 

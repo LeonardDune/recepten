@@ -3,7 +3,7 @@ title: "Sambal Goreng Buncis (Green Beans)"
 source: "https://pisangsusu.com/sambal-goreng-buncis/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: stoven
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Sambal Goreng Buncis (Green Beans)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-buncis/)
 
 > Sambal Goreng Buncis is een klassiek Indonesisch gerecht van sperziebonen gesauteerd in een pittige kokossaus met knoflook, ui, laos en sereh. In dit recept worden ook petai bonen (stinkbonen) toegevoegd voor extra smaak. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek.
 

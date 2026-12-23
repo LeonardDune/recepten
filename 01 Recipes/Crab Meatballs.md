@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/510-crab-meatballs-chinese-indonesian/"
 date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
-course: bijgerecht
+course: hapje
 main_ingredient: schaal- en schelpdieren
 method: bakken
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/aziatisch
-  - course/bijgerecht
+  - course/hapje
   - krab
   - zeevruchten
   - gebakken
@@ -24,6 +24,8 @@ tags:
 ---
 
 # Crab Meatballs
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/510-crab-meatballs-chinese-indonesian/)
 
 > Een eenvoudig Chinees-Indonesisch recept van Beb Vuyk met krabvlees uit blik, aardappel, champignons en prei. De balletjes worden gepaneerd en gebakken tot ze goudbruin en knapperig zijn. Een heerlijk gerecht dat je kunt maken met restjes en ingrediënten uit de voorraadkast.
 

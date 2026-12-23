@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Teri (Tapanuli)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-teri-tapanuli/)
 
 > Sambal Teri is een Indonesische chilisalsa uit de Tapanuli-regio, bereid met gedroogde ansjovis (ikan teri). De ikan teri geeft de sambal een intense zoute en umami smaak. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek en is eenvoudig maar vol van smaak. Geen zout nodig dankzij de van nature zoute ansjovis.
 

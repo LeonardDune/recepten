@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - veganistisch
@@ -32,6 +33,8 @@ status: processed
 ---
 
 # Karedok (Preanger) - Authentieke Indonesische Veganistische Salade
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/karedok-vegan-salad-with-peanut-dressing/)
 
 > Karedok is een authentieke Sundanese (West-Java) rauwe groentesalade met een pittige pindasaus. De salade is 100% veganistisch, boordevol vezels en antioxidanten, en staat bekend om zijn heerlijke crunch. De aubergine absorbeert de kruidige pindasaus terwijl de andere groenten lekker knapperig blijven. Het gerecht is vernoemd naar het Sundanese woord voor 'dorp' en komt uit de bergen van West-Java (Parahyangan).
 

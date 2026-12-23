@@ -27,6 +27,8 @@ tags:
 
 # Crabs Indonesian Style (Pisang Susu Style)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/crabs-indonesian-coconut-sauce/)
+
 > Een Indonesisch geïnspireerd krabgerecht bereid met een aromatische kokos-gembersaus op basis van sjalotten, knoflook, chilipeper, kurkuma en trassi. De krabben worden gekookt en vervolgens gesmoord in de rijke bumbu-saus, waardoor ze alle heerlijke smaken opnemen.
 
 ## Ingrediënten

@@ -1,6 +1,6 @@
 ---
 title: "Geroosterde asperges"
-source: "https://www.bbcgoodfood.com/recipes/espagueti-verde-green-spaghetti"
+source:
 date_added: 2026-05-08
 cuisine: internationaal
 course: bijgerecht
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - asperges
   - seizoensgroente
   - vegan
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Geroosterde asperges
+
+**Bron:** onbekend
 
 > Een eenvoudige en heerlijke manier om asperges te bereiden in de oven. Door te roosteren krijg je een sappig binnenste en een licht knapperig buitenste. Asperges zijn seizoensgebonden en verkrijgbaar van eind april tot juni. Naast roosteren kun je asperges ook koken, grillen, bakken, stomen of rauw eten als lintjes in een salade.
 

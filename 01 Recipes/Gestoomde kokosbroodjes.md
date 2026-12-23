@@ -3,7 +3,7 @@ title: "Gestoomde kokosbroodjes"
 source: "https://pisangsusu.com/gestoomde-kokos-broodjes/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: stomen
 time_total: 20
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - kokos
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Gestoomde kokosbroodjes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/gestoomde-kokos-broodjes/)
 
 > Gestoomde kokosbroodjes gemaakt van kokosmelk en zelfrijzend bakmeel, zonder boter of suiker. Klaar in slechts 10 minuten. Optioneel te vullen met gula jawa (Javaanse suiker) voor een zoete variant. De broodjes zijn kleurrijk door het gebruik van Aziatische aroma pasta en zijn in te vriezen.
 

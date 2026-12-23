@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/567-ananas-prol/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: dessert
+course: nagerecht
 main_ingredient: fruit
 method: oven
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/dessert
+  - course/nagerecht
   - indisch
   - zoet
   - ananas
@@ -25,6 +25,8 @@ tags:
 ---
 
 # Ananas prol - Indische wentelteefjes met ananas
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/567-ananas-prol/)
 
 > Ananas prol is een Indisch-Indonesisch zoet gerecht gebaseerd op wentelteefjes met ananas, afgedekt met een luchtig eiwitbeslag en gebakken in de oven. Het recept is afkomstig uit het Groot Indonesisch kookboek van Beb Vuyk. Simpel van ingrediënten maar verrassend lekker, zowel warm als koud te eten.
 

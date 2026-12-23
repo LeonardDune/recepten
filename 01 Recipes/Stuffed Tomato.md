@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - tomaten
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Stuffed Tomato
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/191-stuffed-tomato/)
 
 > Gevulde tomaten met gekruid gehakt, ovengegaard in een bouillon met kecap. Een Indonesisch geïnspireerd recept uit Beb Vuyk's Groot Indonesisch kookboek. Het gerecht is eenvoudig van smaak; voeg naar wens nootmuskaat, bieslook en koriander toe voor meer smaak.
 

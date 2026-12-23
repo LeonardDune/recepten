@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - sambal goreng
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Goreng with Field Peas
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-with-field-peas/)
 
 > Sambal Goreng with Field Peas is an authentic Indonesian dish from Beb Vuyk's Groot Indonesisch Kookboek. Soft, nutty field peas are simmered in a fragrant spiced coconut milk sauce with lemongrass, salam leaf and galangal. The dish can easily be made vegetarian by omitting the shrimp paste (trassi). Best served with white rice and a sour acar or vegetable dish.
 

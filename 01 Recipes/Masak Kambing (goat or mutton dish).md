@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - geit
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Masak Kambing (goat or mutton dish)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/masak-kambing-goat-mutton-meat/)
 
 > Masak Kambing is een vol smakend Indonesisch gerecht met geit of schapenvlees, gekookt in een kruidenrijke saus met komijn, gember, kurkuma en koriander. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek. Lekker geserveerd met witte rijst, rode paprika en een zoete mangosalade.
 

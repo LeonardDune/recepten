@@ -3,7 +3,7 @@ title: "Rujak - Indonesian Sweet and Sour Fruit and Veggie Salad"
 source: "https://pisangsusu.com/rudjak/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: bakken
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - salade
@@ -31,6 +32,8 @@ status: processed
 ---
 
 # Rujak - Indonesian Sweet and Sour Fruit and Veggie Salad
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/rudjak/)
 
 > Rujak is een Indonesische salade van groenten en fruit met een zoete, hartige en pittige saus. Het gerecht is heerlijk als bijgerecht bij Indonesisch eten en helpt de scherpte van andere gerechten te verzachten. De combinatie van zoet, zuur en pittig maakt dit gerecht uniek. De fruitkeuze is flexibel en kan worden aangepast naar eigen voorkeur.
 

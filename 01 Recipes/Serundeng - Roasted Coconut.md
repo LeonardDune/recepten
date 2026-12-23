@@ -3,7 +3,7 @@ title: "Serundeng | Roasted Coconut"
 source: "https://pisangsusu.com/84-serundeng/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: hapje
 main_ingredient: kokos
 method: bakken
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - kokos
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Serundeng | Roasted Coconut
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/84-serundeng/)
 
 > Serundeng is geroosterde geraspte kokos met 8 verschillende specerijen en wordt gegeten als condiment. Net als Indonesische gebakken uitjes wordt serundeng gebruikt als extra smaakmaker. De hoeveelheid is voldoende voor één grote weckpot. Serundeng blijft maandenlang vers als het droog bewaard wordt en wordt met de tijd zelfs beter van smaak.
 

@@ -28,6 +28,8 @@ tags:
 
 # Daging Semur (Beef Stew West Java)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/136-beef-semur-from-west-java/)
+
 > Daging Semur is een klassieke West-Javaanse rundvleesstoofpot uit het kookboek van Beb Vuyk. Het rundvlees wordt gemarineerd in tamarinde, gebakken in boter en gestoofd met zoete sojasaus tot het diep donker, sappig en mals is. Een rijke, romige en zoete Indonesische stoofschotel.
 
 ## Ingrediënten

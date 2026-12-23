@@ -25,6 +25,8 @@ tags:
 
 # Babi Kecap
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/157-babi-kecap/)
+
 > Babi Kecap is een klassiek Indisch gerecht waarbij varkenskoteletten sudderen in een zoete soja- en gembersaus. Het gebruik van gember op siroop geeft het gerecht een bijzondere zoetheid en malsheid. Een echte comfort food klassieker, eenvoudig te maken en niet tijdrovend. Het gerecht is het lekkerst als het een dag van tevoren wordt bereid.
 
 ## Ingrediënten

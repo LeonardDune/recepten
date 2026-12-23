@@ -1,9 +1,9 @@
 ---
 title: "Rokerige runder- en bonen chili pasteitjes met zure room en kaas"
-source: "https://www.culy.nl/recepten/chocolade-dadels-gevuld/"
+source:
 date_added: 2026-06-17
 cuisine: internationaal
-course: lunch
+course: ontbijt en lunch
 main_ingredient: rund
 method: oven
 servings: 12
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/internationaal
-  - course/lunch
+  - course/ontbijt-en-lunch
   - picknick
   - pasteitjes
   - chili
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Rokerige runder- en bonen chili pasteitjes met zure room en kaas
+
+**Bron:** onbekend
 
 > Heerlijke rokerige pasteitjes gevuld met langzaam gegaarde rundvlees- en bonenchili, afgemaakt met mozzarella en verpakt in een knapperig deeg met zure room en rode leicester kaas. Perfect voor weekendpicknicks.
 

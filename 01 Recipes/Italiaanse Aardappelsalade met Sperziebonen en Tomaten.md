@@ -1,6 +1,6 @@
 ---
 title: "Italiaanse Aardappelsalade met Sperziebonen en Tomaten"
-source: "https://www.bbcgoodfood.com/recipes/chicken-marsala"
+source:
 date_added: 2026-06-29
 cuisine: italiaans
 course: bijgerecht
@@ -31,6 +31,8 @@ status: processed
 ---
 
 # Italiaanse Aardappelsalade met Sperziebonen en Tomaten
+
+**Bron:** onbekend
 
 > Een frisse en lichte Italiaanse aardappelsalade met sperziebonen en kerstomaatjes, aangekleed met een eenvoudige vinaigrette in plaats van mayonaise. De salade wordt nog lekkerder als hij een paar uur mag rusten, zodat de aardappelen de dressing goed kunnen opnemen. Ideaal als bijgerecht bij gegrild vlees of zeevruchten.
 

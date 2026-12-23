@@ -3,7 +3,7 @@ title: "Plaice in coconut chili sauce"
 source: "https://pisangsusu.com/212-plaice-coconut-chili-sauce/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: vis
 method: koken
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vis
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Plaice in coconut chili sauce
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/212-plaice-coconut-chili-sauce/)
 
 > Een klassiek Nederlands-Indonesisch gerecht van schol in een kokos-chilisaus (sambal badjak). Snel, gezond en smaakvol, gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. De rijke, donkere sambal badjak geeft de saus een diepe smaak die heerlijk combineert met de gebakken vis.
 

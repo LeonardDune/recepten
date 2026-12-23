@@ -1,6 +1,6 @@
 ---
 title: "Carne Adovada (Nieuw-Mexicaans Rood Chili Varkensvlees)"
-source: "https://italianfoodforever.com/2026/06/summer-minestrone/"
+source: "https://www.isabeleats.com/carne-adovada/"
 date_added: 2026-06-29
 cuisine: mexicaans
 course: hoofdgerecht
@@ -30,6 +30,8 @@ status: processed
 ---
 
 # Carne Adovada (Nieuw-Mexicaans Rood Chili Varkensvlees)
+
+**Bron:** [Isabel Eats](https://www.isabeleats.com/carne-adovada/)
 
 > Carne adovada is het beroemde Nieuw-Mexicaanse gerecht van malse stukken varkensschouder die langzaam sudderen in een rijke, aardse rode chilesaus gemaakt van gedroogde ancho- en guajillo-chiles. De saus is diep van smaak, licht zuur en onweerstaanbaar lekker. Met slechts een handvol ingrediënten is dit gerecht eenvoudiger te maken dan je zou denken.
 

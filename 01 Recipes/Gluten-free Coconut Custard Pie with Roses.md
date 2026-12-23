@@ -3,7 +3,7 @@ title: "Gluten-free Coconut Custard Pie with Roses"
 source: "https://pisangsusu.com/gluten-free-coconut-custard-pie/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: taart
 main_ingredient: bloem en deeg
 method: oven
 time_total: 60
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/taart
   - indonesisch
   - beb-vuyk
   - glutenvrij
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Gluten-free Coconut Custard Pie with Roses
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/gluten-free-coconut-custard-pie/)
 
 > Een glutenvrije kokos custard taart met rozenextract die supersnel te maken is met een blender. Je hoeft geen bodem te bakken of eieren te scheiden. De binnenkant is zacht en zijdeachtig, terwijl de bovenkant knapperig is door de geraspte kokos. Klaar in slechts 1 uur inclusief baktijd.
 

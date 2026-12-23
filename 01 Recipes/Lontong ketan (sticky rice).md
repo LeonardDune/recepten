@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - rijst
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Lontong ketan (sticky rice)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/lontong-ketan-2/)
 
 > Lontong ketan is een Indonesische bereiding van rijst gemengd met kleefrijst (ketan), die wordt gekookt tot de korrels zacht en plakkerig zijn, vervolgens in een schaal wordt uitgespreid en na afkoeling in stukken wordt gesneden. Door de toevoeging van ketan wordt de lontong iets plakkeriger en malser dan gewone lontong. Heerlijk te serveren met sambal, kip opor, satay, gado-gado, pecel of een saus zoals sayur lodeh.
 

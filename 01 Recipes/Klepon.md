@@ -3,7 +3,7 @@ title: "Klepon"
 source: "https://pisangsusu.com/klepon-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: hapje
 main_ingredient: rijst
 method: koken
 time_total: 15
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - glutenvrij
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Klepon
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/klepon-2/)
 
 > Klepon is een Indonesische snack gemaakt van kleefrijstdeeg gevuld met palmsuiker en gerold door geraspte kokos. Het deeg is gekleurd en gearomatiseerd met pandanblad, waardoor de balletjes een mooie groene kleur krijgen. Vergelijkbaar met Japanse mochi, maar met een Indonesische twist. Bij het bijten in de klepon komt de gesmolten palmsuiker vrij, wat een heerlijke zoete verrassing geeft.
 

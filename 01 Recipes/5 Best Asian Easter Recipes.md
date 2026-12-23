@@ -14,6 +14,7 @@ tried: false
 tags:
   - recipe
   - cuisine/aziatisch
+  - course/artikel
   - pasen
   - kokos
   - rendang
@@ -21,6 +22,8 @@ tags:
 ---
 
 # 5 Best Asian Easter Recipes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/asian-easter-recipes/)
 
 > Een selectie van 5 Aziatische Paasrecepten, waaronder Wonton Soup, Vietnamese Spring Rolls, Rendang Telor, Bumbu Rujak met vis en Kokospastei met gember. Eieren zijn een favoriet ingrediënt tijdens Pasen. De recepten zijn geïnspireerd op Beb Vuyk's kookboek en zijn eenvoudig, gezond en geschikt voor de lente.
 

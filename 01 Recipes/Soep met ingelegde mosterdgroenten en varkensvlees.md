@@ -1,10 +1,10 @@
 ---
 title: "Soep met ingelegde mosterdgroenten en varkensvlees"
-source: "https://www.bbcgoodfood.com/recipes/red-thai-curry-crispy-chicken-tacos"
+source: "https://www.chinasichuanfood.com/picked-mustard-green-and-pork-soup/"
 date_added: 2026-05-18
 status: processed
 cuisine: chinees
-course: hoofdgerecht
+course: voorgerecht
 main_ingredient: varken
 method: stoven
 servings: 2
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/chinees
-  - course/hoofdgerecht
+  - course/voorgerecht
   - sichuan
   - soep
   - varkensvlees
@@ -29,6 +29,8 @@ tags:
 ---
 
 # Soep met ingelegde mosterdgroenten en varkensvlees
+
+**Bron:** [China Sichuan Food](https://www.chinasichuanfood.com/picked-mustard-green-and-pork-soup/)
 
 > Een hartige Chinese soep op basis van ingelegde mosterdgroenten (suan cai) met zijdezachte varkensplakjes. De plakjes worden bedekt met een zetmeelbeslag en gepocheerd, waardoor ze een fluweelzachte textuur krijgen. De zure, aromatische soepbasis past ook uitstekend bij tofu, paddenstoelen, garnalenballen of rundvlees.
 

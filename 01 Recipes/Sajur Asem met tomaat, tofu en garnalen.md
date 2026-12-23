@@ -4,7 +4,7 @@ title: "Sajur Asem met tomaat, tofu en garnalen"
 source: "https://pisangsusu.com/106-sajur-asem-with-tomato-tahu-and-shrimps/"
 date_added: 2026-04-26
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: garnalen
 method: stoven
 servings: 4
@@ -28,10 +28,12 @@ tags:
   - zomer
   - licht
   - cuisine/indonesisch
-  - course/soep
+  - course/voorgerecht
 ---
 
 # Sajur Asem met tomaat, tofu en garnalen
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/106-sajur-asem-with-tomato-tahu-and-shrimps/)
 
 > Sajur asem is een licht en gezond zomergerecht uit de Indonesische keuken, gemaakt met tomaat, tofu en garnalen in een pittige tamarindbouillon. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek.
 

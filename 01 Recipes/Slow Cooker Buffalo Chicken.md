@@ -26,6 +26,8 @@ tags:
   - swicy
 ---
 
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/slow-cooker-buffalo-chicken)
+
 > Deze langzaam gegaarde pulled chicken is een heerlijke combinatie van zoet en pittig – ook wel 'swicy' genoemd. Perfect in een wrap, salade of hamburgerbroodje.
 
 ## Ingrediënten

@@ -27,6 +27,8 @@ tags:
 
 # Acar Tofu
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/acar-tofu/)
+
 > Acar Tofu is een Indonesisch zuur-pittig gerecht waarbij gefrituurde tofu wordt overgoten met een kleurrijke groentepickle van komkommer, tomaat, ui en chilipepers in een aromatische bumbu met kurkuma, gember en tamarinde. Het gerecht is 100% vegan en een heerlijke plantaardige variant op de klassieke acar ikan.
 
 ## Ingrediënten

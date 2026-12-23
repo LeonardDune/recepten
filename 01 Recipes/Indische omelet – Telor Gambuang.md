@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - eieren
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Indische omelet – Telor Gambuang
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/telor-gambuang-indische-omelet/)
 
 > Telor Gambuang is een simpele maar smaakvolle Indische omelet uit Padang (Sumatra), afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek. Door de toevoeging van sambal oelek krijgt deze omelet direct een heerlijk Indisch karakter. Klaar in slechts 10 minuten.
 

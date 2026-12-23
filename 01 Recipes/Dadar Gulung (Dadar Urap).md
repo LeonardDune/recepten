@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/dadar-urap/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: dessert
+course: nagerecht
 main_ingredient: ei
 method: bakken
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/dessert
+  - course/nagerecht
   - glutenvrij
   - rijstmeel
   - kokos
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Dadar Gulung (Dadar Urap)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/dadar-urap/)
 
 > Dadar Gulung zijn Indonesische pannenkoekjes, zo dun mogelijk gebakken zoals Franse crêpes. Het beslag bevat rijstmeel waardoor het glutenvrij is. Ze worden gekleurd met pandan extract en rozenstroop, opgerold en geserveerd met geraspte kokos en Javaanse palmsuikersiroop.
 

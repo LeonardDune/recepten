@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - garnalen
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Orak Arik II (with shrimps)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/453-orak-arik-ii-with-shrimps/)
 
 > Orak Arik is a healthy and easy Indonesian vegetable dish made with shrimp. Various finely cut vegetables are stir-fried together with shrimp, spices and egg. The dish should remain crisp and is mildly spiced due to the use of deseeded chili peppers.
 

@@ -3,7 +3,7 @@ title: "Nasi Gurih"
 source: "https://pisangsusu.com/nasi-gurih/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: bijgerecht
 main_ingredient: rijst
 method: stomen
 time_total: 20
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - rijst
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Nasi Gurih
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/nasi-gurih/)
 
 > Nasi Gurih is een heerlijk Indonesisch rijstgerecht op smaak gebracht met santen (kokosroom), salamblad (Aziatisch laurierblad) en een beetje zout. Super eenvoudig te maken en vol van smaak. Traditioneel geserveerd met droge sambals, sambal goreng bonen, kool, kidneybonen, gebakken kip of satay.
 

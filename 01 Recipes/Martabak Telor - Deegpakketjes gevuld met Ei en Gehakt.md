@@ -3,7 +3,7 @@ title: "Martabak Telor - Deegpakketjes gevuld met Ei en Gehakt"
 source: "https://pisangsusu.com/martabak-telor/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: gehakt
 method: bakken
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - snack
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Martabak Telor - Deegpakketjes gevuld met Ei en Gehakt
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/martabak-telor/)
 
 > Martabak Telor zijn knapperige Indonesische deegpakketjes gevuld met een gekruid mengsel van ei en gehakt. In dit vereenvoudigde recept worden loempiavellen gebruikt in plaats van zelfgemaakt deeg, waardoor het een haalbare en heerlijke snack wordt. Perfect voor een feestje of als hartige traktatie, geserveerd met atjar, sambal of zoete ketjap.
 

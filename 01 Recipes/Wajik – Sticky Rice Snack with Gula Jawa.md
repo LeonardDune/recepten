@@ -3,7 +3,7 @@ title: "Wajik – Sticky Rice Snack with Gula Jawa"
 source: "https://pisangsusu.com/wajik-stick-rice-snack-with-gula-jawa/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: rijst
 method: stomen
 time_total: 360
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - kleefrijst
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Wajik – Sticky Rice Snack with Gula Jawa
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/wajik-stick-rice-snack-with-gula-jawa/)
 
 > Wajik is een traditionele Indonesische kleefrijst-snack gemaakt met kokosmelk en Javaanse palmsuiker (gula jawa). De snack is zoet, stevig en voedzaam, met een rijke karamelachtige smaak van de gula jawa en een subtiel aroma van pandanblad en citroengras. Perfect bij een kop sterke thee.
 

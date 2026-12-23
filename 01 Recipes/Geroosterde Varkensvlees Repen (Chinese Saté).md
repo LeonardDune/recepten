@@ -3,7 +3,7 @@ title: "Geroosterde Varkensvlees Repen (Chinese Saté)"
 source: "https://pisangsusu.com/geroosterde-varkensvlees-repen/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: condiment
+course: hoofdgerecht
 main_ingredient: varken
 method: grillen
 time_total: 150
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - varkensvlees
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Geroosterde Varkensvlees Repen (Chinese Saté)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/geroosterde-varkensvlees-repen/)
 
 > Geroosterde varkensvlees repen gemarineerd in een typisch Chinese marinade met verse gember, sojasaus en sherry. Een soort saté waarbij het vlees als lange reep op een prikker wordt geregen in plaats van als stukjes. De sherry geeft een rijke umami-smaak die het varkensvlees extra lekker maakt.
 

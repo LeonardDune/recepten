@@ -1,6 +1,6 @@
 ---
 title: "Veggie Protein Chilli"
-source: "https://www.bbcgoodfood.com/recipes/how-to-cook-salmon"
+source:
 date_added: 2026-05-09
 cuisine: internationaal
 course: hoofdgerecht
@@ -10,6 +10,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - vegan
   - high-protein
   - freezable
@@ -20,6 +21,8 @@ status: processed
 ---
 
 # Veggie Protein Chilli
+
+**Bron:** onbekend
 
 > A protein packed vegan chilli, perfect after a run or gym workout. This easy supper is simple to make and freezable if you want to batch cook.
 

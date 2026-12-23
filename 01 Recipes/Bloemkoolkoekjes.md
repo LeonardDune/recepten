@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/390-bloemkoolkoekjes/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: bijgerecht
+course: hapje
 main_ingredient: groente
 method: bakken
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/bijgerecht
+  - course/hapje
   - bloemkool
   - vegetarisch
   - gebakken
@@ -25,6 +25,8 @@ tags:
 ---
 
 # Bloemkoolkoekjes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/390-bloemkoolkoekjes/)
 
 > Bloemkoolkoekjes zijn een Indonesisch bijgerecht uit Beb Vuyk's Groot Indonesisch Kookboek. Fijngehakte bloemkool wordt gemengd met een gekruid beslag van bloem, ei, uien, knoflook, kemirie en nootmuskaat, en vervolgens gebakken tot knapperige koekjes. Een smakelijk en eenvoudig alternatief om groente te serveren.
 

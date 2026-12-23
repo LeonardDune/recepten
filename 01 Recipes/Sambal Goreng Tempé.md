@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - tempé
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Goreng Tempé
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-tempe/)
 
 > Een smakelijk en simpel Indonesisch gerecht van tempé gestoofd in kokosbouillon met een kruidige boemboe van ui, knoflook, sambal en laos. Door de sambal terasi te vervangen door vegetarische sambal of alleen peper is dit gerecht volledig veganistisch. De tamarinde (asem) geeft een zoet-zure smaak die mooi combineert met de romige kokoscrème.
 

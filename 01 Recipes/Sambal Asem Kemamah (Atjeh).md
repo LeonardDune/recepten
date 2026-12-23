@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Sambal Asem Kemamah (Atjeh)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-asem-kemamah-atjeh/)
 
 > Sambal Asem Kemamah is een traditionele sambal uit Atjeh (Indonesië) op basis van geweekte stokvis (gedroogde vis). De sambal combineert de umami van stokvis met de hitte van lomboks, de zoetheid van uien en de zuurheid van asem (tamarinde), afgerond met santen (kokoscrème). Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek (1973).
 

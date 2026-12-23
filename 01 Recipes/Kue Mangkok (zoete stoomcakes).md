@@ -3,7 +3,7 @@ title: "Kue Mangkok (zoete stoomcakes)"
 source: "https://pisangsusu.com/kue-mangkok/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: stomen
 time_total: 45
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - indisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Kue Mangkok (zoete stoomcakes)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/kue-mangkok/)
 
 > Kue mangkok betekent letterlijk 'cake in een bakje'. Dit zijn traditionele Indische stoomcakejes zonder ei of boter, gemaakt met kokosmelk voor een romige smaak. Na 40 minuten stomen springen ze open als tulpen. Ze worden gekleurd met pandan- of rozenextract en kunnen worden bestrooid met geroosterde kokos.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - sambal goreng
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Goreng Taotjo (Bogor)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-taotjo-bogor/)
 
 > Sambal Goreng Taotjo is een pittig Indonesisch gerecht met vlees en sperziebonen in een saus op basis van gefermenteerde gele bonensaus (taotjo). De taotjo geeft een uitgesproken umami smaak aan het gerecht. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek en is klaar in 40 minuten. Lekker geserveerd met witte rijst.
 

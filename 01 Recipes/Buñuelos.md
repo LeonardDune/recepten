@@ -1,9 +1,10 @@
 ---
 title: "Buñuelos"
-source: "https://www.bbcgoodfood.com/recipes/mexican-wedding-cookies"
+source: "https://www.bbcgoodfood.com/recipes/bunuelos"
 date_added: 2026-05-26
 tags:
   - recipe
+  - course/nagerecht
   - mexicaans
   - gefrituurd
   - gebak
@@ -13,7 +14,7 @@ tags:
   - vegetarisch
 status: processed
 cuisine: mexicaans
-course: dessert
+course: nagerecht
 main_ingredient: bloem en deeg
 method: bakken
 servings: 18
@@ -25,6 +26,8 @@ tried: false
 ---
 
 # Buñuelos
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/bunuelos)
 
 > Buñuelos zijn knapperige, gefrituurd gebakjes die een populair straatvoedsel zijn in heel Mexico. Bestrooid met kaneelsuiker en warm geserveerd zijn ze op hun allerbest.
 

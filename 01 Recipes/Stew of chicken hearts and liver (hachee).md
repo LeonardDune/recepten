@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Stew of chicken hearts and liver (hachee)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/313-hachee-with-chicken-hearts/)
 
 > Een Indonesisch-geïnspireerde hachee van kippenharties en -levers met noedels (laksa) en kokosroom (santen). Gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. Het gerecht is zacht en romig door de kokosroom en heeft een rijke smaak door de pasta van uien, knoflook en kaarsnoten.
 

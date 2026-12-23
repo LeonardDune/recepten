@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - eieren
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Salty Eggs (Telor Asin)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/salty-eggs/)
 
 > Telor asin zijn gezouten eieren die worden gepekeld in een verzadigde zoutoplossing gedurende 3 tot 4 weken. Ze worden gegeten als condiment bij Indonesisch eten, net zoals sambal of acar. Traditioneel worden eendeneieren gebruikt, maar kippeneitjes zijn een goed alternatief. Optioneel kunnen kruiden zoals kruidnagel, kaneel, peperkorrels en gember worden toegevoegd aan de pekel voor extra smaak.
 

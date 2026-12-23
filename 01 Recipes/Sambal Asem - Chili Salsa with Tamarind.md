@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Asem - Chili Salsa with Tamarind
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-asem-chili-salsa-with-tamarind/)
 
 > Sambal Asem is een authentieke Indonesische zoet-zure chili salsa gemaakt met tamarinde en Javaanse suiker. Dit recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek. De sambal is vegetarisch en veganistisch (geen trassi) en heeft een heerlijk gelaagde smaak: eerst zuur, dan zoet en dan pittig.
 

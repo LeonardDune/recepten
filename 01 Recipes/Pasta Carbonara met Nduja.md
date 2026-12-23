@@ -1,6 +1,6 @@
 ---
 title: "Pasta Carbonara met Nduja"
-source: "https://www.culy.nl/recepten/bruschetta-recept-toscanini/"
+source: "https://italianfoodforever.com/2026/06/pasta-carbonara-with-nduja/"
 date_added: 2026-06-17
 cuisine: italiaans
 course: hoofdgerecht
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Pasta Carbonara met Nduja
+
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/2026/06/pasta-carbonara-with-nduja/)
 
 > Een unieke twist op een traditionele Italiaanse pasta die net genoeg pit toevoegt. De nduja smelt in de saus en bedekt elke pastastreng perfect, terwijl de eieren en kaas de scherpte wat temperen. Een heerlijke Calabrische variant op de klassieke carbonara.
 

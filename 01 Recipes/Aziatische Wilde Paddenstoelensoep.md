@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/aziatische-wilde-paddenstoelsoep/"
 date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
-course: soep
+course: voorgerecht
 main_ingredient: paddenstoelen
 method: stoven
 servings: 4
@@ -16,16 +16,19 @@ tried: false
 tags:
   - recipe
   - cuisine/aziatisch
-  - course/soep
+  - course/voorgerecht
   - paddenstoelen
   - kokosmelk
   - vegetarisch
   - noedels
   - gember
   - galangal
+  - soep
 ---
 
 # Aziatische Wilde Paddenstoelensoep
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/aziatische-wilde-paddenstoelsoep/)
 
 > Een aromatische Aziatische wilde paddenstoelensoep met kokosmelk, verse gember, laos, citroengras en Aziatische basilicum. De kokosmelk geeft de soep een romige, volle smaak. Geserveerd met noodles of rijst, knapperige paksoi en optioneel gehaktballetjes.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Sayur Tumis Bayam (spinach)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sayur-tumis-bayam-spinach/)
 
 > Sayur Tumis Bayam is een klassiek Nederlands-Indonesisch gerecht van roergebakken spinazie met een kruidenpasta van ui, knoflook, sambal terasi en laos. Het gerecht is snel klaar in 10 minuten en combineert heerlijk met vis en witte rijst. De spinazie blijft knapperig en helder groen.
 

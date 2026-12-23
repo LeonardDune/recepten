@@ -26,6 +26,8 @@ tags:
 
 # Devilish Beef with Petai Beans (Daging Setan Pete)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/devilish-beef-with-petai-beans/)
+
 > Daging Setan Pete is een pittig Indonesisch rundvleesgerecht op smaak gebracht met mosterd, petai bonen en twee soorten sojasaus. Het vlees wordt langzaam gesmoord tot het mals is en de saus rijk en diep van smaak. Heerlijk geserveerd met lontong en een eenvoudige komkommersalade.
 
 ## Ingrediënten

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - toraja
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Tollo Pamarasan (Toraja)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tollo-pamarasan-toraja/)
 
 > Tollo Pamarasan is een traditioneel gerecht uit Toraja, Zuid-Sulawesi (Celebes), Indonesië. Het originele recept bevat keluak (pangium edule), een gefermenteerde noot met een bittere, chocoladeachtige smaak. In dit recept worden peteh bonen gebruikt als vervanger. Het gerecht bestaat uit mals varkensvlees gestoofd in een smaakvolle bumbu met prei en bieslook, en heeft een eenvoudige maar bijzondere smaak dankzij de peteh bonen.
 

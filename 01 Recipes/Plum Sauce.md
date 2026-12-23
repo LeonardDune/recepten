@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - pruimensaus
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Plum Sauce
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/plum-sauce/)
 
 > Een hartige en zoete pruimensaus geïnspireerd op Aziatische chutney. De saus combineert uien, kruiden, suiker en kaneel voor een rijke umami-smaak. Heerlijk als condiment bij Chinese pannenkoeken met eend, komkommer en lente-uitjes. Het recept is goed voor ongeveer 450 gram saus.
 

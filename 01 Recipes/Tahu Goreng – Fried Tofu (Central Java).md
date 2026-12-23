@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - tofu
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Tahu Goreng – Fried Tofu (Central Java)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/fried-tofu-central-java/)
 
 > Tahu Goreng is a classic fried tofu dish from Central Java, Indonesia. Slices of tofu are dipped in a spiced rice flour batter made with garlic, roasted candlenuts and coriander powder, then deep-fried until golden brown and crispy on the outside while remaining moist and tender on the inside.
 

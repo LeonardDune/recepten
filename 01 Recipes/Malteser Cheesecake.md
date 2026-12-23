@@ -1,9 +1,9 @@
 ---
 title: "Malteser Cheesecake"
-source: "https://www.culy.nl/recepten/cupcakes-basisrecept-voor-beginners-zo-maak-je-zachte-cakejes-met-romige-frosting/"
+source:
 date_added: 2026-06-23
 cuisine: brits
-course: nagerecht
+course: taart
 main_ingredient: chocolade
 method: koud bereid
 servings: 12
@@ -22,10 +22,12 @@ tags:
   - make-ahead
   - feestelijk
   - cuisine/brits
-  - course/nagerecht
+  - course/taart
 ---
 
 # Malteser Cheesecake
+
+**Bron:** onbekend
 
 > Een no-bake cheesecake met moutchocoladesmaak, gevuld met roomkaas, pure en melkchocolade en malted milk poeder, afgetopt met slagroom en Maltesers. Tot vier dagen van tevoren te maken, ideaal voor als je gasten hebt.
 

@@ -79,7 +79,7 @@ API_KEY_FILE = VAULT_ROOT / "_Setup" / "anthropic-api-key.txt"
 # ---------------------------------------------------------------------------
 MAIN_COURSE_TYPES = {"hoofdgerecht", "soep"}
 SIDE_COURSE_TYPES = {"bijgerecht", "condiment", "saus", "voorgerecht", "tapas"}
-DESSERT_TYPES = {"dessert"}
+DESSERT_TYPES = {"dessert", "nagerecht", "taart", "cake en gebak"}
 # Deze course-types zijn geen individuele recepten
 EXCLUDED_COURSE_TYPES = {"artikel", "divers"}
 
@@ -192,6 +192,9 @@ def load_recipes() -> tuple[list[dict], dict[str, Path]]:
             course = str(fm.get("course") or "").lower().strip()
             if course in EXCLUDED_COURSE_TYPES:
                 continue
+            # Soep staat als voorgerecht met tag "soep", maar telt hier als hoofdgerecht
+            if course == "voorgerecht" and "\n  - soep\n" in content.replace("\r\n", "\n"):
+                course = "soep"
 
             title = str(fm.get("title") or md_file.stem)
             cuisine = str(fm.get("cuisine") or "onbekend").lower().strip()

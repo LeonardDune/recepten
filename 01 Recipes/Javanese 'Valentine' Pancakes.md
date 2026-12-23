@@ -3,7 +3,7 @@ title: "Javanese 'Valentine' Pancakes"
 source: "https://pisangsusu.com/javanese-pancakes/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: bakken
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - kokosmelk
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Javanese 'Valentine' Pancakes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/javanese-pancakes/)
 
 > Javaanse pannenkoeken gemaakt met kokosmelk in plaats van gewone melk en Javaanse suiker (gula jawa) in plaats van gewone suiker. Een eenvoudig recept voor pannenkoeken op Aziatische wijze, zoet, zacht en romig van smaak. Optioneel te bakken in een hartvormige bakvorm voor een feestelijk effect.
 

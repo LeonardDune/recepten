@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kwartelei
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Sambal Goreng Kwartelei met Sambal Boeboek Kering
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-kwartelei/)
 
 > Een romig, pittig en geurig Indonesisch gerecht van kwarteleitjes gestoofd in een kokossaus op basis van sambal boeboek kering. De sambal is gevuld met gedroogde garnalen (ebi) en jeruk purut blaadjes die veel smaak afgeven aan de saus. Heerlijk geserveerd met witte rijst en geroerbakte groenten.
 

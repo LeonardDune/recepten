@@ -34,6 +34,8 @@ status: processed
 
 # Korean Spare Ribs
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/korean-spare-ribs/)
+
 > Korean Spare Ribs gemarineerd in een smaakvolle Koreaanse marinade van peer, knoflook, sojasaus, sesamolie en sesamzaadjes. Geïnspireerd op de Koreaanse BBQ-keuken, worden de ribs langzaam gegaard in aluminiumfolie en daarna geroosterd op de BBQ voor een sappige binnenkant en knapperige buitenkant. Geserveerd in slablaadjes met hoisinsaus.
 
 ## Ingrediënten

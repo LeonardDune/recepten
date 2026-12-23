@@ -33,6 +33,8 @@ tags:
 
 # Sambal Goreng Tomaat
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/44-sambal-goreng-tomaat/)
+
 > Een licht, fris en gezond Indonesisch bijgerecht van tomaten bereid als sambal goreng met santen, sambal terasi en aromatische kruiden. Het gerecht is snel klaar en de santen bindt alle smaken samen. Gebaseerd op recept #44 uit Beb Vuyk's Groot Indonesisch kookboek.
 
 ## Ingrediënten

@@ -1,6 +1,6 @@
 ---
 title: "Copycat Chipotle Kip Recept"
-source: "https://smittenkitchen.com/2026/06/strawberry-chiffon-shortcake-perfected/"
+source: "https://www.isabeleats.com/chipotle-chicken-recipe/"
 date_added: 2026-06-22
 cuisine: mexicaans
 course: hoofdgerecht
@@ -14,6 +14,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - kip
   - mexicaans
   - marinade
@@ -29,6 +30,8 @@ tags:
 ---
 
 # Copycat Chipotle Kip Recept
+
+**Bron:** [Isabel Eats](https://www.isabeleats.com/chipotle-chicken-recipe/)
 
 > Deze copycat Chipotle kip smaakt net als de rokerige, citrusachtige kip van het restaurant. Een eenvoudige marinade van sinaasappelsap, limoen, chipotle pepers en Mexicaanse kruiden maakt sappige kip die perfect is voor taco's, burritos en bowls.
 
@@ -58,7 +61,5 @@ tags:
 8. Laat de [[kippendijtjes]] 5 minuten rusten voor het serveren. Snijd in hapklare stukjes en knijp er wat vers [[limoensap]] over.
 
 ## Notities
-
-Bron-URL lijkt afkomstig uit een verkeerd geclipte pagina (smittenkitchen strawberry shortcake) en komt niet overeen met dit recept; gemarkeerd voor handmatige controle.
 
 <!-- verwerkt -->

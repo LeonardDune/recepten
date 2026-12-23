@@ -1,9 +1,9 @@
 ---
 title: "Veganistische room"
-source: "https://www.culy.nl/recepten/caponata-recept-aubergine-toscanini/"
+source:
 date_added: 2026-06-23
 cuisine: internationaal
-course: bijgerecht
+course: deeg en basis
 main_ingredient: noten
 method: koken
 servings: 4
@@ -24,10 +24,12 @@ tags:
   - room
   - basisrecept
   - cuisine/internationaal
-  - course/bijgerecht
+  - course/deeg-en-basis
 ---
 
 # Veganistische room
+
+**Bron:** onbekend
 
 > Zijdezacht, veelzijdig en verrassend eenvoudig: deze veganistische room is een geweldige zuivelvrije basisingrediënt om bij de hand te houden. Koel voor een dikkere consistentie, of verdun met een scheutje water naar wens. Gemaakt met slechts cashewnoten en water.
 

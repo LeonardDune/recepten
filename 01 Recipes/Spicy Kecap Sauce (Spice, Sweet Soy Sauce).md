@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - kecap
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Spicy Kecap Sauce (Spice, Sweet Soy Sauce)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/spicy-kecap-sauce-soy-sauce/)
 
 > A spicy, sweet-sour Indonesian sauce made from kecap manis (sweet soy sauce), lemon juice, chili pepper, onions and garlic. Based on a recipe by cookbook writer Beb Vuyk. Delicious served over meat or fish such as pork chops.
 

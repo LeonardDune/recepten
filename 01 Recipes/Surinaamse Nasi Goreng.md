@@ -3,7 +3,7 @@ title: "Surinaamse Nasi Goreng"
 source: "https://pisangsusu.com/surinaamse-nasi-goreng/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: rijst
 method: wokken
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - nasi goreng
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Surinaamse Nasi Goreng
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/surinaamse-nasi-goreng/)
 
 > Een authentieke Surinaamse nasi goreng gemaakt met basmatirijst, speklap als smaakmaker, tahoe, garnalen en doperwten. Gekruid met piment, nootmuskaat, trassi en gember voor een typisch Surinaams karakter.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Sambal Matah with Spring Onions
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-matah-with-spring-onions/)
 
 > Sambal Matah is een rauwe, gesneden sambal uit Bali die niet fijngemalen wordt in een vijzel maar met de hand gekneed. Het heeft heerlijke citrusachtige smaken door kaffir limoen, limoensap en citroengras, en combineert uitstekend met visgerechten. In dit recept worden lente-uitjes gebruikt in plaats van de traditionele sjalotten.
 

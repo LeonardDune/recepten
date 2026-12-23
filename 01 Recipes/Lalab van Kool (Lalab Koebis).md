@@ -3,7 +3,7 @@ title: "Lalab van Kool (Lalab Koebis)"
 source: "https://pisangsusu.com/438-lalab-kool-lalab-koebis/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: koken
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Lalab van Kool (Lalab Koebis)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/438-lalab-kool-lalab-koebis/)
 
 > Lalab Koebis of lalab van kool is een handig vegetarisch bijgerecht. Het is een zeer makkelijk gerecht dat klaar is in 20 minuten. Spitskool wordt overgoten met kokend water tot de bladeren slap worden, waarna ze worden ingesmeerd met sambal en opgerold geserveerd. Heerlijk in combinatie met sambal manis.
 

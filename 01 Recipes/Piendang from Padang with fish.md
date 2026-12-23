@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - padang
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Piendang from Padang with fish
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/222-piendang-from-padang-with-fish/)
 
 > Piendang is een traditioneel gerecht uit Padang (West-Sumatra) waarbij vis wordt gestoofd in een kokosmelkbouillon met een rijke bumbu van ui, knoflook, kemirie, galangal, kurkuma en gember. Het gerecht heeft een mooie balans van pittig, zuur en licht zoet, afgemaakt met verse basilicum en citroensap. Recept gebaseerd op recept #222 uit het Groot Indonesisch kookboek van Beb Vuyk.
 

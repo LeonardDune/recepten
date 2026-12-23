@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - varkensvlees
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Semur Babi Ternate - Indonesian Style Pork Chops
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/semur-babi-ternate/)
 
 > Semur Babi Ternate is een traditioneel gerecht uit het noorden van de Molukken (Ternate, Indonesië). Het bestaat uit malse varkenskoteletjes gestoofd met gember, citroen en foelie in een smaakvolle bouillonsaus. Het gerecht wordt geserveerd met witte rijst, een Indonesische relish en een pittige zoetzure kecapsaus.
 

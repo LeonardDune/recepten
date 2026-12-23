@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/asian-wild-mushroom-soup/"
 date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
-course: soep
+course: voorgerecht
 main_ingredient: paddenstoelen
 method: stoven
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/aziatisch
-  - course/soep
+  - course/voorgerecht
   - paddenstoelen
   - kokosmelk
   - vegetarisch
@@ -24,9 +24,12 @@ tags:
   - noedels
   - gember
   - galangal
+  - soep
 ---
 
 # Asian Wild Mushroom Soup
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/asian-wild-mushroom-soup/)
 
 > Een aromatische Aziatische wilde paddenstoenensoep met kokosmelk, verse kruiden zoals gember, galangal en kaffir limoenblaadjes. De soep wordt geserveerd met noedels, knapperige paksoi en optioneel soepballetjes. De kokosmelk versterkt de umami-smaak van de wilde paddenstoelen en geeft de soep een romige, lichte textuur.
 

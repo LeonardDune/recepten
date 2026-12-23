@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - lam
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Spiced Mutton
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/173-spiced-mutton-big-pieces-dish/)
 
 > Een klassiek Indonesisch recept met gekruid lamsvlees (of schapenvlees) gemarineerd in tamarinde en gekookt in kokosmelk met een pasta van knoflook, koriander, komijn en kurkuma. De komijn bepaalt de smaak van het gerecht, terwijl de kurkuma een mooie bronzen kleur geeft.
 

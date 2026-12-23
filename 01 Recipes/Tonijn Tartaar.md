@@ -1,6 +1,6 @@
 ---
 title: "Tonijn Tartaar"
-source: "https://www.bbcgoodfood.com/recipes/ezekiel-style-bread"
+source:
 date_added: 2026-06-23
 cuisine: aziatisch
 course: voorgerecht
@@ -32,6 +32,8 @@ tags:
 ---
 
 # Tonijn Tartaar
+
+**Bron:** onbekend
 
 > Serveer dit kleurrijke tonijngerecht als voorgerecht of lichte lunch. Omdat de vis niet wordt gekookt, gebruik je het beste tonijn van de hoogste kwaliteit (sashimi-kwaliteit).
 

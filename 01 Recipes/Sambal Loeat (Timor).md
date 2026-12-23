@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Loeat (Timor)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-loeat/)
 
 > Een zachte en frisse sambal uit Timor, afkomstig uit het Groot Indonesisch Kookboek van Beb Vuyk. De sambal is zacht door een schepje suiker, fris door citroensap en krijgt vrolijke groene kleurtjes van verse bieslook. Goed opgebakken is hij maanden houdbaar buiten de koelkast.
 

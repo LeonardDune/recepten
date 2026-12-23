@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/bakpao-vegetarisch/"
 date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
-course: bijgerecht
+course: hapje
 main_ingredient: tofu en tempeh
 method: stomen
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/aziatisch
-  - course/bijgerecht
+  - course/hapje
   - veganistisch
   - vegetarisch
   - tempeh
@@ -25,6 +25,8 @@ tags:
 ---
 
 # Bapao met tempé-vulling (veganistisch)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/bakpao-vegetarisch/)
 
 > Veganistische bapao (Chinese stoombroodjes) gevuld met gekruide tempé. De tempé absorbeert de zoete ketjap goed en de jeruk purut blaadjes geven een frisse smaak. De bapao zijn eenvoudig te maken, in te vriezen en snel op te warmen in de magnetron.
 

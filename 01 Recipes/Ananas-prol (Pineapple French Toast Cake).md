@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/pineapple-french-toast/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: fruit
 method: oven
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/dessert
+  - course/cake-en-gebak
   - indisch
   - ananas
   - oven
@@ -25,6 +25,8 @@ tags:
 ---
 
 # Ananas-prol (Pineapple French Toast Cake)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pineapple-french-toast/)
 
 > Ananas-prol is een klassiek Indisch-Nederlands gerecht uit Beb Vuyk's Groot Indonesisch Kookboek. Het is een hartige-zoete Franse toastcake met ananas die in de oven wordt gebakken. Het zachte, goudbruine resultaat is heerlijk als snack of lunch, zowel warm als koud, en perfect voor koude dagen.
 

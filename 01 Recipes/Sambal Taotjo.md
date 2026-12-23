@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Taotjo
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-taotjo/)
 
 > Sambal Taotjo is een Indonesische chili saus met gefermenteerde sojabonen (taotjo). De taotjo geeft de sambal een hartige, zoute smaak en zorgt voor een wat sausachtigere consistentie. Door de toevoeging van kemiri, ui en Javaanse suiker wordt de hitte van de pepers gebalanceerd. Het recept is gebaseerd op recept #39 uit Beb Vuyk's Groot Indonesisch Kookboek.
 

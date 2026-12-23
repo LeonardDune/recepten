@@ -3,7 +3,7 @@ title: "Pork Liver with Chives (Babi Kucai)"
 source: "https://pisangsusu.com/pork-liver-with-chives/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: varken
 method: stoven
 time_total: 45
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - chinees
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Pork Liver with Chives (Babi Kucai)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pork-liver-with-chives/)
 
 > Babi Kucai is een Indonesisch-Chinees gerecht van varkenslever (of kippenlever) met bieslook, gerookt spek en gebakken uitjes. De lever wordt knapperig gebakken in het spekvet en gecombineerd met knoflook, ui en ketjap voor een rijke, hartige smaak. Een klassieker uit Beb Vuyk's Groot Indonesisch kookboek.
 

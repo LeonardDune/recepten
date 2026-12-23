@@ -26,6 +26,8 @@ status: processed
 
 # Uien-Spekgratin met Balsamico-Jus
 
+**Bron:** delicious. hét groenteboek! (Fontaine Uitgevers), p. 68
+
 > Gesmoorde uien met gerookt spek, karwij en tijm onder een laag grof geprakte aardappels, krokant gebakken in de oven. Met een jus van de aanbaksels, ketchup en balsamicoazijn.
 
 ## Ingrediënten

@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/dadar-oerap/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: dessert
+course: nagerecht
 main_ingredient: bloem en deeg
 method: bakken
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/dessert
+  - course/nagerecht
   - glutenvrij
   - rijstmeel
   - kokos
@@ -27,6 +27,8 @@ tags:
 ---
 
 # Dadar Goeloeng - Indisch flensje met kokos en Javaanse suiker
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/dadar-oerap/)
 
 > Dadar Goeloeng zijn dunne Indische flensjes gemaakt met rijstmeel en kokosmelk, gevuld met geraspte kokos en geserveerd met een zoete gula djawa (Javaanse suiker) siroop. Het recept is glutenvrij en klaar in 30 minuten. De flensjes worden traditioneel gekleurd met pandan extract (groen) en rozensiroop (roze).
 

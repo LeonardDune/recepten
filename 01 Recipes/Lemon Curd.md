@@ -3,7 +3,7 @@ title: "Lemon Curd"
 source: "https://pisangsusu.com/lemon-curd/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: inmaak
 main_ingredient: fruit
 method: stoven
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/inmaak
   - indonesisch
   - beb-vuyk
   - lemon curd
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Lemon Curd
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/lemon-curd/)
 
 > Een eenvoudig recept voor zelfgemaakte lemon curd. Heerlijk in taarten, bij meringues, ijs of yoghurt. Gemaakt au bain-marie zodat de eidooiers niet stollen. Goed afgesloten in jampotjes maandenlang houdbaar. Dit recept maakt ongeveer een halve liter lemon curd.
 

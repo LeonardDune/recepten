@@ -3,7 +3,7 @@ title: "Pork Filling for Bapao"
 source: "https://pisangsusu.com/533-filling-bakpao/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: deeg en basis
 main_ingredient: varken
 method: koken
 time_total: 15
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/deeg-en-basis
   - indonesisch
   - beb-vuyk
   - bapao
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Pork Filling for Bapao
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/533-filling-bakpao/)
 
 > Een eenvoudige en smakelijke vulling van varkensvlees voor bapao (Aziatische gestoomde broodjes). Het recept is gebaseerd op het Groot Indonesisch Kookboek en maakt gebruik van kecap manis voor een zoete smaak.
 

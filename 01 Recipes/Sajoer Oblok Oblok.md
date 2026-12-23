@@ -4,7 +4,7 @@ title: "Sajoer Oblok Oblok"
 source: "https://pisangsusu.com/114-sajoer-oblok-oblok/"
 date_added: 2026-04-26
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: groente
 method: koken
 servings: 4
@@ -28,10 +28,12 @@ tags:
   - groentensoep
   - vegetarisch mogelijk
   - cuisine/indonesisch
-  - course/soep
+  - course/voorgerecht
 ---
 
 # Sajoer Oblok Oblok
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/114-sajoer-oblok-oblok/)
 
 > Sajoer oblok oblok is een Indonesische groentensoep met tempe en stinkboontjes (peteh). Het gerecht is smaakvol door het gebruik van ebi (gedroogde garnalen), petehbonen en sambal terasi. De kool en sperziebonen zorgen voor een knapperige textuur. Door de bouillon te vervangen door groentebouillon is het gerecht eenvoudig te veganiseren.
 

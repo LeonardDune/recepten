@@ -1,6 +1,6 @@
 ---
 title: "Fresas con Crema (Mexicaanse Aardbeien met Room)"
-source: "https://www.culy.nl/recepten/american-pancakes-recept-met-koffie/"
+source: "Isabel Eats"
 date_added: 2026-06-14
 cuisine: mexicaans
 course: nagerecht
@@ -28,6 +28,8 @@ tags:
 ---
 
 # Fresas con Crema (Mexicaanse Aardbeien met Room)
+
+**Bron:** Isabel Eats
 
 > Fresas con Crema is het makkelijkste Mexicaanse dessert dat je ooit zult maken! Verse aardbeien worden gemengd met een zoete, lichte roomsaus van zure room, gecondenseerde melk en vanille. Klaar in slechts 10 minuten met maar 5 ingrediënten.
 

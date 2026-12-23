@@ -30,6 +30,8 @@ tags:
 
 # Lemon curd ijs zonder ijsmachine
 
+**Bron:** [Culy](https://www.culy.nl/recepten/lemon-curd-ijs/)
+
 > Een romig en fluweelzacht lemon curd ijs dat je eenvoudig maakt zonder ijsmachine. Door snel invriezen en regelmatig roeren voorkom je ijskristallen. Optioneel geïnfuseerd met basilicum en geserveerd met zelfgemaakte meringue en basilicumsuiker.
 
 ## Ingrediënten

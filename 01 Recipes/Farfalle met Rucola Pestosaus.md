@@ -1,6 +1,6 @@
 ---
 title: "Farfalle met Rucola Pestosaus"
-source: "https://www.culy.nl/recepten/bruschetta-recept-toscanini/"
+source: "https://italianfoodforever.com/2026/06/farfalle-with-arugula-pesto-sauce/"
 date_added: 2026-06-22
 cuisine: italiaans
 course: hoofdgerecht
@@ -14,6 +14,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - pasta
   - pesto
   - rucola
@@ -27,6 +28,8 @@ tags:
 ---
 
 # Farfalle met Rucola Pestosaus
+
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/2026/06/farfalle-with-arugula-pesto-sauce/)
 
 > Een frisse en lichte pastaschotel waarbij rucola de basis vormt voor een pittige pestosaus. De combinatie van de groene rucolapesto met rode kerstomaatjes is prachtig om te zien en biedt een heerlijk contrast in smaken. Perfect als snel doordeweeks gerecht.
 

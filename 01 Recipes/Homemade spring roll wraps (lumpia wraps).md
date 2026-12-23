@@ -3,7 +3,7 @@ title: "Homemade spring roll wraps (lumpia wraps)"
 source: "https://pisangsusu.com/538-egg-rolls/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: deeg en basis
 main_ingredient: bloem en deeg
 method: bakken
 time_total: 125
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/deeg-en-basis
   - indonesisch
   - beb-vuyk
   - loempia
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Homemade spring roll wraps (lumpia wraps)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/538-egg-rolls/)
 
 > Een klassiek recept voor zelfgemaakte loempia- of eierrolvelletjes, gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek (1973). Het is een eenvoudig basisdeeg dat dun uitgerold wordt tot doorschijnende vellen, perfect om te vullen en te frituren tot knapperige loempia's.
 

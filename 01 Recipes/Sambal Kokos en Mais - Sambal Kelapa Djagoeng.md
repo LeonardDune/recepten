@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Kokos en Mais - Sambal Kelapa Djagoeng
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-kelapa-djagoeng/)
 
 > Sambal Kelapa Djagoeng is een heel ander soort sambal dan de gewone smeuïge sambal. Het is eerder een sterk gekruide geraspte kokos 'salade' met mais en bieslook. De sambal gaat goed samen met geroerbakte groenten of als extra kick bij een sambal goreng bruine bonen.
 

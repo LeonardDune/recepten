@@ -1,9 +1,10 @@
 ---
 title: "Enchilada Ovenschotel"
-source: "https://www.culy.nl/recepten/tacos-maken-recept-kip/"
+source: "https://www.bbcgoodfood.com/recipes/enchilada-casserole"
 date_added: 2026-05-26
 tags:
   - recipe
+  - course/hoofdgerecht
   - mexicaans
   - ovenschotel
   - gehakt
@@ -28,6 +29,8 @@ tried: false
 ---
 
 # Enchilada Ovenschotel
+
+**Bron:** [BBC Good Food](https://www.bbcgoodfood.com/recipes/enchilada-casserole)
 
 > Denk aan dit gerecht als een Mexicaanse lasagne – het voedt een menigte en is een doordeweekse avondmaaltijd. Pas het aan naar jouw smaak door het rundergehakt te vervangen door kip- of varkensgehakt.
 

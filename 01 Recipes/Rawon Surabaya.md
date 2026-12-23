@@ -3,7 +3,7 @@ title: "Rawon Surabaya"
 source: "https://pisangsusu.com/rawon-surabaya/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: rund
 method: stoven
 time_total: 220
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - soep
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Rawon Surabaya
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/rawon-surabaya/)
 
 > Rawon is een donkere Indonesische rundvleessoep uit Surabaya, bereid met keluak noten die de soep zijn karakteristieke diepe, licht bittere smaak en donkere kleur geven. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek en resulteert in een rijke, aromatische soep met superzacht vlees.
 

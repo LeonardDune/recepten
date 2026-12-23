@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Rendang with Eggs (Padang) – Rendang Telor
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/rendang-with-eggs-padang-rendang-telor/)
 
 > Rendang Telor is een snel en 100% vegetarisch rendang recept uit Padang, Sumatra, waarbij hardgekookte eieren worden gestoofd in een rijke, kruidige kokossaus gekleurd met kurkuma. Het gerecht is een stuk sneller klaar dan een traditionele rendang en heeft heldere kleuren en smaken.
 

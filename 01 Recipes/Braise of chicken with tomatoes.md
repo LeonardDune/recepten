@@ -26,6 +26,8 @@ tags:
 
 # Braise of chicken with tomatoes
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/267-braise-chicken-tomatoes/)
+
 > Een Indonesisch gestoofde kip met tomaten, gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. De kip wordt gemarineerd in zout, peper en nootmuskaat, goudbruin gebakken in boter en vervolgens gestoofd met ui, knoflook, tomaat en zoete sojasaus. De nootmuskaat domineert niet maar vermengt zich subtiel met de andere smaken voor een oriëntaals aroma.
 
 ## Ingrediënten

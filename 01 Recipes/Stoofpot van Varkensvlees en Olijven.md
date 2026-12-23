@@ -27,6 +27,8 @@ status: processed
 
 # Stoofpot van Varkensvlees en Olijven
 
+**Bron:** delicious. het kookboek! – Valli Little (Fontaine Uitgevers), p. 40
+
 > Spaanse stoofpot van varkensvlees en chorizo met gerookte paprika, sherry, sherryazijn en tomaat, in de oven gestoofd en afgemaakt met groene olijven en geroosterde paprika. Met geroosterd brood.
 
 ## Ingrediënten

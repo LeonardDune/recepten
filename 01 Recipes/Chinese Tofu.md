@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/chinese-tofu/"
 date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
-course: bijgerecht
+course: hoofdgerecht
 main_ingredient: tofu en tempeh
 method: bakken
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/aziatisch
-  - course/bijgerecht
+  - course/hoofdgerecht
   - tofu
   - vegan
   - vegetarisch
@@ -26,6 +26,8 @@ tags:
 ---
 
 # Chinese Tofu
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/chinese-tofu/)
 
 > Chinese Tofu is een heerlijk eenvoudig Indo-Chinees recept van Beb Vuyk. Knapperig gebakken tofu met prei, taugé, ui en knoflook in een zoetzure saus van ketjap en citroensap. Vegan en perfect geserveerd met rijst.
 

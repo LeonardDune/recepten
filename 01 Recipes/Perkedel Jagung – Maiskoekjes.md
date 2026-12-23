@@ -3,7 +3,7 @@ title: "Perkedel Jagung – Maiskoekjes"
 source: "https://pisangsusu.com/perkedel-jagung/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: groente
 method: frituren
 time_total: 40
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - glutenvrij
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Perkedel Jagung – Maiskoekjes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/perkedel-jagung/)
 
 > Perkedel Jagung zijn Indonesische maiskoekjes, knapperig van buiten en vol van smaak. Dit recept is te maken met mais uit blik en bevat wortel voor extra stevigheid en zoetheid. Klaar in 30 minuten en heerlijk als snack of als onderdeel van een rijsttafel.
 

@@ -27,6 +27,8 @@ tags:
 
 # Bowl met hot honey en linzenballetjes
 
+**Bron:** [Culy](https://www.culy.nl/recepten/linzenballetjes-bowl-met-hot-honey/)
+
 > Een gezonde en kleurrijke bowl geïnspireerd op de Braziliaanse keuken, gevuld met kruidige linzenballetjes met hot honey, een romige yoghurt-tahinsaus, zoete en pittige ananassalsa en zachte flatbreads. Klaar binnen 30 minuten!
 
 ## Ingrediënten

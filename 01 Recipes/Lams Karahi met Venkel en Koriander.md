@@ -27,6 +27,8 @@ tags:
 
 # Lams Karahi met Venkel en Koriander
 
+**Bron:** onbekend
+
 > Een authentieke Karachi-stijl curry met lam op het bot, venkel en koriander. Het lam op het bot geeft de saus extra diepte doordat het merg de kruiden prachtig opneemt. Restjes smaken de volgende dag nog beter.
 
 ## Ingrediënten

@@ -1,9 +1,9 @@
 ---
 title: "Rokerige runder- en bonenchiliweggetjes met zure room en kaas"
-source: "https://www.culy.nl/recepten/chocolade-dadels-gevuld/"
+source:
 date_added: 2026-06-16
 cuisine: internationaal
-course: lunch
+course: ontbijt en lunch
 main_ingredient: rund
 method: oven
 servings: 12
@@ -15,7 +15,7 @@ tried: false
 tags:
   - recipe
   - cuisine/internationaal
-  - course/lunch
+  - course/ontbijt-en-lunch
   - picknick
   - chili
   - rundvlees
@@ -30,6 +30,8 @@ tags:
 ---
 
 # Rokerige runder- en bonenchiliweggetjes met zure room en kaas
+
+**Bron:** onbekend
 
 > Deze rokerige runder- en bonenchiliweggetjes zijn een heerlijke traktatie voor weekendpicknicks. Ze vragen wat tijd, maar de chili en het deeg kunnen de avond van tevoren worden gemaakt. Het knapperige deeg met zure room en rode leicester kaas omhult een rijke, kruidige chili met malse runderschenkel en zwarte bonen.
 

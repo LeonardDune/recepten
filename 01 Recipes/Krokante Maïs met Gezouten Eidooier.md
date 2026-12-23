@@ -1,6 +1,6 @@
 ---
 title: "Krokante Maïs met Gezouten Eidooier"
-source: "https://www.the-pasta-project.com/easy-weeknight-pasta-recipes-from-italy/"
+source: "https://www.chinasichuanfood.com/crispy-corn-with-salted-egg-yolk/"
 date_added: 2026-05-16
 tags:
   - recipe
@@ -15,9 +15,9 @@ tags:
   - populair bij kinderen
   - vakantie
   - cuisine/chinees
-  - course/snack
+  - course/hapje
 cuisine: chinees
-course: snack
+course: hapje
 main_ingredient: groente
 method: frituren
 servings: 2
@@ -30,6 +30,8 @@ status: processed
 ---
 
 # Krokante Maïs met Gezouten Eidooier
+
+**Bron:** [China Sichuan Food](https://www.chinasichuanfood.com/crispy-corn-with-salted-egg-yolk/)
 
 > Krokante maïs met gezouten eidooier, ook wel 'Gouden Zandkorrels' genoemd, is een populair Chinees feestgerecht. De maïskorrels worden gefrituurd in een knapperig maïzena-jasje en vervolgens omhuld met een rijke, romige laag gezouten eidooier. Het gerecht staat bekend om zijn goudgele kleur, die in de Chinese cultuur symbool staat voor overvloed en voorspoed.
 

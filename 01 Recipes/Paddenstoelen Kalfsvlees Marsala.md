@@ -1,6 +1,6 @@
 ---
 title: "Paddenstoelen Kalfsvlees Marsala"
-source: "https://www.culy.nl/recepten/zobo-hibiscusthee/"
+source: "https://italianfoodforever.com/2026/05/mushroom-veal-marsala/"
 date_added: 2026-05-16
 status: processed
 cuisine: italiaans
@@ -27,6 +27,8 @@ tags:
 ---
 
 # Paddenstoelen Kalfsvlees Marsala
+
+**Bron:** [Italian Food Forever](https://italianfoodforever.com/2026/05/mushroom-veal-marsala/)
 
 > Een snel en elegant gerecht met mals kalfsvlees, gemengde paddenstoelen en een rijke Marsala-roomsaus. Perfect voor doordeweeks of voor gasten in het weekend. Heerlijk geserveerd met knoflookpuree en groene groenten zoals sperziebonen of gesauteerde rapini.
 

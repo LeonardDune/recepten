@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/322-belado-van-eieren/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: bijgerecht
+course: hoofdgerecht
 main_ingredient: ei
 method: bakken
 servings: 4
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/bijgerecht
+  - course/hoofdgerecht
   - vegetarisch
   - eieren
   - sambal
@@ -25,6 +25,8 @@ tags:
 ---
 
 # Belado van Eieren
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/322-belado-van-eieren/)
 
 > Belado van eieren is een snel en eenvoudig Indonesisch gerecht dat in slechts 20 minuten klaar is. De eieren worden gekookt en daarna meegegaard in een pittige boemboe van ui, knoflook, sambal en tomatenpuree. Het gerecht is naar wens mild of pittig te maken en is ideaal als bijgerecht voor vegetariërs.
 

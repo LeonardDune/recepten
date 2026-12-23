@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - geit
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Masak Kambing (gekookt geite- of schapevlees)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/147-masak-kambing-gekookt-geite-schapevlees/)
 
 > Masak Kambing is een klassiek Indonesisch/Indisch gerecht van gestoofd geite- of schapevlees (of lam) met warme kruiden zoals komijn, koriander, koenjit en gember. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek. Het vlees wordt gestoofd in een kruidige saus en is heerlijk mals. Lekker geserveerd met witte rijst en eventueel een zoete mango-salade als tegenhanger.
 

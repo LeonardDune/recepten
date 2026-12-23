@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kokosmelk
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Loela Djakarta
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/loela-djakarta/)
 
 > Loela Djakarta is een klassiek Indonesisch gerecht gemaakt van schapenvlees (of lamsvlees) en kokosmelk. Het is een perfect alternatief voor rendang: niet pittig, mals en romig, en klaar in een half uur. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek.
 

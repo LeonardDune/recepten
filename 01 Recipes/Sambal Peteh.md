@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Sambal Peteh
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-peteh/)
 
 > Sambal peteh is een smaakvolle zelfgemaakte Indische sambal boordevol petehbonen, ook wel bekend als stinkboontjes. De sambal heeft een heel specifieke, uitgesproken smaak en gaat heerlijk bij vis (vooral garnalen) en groentegerechten. Vacuüm afgesloten in een jampot is de sambal weken houdbaar en wordt de smaak alleen maar beter.
 

@@ -3,7 +3,7 @@ title: "Soep van Katjang Hidjau (Indische Mungbonensoep)"
 source: "https://pisangsusu.com/soep-van-katjang-hidjau/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: peulvruchten
 method: koken
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - mungbonen
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Soep van Katjang Hidjau (Indische Mungbonensoep)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/soep-van-katjang-hidjau/)
 
 > Een eenvoudige, vullende en opbeurende Indische mungbonensoep uit Beb Vuyk's Groot Indonesisch kookboek. De soep is klaar in 45 minuten en ideaal voor koud en nat weer. De mungbonen worden gekookt in bouillon en gecombineerd met gefruite uien, prei en selderie of peterselie.
 

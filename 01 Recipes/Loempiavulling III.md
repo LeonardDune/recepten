@@ -3,7 +3,7 @@ title: "Loempiavulling III"
 source: "https://pisangsusu.com/537-loempia-iii/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: deeg en basis
 main_ingredient: gehakt
 method: oven
 time_total: 20
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/deeg-en-basis
   - indonesisch
   - beb-vuyk
   - loempia
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Loempiavulling III
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/537-loempia-iii/)
 
 > Een knapperige en rijke loempiavulling met garnalen en varkensgehakt, gebaseerd op recept #537 uit Beb Vuyk's Groot Indonesisch Kookboek. De combinatie van vis en vlees geeft een heerlijke smaak, waarbij de garnalen voor een fijne zoute toets zorgen en de prei en taogé voor een knapperige bite.
 

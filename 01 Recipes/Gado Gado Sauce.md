@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - pindakaas
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Gado Gado Sauce
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/4128-2/)
 
 > Een klassiek Indonesisch recept voor Gado Gado saus, gemaakt door Pisang Susu. Gado Gado is een traditionele Indonesische saus op basis van pindakaas, geserveerd bij groenten en andere gerechten.
 

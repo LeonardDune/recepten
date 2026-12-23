@@ -3,7 +3,7 @@ title: "Vietnamese Spring Rolls with Homemade Hoisin Sauce"
 source: "https://pisangsusu.com/vietnamese-spring-rolls/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: rund
 method: bakken
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - vietnamees
@@ -36,6 +37,8 @@ status: processed
 ---
 
 # Vietnamese Spring Rolls with Homemade Hoisin Sauce
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/vietnamese-spring-rolls/)
 
 > Vietnamese loempia's gevuld met rijstnoedels, verse groenten, kruiden, garnalen en/of reepjes rundvlees, gerold in een flinterdun rijstvel. Ze worden koud gegeten met verschillende sauzen, zoals zelfgemaakte hoisinsaus. Een lichte, frisse en gezonde zomerse snack die perfect is voor een picknick.
 

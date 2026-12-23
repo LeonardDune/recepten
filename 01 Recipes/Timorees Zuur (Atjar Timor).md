@@ -3,7 +3,7 @@ title: "Timorees Zuur (Atjar Timor)"
 source: "https://pisangsusu.com/417-timorees-zuur-atjar-timor/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: koken
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - atjar
@@ -31,6 +32,8 @@ status: processed
 ---
 
 # Timorees Zuur (Atjar Timor)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/417-timorees-zuur-atjar-timor/)
 
 > Timorees Zuur (Atjar Timor) is een pittige Indonesische atjar met een heerlijke gembersmaak. De komkommers gaan eruit zien als augurken en de rode pepers kleuren alles mooi rood. Dit zuur is goed te bewaren en heerlijk als bijgerecht bij romige gerechten zoals rendang of sajoer lodeh. Recept #417 uit Beb Vuyk's Groot Indonesisch Kookboek.
 

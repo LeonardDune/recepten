@@ -3,7 +3,7 @@ title: "Garnalen balletjes | Perkedel Udang"
 source: "https://pisangsusu.com/garnalen-balletjes-perkedel-udang/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: garnalen
 method: bakken
 time_total: 25
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - garnalen
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Garnalen balletjes | Perkedel Udang
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/garnalen-balletjes-perkedel-udang/)
 
 > Knapperige gebakken garnalen balletjes gevuld met een simpele mix van garnalen, aardappel, selderie, knoflook, ei en peper. Een Indonesisch recept (Perkedel Udang) gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek.
 

@@ -25,6 +25,8 @@ status: processed
 
 # Marokkaanse Pasta
 
+**Bron:** delicious. het kookboek! – Valli Little (Fontaine Uitgevers)
+
 > Pasta in een gekruide tomatensaus met kikkererwten, veel verse kruiden, geroosterde pijnboompitten, verkruimelde feta en sumak. In 20 minuten klaar.
 
 ## Ingrediënten

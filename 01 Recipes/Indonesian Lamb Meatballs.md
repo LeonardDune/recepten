@@ -3,7 +3,7 @@ title: "Indonesian Lamb Meatballs"
 source: "https://pisangsusu.com/lamb-meatballs/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: lam
 method: bakken
 time_total: 45
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - lam
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Indonesian Lamb Meatballs
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/lamb-meatballs/)
 
 > Indonesische gehaktballetjes van lamsvlees, gebaseerd op een traditioneel recept met schapenvlees uit Beb Vuyk's Groot Indonesisch Kookboek. De balletjes worden gekruid met koriander, nootmuskaat en knoflook, gerold door paneermeel en gebakken in boter of olie. Heerlijk geserveerd met een scheutje ketjap erover. Ook te bereiden in de oven.
 

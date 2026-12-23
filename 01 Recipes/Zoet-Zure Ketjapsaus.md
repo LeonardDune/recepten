@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - ketjap
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Zoet-Zure Ketjapsaus
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/zoet-zure-ketjapsaus/)
 
 > Een simpele en lekkere zoet-zure ketjapsaus met djinten en tamarinde, perfect als saus bij saté. Afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek (recept #464, pagina 376). De dikke ketjap zorgt ervoor dat de saus goed blijft plakken aan vers gebakken saté.
 

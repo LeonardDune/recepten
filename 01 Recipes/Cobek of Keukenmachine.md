@@ -25,6 +25,8 @@ tags:
 
 # Cobek of Keukenmachine
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/cobek-of-keukenmachine/)
+
 > Een informatieve post over het verschil tussen het fijnwrijven van sambals en bumbu's in een traditionele Indonesische cobek (vijzel) versus het gebruik van een keukenmachine. Het fijnwrijven in een cobek zorgt ervoor dat smaken dieper mengen en geeft een verse, knapperige smaak, terwijl een keukenmachine handiger is bij grote hoeveelheden of voor gerechten die lang moeten stoven.
 
 ## Techniek

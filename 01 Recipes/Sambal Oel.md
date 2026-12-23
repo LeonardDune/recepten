@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Oel
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-oel-2/)
 
 > Sambal Oel is een halfverse Indonesische sambal met heldere, frisse smaken van jeruk purut, sereh en limoen. De umami komt van trassi en verse galangal. De sambal wordt half gegaard door er kokend hete (rijst)olie over te gieten. Het recept is vernoemd naar de man van de auteur, met de bijnaam Oel.
 

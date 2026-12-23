@@ -26,6 +26,8 @@ status: processed
 
 # Focaccia met Spek, Ui en Kruiden
 
+**Bron:** Gather – Gill Meller (Good Cook)
+
 > Luchtige focaccia belegd met spekblokjes, zoete ui en een flinke bos salie, tijm en rozemarijn. Met een paar salades en een drankje een volledige maaltijd; twee of drie platen doen het goed op een feestje.
 
 ## Ingrediënten

@@ -26,6 +26,8 @@ tags:
 
 # Chicken from Menado (Ayam bumbu Menado)
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/chicken-from-menado/)
+
 > Menadonese kip is een boterzacht gerecht waarbij kip wordt gekookt in een eenvoudige bouillon met chilipepers en gemberpoeder. Het gerecht wordt geserveerd met een saus van rauw ei, prei, bieslook en basilicum. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch kookboek en stamt uit de koloniale tijd. De saus klinkt ongewoon maar maakt het gerecht verrassend fris en smaakvol.
 
 ## Ingrediënten

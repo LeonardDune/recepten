@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - rijst
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Nasi Kebuli - Indonesian Steamed Rice with Clove, Nutmeg and Cinnamon
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/nasi-kebuli/)
 
 > Nasi Kebuli is een geurige witte rijst gekookt met een kruidenmengsel van warme smaken zoals kaneel, nootmuskaat en kruidnagel. Het gerecht heeft Arabische oorsprong en wordt traditioneel geserveerd met gulai, rempah, satay kambing, atjar ketimun en geroosterde kip. De rijst heeft een specifieke geur die doet denken aan kerst, maar past ook goed bij licht zomers eten.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - veganistisch
@@ -33,6 +34,8 @@ status: processed
 ---
 
 # Lotek – Indonesische Salade met Pindadressing
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/lotek/)
 
 > Lotek is een traditionele Indonesische salade uit West-Java, bestaande uit kort gekookte groenten met een romige dressing van pindakaas, kentjoer en tamarinde. Het gerecht is 100% veganistisch, gezond en klaar in slechts 20 minuten. De combinatie van knapperige groenten en de rijke pindasaus maakt dit gerecht onweerstaanbaar.
 

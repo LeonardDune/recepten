@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - sambal goreng
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Goreng Green Beans with Shrimps
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-green-beans-with-shrimps/)
 
 > Sambal Goreng Buncis met Udang is een smaakvolle Indonesische roerbakschotel van sperziebonen en garnalen in een pittige kokossaus met traditionele kruiden zoals citroengras, kaffirlimoenblad, tamarinde en salam. De garnalen geven extra zout en umami aan de bonen, terwijl de bumbu (kruidenpasta) het gerecht zijn typisch Indonesische karakter geeft.
 

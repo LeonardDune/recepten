@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Steamed Chicken (Manuk Dang – Lombok)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/271-steamed-chicken/)
 
 > Manuk Dang is een sappig en mals gestoomd kipgerecht afkomstig van het Indonesische eiland Lombok. De kip wordt ingewreven met een aromatisch mengsel van tamarinde, sambal terasi, galangal, gember, kurkuma en kencur, en vervolgens in aluminiumfolie gestoomd zodat alle sappen behouden blijven. Een gezonde bereiding zonder extra vet, met een prachtige gele kleur dankzij de kurkuma.
 

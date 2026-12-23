@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - lam
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Lula Jakarta with Lamb
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/177-lula-jakarta/)
 
 > Lula Jakarta is een Indonesisch gerecht uit de hoofdstad Jakarta, gemaakt met lamsvlees (of schapenvlees) en kokosmelk. Het is niet pittig, maar wel romig en mals, vergelijkbaar met rendang maar sneller klaar. Het gerecht is gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek.
 

@@ -1,6 +1,6 @@
 ---
 title: "Romige asperge spaghetti met gebakken eieren"
-source: "https://www.culy.nl/recepten/asian-style-panzanella/"
+source: "https://www.the-pasta-project.com/creamy-asparagus-spaghetti-with-fried-eggs/"
 date_added: 2026-05-16
 status: processed
 cuisine: italiaans
@@ -30,6 +30,8 @@ tags:
 ---
 
 # Romige asperge spaghetti met gebakken eieren
+
+**Bron:** [The Pasta Project](https://www.the-pasta-project.com/creamy-asparagus-spaghetti-with-fried-eggs/)
 
 > Een heerlijke romige asperge spaghetti gebaseerd op het klassieke Italiaanse gerecht asperges alla Bismarck of alla Milanese. De asperges worden zowel geblancheerd als gepureerd tot een romige saus, aangevuld met een paar in boter gebakken aspergestelen. Afgewerkt met gebakken eieren met vloeibare dooier en vers geraspte Parmigiano.
 

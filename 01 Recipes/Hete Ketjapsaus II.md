@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - ketjap
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Hete Ketjapsaus II
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/hete-ketjapsaus-ii/)
 
 > Een pittige, zoet-zure ketjapsaus op basis van een recept van Beb Vuyk uit het Groot Indonesisch kookboek. De saus bestaat uit ketjap, citroensap, lombok, ui en knoflook en is heerlijk over vlees of vis. Vol van smaak, fris, pittig en zoet tegelijk.
 

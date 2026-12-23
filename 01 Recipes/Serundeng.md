@@ -3,13 +3,14 @@ title: "Serundeng"
 source: "https://pisangsusu.com/4639-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: hapje
 main_ingredient: kokos
 method: bakken
 rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - kokos
@@ -21,6 +22,8 @@ status: processed
 ---
 
 # Serundeng
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/4639-2/)
 
 > Serundeng is een Indonesisch gerecht van geraspte kokos geroosterd in 8 kruiden. Het is onmisbaar bij het eten.
 

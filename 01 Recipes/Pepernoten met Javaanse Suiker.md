@@ -3,7 +3,7 @@ title: "Pepernoten met Javaanse Suiker"
 source: "https://pisangsusu.com/spekkoek-pepernoten/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: koekjes
 main_ingredient: bloem en deeg
 method: oven
 time_total: 60
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/koekjes
   - indonesisch
   - beb-vuyk
   - sinterklaas
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Pepernoten met Javaanse Suiker
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/spekkoek-pepernoten/)
 
 > Spekkoek pepernoten gekruid met spekkoekkruiden (5 spices) en gezoet met gula Jawa (Javaanse suiker). Een Indische twist op de klassieke Nederlandse Sinterklaas pepernoten.
 

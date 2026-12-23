@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/dumpling-dough/"
 date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
-course: deeg
+course: deeg en basis
 main_ingredient: bloem en deeg
 method: stomen
 servings: 20
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/aziatisch
-  - course/deeg
+  - course/deeg-en-basis
   - dumplings
   - deeg
   - gyoza
@@ -26,6 +26,8 @@ tags:
 ---
 
 # Dumpling Dough
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/dumpling-dough/)
 
 > Zelfgemaakt dumplingdeeg dat stevig en sterk genoeg is om te vullen en te stomen. Het gebruik van heet water geeft het deeg een stevige textuur, ideaal voor dumplings zoals gyoza of potstickers. De vellen kunnen worden ingevroren met bakpapier ertussen.
 

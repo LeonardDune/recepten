@@ -3,7 +3,7 @@ title: "Pangsit Vulling I (Indonesisch – Chinees)"
 source: "https://pisangsusu.com/pangsit-vulling-i-indonesisch-chinees/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: deeg en basis
 main_ingredient: gehakt
 method: koud bereid
 time_total: 15
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/deeg-en-basis
   - indonesisch
   - beb-vuyk
   - pangsit
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Pangsit Vulling I (Indonesisch – Chinees)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pangsit-vulling-i-indonesisch-chinees/)
 
 > Pangsit goreng is een heerlijke, vers gefrituurde Aziatische snack. Dit is een klassiek recept voor de vulling van pangsit, gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek. De vulling is ook prima te gebruiken voor wonton of gekookte pangsit voor in een soep.
 

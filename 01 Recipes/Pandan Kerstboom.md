@@ -3,7 +3,7 @@ title: "Pandan Kerstboom"
 source: "https://pisangsusu.com/padan-meringue-kerstboom/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: oven
 time_total: 120
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - kerst
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Pandan Kerstboom
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/padan-meringue-kerstboom/)
 
 > Een prachtige eetbare kerstboom gemaakt van pandan meringue. De boom bestaat uit verschillende schijven meringue die van groot naar klein worden gestapeld en bestrooid met poedersuiker. Pandan geeft de meringue een mooie groene kleur en een heerlijke geur en smaak. Het toetje is glutenvrij en kan een week van tevoren worden voorbereid.
 

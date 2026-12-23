@@ -4,7 +4,7 @@ source: "https://pisangsusu.com/532-dough-bakpao-steamed-buns/"
 date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
-course: brood
+course: deeg en basis
 main_ingredient: bloem en deeg
 method: stomen
 servings: 12
@@ -16,7 +16,7 @@ tried: false
 tags:
   - recipe
   - cuisine/indonesisch
-  - course/brood
+  - course/deeg-en-basis
   - bapao
   - gestoomd
   - deeg
@@ -25,6 +25,8 @@ tags:
 ---
 
 # Dough for Bapao (Steamed Buns)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/532-dough-bakpao-steamed-buns/)
 
 > Een warm, gestoomd broodje met smakelijk gehakt vlees van binnen. Dit recept maakt de broodjes luchtig en van de juiste grootte. Het deeg is gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek en is voldoende voor 12 stuks.
 

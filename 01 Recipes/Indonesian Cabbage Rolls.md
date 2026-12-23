@@ -3,7 +3,7 @@ title: "Indonesian Cabbage Rolls"
 source: "https://pisangsusu.com/indonesian-cabbage-rolls/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: groente
 method: oven
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - koolrolletjes
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Indonesian Cabbage Rolls
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/indonesian-cabbage-rolls/)
 
 > Indonesische koolrolletjes gevuld met gekruid gehakt schapenvlees, overgoten met een santen-bouillonsaus en gebakken in de oven. Een klassiek recept gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek, handig omdat de oven het werk doet.
 

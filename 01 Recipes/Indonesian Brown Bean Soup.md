@@ -1,10 +1,10 @@
 ---
 status: processed
 title: "Indonesian Brown Bean Soup"
-source:
+source: "https://pisangsusu.com/indische-bruine-bonensoep/"
 date_added: 2026-04-25
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: peulvruchten
 method: stoven
 servings: 4
@@ -31,10 +31,12 @@ tags:
   - indisch
   - comfort food
   - cuisine/indonesisch
-  - course/soep
+  - course/voorgerecht
 ---
 
 # Indonesian Brown Bean Soup
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/indische-bruine-bonensoep/)
 
 > Een pittige en smaakvolle Indonesische bruine bonensoep met varkensvlees, rundvlees, kluifbeen en een aromatische bumbu van knoflook, gember, trassi en chilipeper. Geïnspireerd op een traditioneel Indisch recept, verrijkt met salamblad en ketjap manis. Heerlijk geserveerd met witte rijst en een koud biertje.
 

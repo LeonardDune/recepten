@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Sambal Petis
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-petis-2/)
 
 > Sambal Petis is een supereenvoudige Indonesische sambal die in slechts 5 minuten gemaakt is. De sambal combineert pittige lomboks met petis, een dikke en kleverige garnalenpasta met een umami- en licht zoete smaak. Het recept is gebaseerd op recept #20 uit Beb Vuyk's Groot Indonesisch Kookboek.
 

@@ -1,6 +1,6 @@
 ---
 title: "Umbrische linzen en worst pasta (met zelfgemaakte strangozzi)"
-source: "https://www.culy.nl/recepten/quiche-recept-artisjok-truffel/"
+source: "https://www.the-pasta-project.com/umbrian-lentil-and-sausage-pasta-recipe/"
 date_added: 2026-06-12
 cuisine: italiaans
 course: hoofdgerecht
@@ -31,6 +31,8 @@ tags:
 ---
 
 # Umbrische linzen en worst pasta (met zelfgemaakte strangozzi)
+
+**Bron:** [The Pasta Project](https://www.the-pasta-project.com/umbrian-lentil-and-sausage-pasta-recipe/)
 
 > Een traditioneel rustiek en stevig Umbrisch pastagerecht gemaakt met linzen, worst en uien, gecombineerd met de iconische strangozzi pasta van bloem en water uit de regio. Een heerlijk voorbeeld van de eenvoudige boerenkeukens van Umbrië, vol smaak en voeding.
 

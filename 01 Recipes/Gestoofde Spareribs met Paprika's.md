@@ -1,6 +1,6 @@
 ---
 title: "Gestoofde Spareribs met Paprika's"
-source: "https://smittenkitchen.com/2026/05/raspberry-swirl-cheesecake-bars/"
+source: "https://www.chinasichuanfood.com/simmered-ribs-with-peppers/"
 date_added: 2026-05-16
 tags:
   - recipe
@@ -29,6 +29,8 @@ status: processed
 ---
 
 # Gestoofde Spareribs met Paprika's
+
+**Bron:** [China Sichuan Food](https://www.chinasichuanfood.com/simmered-ribs-with-peppers/)
 
 > Een eenvoudig en smaakvol gerecht uit de Hunan-keuken: gestoofde spareribs met groene chilipepers. De ribs worden eerst goudbruin gebakken en daarna zachtjes gestoord in een kruidige bouillon met gember en pepers. Een beginnersvriendelijk recept met een milde tot matige pittigheid.
 

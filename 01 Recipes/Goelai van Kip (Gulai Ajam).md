@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kip
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Goelai van Kip (Gulai Ajam)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/goelai-kip-gulai-ajam/)
 
 > Een klassiek Indonesisch recept van Beb Vuyk waarbij kip zachtjes wordt gestoofd in een saus van kokos en kruiden. Laos en ketoembar geven samen een heerlijke smaak, terwijl salamblad een warme, kruidige toets aan de kokossaus geeft.
 

@@ -3,7 +3,7 @@ title: "Saté Babi – Saté van Karbonades"
 source: "https://pisangsusu.com/197-sate-babi-sate-van-varkensvlees/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: varken
 method: grillen
 time_total: 80
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - saté
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Saté Babi – Saté van Karbonades
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/197-sate-babi-sate-van-varkensvlees/)
 
 > Saté Babi is een klassiek Indonesisch recept van varkensvlees (schouderkarbonades) gemarineerd in ketjap manis, knoflook en citroensap. Het geheim zit in de ketjap: gebruik een goede, zoete ketjap manis voor de beste smaak. Ideaal voor de BBQ of grillplaat. Recept gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek.
 

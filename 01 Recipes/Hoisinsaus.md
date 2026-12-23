@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - hoisinsaus
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Hoisinsaus
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/hoisinsaus/)
 
 > Zelfgemaakte hoisinsaus: een superzoete, stroperige saus die na afkoelen goed aan hapjes blijft plakken. Traditioneel gebruikt in de Chinese en Vietnamese keuken als dipsaus bij loempia's, Pekingeend en varkensvlees, of als glaceer voor geroosterde kip. Ook heerlijk als smaakmaker in roerbakgerechten of als saladedressing.
 

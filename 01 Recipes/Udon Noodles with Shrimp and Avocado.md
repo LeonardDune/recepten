@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - avocado
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Udon Noodles with Shrimp and Avocado
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/udon-noodles-with-shrimps-and-avocado/)
 
 > Een snelle en smaakvolle roerbak van dikke Japanse udon noodles met garnalen, avocado, witte kool, taugé en champignons. Op smaak gebracht met hoisinsaus, sesamolie en Kikkoman sojasaus. Klaar in 20 minuten en perfect voor 2 personen.
 

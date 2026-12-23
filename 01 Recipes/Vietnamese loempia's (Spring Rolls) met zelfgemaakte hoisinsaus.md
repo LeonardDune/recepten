@@ -3,7 +3,7 @@ title: "Vietnamese loempia's (Spring Rolls) met zelfgemaakte hoisinsaus"
 source: "https://pisangsusu.com/vietnamese-loempias-spring-rolls/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: rund
 method: bakken
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - vietnamees
@@ -32,6 +33,8 @@ status: processed
 ---
 
 # Vietnamese loempia's (Spring Rolls) met zelfgemaakte hoisinsaus
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/vietnamese-loempias-spring-rolls/)
 
 > Vietnamese loempia's gevuld met rijstmie, verse groenten, kruiden en vlees of garnalen, gerold in een dun rijstvelletje. Ze worden koud gegeten en zijn niet gefrituurd. Perfect als zomerhapje, picknicksnack of lichte maaltijd, geserveerd met hoisinsaus.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - kool
@@ -24,6 +25,8 @@ status: processed
 ---
 
 # Orak Arik – Vegetables with minced Meat
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/452-orak-arik-finely-chopped-vegetables-minced-meat/)
 
 > Orak Arik is een snel gerecht met groenten, ei en gehakt. Voeg rijst of aardappelen toe als bijgerecht voor een gezonde maaltijd. Je kunt allerlei soorten groenten gebruiken, maar traditioneel wordt groene kool of spitskool gebruikt. Ook lekker met peultjes of sperziebonen.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - koreaans
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Korean Bibimbap
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/korean-bibimbap/)
 
 > Bibimbap is een bekend rijstgerecht uit Korea. Bibim betekent 'mix van ingrediënten' en bap is rijst. Dit recept is een eenvoudige versie met verse zalm, groenten en een rauwe eidooier bovenop. Optioneel wordt er een pittige rode saus bij geserveerd gemaakt van gefermenteerde chilipasta. Het gerecht is gezond, snel klaar en eenvoudig aan te passen naar wens (vegan, vlees of vis).
 

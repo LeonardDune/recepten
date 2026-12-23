@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - saus
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Soja-Azijnsaus (Chinees)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/soja-azijnsaus-chinees/)
 
 > Een simpele en snelle Chinese soja-azijnsaus uit Beb Vuyk's Groot Indonesisch Kookboek. De saus is klaar in slechts 3 minuten en maakt knapperige komkommer, tomaat in plakjes of met heet water overgoten taugé net even anders. De zoute ketjap geeft een hartige smaak die mooi in balans wordt gebracht door de azijn en een vleugje suiker.
 

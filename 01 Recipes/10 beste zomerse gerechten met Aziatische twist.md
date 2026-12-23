@@ -4,7 +4,7 @@ title: "10 beste zomerse gerechten met Aziatische twist"
 source: "https://pisangsusu.com/10-zomerse-gerechten/"
 date_added: 2026-04-26
 cuisine: indonesisch
-course: hoofdgerecht
+course: artikel
 servings: 4
 time_prep:
 time_cook: "10 min"
@@ -35,10 +35,12 @@ tags:
   - dessert
   - snack
   - cuisine/indonesisch
-  - course/hoofdgerecht
+  - course/artikel
 ---
 
 # 10 beste zomerse gerechten met Aziatische twist
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/10-zomerse-gerechten/)
 
 > Een overzicht van de 10 beste zomerse gerechten met een Aziatische twist, samengesteld door Pauline. De gerechten zijn makkelijk, gezond en lekker, en zijn uitermate geschikt voor een picknick op het strand of als bijgerecht of hoofdgerecht bij de BBQ. De selectie omvat Indonesische, Japanse, Vietnamese en Chinese klassiekers.
 

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Taoco - Chili salsa with Taoco Soy Beans
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-taotjo-chili-salsa-with-taotjo-soy-beans/)
 
 > Sambal Taoco is an Indonesian chili salsa made with fermented soybeans (taoco), chili peppers, onions, garlic, candlenuts, shrimp paste and tamarind. The taoco gives the sambal a silky, intense and umami-rich flavor. This recipe is based on recipe #39 from Beb Vuyk's Groot Indonesisch Kookboek.
 

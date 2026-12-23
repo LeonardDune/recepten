@@ -26,6 +26,8 @@ tags:
 
 # Babi Tomaat
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/babi-tomaat/)
+
 > Babi Tomaat is een heerlijke variant op babi ketjap waarbij tomaten worden toegevoegd. De toevoeging van tomaat verandert de smaak: de zoete ketjapsmaak wordt meer umami met een warm zuurtje. Dit recept is gebaseerd op het recept van Beb Vuyk, aangepast met limoensap in plaats van azijn en extra tomatenpuree. Het gerecht is nog lekkerder als het een dag van tevoren wordt gemaakt.
 
 ## Ingrediënten

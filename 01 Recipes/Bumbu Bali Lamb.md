@@ -27,6 +27,8 @@ tags:
 
 # Bumbu Bali Lamb
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/lamb-with-bumbu-bali/)
+
 > Een klassiek Indonesisch gerecht met mals lam of schapenvlees in een rijke bumbu bali saus met tomaten, sambal terasi en aromatische kruiden. Warm en vol van smaak, perfect voor zowel zomer als winter.
 
 ## Ingrediënten

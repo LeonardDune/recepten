@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - tofu
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal Goreng Tofu
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-goreng-tofu/)
 
 > Sambal Goreng Tofu is een klassiek Indonesisch gerecht met knapperige tofu in een pittige en zoete saus. De tofu wordt gemarineerd in tamarinde, goudbruin gebakken en vervolgens gemengd met een aromatische bumbu van ui, knoflook, sambal en galangal, aangevuld met citroengras, kokosroom en ketjap manis. Een heerlijk vegetarisch gerecht (zonder trassi) vol Indonesische smaken.
 

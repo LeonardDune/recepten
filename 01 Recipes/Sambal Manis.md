@@ -33,6 +33,8 @@ tags:
 
 # Sambal Manis
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/17-sambal-manis-sweet-chili-salsa/)
+
 > Sambal Manis is een eenvoudige en snelle Indonesische zoete chilisalsa die in slechts 15 minuten klaar is. Het recept is gebaseerd op het Groot Indonesisch Kookboek van Beb Vuyk. De sambal kan worden bereid in een vijzel of met een staafmixer en is heerlijk als bijgerecht of diepsaus bij Indonesische maaltijden.
 
 ## Ingrediënten

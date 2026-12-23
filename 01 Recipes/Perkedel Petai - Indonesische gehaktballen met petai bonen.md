@@ -3,7 +3,7 @@ title: "Perkedel Petai - Indonesische gehaktballen met petai bonen"
 source: "https://pisangsusu.com/perkedel-petai/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: gehakt
 method: stoven
 time_total: 35
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - gehaktballen
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Perkedel Petai - Indonesische gehaktballen met petai bonen
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/perkedel-petai/)
 
 > Perkedel Petai zijn Indonesische gehaktballen (frikadel) met petai bonen en zoete aardappel. De petai bonen geven een bijzondere smaak en de zoete aardappel maakt de balletjes luchtig. Gekruid met nootmuskaat, knoflook en ui voor een intense maar zachte smaak.
 

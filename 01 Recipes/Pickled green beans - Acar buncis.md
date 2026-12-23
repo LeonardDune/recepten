@@ -3,7 +3,7 @@ title: "Pickled green beans | Acar buncis"
 source: "https://pisangsusu.com/pickled-green-beans-acar-buncis/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: bijgerecht
 main_ingredient: groente
 method: bakken
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/bijgerecht
   - indonesisch
   - beb-vuyk
   - veganistisch
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Pickled green beans | Acar buncis
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pickled-green-beans-acar-buncis/)
 
 > Acar buncis is een Indonesisch zuur bijgerecht van ingemaakte sperziebonen. De bonen worden gestoofd met gebakken ui, gemalen kemirie noten, kurkuma en gemberpoeder, en afgemaakt met azijn. Het gerecht is veganistisch en klaar in 30 minuten. Het smaakt lekker zuur en past goed naast een warm vleesgerecht of een eiergerecht.
 

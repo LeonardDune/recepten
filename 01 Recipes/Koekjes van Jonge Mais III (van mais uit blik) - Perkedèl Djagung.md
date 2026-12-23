@@ -3,7 +3,7 @@ title: "Koekjes van Jonge Mais III (van mais uit blik) - Perkedèl Djagung"
 source: "https://pisangsusu.com/koekjes-jonge-mais-iii/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: snack
+course: hapje
 main_ingredient: groente
 method: frituren
 time_total: 40
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hapje
   - indonesisch
   - beb-vuyk
   - mais
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Koekjes van Jonge Mais III (van mais uit blik) - Perkedèl Djagung
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/koekjes-jonge-mais-iii/)
 
 > Perkedèl Djagung zijn Indonesische maiskoekjes uit het klassieke kookboek van Beb Vuyk. Dit recept gebruikt mais uit blik en biedt twee varianten: kruiderij I met kentjoer, ketoembar en djinten, en kruiderij II met prei en selderie. De koekjes zijn perfect als snack bij de thee of als onderdeel van een rijsttafel.
 

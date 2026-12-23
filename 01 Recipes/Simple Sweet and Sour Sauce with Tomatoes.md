@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - zoetzuur
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Simple Sweet and Sour Sauce with Tomatoes
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/simple-sweet-and-sour-sauce-with-tomatoes/)
 
 > Een eenvoudige Indonesische zoetzure saus op basis van verse tomaten en tamarinde. De saus is licht, fris en vetvrij, en perfect als dipsaus bij snacks zoals pangsit, loempia's of bapao. Gebaseerd op recept #473 uit Beb Vuyk's Groot Indonesisch kookboek.
 

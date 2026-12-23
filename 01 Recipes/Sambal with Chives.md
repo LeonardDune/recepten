@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Sambal with Chives
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-with-chives/)
 
 > Een eenvoudige en snelle Indonesische sambal op basis van sambal terasi met knoflook, aangevuld met verse bieslook en citroensap. De bieslook geeft een frisse smaak en knapperige textuur, terwijl het citroensap de sambal een heldere toets geeft. Gebaseerd op een recept uit het Groot Indonesisch Kookboek van Beb Vuyk.
 

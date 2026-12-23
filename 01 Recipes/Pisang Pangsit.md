@@ -3,7 +3,7 @@ title: "Pisang Pangsit"
 source: "https://pisangsusu.com/pisang-pangsit/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: nagerecht
 main_ingredient: fruit
 method: frituren
 time_total: 30
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/nagerecht
   - indonesisch
   - beb-vuyk
   - banaan
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Pisang Pangsit
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pisang-pangsit/)
 
 > Pisang Pangsit zijn heerlijke gefrituurde dumplings gevuld met banaan en palmsuiker, gemaakt met wontonvelletjes. Een makkelijk en snel zoet toetje of snack, perfect voor een zomerse dag. Lekker te combineren met kokosijs of warm geserveerd met poedersuiker.
 

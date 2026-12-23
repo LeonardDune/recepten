@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - vegetarisch
@@ -28,6 +29,8 @@ status: processed
 ---
 
 # Tempeh Fritters with Noodles and Petai Beans
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/tempeh-fritters-with-noodles-and-petai-beans/)
 
 > Een vegetarisch Aziatisch gerecht met knapperige tempeh fritters in tempura beslag, Japanse noedels (Cha Soba en Somen), geurende petai bonen en een knoflook-preieroerbak. Een heerlijke combinatie van texturen en smaken.
 

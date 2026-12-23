@@ -27,6 +27,8 @@ tags:
 
 # Ayam Kari – Indonesian Chicken Curry
 
+**Bron:** [Pisang Susu](https://pisangsusu.com/ayam-kari-indonesian-chicken-curry/)
+
 > Ayam Kari is een Indonesische kipkerrie die veel gegeten wordt op Sumatra en West-Java. Dit gerecht wordt bereid met een zelfgemaakte kruidenpasta (bumbu) van galangal, kurkuma, koriander en komijn, gecombineerd met kokosmelk. Het recept is klaar in 20 minuten en werd gepresenteerd op het Pasar Colors evenement in Amsterdam RAI.
 
 ## Ingrediënten

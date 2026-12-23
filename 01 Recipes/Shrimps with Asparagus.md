@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - asparagus
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Shrimps with Asparagus
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/503-shrimps-with-asparagus/)
 
 > A classic Chinese recipe by Beb Vuyk for shrimps with asparagus. The shrimp are marinated in sherry and sautéed with ginger, then combined with asparagus in a soy-sherry sauce thickened with cornstarch. Best made with fresh asparagus during asparagus season in May and June.
 

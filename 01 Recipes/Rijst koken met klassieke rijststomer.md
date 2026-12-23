@@ -3,7 +3,7 @@ title: "Rijst koken met klassieke rijststomer"
 source: "https://pisangsusu.com/rijst-koken/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: bijgerecht
+course: deeg en basis
 main_ingredient: rijst
 method: stomen
 time_total: 15
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/deeg-en-basis
   - indonesisch
   - beb-vuyk
   - rijst
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Rijst koken met klassieke rijststomer
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/rijst-koken/)
 
 > Een klassieke Indische manier van rijst koken met een traditionele rijststomer bestaande uit twee delen: een onderpan en een vergiet. De rijst wordt eerst voorgekookt totdat er gaatjes in het oppervlak vallen, daarna overgeschept in het vergiet en nog 10 minuten gestoomd. Dit geeft mooie glimmende rijstkorrels.
 

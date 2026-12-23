@@ -4,7 +4,7 @@ title: "Sayur Lodeh with Cabbage"
 source: "https://pisangsusu.com/111-sajoer-lodeh-with-cabbage/"
 date_added: 2026-04-26
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: groente
 method: stoven
 servings: 4
@@ -29,10 +29,12 @@ tags:
   - comfort food
   - glutenvrij
   - cuisine/indonesisch
-  - course/soep
+  - course/voorgerecht
 ---
 
 # Sayur Lodeh with Cabbage
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/111-sajoer-lodeh-with-cabbage/)
 
 > Sayur Lodeh met kool is een klassiek Indonesisch groentegerecht dat romig en pittig tegelijk is. Een eenvoudige maar smaakvolle versie op basis van witte kool, kokosroom, gedroogde garnalen en aromatische kruiden. Geserveerd met rijst en een vlees- of visgerecht.
 

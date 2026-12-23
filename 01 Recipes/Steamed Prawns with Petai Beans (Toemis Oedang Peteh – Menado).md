@@ -3,7 +3,7 @@ title: "Steamed Prawns with Petai Beans (Toemis Oedang Peteh – Menado)"
 source: "https://pisangsusu.com/264-steamed-prawns-with-petai-beans/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: saus
+course: hoofdgerecht
 main_ingredient: garnalen
 method: stoven
 time_total: 50
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - garnalen
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Steamed Prawns with Petai Beans (Toemis Oedang Peteh – Menado)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/264-steamed-prawns-with-petai-beans/)
 
 > Een klassiek Indonesisch gerecht uit Menado waarbij garnalen en petai bonen (stinkbonen) worden samengevoegd in een aromatische kruidenpasta met sambal, galangal en Javaanse suiker. Het gerecht heeft een intense smaak door de petai bonen en wordt traditioneel geserveerd met witte rijst.
 

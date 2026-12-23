@@ -27,6 +27,8 @@ tags:
 
 # Farro-salade met gegrilde perzik en pecannoten
 
+**Bron:** [Foodies Magazine](https://www.foodiesmagazine.nl/recepten/farro-salade-met-gegrilde-perzik-en-pecannoten-5/)
+
 > Een voedzame vegan salade met farro, zoete gegrilde perzik, aromatische kruiden, een frisse dressing en knapperige pecannoten — fris zomers bijgerecht bij de barbecue.
 
 ## Ingrediënten

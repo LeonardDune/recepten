@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - eieren
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Zoute Eitjes (Telor Asin)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/zoute-eitjes/)
 
 > Telor asin zijn traditionele Indonesische zoute eieren die worden gepekeld in een verzadigde zoutoplossing gedurende 3 tot 4 weken. Ze worden geserveerd als smaakmaker of kruiderij bij de maaltijd, vergelijkbaar met sambal of atjar. Optioneel kunnen kruiden zoals kaneel, peperkorrels, gember en kruidnagels aan het pekelwater worden toegevoegd voor extra smaak.
 

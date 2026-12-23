@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Sambal Kemiri (Chili Salsa with Candle Nuts)
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-with-kemiri-nuts-chili-salsa-with-candle-nuts/)
 
 > Sambal Kemiri is a traditional Indonesian chili salsa made with candlenuts (kemiri), chili peppers, garlic, and salt. The candlenuts give the sambal a slightly greasy texture and mellow the spiciness. This recipe is translated from Beb Vuyk's Groot Indonesisch Kookboek and can be made in just 10 minutes.
 

@@ -4,7 +4,7 @@ title: "Bananenbrood recept"
 source: "https://www.leukerecepten.nl/recepten/bananenbrood-recept/"
 date_added: 2026-04-11
 cuisine: amerikaans
-course: snack
+course: cake en gebak
 main_ingredient: fruit
 method: oven
 servings: 12
@@ -17,8 +17,11 @@ image: "https://www.leukerecepten.nl/app/uploads/2021/08/bananenbrood-nw.jpg"
 tags:
   - recipe
   - cuisine/amerikaans
-  - course/snack
+  - course/cake-en-gebak
 ---
+
+**Bron:** [Leuke Recepten](https://www.leukerecepten.nl/recepten/bananenbrood-recept/)
+
 ![](https://www.leukerecepten.nl/app/uploads/2021/08/bananenbrood-nw.jpg)
 
 > Maak zelf een super lekker, gezond bananenbrood met dit basisrecept met maar 7 ingrediënten! Gemaakt met amandelmeel en natuurlijk gezoet.

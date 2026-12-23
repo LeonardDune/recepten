@@ -3,7 +3,7 @@ title: "Pandan Cream Cheese Taart"
 source: "https://pisangsusu.com/pandan-cream-cheese-taart/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: taart
 main_ingredient: bloem en deeg
 method: koud bereid
 time_total: 720
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/taart
   - indonesisch
   - beb-vuyk
   - cheesecake
@@ -26,6 +27,8 @@ status: processed
 ---
 
 # Pandan Cream Cheese Taart
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/pandan-cream-cheese-taart/)
 
 > Een lichte, puddingachtige pandan cheesecake gemaakt in een rijstkoker. Zonder extra boter en met slechts 50 gram suiker is dit een veel lichtere versie dan de traditionele cheesecake. De combinatie van pandan-extract, kokosmelk en roomkaas geeft een verrukkelijke, romige textuur.
 

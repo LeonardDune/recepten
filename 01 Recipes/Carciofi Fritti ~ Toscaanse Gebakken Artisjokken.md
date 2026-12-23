@@ -1,9 +1,9 @@
 ---
 title: "Carciofi Fritti ~ Toscaanse Gebakken Artisjokken"
-source: "https://www.culy.nl/recepten/hoe-maak-je-pindasaus/"
+source: "Italian Food Forever"
 date_added: 2026-06-01
 cuisine: [italiaans]
-course: [voorgerecht, bijgerecht]
+course: voorgerecht
 main_ingredient: groente
 method: frituren
 servings: 4
@@ -16,7 +16,6 @@ tags:
   - recipe
   - cuisine/italiaans
   - course/voorgerecht
-  - course/bijgerecht
   - artisjokken
   - frituren
   - toscaans
@@ -26,6 +25,8 @@ status: processed
 ---
 
 # Carciofi Fritti ~ Toscaanse Gebakken Artisjokken
+
+**Bron:** Italian Food Forever
 
 > Een licht beslag omhult stukjes artisjok voordat ze worden gefrituurd tot goudbruin in dit Toscaanse recept. Knapperig van buiten en zacht van binnen, perfect als voorgerecht of bijgerecht bij vlees, gevogelte of zeevruchten.
 

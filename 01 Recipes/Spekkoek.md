@@ -3,7 +3,7 @@ title: "Spekkoek"
 source: "https://pisangsusu.com/572-spekkoek/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: dessert
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: oven
 time_total: 50
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - spekkoek
@@ -29,6 +30,8 @@ status: processed
 ---
 
 # Spekkoek
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/572-spekkoek/)
 
 > Spekkoek, ook wel lapis legit of spekuk genoemd in Indonesië, is een rijke, volle cake met een kenmerkende gelaagde structuur. Dit klassieke recept van Beb Vuyk is gemaakt met een weelderige mix van specerijen zoals kaneel, anijs, nootmuskaat, nagelgruis en cardamom. De cake wordt laag voor laag gebakken onder de grill, wat resulteert in prachtige gouden ringen. Snijd hem in dunne plakken, want hij is erg rijk van smaak.
 

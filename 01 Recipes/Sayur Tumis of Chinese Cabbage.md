@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/hoofdgerecht
   - indonesisch
   - beb-vuyk
   - roerbak
@@ -25,6 +26,8 @@ status: processed
 ---
 
 # Sayur Tumis of Chinese Cabbage
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sayur-tumis-of-chinese-cabbage/)
 
 > Sayur Tumis is een heerlijk eenvoudige en knapperige roerbakschotel van Chinese kool (Napa kool), klaargemaakt met gedroogde garnalen (ebi) en Indonesische kruiden. Het gerecht heeft een uitgesproken smaak door de ebi en is heerlijk gecombineerd met een omelet of ander eigerecht. Recept #100 uit Beb Vuyk's Groot Indonesisch Kookboek.
 

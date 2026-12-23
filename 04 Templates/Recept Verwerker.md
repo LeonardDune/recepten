@@ -53,7 +53,7 @@ INSTRUCTIES:
    - source: gebruik de bestaande waarde uit de frontmatter
    - date_added: gebruik de bestaande waarde uit de frontmatter
    - cuisine: bepaal zelf (lowercase, bijv: spaans, italiaans, nederlanden, grieks, aziatisch...)
-   - course: bepaal zelf (lowercase: voorgerecht, hoofdgerecht, bijgerecht, nagerecht, snack, tapas, ontbijt, lunch)
+   - course: kies precies één van: voorgerecht, hoofdgerecht, bijgerecht, nagerecht, brood, taart, cake en gebak, koekjes, cocktail, drankje, hapje, ontbijt en lunch, saus, inmaak, deeg en basis. Soep is voorgerecht met extra tag "soep"; een verzamelartikel zonder eigen recept is artikel
    - servings: alleen het getal (bijv: 4), laat leeg als onbekend
    - time_prep: voorbereidingstijd (bijv: "15 min"), laat leeg als onbekend
    - time_cook: kooktijd (bijv: "20 min"), laat leeg als onbekend
@@ -61,7 +61,7 @@ INSTRUCTIES:
    - rating: altijd leeg laten
    - tried: altijd false
    - image: gebruik de bestaande waarde uit de frontmatter
-   - tags: array met "recipe", "cuisine/<cuisine>", "course/<course>"
+   - tags: array met "recipe", "cuisine/<cuisine>", "course/<course>" (spaties in de tag als koppelteken, bijv. course/cake-en-gebak)
 
 2. INGREDIËNTEN — schrijf elk ingrediënt als bullet point:
    - Hoeveelheid + eenheid als platte tekst, ingrediëntnaam als [[wikilink]]
@@ -90,6 +90,8 @@ INSTRUCTIES:
 
 5. SLUIT AF met een lege ## Notities sectie
 
+6. BRON — zet direct onder de frontmatter een regel **Bron:** met de naam van de site als link naar de source-URL
+
 OUTPUT: geef UITSLUITEND de schone Obsidian markdown terug. Begin direct met ---. Geen uitleg, geen codeblock, geen commentaar.
 
 EXACT DIT FORMAAT:
@@ -111,6 +113,8 @@ tags:
   - cuisine/cuisine
   - course/course
 ---
+**Bron:** [NAAM VAN DE SITE](URL)
+
 ![](IMAGE_URL)
 
 > Korte beschrijving van het recept.

@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/saus
   - indonesisch
   - beb-vuyk
   - sambal
@@ -30,6 +31,8 @@ status: processed
 ---
 
 # Sambal Kelapa
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/sambal-kelapa/)
 
 > Sambal Kelapa (ook wel sambal kokos genoemd) is een authentiek Indisch recept uit het Groot Indonesisch Kookboek van Beb Vuyk. Het is een droge, pittige kokosmix die meer weg heeft van een seroendeng dan een gewone sambal. Heerlijk kruidig en pittig, perfect als bijgerecht over witte rijst, nasi goreng of bij een uitgebreide Indische maaltijd.
 

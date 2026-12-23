@@ -3,7 +3,7 @@ title: "Kue Lapis – Indische Glutenvrije Stoomcake"
 source: "https://pisangsusu.com/kue-lapis-30-minuten/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: hoofdgerecht
+course: cake en gebak
 main_ingredient: bloem en deeg
 method: stomen
 time_total: 105
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/cake-en-gebak
   - indonesisch
   - beb-vuyk
   - glutenvrij
@@ -31,6 +32,8 @@ status: processed
 ---
 
 # Kue Lapis – Indische Glutenvrije Stoomcake
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/kue-lapis-30-minuten/)
 
 > Kue Lapis is een traditionele Indische laagjes stoomcake gemaakt van rijstmeel, tapiocameel en kokosmelk – van nature glutenvrij. De cake wordt laagje voor laagje gestoomd en is verkrijgbaar in twee varianten: een stevige en een zachtere versie met kleefrijstmeel. De kleurrijke laagjes maken het een echte eye candy. De cake is goed in te vriezen en perfect als zoet tussendoortje of dessert.
 

@@ -3,7 +3,7 @@ title: "Soto Kedoe"
 source: "https://pisangsusu.com/135-soto-kedoe/"
 date_added: 2026-04-27
 cuisine: indonesisch
-course: soep
+course: voorgerecht
 main_ingredient: lam
 method: stoven
 time_total: 45
@@ -12,6 +12,7 @@ rating:
 tried: false
 tags:
   - recipe
+  - course/voorgerecht
   - indonesisch
   - beb-vuyk
   - soto
@@ -27,6 +28,8 @@ status: processed
 ---
 
 # Soto Kedoe
+
+**Bron:** [Pisang Susu](https://pisangsusu.com/135-soto-kedoe/)
 
 > Soto Kedoe is een traditionele Indonesische soep uit Midden-Java, gemaakt met een aromatische bouillon van lamsvlees, tempe, kool, taogé en een rijke mix van kruiden. Een warme, voedzame soep die perfect is op koude of regenachtige dagen.
 
