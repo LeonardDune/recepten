@@ -3,6 +3,7 @@ title: "Red Thai curry crispy chicken tacos"
 source: "https://www.bbcgoodfood.com/recipes/red-thai-curry-crispy-chicken-tacos"
 date_added: 2026-05-14
 course: hoofdgerecht
+dubbel_van: "[[Rode Thaise curry krokante kip taco's]]"
 main_ingredient: kip
 method: bakken
 time_total: 25

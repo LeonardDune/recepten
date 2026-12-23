@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-taotjo-chili-salsa-with-taotjo-soy-beans/
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Sambal Taotjo]]"
 main_ingredient: groente
 method: koken
 time_total: 20

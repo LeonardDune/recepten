@@ -4,6 +4,7 @@ source: "https://www.chinasichuanfood.com/hunan-chicken-with-green-peppers/"
 date_added: 2026-06-27
 cuisine: chinees
 course: hoofdgerecht
+dubbel_van: "[[Hunan Sesamkip met Groene Pepers]]"
 main_ingredient: kip
 method: stoven
 servings: 2

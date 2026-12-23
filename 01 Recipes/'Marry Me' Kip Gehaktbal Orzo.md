@@ -3,6 +3,7 @@ title: "'Marry Me' Kip Gehaktbal Orzo"
 source: "https://www.culy.nl/recepten/marry-me-kip-gehaktbal-orzo/"
 date_added: 2026-05-31
 course: hoofdgerecht
+dubbel_van: "[[Marry Me Kip Gehaktbal Orzo]]"
 main_ingredient: kip
 tags:
   - recipe

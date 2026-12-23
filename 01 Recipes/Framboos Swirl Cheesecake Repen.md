@@ -19,6 +19,7 @@ tags:
   - course/taart
 cuisine: amerikaans
 course: taart
+dubbel_van: "[[Frambozenwerveling Cheesecake Repen]]"
 main_ingredient: fruit
 method: oven
 servings: 16

@@ -4,6 +4,7 @@ source:
 date_added: 2026-05-30
 cuisine: [italiaans-amerikaans]
 course: bijgerecht
+dubbel_van: "[[Italiaans-Amerikaanse deli sandwich-stijl pastasalade]]"
 main_ingredient: pasta
 method: koken
 servings: 4

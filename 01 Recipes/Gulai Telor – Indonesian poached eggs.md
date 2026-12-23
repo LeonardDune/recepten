@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/indonesian-poached-eggs/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Goelai van Gepocheerde Eieren]]"
 main_ingredient: ei
 method: stoven
 time_total: 25

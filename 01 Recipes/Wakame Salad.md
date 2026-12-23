@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/wakame-salad/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+dubbel_van: "[[Wakame salade - Japanse zeewier in pittige sesamdressing]]"
 main_ingredient: groente
 method: koken
 time_total: 45

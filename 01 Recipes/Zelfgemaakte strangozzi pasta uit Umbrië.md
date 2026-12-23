@@ -4,6 +4,7 @@ source: "https://www.the-pasta-project.com/how-to-make-homemade-strangozzi-pasta
 date_added: 2026-06-12
 cuisine: italiaans
 course: deeg en basis
+dubbel_van: "[[Zelfgemaakte Strangozzi Pasta uit Umbrië]]"
 main_ingredient: pasta
 method: stoven
 servings: 4

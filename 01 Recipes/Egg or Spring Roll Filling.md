@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/egg-spring-roll-filling/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: deeg en basis
+dubbel_van: "[[Loempiavulling III]]"
 main_ingredient: ei
 method: oven
 rating:

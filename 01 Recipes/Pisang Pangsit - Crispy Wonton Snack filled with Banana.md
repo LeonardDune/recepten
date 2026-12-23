@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/pisang-pangsit-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: nagerecht
+dubbel_van: "[[Pisang Pangsit]]"
 main_ingredient: fruit
 method: frituren
 time_total: 30

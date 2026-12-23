@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/rosehip-soup/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: voorgerecht
+dubbel_van: "[[Rozenbottelsoep]]"
 main_ingredient: fruit
 method: koken
 time_total: 85

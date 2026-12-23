@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-goreng-perentil-pasarminggu/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Sambal Goreng Perentil (Pasarminggoe)]]"
 main_ingredient: gehakt
 method: stoven
 time_total: 35

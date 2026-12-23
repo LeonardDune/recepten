@@ -5,6 +5,7 @@ date_added: 2026-05-16
 status: processed
 cuisine: italiaans
 course: hoofdgerecht
+dubbel_van: "[[Buffelmelk Mozzarella & Burrata Pizza]]"
 main_ingredient: kaas
 method: oven
 servings: 2

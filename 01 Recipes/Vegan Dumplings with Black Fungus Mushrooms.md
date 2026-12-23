@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/vegan-dumplings/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Vegan Dumplings met Boomoorpaddestoelen]]"
 main_ingredient: paddenstoelen
 method: stomen
 time_total: 120

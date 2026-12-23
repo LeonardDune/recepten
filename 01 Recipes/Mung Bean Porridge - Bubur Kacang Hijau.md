@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/bubur-kacang-hijau-mung-bean-porridge/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: nagerecht
+dubbel_van: "[[Mungbonen Pap – Bubur Kacang Hijau]]"
 main_ingredient: peulvruchten
 method: stoven
 time_total: 720

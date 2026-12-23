@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/hoisin-sauce/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Hoisinsaus]]"
 main_ingredient: pepers
 method: stoven
 time_total: 30

@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: cake en gebak
+dubbel_van: "[[Bika Ambon - Glutenvrije Tapiocacake]]"
 main_ingredient: bloem en deeg
 method: oven
 servings: 8

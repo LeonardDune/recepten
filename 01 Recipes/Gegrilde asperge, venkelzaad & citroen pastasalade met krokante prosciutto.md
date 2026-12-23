@@ -4,6 +4,7 @@ source:
 date_added: 2026-06-01
 cuisine: [italiaans]
 course: hoofdgerecht
+dubbel_van: "[[Gegrilde asperges, venkelzaad & citroen pastasalade met krokante prosciutto]]"
 main_ingredient: pasta
 method: koken
 servings: 4

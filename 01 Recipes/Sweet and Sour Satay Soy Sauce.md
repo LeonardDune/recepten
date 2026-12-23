@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sweet-and-sour-satay-soy-sauce/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Zoet-Zure Ketjapsaus]]"
 main_ingredient: groente
 method: koud bereid
 time_total: 25

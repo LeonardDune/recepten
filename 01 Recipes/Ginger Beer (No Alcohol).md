@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/ginger-beer/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: drankje
+dubbel_van: "[[Zelf gemberbier maken (geen alcohol)]]"
 main_ingredient: fruit
 method: koken
 time_total: 720

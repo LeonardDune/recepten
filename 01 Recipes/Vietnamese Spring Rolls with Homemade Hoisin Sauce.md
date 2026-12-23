@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/vietnamese-spring-rolls/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Vietnamese loempia's (Spring Rolls) met zelfgemaakte hoisinsaus]]"
 main_ingredient: rund
 method: bakken
 time_total: 35

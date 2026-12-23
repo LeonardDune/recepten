@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/fried-rice-from-suriname/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Surinaamse Nasi Goreng]]"
 main_ingredient: rijst
 method: wokken
 time_total: 35

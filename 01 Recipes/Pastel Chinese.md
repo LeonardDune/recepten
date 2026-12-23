@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/pastel-chinese/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Pastei - Indonesisch-Chinees versie]]"
 main_ingredient: varken
 method: oven
 time_total: 50

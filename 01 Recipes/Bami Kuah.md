@@ -5,6 +5,7 @@ source:
 date_added: 2026-04-25
 cuisine: indonesisch
 course: voorgerecht
+dubbel_van: "[[Bami Koeah]]"
 main_ingredient: noedels
 method: wokken
 servings: 4

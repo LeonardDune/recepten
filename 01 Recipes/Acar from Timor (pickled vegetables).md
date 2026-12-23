@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: bijgerecht
+dubbel_van: "[[Timorees Zuur (Atjar Timor)]]"
 main_ingredient: groente
 method: stoven
 servings: 4

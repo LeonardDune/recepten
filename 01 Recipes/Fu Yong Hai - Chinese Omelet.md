@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/fu-yong-hai-chinese-omelet/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Foe Joeng Hay - Chinese Gevulde Omelet]]"
 main_ingredient: ei
 method: stoven
 time_total: 40

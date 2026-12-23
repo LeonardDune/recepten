@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/frikadel-with-fish/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Frikadel van Makreel]]"
 main_ingredient: vis
 method: oven
 time_total: 45

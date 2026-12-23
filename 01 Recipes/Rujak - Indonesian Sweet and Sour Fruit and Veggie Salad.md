@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/rudjak/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+dubbel_van: "[[Roedjak Manis]]"
 main_ingredient: groente
 method: bakken
 time_total: 30

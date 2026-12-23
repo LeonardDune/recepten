@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/pandan-sponge-cake/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: cake en gebak
+dubbel_van: "[[Pandan Sponscake]]"
 main_ingredient: bloem en deeg
 method: oven
 time_total: 70

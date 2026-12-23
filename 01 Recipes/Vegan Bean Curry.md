@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/vegan-bean-curry/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Bonencurry (veganistisch)]]"
 main_ingredient: peulvruchten
 method: stoven
 time_total: 55

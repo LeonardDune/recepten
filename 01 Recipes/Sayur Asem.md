@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/103-sayur-asem-summer-recipe/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Sajoer Asem]]"
 main_ingredient: groente
 method: koken
 time_total: 30

@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/209-fish-fingers-soy-sauce/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Indische lekkerbekjes in ketjapsaus]]"
 main_ingredient: vis
 method: bakken
 time_total: 25

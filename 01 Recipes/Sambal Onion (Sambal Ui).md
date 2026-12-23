@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-onion/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Sambal Ui]]"
 main_ingredient: groente
 method: koud bereid
 time_total: 10

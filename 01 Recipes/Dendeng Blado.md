@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Dendeng Blado - Authentiek West-Sumatraanse Padang Rundvlees]]"
 main_ingredient: rund
 method: stoven
 servings: 4

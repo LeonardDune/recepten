@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/rawon-surabaya/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: voorgerecht
+dubbel_van: "[[Rawon Soerabaja]]"
 main_ingredient: rund
 method: stoven
 time_total: 220

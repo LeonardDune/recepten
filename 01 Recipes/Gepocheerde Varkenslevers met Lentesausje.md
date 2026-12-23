@@ -5,6 +5,7 @@ date_added: 2026-06-07
 status: processed
 cuisine: chinees
 course: hoofdgerecht
+dubbel_van: "[[Gepocheerde Varkenslevertjes met Lente-uitjessaus]]"
 main_ingredient: varken
 method: wokken
 servings: 2

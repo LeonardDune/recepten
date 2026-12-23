@@ -5,6 +5,7 @@ date_added: 2026-06-07
 status: processed
 cuisine: internationaal
 course: bijgerecht
+dubbel_van: "[[Sneeuwerwtjessalade met Avocado]]"
 main_ingredient: groente
 method: oven
 servings: 2

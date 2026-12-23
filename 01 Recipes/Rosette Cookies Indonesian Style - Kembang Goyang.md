@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/rosette-cookies-indonesian-style-glutenfree/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: koekjes
+dubbel_van: "[[Rosette Koekjes – Kembang Goyang]]"
 main_ingredient: bloem en deeg
 method: bakken
 time_total: 25

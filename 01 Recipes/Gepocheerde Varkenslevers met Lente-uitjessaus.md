@@ -4,6 +4,7 @@ source: "https://www.chinasichuanfood.com/poached-pork-liver/"
 date_added: 2026-06-12
 cuisine: chinees
 course: hoofdgerecht
+dubbel_van: "[[Gepocheerde Varkenslevertjes met Lente-uitjessaus]]"
 main_ingredient: varken
 method: stoven
 servings: 2

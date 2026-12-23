@@ -5,6 +5,7 @@ date_added: 2026-05-16
 status: processed
 cuisine: italiaans
 course: hoofdgerecht
+dubbel_van: "[[Kalfsvlees Marsala met Paddenstoelen]]"
 main_ingredient: rund
 method: bakken
 servings: 4

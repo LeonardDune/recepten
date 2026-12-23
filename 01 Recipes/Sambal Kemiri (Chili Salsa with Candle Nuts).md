@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-with-kemiri-nuts-chili-salsa-with-candle-
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Sambal Kemiri]]"
 main_ingredient: pepers
 method: koud bereid
 time_total: 10

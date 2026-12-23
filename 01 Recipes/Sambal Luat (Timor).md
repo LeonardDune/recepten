@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-luat-timor-chili-salsa/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Sambal Loeat (Timor)]]"
 main_ingredient: groente
 method: wokken
 time_total: 25

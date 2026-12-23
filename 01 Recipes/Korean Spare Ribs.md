@@ -21,6 +21,7 @@ tags:
   - course/hoofdgerecht
 cuisine: koreaans
 course: hoofdgerecht
+dubbel_van: "[[Koreaanse spareribs]]"
 main_ingredient: varken
 method: grillen
 servings: 4

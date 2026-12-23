@@ -3,6 +3,7 @@ title: "Mexicaanse Kip Ovenschotel"
 source: "https://www.bbcgoodfood.com/recipes/mexican-chicken-casserole"
 date_added: 2026-05-26
 course: hoofdgerecht
+dubbel_van: "[[Mexicaanse kip ovenschotel]]"
 main_ingredient: kip
 method: oven
 time_total: 55

@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/soto-madoera/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: voorgerecht
+dubbel_van: "[[Soto Madoera]]"
 main_ingredient: kip
 method: stoven
 time_total: 75

@@ -5,6 +5,7 @@ source:
 date_added: 2026-04-25
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Tahoe Isi (vegan)]]"
 main_ingredient: tofu en tempeh
 method: bakken
 servings: 4

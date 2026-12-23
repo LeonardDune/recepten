@@ -190,7 +190,7 @@ def load_recipes() -> tuple[list[dict], dict[str, Path]]:
             fm = parse_frontmatter(content)
 
             course = str(fm.get("course") or "").lower().strip()
-            if course in EXCLUDED_COURSE_TYPES:
+            if course in EXCLUDED_COURSE_TYPES or fm.get("dubbel_van"):
                 continue
             # Soep staat als voorgerecht met tag "soep", maar telt hier als hoofdgerecht
             if course == "voorgerecht" and "\n  - soep\n" in content.replace("\r\n", "\n"):

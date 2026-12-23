@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/ongol-ongol-indonesian-mochi/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: nagerecht
+dubbel_van: "[[Ongol Ongol – Indonesische Mochi]]"
 main_ingredient: rijst
 method: stomen
 time_total: 105

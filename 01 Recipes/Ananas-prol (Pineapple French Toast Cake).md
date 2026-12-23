@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: cake en gebak
+dubbel_van: "[[Ananas prol - Indische wentelteefjes met ananas]]"
 main_ingredient: fruit
 method: oven
 servings: 4

@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: bijgerecht
+dubbel_van: "[[Atjar Tahoe]]"
 main_ingredient: tofu en tempeh
 method: stoven
 servings: 4

@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-goreng-quail-eggs/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Sambal Goreng Kwartelei met Sambal Boeboek Kering]]"
 main_ingredient: ei
 method: wokken
 time_total: 20

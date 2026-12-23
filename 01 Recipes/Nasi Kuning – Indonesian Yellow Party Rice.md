@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/nasi-kuning-indonesian-yellow-rice/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Nasi Koening (Gele Rijst)]]"
 main_ingredient: rijst
 method: stomen
 time_total: 60

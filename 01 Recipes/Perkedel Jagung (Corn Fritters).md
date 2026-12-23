@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/perkedel-jagung-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Perkedel Jagung – Maiskoekjes]]"
 main_ingredient: groente
 method: bakken
 time_total: 35

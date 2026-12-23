@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/korean-bibimbap/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Koreaanse Bibimbap met Zalm en Ei]]"
 main_ingredient: vis
 method: wokken
 time_total: 30

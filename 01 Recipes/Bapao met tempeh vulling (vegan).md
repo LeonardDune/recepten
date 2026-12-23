@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
 course: hapje
+dubbel_van: "[[Bapao met tempé-vulling (veganistisch)]]"
 main_ingredient: tofu en tempeh
 method: stomen
 servings: 4

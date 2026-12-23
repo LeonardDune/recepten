@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/green-chicken/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Groene Kip (Ajam Boemboe Hidjau)]]"
 main_ingredient: kip
 method: koken
 time_total: 60

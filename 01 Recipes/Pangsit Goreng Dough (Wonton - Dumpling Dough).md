@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/pangsit-or-wonton-soup/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: deeg en basis
+dubbel_van: "[[Pangsit Goreng]]"
 main_ingredient: bloem en deeg
 method: bakken
 time_total: 55

@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: bijgerecht
+dubbel_van: "[[Atjar Biet - Zoet-Zuur van gekookte Bietjes]]"
 main_ingredient: groente
 method: stoven
 servings: 4

@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/homemade-yogurt/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: deeg en basis
+dubbel_van: "[[Zelf yoghurt maken met machine]]"
 main_ingredient: zuivel
 method: koken
 time_total: 645

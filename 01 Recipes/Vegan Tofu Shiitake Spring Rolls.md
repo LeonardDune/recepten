@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/vegan-tofu-shiitake-springroll/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Tahoe Shiitake Loempia]]"
 main_ingredient: tofu en tempeh
 method: frituren
 time_total: 55

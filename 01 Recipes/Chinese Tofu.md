@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
 course: hoofdgerecht
+dubbel_van: "[[Chinese Tahoe (Indo-Chinees)]]"
 main_ingredient: tofu en tempeh
 method: bakken
 servings: 4

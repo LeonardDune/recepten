@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/plum-sauce/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Pruimensaus]]"
 main_ingredient: groente
 method: stoven
 time_total: 50

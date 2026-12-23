@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/ulang-ulang-ambon/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+dubbel_van: "[[Oelang-Oelang (Ambon)]]"
 main_ingredient: groente
 method: koud bereid
 time_total: 20

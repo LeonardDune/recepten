@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/indonesian-pasties-pastel-goreng/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Indische pasteitjes – pastel goreng]]"
 main_ingredient: gehakt
 method: frituren
 time_total: 95

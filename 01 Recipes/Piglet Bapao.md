@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/piglet-bapao/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Varkentje Rund Bapao - Zelfgemaakte Stoombroodjes met Gehaktvulling]]"
 main_ingredient: gehakt
 method: stomen
 time_total: 25

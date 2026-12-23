@@ -4,6 +4,7 @@ source: ""
 date_added: 2026-06-28
 cuisine: libanees
 course: bijgerecht
+dubbel_van: "[[Batata Harra (Libanese Pittige Aardappelen)]]"
 main_ingredient: aardappel
 method: oven
 servings: 4

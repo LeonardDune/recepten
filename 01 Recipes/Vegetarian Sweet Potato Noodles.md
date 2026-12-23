@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/vegetarian-sweet-potato-noodles/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Vegetarische zoete aardappel bami]]"
 main_ingredient: noedels
 method: stoven
 time_total: 25

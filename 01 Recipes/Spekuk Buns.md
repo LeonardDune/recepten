@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/spekuk-buns/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: cake en gebak
+dubbel_van: "[[Spekkoek Bolletjes - Noorse broodjes op z'n Indisch]]"
 main_ingredient: bloem en deeg
 method: oven
 time_total: 135

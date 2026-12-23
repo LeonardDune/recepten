@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: cake en gebak
+dubbel_van: "[[Awuk Awuk – Indonesische Kleefrijst Cake]]"
 main_ingredient: rijst
 method: stomen
 servings: 4

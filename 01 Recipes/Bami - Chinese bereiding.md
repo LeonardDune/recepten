@@ -5,6 +5,7 @@ source: "https://pisangsusu.com/bami-chinese-bereiding/"
 date_added: 2026-04-25
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Bami (Chinese bereiding)]]"
 main_ingredient: varken
 method: stoven
 servings: 4

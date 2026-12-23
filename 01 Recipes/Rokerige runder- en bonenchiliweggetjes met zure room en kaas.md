@@ -4,6 +4,7 @@ source:
 date_added: 2026-06-16
 cuisine: internationaal
 course: ontbijt en lunch
+dubbel_van: "[[Rokerige runder- en bonen chili pasteitjes met zure room en kaas]]"
 main_ingredient: rund
 method: oven
 servings: 12

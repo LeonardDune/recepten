@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-goreng-udang-petai/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Sambal Goreng Udang Peteh - Garnalen met Petehbonen]]"
 main_ingredient: garnalen
 method: stoven
 time_total: 35

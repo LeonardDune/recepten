@@ -5,6 +5,7 @@ source: "https://pisangsusu.com/magadip-madoerees-gerecht/"
 date_added: 2026-04-25
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Magadip (Madoerees gerecht)]]"
 main_ingredient: lam
 method: stoven
 servings: 4

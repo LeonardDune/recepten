@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: westers
 course: koekjes
+dubbel_van: "[[Sambal Pepernoten]]"
 main_ingredient: bloem en deeg
 method: oven
 servings: 30

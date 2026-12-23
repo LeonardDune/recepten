@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/stir-fry-spicy-kale-sambal-goreng-tumis-kale/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Sambal Goreng Toemis Boerenkool]]"
 main_ingredient: groente
 method: wokken
 time_total: 30

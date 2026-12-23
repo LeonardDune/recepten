@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sayur-tumis-with-cabbage/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+dubbel_van: "[[Sajoer Toemis van Kool]]"
 main_ingredient: groente
 method: wokken
 time_total: 15

@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sour-mackerel/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Zure Makreel – Asem Ikan]]"
 main_ingredient: vis
 method: stoven
 time_total: 35

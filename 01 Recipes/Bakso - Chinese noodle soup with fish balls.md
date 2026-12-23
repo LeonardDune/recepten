@@ -5,6 +5,7 @@ source: "https://pisangsusu.com/129-chinese-mie-soep-met-visballetjes-bakso-mie/
 date_added: 2026-04-25
 cuisine: indonesisch
 course: voorgerecht
+dubbel_van: "[[Bakso - Chinese mie soep met visballetjes]]"
 main_ingredient: vis
 method: stoven
 servings: 4

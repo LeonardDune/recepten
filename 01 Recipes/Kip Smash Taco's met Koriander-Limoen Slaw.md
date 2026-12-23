@@ -4,6 +4,7 @@ source: "Isabel Eats"
 date_added: 2026-06-24
 cuisine: mexicaans
 course: hoofdgerecht
+dubbel_van: "[[Kip Smash Taco's met Koriander-Limoen Koolsalade]]"
 main_ingredient: kip
 method: bakken
 servings: 4

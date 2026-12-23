@@ -5,6 +5,7 @@ source: "https://pisangsusu.com/74-sambal-goreng-brown-beans-with-bacon/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Sambal Goreng Bruine Bonen met Spek]]"
 main_ingredient: varken
 method: stoven
 servings: 4

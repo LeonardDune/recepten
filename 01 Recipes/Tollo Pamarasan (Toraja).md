@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/tollo-pamarasan-toraja/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Tollo Pamarasan (Toradja)]]"
 main_ingredient: varken
 method: stoven
 time_total: 120

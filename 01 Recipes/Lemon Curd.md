@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/lemon-curd/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: inmaak
+dubbel_van: "[[Citroencrème (Lemon Curd)]]"
 main_ingredient: fruit
 method: stoven
 time_total: 25

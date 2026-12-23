@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/pandan-meringue/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: cake en gebak
+dubbel_van: "[[Pisang Susu's Draken Pandan Meringue]]"
 main_ingredient: fruit
 method: oven
 time_total: 105

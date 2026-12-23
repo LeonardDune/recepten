@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-lemon/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Sambal Djeroek (Citroen)]]"
 main_ingredient: fruit
 method: koken
 time_total: 30

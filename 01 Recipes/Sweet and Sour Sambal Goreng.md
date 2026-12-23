@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sweet-and-sour-sambal-goreng/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Zoet-zure Sambal Goreng]]"
 main_ingredient: kip
 method: stoven
 time_total: 20

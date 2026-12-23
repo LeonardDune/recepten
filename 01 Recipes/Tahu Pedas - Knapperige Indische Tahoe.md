@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/tahu-pedas/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+dubbel_van: "[[Tahoe Pedas - Knapperige Indische Tahoe]]"
 main_ingredient: tofu en tempeh
 method: bakken
 time_total: 35

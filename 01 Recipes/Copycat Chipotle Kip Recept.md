@@ -4,6 +4,7 @@ source: "https://www.isabeleats.com/chipotle-chicken-recipe/"
 date_added: 2026-06-22
 cuisine: mexicaans
 course: hoofdgerecht
+dubbel_van: "[[Chipotle Kip (Copycat Recept)]]"
 main_ingredient: kip
 method: oven
 servings: 6

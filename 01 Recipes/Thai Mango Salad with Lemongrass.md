@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/mango-salad/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+dubbel_van: "[[Mangosalade met verse Citroengras]]"
 main_ingredient: groente
 method: koud bereid
 time_total: 30

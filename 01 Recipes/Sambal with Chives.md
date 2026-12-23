@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-with-chives/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Sambal Bieslook]]"
 main_ingredient: pepers
 method: koud bereid
 time_total: 10

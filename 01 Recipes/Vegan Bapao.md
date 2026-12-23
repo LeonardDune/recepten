@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/pasar-istimewa/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Vegan Bapao with Tofu Filling]]"
 main_ingredient: bloem en deeg
 method: stomen
 rating:

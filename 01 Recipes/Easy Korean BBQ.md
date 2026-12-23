@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/easy-korean-bbq/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Makkelijke Koreaanse BBQ]]"
 main_ingredient: kip
 method: grillen
 rating:

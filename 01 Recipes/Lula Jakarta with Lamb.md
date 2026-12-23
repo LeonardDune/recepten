@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/177-lula-jakarta/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Loela Djakarta]]"
 main_ingredient: lam
 method: stoven
 time_total: 70

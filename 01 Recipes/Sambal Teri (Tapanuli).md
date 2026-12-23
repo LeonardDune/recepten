@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-teri-tapanuli/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Sambal Teri (Tapanoeli) - Sambal Ansjovis]]"
 main_ingredient: vis
 method: bakken
 time_total: 15

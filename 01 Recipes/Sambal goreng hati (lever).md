@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-goreng-hati-liver/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Sambal Goreng Hati (Lever)]]"
 main_ingredient: vlees
 method: stoven
 time_total: 30

@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/satay-babi/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Saté Babi – Saté van Karbonades]]"
 main_ingredient: varken
 method: grillen
 time_total: 80

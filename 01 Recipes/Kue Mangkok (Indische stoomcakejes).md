@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/video-how-to-make-kue-mangkok/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: cake en gebak
+dubbel_van: "[[Kue Mangkok (zoete stoomcakes)]]"
 main_ingredient: bloem en deeg
 method: stomen
 rating:

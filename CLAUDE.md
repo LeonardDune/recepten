@@ -42,6 +42,8 @@ Elk recept in `01 Recipes/` heeft:
 
 **Categorieën (`course`)**, precies één per recept: voorgerecht, hoofdgerecht, bijgerecht, nagerecht, brood, taart, cake en gebak, koekjes, cocktail, drankje, hapje, ontbijt en lunch, saus, inmaak, deeg en basis. Verzamelartikelen zonder eigen recept krijgen `artikel`. Soep is `voorgerecht` met de extra tag `soep`. In de tag worden spaties koppeltekens: `course/cake-en-gebak`.
 
+**Dubbelen (`dubbel_van`)**: staat een recept er al (ook in een andere taal of met een net andere titel), maak dan geen tweede note. Bestaat de dubbele note al, zet dan `dubbel_van: "[[Naam van het zichtbare recept]]"` in de frontmatter van de dubbele. Die note blijft bestaan, maar is niet zichtbaar in de weekmenu-app, het dashboard en het weekmenuscript.
+
 **Bron:** elke recept-note heeft onder de titel een regel `**Bron:**`, gelijk aan `source`. Website: `[Naam van de site](url naar het originele recept)`. Boek: titel, auteur en pagina. Niet te achterhalen: `source` leeg en `**Bron:** onbekend`. Zet nooit een link neer die niet bij het recept hoort.
 
 Ingrediënten worden als `[[wikilinks]]` geschreven zodat ze linken naar notes in `02 Ingredients/`.

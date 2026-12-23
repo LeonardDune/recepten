@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/nasi-kebuli/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Nasi Keboeli - Gekruide rijst]]"
 main_ingredient: rijst
 method: stomen
 time_total: 25

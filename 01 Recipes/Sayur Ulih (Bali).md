@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sayur-ulih/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Sajoer Oelih (Bali)]]"
 main_ingredient: groente
 method: stoven
 time_total: 25

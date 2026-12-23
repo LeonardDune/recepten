@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/tofu-balls/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Tahoe Balletjes (Perkedel Tahu)]]"
 main_ingredient: tofu en tempeh
 method: stoven
 time_total: 35

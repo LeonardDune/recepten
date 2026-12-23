@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/gulai-ajam/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Goelai van Kip (Gulai Ajam)]]"
 main_ingredient: kip
 method: stoven
 time_total: 35

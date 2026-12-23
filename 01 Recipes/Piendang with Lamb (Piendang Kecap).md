@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/piendang-with-beef-or-mutton-and-soy-sauce-piend
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Piendang van lamsvlees met ketjap (piendang ketjap)]]"
 main_ingredient: lam
 method: stoven
 time_total: 235

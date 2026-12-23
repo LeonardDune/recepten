@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/pickled-tomato-cucumber-chutney/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: inmaak
+dubbel_van: "[[Zuur van Tomaten en Komkommer (Atjar tanpa Tjoeka – Poerwokerto)]]"
 main_ingredient: groente
 method: stoven
 time_total: 45

@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sayur-asem-with-brown-beans/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: voorgerecht
+dubbel_van: "[[Sajoer asem van bruine bonen]]"
 main_ingredient: peulvruchten
 method: stoven
 time_total: 25

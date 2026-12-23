@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/spicy-kecap-sauce-soy-sauce/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Hete Ketjapsaus II]]"
 main_ingredient: groente
 method: bakken
 time_total: 25

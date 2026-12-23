@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-goreng-tofu/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Sambal Goreng Tahoe - Knapperige Gebakken Tahoe in Kruidensaus]]"
 main_ingredient: tofu en tempeh
 method: bakken
 time_total: 85

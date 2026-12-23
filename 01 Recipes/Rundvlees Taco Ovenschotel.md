@@ -4,6 +4,7 @@ source: "https://www.bbcgoodfood.com/recipes/beef-taco-casserole"
 date_added: 2026-05-28
 cuisine: mexicaans
 course: hoofdgerecht
+dubbel_van: "[[Rundergehakt Taco Ovenschotel]]"
 main_ingredient: rund
 method: oven
 servings: 6

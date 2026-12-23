@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sayur-curry-vegan-cabbage-curry/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Sajoer Kerrie met Kool]]"
 main_ingredient: groente
 method: stoven
 time_total: 50

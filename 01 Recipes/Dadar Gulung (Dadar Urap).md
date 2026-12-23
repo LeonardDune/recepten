@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: nagerecht
+dubbel_van: "[[Dadar Goeloeng - Indisch flensje met kokos en Javaanse suiker]]"
 main_ingredient: ei
 method: bakken
 servings: 4

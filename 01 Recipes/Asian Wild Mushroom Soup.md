@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
 course: voorgerecht
+dubbel_van: "[[Aziatische Wilde Paddenstoelensoep]]"
 main_ingredient: paddenstoelen
 method: stoven
 servings: 4

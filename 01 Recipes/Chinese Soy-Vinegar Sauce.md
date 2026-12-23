@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
 course: saus
+dubbel_van: "[[Soja-Azijnsaus (Chinees)]]"
 main_ingredient: specerijen
 method: koken
 servings: 4

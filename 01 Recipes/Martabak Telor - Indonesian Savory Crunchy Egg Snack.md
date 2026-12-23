@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/martabak-telor-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Martabak Telor - Deegpakketjes gevuld met Ei en Gehakt]]"
 main_ingredient: ei
 method: frituren
 time_total: 35

@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/vegan-sambal-peteh/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Veganistische sambal peteh]]"
 main_ingredient: groente
 method: stoven
 time_total: 30

@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/surinamese-roti/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Surinaamse Roti met Kip]]"
 main_ingredient: kip
 method: stoven
 time_total: 55

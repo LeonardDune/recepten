@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/japanese-rice-kayaku-gohan/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Kayaku Gohan - Japanse Rijst]]"
 main_ingredient: rijst
 method: stomen
 time_total: 20

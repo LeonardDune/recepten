@@ -4,6 +4,7 @@ source: ""
 date_added: 2026-06-27
 cuisine: pakistaans
 course: hoofdgerecht
+dubbel_van: "[[Seekh Kebab (Pakistaanse Runderspiesjes)]]"
 main_ingredient: gehakt
 method: grillen
 servings: 4

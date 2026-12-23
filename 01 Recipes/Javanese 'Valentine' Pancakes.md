@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/javanese-pancakes/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: cake en gebak
+dubbel_van: "[[Javaanse flensjes]]"
 main_ingredient: bloem en deeg
 method: bakken
 time_total: 25

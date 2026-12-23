@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-asem-chili-salsa-with-tamarind/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Sambal Asem]]"
 main_ingredient: groente
 method: stoven
 time_total: 25

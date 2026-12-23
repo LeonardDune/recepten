@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/tempeh-fritters-with-noodles-and-petai-beans/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Knapperige Tempé Mie met Petehbonen]]"
 main_ingredient: tofu en tempeh
 method: bakken
 time_total: 30

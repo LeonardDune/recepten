@@ -5,6 +5,7 @@ source: "https://pisangsusu.com/84-serundeng/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: bijgerecht
+dubbel_van: "[[Serundeng - Roasted Coconut]]"
 main_ingredient: kokos
 method: bakken
 servings: 4

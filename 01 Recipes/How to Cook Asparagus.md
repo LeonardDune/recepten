@@ -3,6 +3,7 @@ title: "How to Cook Asparagus"
 source:
 date_added: 2026-05-09
 course: bijgerecht
+dubbel_van: "[[Geroosterde asperges (met alternatieve bereidingswijzen)]]"
 main_ingredient: groente
 method: oven
 time_total: 20

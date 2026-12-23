@@ -4,6 +4,7 @@ source: "https://smittenkitchen.com/2026/06/strawberry-chiffon-shortcake-perfect
 date_added: 2026-06-19
 cuisine: amerikaans
 course: taart
+dubbel_van: "[[Aardbeien Chiffon Shortcake, Geperfectioneerd]]"
 main_ingredient: fruit
 method: oven
 servings: 10-12

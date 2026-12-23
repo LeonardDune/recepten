@@ -18,6 +18,7 @@ tags:
 status: processed
 cuisine: chinees
 course: hoofdgerecht
+dubbel_van: "[[Gebakken Kip in de Pan - Eenvoudig Recept]]"
 main_ingredient: kip
 method: bakken
 servings: 2

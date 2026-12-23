@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/indonesian-omelet/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Indische omelet – Telor Gambuang]]"
 main_ingredient: ei
 method: bakken
 time_total: 25

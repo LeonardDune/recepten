@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/pepesan-indonesian/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Pepesan - Gestoomde Vis in Pakjes]]"
 main_ingredient: vis
 method: stomen
 time_total: 55

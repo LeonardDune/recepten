@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/onde-onde-or-sesame-seed-balls/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: nagerecht
+dubbel_van: "[[Onde-Onde (sesamballen)]]"
 main_ingredient: bloem en deeg
 method: frituren
 time_total: 350

@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/masak-kambing-goat-mutton-meat/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Masak Kambing (gekookt geite- of schapevlees)]]"
 main_ingredient: lam
 method: stoven
 time_total: 35

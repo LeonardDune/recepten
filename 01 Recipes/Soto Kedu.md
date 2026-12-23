@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/soto-kedu/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: voorgerecht
+dubbel_van: "[[Soto Kedoe]]"
 main_ingredient: lam
 method: stoven
 time_total: 70

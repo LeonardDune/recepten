@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: aziatisch
 course: deeg en basis
+dubbel_van: "[[Dumpling Deeg]]"
 main_ingredient: bloem en deeg
 method: stomen
 servings: 20

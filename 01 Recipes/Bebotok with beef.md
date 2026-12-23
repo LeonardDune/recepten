@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Bebotok van Rundergehakt]]"
 main_ingredient: rund
 method: stomen
 servings: 4

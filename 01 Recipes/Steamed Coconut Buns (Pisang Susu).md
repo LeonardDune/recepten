@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/steamed-coconut-buns/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: cake en gebak
+dubbel_van: "[[Gestoomde kokosbroodjes]]"
 main_ingredient: fruit
 method: stomen
 time_total: 25

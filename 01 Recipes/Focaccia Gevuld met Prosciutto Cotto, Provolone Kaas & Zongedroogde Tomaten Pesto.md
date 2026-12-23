@@ -4,6 +4,7 @@ source: "https://italianfoodforever.com/2026/06/focaccia-stuffed-with-prosciutto
 date_added: 2026-06-12
 cuisine: italiaans
 course: brood
+dubbel_van: "[[Gevulde Focaccia met Prosciutto Cotto, Provolone Kaas & Zongedroogde Tomaten Pesto]]"
 main_ingredient: varken
 method: oven
 servings: 8

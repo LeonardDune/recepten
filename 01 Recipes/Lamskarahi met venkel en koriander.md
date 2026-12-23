@@ -4,6 +4,7 @@ source: ""
 date_added: 2026-06-24
 cuisine: pakistaans
 course: hoofdgerecht
+dubbel_van: "[[Lams Karahi met Venkel en Koriander]]"
 main_ingredient: lam
 method: bakken
 servings: 4

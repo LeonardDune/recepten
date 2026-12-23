@@ -5,6 +5,7 @@ source:
 date_added: 2026-04-25
 cuisine: indonesisch
 course: cake en gebak
+dubbel_van: "[[Pandan Kerstboom]]"
 main_ingredient: bloem en deeg
 method: oven
 servings: 4

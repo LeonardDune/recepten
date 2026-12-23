@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: cake en gebak
+dubbel_van: "[[Bananencake – Kue Pisang]]"
 main_ingredient: fruit
 method: bakken
 servings: 8

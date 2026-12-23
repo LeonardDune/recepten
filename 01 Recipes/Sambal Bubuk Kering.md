@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-bubuk-kering/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Sambal Droge Garnalen - Sambal Boeboek Kering]]"
 main_ingredient: garnalen
 method: wokken
 time_total: 20

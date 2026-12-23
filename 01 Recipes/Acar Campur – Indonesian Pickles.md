@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: bijgerecht
+dubbel_van: "[[Atjar Tjampoer - Indisch zuur van groenten]]"
 main_ingredient: groente
 method: koken
 servings: 8

@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/106-sajur-asem-with-tomato-tahu-and-shrimps/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: voorgerecht
+dubbel_van: "[[Sajur Asem met tomaat, tofu en garnalen]]"
 main_ingredient: garnalen
 method: stoven
 time_total: 35

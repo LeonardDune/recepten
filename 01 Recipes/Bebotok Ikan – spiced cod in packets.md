@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Gekruide Vis in Pakjes (Bebotok Ikan)]]"
 main_ingredient: vis
 method: oven
 servings: 4

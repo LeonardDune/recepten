@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/simple-sweet-and-sour-sauce-with-tomatoes/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Eenvoudige zoet-zure saus van verse tomaten]]"
 main_ingredient: groente
 method: koud bereid
 time_total: 15

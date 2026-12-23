@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-kelapa-jagung/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Sambal Kokos en Mais - Sambal Kelapa Djagoeng]]"
 main_ingredient: groente
 method: koud bereid
 time_total: 15

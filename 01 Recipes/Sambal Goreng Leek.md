@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-goreng-leek/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+dubbel_van: "[[Sambal Goreng Prei]]"
 main_ingredient: groente
 method: stoven
 time_total: 25

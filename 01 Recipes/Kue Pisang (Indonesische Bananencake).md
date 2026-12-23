@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/video-how-to-make-kue-pisang/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: cake en gebak
+dubbel_van: "[[Bananencake – Kue Pisang]]"
 main_ingredient: fruit
 rating:
 tried: false

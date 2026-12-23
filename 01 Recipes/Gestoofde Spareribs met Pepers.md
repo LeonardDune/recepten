@@ -5,6 +5,7 @@ date_added: 2026-05-18
 status: processed
 cuisine: chinees
 course: hoofdgerecht
+dubbel_van: "[[Gestoofde Spareribs met Paprika's]]"
 main_ingredient: varken
 method: stoven
 servings: 2

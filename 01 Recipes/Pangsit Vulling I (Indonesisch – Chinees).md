@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/pangsit-vulling-i-indonesisch-chinees/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: deeg en basis
+dubbel_van: "[[Pangsit Vulling I (Indonesisch - Chinees)]]"
 main_ingredient: gehakt
 method: koud bereid
 time_total: 15

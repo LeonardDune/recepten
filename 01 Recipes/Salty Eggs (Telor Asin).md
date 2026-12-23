@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/salty-eggs/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Zoute Eitjes (Telor Asin)]]"
 main_ingredient: ei
 method: koken
 time_total: 40

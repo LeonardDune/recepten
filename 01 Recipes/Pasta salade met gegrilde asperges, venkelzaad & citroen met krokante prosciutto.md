@@ -3,6 +3,7 @@ title: "Pasta salade met gegrilde asperges, venkelzaad & citroen met krokante pr
 source:
 date_added: 2026-06-01
 course: hoofdgerecht
+dubbel_van: "[[Gegrilde asperges, venkelzaad & citroen pastasalade met krokante prosciutto]]"
 main_ingredient: pasta
 method: koken
 time_total: 25

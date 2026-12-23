@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/271-steamed-chicken/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Gestoomde Kip (Manuk Dang — Lombok)]]"
 main_ingredient: kip
 method: stomen
 time_total: 175

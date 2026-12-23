@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/indonesian-cabbage-rolls/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Gevulde Koolrolletjes]]"
 main_ingredient: groente
 method: oven
 time_total: 30

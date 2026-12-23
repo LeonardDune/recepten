@@ -16,6 +16,7 @@ tags:
 status: processed
 cuisine: amerikaans
 course: ontbijt en lunch
+dubbel_van: "[[Kipsalade voor selderijliefhebbers]]"
 main_ingredient: kip
 method: oven
 servings: 4

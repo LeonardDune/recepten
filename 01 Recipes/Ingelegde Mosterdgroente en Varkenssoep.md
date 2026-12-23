@@ -17,6 +17,7 @@ tags:
   - course/voorgerecht
 cuisine: chinees
 course: voorgerecht
+dubbel_van: "[[Soep met ingelegde mosterdgroenten en varkensvlees]]"
 main_ingredient: varken
 method: stoven
 servings: 3

@@ -4,6 +4,7 @@ source: "https://www.bbcgoodfood.com/recipes/how-to-cook-salmon"
 date_added: 2026-05-08
 cuisine: internationaal
 course: hoofdgerecht
+dubbel_van: "[[How to Cook Salmon]]"
 main_ingredient: vis
 method: oven
 time_total: 25

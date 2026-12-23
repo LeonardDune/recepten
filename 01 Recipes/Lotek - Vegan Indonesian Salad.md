@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/lotek-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+dubbel_van: "[[Lotek – Indonesische Salade met Pindadressing]]"
 main_ingredient: groente
 method: koken
 time_total: 35

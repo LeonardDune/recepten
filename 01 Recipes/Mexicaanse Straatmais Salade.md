@@ -16,6 +16,7 @@ tags:
 status: processed
 cuisine: mexicaans
 course: bijgerecht
+dubbel_van: "[[Mexicaanse Straatmaïssalade]]"
 main_ingredient: groente
 method: grillen
 servings: 4

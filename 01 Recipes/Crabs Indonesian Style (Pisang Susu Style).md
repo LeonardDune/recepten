@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Krab à la Pisang Susu]]"
 main_ingredient: schaal- en schelpdieren
 method: koken
 servings: 4

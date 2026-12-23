@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/nasi-gurih/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+dubbel_van: "[[Nasi Goerih]]"
 main_ingredient: rijst
 method: stomen
 time_total: 20

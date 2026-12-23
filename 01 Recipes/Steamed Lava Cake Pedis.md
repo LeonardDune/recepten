@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/steamed-lava-cake-pedis/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: cake en gebak
+dubbel_van: "[[Gestoomde Lava Cake Pedis]]"
 main_ingredient: bloem en deeg
 method: stomen
 time_total: 30

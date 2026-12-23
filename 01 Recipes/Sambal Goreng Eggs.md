@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-goreng-egg/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Sambal Goreng van Ei]]"
 main_ingredient: ei
 method: stoven
 time_total: 55

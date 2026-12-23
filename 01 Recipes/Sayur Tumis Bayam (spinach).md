@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sayur-tumis-bayam-spinach/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Sajoer Toemis Bajam (Indische Spinazie)]]"
 main_ingredient: groente
 method: wokken
 time_total: 25

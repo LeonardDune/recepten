@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/perkedel-jagung-iii-corn-fritters/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Koekjes van Jonge Mais III (van mais uit blik) - Perkedèl Djagung]]"
 main_ingredient: groente
 method: bakken
 time_total: 35

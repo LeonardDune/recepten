@@ -4,6 +4,7 @@ source: "https://italianfoodforever.com/asparagus-salad-with-tomatoes-gorgonzola
 date_added: 2026-05-28
 cuisine: italiaans
 course: bijgerecht
+dubbel_van: "[[Aspergesalade met Tomaten & Gorgonzola]]"
 main_ingredient: groente
 method: koken
 servings: 4

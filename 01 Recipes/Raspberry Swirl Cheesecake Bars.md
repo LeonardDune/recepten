@@ -4,6 +4,7 @@ source: "https://smittenkitchen.com/2026/05/raspberry-swirl-cheesecake-bars/"
 date_added: 2026-05-08
 cuisine: internationaal
 course: taart
+dubbel_van: "[[Frambozenwerveling Cheesecake Repen]]"
 main_ingredient: fruit
 method: oven
 time_total: 85

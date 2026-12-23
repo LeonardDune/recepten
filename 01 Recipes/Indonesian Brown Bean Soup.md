@@ -5,6 +5,7 @@ source: "https://pisangsusu.com/indische-bruine-bonensoep/"
 date_added: 2026-04-25
 cuisine: indonesisch
 course: voorgerecht
+dubbel_van: "[[Indische Bruine Bonensoep]]"
 main_ingredient: peulvruchten
 method: stoven
 servings: 4

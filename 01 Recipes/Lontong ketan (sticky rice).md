@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/lontong-ketan-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+dubbel_van: "[[Lontong ketan (Plakrijst cakes)]]"
 main_ingredient: rijst
 method: stoven
 time_total: 30

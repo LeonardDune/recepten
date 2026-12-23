@@ -5,6 +5,7 @@ source: "https://pisangsusu.com/1-rice-in-steam-pan/"
 date_added: 2026-04-26
 cuisine: indonesisch
 course: deeg en basis
+dubbel_van: "[[Rijst in stoompan (Indonesische stijl)]]"
 main_ingredient: rijst
 method: stomen
 servings: 4

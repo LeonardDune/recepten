@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Ternataanse Kip]]"
 main_ingredient: kip
 method: stoven
 servings: 4

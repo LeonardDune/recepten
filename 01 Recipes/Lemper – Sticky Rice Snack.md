@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/lemper-sticky-rice-snack/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Lemper - klassieke kleefrijstsnack met kip]]"
 main_ingredient: rijst
 method: stomen
 time_total: 145

@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Gestoofde Garnalen (Toemis Oedang)]]"
 main_ingredient: garnalen
 method: wokken
 servings: 4

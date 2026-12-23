@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/simple-sayur-green-beans/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: voorgerecht
+dubbel_van: "[[Eenvoudige Sajoer Boontjes]]"
 main_ingredient: groente
 method: bakken
 time_total: 20

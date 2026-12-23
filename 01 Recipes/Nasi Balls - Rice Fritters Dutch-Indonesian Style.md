@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/nasi-balls-rice-fritters/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Nasischijf Balletjes]]"
 main_ingredient: rijst
 method: frituren
 time_total: 25

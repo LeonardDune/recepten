@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-kelapa-2/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Sambal Kelapa]]"
 main_ingredient: kokos
 method: wokken
 time_total: 25

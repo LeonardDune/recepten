@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/perkedel-udang-shrimp-fritters/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Garnalen balletjes - Perkedel Udang]]"
 main_ingredient: garnalen
 method: bakken
 time_total: 25

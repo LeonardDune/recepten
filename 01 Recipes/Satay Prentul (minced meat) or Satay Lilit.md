@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/satay-prentul-minced-meat-or-satay-lilit/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Saté Prentoel (sate van gehakt) - Saté Lilit]]"
 main_ingredient: gehakt
 method: grillen
 time_total: 40

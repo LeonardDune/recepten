@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/ketoprak-vegan-tofu-salad/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: bijgerecht
+dubbel_van: "[[Ketoprak - Veganistische Indische Salade]]"
 main_ingredient: tofu en tempeh
 method: bakken
 time_total: 35

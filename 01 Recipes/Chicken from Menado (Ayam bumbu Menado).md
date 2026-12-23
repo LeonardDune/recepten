@@ -5,6 +5,7 @@ date_added: 2026-04-27
 status: processed
 cuisine: indonesisch
 course: hoofdgerecht
+dubbel_van: "[[Menadonese kip (Ajam boemboe Menado)]]"
 main_ingredient: kip
 method: koken
 servings: 4

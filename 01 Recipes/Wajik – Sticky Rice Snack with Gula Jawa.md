@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/wajik-stick-rice-snack-with-gula-jawa/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: hapje
+dubbel_van: "[[Wajik – Kleefrijstsnack met Javaanse Suiker]]"
 main_ingredient: rijst
 method: stomen
 time_total: 360

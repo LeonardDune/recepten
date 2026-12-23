@@ -5,6 +5,7 @@ date_added: 2026-05-17
 status: processed
 cuisine: amerikaans
 course: taart
+dubbel_van: "[[Frambozenwerveling Cheesecake Repen]]"
 main_ingredient: fruit
 method: oven
 servings: 16

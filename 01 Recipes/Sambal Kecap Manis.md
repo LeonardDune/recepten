@@ -4,6 +4,7 @@ source: "https://pisangsusu.com/sambal-kecap/"
 date_added: 2026-04-27
 cuisine: indonesisch
 course: saus
+dubbel_van: "[[Sambal Ketjap Manis]]"
 main_ingredient: pepers
 method: bakken
 time_total: 25
