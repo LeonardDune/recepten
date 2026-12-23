@@ -45,16 +45,16 @@ app: weekmenu
 
 **Pasta, granen, bakken**
 
-- [ ] [[pasta]] (500 g)
+- [x] [[pasta]] (500 g)
 
 **Blik, pot, fles**
 
-- [ ] [[rode wijn]] (400 ml)
+- [x] [[rode wijn]] (400 ml)
 - [ ] [[sperziebonen]] (500 g)
 
 **Nog in huis?**
 
 - [ ] [[olijfolie]] (12 el)
-- [ ] [[peper]]
-- [ ] [[plantaardige olie]]
-- [ ] [[zout]]
+- [x] [[peper]]
+- [x] [[plantaardige olie]]
+- [x] [[zout]]
