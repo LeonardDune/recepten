@@ -28,10 +28,10 @@ app: weekmenu
 - [x] [[gele paprika]] (1½)
 - [x] [[knoflook]] (4½ tl + 3 tenen)
 - [ ] [[pruimtomaten]] (865 g)
-- [ ] [[rode peper]]
+- [x] [[rode peper]]
 - [ ] [[rucola]] (500 g)
 - [x] [[ui]] (750 g + 1½)
-- [ ] [[wortel]] (6)
+- [x] [[wortel]] (6)
 
 **Verse kruiden**
 
