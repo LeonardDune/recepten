@@ -17,7 +17,6 @@ app: weekmenu
 
 - [ ] chips
 - [x] spa met smaak
-- [x] spa rood
 - [x] tokkelroom
 
 **Groente, fruit en kruiden**
@@ -45,9 +44,13 @@ app: weekmenu
 
 **Blik, pot, fles**
 
-- [x] [[bier]]
 - [x] [[gepelde tomaten]] (1,5 kg)
+
+**Dranken**
+
+- [x] [[bier]]
 - [x] [[rode wijn]] (600 ml)
+- [x] spa rood
 
 **Nog in huis?**
 

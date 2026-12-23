@@ -82,7 +82,6 @@ app: weekmenu
 - [x] [[honing]] (2 tl)
 - [x] [[ketjap manis]] (2 el)
 - [x] [[kippenbouillon]] (240 ml)
-- [x] [[marsala]] (120 ml)
 - [x] [[mirin]] (4 tl)
 - [x] [[sambal oelek]] (2 tl)
 - [x] [[sesamolie]] (2 tl)
@@ -90,6 +89,10 @@ app: weekmenu
 - [ ] [[tamarinde]] (3 el)
 - [x] [[vissaus]] (4 tl)
 - [x] [[zwarte bonen]] (1)
+
+**Dranken**
+
+- [x] [[marsala]] (120 ml)
 
 **Specerijen**
 
