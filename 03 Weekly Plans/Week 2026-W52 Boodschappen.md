@@ -25,8 +25,8 @@ app: weekmenu
 - [ ] [[aubergine]] (1½)
 - [ ] [[bier]]
 - [ ] [[doperwt]] (2,6 kg)
-- [ ] [[gele paprika]] (1½)
-- [ ] [[knoflook]] (4½ tl + 3 tenen)
+- [x] [[gele paprika]] (1½)
+- [x] [[knoflook]] (4½ tl + 3 tenen)
 - [ ] [[pruimtomaten]] (865 g)
 - [ ] [[rode peper]]
 - [ ] [[rucola]] (500 g)
