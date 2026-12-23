@@ -88,22 +88,22 @@ app: weekmenu
 - [x] [[marsala]] (120 ml)
 - [x] [[mirin]] (4 tl)
 - [x] [[sambal oelek]] (2 tl)
-- [ ] [[sesamolie]] (2 tl)
-- [ ] [[sojasaus]] (2 el)
-- [ ] [[sperziebonen]] (500 g)
-- [ ] [[vissaus]] (4 tl)
-- [ ] [[zwarte bonen]] (1)
+- [x] [[sesamolie]] (2 tl)
+- [x] [[sojasaus]] (2 el)
+- [x] [[sperziebonen]] (500 g)
+- [x] [[vissaus]] (4 tl)
+- [x] [[zwarte bonen]] (1)
 
 **Specerijen**
 
 - [ ] [[chilipoeder]] (2½ tl)
 - [ ] [[djinten]] (3½ tl)
 - [ ] [[gerookte paprikapoeder]] (3 tl)
-- [ ] [[ketoembar]] (3 tl)
-- [ ] [[kurkuma]] (1 tl)
-- [ ] [[mexicaanse oregano]] (1 tl)
-- [ ] [[saffraan]] (1 zakje)
-- [ ] [[sesamzaad]]
+- [x] [[ketoembar]] (3 tl)
+- [x] [[kurkuma]] (1 tl)
+- [x] [[mexicaanse oregano]] (1 tl)
+- [x] [[saffraan]] (1 zakje)
+- [x] [[sesamzaad]]
 
 **Nog in huis?**
 
