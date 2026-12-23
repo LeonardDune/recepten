@@ -27,7 +27,6 @@ app: weekmenu
 - [ ] [[doperwt]] (2,6 kg)
 - [x] [[gele paprika]] (1½)
 - [x] [[knoflook]] (4½ tl + 3 tenen)
-- [x] [[pruimtomaten]] (865 g)
 - [x] [[rode peper]]
 - [x] [[rucola]] (500 g)
 - [x] [[ui]] (750 g + 1½)
@@ -49,6 +48,7 @@ app: weekmenu
 
 **Blik, pot, fles**
 
+- [x] [[gepelde tomaten]] (865 g)
 - [x] [[rode wijn]] (600 ml)
 - [x] [[sperziebonen]] (750 g)
 

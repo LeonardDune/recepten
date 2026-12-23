@@ -1,97 +1,104 @@
 ---
 week: 2026-W26
 date_created: 2026-06-20
+app: weekmenu
 ---
 
-# Boodschappen Week 26
+# Boodschappen Week 26 (22 jun t/m 28 jun)
 
 *Weekplan: [[Week 2026-W26]]*  
-*Recepten: [[Cah Babi I]], [[Doedoeh van Vis]], [[Chicken from Ternate]], [[Sambal Goreng Boontjes (met petéhbonen)]], [[Atjar Biet - Zoet-Zuur van gekookte Bietjes]], [[Coconut Custard Pie with Pandan]], [[Pasta Carbonara met Nduja]], [[Babi Tomaat]], [[Sayur Lodeh with Mixed Vegetables]], [[Sambal Kelapa]], [[Banana Cake – Kue Pisang]]*
+*Recepten: [[Cah Babi I]], [[Doedoeh van Vis]], [[Ternataanse Kip]], [[Sambal Goreng Boontjes (met petéhbonen)]], [[Atjar Biet - Zoet-Zuur van gekookte Bietjes]], [[Coconut Custard Pie with Pandan]], [[Pasta Carbonara met Nduja]], [[Babi Tomaat]], [[Sayur Lodeh with Mixed Vegetables]], [[Sambal Kelapa]], [[Bananencake – Kue Pisang]]*
+
+*Hoeveelheden voor 4 personen.*
 
 ---
 
-**Groenten & Fruit**
+**Zelf toegevoegd**
 
-- [ ] [[aardappel]] (1 groot)
-- [ ] [[tamarinde|asem]] (2 walnootgrote stukken)
-- [ ] [[banaan|bananen]] (400 g)
-- [ ] [[biet|bieten]] (500 g)
-- [ ] [[bloemkool]] (200 g)
-- [ ] [[citroen]] (1 stuk)
-- [ ] [[gember|gemberwortel]] (een stuk)
-- [ ] [[limoen]] (1 stuk)
 - [ ] petéhbonen (naar smaak, optioneel)
-- [ ] prinsessebonen (250 g)
-- [ ] [[sjalot|sjalotten]] (6 stuks)
-- [ ] [[sperziebonen]] (200 g)
-- [ ] [[tomaat|tomaten]] (3-4 stuks)
-- [ ] [[ui|uien]] (groot zakje)
-- [ ] [[gember|verse gember]] (een stuk)
-- [ ] [[wortel|wortelen]] (200 g)
 
-**Vlees & Vis**
+**Groente en fruit**
 
-- [ ] [[guanciale]] of [[pancetta]] (170 g)
-- [ ] [[kip]] (1 heel, 1000-1200 g)
-- [ ] [[makreel]] of [[poon]] (1 kg)
+- [ ] [[aardappel]] (1)
+- [ ] [[bakgember]] (2 el)
+- [ ] [[baking soda]] (1/8 tl)
+- [ ] [[banaan]] (200 g)
+- [ ] [[biet]] (500 g)
+- [ ] [[bloemkool]] (200 g)
+- [ ] [[citroen]] (1)
+- [ ] [[gember]] (3 plakken + 4 + 1 el + 10 g)
+- [ ] [[knoflook]] (16 tenen)
+- [ ] [[limoen]] (2)
+- [ ] [[sereh]] (2 + 1 stengel)
+- [ ] [[sjalot]] (6)
+- [ ] [[stemgember]] (½ el)
+- [ ] [[tamarinde]]
+- [ ] [[tomaat]] (4)
+- [ ] [[ui]] (25 el)
+- [ ] [[wortel]] (200 g)
+
+**Verse kruiden**
+
+- [ ] [[jeruk purut]] (4)
+- [ ] [[peterselie]] (80 ml)
+
+**Vlees en vis**
+
+- [ ] [[guanciale]] (170 g)
+- [ ] [[kip]] (1)
+- [ ] [[makreel]] (1 kg)
 - [ ] [[nduja]] (115 g)
 - [ ] [[schouderkarbonade]] (500 g)
-- [ ] [[varkenskarbonade|varkenskoteletten]] (500 g)
+- [ ] [[varkenskarbonade]] (500 g)
 
-**Zuivel & Eieren**
+**Zuivel en eieren**
 
-- [ ] [[boter]] (50 g)
-- [ ] [[ei|eieren]] (7 stuks)
-- [ ] [[eidooier|eidooiers]] (6 stuks)
-- [ ] [[gecondenseerde melk]] (1 blik, ca. 400 g)
-- [ ] [[pecorino|pecorino romano]] (extra voor serveren)
+- [ ] [[boter]] (16¾ g)
+- [ ] [[ei]] (9)
+- [ ] [[gecondenseerde melk]] (¼ blik)
+- [ ] [[pecorino]] (60 ml)
 
-**Droog & Conserven**
+**Pasta, granen, bakken**
 
-- [ ] [[azijn]] (4 dl)
-- [ ] [[baking soda]]
-- [ ] [[bakpoeder]]
-- [ ] [[bloem]] (300 g)
-- [ ] [[bouillon]]blokje (1 stuk)
-- [ ] [[bucatini]] of [[spaghetti]] (450 g)
-- [ ] [[kokosrasp|geraspte kokos]] (160 g)
-- [ ] [[ketjap manis|kecap manis]]
-- [ ] [[kokosrasp]] (100 g)
-- [ ] [[rijstolie]] (100 ml)
-- [ ] [[santen]] (1 blok)
-- [ ] [[suiker]]
-- [ ] [[tomatenpuree]]
-- [ ] [[vanille-extract]]
-- [ ] [[ketjap manis|zoete ketjap]]
+- [ ] [[bloem]] (140 g)
+- [ ] [[javaanse suiker]] (6 tl)
+- [ ] [[kokosrasp]] (120 g)
+- [ ] [[spaghetti]] (450 g)
 
-**Kruiden & Specerijen**
+**Blik, pot, fles**
 
-- [ ] [[bakgember]]
-- [ ] [[jeruk purut]] (4 stuks)
-- [ ] [[djinten]]
-- [ ] [[gemberpoeder]]
-- [ ] [[gember|gembervocht]]
-- [ ] [[javaanse suiker]]
-- [ ] [[kemirinoten|kemiri]] (8 stuks)
-- [ ] [[kentjoer]]
-- [ ] [[ketoembar]]
-- [ ] [[kurkuma|koenjit]]
-- [ ] [[kruidnagel|kruidnagelen]] (2-3 stuks)
-- [ ] [[laos]]
-- [ ] [[limoensap]]
-- [ ] [[olijfolie]]
-- [ ] [[pandanextract]]
-- [ ] [[peper]]
-- [ ] [[peperkorrels]] (4 stuks)
-- [ ] [[peterselie]] (bosje)
-- [ ] [[salamblad|salamblaadjes]]
-- [ ] [[sambal oelek]]
-- [ ] [[sambal terasi]]
-- [ ] [[sereh]] (2 stengels)
-- [ ] [[tamarinde]]
-- [ ] [[zout]]
+- [ ] [[azijn]] (400 ml)
+- [ ] [[bouillon]] (500 ml)
+- [ ] [[kemirinoten]] (8)
+- [ ] [[ketjap manis]] (5 el)
+- [ ] [[pandanextract]] (¼ tl)
+- [ ] [[petehbonen]]
+- [ ] [[rijstolie]] (50 ml)
+- [ ] [[sambal oelek]] (1 tl)
+- [ ] [[sambal terasi]] (5 tl + 4 el)
+- [ ] [[santen]] (¾ blok)
+- [ ] [[sperziebonen]] (700 g)
+- [ ] [[tomatenpuree]] (1 el)
 
-**Overig**
+**Specerijen**
 
-- [ ] [[kardemomextract]]
-- [ ] [[olie]]
+- [ ] [[bakpoeder]] (¾ tl)
+- [ ] [[djinten]] (½ tl)
+- [ ] [[gemberpoeder]] (4 tl)
+- [ ] [[kardemomextract]] (¼ tl)
+- [ ] [[kentjoer]] (½ tl)
+- [ ] [[ketoembar]] (3 tl)
+- [ ] [[kruidnagel]] (3)
+- [ ] [[kurkuma]] (1 tl)
+- [ ] [[laos]] (5 tl)
+- [ ] [[peperkorrels]] (4)
+- [ ] [[salamblad]] (6)
+- [ ] [[vanille-extract]] (¼ tl)
+
+**Nog in huis?**
+
+- [ ] [[olie]] (20 el)
+- [ ] [[olijfolie]] (2 el)
+- [ ] [[peper]] (1½ tl)
+- [ ] [[suiker]] (1 tl + 40 g)
+- [ ] [[zout]] (¾ tl)

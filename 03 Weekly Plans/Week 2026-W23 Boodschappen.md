@@ -1,136 +1,126 @@
 ---
 week: 2026-W23
 date_created: 2026-05-26
+app: weekmenu
 ---
 
-# Boodschappen Week 23
+# Boodschappen Week 23 (1 jun t/m 7 jun)
 
 *Weekplan: [[Week 2026-W23]]*  
-*Recepten: [[Ajam Kari (Kip Curry)]], [[Atjar Ikan]], [[Chicken Bumbu Bali]], [[Acar Cabbage (Acar Ramping)]], [[Sambal Badjak]], [[Dadar Gulung (Dadar Urap)]], [[Bonencurry (veganistisch)]], [[Kalfsvlees Marsala met Paddenstoelen]], [[Gegrilde Maïs & Courgette Orzo Salade]], [[Coconut Cookie Pie with Stem Ginger]]*
+*Recepten: [[Ajam Kari (Kip Curry)]], [[Atjar Ikan]], [[Chicken Bumbu Bali]], [[Acar Cabbage (Acar Ramping)]], [[Sambal Badjak]], [[Dadar Goeloeng - Indisch flensje met kokos en Javaanse suiker]], [[Bonencurry (veganistisch)]], [[Kalfsvlees Marsala met Paddenstoelen]], [[Gegrilde Maïs & Courgette Orzo Salade]], [[Coconut Cookie Pie with Stem Ginger]]*
+
+*Hoeveelheden voor 4 personen.*
 
 ---
 
-**Groenten & Fruit**
+**Zelf toegevoegd**
 
-- [x] [[basilicum]] (een bosje)
-- [ ] [[sereh|citroengras]] (6 stengels)
-- [x] [[courgette]] (450 g)
-- [x] [[gember]] (een stuk)
-- [x] [[knoflook]] (2 bollen)
-- [x] [[kool]] (200 g)
-- [x] [[komkommer]] (1 stuk)
-- [x] [[koriander]] (2 bosjes)
-- [x] [[laos]] (een stuk)
-- [x] [[lente-ui|lenteuitjes]] (1 bosje)
-- [x] [[limoen]] (2 stuks)
-- [x] [[lombok]] (10 stuks)
-- [x] [[maïs]] (3 kolven)
-- [x] [[munt]] (een bosje)
-- [x] [[peterselie]] (een bosje)
-- [x] [[prei]] (1 stuk)
-- [x] [[rode peper]] (4 stuks)
-- [x] [[rode ui]] (3 stuks)
-- [x] [[tijm]] (een takje)
-- [x] [[tomaat|tomaten]] (2 stuks)
-- [x] [[taugé]] (100 g)
-- [x] [[ui|uien]] (600 g)
-- [x] [[wortel|wortelen]] (200 g)
-- [x] komkommer
-- [ ] edamame
-
----
-
-**Vlees & Vis**
-
-- [x] [[kalfsvlees]] (675 g scaloppini)
-- [x] [[kip]] (1 hele kip, ca. 1200 g)
-- [x] [[kipfilet]] (2 stuks)
-- [ ] [[visfilet]] (500 g zeebaars)
-- [x] kippendij
+- [x] chips
+- [x] shiracha
+- [x] spa rood
 - [x] vleeswaren
-- [x] salade
-
----
-
-**Zuivel & Eieren**
-
-- [x] [[boter]] (2 eetlepels ongezouten)
-- [x] [[ei|eieren]] (5 stuks)
-- [x] [[geitenkaas]] (180 ml kruimels)
-- [x] [[melk]] (3 eetlepels)
-- [x] [[slagroom]] (120 ml)
-- [x] yoghurt
-- [ ] 
-
----
-
-**Droog & Conserven**
-
-- [ ] [[tamarinde|asem]] (tamarinde, 1 potje)
-- [x] [[azijn]] (4 eetlepels)
-- [x] [[bloem]] (naar behoefte)
-- [x] [[frituurolie]]
-- [x] [[kokosrasp|geraspte kokos]] (215 g)
-- [x] [[javaanse suiker|gula jawa]] (250 ml)
-- [x] [[kemirinoten]] (21 stuks)
-- [x] [[kidneybonen]] (1 blik, 400 g)
-- [x] [[kikkererwten]] (1 blik, 400 g)
-- [ ] [[kippenbouillon]] (240 ml)
-- [x] [[kokosmelk]] (1 blik)
-- [ ] [[marsala]] (120 ml)
-- [x] [[olijfolie]] (60 ml)
-- [x] [[olijfolie|extra vierge olijfolie]] (80 ml)
-- [x] [[olie]] (naar behoefte)
-- [x] [[orzo]] (225 g)
-- [x] [[paddenstoel|paddenstoelen]] (225–280 g gemengd)
-- [x] [[javaanse suiker|palmsuiker]]
-- [ ] [[pandanextract]]
-- [x] [[rijstmeel]] (100 g)
-- [x] [[rozensiroop|rozenstroop]]
-- [x] [[santen]] (1 blok)
-- [x] [[stemgember]] (2 eetlepels gekonfijt)
-- [x] [[suiker]] (200 g)
-- [x] [[tomatenpuree]] (1 blik)
-- [x] [[zwarte bonen]] (1 blik, 400 g)
-- [x] Shiracha
-- [x] mayonaise
 - [x] winegums 5 zakken
-- [x] keukenpapier 
+
+**Groente en fruit**
+
+- [x] [[bier]]
+- [ ] [[chilipeper]] (2)
+- [x] [[courgette]] (450 g)
+- [x] [[gember]] (5 + 2 tl + 1 el)
+- [x] [[knoflook]] (19 tenen)
+- [x] [[komkommer]] (½)
+- [x] [[kool]] (200 g)
+- [x] [[lente-ui]] (6)
+- [x] [[limoen]] (4)
+- [x] [[lombok]] (13)
+- [x] [[maïs]] (3)
+- [x] [[paddenstoel]] (280 g)
+- [x] [[prei]] (½)
+- [x] [[rode peper]] (1)
+- [x] [[rode ui]] (200 g + 1)
+- [x] [[sereh]] (5 + 2 stengels)
+- [x] [[sla]]
+- [x] [[stemgember]] (1 el)
+- [ ] [[tamarinde]] (10 g)
+- [x] [[taugé]] (100 g)
+- [x] [[tomaat]] (2)
+- [x] [[ui]] (11 el + 200 g)
+- [x] [[wortel]] (200 g)
+
+**Verse kruiden**
+
+- [x] [[basilicum]] (4 el)
+- [ ] [[jeruk purut]] (5)
+- [x] [[koriander]]
+- [x] [[munt]] (4 el)
+- [x] [[peterselie]] (15 g)
+- [x] [[tijm]] (½ tl)
+
+**Vlees en vis**
+
+- [x] [[kalfsvlees]] (8)
+- [x] [[kip]] (1)
+- [x] [[kipfilet]] (2)
+- [x] [[kippendij]]
+- [ ] [[visfilet]] (500 g)
+
+**Zuivel en eieren**
+
+- [x] [[boter]] (2 el)
+- [x] [[ei]] (3½)
+- [x] [[geitenkaas]] (180 ml)
+- [x] [[kokosmelk]] (450 ml)
+- [x] [[melk]] (1½ el)
+- [x] [[slagroom]] (120 ml)
+- [x] [[yoghurt]]
+
+**Pasta, granen, bakken**
+
+- [x] [[bloem]] (½ el)
+- [x] [[brood]]
+- [x] [[javaanse suiker]] (5 tl + 250 ml)
+- [x] [[kokosrasp]] (160 g)
+- [x] [[orzo]] (225 g)
+- [x] [[rijstmeel]] (100 g)
+
+**Blik, pot, fles**
+
+- [x] [[azijn]] (4 el)
+- [x] [[frituurolie]]
+- [x] [[honing]] (1 el)
+- [x] [[kemirinoten]] (20)
+- [x] [[kidneybonen]] (3)
+- [ ] [[kippenbouillon]] (240 ml)
+- [ ] [[marsala]] (120 ml)
+- [x] [[mayonaise]]
+- [ ] [[pandanextract]]
+- [x] [[rozensiroop]]
+- [x] [[sambal terasi]] (2 tl)
+- [x] [[santen]] (½ blok)
+- [ ] [[sojabonen]]
+- [x] [[terasi]] (1 tl)
+- [x] [[tomatenpuree]] (½ blik)
+
+**Specerijen**
+
+- [x] [[djinten]] (1½ tl)
+- [x] [[gemberpoeder]] (1 tl)
+- [ ] [[kentjoer]] (2)
+- [x] [[ketoembar]] (1½ tl)
+- [x] [[kurkuma]] (1 + 2 tl + 1 el)
+- [x] [[laos]] (1½ + 1 tl + ½ el)
+- [x] [[peperkorrels]] (½ tl)
+
+**Huishouden en verzorging**
+
+- [x] doorzichtig folie
+- [x] keukenpapier
 - [x] wc papier
 
----
+**Nog in huis?**
 
-**Kruiden & Specerijen**
-
-- [ ] [[jeruk purut]] (4–5 blaadjes)
-- [x] [[djinten]] (komijn)
-- [x] [[gemberpoeder]]
-- [x] [[javaanse suiker]]
-- [x] [[djinten]]
-- [ ] [[kentjoer]]
-- [x] [[ketoembar]]
-- [x] [[ketoembar]]
-- [x] [[kurkuma|koenjit]]
-- [x] [[kurkuma]]
-- [x] [[kurkuma]]
-- [x] [[laos|laospoeder]]
-- [x] [[peper]]
-- [x] [[peperkorrels]]
-- [x] [[sambal terasi]]
-- [x] [[santen]] (zie droog)
-- [x] [[sereh]]
-- [x] [[terasi]]
-- [x] [[zout]]
-
----
-
-**Overig**
-
-- [x] [[azijn]] (zie groenten)
-- [x] [[honing]]
-- [x] [[water]]
-- [x] spa rood
-- [x] bier
-- [x] chips
-- [x] brood
-- [x] doorzichtig folie
+- [x] [[olie]] (13 el)
+- [x] [[olijfolie]] (140 ml)
+- [x] [[peper]] (2)
+- [x] [[suiker]] (2 tl + 100 g)
+- [x] [[zout]] (3½ tl)
