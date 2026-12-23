@@ -27,7 +27,7 @@ app: weekmenu
 - [ ] [[doperwt]] (2,6 kg)
 - [x] [[gele paprika]] (1½)
 - [x] [[knoflook]] (4½ tl + 3 tenen)
-- [ ] [[pruimtomaten]] (865 g)
+- [x] [[pruimtomaten]] (865 g)
 - [x] [[rode peper]]
 - [x] [[rucola]] (500 g)
 - [x] [[ui]] (750 g + 1½)
