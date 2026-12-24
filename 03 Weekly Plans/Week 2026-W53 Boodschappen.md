@@ -7,7 +7,7 @@ app: weekmenu
 # Boodschappen Week 53 (28 dec t/m 3 jan)
 
 *Weekplan: [[Week 2026-W53]]*  
-*Recepten: [[Feijoada from East-Timor]], [[Cha Soba Noodles with Shrimps]], [[Lalab with Cucumber and Sambal]], [[Tagliolini met saffraan, citroen en boter]], [[Kalfsvlees Marsala met Paddenstoelen]], [[Gebakken Jonge Erwtjes met Olijfolie en Prosciutto uit Florence]], [[Sperziebonen met Gele Paprika, Tomaten en Rode Peper]], [[Kip Smash Taco's met Koriander-Limoen Koolsalade]], [[Espagueti verde (green spaghetti)]]*
+*Recepten: [[Rode Thaise curry krokante kip taco's]], [[Cha Soba Noodles with Shrimps]], [[Lalab with Cucumber and Sambal]], [[Tagliolini met saffraan, citroen en boter]], [[Kalfsvlees Marsala met Paddenstoelen]], [[Gebakken Jonge Erwtjes met Olijfolie en Prosciutto uit Florence]], [[Sperziebonen met Gele Paprika, Tomaten en Rode Peper]], [[Kip Smash Taco's met Koriander-Limoen Koolsalade]], [[Espagueti verde (green spaghetti)]]*
 
 *Hoeveelheden voor 4 personen.*
 
@@ -16,37 +16,34 @@ app: weekmenu
 **Groente, fruit en kruiden**
 
 - [ ] [[basilicum]]
-- [ ] [[chilipeper]] (2)
+- [ ] [[chilipeper]]
 - [ ] [[citroen]] (1)
 - [ ] [[doperwt]] (1 kg)
 - [ ] [[gele paprika]] (1)
 - [ ] [[jalapeño]] (3)
 - [ ] [[kerstomaatjes]] (10)
-- [ ] [[knoflook]] (10 tenen + 4)
+- [ ] [[knoflook]] (7 tenen + 4)
 - [ ] [[komkommer]] (1)
-- [ ] [[koolsalade mix]] (480 ml)
-- [ ] [[koriander]] (440 ml)
+- [ ] [[koolsalade mix]] (320 g + 480 ml)
+- [ ] [[koriander]] (10 g + 440 ml)
 - [ ] [[lente-ui]] (4)
-- [ ] [[limoen]] (3)
+- [ ] [[limoen]] (2)
 - [ ] [[paddenstoel]] (280 g)
 - [ ] [[peterselie]] (2 el)
 - [ ] [[poblano peper]] (5)
-- [ ] [[rode paprika]] (2)
+- [ ] [[rode paprika]] (1)
 - [ ] [[rode peper]]
-- [ ] [[rode ui]] (1)
-- [ ] [[sinaasappel]] (1)
 - [ ] [[sla]]
 - [ ] [[sperziebonen]] (500 g)
 - [ ] [[tijm]] (½ tl)
 - [ ] [[ui]] (1)
 - [ ] [[witte ui]] (½)
-- [ ] [[zoete aardappel]] (1)
 
 **Vlees en vis**
 
-- [ ] [[chorizo]] (1)
 - [ ] [[garnalen]] (200 g)
 - [ ] [[kalfsvlees]] (8)
+- [ ] [[kipfilet]] (4)
 - [ ] [[kipgehakt]] (450 g)
 - [ ] [[prosciutto]] (2 el)
 
@@ -65,26 +62,27 @@ app: weekmenu
 
 - [ ] [[bloem]]
 - [ ] [[bloemtortilla]] (8)
-- [ ] [[rijst]]
+- [ ] [[panko]] (80 g)
 - [ ] [[sobanoedels]] (1 pak)
 - [ ] [[spaghetti]] (455 g)
 - [ ] [[tagliolini]] (400 g)
+- [ ] [[tortilla's]] (12)
 
 **Blik, pot, fles**
 
 - [ ] [[bouillon]] (240 ml)
 - [ ] [[gepelde tomaten]] (175 g)
-- [ ] [[groentebouillonblokje]] (1)
 - [ ] [[hoisinsaus]] (4 el)
 - [ ] [[honing]] (2 tl)
-- [ ] [[ketjap manis]] (2 el)
 - [ ] [[kippenbouillon]] (240 ml)
+- [ ] [[mayonaise]] (100 ml)
 - [ ] [[mirin]] (4 tl)
+- [ ] [[rode thaise currypasta]] (80 g)
 - [ ] [[sambal oelek]]
 - [ ] [[sesamolie]] (2 tl)
-- [ ] [[sojasaus]] (2 el)
+- [ ] [[sojasaus]]
+- [ ] [[sriracha]] (16 ml)
 - [ ] [[vissaus]] (4 tl)
-- [ ] [[zwarte bonen]] (1)
 
 **Dranken**
 
@@ -92,11 +90,10 @@ app: weekmenu
 
 **Specerijen**
 
-- [ ] [[chilipoeder]] (2½ tl)
-- [ ] [[djinten]] (3½ tl)
-- [ ] [[gerookte paprikapoeder]] (3 tl)
-- [ ] [[ketoembar]] (3 tl)
+- [ ] [[chilipoeder]] (½ tl)
+- [ ] [[djinten]] (1½ tl)
 - [ ] [[mexicaanse oregano]] (1 tl)
+- [ ] [[paprikapoeder]] (2 tl)
 - [ ] [[saffraan]] (1 zakje)
 - [ ] [[sesamzaad]]
 
@@ -104,6 +101,7 @@ app: weekmenu
 
 - [ ] [[olie]] (4 el)
 - [ ] [[olijfolie]] (7 el + 2 tl)
-- [ ] [[peper]] (3 tl)
+- [ ] [[peper]]
+- [ ] [[plantaardige olie]]
 - [ ] [[zonnebloemolie]] (2 el)
 - [ ] [[zout]] (3 tl + 3 el)
