@@ -17,6 +17,7 @@ app: weekmenu
 
 - [ ] chips
 - [ ] chocoladevlokken (1)
+- [ ] mandarijnen
 - [x] tokkelroom
 
 **Groente, fruit en kruiden**
