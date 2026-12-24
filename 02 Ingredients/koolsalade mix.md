@@ -11,6 +11,7 @@ aliases:
   - wortel- en koolsla mix
   - "carrot & cabbage slaw mix"
   - slaw mix
+winkelnaam: koolmix
 ---
 
 ## Eigenschappen
