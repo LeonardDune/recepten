@@ -16,14 +16,8 @@ app: weekmenu
 **Zelf toegevoegd**
 
 - [ ] chips
-- [ ] 0,0 bier
-- [ ] bakpapier
-- [ ] ei
-- [ ] nootmuskaat
-- [ ] sap
-- [ ] vlokken
-- [x] spa met smaak
 - [x] tokkelroom
+- [ ] vlokken
 
 **Groente, fruit en kruiden**
 
@@ -44,6 +38,10 @@ app: weekmenu
 - [x] [[prosciutto]] (3 el)
 - [x] [[schouderlappen]] (1,5 kg)
 
+**Zuivel en eieren**
+
+- [ ] [[ei]]
+
 **Pasta, granen, bakken**
 
 - [x] [[pasta]] (1,5 kg)
@@ -54,9 +52,20 @@ app: weekmenu
 
 **Dranken**
 
+- [ ] 0,0 bier
 - [x] [[bier]]
 - [x] [[rode wijn]] (600 ml)
+- [ ] sap
+- [x] spa met smaak
 - [x] spa rood
+
+**Specerijen**
+
+- [ ] [[nootmuskaat]]
+
+**Huishouden en verzorging**
+
+- [ ] [[bakpapier]]
 
 **Nog in huis?**
 
