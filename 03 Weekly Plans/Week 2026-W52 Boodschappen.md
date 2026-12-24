@@ -16,7 +16,7 @@ app: weekmenu
 **Zelf toegevoegd**
 
 - [ ] chips
-- [ ] 0,0 bier
+- [ ] alcoholvrij bier 0,0
 - [ ] bakpapier
 - [ ] ei
 - [ ] nootmuskaat
