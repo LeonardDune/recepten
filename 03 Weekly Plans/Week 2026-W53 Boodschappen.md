@@ -7,7 +7,7 @@ app: weekmenu
 # Boodschappen Week 53 (28 dec t/m 3 jan)
 
 *Weekplan: [[Week 2026-W53]]*  
-*Recepten: [[Feijoada from East-Timor]], [[Perkedel Aceh (meatballs from Aceh)]], [[Cha Soba Noodles with Shrimps]], [[Lalab with Cucumber and Sambal]], [[Tagliolini met saffraan, citroen en boter]], [[Kalfsvlees Marsala met Paddenstoelen]], [[Gebakken Jonge Erwtjes met Olijfolie en Prosciutto uit Florence]], [[Sperziebonen met Gele Paprika, Tomaten en Rode Peper]], [[Kip Smash Taco's met Koriander-Limoen Koolsalade]], [[Espagueti verde (green spaghetti)]]*
+*Recepten: [[Feijoada from East-Timor]], [[Cha Soba Noodles with Shrimps]], [[Lalab with Cucumber and Sambal]], [[Tagliolini met saffraan, citroen en boter]], [[Kalfsvlees Marsala met Paddenstoelen]], [[Gebakken Jonge Erwtjes met Olijfolie en Prosciutto uit Florence]], [[Sperziebonen met Gele Paprika, Tomaten en Rode Peper]], [[Kip Smash Taco's met Koriander-Limoen Koolsalade]], [[Espagueti verde (green spaghetti)]]*
 
 *Hoeveelheden voor 4 personen.*
 
@@ -22,10 +22,10 @@ app: weekmenu
 - [ ] [[gele paprika]] (1)
 - [ ] [[jalapeño]] (3)
 - [ ] [[kerstomaatjes]] (10)
-- [ ] [[knoflook]] (10 tenen + 7)
+- [ ] [[knoflook]] (10 tenen + 4)
 - [ ] [[komkommer]] (1)
 - [ ] [[koolsalade mix]] (480 ml)
-- [ ] [[koriander]] (1 tl + 440 ml)
+- [ ] [[koriander]] (440 ml)
 - [ ] [[lente-ui]] (4)
 - [ ] [[limoen]] (3)
 - [ ] [[paddenstoel]] (280 g)
@@ -34,12 +34,11 @@ app: weekmenu
 - [ ] [[rode paprika]] (2)
 - [ ] [[rode peper]]
 - [ ] [[rode ui]] (1)
-- [ ] [[sereh]] (1)
 - [ ] [[sinaasappel]] (1)
 - [ ] [[sla]]
 - [ ] [[sperziebonen]] (500 g)
 - [ ] [[tijm]] (½ tl)
-- [ ] [[ui]] (3 el + 1)
+- [ ] [[ui]] (1)
 - [ ] [[witte ui]] (½)
 - [ ] [[zoete aardappel]] (1)
 
@@ -50,7 +49,6 @@ app: weekmenu
 - [ ] [[kalfsvlees]] (8)
 - [ ] [[kipgehakt]] (450 g)
 - [ ] [[prosciutto]] (2 el)
-- [ ] [[rundergehakt]] (500 g)
 
 **Zuivel en eieren**
 
@@ -67,7 +65,6 @@ app: weekmenu
 
 - [ ] [[bloem]]
 - [ ] [[bloemtortilla]] (8)
-- [ ] [[kokosrasp]] (5 el)
 - [ ] [[rijst]]
 - [ ] [[sobanoedels]] (1 pak)
 - [ ] [[spaghetti]] (455 g)
@@ -83,10 +80,9 @@ app: weekmenu
 - [ ] [[ketjap manis]] (2 el)
 - [ ] [[kippenbouillon]] (240 ml)
 - [ ] [[mirin]] (4 tl)
-- [ ] [[sambal oelek]] (2 tl)
+- [ ] [[sambal oelek]]
 - [ ] [[sesamolie]] (2 tl)
 - [ ] [[sojasaus]] (2 el)
-- [ ] [[tamarinde]] (3 el)
 - [ ] [[vissaus]] (4 tl)
 - [ ] [[zwarte bonen]] (1)
 
@@ -100,14 +96,13 @@ app: weekmenu
 - [ ] [[djinten]] (3½ tl)
 - [ ] [[gerookte paprikapoeder]] (3 tl)
 - [ ] [[ketoembar]] (3 tl)
-- [ ] [[kurkuma]] (1 tl)
 - [ ] [[mexicaanse oregano]] (1 tl)
 - [ ] [[saffraan]] (1 zakje)
 - [ ] [[sesamzaad]]
 
 **Nog in huis?**
 
-- [ ] [[olie]] (8 el)
+- [ ] [[olie]] (4 el)
 - [ ] [[olijfolie]] (7 el + 2 tl)
 - [ ] [[peper]] (3 tl)
 - [ ] [[zonnebloemolie]] (2 el)
