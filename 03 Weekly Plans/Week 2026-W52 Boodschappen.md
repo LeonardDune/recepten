@@ -16,7 +16,7 @@ app: weekmenu
 **Zelf toegevoegd**
 
 - [x] chips
-- [ ] chocoladevlokken (1)
+- [x] chocoladevlokken (1)
 - [ ] koffie snelfilter (1 pak)
 - [x] mandarijnen
 - [x] tokkelroom
