@@ -24,7 +24,7 @@ app: weekmenu
 **Groente, fruit en kruiden**
 
 - [x] [[aubergine]] (3)
-- [ ] [[banaan]] (1)
+- [x] [[banaan]] (1)
 - [x] [[bleekselderij]] (6)
 - [ ] [[doperwt]] (2,6 kg)
 - [x] [[gele paprika]] (1½)
