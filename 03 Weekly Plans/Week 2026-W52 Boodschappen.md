@@ -16,8 +16,8 @@ app: weekmenu
 **Zelf toegevoegd**
 
 - [ ] chips
+- [ ] chocoladevlokken (1)
 - [x] tokkelroom
-- [ ] vlokken
 
 **Groente, fruit en kruiden**
 
