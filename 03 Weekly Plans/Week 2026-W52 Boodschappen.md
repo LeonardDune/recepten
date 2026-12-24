@@ -58,7 +58,7 @@ app: weekmenu
 - [ ] 0,0 bier
 - [x] [[bier]]
 - [x] [[rode wijn]] (600 ml)
-- [ ] sap
+- [x] sap
 - [x] spa met smaak
 - [x] spa rood
 
