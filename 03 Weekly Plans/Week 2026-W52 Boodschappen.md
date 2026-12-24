@@ -15,7 +15,7 @@ app: weekmenu
 
 **Zelf toegevoegd**
 
-- [ ] chips
+- [x] chips
 - [ ] chocoladevlokken (1)
 - [ ] koffie snelfilter (1 pak)
 - [x] mandarijnen
@@ -55,7 +55,7 @@ app: weekmenu
 
 **Dranken**
 
-- [ ] 0,0 bier
+- [x] 0,0 bier
 - [x] [[bier]]
 - [x] [[rode wijn]] (600 ml)
 - [x] sap
