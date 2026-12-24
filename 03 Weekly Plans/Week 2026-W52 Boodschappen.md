@@ -16,6 +16,12 @@ app: weekmenu
 **Zelf toegevoegd**
 
 - [ ] chips
+- [ ] 0,0 bier
+- [ ] bakpapier
+- [ ] ei
+- [ ] nootmuskaat
+- [ ] sap
+- [ ] vlokken
 - [x] spa met smaak
 - [x] tokkelroom
 
