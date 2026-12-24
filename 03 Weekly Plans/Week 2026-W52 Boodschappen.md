@@ -7,7 +7,7 @@ app: weekmenu
 # Boodschappen Week 52 (21 dec t/m 27 dec)
 
 *Weekplan: [[Week 2026-W52]]*  
-*Recepten: [[Ajam Kari (Kip Curry)]], [[Auberginesaus met Tomaten en Rode Peper]], [[Rundvlees Gestoofd met Rode Wijn en Groente]], [[Sperziebonen met Gele Paprika, Tomaten en Rode Peper]], [[Gebakken Jonge Erwtjes met Olijfolie en Prosciutto uit Florence]]*
+*Recepten: [[Auberginesaus met Tomaten en Rode Peper]], [[Rundvlees Gestoofd met Rode Wijn en Groente]], [[Sperziebonen met Gele Paprika, Tomaten en Rode Peper]], [[Gebakken Jonge Erwtjes met Olijfolie en Prosciutto uit Florence]]*
 
 *Hoeveelheden voor 4 personen.*
 
@@ -25,20 +25,16 @@ app: weekmenu
 - [x] [[bleekselderij]] (6)
 - [ ] [[doperwt]] (2,6 kg)
 - [x] [[gele paprika]] (1½)
-- [x] [[knoflook]] (5 tenen + 9 tl)
-- [ ] [[koriander]]
-- [ ] [[limoen]] (1)
+- [x] [[knoflook]] (9 tl + 3 tenen)
 - [x] [[peterselie]] (9 el)
 - [x] [[rode peper]]
 - [x] [[rucola]] (500 g)
-- [ ] [[sereh]] (1)
 - [x] [[sperziebonen]] (750 g)
-- [x] [[ui]] (5 el + 750 g + 1½)
+- [x] [[ui]] (750 g + 1½)
 - [x] [[wortel]] (6)
 
 **Vlees en vis**
 
-- [ ] [[kipfilet]] (2)
 - [x] [[prosciutto]] (3 el)
 - [x] [[schouderlappen]] (1,5 kg)
 
@@ -49,7 +45,6 @@ app: weekmenu
 **Blik, pot, fles**
 
 - [x] [[gepelde tomaten]] (1,5 kg)
-- [ ] [[kokosmelk]] (150 ml)
 
 **Dranken**
 
@@ -57,17 +52,9 @@ app: weekmenu
 - [x] [[rode wijn]] (600 ml)
 - [x] spa rood
 
-**Specerijen**
-
-- [ ] [[djinten]] (½ tl)
-- [ ] [[ketoembar]] (1 tl)
-- [ ] [[kurkuma]] (1)
-- [ ] [[laos]] (1½)
-
 **Nog in huis?**
 
-- [ ] [[olie]]
 - [x] [[olijfolie]] (25 el)
-- [x] [[peper]] (2)
+- [x] [[peper]]
 - [x] [[plantaardige olie]]
-- [x] [[zout]] (1 tl)
+- [x] [[zout]]
