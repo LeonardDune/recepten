@@ -43,7 +43,7 @@ app: weekmenu
 
 **Zuivel en eieren**
 
-- [ ] [[ei]]
+- [x] [[ei]]
 
 **Pasta, granen, bakken**
 
@@ -61,10 +61,6 @@ app: weekmenu
 - [x] sap
 - [x] spa met smaak
 - [x] spa rood
-
-**Specerijen**
-
-- [ ] [[nootmuskaat]]
 
 **Huishouden en verzorging**
 
