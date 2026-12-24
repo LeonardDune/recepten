@@ -26,7 +26,7 @@ app: weekmenu
 - [x] [[aubergine]] (3)
 - [x] [[banaan]] (1)
 - [x] [[bleekselderij]] (6)
-- [ ] [[doperwt]] (2,6 kg)
+- [x] [[doperwt]] (2,6 kg)
 - [x] [[gele paprika]] (1½)
 - [x] [[knoflook]] (9 tl + 3 tenen)
 - [x] [[peterselie]] (9 el)
