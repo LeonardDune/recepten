@@ -10,7 +10,6 @@ aliases:
   - large shrimp
   - large shrimps
   - large prawns
-  - king prawns
 ---
 
 ## Eigenschappen
