@@ -7,7 +7,7 @@ app: weekmenu
 # Boodschappen Week 52 (21 dec t/m 27 dec)
 
 *Weekplan: [[Week 2026-W52]]*  
-*Recepten: [[Auberginesaus met Tomaten en Rode Peper]], [[Rundvlees Gestoofd met Rode Wijn en Groente]], [[Sperziebonen met Gele Paprika, Tomaten en Rode Peper]], [[Gebakken Jonge Erwtjes met Olijfolie en Prosciutto uit Florence]]*
+*Recepten: [[Rundvlees Gestoofd met Rode Wijn en Groente]], [[Auberginesaus met Tomaten en Rode Peper]], [[Sperziebonen met Gele Paprika, Tomaten en Rode Peper]], [[Gebakken Jonge Erwtjes met Olijfolie en Prosciutto uit Florence]]*
 
 *Hoeveelheden voor 4 personen.*
 
@@ -23,13 +23,13 @@ app: weekmenu
 
 **Groente, fruit en kruiden**
 
-- [x] [[aubergine]] (3)
+- [x] [[aubergine]] (1½)
 - [x] [[banaan]] (1)
 - [x] [[bleekselderij]] (6)
 - [x] [[doperwt]] (2,6 kg)
 - [x] [[gele paprika]] (1½)
-- [x] [[knoflook]] (9 tl + 3 tenen)
-- [x] [[peterselie]] (9 el)
+- [x] [[knoflook]] (4½ tl + 3 tenen)
+- [x] [[peterselie]] (6 el)
 - [x] [[rode peper]]
 - [x] [[rucola]] (500 g)
 - [x] [[sperziebonen]] (750 g)
@@ -47,11 +47,11 @@ app: weekmenu
 
 **Pasta, granen, bakken**
 
-- [x] [[pasta]] (1,5 kg)
+- [x] [[pasta]] (750 g)
 
 **Blik, pot, fles**
 
-- [x] [[gepelde tomaten]] (1,5 kg)
+- [x] [[gepelde tomaten]] (865 g)
 
 **Dranken**
 
@@ -68,7 +68,7 @@ app: weekmenu
 
 **Nog in huis?**
 
-- [x] [[olijfolie]] (25 el)
+- [x] [[olijfolie]] (18 el)
 - [x] [[peper]]
 - [x] [[plantaardige olie]]
 - [x] [[zout]]

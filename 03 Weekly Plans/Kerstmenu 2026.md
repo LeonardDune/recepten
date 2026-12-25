@@ -14,13 +14,11 @@ personen: 6
 
 ## Menu
 
-**Voorgerecht:** [[Auberginesaus met Tomaten en Rode Peper]]
 **Hoofdgerecht:** [[Rundvlees Gestoofd met Rode Wijn en Groente]]
 **Hoofdgerecht:** [[Auberginesaus met Tomaten en Rode Peper]]
 **Bijgerecht:** [[Sperziebonen met Gele Paprika, Tomaten en Rode Peper]]
 **Bijgerecht:** [[Gebakken Jonge Erwtjes met Olijfolie en Prosciutto uit Florence]]
 
-**Beoordeling Auberginesaus met Tomaten en Rode Peper:** _/5  
 **Beoordeling Rundvlees Gestoofd met Rode Wijn en Groente:** _/5  
 **Beoordeling Auberginesaus met Tomaten en Rode Peper:** _/5  
 **Beoordeling Sperziebonen met Gele Paprika, Tomaten en Rode Peper:** _/5  
