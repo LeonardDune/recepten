@@ -1,6 +1,6 @@
 # Winkelproducten
 
-Bijgehouden door de weekmenu-app. Hier wijzigen heeft geen effect; kies producten in de app.
+Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg: de app stelt een nieuw product voor. Of vul een ander product in, met het nummer erbij. Niet bestellen wijzig je in de app.
 
 | Ingrediënt | Winkel | Product | Maat | Nummer | Keuze |
 |---|---|---|---|---|---|
