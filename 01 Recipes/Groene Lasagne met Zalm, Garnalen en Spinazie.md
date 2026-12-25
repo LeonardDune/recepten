@@ -42,7 +42,7 @@ status: processed
 - ½ tl [[zout]]
 
 ### Vulling
-- 500 g rauwe [[garnalen]], ongepeld
+- 500 g [[rauwe garnalen]], ongepeld
 - 1 l [[volle melk]]
 - 3 [[laurierblad|laurierblaadjes]]
 - 4 takjes [[tijm]]
@@ -66,7 +66,7 @@ status: processed
 ## Bereiding
 1. Verwarm de oven voor op 180 °C.
 2. Maak het deeg volgens [[Groene Spinaziepasta]], met de hoeveelheden uit dit recept. Wikkel in plasticfolie en laat ca. 30 minuten rusten.
-3. Pel de [[garnalen]] en verwijder het darmkanaal. Houd koppen en pantsers apart en rooster de koppen ca. 15 minuten in de oven.
+3. Pel de [[rauwe garnalen|garnalen]] en verwijder het darmkanaal. Houd koppen en pantsers apart en rooster de koppen ca. 15 minuten in de oven.
 4. Verwarm de [[volle melk]] tot vlak onder het kookpunt. Roer de garnalenkoppen erdoor en voeg [[laurierblad|laurier]], [[tijm]], [[peperkorrels|zwarte peperkorrels]] en [[selderij]] toe. Laat ca. 20 minuten op heel laag vuur trekken en zeef de melk.
 5. Verdeel het deeg in tweeën, rol beide delen op een met bloem bestoven werkblad redelijk dun uit en snijd er rechthoeken van 10 x 20 cm uit. Kook de vellen in ca. 5 minuten beetgaar in water met zout en laat ze drogen op een schone theedoek.
 6. Bechamel: smelt de [[boter]] op middelhoog vuur, roer de [[bloem]] erdoor en bak ca. 3 minuten. Schenk de garnalenmelk erbij en roer glad met een garde. Laat ca. 20 minuten op laag vuur staan, af en toe roeren. Breng op smaak met [[tomatenpuree]], [[emmentaler]], 1 el [[citroen]]sap, [[zout]] en [[peper]].

@@ -34,7 +34,7 @@ status: processed
 > Sambal Goreng Udang Peteh is een klassiek Indonesisch gerecht van in sambal gebakken garnalen met petehbonen (stinkbonen). De garnalen blijven super sappig en de petehbonen geven een extreem umami smaak aan het gerecht. Het recept is gebaseerd op een recept van Beb Vuyk, aangevuld met petehbonen, extra garnalen, sojabonen en santen voor een heerlijke bouillon.
 
 ## Ingrediënten
-- 1/2 kg [[garnalen]] (bevroren, rauw)
+- 1/2 kg [[rauwe garnalen|garnalen]] (bevroren, rauw)
 - 3 eetlepels gesneden [[ui|uien]]
 - 1 teentje gesneden [[knoflook]]
 - 1 theelepel [[sambal terasi]] (of 1 theelepel sambal ulek en 1/2 theelepel terasi)
@@ -55,7 +55,7 @@ status: processed
 2. Fruit de pasta in de [[olie]] tot de [[ui|uien]] geel zijn.
 3. Voeg de [[petehbonen]], citroengras, [[jeruk purut]], [[salamblad]] en [[santen]] toe.
 4. Giet een half kopje water erbij, breng aan de kook en laat minimaal 10 minuten sudderen (bij bevroren peteh). [[petehbonen]] uit blik hoeven minder lang te koken.
-5. Voeg de bevroren [[garnalen]] en de asem ([[tamarinde]]) toe en kook op middelhoog vuur, af en toe roerend, tot de [[garnalen]] roze worden.
+5. Voeg de bevroren [[rauwe garnalen|garnalen]] en de asem ([[tamarinde]]) toe en kook op middelhoog vuur, af en toe roerend, tot de [[rauwe garnalen|garnalen]] roze worden.
 6. Voeg de (al gare) [[sojabonen]] toe.
 7. Serveer met (bruine) rijst.
 

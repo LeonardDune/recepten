@@ -34,7 +34,7 @@ status: processed
 > Sambal Goreng Udang Petai is een klassiek Indonesisch gerecht van gebakken garnalen in een pittige chili-saus met petai bonen (stinkbonen). De garnalen blijven heerlijk sappig en de petai bonen geven het gerecht een unieke, intense umami-smaak. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek, aangevuld met extra garnalen, petai bonen, edamame en kokosroom.
 
 ## Ingrediënten
-- 1/2 kg [[garnalen]] (bevroren, rauw en gepeld)
+- 1/2 kg [[rauwe garnalen|garnalen]] (bevroren, rauw en gepeld)
 - 3 eetlepels gesneden ui
 - 1 teentje [[knoflook]], gesneden
 - 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek + 1/2 theelepel trassi)
@@ -56,7 +56,7 @@ status: processed
 2. Fruit de pasta in de [[olie]] tot de uien geel zien.
 3. Voeg de [[petehbonen]], citroengras, [[jeruk purut]] bladeren, [[salamblad]] en [[santen]] toe.
 4. Voeg een half kopje [[water]] toe, breng aan de kook en laat minimaal 10 minuten sudderen (bij gebruik van bevroren [[petehbonen]]).
-5. Voeg de bevroren [[garnalen]] en de [[tamarinde]] toe en kook op middelhoog vuur, af en toe roerend, totdat de [[garnalen]] roze worden.
+5. Voeg de bevroren [[rauwe garnalen|garnalen]] en de [[tamarinde]] toe en kook op middelhoog vuur, af en toe roerend, totdat de [[rauwe garnalen|garnalen]] roze worden.
 6. Voeg de sojabonen toe en serveer.
 
 ## Notities

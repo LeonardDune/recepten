@@ -33,7 +33,7 @@ status: processed
 > Mireng Udang zijn knapperige Indonesische garnalenfritters gemaakt van rijstmeel en geurige kruiden zoals gember, koriander, kurkuma en laos. De fritters zijn van nature glutenvrij, snel klaar en heerlijk als snack of bijgerecht bij witte rijst.
 
 ## Ingrediënten
-- 100 gram [[garnalen]] (vers/rauw)
+- 100 gram [[rauwe garnalen|garnalen]] (vers/rauw)
 - 50 gram [[rijstmeel]]
 - 1 dl [[water]]
 - 2 eetlepels gehakte ui
@@ -48,7 +48,7 @@ status: processed
 1. Wrijf de ui samen met alle kruiden fijn (niet te fijn, zodat er nog wat textuur overblijft).
 2. Meng het [[rijstmeel]] met het [[water]] tot een dun beslag zonder klontjes.
 3. Roer het kruidenmengsel door het beslag.
-4. Snijd de [[garnalen]] indien nodig in kleinere stukken en roer ze door het beslag.
+4. Snijd de [[rauwe garnalen|garnalen]] indien nodig in kleinere stukken en roer ze door het beslag.
 5. Verhit een paar eetlepels [[olie]] in een pan.
 6. Schep per fritter 1 eetlepel beslag in de hete [[olie]].
 7. Bak de fritters goudbruin en knapperig, druk ze halverwege licht aan voor een gelijkmatig resultaat.

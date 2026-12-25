@@ -53,7 +53,7 @@ Ingrediënten worden als `[[wikilinks]]` geschreven zodat ze linken naar notes i
 - Elke notitie in `02 Ingredients/` is één ingrediënt. De bestandsnaam is de hoofdnaam. Andere namen, ook Engelse en andere spellingen, staan in `aliases`.
 - Zoek vóór het schrijven van een recept elk ingrediënt op in `02 Ingredients/`: eerst als bestandsnaam, dan in de `aliases` (`grep -ril "cilantro" "02 Ingredients"`). Gevonden: gebruik `[[hoofdnaam]]` of `[[hoofdnaam|andere tekst]]`. Link nooit naar een synoniem.
 - Maak alleen een nieuwe notitie als er echt niets past. Naam: Nederlands, enkelvoud als dat gewoon is, kleine letters, zonder bereiding ("ui", niet "gesnipperde ui"). Zet de Engelse naam meteen in `aliases`.
-- Houd uit elkaar: chilipoeder en chilipeper, koriander (vers) en ketoembar (gemalen), gember en gemberpoeder. Lombok is iets anders dan rode peper. Rode peper is Spaanse peper. Ketjap zonder toevoeging is ketjap manis. Kokosmeel in een Indonesisch recept is kokosrasp.
+- Houd uit elkaar: chilipoeder en chilipeper, koriander (vers) en ketoembar (gemalen), gember en gemberpoeder. Lombok is iets anders dan rode peper. Rode peper is Spaanse peper. Ketjap zonder toevoeging is ketjap manis. Kokosmeel in een Indonesisch recept is kokosrasp. Garnalen, rauwe garnalen en grote garnalen zijn verschillende producten; garnalen zonder toevoeging zijn Hollandse garnalen.
 - `winkelnaam`: waar de app op zoekt bij de winkel, als dat anders is dan de hoofdnaam (sereh: citroengras).
 - `koop_als` en `koop_per`: wat er gekocht wordt als het uit iets anders komt (limoensap: `koop_als: limoen`, `koop_per: 2 el`). Leegmaken zet het uit.
 - `geen_ingredient: true`: bakpapier en dergelijke. Komt niet op de boodschappenlijst.
