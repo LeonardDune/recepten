@@ -8,6 +8,7 @@ aliases:
   - shrimps
   - prawns
   - garnaal
+winkelnaam: hollandse garnalen
 ---
 
 # Garnalen
