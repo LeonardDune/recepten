@@ -34,7 +34,7 @@ status: processed
 ## Ingrediënten
 - 10 [[loempiavellen|loempiavelletjes]]
 - 150 gram mager [[varkensgehakt]]
-- 100 gram [[garnalen]]
+- 100 gram [[rauwe garnalen|garnalen]]
 - 1 eetlepel gesneden [[prei]]
 - 2 eetlepels [[taugé]]
 - [[sojaolie]]
@@ -43,9 +43,9 @@ status: processed
 - [[olie]] (voor het bakken)
 
 ## Bereiding
-1. Hak de [[garnalen]] zo fijn mogelijk.
+1. Hak de [[rauwe garnalen|garnalen]] zo fijn mogelijk.
 2. Maak 1 eetlepel [[olie]] heet. Roer er het gehakt doorheen. Temper het vuur en bak het vlees 3 minuten.
-3. Voeg de [[garnalen]] toe en bak nog 1 minuut langer.
+3. Voeg de [[rauwe garnalen|garnalen]] toe en bak nog 1 minuut langer.
 4. Doe er de [[prei]] en de [[taugé]] bij en bak opnieuw 1 minuut langer.
 5. Roer er de soya door en laat het mengsel op een zeef afkoelen. Het mag niet te vochtig zijn.
 6. Leg op ieder velletje 1 à 2 eetlepels van de vulling. Sla het velletje dicht en plak het vast met het geklopte ei. Vouw ook de kanten om en plak ze dicht.

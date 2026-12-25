@@ -39,7 +39,7 @@ status: processed
 - 100 grams of carrots
 - 100 grams of leek
 - 2 tablespoons of chopped celery
-- 100 grams of shrimp
+- 100 grams of [[rauwe garnalen|shrimp]]
 - 2 eggs
 - 2 tablespoons of oil
 - 2 tablespoons of chopped onions

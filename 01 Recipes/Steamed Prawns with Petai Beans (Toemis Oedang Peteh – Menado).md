@@ -34,7 +34,7 @@ status: processed
 > Een klassiek Indonesisch gerecht uit Menado waarbij garnalen en petai bonen (stinkbonen) worden samengevoegd in een aromatische kruidenpasta met sambal, galangal en Javaanse suiker. Het gerecht heeft een intense smaak door de petai bonen en wordt traditioneel geserveerd met witte rijst.
 
 ## Ingrediënten
-- 100 gram [[garnalen]]
+- 100 gram [[rauwe garnalen|garnalen]]
 - 5 tot 6 peteh of [[petehbonen]] (vers, gezouten of gedroogd)
 - 1 kop [[water]]
 - 2 eetlepels [[olie]]
@@ -53,7 +53,7 @@ status: processed
 3. Wrijf uien, [[knoflook]], chili, suiker en [[laos]] met [[zout]] samen tot een pasta.
 4. Snijd de [[groene lombok]] in ringen.
 5. Bak de pasta in de [[olie]].
-6. Wanneer de uien geel zijn, voeg de [[garnalen]], de lombok, de peteh bonen en het [[salamblad]] toe.
+6. Wanneer de uien geel zijn, voeg de [[rauwe garnalen|garnalen]], de lombok, de peteh bonen en het [[salamblad]] toe.
 7. Bak alles samen met wat [[water]] en laat het even sudderen.
 
 ## Notities

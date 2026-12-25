@@ -36,7 +36,7 @@ status: processed
 
 ## Ingrediënten
 - 100 gram [[gehakt]]
-- 100 gram fijngehakte [[garnalen]]
+- 100 gram fijngehakte [[rauwe garnalen|garnalen]]
 - 1 eetlepel [[olie]]
 - 4 fijngehakte teentjes [[knoflook]]
 - 1 eetlepel [[oestersaus]]
@@ -45,7 +45,7 @@ status: processed
 - 1/2 theelepel [[peper|zwarte peper]]
 
 ## Bereiding
-1. Snijd de [[garnalen]], [[knoflook]] (4 teentjes) en [[peterselie]] zeer fijn.
+1. Snijd de [[rauwe garnalen|garnalen]], [[knoflook]] (4 teentjes) en [[peterselie]] zeer fijn.
 2. Voeg een eetlepel [[oestersaus]] toe en 1/2 theelepel [[peper|zwarte peper]]. Als je geen [[oestersaus]] hebt, kun je ook Aziatische vissaus gebruiken (gebruik dan 1/2 eetlepel).
 3. Voeg een eetlepel [[sojasaus]] toe. Gebruik Kikkoman voor een hartigere pangsit, of zoete [[sojasaus]] (ketjap ABC) voor een zoetere variant.
 4. Meng alles goed door elkaar.

@@ -43,7 +43,7 @@ status: processed
 - 1/8 blok [[santen]] (kokosroom)
 - [[olie]]
 - 3 dl [[bouillon]]
-- 100 gram [[garnalen]]
+- 100 gram [[rauwe garnalen|garnalen]]
 - 4 hardgekookte [[ei|eieren]]
 - 3 eetlepels gesneden [[prei]]
 - sap van 1 [[citroen]]
@@ -69,7 +69,7 @@ status: processed
 3. Week de [[laksa]] noedels.
 4. Fruit de kruidenpasta tot de uien goudgeel zijn.
 5. Snijd de [[kip]] in stukken en voeg toe aan de pan.
-6. Voeg de [[bouillon]], de gesneden [[prei]], de [[garnalen]], het blok [[santen]] en de [[laksa]] toe.
+6. Voeg de [[bouillon]], de gesneden [[prei]], de [[rauwe garnalen|garnalen]], het blok [[santen]] en de [[laksa]] toe.
 7. Laat het gerecht 15 minuten sudderen.
 8. Maak het gerecht af met 1 eetlepel [[sojasaus]] en [[citroen]]sap.
 9. Serveer met rijst.

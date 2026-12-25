@@ -40,7 +40,7 @@ status: processed
 - 2 eetlepels [[olie]]
 - [[zout]]
 - [[peper]]
-- 200 gram [[garnalen]]
+- 200 gram [[rauwe garnalen|garnalen]]
 - 2 tot 3 plakjes [[spek]]
 - 2 teentjes knoflook
 - het gele deel van 2 preien
@@ -56,7 +56,7 @@ status: processed
 
 ## Bereiding
 1. Maak de [[bouillon]] voor de gembersaus en kook de [[gember|gemberwortel]] hierin gedurende ongeveer 15 minuten.
-2. Bak het [[spek]] in een pan, voeg de gesneden [[knoflook]] en [[prei]] toe en bak mee samen met de [[garnalen]].
+2. Bak het [[spek]] in een pan, voeg de gesneden [[knoflook]] en [[prei]] toe en bak mee samen met de [[rauwe garnalen|garnalen]].
 3. Roer de erwten en de [[tomatenketchup]] erdoor.
 4. Klop de [[ei|eieren]] los met het [[knoflook]]sap, [[zout]] en [[peper]].
 5. Bak de omelet op laag vuur in de [[olie]] aan beide kanten (of alleen aan één kant als de omelet groot en zwaar is).

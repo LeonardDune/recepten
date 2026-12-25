@@ -34,7 +34,7 @@ status: processed
 
 ## Ingrediënten
 - 100 gram [[varkensgehakt]]
-- 100 gram fijn gehakte [[garnalen]]
+- 100 gram fijn gehakte [[rauwe garnalen|garnalen]]
 - 1 eetlepel [[olie]]
 - 4 gesnipperde teentjes [[knoflook]]
 - 1 eetlepel [[oestersaus]]
@@ -43,7 +43,7 @@ status: processed
 - mespuntje [[peper|zwarte peper]]
 
 ## Bereiding
-1. Snij de [[garnalen]], [[knoflook]] en [[peterselie]] fijn.
+1. Snij de [[rauwe garnalen|garnalen]], [[knoflook]] en [[peterselie]] fijn.
 2. Voeg een eetlepel [[sojasaus]] toe (zoute Kikkoman of zoete ketjap manis).
 3. Voeg een eetlepel [[oestersaus]] toe en een mespuntje peper.
 4. Schep alles goed door tot een smeuïge massa.

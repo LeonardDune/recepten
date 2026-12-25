@@ -44,7 +44,7 @@ status: processed
 - [[pindaolie]]
 - 4-5 eetlepels fijngehakte [[kool]]
 - 100 gram [[rundvlees|gehakt rundvlees]]
-- handvol [[garnalen]]
+- handvol [[rauwe garnalen|garnalen]]
 - 8-10 takjes [[zeekraal]] (marsh samphire)
 - 5 cm [[gember]]
 - 2 eetlepels Kikkoman [[sojasaus]]
@@ -55,8 +55,8 @@ status: processed
 1. Meng de [[bloem]] met 1/2 theelepel [[zout]] en voeg het gloeiend hete [[water]] toe. Gebruik eetstokjes om te mengen, want het is te heet voor blote handen.
 2. Kneed het deeg met de handen tot een glanzende, zijdeachtige massa zonder klontjes. Voeg indien nodig nog een of twee eetlepels extra [[water]] toe.
 3. Rol het deeg na 5 minuten kneden tot twee grote worstvormige rollen. Wikkel ze in plasticfolie en laat ze rusten in de koelkast.
-4. Hak alle vullingingrediënten ([[kool]], [[garnalen]], [[zeekraal]] en [[gember]]) zeer fijn.
-5. Meng het gehakt, de [[garnalen]], [[kool]], [[zeekraal]] en [[gember]] met de [[sojasaus]], [[oestersaus]] en [[sesamolie]]. Zet de vulling opzij zodat de smaken kunnen intrekken.
+4. Hak alle vullingingrediënten ([[kool]], [[rauwe garnalen|garnalen]], [[zeekraal]] en [[gember]]) zeer fijn.
+5. Meng het gehakt, de [[rauwe garnalen|garnalen]], [[kool]], [[zeekraal]] en [[gember]] met de [[sojasaus]], [[oestersaus]] en [[sesamolie]]. Zet de vulling opzij zodat de smaken kunnen intrekken.
 6. Snijd het gekoelde deeg in kleine stukjes (elk deegrol in 9 stukjes). Rol elk stukje uit tot een dunne ronde lap met behulp van [[maizena]] om te bestuiven.
 7. Snijd de deeglapjes bij tot ronde vormen met een scherpe rand (bijv. een kom).
 8. Leg een kleine hoeveelheid vulling in het midden van elk deeglapje. Bevochtig de randen met [[water]].

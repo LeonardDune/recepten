@@ -31,7 +31,7 @@ status: processed
 > Knapperige gebakken garnalen balletjes gevuld met een simpele mix van garnalen, aardappel, selderie, knoflook, ei en peper. Een Indonesisch recept (Perkedel Udang) gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten
-- 200 gram gepelde [[garnalen]]
+- 200 gram gepelde [[rauwe garnalen|garnalen]]
 - 1 gekookte [[aardappel]]
 - 1 ei
 - [[olie]]
@@ -41,8 +41,8 @@ status: processed
 - peper
 
 ## Bereiding
-1. Hak de [[garnalen]] fijn.
-2. Vermeng de [[garnalen]] met de fijngemaakte [[aardappel]], ei, [[peper]] en de [[bieslook]] of [[selderij]].
+1. Hak de [[rauwe garnalen|garnalen]] fijn.
+2. Vermeng de [[rauwe garnalen|garnalen]] met de fijngemaakte [[aardappel]], ei, [[peper]] en de [[bieslook]] of [[selderij]].
 3. Vorm er balletjes van ter grootte van flinke soepballetjes.
 4. Rol de balletjes door het [[paneermeel]].
 5. Bak de balletjes in ruim [[olie]] (of boter) tot ze gaar en mooi van kleur zijn.

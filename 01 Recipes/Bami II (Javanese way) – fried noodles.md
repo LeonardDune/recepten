@@ -34,7 +34,7 @@ tags:
 - 1/2 kg [[mie]] (noodles)
 - 400 gram [[kipfilet|kippenvlees]]
 - 2 [[ei|eieren]]
-- 2 eetlepels [[ebi|gedroogde garnalen]] of 50 gram verse [[garnalen]]
+- 2 eetlepels [[ebi|gedroogde garnalen]] of 50 gram verse [[rauwe garnalen|garnalen]]
 - 6 eetlepels [[olie]]
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 3 gesnipperde teentjes [[knoflook]]

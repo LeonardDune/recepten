@@ -31,7 +31,7 @@ status: processed
 > Gestoofde garnalen (Toemis Oedang) is een snel en klassiek Indonesisch gerecht uit Beb Vuyk's Groot Indonesisch Kookboek. De combinatie van tomaat, ui en sambal terasi geeft het gerecht een zoetige en licht pittige smaak, afgerond met verse basilicum.
 
 ## Ingrediënten
-- 200 gram [[garnalen]]
+- 200 gram [[rauwe garnalen|garnalen]]
 - 1 kleine [[tomaat]]
 - 1 dl [[water]]
 - 2 eetlepels [[olie]]
@@ -42,7 +42,7 @@ status: processed
 ## Bereiding
 1. Snijd de [[tomaat]] in plakken.
 2. Meng [[tomaat]], [[ui|uien]] en sambal door elkaar en bak ze op in de [[olie]].
-3. Bak ook even de [[garnalen]] mee.
+3. Bak ook even de [[rauwe garnalen|garnalen]] mee.
 4. Voeg het [[water]] en de [[basilicum]] toe en stoof het gerecht nog even door.
 
 ## Notities

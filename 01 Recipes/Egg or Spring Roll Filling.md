@@ -40,7 +40,7 @@ tags:
 ## Ingrediënten
 - 10 [[loempiavellen]] (recept 538)
 - 150 gram gehakt [[varkensvlees]]
-- 100 gram [[garnalen]]
+- 100 gram [[rauwe garnalen|garnalen]]
 - 1 eetlepel gehakte [[prei]]
 - 2 eetlepels [[taugé]]
 - [[sojaolie]]
@@ -49,9 +49,9 @@ tags:
 - [[olie]] (voor het bakken)
 
 ## Bereiding
-1. Hak de [[garnalen]] zo fijn mogelijk.
+1. Hak de [[rauwe garnalen|garnalen]] zo fijn mogelijk.
 2. Verhit een eetlepel [[olie]] en bak het vlees. Verlaag het vuur en bak het vlees 3 minuten.
-3. Voeg de [[garnalen]] toe en bak nog 1 minuut extra.
+3. Voeg de [[rauwe garnalen|garnalen]] toe en bak nog 1 minuut extra.
 4. Voeg de [[prei]] en [[taugé]] toe en bak nog 1 minuut langer.
 5. Roer sojasaus door het mengsel en laat het afkoelen in een zeef. Het mag niet te vochtig zijn.
 6. Leg op elk vel 1 tot 2 eetlepels vulling. Vouw het vel dicht en plak de zijkanten vast met het geklopte ei. Vouw ook de zijkanten dicht en plak ze vast met het ei.

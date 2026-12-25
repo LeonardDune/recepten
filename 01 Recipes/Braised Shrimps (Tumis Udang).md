@@ -32,7 +32,7 @@ tags:
 > Tumis Udang is een snel Indonesisch gerecht van gestoofde garnalen met tomaat, ui en sambal terasi. Het recept is afkomstig uit Beb Vuyk's Groot Indonesisch Kookboek. De tomaat en ui geven zoetheid aan het gerecht, terwijl de sambal terasi voor pittige diepte zorgt. Heerlijk als bijgerecht.
 
 ## Ingrediënten
-- 200 gram [[garnalen]]
+- 200 gram [[rauwe garnalen|garnalen]]
 - 1 kleine [[tomaat]]
 - 1 kop [[water]]
 - 2 eetlepels [[olie]]
@@ -43,7 +43,7 @@ tags:
 ## Bereiding
 1. Snijd de [[tomaat]] in plakjes.
 2. Meng [[tomaat]], [[ui|uien]] en sambal en bak dit in de [[olie]].
-3. Voeg dan de [[garnalen]] toe.
+3. Voeg dan de [[rauwe garnalen|garnalen]] toe.
 4. Giet het [[water]] met de [[basilicum]] erover.
 5. Laat een tijdje sudderen.
 

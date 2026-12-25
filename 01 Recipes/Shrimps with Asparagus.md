@@ -33,7 +33,7 @@ status: processed
 > A classic Chinese recipe by Beb Vuyk for shrimps with asparagus. The shrimp are marinated in sherry and sautéed with ginger, then combined with asparagus in a soy-sherry sauce thickened with cornstarch. Best made with fresh asparagus during asparagus season in May and June.
 
 ## Ingrediënten
-- 200 grams of shrimps
+- 200 grams of [[rauwe garnalen|shrimps]]
 - 1 can of soup or leftover asparagus with asparagus broth
 - 1 tablespoon of cornstarch
 - 2 tablespoons of oil

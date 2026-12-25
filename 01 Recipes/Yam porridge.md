@@ -41,7 +41,7 @@ tags:
 - 4 eetlepels [[palmolie]]
 - 1 [[ui]], gesnipperd
 - 1 [[madame jeanette]], fijngehakt (heel laten voor minder pit)
-- 20 gram [[rivierkreeft]], gemalen
+- 20 gram [[ebi]], gemalen
 - 70 gram [[tomatenpuree]]
 - 1 kilo [[yam]], geschild en in blokjes
 - 400 gram [[spinazie]], grof gehakt
@@ -55,7 +55,7 @@ tags:
 3. Doe het vlees in een pan met voldoende water en kook op laag vuur circa 1 uur tot bijna gaar en zacht. Bewaar de bouillon.
 4. Verwijder de schil van de yam, snijd in blokjes en was goed.
 5. Verhit de palmolie in een ruime pan en fruit de gesnipperde ui op middelhoog vuur tot goudbruin.
-6. Voeg de crayfish en de madame jeanette toe en bak 1 minuut mee.
+6. Voeg de [[ebi]] en de madame jeanette toe en bak 1 minuut mee.
 7. Voeg de tomatenpuree toe en bak 5 minuten al roerend.
 8. Doe de blokjes yam en het gegaarde lamsvlees in de pan. Giet de bewaarde bouillon erbij en vul aan met water zodat de yam net onder staat.
 9. Voeg het tweede bouillonblokje toe en breng aan de kook. Laat 30 minuten op laag vuur koken.
