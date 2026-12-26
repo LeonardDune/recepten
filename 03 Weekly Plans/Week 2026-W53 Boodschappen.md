@@ -24,5 +24,5 @@ app: weekmenu
 
 **Dranken**
 
-- [ ] [[bier]]
+- [x] [[bier]]
 - [x] sap
