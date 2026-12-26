@@ -15,6 +15,7 @@ app: weekmenu
 
 **Zelf toegevoegd**
 
+- [ ] toast
 - [ ] vla
 
 **Pasta, granen, bakken**
