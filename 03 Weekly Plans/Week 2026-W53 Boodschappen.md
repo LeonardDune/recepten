@@ -20,9 +20,9 @@ app: weekmenu
 
 **Pasta, granen, bakken**
 
-- [ ] [[brood]]
+- [x] [[brood]]
 
 **Dranken**
 
 - [ ] [[bier]]
-- [ ] sap
+- [x] sap
