@@ -40,8 +40,8 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 
 | gerecht | keuken | link | status |
 |---|---|---|---|
-| Harira | marokkaans | zoek op https://tasteofmaroc.com/category/moroccan-food/moroccan-recipes/moroccan-soups/ | open |
-| Ofada stew | nigeriaans | zoek op https://www.myactivekitchen.com/category/nigerian-soup-recipes/ | open |
+| Harira | marokkaans | zoek op https://tasteofmaroc.com/category/moroccan-food/moroccan-recipes/moroccan-soups/ | Harira, Marokkaanse soep met linzen en kikkererwten |
+| Ofada stew | nigeriaans | zoek op https://www.myactivekitchen.com/category/nigerian-soup-recipes/ | Ofada stew, Nigeriaanse stoof van rode paprika |
 | Ecuadoriaanse visceviche | ecuadoriaans | zoek op https://www.laylita.com/recipes/ | open |
 | Kip rfissa | marokkaans | zoek op https://tasteofmaroc.com/category/moroccan-food/moroccan-recipes/moroccan-chicken-and-poultry/ | open |
 | Banga soup | nigeriaans | zoek op https://www.myactivekitchen.com/category/nigerian-soup-recipes/ | open |
