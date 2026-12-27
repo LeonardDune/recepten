@@ -34,7 +34,7 @@ app: weekmenu
 - [ ] [[limoen]] (1)
 - [ ] [[peterselie]]
 - [ ] [[rode paprika]] (½)
-- [ ] [[rode ui]] (1)
+- [x] [[rode ui]] (1)
 - [ ] [[sereh]] (1½)
 - [ ] [[sjalot]] (2¼)
 - [ ] [[tijm]] (2 takjes)
@@ -49,9 +49,9 @@ app: weekmenu
 
 **Zuivel en eieren**
 
-- [ ] [[boter]] (¾ el)
+- [x] [[boter]] (¾ el)
 - [ ] [[cheddar]] (340 g)
-- [ ] [[gezouten boter]] (3 el)
+- [x] [[gezouten boter]] (3 el)
 - [ ] [[parmezaanse kaas]] (85 g)
 
 **Pasta, granen, bakken**
@@ -84,7 +84,7 @@ app: weekmenu
 - [x] [[sambal terasi]] (¾ tl)
 - [ ] [[santen]] (1/11 blok)
 - [x] [[sojasaus]] (3 el)
-- [ ] [[tamarinde]]
+- [x] [[tamarinde]]
 - [ ] [[tomatenpuree]] (½ el)
 
 **Dranken**
@@ -109,8 +109,8 @@ app: weekmenu
 
 **Nog in huis?**
 
-- [ ] [[olie]] (¾ el)
-- [ ] [[olijfolie]] (6 el)
-- [ ] [[peper]] (½ tl)
-- [ ] [[plantaardige olie]] (4½ el + 45 ml)
-- [ ] [[zout]] (¾ tl + 9 g)
+- [x] [[olie]] (¾ el)
+- [x] [[olijfolie]] (6 el)
+- [x] [[peper]] (½ tl)
+- [x] [[plantaardige olie]] (4½ el + 45 ml)
+- [x] [[zout]] (¾ tl + 9 g)
