@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - star anise
+foodex2: A019R
 ---
+
+## Beschrijving
+
+Stervormige specerij met een sterke anijssmaak. Laat hem heel meetrekken.
+
+**Bron:** [FoodEx2 A019R, Star anise fruit](http://data.food.gov.uk/codes/foodtype/id/A019R)
 
 ## Eigenschappen
 

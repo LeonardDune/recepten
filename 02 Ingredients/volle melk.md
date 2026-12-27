@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - whole milk
+foodex2: A02LY
 ---
+
+## Beschrijving
+
+Koemelk met minstens 3,5% vet. Romiger dan halfvol.
+
+**Bron:** [FoodEx2 A02LY, Cow milk, whole](http://data.food.gov.uk/codes/foodtype/id/A02LY)
 
 ## Eigenschappen
 

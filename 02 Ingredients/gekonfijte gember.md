@@ -9,7 +9,14 @@ origin:
 aliases:
   - gekonfijnte gember
   - candied ginger
+foodex2: A01AB
 ---
+
+## Beschrijving
+
+Stukjes gember, gaar gekookt in suiker. Zoet en scherp.
+
+**Bron:** [FoodEx2 A01AB, Ginger roots](http://data.food.gov.uk/codes/foodtype/id/A01AB) (bredere groep)
 
 ## Eigenschappen
 

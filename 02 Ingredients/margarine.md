@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A0F1G
 ---
+
+## Beschrijving
+
+Smeer- en bakvet van vooral plantaardige oliën, als alternatief voor boter.
+
+**Bron:** [FoodEx2 A0F1G, Margarines and similar](http://data.food.gov.uk/codes/foodtype/id/A0F1G)
 
 ## Eigenschappen
 

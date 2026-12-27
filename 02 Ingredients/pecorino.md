@@ -12,7 +12,14 @@ aliases:
   - pecorino romano kaas
   - romano kaas
   - romano cheese
+foodex2: A02ZT
 ---
+
+## Beschrijving
+
+Harde Italiaanse kaas van schapenmelk. Zouter en scherper dan Parmezaanse kaas.
+
+**Bron:** [FoodEx2 A02ZT, Cheese, pecorino romano](http://data.food.gov.uk/codes/foodtype/id/A02ZT) (bredere groep)
 
 ## Eigenschappen
 

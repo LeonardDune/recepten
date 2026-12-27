@@ -9,7 +9,14 @@ origin:
 aliases:
   - cayenne
   - cayenne pepper
+foodex2: A00JB
 ---
+
+## Beschrijving
+
+Heel fijn gemalen gedroogde rode chilipeper. Scherp, met weinig eigen smaak.
+
+**Bron:** [FoodEx2 A00JB, Chili peppers](http://data.food.gov.uk/codes/foodtype/id/A00JB) (bredere groep)
 
 ## Eigenschappen
 

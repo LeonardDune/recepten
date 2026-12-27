@@ -9,7 +9,14 @@ origin:
 aliases:
   - groot rond wit brood
   - white bread
+foodex2: A004Y
 ---
+
+## Beschrijving
+
+Brood van tarwebloem, zonder zemelen.
+
+**Bron:** [FoodEx2 A004Y, Wheat bread and rolls, white (refined flour)](http://data.food.gov.uk/codes/foodtype/id/A004Y) (bredere groep)
 
 ## Eigenschappen
 

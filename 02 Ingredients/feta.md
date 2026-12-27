@@ -10,7 +10,14 @@ aliases:
   - fetakaas
   - feta kaas
   - feta cheese
+foodex2: A02RC
 ---
+
+## Beschrijving
+
+Zoute, kruimelige Griekse kaas van schapenmelk, soms met geitenmelk, gerijpt in pekel.
+
+**Bron:** [FoodEx2 A02RC, Cheese, feta](http://data.food.gov.uk/codes/foodtype/id/A02RC)
 
 ## Eigenschappen
 

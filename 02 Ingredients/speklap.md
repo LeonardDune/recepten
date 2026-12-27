@@ -9,7 +9,14 @@ origin:
 aliases:
   - speklapjes
   - speklappen
+foodex2: A01RG
 ---
+
+## Beschrijving
+
+Doorregen plak van de varkensbuik, vers en ongezouten.
+
+**Bron:** [FoodEx2 A01RG, Pig fresh meat](http://data.food.gov.uk/codes/foodtype/id/A01RG) (bredere groep)
 
 ## Eigenschappen
 

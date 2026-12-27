@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A01GQ
 ---
+
+## Beschrijving
+
+Sappige steenvrucht, zoet met een zure schil.
+
+**Bron:** [FoodEx2 A01GQ, Plums](http://data.food.gov.uk/codes/foodtype/id/A01GQ)
 
 ## Eigenschappen
 

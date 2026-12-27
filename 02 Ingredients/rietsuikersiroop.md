@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - suikerrietstroop
+foodex2: A033R
 ---
+
+## Beschrijving
+
+Vloeibare suiker van rietsuiker en water, voor cocktails en desserts.
+
+**Bron:** [FoodEx2 A033R, Syrups (molasses and other syrups)](http://data.food.gov.uk/codes/foodtype/id/A033R) (bredere groep)
 
 ## Eigenschappen
 

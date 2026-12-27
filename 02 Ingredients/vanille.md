@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A019H
 ---
+
+## Beschrijving
+
+Gedroogde peul van een orchidee met zwarte zaadjes. Zoet en bloemig.
+
+**Bron:** [FoodEx2 A019H, Vanilla](http://data.food.gov.uk/codes/foodtype/id/A019H)
 
 ## Eigenschappen
 

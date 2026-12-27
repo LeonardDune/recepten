@@ -5,9 +5,16 @@ tags:
   - cuisine/indonesisch
 aliases:
   - sambal trassi
+foodex2: A043V
 ---
 
 # Sambal Terasi
+
+## Beschrijving
+
+Pittige sambal met terasi, gefermenteerde garnalenpasta.
+
+**Bron:** [FoodEx2 A043V, Savoury sauces](http://data.food.gov.uk/codes/foodtype/id/A043V) (bredere groep)
 
 Pittige Indonesische chilipasta met trassi (garnalenpasta). Basisingrediënt.
 

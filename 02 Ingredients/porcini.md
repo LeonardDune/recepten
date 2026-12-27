@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00TG
 ---
+
+## Beschrijving
+
+Eekhoorntjesbrood: wilde paddenstoel met een volle, nootachtige smaak. Vaak gedroogd.
+
+**Bron:** [FoodEx2 A00TG, Ceps](http://data.food.gov.uk/codes/foodtype/id/A00TG)
 
 ## Eigenschappen
 

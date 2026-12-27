@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - white balsamic vinegar
+foodex2: A04JG
 ---
+
+## Beschrijving
+
+Lichte, zachte variant van balsamico, die gerechten niet verkleurt.
+
+**Bron:** [FoodEx2 A04JG, Balsamic vinegar and similar](http://data.food.gov.uk/codes/foodtype/id/A04JG) (bredere groep)
 
 ## Eigenschappen
 

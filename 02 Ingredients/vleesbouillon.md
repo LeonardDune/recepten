@@ -9,7 +9,14 @@ origin:
 aliases:
   - vleesboullion
   - vleesbrouillon
+foodex2: A041T
 ---
+
+## Beschrijving
+
+Bouillon getrokken van vlees en botten.
+
+**Bron:** [FoodEx2 A041T, Meat soup](http://data.food.gov.uk/codes/foodtype/id/A041T) (bredere groep)
 
 ## Eigenschappen
 

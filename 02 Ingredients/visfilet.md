@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A026V
 ---
+
+## Beschrijving
+
+Stuk vis zonder graat, vaak ook zonder vel.
+
+**Bron:** [FoodEx2 A026V, Fish (meat)](http://data.food.gov.uk/codes/foodtype/id/A026V) (bredere groep)
 
 ## Eigenschappen
 

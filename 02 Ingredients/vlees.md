@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A0EYH
 ---
+
+## Beschrijving
+
+Verzamelnaam voor het vlees van dieren zoals rund, varken, schaap en kip.
+
+**Bron:** [FoodEx2 A0EYH, Mammals and birds meat](http://data.food.gov.uk/codes/foodtype/id/A0EYH) (bredere groep)
 
 ## Eigenschappen
 

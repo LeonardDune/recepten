@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - coffee creamer
+foodex2: A02ML
 ---
+
+## Beschrijving
+
+Lichte room met minder vet dan slagroom, bedoeld voor in de koffie. Laat zich niet kloppen.
+
+**Bron:** [FoodEx2 A02ML, Cream, plain](http://data.food.gov.uk/codes/foodtype/id/A02ML) (bredere groep)
 
 ## Eigenschappen
 

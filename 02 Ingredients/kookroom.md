@@ -9,7 +9,14 @@ origin:
 aliases:
   - cooking cream
   - light cream
+foodex2: A02ML
 ---
+
+## Beschrijving
+
+Room met minder vet dan slagroom, vaak gebonden, zodat hij in sauzen niet schift.
+
+**Bron:** [FoodEx2 A02ML, Cream, plain](http://data.food.gov.uk/codes/foodtype/id/A02ML) (bredere groep)
 
 ## Eigenschappen
 

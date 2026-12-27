@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - hun kwee flour
+foodex2: A0EZG
 ---
+
+## Beschrijving
+
+Zetmeelrijk meel van mungbonen, voor Indonesische koekjes en puddingen.
+
+**Bron:** [FoodEx2 A0EZG, Legume seeds and primary derivatives thereof](http://data.food.gov.uk/codes/foodtype/id/A0EZG) (bredere groep)
 
 ## Eigenschappen
 

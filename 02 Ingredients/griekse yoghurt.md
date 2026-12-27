@@ -10,7 +10,14 @@ aliases:
   - greek yogurt
   - greek yoghurt
   - greek yogurt to serve
+foodex2: A02NG
 ---
+
+## Beschrijving
+
+Dikke, romige yoghurt waar een deel van de wei uit is gezeefd.
+
+**Bron:** [FoodEx2 A02NG, Yoghurt, cow milk, plain](http://data.food.gov.uk/codes/foodtype/id/A02NG) (bredere groep)
 
 ## Eigenschappen
 

@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - pumpkin
+foodex2: A00KH
 ---
+
+## Beschrijving
+
+Verzamelnaam voor grote vruchtgroenten met zoet, oranje vruchtvlees.
+
+**Bron:** [FoodEx2 A00KH, Pumpkins](http://data.food.gov.uk/codes/foodtype/id/A00KH)
 
 ## Eigenschappen
 

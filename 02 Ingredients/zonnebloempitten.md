@@ -10,7 +10,14 @@ aliases:
   - zonnebloempit
   - zonnebloempitjes
   - sunflower seeds
+foodex2: A015L
 ---
+
+## Beschrijving
+
+Zachte, nootachtige pitten van de zonnebloem, voor brood, salades en granola.
+
+**Bron:** [FoodEx2 A015L, Sunflower seeds](http://data.food.gov.uk/codes/foodtype/id/A015L)
 
 ## Eigenschappen
 

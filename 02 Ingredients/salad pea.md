@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00PX
 ---
+
+## Beschrijving
+
+Zoete jonge erwten of peulen, bedoeld om rauw in salade te eten.
+
+**Bron:** [FoodEx2 A00PX, Peas (with pods) and similar](http://data.food.gov.uk/codes/foodtype/id/A00PX) (bredere groep)
 
 ## Eigenschappen
 

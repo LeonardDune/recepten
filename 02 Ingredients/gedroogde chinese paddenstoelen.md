@@ -10,7 +10,14 @@ aliases:
   - chinese champignons
   - chinese paddenstoelen
   - dried chinese mushrooms
+foodex2: A00TY
 ---
+
+## Beschrijving
+
+Meestal gedroogde shiitake. Vol en hartig; eerst weken in water.
+
+**Bron:** [FoodEx2 A00TY, Dried mushrooms](http://data.food.gov.uk/codes/foodtype/id/A00TY)
 
 ## Eigenschappen
 

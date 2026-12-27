@@ -9,7 +9,14 @@ origin:
 aliases:
   - chipotle pepers
   - chipotle pepper
+foodex2: A019K
 ---
+
+## Beschrijving
+
+Rijpe jalapeño die is gerookt en gedroogd. Rokerig en pittig.
+
+**Bron:** [FoodEx2 A019K, Peppers, dried](http://data.food.gov.uk/codes/foodtype/id/A019K) (bredere groep)
 
 ## Eigenschappen
 

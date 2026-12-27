@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02PE
 ---
+
+## Beschrijving
+
+Ingedikte melk zonder toegevoegde suiker, ook koffiemelk of evaporated milk.
+
+**Bron:** [FoodEx2 A02PE, Milk and dairy concentrate](http://data.food.gov.uk/codes/foodtype/id/A02PE) (bredere groep)
 
 ## Eigenschappen
 

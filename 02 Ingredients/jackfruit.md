@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - nangka
+foodex2: A01LR
 ---
+
+## Beschrijving
+
+Grote tropische vrucht. Rijp is hij zoet; onrijp is hij neutraal en draderig en wordt hij als groente gebruikt.
+
+**Bron:** [FoodEx2 A01LR, Jackfruits](http://data.food.gov.uk/codes/foodtype/id/A01LR)
 
 ## Eigenschappen
 

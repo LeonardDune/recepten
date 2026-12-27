@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A022X
 ---
+
+## Beschrijving
+
+Gezouten en gerookt buikspek van het varken.
+
+**Bron:** [FoodEx2 A022X, Bacon](http://data.food.gov.uk/codes/foodtype/id/A022X) (bredere groep)
 
 ## Eigenschappen
 

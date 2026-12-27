@@ -14,7 +14,14 @@ aliases:
   - geelwortel poeder
   - geelwortel
   - turmeric
+foodex2: A01AC
 ---
+
+## Beschrijving
+
+Gele wortelstok, meestal gemalen, ook geelwortel of koenjit. Aards en licht bitter; geeft een sterke gele kleur.
+
+**Bron:** [FoodEx2 A01AC, Turmeric roots](http://data.food.gov.uk/codes/foodtype/id/A01AC)
 
 ## Eigenschappen
 

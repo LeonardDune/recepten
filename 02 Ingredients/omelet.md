@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - dun gesneden omelet
+foodex2: A03YN
 ---
+
+## Beschrijving
+
+Geklopt ei, plat gebakken in de pan. In Indonesische gerechten vaak in reepjes als garnering.
+
+**Bron:** [FoodEx2 A03YN, Omelette, plain](http://data.food.gov.uk/codes/foodtype/id/A03YN) (bredere groep)
 
 ## Eigenschappen
 

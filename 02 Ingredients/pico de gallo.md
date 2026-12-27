@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A044E
 ---
+
+## Beschrijving
+
+Mexicaanse verse salsa van rauwe tomaat, ui, koriander, limoen en chilipeper.
+
+**Bron:** [FoodEx2 A044E, Vegetables-based cooked sauce](http://data.food.gov.uk/codes/foodtype/id/A044E) (bredere groep)
 
 ## Eigenschappen
 

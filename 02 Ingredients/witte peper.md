@@ -9,7 +9,14 @@ origin:
 aliases:
   - snufjes witte peper
   - white pepper
+foodex2: A019B
 ---
+
+## Beschrijving
+
+Rijpe peperbes zonder schil. Scherp en aards; valt niet op in lichte sauzen.
+
+**Bron:** [FoodEx2 A019B, White pepper](http://data.food.gov.uk/codes/foodtype/id/A019B)
 
 ## Eigenschappen
 

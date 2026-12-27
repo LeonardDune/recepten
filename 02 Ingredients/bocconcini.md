@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02QJ
 ---
+
+## Beschrijving
+
+Kleine bolletjes verse mozzarella.
+
+**Bron:** [FoodEx2 A02QJ, Mozzarella](http://data.food.gov.uk/codes/foodtype/id/A02QJ)
 
 ## Eigenschappen
 

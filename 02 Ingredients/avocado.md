@@ -9,7 +9,14 @@ origin:
 aliases:
   - "avocado's"
   - avocados
+foodex2: A01LB
 ---
+
+## Beschrijving
+
+Vrucht met zacht, vet en mild vruchtvlees. Rijp als hij meegeeft bij lichte druk.
+
+**Bron:** [FoodEx2 A01LB, Avocados](http://data.food.gov.uk/codes/foodtype/id/A01LB)
 
 ## Eigenschappen
 

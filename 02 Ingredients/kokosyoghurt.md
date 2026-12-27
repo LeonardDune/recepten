@@ -9,7 +9,14 @@ origin:
 aliases:
   - kokosyogurt
   - coconut yogurt
+foodex2: A03TQ
 ---
+
+## Beschrijving
+
+Plantaardig alternatief voor yoghurt, op basis van kokosmelk.
+
+**Bron:** [FoodEx2 A03TQ, Dairy imitates other than milks](http://data.food.gov.uk/codes/foodtype/id/A03TQ) (bredere groep)
 
 ## Eigenschappen
 

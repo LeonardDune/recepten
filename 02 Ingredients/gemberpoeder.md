@@ -12,7 +12,14 @@ aliases:
   - ginger powder
   - djahé
 winkelnaam: gemalen gember
+foodex2: A01AB
 ---
+
+## Beschrijving
+
+Gedroogde, gemalen gember. Warm en scherp, anders van smaak dan verse gember.
+
+**Bron:** [FoodEx2 A01AB, Ginger roots](http://data.food.gov.uk/codes/foodtype/id/A01AB) (bredere groep)
 
 ## Eigenschappen
 

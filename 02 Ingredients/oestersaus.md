@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - oyster sauce
+foodex2: A044S
 ---
+
+## Beschrijving
+
+Dikke, donkere Chinese saus met oesterextract. Zout, zoet en hartig.
+
+**Bron:** [FoodEx2 A044S, Oyster sauce](http://data.food.gov.uk/codes/foodtype/id/A044S)
 
 ## Eigenschappen
 

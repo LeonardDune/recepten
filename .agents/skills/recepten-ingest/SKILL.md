@@ -140,6 +140,12 @@ Als er ingrediënten zonder eigen pagina in `02 Ingredients/`, maak de stubs aan
 python brain.py --gaps --create
 ```
 
+Geef elke nieuwe ingrediëntnotitie meteen een beschrijving en een bron, volgens `CLAUDE.md` onder Ingrediëntnamen. Zoek de code op de Engelse naam in `_Setup/FoodEx2-codes.csv`. Controleer daarna of er niets is overgeslagen:
+
+```bash
+python brain.py --beschrijving
+```
+
 ## Stap 4 — Meld resultaten
 
 Meld aan de gebruiker:

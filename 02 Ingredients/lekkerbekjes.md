@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02KC
 ---
+
+## Beschrijving
+
+Gefrituurde visfilets in beslag, meestal van witte zeevis.
+
+**Bron:** [FoodEx2 A02KC, Fish fingers, breaded](http://data.food.gov.uk/codes/foodtype/id/A02KC) (bredere groep)
 
 ## Eigenschappen
 

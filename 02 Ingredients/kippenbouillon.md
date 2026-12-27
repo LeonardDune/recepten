@@ -11,7 +11,14 @@ aliases:
   - chicken broth
   - chicken stock
   - "/12 fl oz chicken broth"
+foodex2: A041T
 ---
+
+## Beschrijving
+
+Bouillon getrokken van kip met groente en kruiden.
+
+**Bron:** [FoodEx2 A041T, Meat soup](http://data.food.gov.uk/codes/foodtype/id/A041T) (bredere groep)
 
 ## Eigenschappen
 

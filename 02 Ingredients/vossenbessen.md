@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A01FL
 ---
+
+## Beschrijving
+
+Kleine, zure rode bessen, familie van de cranberry. Vaak als compote bij wild.
+
+**Bron:** [FoodEx2 A01FL, Lingonberries](http://data.food.gov.uk/codes/foodtype/id/A01FL)
 
 ## Eigenschappen
 

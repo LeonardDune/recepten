@@ -11,7 +11,14 @@ aliases:
   - ketan meel
   - plakrijstmeel
   - glutinous rice flour
+foodex2: A003F
 ---
+
+## Beschrijving
+
+Meel van kleefrijst. Geeft een taai, elastisch deeg, zoals bij klepon.
+
+**Bron:** [FoodEx2 A003F, Rice flour](http://data.food.gov.uk/codes/foodtype/id/A003F) (bredere groep)
 
 ## Eigenschappen
 

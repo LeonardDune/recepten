@@ -11,6 +11,10 @@ aliases:
 geen_ingredient: true
 ---
 
+## Beschrijving
+
+Houten prikkers, om iets bij elkaar te houden of gaarheid te testen.
+
 ## Eigenschappen
 
 ## Gebruik in recepten

@@ -9,7 +9,14 @@ origin:
 aliases:
   - olijf
   - olives
+foodex2: A01BQ
 ---
+
+## Beschrijving
+
+Vruchten van de olijfboom, bitter van zichzelf en daarom ingelegd in pekel of olie.
+
+**Bron:** [FoodEx2 A01BQ, Table olives ready for consumption](http://data.food.gov.uk/codes/foodtype/id/A01BQ) (bredere groep)
 
 ## Eigenschappen
 

@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - udon noodles
+foodex2: A04LF
 ---
+
+## Beschrijving
+
+Dikke, zachte Japanse noedels van tarwe.
+
+**Bron:** [FoodEx2 A04LF, Pasta-like products](http://data.food.gov.uk/codes/foodtype/id/A04LF) (bredere groep)
 
 ## Eigenschappen
 

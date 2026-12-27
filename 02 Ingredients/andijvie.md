@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - endive
+foodex2: A00LE
 ---
+
+## Beschrijving
+
+Bladgroente met een licht bittere smaak. Rauw in stamppot of salade, of gestoofd.
+
+**Bron:** [FoodEx2 A00LE, Escaroles](http://data.food.gov.uk/codes/foodtype/id/A00LE)
 
 ## Eigenschappen
 

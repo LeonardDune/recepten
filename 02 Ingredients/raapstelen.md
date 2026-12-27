@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00LY
 ---
+
+## Beschrijving
+
+Jonge bladeren en stelen van de raap. Licht peperig, vooral in het voorjaar.
+
+**Bron:** [FoodEx2 A00LY, Turnip tops](http://data.food.gov.uk/codes/foodtype/id/A00LY) (bredere groep)
 
 ## Eigenschappen
 

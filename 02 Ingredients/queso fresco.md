@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02QE
 ---
+
+## Beschrijving
+
+Zachte, verse Mexicaanse kaas die verkruimelt. Mild en licht zout.
+
+**Bron:** [FoodEx2 A02QE, Cheese](http://data.food.gov.uk/codes/foodtype/id/A02QE) (bredere groep)
 
 ## Eigenschappen
 

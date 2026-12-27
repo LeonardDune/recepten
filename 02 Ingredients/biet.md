@@ -11,7 +11,14 @@ aliases:
   - rode biet
   - beetroot
   - beets
+foodex2: A00QG
 ---
+
+## Beschrijving
+
+Zoete, aardse wortelgroente. Rode bieten kleuren alles waar ze bij komen.
+
+**Bron:** [FoodEx2 A00QG, Beetroots](http://data.food.gov.uk/codes/foodtype/id/A00QG)
 
 ## Eigenschappen
 

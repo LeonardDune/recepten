@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - cranberries
+foodex2: A01FH
 ---
+
+## Beschrijving
+
+Kleine, harde en erg zure rode bessen.
+
+**Bron:** [FoodEx2 A01FH, Cranberries](http://data.food.gov.uk/codes/foodtype/id/A01FH)
 
 ## Eigenschappen
 

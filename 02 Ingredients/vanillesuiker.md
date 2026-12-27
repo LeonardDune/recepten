@@ -11,7 +11,14 @@ aliases:
   - zakjes vanillesuiker
   - twee zakjes vanillesuiker
   - vanilla sugar
+foodex2: A032Q
 ---
+
+## Beschrijving
+
+Suiker met vanille of vanillearoma.
+
+**Bron:** [FoodEx2 A032Q, Flavoured sugar](http://data.food.gov.uk/codes/foodtype/id/A032Q) (bredere groep)
 
 ## Eigenschappen
 

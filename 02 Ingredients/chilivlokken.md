@@ -13,7 +13,14 @@ aliases:
   - chilli flakes
   - chili flakes
   - red pepper flakes
+foodex2: A00JB
 ---
+
+## Beschrijving
+
+Grof gekneusde gedroogde chilipepers, meestal met de zaadjes erin.
+
+**Bron:** [FoodEx2 A00JB, Chili peppers](http://data.food.gov.uk/codes/foodtype/id/A00JB) (bredere groep)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A01XZ
 ---
+
+## Beschrijving
+
+Zachte lever met een volle smaak. Kort bakken, maar wel gaar.
+
+**Bron:** [FoodEx2 A01XZ, Chicken liver](http://data.food.gov.uk/codes/foodtype/id/A01XZ)
 
 ## Eigenschappen
 

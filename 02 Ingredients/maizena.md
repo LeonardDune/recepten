@@ -11,7 +11,14 @@ aliases:
   - cornstarch
   - corn starch
   - cornflour
+foodex2: A002R
 ---
+
+## Beschrijving
+
+Zetmeel van maïs om sauzen mee te binden. Eerst aanroeren met koud water. Glutenvrij.
+
+**Bron:** [FoodEx2 A002R, Maize starch](http://data.food.gov.uk/codes/foodtype/id/A002R)
 
 ## Eigenschappen
 

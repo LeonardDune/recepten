@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - field peas
+foodex2: A013J
 ---
+
+## Beschrijving
+
+Grote bruine erwten met een stevige, volle smaak.
+
+**Bron:** [FoodEx2 A013J, Garden peas (dry)](http://data.food.gov.uk/codes/foodtype/id/A013J) (bredere groep)
 
 ## Eigenschappen
 

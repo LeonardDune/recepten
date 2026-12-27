@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - truffle oil
+foodex2: A036N
 ---
+
+## Beschrijving
+
+Olie met truffelaroma, dat vaak kunstmatig is. Een paar druppels is genoeg.
+
+**Bron:** [FoodEx2 A036N, Vegetable fats and oils, edible](http://data.food.gov.uk/codes/foodtype/id/A036N) (bredere groep)
 
 ## Eigenschappen
 

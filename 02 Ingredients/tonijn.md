@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - tuna
+foodex2: A02DX
 ---
+
+## Beschrijving
+
+Grote zeevis met stevig, donker vlees. Vers of uit blik.
+
+**Bron:** [FoodEx2 A02DX, Tuna](http://data.food.gov.uk/codes/foodtype/id/A02DX)
 
 ## Eigenschappen
 

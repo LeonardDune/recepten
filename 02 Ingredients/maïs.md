@@ -12,7 +12,14 @@ aliases:
   - maïskorrels
   - corn
   - sweetcorn
+foodex2: A00KP
 ---
+
+## Beschrijving
+
+Zoete gele korrels van de maïsplant, vers, diepgevroren of uit blik.
+
+**Bron:** [FoodEx2 A00KP, Sweet corn](http://data.food.gov.uk/codes/foodtype/id/A00KP) (bredere groep)
 
 ## Eigenschappen
 

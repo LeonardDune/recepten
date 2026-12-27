@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A01AM
 ---
+
+## Beschrijving
+
+Ingelegde bloemknopjes van de kappertjesstruik. Zout en zuur.
+
+**Bron:** [FoodEx2 A01AM, Capers buds](http://data.food.gov.uk/codes/foodtype/id/A01AM)
 
 ## Eigenschappen
 

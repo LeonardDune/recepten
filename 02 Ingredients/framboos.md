@@ -9,7 +9,14 @@ origin:
 aliases:
   - frambozen
   - raspberries
+foodex2: A01EP
 ---
+
+## Beschrijving
+
+Zachte rode zomervrucht, zoetzuur en geurig.
+
+**Bron:** [FoodEx2 A01EP, Raspberries (red and yellow)](http://data.food.gov.uk/codes/foodtype/id/A01EP)
 
 ## Eigenschappen
 

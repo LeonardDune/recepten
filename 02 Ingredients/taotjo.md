@@ -9,7 +9,14 @@ origin:
 aliases:
   - taoco
   - tauco
+foodex2: A0EZD
 ---
+
+## Beschrijving
+
+Zoute, gefermenteerde gele sojabonen in vocht, uit de Chinees-Indonesische keuken.
+
+**Bron:** [FoodEx2 A0EZD, Sauces from fermented/hydrolised sources and similar](http://data.food.gov.uk/codes/foodtype/id/A0EZD) (bredere groep)
 
 ## Eigenschappen
 

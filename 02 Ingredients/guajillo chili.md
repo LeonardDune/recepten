@@ -9,7 +9,14 @@ origin:
 aliases:
   - guajillo chiles
   - guajillo chile
+foodex2: A019K
 ---
+
+## Beschrijving
+
+Gedroogde Mexicaanse chilipeper met een gladde, donkerrode huid. Mild tot middelheet en fruitig.
+
+**Bron:** [FoodEx2 A019K, Peppers, dried](http://data.food.gov.uk/codes/foodtype/id/A019K) (bredere groep)
 
 ## Eigenschappen
 

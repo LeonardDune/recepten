@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A019K
 ---
+
+## Beschrijving
+
+Hele gedroogde scherpe peper. Weken, malen of heel meekoken.
+
+**Bron:** [FoodEx2 A019K, Peppers, dried](http://data.food.gov.uk/codes/foodtype/id/A019K)
 
 ## Eigenschappen
 

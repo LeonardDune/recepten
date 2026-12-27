@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A004L
 ---
+
+## Beschrijving
+
+Volkoren gemalen spelt, met een nootachtige smaak. Bevat gluten.
+
+**Bron:** [FoodEx2 A004L, Spelt flour, wholemeal](http://data.food.gov.uk/codes/foodtype/id/A004L)
 
 ## Eigenschappen
 

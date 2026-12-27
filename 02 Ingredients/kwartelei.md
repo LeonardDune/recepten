@@ -10,7 +10,14 @@ aliases:
   - kwarteleitjes
   - kwarteleieren
   - quail eggs
+foodex2: A031K
 ---
+
+## Beschrijving
+
+Klein, gespikkeld ei met een relatief grote dooier.
+
+**Bron:** [FoodEx2 A031K, Quail eggs](http://data.food.gov.uk/codes/foodtype/id/A031K)
 
 ## Eigenschappen
 

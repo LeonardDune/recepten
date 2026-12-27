@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00ZA
 ---
+
+## Beschrijving
+
+Gegrilde of ingelegde groenten in olie, zoals paprika, courgette en artisjok.
+
+**Bron:** [FoodEx2 A00ZA, Processed or preserved vegetables and similar](http://data.food.gov.uk/codes/foodtype/id/A00ZA) (bredere groep)
 
 ## Eigenschappen
 

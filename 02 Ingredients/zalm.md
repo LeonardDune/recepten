@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - salmon
+foodex2: A0C75
 ---
+
+## Beschrijving
+
+Vette vis met oranjeroze vlees en een volle smaak.
+
+**Bron:** [FoodEx2 A0C75, Salmons](http://data.food.gov.uk/codes/foodtype/id/A0C75)
 
 ## Eigenschappen
 

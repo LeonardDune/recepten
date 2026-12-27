@@ -12,7 +12,14 @@ aliases:
   - pruimtomaten
   - peeled tomatoes
   - canned tomatoes
+foodex2: A0ETQ
 ---
+
+## Beschrijving
+
+Hele tomaten zonder vel in blik, in tomatensap. Basis voor sauzen.
+
+**Bron:** [FoodEx2 A0ETQ, Canned/jarred vegetables](http://data.food.gov.uk/codes/foodtype/id/A0ETQ) (bredere groep)
 
 ## Eigenschappen
 

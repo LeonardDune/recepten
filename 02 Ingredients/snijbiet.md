@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00MX
 ---
+
+## Beschrijving
+
+Bladgroente met brede stelen, familie van de biet. Smaakt naar milde spinazie.
+
+**Bron:** [FoodEx2 A00MX, Chards](http://data.food.gov.uk/codes/foodtype/id/A00MX)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A043X
 ---
+
+## Beschrijving
+
+Witte saus van boter, bloem en melk.
+
+**Bron:** [FoodEx2 A043X, Bechamel sauce](http://data.food.gov.uk/codes/foodtype/id/A043X)
 
 ## Eigenschappen
 

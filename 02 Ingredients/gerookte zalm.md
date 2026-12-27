@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - smoked salmon
+foodex2: A02KF
 ---
+
+## Beschrijving
+
+Gezouten en gerookte zalm. Koud gerookt is zacht en doorschijnend, warm gerookt valt uiteen in stukken.
+
+**Bron:** [FoodEx2 A02KF, Smoked salmon](http://data.food.gov.uk/codes/foodtype/id/A02KF)
 
 ## Eigenschappen
 

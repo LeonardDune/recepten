@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - yeast
+foodex2: A049A
 ---
+
+## Beschrijving
+
+Levend rijsmiddel dat suiker omzet in koolzuurgas en alcohol. Vers of gedroogd.
+
+**Bron:** [FoodEx2 A049A, Baking yeast](http://data.food.gov.uk/codes/foodtype/id/A049A)
 
 ## Eigenschappen
 

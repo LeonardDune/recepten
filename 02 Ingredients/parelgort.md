@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - pearl barley
+foodex2: A002K
 ---
+
+## Beschrijving
+
+Gepelde en gepolijste gerst, een andere naam voor parelgerst.
+
+**Bron:** [FoodEx2 A002K, Barley grain, pearled](http://data.food.gov.uk/codes/foodtype/id/A002K)
 
 ## Eigenschappen
 

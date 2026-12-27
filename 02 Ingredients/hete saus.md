@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - hot sauce
+foodex2: A044Q
 ---
+
+## Beschrijving
+
+Dunne, scherpe saus van chilipepers, azijn en zout. In druppels gebruiken.
+
+**Bron:** [FoodEx2 A044Q, Tabasco sauce](http://data.food.gov.uk/codes/foodtype/id/A044Q) (bredere groep)
 
 ## Eigenschappen
 

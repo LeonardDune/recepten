@@ -9,7 +9,14 @@ origin:
 aliases:
   - mung bonen
   - mung beans
+foodex2: A013D
 ---
+
+## Beschrijving
+
+Kleine groene bonen, in Indonesië katjang idjoe. Hiervan wordt ook taugé gekiemd.
+
+**Bron:** [FoodEx2 A013D, Mung beans (dry)](http://data.food.gov.uk/codes/foodtype/id/A013D)
 
 ## Eigenschappen
 

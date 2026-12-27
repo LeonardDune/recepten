@@ -9,7 +9,14 @@ origin:
 aliases:
   - provolone kaas
   - provolone cheese
+foodex2: A02XE
 ---
+
+## Beschrijving
+
+Italiaanse koemelkkaas, van mild tot pittig. Smelt goed.
+
+**Bron:** [FoodEx2 A02XE, Cheese, provolone](http://data.food.gov.uk/codes/foodtype/id/A02XE)
 
 ## Eigenschappen
 

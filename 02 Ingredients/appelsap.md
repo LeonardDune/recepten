@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A039M
 ---
+
+## Beschrijving
+
+Sap van geperste appels.
+
+**Bron:** [FoodEx2 A039M, Juice, apple](http://data.food.gov.uk/codes/foodtype/id/A039M)
 
 ## Eigenschappen
 

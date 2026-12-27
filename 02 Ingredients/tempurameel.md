@@ -9,7 +9,14 @@ origin:
 aliases:
   - tempura batter mix
   - obento tempura batter mix
+foodex2: A0CSK
 ---
+
+## Beschrijving
+
+Mengsel van bloem en zetmeel voor een dun, krokant Japans beslag.
+
+**Bron:** [FoodEx2 A0CSK, Pre-mixes (dry) for baked products](http://data.food.gov.uk/codes/foodtype/id/A0CSK) (bredere groep)
 
 ## Eigenschappen
 

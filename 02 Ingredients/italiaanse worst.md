@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A024H
 ---
+
+## Beschrijving
+
+Verse varkensworst, vaak met venkelzaad en knoflook. Moet worden gegaard.
+
+**Bron:** [FoodEx2 A024H, Italian-style sausage](http://data.food.gov.uk/codes/foodtype/id/A024H) (bredere groep)
 
 ## Eigenschappen
 

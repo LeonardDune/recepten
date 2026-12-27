@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A03NC
 ---
+
+## Beschrijving
+
+Zoete Japanse rijstwijn om mee te koken. Geeft glans en zoet.
+
+**Bron:** [FoodEx2 A03NC, Wine-like drinks](http://data.food.gov.uk/codes/foodtype/id/A03NC) (bredere groep)
 
 ## Eigenschappen
 

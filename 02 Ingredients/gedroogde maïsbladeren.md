@@ -11,6 +11,10 @@ aliases:
   - dried corn husks
 ---
 
+## Beschrijving
+
+Droge schutbladeren van de maïskolf, om tamales in te stomen. Vooraf weken; je eet ze niet op.
+
 ## Eigenschappen
 
 ## Gebruik in recepten

@@ -13,7 +13,14 @@ aliases:
   - donkerbruine suiker
   - bruine suiker
   - brown sugar
+foodex2: A032M
 ---
+
+## Beschrijving
+
+Vochtige, fijne bruine suiker met een karamelsmaak.
+
+**Bron:** [FoodEx2 A032M, Brown sugar](http://data.food.gov.uk/codes/foodtype/id/A032M)
 
 ## Eigenschappen
 

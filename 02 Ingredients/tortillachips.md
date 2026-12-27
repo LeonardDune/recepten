@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00FD
 ---
+
+## Beschrijving
+
+Gebakken of gefrituurde driehoekjes van maïstortilla.
+
+**Bron:** [FoodEx2 A00FD, Tortilla chips](http://data.food.gov.uk/codes/foodtype/id/A00FD)
 
 ## Eigenschappen
 

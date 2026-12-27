@@ -9,7 +9,14 @@ origin:
 aliases:
   - gemengde spezerijen
   - mixed spices
+foodex2: A042Z
 ---
+
+## Beschrijving
+
+Mengsel van gemalen specerijen. De samenstelling verschilt per merk.
+
+**Bron:** [FoodEx2 A042Z, Mixed herbs and spices](http://data.food.gov.uk/codes/foodtype/id/A042Z)
 
 ## Eigenschappen
 

@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - baby carrots
+foodex2: A00QH
 ---
+
+## Beschrijving
+
+Jonge, dunne wortels die met het loof eraan worden verkocht. Zoet en mals.
+
+**Bron:** [FoodEx2 A00QH, Carrots](http://data.food.gov.uk/codes/foodtype/id/A00QH) (bredere groep)
 
 ## Eigenschappen
 

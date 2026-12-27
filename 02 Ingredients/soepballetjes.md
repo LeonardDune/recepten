@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A03XG
 ---
+
+## Beschrijving
+
+Heel kleine gehaktballetjes die in de soep gaar worden.
+
+**Bron:** [FoodEx2 A03XG, Meat balls](http://data.food.gov.uk/codes/foodtype/id/A03XG) (bredere groep)
 
 ## Eigenschappen
 

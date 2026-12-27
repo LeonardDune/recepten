@@ -12,7 +12,14 @@ aliases:
   - taogé
   - bean sprouts
   - beansprouts
+foodex2: A00SR
 ---
+
+## Beschrijving
+
+Kiemen van de mungboon. Knapperig en fris; goed wassen en liefst even verhitten.
+
+**Bron:** [FoodEx2 A00SR, Mung bean sprouts](http://data.food.gov.uk/codes/foodtype/id/A00SR)
 
 ## Eigenschappen
 

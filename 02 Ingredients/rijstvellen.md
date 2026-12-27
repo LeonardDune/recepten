@@ -10,7 +10,14 @@ aliases:
   - rijstvelletjes
   - rijstmeel vellen
   - rice paper
+foodex2: A04LF
 ---
+
+## Beschrijving
+
+Dunne, droge vellen van rijst of tapioca, die zacht worden in water. Voor verse loempia's.
+
+**Bron:** [FoodEx2 A04LF, Pasta-like products](http://data.food.gov.uk/codes/foodtype/id/A04LF) (bredere groep)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A001F
 ---
+
+## Beschrijving
+
+Geurige rijst uit Thailand. Plakt een beetje na het koken.
+
+**Bron:** [FoodEx2 A001F, Rice grain, long-grain](http://data.food.gov.uk/codes/foodtype/id/A001F) (bredere groep)
 
 ## Eigenschappen
 

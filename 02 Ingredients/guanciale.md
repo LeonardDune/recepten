@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A022S
 ---
+
+## Beschrijving
+
+Gezouten en gekruide varkenswang uit Italië, gedroogd en niet gerookt. Klassiek in carbonara.
+
+**Bron:** [FoodEx2 A022S, Cured seasoned pork meat](http://data.food.gov.uk/codes/foodtype/id/A022S) (bredere groep)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A032P
 ---
+
+## Beschrijving
+
+Donkere, vochtige rietsuiker met veel melasse. Smaakt naar karamel en drop.
+
+**Bron:** [FoodEx2 A032P, Brown cane sugar](http://data.food.gov.uk/codes/foodtype/id/A032P)
 
 ## Eigenschappen
 

@@ -10,7 +10,14 @@ aliases:
   - kruidnagelgruis
   - nagelgruis
   - ground cloves
+foodex2: A01AL
 ---
+
+## Beschrijving
+
+Gemalen kruidnagel. Heel sterk; doseer met een mespunt.
+
+**Bron:** [FoodEx2 A01AL, Cloves buds](http://data.food.gov.uk/codes/foodtype/id/A01AL)
 
 ## Eigenschappen
 

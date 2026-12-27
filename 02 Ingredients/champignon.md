@@ -9,7 +9,14 @@ origin:
 aliases:
   - champignons
   - button mushrooms
+foodex2: A00TQ
 ---
+
+## Beschrijving
+
+Gekweekte witte paddenstoel met een milde smaak.
+
+**Bron:** [FoodEx2 A00TQ, Common mushrooms](http://data.food.gov.uk/codes/foodtype/id/A00TQ)
 
 ## Eigenschappen
 

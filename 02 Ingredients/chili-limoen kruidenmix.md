@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A042Z
 ---
+
+## Beschrijving
+
+Mengsel van gemalen chili, limoen en zout, vooral uit de Mexicaanse keuken.
+
+**Bron:** [FoodEx2 A042Z, Mixed herbs and spices](http://data.food.gov.uk/codes/foodtype/id/A042Z) (bredere groep)
 
 ## Eigenschappen
 

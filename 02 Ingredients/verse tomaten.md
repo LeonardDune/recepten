@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A0DMX
 ---
+
+## Beschrijving
+
+Rauwe tomaten, dus niet uit blik.
+
+**Bron:** [FoodEx2 A0DMX, Tomatoes](http://data.food.gov.uk/codes/foodtype/id/A0DMX)
 
 ## Eigenschappen
 

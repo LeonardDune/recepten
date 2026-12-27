@@ -12,7 +12,14 @@ aliases:
   - citroenrasp
 koop_als: citroen
 koop_per: 1
+foodex2: A01BY
 ---
+
+## Beschrijving
+
+Het gele buitenste laagje van de citroen, vol aroma. Het wit eronder is bitter.
+
+**Bron:** [FoodEx2 A01BY, Lemons](http://data.food.gov.uk/codes/foodtype/id/A01BY) (bredere groep)
 
 ## Eigenschappen
 

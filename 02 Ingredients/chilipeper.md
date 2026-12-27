@@ -22,7 +22,14 @@ aliases:
   - pepers
   - peppers
 winkelnaam: rode peper
+foodex2: A00JB
 ---
+
+## Beschrijving
+
+Verzamelnaam voor scherpe pepers. De zaadlijsten zijn het heetst.
+
+**Bron:** [FoodEx2 A00JB, Chili peppers](http://data.food.gov.uk/codes/foodtype/id/A00JB)
 
 ## Eigenschappen
 

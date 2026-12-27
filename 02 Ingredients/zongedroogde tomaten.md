@@ -9,7 +9,14 @@ origin:
 aliases:
   - sun-dried tomatoes
   - sundried tomatoes
+foodex2: A00ZQ
 ---
+
+## Beschrijving
+
+Gedroogde tomaten, droog of op olie. Geconcentreerd zoet en zout.
+
+**Bron:** [FoodEx2 A00ZQ, Dried vegetables](http://data.food.gov.uk/codes/foodtype/id/A00ZQ) (bredere groep)
 
 ## Eigenschappen
 

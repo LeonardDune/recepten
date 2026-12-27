@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A035H
 ---
+
+## Beschrijving
+
+Kleine zachte schuimblokjes van suiker en gelatine.
+
+**Bron:** [FoodEx2 A035H, Foamed sugar products (marshmallows)](http://data.food.gov.uk/codes/foodtype/id/A035H)
 
 ## Eigenschappen
 

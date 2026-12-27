@@ -10,7 +10,14 @@ aliases:
   - knoflookgranulaat
   - garlic powder
   - garlic granules
+foodex2: A00GZ
 ---
+
+## Beschrijving
+
+Gedroogde, gemalen knoflook. Milder en ronder dan vers.
+
+**Bron:** [FoodEx2 A00GZ, Garlic](http://data.food.gov.uk/codes/foodtype/id/A00GZ) (bredere groep)
 
 ## Eigenschappen
 

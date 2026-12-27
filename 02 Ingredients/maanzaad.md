@@ -9,7 +9,14 @@ origin:
 aliases:
   - blauwmaanzaad
   - poppy seeds
+foodex2: A015J
 ---
+
+## Beschrijving
+
+Heel kleine blauwgrijze zaadjes met een nootachtige smaak, voor op brood en in gebak.
+
+**Bron:** [FoodEx2 A015J, Poppy seeds](http://data.food.gov.uk/codes/foodtype/id/A015J)
 
 ## Eigenschappen
 

@@ -9,7 +9,14 @@ origin:
 aliases:
   - cumin seeds
   - cumin seed
+foodex2: A018E
 ---
+
+## Beschrijving
+
+Hele zaadjes van de komijn. Kort roosteren of bakken geeft ze meer geur.
+
+**Bron:** [FoodEx2 A018E, Cumin seed](http://data.food.gov.uk/codes/foodtype/id/A018E)
 
 ## Eigenschappen
 

@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - rice flour
+foodex2: A003F
 ---
+
+## Beschrijving
+
+Fijn meel van gewone rijst. Glutenvrij; geeft gebak en beslag een krokante korst.
+
+**Bron:** [FoodEx2 A003F, Rice flour](http://data.food.gov.uk/codes/foodtype/id/A003F)
 
 ## Eigenschappen
 

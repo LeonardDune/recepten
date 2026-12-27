@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - kemiripasta
+foodex2: A019N
 ---
+
+## Beschrijving
+
+Fijngemalen kemirinoten, klaar voor gebruik in een boemboe.
+
+**Bron:** [FoodEx2 A019N, Candlenut seeds](http://data.food.gov.uk/codes/foodtype/id/A019N) (bredere groep)
 
 ## Eigenschappen
 

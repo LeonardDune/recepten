@@ -10,7 +10,14 @@ aliases:
   - stem gember
   - stem ginger
   - gember op siroop
+foodex2: A01AB
 ---
+
+## Beschrijving
+
+Bolletjes jonge gember op siroop. Zoet en scherp.
+
+**Bron:** [FoodEx2 A01AB, Ginger roots](http://data.food.gov.uk/codes/foodtype/id/A01AB) (bredere groep)
 
 ## Eigenschappen
 

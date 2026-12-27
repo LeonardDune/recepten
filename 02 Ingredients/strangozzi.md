@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A007F
 ---
+
+## Beschrijving
+
+Dikke, vierkante pastaslierten uit Umbrië, van bloem en water.
+
+**Bron:** [FoodEx2 A007F, Fresh pasta](http://data.food.gov.uk/codes/foodtype/id/A007F) (bredere groep)
 
 ## Eigenschappen
 

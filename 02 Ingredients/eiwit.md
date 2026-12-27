@@ -12,7 +12,14 @@ aliases:
   - egg whites
 koop_als: ei
 koop_per: 1
+foodex2: A031T
 ---
+
+## Beschrijving
+
+Het doorzichtige deel van het ei. Stijfgeklopt geeft het lucht aan gebak en schuim.
+
+**Bron:** [FoodEx2 A031T, Hen egg white](http://data.food.gov.uk/codes/foodtype/id/A031T)
 
 ## Eigenschappen
 

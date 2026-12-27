@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A03AF
 ---
+
+## Beschrijving
+
+Zoetzuur sap van ananas.
+
+**Bron:** [FoodEx2 A03AF, Juice, pineapple](http://data.food.gov.uk/codes/foodtype/id/A03AF)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A030H
 ---
+
+## Beschrijving
+
+Italiaanse blauwaderkaas van koemelk. Zacht en romig (dolce) of steviger en pittig (piccante).
+
+**Bron:** [FoodEx2 A030H, Cheese, gorgonzola](http://data.food.gov.uk/codes/foodtype/id/A030H)
 
 ## Eigenschappen
 

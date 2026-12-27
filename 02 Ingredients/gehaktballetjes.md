@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A03XG
 ---
+
+## Beschrijving
+
+Kleine balletjes van gekruid gehakt.
+
+**Bron:** [FoodEx2 A03XG, Meat balls](http://data.food.gov.uk/codes/foodtype/id/A03XG) (bredere groep)
 
 ## Eigenschappen
 

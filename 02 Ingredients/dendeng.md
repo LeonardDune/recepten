@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A022M
 ---
+
+## Beschrijving
+
+Indonesisch gedroogd rundvlees in dunne plakjes, zoet en gekruid.
+
+**Bron:** [FoodEx2 A022M, Bovine meat, dried](http://data.food.gov.uk/codes/foodtype/id/A022M) (bredere groep)
 
 ## Eigenschappen
 

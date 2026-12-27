@@ -26,7 +26,14 @@ aliases:
   - boiling water
   - cold water
   - eetlepel water
+foodex2: A03DK
 ---
+
+## Beschrijving
+
+Gewoon drinkwater uit de kraan.
+
+**Bron:** [FoodEx2 A03DK, Drinking water](http://data.food.gov.uk/codes/foodtype/id/A03DK)
 
 ## Eigenschappen
 

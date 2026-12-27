@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A026L
 ---
+
+## Beschrijving
+
+Paté met fazantenvlees.
+
+**Bron:** [FoodEx2 A026L, Meat spread](http://data.food.gov.uk/codes/foodtype/id/A026L) (bredere groep)
 
 ## Eigenschappen
 

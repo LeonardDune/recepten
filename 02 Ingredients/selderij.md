@@ -11,7 +11,14 @@ aliases:
   - selderijbladeren
   - selderij of lente-ui
   - celery
+foodex2: A00XA
 ---
+
+## Beschrijving
+
+Bladselderij: groen blad met een sterke, zilte smaak, voor soepen. Iets anders dan bleekselderij.
+
+**Bron:** [FoodEx2 A00XA, Celery leaves](http://data.food.gov.uk/codes/foodtype/id/A00XA)
 
 ## Eigenschappen
 

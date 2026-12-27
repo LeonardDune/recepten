@@ -9,7 +9,14 @@ origin:
 aliases:
   - dijon mosterd
   - dijon mustard
+foodex2: A044G
 ---
+
+## Beschrijving
+
+Gladde, scherpe Franse mosterd van bruine of zwarte mosterdzaden met wijn of wijnazijn.
+
+**Bron:** [FoodEx2 A044G, Mustard and related sauces](http://data.food.gov.uk/codes/foodtype/id/A044G)
 
 ## Eigenschappen
 

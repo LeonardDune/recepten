@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - sambal bubuk kering
+foodex2: A043V
 ---
+
+## Beschrijving
+
+Droge Indonesische sambal van gemalen gedroogde garnalen en chilipeper.
+
+**Bron:** [FoodEx2 A043V, Savoury sauces](http://data.food.gov.uk/codes/foodtype/id/A043V) (bredere groep)
 
 ## Eigenschappen
 

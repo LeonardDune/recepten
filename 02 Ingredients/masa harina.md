@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A002Q
 ---
+
+## Beschrijving
+
+Meel van maïs die met kalk is behandeld. Voor tortilla's en tamales; gewoon maïsmeel werkt daarvoor niet.
+
+**Bron:** [FoodEx2 A002Q, Maize flour](http://data.food.gov.uk/codes/foodtype/id/A002Q) (bredere groep)
 
 ## Eigenschappen
 

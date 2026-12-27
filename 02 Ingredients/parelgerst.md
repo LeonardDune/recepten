@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A002K
 ---
+
+## Beschrijving
+
+Gepelde en gepolijste gerst. Stevig en rond, voor soep en risotto-achtige gerechten.
+
+**Bron:** [FoodEx2 A002K, Barley grain, pearled](http://data.food.gov.uk/codes/foodtype/id/A002K)
 
 ## Eigenschappen
 

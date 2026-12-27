@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02JP
 ---
+
+## Beschrijving
+
+Vis die door drogen, vaak met zout, houdbaar is gemaakt. Sterk van smaak; vooraf weken.
+
+**Bron:** [FoodEx2 A02JP, Dried fish](http://data.food.gov.uk/codes/foodtype/id/A02JP)
 
 ## Eigenschappen
 

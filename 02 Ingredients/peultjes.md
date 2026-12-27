@@ -12,7 +12,14 @@ aliases:
   - snow peas
   - snow pea
   - mangetout
+foodex2: A00PY
 ---
+
+## Beschrijving
+
+Jonge, platte erwtenpeulen die je in hun geheel eet. Kort garen.
+
+**Bron:** [FoodEx2 A00PY, Garden peas (with pods)](http://data.food.gov.uk/codes/foodtype/id/A00PY) (bredere groep)
 
 ## Eigenschappen
 

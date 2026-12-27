@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A011N
 ---
+
+## Beschrijving
+
+Frieten van zoete aardappel, meestal diepgevroren.
+
+**Bron:** [FoodEx2 A011N, Fries (finger chips)](http://data.food.gov.uk/codes/foodtype/id/A011N) (bredere groep)
 
 ## Eigenschappen
 

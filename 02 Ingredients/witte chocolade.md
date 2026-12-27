@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A034P
 ---
+
+## Beschrijving
+
+Zoete chocolade van cacaoboter, melk en suiker, zonder cacaomassa.
+
+**Bron:** [FoodEx2 A034P, White chocolate](http://data.food.gov.uk/codes/foodtype/id/A034P)
 
 ## Eigenschappen
 

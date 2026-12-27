@@ -11,7 +11,14 @@ aliases:
   - paddestoelen
   - mushroom
   - mushrooms
+foodex2: A0ETG
 ---
+
+## Beschrijving
+
+Verzamelnaam voor eetbare paddenstoelen, gekweekt of wild.
+
+**Bron:** [FoodEx2 A0ETG, Fungi](http://data.food.gov.uk/codes/foodtype/id/A0ETG)
 
 ## Eigenschappen
 

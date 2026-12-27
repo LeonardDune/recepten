@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - veal
+foodex2: A01QY
 ---
+
+## Beschrijving
+
+Vlees van jonge runderen. Lichter van kleur en zachter van smaak dan rundvlees.
+
+**Bron:** [FoodEx2 A01QY, Calf fresh meat](http://data.food.gov.uk/codes/foodtype/id/A01QY)
 
 ## Eigenschappen
 

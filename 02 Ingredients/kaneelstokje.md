@@ -9,7 +9,14 @@ origin:
 aliases:
   - stuk kaneel
   - cinnamon stick
+foodex2: A019V
 ---
+
+## Beschrijving
+
+Opgerold stuk kaneelbast. Trekt mee in vocht en gaat er voor het opdienen uit.
+
+**Bron:** [FoodEx2 A019V, Cinnamon bark](http://data.food.gov.uk/codes/foodtype/id/A019V)
 
 ## Eigenschappen
 

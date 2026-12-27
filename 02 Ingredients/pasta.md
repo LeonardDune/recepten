@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - pasta naar keuze
+foodex2: A007L
 ---
+
+## Beschrijving
+
+Verzamelnaam voor Italiaanse deegwaren, meestal van harde tarwe.
+
+**Bron:** [FoodEx2 A007L, Dried pasta](http://data.food.gov.uk/codes/foodtype/id/A007L)
 
 ## Eigenschappen
 

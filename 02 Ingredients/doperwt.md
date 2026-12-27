@@ -14,7 +14,14 @@ aliases:
   - peas
   - green peas
   - frozen peas
+foodex2: A012J
 ---
+
+## Beschrijving
+
+Zoete groene erwt, zonder peul. Vers, diepgevroren of uit blik.
+
+**Bron:** [FoodEx2 A012J, Garden peas (without pods)](http://data.food.gov.uk/codes/foodtype/id/A012J)
 
 ## Eigenschappen
 

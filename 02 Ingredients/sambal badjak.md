@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - "optioneel: sambal badjak"
+foodex2: A043V
 ---
+
+## Beschrijving
+
+Gebakken donkere sambal met ui, knoflook en specerijen. Zoeter en milder dan sambal oelek.
+
+**Bron:** [FoodEx2 A043V, Savoury sauces](http://data.food.gov.uk/codes/foodtype/id/A043V) (bredere groep)
 
 ## Eigenschappen
 

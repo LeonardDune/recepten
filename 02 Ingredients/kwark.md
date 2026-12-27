@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02QK
 ---
+
+## Beschrijving
+
+Verse, zachte zuivel van gestremde melk. Fris en dik.
+
+**Bron:** [FoodEx2 A02QK, Quark](http://data.food.gov.uk/codes/foodtype/id/A02QK)
 
 ## Eigenschappen
 

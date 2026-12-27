@@ -30,7 +30,14 @@ aliases:
   - citroenbladeren
   - citroenblaadjes
 winkelnaam: limoenblad
+foodex2: A00XN
 ---
+
+## Beschrijving
+
+Blad van de kaffirlimoen, met een sterke citrusgeur. Hele bladeren gaan mee in de pan en worden niet gegeten.
+
+**Bron:** [FoodEx2 A00XN, Kaffir lime leaves](http://data.food.gov.uk/codes/foodtype/id/A00XN)
 
 ## Eigenschappen
 

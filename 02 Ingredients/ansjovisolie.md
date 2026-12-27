@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - ansjovis olie
+foodex2: A038M
 ---
+
+## Beschrijving
+
+Olie waarin ansjovis is ingelegd. Zout en hartig.
+
+**Bron:** [FoodEx2 A038M, Fish oil](http://data.food.gov.uk/codes/foodtype/id/A038M) (bredere groep)
 
 ## Eigenschappen
 

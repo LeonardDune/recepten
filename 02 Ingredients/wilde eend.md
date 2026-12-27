@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A01SR
 ---
+
+## Beschrijving
+
+Kleiner, magerder en donkerder dan tamme eend, met een wildsmaak.
+
+**Bron:** [FoodEx2 A01SR, Duck fresh meat](http://data.food.gov.uk/codes/foodtype/id/A01SR) (bredere groep)
 
 ## Eigenschappen
 

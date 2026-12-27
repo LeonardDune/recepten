@@ -10,7 +10,14 @@ aliases:
   - panko paneermeel
   - panko breadcrumbs
   - japanese panko breadcrumbs
+foodex2: A007A
 ---
+
+## Beschrijving
+
+Japans broodkruim met grove vlokken. Geeft een luchtig en krokant korstje.
+
+**Bron:** [FoodEx2 A007A, Breadcrumbs](http://data.food.gov.uk/codes/foodtype/id/A007A) (bredere groep)
 
 ## Eigenschappen
 

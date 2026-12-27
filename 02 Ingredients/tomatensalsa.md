@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A044C
 ---
+
+## Beschrijving
+
+Mexicaanse saus van tomaat, ui en chilipeper, rauw of gekookt.
+
+**Bron:** [FoodEx2 A044C, Tomato-containing cooked sauces](http://data.food.gov.uk/codes/foodtype/id/A044C) (bredere groep)
 
 ## Eigenschappen
 

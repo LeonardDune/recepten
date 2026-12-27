@@ -9,7 +9,14 @@ origin:
 aliases:
   - lingonberry of cranberrysaus
   - cranberry sauce
+foodex2: A046G
 ---
+
+## Beschrijving
+
+Zoetzure saus of compote van cranberry's.
+
+**Bron:** [FoodEx2 A046G, Fruit sauce](http://data.food.gov.uk/codes/foodtype/id/A046G) (bredere groep)
 
 ## Eigenschappen
 

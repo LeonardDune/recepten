@@ -12,7 +12,14 @@ aliases:
   - ketanrijst
   - sticky rice
   - glutinous rice
+foodex2: A0F6M
 ---
+
+## Beschrijving
+
+Rijst die na het stomen sterk aan elkaar plakt. Bevat geen gluten.
+
+**Bron:** [FoodEx2 A0F6M, Rice grain, glutinous](http://data.food.gov.uk/codes/foodtype/id/A0F6M)
 
 ## Eigenschappen
 

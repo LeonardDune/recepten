@@ -9,7 +9,14 @@ origin:
 aliases:
   - geroosterde pijnboompitten
   - pine nuts
+foodex2: A01BV
 ---
+
+## Beschrijving
+
+Zachte, vette zaadjes van de pijnboom. Kort roosteren; ze verbranden snel.
+
+**Bron:** [FoodEx2 A01BV, Pine nut kernels](http://data.food.gov.uk/codes/foodtype/id/A01BV)
 
 ## Eigenschappen
 

@@ -10,7 +10,14 @@ aliases:
   - chipotle pepers in adobosaus
   - chipotle peper in adobosaus
   - chipotles in adobo
+foodex2: A019K
 ---
+
+## Beschrijving
+
+Gerookte jalapeñopepers uit blik in een zure tomaten-chilisaus.
+
+**Bron:** [FoodEx2 A019K, Peppers, dried](http://data.food.gov.uk/codes/foodtype/id/A019K) (bredere groep)
 
 ## Eigenschappen
 

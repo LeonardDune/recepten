@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A0ETG
 ---
+
+## Beschrijving
+
+Paddenstoelen uit de natuur, zoals cantharellen en eekhoorntjesbrood. Pluk alleen wat je zeker kent.
+
+**Bron:** [FoodEx2 A0ETG, Fungi](http://data.food.gov.uk/codes/foodtype/id/A0ETG) (bredere groep)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02LZ
 ---
+
+## Beschrijving
+
+Koemelk met ongeveer 1,5% vet.
+
+**Bron:** [FoodEx2 A02LZ, Cow milk, semi skimmed (half fat)](http://data.food.gov.uk/codes/foodtype/id/A02LZ)
 
 ## Eigenschappen
 

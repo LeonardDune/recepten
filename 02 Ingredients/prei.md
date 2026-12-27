@@ -12,7 +12,14 @@ aliases:
   - small leek
   - het gele deel van 2 preien
   - het gele gedeelte van 2 preien
+foodex2: A00SB
 ---
+
+## Beschrijving
+
+Milde uiachtige groente. Goed wassen, want er zit vaak zand tussen de bladeren.
+
+**Bron:** [FoodEx2 A00SB, Leeks](http://data.food.gov.uk/codes/foodtype/id/A00SB)
 
 ## Eigenschappen
 

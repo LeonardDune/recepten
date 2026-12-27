@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A04NZ
 ---
+
+## Beschrijving
+
+Dooiers die in zout of pekel zijn gerijpt. Stevig, zout en vol; vooral uit de Chinese keuken.
+
+**Bron:** [FoodEx2 A04NZ, Processed eggs](http://data.food.gov.uk/codes/foodtype/id/A04NZ) (bredere groep)
 
 ## Eigenschappen
 

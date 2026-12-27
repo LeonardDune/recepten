@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - cauliflower
+foodex2: A00FR
 ---
+
+## Beschrijving
+
+Witte koolsoort waarvan je de roosjes eet. Mild en licht nootachtig.
+
+**Bron:** [FoodEx2 A00FR, Cauliflowers](http://data.food.gov.uk/codes/foodtype/id/A00FR)
 
 ## Eigenschappen
 

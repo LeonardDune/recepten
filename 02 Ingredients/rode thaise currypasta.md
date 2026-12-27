@@ -9,7 +9,14 @@ origin:
 aliases:
   - red thai curry paste
   - thai red curry paste
+foodex2: A042Y
 ---
+
+## Beschrijving
+
+Pasta van rode chilipeper, citroengras, laos, knoflook en garnalenpasta. Basis voor rode curry.
+
+**Bron:** [FoodEx2 A042Y, Seasoning mixes](http://data.food.gov.uk/codes/foodtype/id/A042Y) (bredere groep)
 
 ## Eigenschappen
 

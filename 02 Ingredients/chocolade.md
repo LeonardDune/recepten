@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A0EQD
 ---
+
+## Beschrijving
+
+Product van cacaomassa, cacaoboter en suiker. Hoe meer cacao, hoe minder zoet.
+
+**Bron:** [FoodEx2 A0EQD, Chocolate and similar](http://data.food.gov.uk/codes/foodtype/id/A0EQD)
 
 ## Eigenschappen
 

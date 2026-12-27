@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02KD
 ---
+
+## Beschrijving
+
+Aziatische balletjes van fijngemalen vis en zetmeel. Stevig en veerkrachtig.
+
+**Bron:** [FoodEx2 A02KD, Fish balls](http://data.food.gov.uk/codes/foodtype/id/A02KD)
 
 ## Eigenschappen
 

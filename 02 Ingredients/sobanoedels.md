@@ -9,7 +9,14 @@ origin:
 aliases:
   - soba noedels
   - soba noodles
+foodex2: A04LF
 ---
+
+## Beschrijving
+
+Dunne Japanse noedels van boekweit, vaak gemengd met tarwe. Warm in bouillon of koud met een dipsaus.
+
+**Bron:** [FoodEx2 A04LF, Pasta-like products](http://data.food.gov.uk/codes/foodtype/id/A04LF) (bredere groep)
 
 ## Eigenschappen
 

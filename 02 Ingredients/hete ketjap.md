@@ -10,7 +10,14 @@ aliases:
   - ketjap pedis
   - pittige ketjap saus
   - pittige zoete sojasaus
+foodex2: A044R
 ---
+
+## Beschrijving
+
+Zoete ketjap met chilipeper, in Indonesië ketjap pedis.
+
+**Bron:** [FoodEx2 A044R, Soy sauce](http://data.food.gov.uk/codes/foodtype/id/A044R) (bredere groep)
 
 ## Eigenschappen
 

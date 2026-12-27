@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - coconut
+foodex2: A014K
 ---
+
+## Beschrijving
+
+Vrucht van de kokospalm, met wit, vet vruchtvlees en kokoswater.
+
+**Bron:** [FoodEx2 A014K, Coconuts](http://data.food.gov.uk/codes/foodtype/id/A014K)
 
 ## Eigenschappen
 

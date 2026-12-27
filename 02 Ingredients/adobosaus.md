@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A043V
 ---
+
+## Beschrijving
+
+Mexicaanse saus van gedroogde chilipepers, tomaat, azijn en specerijen. Rokerig, pittig en wat zuur; vaak in blik samen met chipotlepepers.
+
+**Bron:** [FoodEx2 A043V, Savoury sauces](http://data.food.gov.uk/codes/foodtype/id/A043V) (bredere groep)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00JS
 ---
+
+## Beschrijving
+
+Jong geoogste pompoen met een zachte, eetbare schil. Courgette hoort er ook bij.
+
+**Bron:** [FoodEx2 A00JS, Summer squashes](http://data.food.gov.uk/codes/foodtype/id/A00JS)
 
 ## Eigenschappen
 

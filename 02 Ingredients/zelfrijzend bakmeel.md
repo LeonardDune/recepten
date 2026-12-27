@@ -10,7 +10,14 @@ aliases:
   - zelfrijzendbakmeel
   - self-raising flour
   - self-rising flour
+foodex2: A003Y
 ---
+
+## Beschrijving
+
+Bloem waar al bakpoeder doorheen zit.
+
+**Bron:** [FoodEx2 A003Y, Wheat flour white](http://data.food.gov.uk/codes/foodtype/id/A003Y) (bredere groep)
 
 ## Eigenschappen
 

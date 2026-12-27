@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - balsamic vinegar
+foodex2: A04JG
 ---
+
+## Beschrijving
+
+Donkere, zoetzure Italiaanse azijn van druivenmost.
+
+**Bron:** [FoodEx2 A04JG, Balsamic vinegar and similar](http://data.food.gov.uk/codes/foodtype/id/A04JG)
 
 ## Eigenschappen
 

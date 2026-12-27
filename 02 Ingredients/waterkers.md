@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00ND
 ---
+
+## Beschrijving
+
+Bladgroente met een peperige, mosterdachtige smaak.
+
+**Bron:** [FoodEx2 A00ND, Watercresses](http://data.food.gov.uk/codes/foodtype/id/A00ND)
 
 ## Eigenschappen
 

@@ -12,6 +12,10 @@ aliases:
 geen_ingredient: true
 ---
 
+## Beschrijving
+
+Hittebestendig papier met een laagje waar deeg niet aan plakt.
+
 ## Eigenschappen
 
 ## Gebruik in recepten

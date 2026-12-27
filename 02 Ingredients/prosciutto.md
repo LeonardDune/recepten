@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A022S
 ---
+
+## Beschrijving
+
+Italiaanse gedroogde rauwe ham, dun gesneden.
+
+**Bron:** [FoodEx2 A022S, Cured seasoned pork meat](http://data.food.gov.uk/codes/foodtype/id/A022S) (bredere groep)
 
 ## Eigenschappen
 

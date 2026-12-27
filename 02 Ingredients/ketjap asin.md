@@ -11,7 +11,14 @@ aliases:
   - zoute ketjap
   - zoute sojasaus
   - ketjapsaus
+foodex2: A044R
 ---
+
+## Beschrijving
+
+Zoute Indonesische sojasaus, dun en donker.
+
+**Bron:** [FoodEx2 A044R, Soy sauce](http://data.food.gov.uk/codes/foodtype/id/A044R) (bredere groep)
 
 ## Eigenschappen
 

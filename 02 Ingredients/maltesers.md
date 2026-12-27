@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A034R
 ---
+
+## Beschrijving
+
+Merk van luchtige moutballetjes met een laag melkchocolade.
+
+**Bron:** [FoodEx2 A034R, Chocolate coated confectionery](http://data.food.gov.uk/codes/foodtype/id/A034R) (bredere groep)
 
 ## Eigenschappen
 

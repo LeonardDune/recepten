@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - white wine
+foodex2: A03MV
 ---
+
+## Beschrijving
+
+Wijn van druivensap dat zonder schillen is vergist. Droge wijn is het geschiktst om mee te koken.
+
+**Bron:** [FoodEx2 A03MV, Wine, white](http://data.food.gov.uk/codes/foodtype/id/A03MV)
 
 ## Eigenschappen
 

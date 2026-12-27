@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - raisins
+foodex2: A01ME
 ---
+
+## Beschrijving
+
+Gedroogde druiven, zoet en taai. Weken maakt ze sappiger.
+
+**Bron:** [FoodEx2 A01ME, Dried vine fruits (raisins etc.)](http://data.food.gov.uk/codes/foodtype/id/A01ME)
 
 ## Eigenschappen
 

@@ -10,7 +10,14 @@ aliases:
   - havervlokken
   - oats
   - rolled oats
+foodex2: A00DH
 ---
+
+## Beschrijving
+
+Geplette haverkorrels, ook havervlokken genoemd.
+
+**Bron:** [FoodEx2 A00DH, Oat rolled grains](http://data.food.gov.uk/codes/foodtype/id/A00DH) (bredere groep)
 
 ## Eigenschappen
 

@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - rice noodles
+foodex2: A008F
 ---
+
+## Beschrijving
+
+Noedels van rijstmeel, van heel dun tot breed. Van nature glutenvrij.
+
+**Bron:** [FoodEx2 A008F, Noodle, rice](http://data.food.gov.uk/codes/foodtype/id/A008F)
 
 ## Eigenschappen
 

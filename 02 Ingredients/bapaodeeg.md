@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - bapao deeg
+foodex2: A008G
 ---
+
+## Beschrijving
+
+Wit gistdeeg met wat suiker, bedoeld om te stomen.
+
+**Bron:** [FoodEx2 A008G, Raw doughs and pre-mixes](http://data.food.gov.uk/codes/foodtype/id/A008G) (bredere groep)
 
 ## Eigenschappen
 

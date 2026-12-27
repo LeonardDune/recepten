@@ -12,7 +12,14 @@ aliases:
   - mutton
   - geite- of schapevlees
   - rund- of schapevlees
+foodex2: A01RH
 ---
+
+## Beschrijving
+
+Vlees van volwassen schapen. Donkerder en sterker van smaak dan lam.
+
+**Bron:** [FoodEx2 A01RH, Sheep fresh meat](http://data.food.gov.uk/codes/foodtype/id/A01RH)
 
 ## Eigenschappen
 

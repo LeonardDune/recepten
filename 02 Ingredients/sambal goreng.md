@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A043V
 ---
+
+## Beschrijving
+
+Gebakken sambal van chilipeper, ui, knoflook en specerijen. Ook de naam van gerechten die daarmee zijn gemaakt.
+
+**Bron:** [FoodEx2 A043V, Savoury sauces](http://data.food.gov.uk/codes/foodtype/id/A043V) (bredere groep)
 
 ## Eigenschappen
 

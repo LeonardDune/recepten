@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - ingelegde mosterdgroenten
+foodex2: A0ETT
 ---
+
+## Beschrijving
+
+Chinese bladmosterd, ingelegd in zout en gefermenteerd. Zuur, zout en knapperig.
+
+**Bron:** [FoodEx2 A0ETT, Fermented vegetables](http://data.food.gov.uk/codes/foodtype/id/A0ETT) (bredere groep)
 
 ## Eigenschappen
 

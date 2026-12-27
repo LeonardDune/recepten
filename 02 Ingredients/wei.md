@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A0EZB
 ---
+
+## Beschrijving
+
+Het vocht dat overblijft als melk stremt bij het kaasmaken. Te gebruiken in brood en soep.
+
+**Bron:** [FoodEx2 A0EZB, Whey](http://data.food.gov.uk/codes/foodtype/id/A0EZB)
 
 ## Eigenschappen
 

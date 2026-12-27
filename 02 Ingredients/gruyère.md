@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02YP
 ---
+
+## Beschrijving
+
+Zwitserse harde koemelkkaas, vol en nootachtig. Smelt goed.
+
+**Bron:** [FoodEx2 A02YP, Cheese, gruyere](http://data.food.gov.uk/codes/foodtype/id/A02YP)
 
 ## Eigenschappen
 

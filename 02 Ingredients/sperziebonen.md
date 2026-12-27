@@ -18,7 +18,14 @@ aliases:
   - rauwe sperziebonen
   - green beans
   - french beans
+foodex2: A00PG
 ---
+
+## Beschrijving
+
+Lange groene bonen die je in de peul eet. Altijd koken, want rauw zijn ze licht giftig.
+
+**Bron:** [FoodEx2 A00PG, French beans (with pods)](http://data.food.gov.uk/codes/foodtype/id/A00PG)
 
 ## Eigenschappen
 

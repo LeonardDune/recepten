@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00ZZ
 ---
+
+## Beschrijving
+
+Zetmeelrijke tropische wortel. Rauw giftig; altijd schillen en goed garen.
+
+**Bron:** [FoodEx2 A00ZZ, Cassava roots](http://data.food.gov.uk/codes/foodtype/id/A00ZZ)
 
 ## Eigenschappen
 

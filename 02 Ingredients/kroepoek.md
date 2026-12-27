@@ -9,7 +9,14 @@ origin:
 aliases:
   - krupuk
   - prawn crackers
+foodex2: A011V
 ---
+
+## Beschrijving
+
+Krokante, luchtige chips van tapioca en garnalen, gefrituurd.
+
+**Bron:** [FoodEx2 A011V, Tapioca starch-based snacks](http://data.food.gov.uk/codes/foodtype/id/A011V) (bredere groep)
 
 ## Eigenschappen
 

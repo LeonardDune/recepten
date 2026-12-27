@@ -9,7 +9,14 @@ origin:
 aliases:
   - chinese cabbage
   - napa cabbage
+foodex2: A00GG
 ---
+
+## Beschrijving
+
+Langwerpige kool met lichte, knapperige bladeren. Mild en snel gaar.
+
+**Bron:** [FoodEx2 A00GG, Chinese cabbages](http://data.food.gov.uk/codes/foodtype/id/A00GG)
 
 ## Eigenschappen
 

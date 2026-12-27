@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02QZ
 ---
+
+## Beschrijving
+
+Frans merk van zachte roomkaas met knoflook en kruiden.
+
+**Bron:** [FoodEx2 A02QZ, Cream cheese](http://data.food.gov.uk/codes/foodtype/id/A02QZ) (bredere groep)
 
 ## Eigenschappen
 

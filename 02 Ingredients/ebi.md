@@ -10,7 +10,14 @@ aliases:
   - gedroogde garnalen
   - dried shrimp
   - dried shrimps
+foodex2: A0FDD
 ---
+
+## Beschrijving
+
+Kleine gedroogde garnalen. Zout en heel hartig; weken of fijnmalen voor gebruik.
+
+**Bron:** [FoodEx2 A0FDD, Dried shrimps and prawns](http://data.food.gov.uk/codes/foodtype/id/A0FDD)
 
 ## Eigenschappen
 

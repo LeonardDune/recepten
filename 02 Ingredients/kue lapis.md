@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00AN
 ---
+
+## Beschrijving
+
+Indonesische gestoomde koek in gekleurde laagjes, van rijstmeel en kokosmelk.
+
+**Bron:** [FoodEx2 A00AN, Cakes](http://data.food.gov.uk/codes/foodtype/id/A00AN) (bredere groep)
 
 ## Eigenschappen
 

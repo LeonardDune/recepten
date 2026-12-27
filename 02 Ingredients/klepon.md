@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A009T
 ---
+
+## Beschrijving
+
+Indonesische balletjes van kleefrijstmeel met pandan, gevuld met gesmolten palmsuiker en gerold in kokos.
+
+**Bron:** [FoodEx2 A009T, Fine bakery wares](http://data.food.gov.uk/codes/foodtype/id/A009T) (bredere groep)
 
 ## Eigenschappen
 

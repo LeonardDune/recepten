@@ -9,7 +9,14 @@ origin:
 aliases:
   - mexicaanse crema
   - mexican crema
+foodex2: A02NB
 ---
+
+## Beschrijving
+
+Dunne, licht zure room uit Mexico. Milder en vloeibaarder dan zure room.
+
+**Bron:** [FoodEx2 A02NB, Sour cream, plain](http://data.food.gov.uk/codes/foodtype/id/A02NB) (bredere groep)
 
 ## Eigenschappen
 

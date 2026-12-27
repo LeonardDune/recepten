@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A01AR
 ---
+
+## Beschrijving
+
+Gedroogde stampers van een krokus. Kostbaar, goudgeel kleurend en bloemig; een snufje is genoeg.
+
+**Bron:** [FoodEx2 A01AR, Saffron](http://data.food.gov.uk/codes/foodtype/id/A01AR)
 
 ## Eigenschappen
 

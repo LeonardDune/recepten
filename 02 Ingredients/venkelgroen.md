@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00XL
 ---
+
+## Beschrijving
+
+Het fijne groen van de venkel. Als kruid te gebruiken, met een lichte anijssmaak.
+
+**Bron:** [FoodEx2 A00XL, Fennel leaves](http://data.food.gov.uk/codes/foodtype/id/A00XL)
 
 ## Eigenschappen
 

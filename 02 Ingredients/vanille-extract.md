@@ -9,7 +9,14 @@ origin:
 aliases:
   - vanilla extract
   - vanilla
+foodex2: A019H
 ---
+
+## Beschrijving
+
+Aftreksel van vanillepeulen in alcohol. Een theelepel is meestal genoeg.
+
+**Bron:** [FoodEx2 A019H, Vanilla](http://data.food.gov.uk/codes/foodtype/id/A019H) (bredere groep)
 
 ## Eigenschappen
 

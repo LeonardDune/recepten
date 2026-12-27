@@ -10,7 +10,14 @@ aliases:
   - sinaasappels
   - orange
   - oranges
+foodex2: A01CR
 ---
+
+## Beschrijving
+
+Zoete, sappige citrusvrucht. Ook de geraspte schil geeft veel smaak.
+
+**Bron:** [FoodEx2 A01CR, Oranges, sweet](http://data.food.gov.uk/codes/foodtype/id/A01CR)
 
 ## Eigenschappen
 

@@ -9,7 +9,14 @@ origin:
 aliases:
   - cardemonextract
   - kardemom extract
+foodex2: A018V
 ---
+
+## Beschrijving
+
+Geconcentreerde smaakstof van kardemom. Een paar druppels is genoeg.
+
+**Bron:** [FoodEx2 A018V, Cardamom fruit](http://data.food.gov.uk/codes/foodtype/id/A018V) (bredere groep)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02QP
 ---
+
+## Beschrijving
+
+Zak van mozzarella, gevuld met room en mozzarellasliertjes. Vers en heel romig.
+
+**Bron:** [FoodEx2 A02QP, Cheese, burrata](http://data.food.gov.uk/codes/foodtype/id/A02QP)
 
 ## Eigenschappen
 

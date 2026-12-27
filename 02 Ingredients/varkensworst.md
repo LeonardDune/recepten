@@ -9,7 +9,14 @@ origin:
 aliases:
   - pork sausage
   - pork sausages
+foodex2: A024G
 ---
+
+## Beschrijving
+
+Worst van gekruid varkensvlees, meestal vers en rauw verkocht.
+
+**Bron:** [FoodEx2 A024G, Fresh raw sausages](http://data.food.gov.uk/codes/foodtype/id/A024G) (bredere groep)
 
 ## Eigenschappen
 

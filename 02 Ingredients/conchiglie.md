@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A007P
 ---
+
+## Beschrijving
+
+Schelpvormige pasta die saus goed vasthoudt.
+
+**Bron:** [FoodEx2 A007P, Dried durum pasta](http://data.food.gov.uk/codes/foodtype/id/A007P) (bredere groep)
 
 ## Eigenschappen
 

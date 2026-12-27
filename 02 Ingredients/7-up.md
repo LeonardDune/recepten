@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A03DZ
 ---
+
+## Beschrijving
+
+Frisdrank met koolzuur en citroen-limoensmaak.
+
+**Bron:** [FoodEx2 A03DZ, Soft drinks](http://data.food.gov.uk/codes/foodtype/id/A03DZ) (bredere groep)
 
 ## Eigenschappen
 

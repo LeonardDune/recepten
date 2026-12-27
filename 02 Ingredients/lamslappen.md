@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - schape- of lamslappen
+foodex2: A01RH
 ---
+
+## Beschrijving
+
+Plakken van de lamsschouder of -nek, geschikt om te stoven.
+
+**Bron:** [FoodEx2 A01RH, Sheep fresh meat](http://data.food.gov.uk/codes/foodtype/id/A01RH) (bredere groep)
 
 ## Eigenschappen
 

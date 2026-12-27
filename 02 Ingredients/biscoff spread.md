@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A04PE
 ---
+
+## Beschrijving
+
+Smeerbare pasta van gemalen speculaaskoekjes.
+
+**Bron:** [FoodEx2 A04PE, Confectionery including chocolate](http://data.food.gov.uk/codes/foodtype/id/A04PE) (bredere groep)
 
 ## Eigenschappen
 

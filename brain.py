@@ -6,6 +6,7 @@ Gebruik:
   python brain.py --gaps               # ingrediënten zonder eigen note (gesorteerd op frequentie)
   python brain.py --gaps --create      # zelfde + maak de ontbrekende stubs meteen aan
   python brain.py --namen              # nieuwe, dubbele en Engelse ingrediëntnamen (tegen de aliases in 02 Ingredients)
+  python brain.py --beschrijving       # ingrediëntnotities zonder beschrijving
   python brain.py --namen --koppel     # zelfde + zet bekende synoniemen meteen om naar de hoofdnaam
   python brain.py --stats              # overzicht van de vault
   python brain.py --query "..."        # open vraag aan Claude met je recepten als context
@@ -87,10 +88,21 @@ def add_alias(path: Path, alias: str) -> None:
     path.write_text(t, encoding="utf-8")
 
 
+def zonder_beschrijving() -> list[str]:
+    leeg = []
+    for p in sorted((VAULT / "02 Ingredients").glob("*.md")):
+        t = p.read_text(encoding="utf-8").replace("\r\n", "\n")
+        m = re.search(r"^## Beschrijving[ \t]*\n(.*?)(?=^#|\Z)", t, re.M | re.S)
+        if not m or not m.group(1).split("**Bron:**")[0].strip():
+            leeg.append(p.stem)
+    return leeg
+
+
 def ingredient_stub(naam: str) -> str:
     return (
         f"---\ntitle: {naam}\ntags:\n  - ingredient\n"
-        "category: \nseason: \nsmoke_point: \norigin: \naliases:\n---\n\n"
+        "category: \nseason: \nsmoke_point: \norigin: \naliases:\nfoodex2: \n---\n\n"
+        "## Beschrijving\n\n"
         "## Eigenschappen\n\n"
         "## Gebruik in recepten\n\n"
         "```dataview\n"
@@ -349,6 +361,7 @@ def main() -> None:
     )
     parser.add_argument("--gaps",   action="store_true", help="toon ingrediënten zonder note")
     parser.add_argument("--namen",  action="store_true", help="vergelijk ingrediëntnamen met de synoniemen in 02 Ingredients")
+    parser.add_argument("--beschrijving", action="store_true", help="ingrediëntnotities zonder beschrijving")
     parser.add_argument("--koppel", action="store_true", help="zet bekende synoniemen om naar de hoofdnaam (samen met --namen)")
     parser.add_argument("--dagen",  type=int, default=0, metavar="N", help="losse tekstregels alleen bekijken in recepten van de laatste N dagen (samen met --namen)")
     parser.add_argument("--create", action="store_true", help="maak ontbrekende stubs aan (gebruik samen met --gaps)")
@@ -359,6 +372,8 @@ def main() -> None:
 
     if args.namen:
         cmd_namen(koppel=args.koppel, dagen=args.dagen)
+    elif args.beschrijving:
+        print("\n".join(zonder_beschrijving()) or "Alle ingrediënten hebben een beschrijving.")
     elif args.gaps:
         cmd_gaps(create=args.create)
     elif args.stats:

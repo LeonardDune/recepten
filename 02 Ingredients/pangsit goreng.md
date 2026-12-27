@@ -8,6 +8,10 @@ smoke_point:
 origin: 
 ---
 
+## Beschrijving
+
+Gefrituurde Indonesisch-Chinese deegpakketjes met een hartige vulling.
+
 ## Eigenschappen
 
 ## Gebruik in recepten

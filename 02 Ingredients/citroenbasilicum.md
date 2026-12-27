@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00VV
 ---
+
+## Beschrijving
+
+Basilicumsoort met een duidelijke citroengeur, in Indonesië kemangi genoemd.
+
+**Bron:** [FoodEx2 A00VV, Basil](http://data.food.gov.uk/codes/foodtype/id/A00VV) (bredere groep)
 
 ## Eigenschappen
 

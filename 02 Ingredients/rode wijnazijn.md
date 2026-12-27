@@ -9,7 +9,14 @@ origin:
 aliases:
   - rodewijnazijn
   - red wine vinegar
+foodex2: A044M
 ---
+
+## Beschrijving
+
+Azijn van rode wijn. Fris en stevig, voor dressings en marinades.
+
+**Bron:** [FoodEx2 A044M, Vinegar, wine](http://data.food.gov.uk/codes/foodtype/id/A044M)
 
 ## Eigenschappen
 

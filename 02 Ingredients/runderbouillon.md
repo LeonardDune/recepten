@@ -9,7 +9,14 @@ origin:
 aliases:
   - beef stock
   - beef broth
+foodex2: A041T
 ---
+
+## Beschrijving
+
+Bouillon getrokken van rundvlees en botten, met groente en kruiden.
+
+**Bron:** [FoodEx2 A041T, Meat soup](http://data.food.gov.uk/codes/foodtype/id/A041T) (bredere groep)
 
 ## Eigenschappen
 

@@ -9,7 +9,14 @@ origin:
 aliases:
   - ba pao meel
   - bao flour
+foodex2: A003Y
 ---
+
+## Beschrijving
+
+Fijne, heel witte tarwebloem met weinig eiwit. Geeft zachte, blanke gestoomde broodjes.
+
+**Bron:** [FoodEx2 A003Y, Wheat flour white](http://data.food.gov.uk/codes/foodtype/id/A003Y) (bredere groep)
 
 ## Eigenschappen
 

@@ -9,7 +9,14 @@ origin:
 aliases:
   - volkorenmeel van rogge
   - rye flour
+foodex2: A003M
 ---
+
+## Beschrijving
+
+Volkoren gemalen rogge. Geeft stevig, donker brood met een zurige smaak.
+
+**Bron:** [FoodEx2 A003M, Rye flour, wholemeal](http://data.food.gov.uk/codes/foodtype/id/A003M)
 
 ## Eigenschappen
 

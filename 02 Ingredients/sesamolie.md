@@ -10,7 +10,14 @@ aliases:
   - geroosterde sesamolie
   - sesame oil
   - toasted sesame oil
+foodex2: A037C
 ---
+
+## Beschrijving
+
+Olie van sesamzaad. De donkere, geroosterde soort is sterk van smaak en gaat er pas op het laatst bij.
+
+**Bron:** [FoodEx2 A037C, Sesame seed oil, edible](http://data.food.gov.uk/codes/foodtype/id/A037C)
 
 ## Eigenschappen
 

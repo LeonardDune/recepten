@@ -10,7 +10,14 @@ aliases:
   - lime juice
 koop_als: limoen
 koop_per: 2 el
+foodex2: A03AJ
 ---
+
+## Beschrijving
+
+Zuur sap van verse limoen.
+
+**Bron:** [FoodEx2 A03AJ, Juice, lime](http://data.food.gov.uk/codes/foodtype/id/A03AJ)
 
 ## Eigenschappen
 

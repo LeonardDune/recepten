@@ -9,7 +9,14 @@ origin:
 aliases:
   - bok choy
   - pak choi
+foodex2: A00GJ
 ---
+
+## Beschrijving
+
+Chinese bladkool met sappige witte stelen en donkergroen blad. Snel gaar.
+
+**Bron:** [FoodEx2 A00GJ, Pak-choi](http://data.food.gov.uk/codes/foodtype/id/A00GJ)
 
 ## Eigenschappen
 

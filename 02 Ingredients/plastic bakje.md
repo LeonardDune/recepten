@@ -9,6 +9,10 @@ origin:
 geen_ingredient: true
 ---
 
+## Beschrijving
+
+Bewaarbakje.
+
 ## Eigenschappen
 
 ## Gebruik in recepten

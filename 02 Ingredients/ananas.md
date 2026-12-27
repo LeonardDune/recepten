@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - pineapple
+foodex2: A01LP
 ---
+
+## Beschrijving
+
+Tropische vrucht met geel, sappig en zoetzuur vruchtvlees.
+
+**Bron:** [FoodEx2 A01LP, Pineapples](http://data.food.gov.uk/codes/foodtype/id/A01LP)
 
 ## Eigenschappen
 

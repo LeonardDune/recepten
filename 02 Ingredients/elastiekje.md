@@ -9,6 +9,10 @@ origin:
 geen_ingredient: true
 ---
 
+## Beschrijving
+
+Hulpmiddel om iets bij elkaar te houden.
+
 ## Eigenschappen
 
 ## Gebruik in recepten

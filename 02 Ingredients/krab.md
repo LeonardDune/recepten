@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02FL
 ---
+
+## Beschrijving
+
+Schaaldier met zoet, zacht wit en bruin vlees.
+
+**Bron:** [FoodEx2 A02FL, Crabs, sea-spiders](http://data.food.gov.uk/codes/foodtype/id/A02FL) (bredere groep)
 
 ## Eigenschappen
 

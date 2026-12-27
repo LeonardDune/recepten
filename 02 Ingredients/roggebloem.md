@@ -9,7 +9,14 @@ origin:
 aliases:
   - light rye flour
   - white rye flour
+foodex2: A003K
 ---
+
+## Beschrijving
+
+Gezeefde, gemalen rogge. Lichter en fijner dan roggemeel.
+
+**Bron:** [FoodEx2 A003K, Rye flour, refined](http://data.food.gov.uk/codes/foodtype/id/A003K)
 
 ## Eigenschappen
 

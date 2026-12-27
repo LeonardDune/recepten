@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A01BQ
 ---
+
+## Beschrijving
+
+Ontpitte olijven met een vulling, bijvoorbeeld paprika, ansjovis of amandel.
+
+**Bron:** [FoodEx2 A01BQ, Table olives ready for consumption](http://data.food.gov.uk/codes/foodtype/id/A01BQ) (bredere groep)
 
 ## Eigenschappen
 

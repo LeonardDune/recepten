@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - custard powder
+foodex2: A02PX
 ---
+
+## Beschrijving
+
+Gebonden poeder van maïszetmeel met vanillesmaak en gele kleur, voor vla en banketbakkersroom.
+
+**Bron:** [FoodEx2 A02PX, Custard](http://data.food.gov.uk/codes/foodtype/id/A02PX)
 
 ## Eigenschappen
 

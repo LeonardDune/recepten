@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A007L
 ---
+
+## Beschrijving
+
+Platte pastabladen om laagjes mee te bouwen in een ovenschotel.
+
+**Bron:** [FoodEx2 A007L, Dried pasta](http://data.food.gov.uk/codes/foodtype/id/A007L) (bredere groep)
 
 ## Eigenschappen
 

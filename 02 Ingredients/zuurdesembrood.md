@@ -9,7 +9,14 @@ origin:
 aliases:
   - sourdough bread
   - sourdough
+foodex2: A004V
 ---
+
+## Beschrijving
+
+Brood dat rijst met zuurdesem: een natuurlijke gistcultuur van meel en water. Licht zuur, met een stevige korst.
+
+**Bron:** [FoodEx2 A004V, Bread and similar products](http://data.food.gov.uk/codes/foodtype/id/A004V) (bredere groep)
 
 ## Eigenschappen
 

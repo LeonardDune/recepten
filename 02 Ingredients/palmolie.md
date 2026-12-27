@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A037N
 ---
+
+## Beschrijving
+
+Vet uit de vruchten van de oliepalm. Ongeraffineerd is het rood en uitgesproken van smaak, zoals in de West-Afrikaanse keuken.
+
+**Bron:** [FoodEx2 A037N, Palm oil/fat](http://data.food.gov.uk/codes/foodtype/id/A037N)
 
 ## Eigenschappen
 

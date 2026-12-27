@@ -11,7 +11,14 @@ aliases:
   - laurierbladeren
   - bay leaf
   - bay leaves
+foodex2: A016Z
 ---
+
+## Beschrijving
+
+Stevig, geurig blad dat meetrekt in soep en stoofvlees. Haal het er voor het opdienen uit.
+
+**Bron:** [FoodEx2 A016Z, Bay leaves, dry](http://data.food.gov.uk/codes/foodtype/id/A016Z)
 
 ## Eigenschappen
 

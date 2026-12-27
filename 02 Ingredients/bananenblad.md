@@ -12,6 +12,10 @@ aliases:
   - banana leaves
 ---
 
+## Beschrijving
+
+Groot blad om eten in te stomen of te grillen. Geeft een licht aroma, maar wordt niet gegeten.
+
 ## Eigenschappen
 
 ## Gebruik in recepten

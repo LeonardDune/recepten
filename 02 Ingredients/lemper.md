@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A040Z
 ---
+
+## Beschrijving
+
+Indonesische snack van kleefrijst met gekruide kip, gewikkeld in bananenblad.
+
+**Bron:** [FoodEx2 A040Z, Rice based dishes, cooked](http://data.food.gov.uk/codes/foodtype/id/A040Z) (bredere groep)
 
 ## Eigenschappen
 

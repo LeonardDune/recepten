@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - haddock
+foodex2: A02CA
 ---
+
+## Beschrijving
+
+Witte zeevis, familie van de kabeljauw, met fijn en licht zoet vlees.
+
+**Bron:** [FoodEx2 A02CA, Haddock](http://data.food.gov.uk/codes/foodtype/id/A02CA)
 
 ## Eigenschappen
 

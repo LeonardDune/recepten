@@ -10,7 +10,14 @@ aliases:
   - augurken
   - gherkin
   - pickles
+foodex2: A00JP
 ---
+
+## Beschrijving
+
+Kleine komkommerachtige vrucht, meestal zoetzuur of zuur ingelegd.
+
+**Bron:** [FoodEx2 A00JP, Gherkins](http://data.food.gov.uk/codes/foodtype/id/A00JP)
 
 ## Eigenschappen
 

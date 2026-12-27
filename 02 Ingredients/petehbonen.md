@@ -14,7 +14,14 @@ aliases:
   - petai beans
   - stinkboontjes
   - stinkbonen
+foodex2: A011Y
 ---
+
+## Beschrijving
+
+Platte groene bonen uit Zuidoost-Azië, ook peteh of petai. Sterk van geur en licht bitter.
+
+**Bron:** [FoodEx2 A011Y, Legumes fresh seeds (beans, peas etc.)](http://data.food.gov.uk/codes/foodtype/id/A011Y) (bredere groep)
 
 ## Eigenschappen
 

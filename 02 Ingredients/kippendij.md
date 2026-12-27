@@ -12,7 +12,14 @@ aliases:
   - chicken thighs
   - chicken thigh
   - bone-in
+foodex2: A01SP
 ---
+
+## Beschrijving
+
+Donkerder en vetter vlees dan filet, waardoor het sappig blijft.
+
+**Bron:** [FoodEx2 A01SP, Chicken fresh meat](http://data.food.gov.uk/codes/foodtype/id/A01SP) (bredere groep)
 
 ## Eigenschappen
 

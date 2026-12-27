@@ -10,7 +10,14 @@ aliases:
   - limoenen
   - lime
   - limes
+foodex2: A01CA
 ---
+
+## Beschrijving
+
+Kleine groene citrusvrucht, zuur en geurig. Zowel sap als schil wordt gebruikt.
+
+**Bron:** [FoodEx2 A01CA, Limes](http://data.food.gov.uk/codes/foodtype/id/A01CA)
 
 ## Eigenschappen
 

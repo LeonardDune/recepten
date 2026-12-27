@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A015X
 ---
+
+## Beschrijving
+
+Groene, platte zaden met een nootachtige smaak. Lekker geroosterd.
+
+**Bron:** [FoodEx2 A015X, Pumpkin seeds](http://data.food.gov.uk/codes/foodtype/id/A015X)
 
 ## Eigenschappen
 

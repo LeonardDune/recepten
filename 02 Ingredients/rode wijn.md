@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - red wine
+foodex2: A03MX
 ---
+
+## Beschrijving
+
+Wijn van blauwe druiven, vergist met de schil. Geeft stoofgerechten kleur en diepte.
+
+**Bron:** [FoodEx2 A03MX, Wine, red](http://data.food.gov.uk/codes/foodtype/id/A03MX)
 
 ## Eigenschappen
 

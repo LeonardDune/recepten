@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02YM
 ---
+
+## Beschrijving
+
+Zwitserse harde kaas met grote gaten en een zoete, nootachtige smaak. Smelt goed.
+
+**Bron:** [FoodEx2 A02YM, Cheese, emmental](http://data.food.gov.uk/codes/foodtype/id/A02YM)
 
 ## Eigenschappen
 

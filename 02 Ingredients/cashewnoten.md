@@ -9,7 +9,14 @@ origin:
 aliases:
   - cashews
   - cashew nuts
+foodex2: A014H
 ---
+
+## Beschrijving
+
+Zachte, romige gebogen noot, licht zoet van smaak.
+
+**Bron:** [FoodEx2 A014H, Cashew nuts](http://data.food.gov.uk/codes/foodtype/id/A014H)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00XH
 ---
+
+## Beschrijving
+
+Fijn, veervormig kruid met een frisse, anijsachtige smaak. Klassiek bij vis en komkommer.
+
+**Bron:** [FoodEx2 A00XH, Dill leaves](http://data.food.gov.uk/codes/foodtype/id/A00XH)
 
 ## Eigenschappen
 

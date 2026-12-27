@@ -14,7 +14,14 @@ aliases:
   - coriander powder
   - coriander seed
   - coriander seeds
+foodex2: A018D
 ---
+
+## Beschrijving
+
+Gemalen korianderzaad. Warm, zoet en citrusachtig; iets heel anders dan het verse blad.
+
+**Bron:** [FoodEx2 A018D, Coriander seed](http://data.food.gov.uk/codes/foodtype/id/A018D)
 
 ## Eigenschappen
 

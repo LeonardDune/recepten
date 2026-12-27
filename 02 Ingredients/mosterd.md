@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - mustard
+foodex2: A044G
 ---
+
+## Beschrijving
+
+Smeuïge saus van mosterdzaad, azijn en zout. Van mild tot scherp.
+
+**Bron:** [FoodEx2 A044G, Mustard and related sauces](http://data.food.gov.uk/codes/foodtype/id/A044G)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02TY
 ---
+
+## Beschrijving
+
+Halfharde koemelkkaas uit het Italiaanse Aostadal. Mild, nootachtig en goed smeltend.
+
+**Bron:** [FoodEx2 A02TY, Cheese, fontina](http://data.food.gov.uk/codes/foodtype/id/A02TY)
 
 ## Eigenschappen
 

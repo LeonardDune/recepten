@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A009V
 ---
+
+## Beschrijving
+
+Knapperige speculaaskoekjes met karamel- en kaneelsmaak, van het merk Lotus.
+
+**Bron:** [FoodEx2 A009V, Biscuits](http://data.food.gov.uk/codes/foodtype/id/A009V) (bredere groep)
 
 ## Eigenschappen
 

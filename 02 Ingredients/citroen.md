@@ -11,7 +11,14 @@ aliases:
   - lemon
   - lemons
   - citroen of limoen
+foodex2: A01BY
 ---
+
+## Beschrijving
+
+Zure gele citrusvrucht. Zowel het sap als de gele schil wordt gebruikt.
+
+**Bron:** [FoodEx2 A01BY, Lemons](http://data.food.gov.uk/codes/foodtype/id/A01BY)
 
 ## Eigenschappen
 

@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - orange juice
+foodex2: A03AM
 ---
+
+## Beschrijving
+
+Zoetzuur sap van geperste sinaasappels.
+
+**Bron:** [FoodEx2 A03AM, Juice, orange](http://data.food.gov.uk/codes/foodtype/id/A03AM)
 
 ## Eigenschappen
 

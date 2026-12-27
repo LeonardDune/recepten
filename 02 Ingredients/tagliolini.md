@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A007M
 ---
+
+## Beschrijving
+
+Heel smalle, platte pastaslierten met ei. Snel gaar.
+
+**Bron:** [FoodEx2 A007M, Dried egg pasta](http://data.food.gov.uk/codes/foodtype/id/A007M) (bredere groep)
 
 ## Eigenschappen
 

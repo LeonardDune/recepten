@@ -11,7 +11,14 @@ aliases:
   - peanuts
   - unsalted peanuts
   - peanut
+foodex2: A015H
 ---
+
+## Beschrijving
+
+Peulvrucht die onder de grond groeit en als noot wordt gegeten.
+
+**Bron:** [FoodEx2 A015H, Peanuts](http://data.food.gov.uk/codes/foodtype/id/A015H)
 
 ## Eigenschappen
 

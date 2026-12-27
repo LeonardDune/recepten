@@ -10,7 +10,14 @@ aliases:
   - raw shrimp
   - raw shrimps
   - raw prawns
+foodex2: A02FX
 ---
+
+## Beschrijving
+
+Ongekookte grijze of blauwige garnalen, die roze worden bij het garen. Voor gerechten waarin ze meebakken.
+
+**Bron:** [FoodEx2 A02FX, Shrimps and prawns](http://data.food.gov.uk/codes/foodtype/id/A02FX) (bredere groep)
 
 ## Eigenschappen
 

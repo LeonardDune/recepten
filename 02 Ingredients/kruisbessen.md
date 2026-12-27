@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A0CFN
 ---
+
+## Beschrijving
+
+Zure, sappige bessen met een stevige schil.
+
+**Bron:** [FoodEx2 A0CFN, Gooseberries (green, red and yellow)](http://data.food.gov.uk/codes/foodtype/id/A0CFN)
 
 ## Eigenschappen
 

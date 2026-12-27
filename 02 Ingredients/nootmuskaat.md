@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - nutmeg
+foodex2: A018J
 ---
+
+## Beschrijving
+
+Harde pit met een warme, zoete smaak. Vers raspen en spaarzaam gebruiken.
+
+**Bron:** [FoodEx2 A018J, Nutmeg seed](http://data.food.gov.uk/codes/foodtype/id/A018J)
 
 ## Eigenschappen
 

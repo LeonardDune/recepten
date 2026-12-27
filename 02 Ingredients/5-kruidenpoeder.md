@@ -15,7 +15,14 @@ aliases:
   - chinese 5-spices
   - five-spice powder
   - chinese five spice
+foodex2: A042Z
 ---
+
+## Beschrijving
+
+Chinees mengsel van gemalen specerijen, meestal steranijs, venkelzaad, kruidnagel, kaneel en sichuanpeper. Warm en licht zoet.
+
+**Bron:** [FoodEx2 A042Z, Mixed herbs and spices](http://data.food.gov.uk/codes/foodtype/id/A042Z) (bredere groep)
 
 ## Eigenschappen
 

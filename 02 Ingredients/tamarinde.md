@@ -16,9 +16,16 @@ aliases:
   - keuken-tamarinde
   - kitchen tamarind
   - "asem (tamarinde)"
+foodex2: A019J
 ---
 
 # Tamarinde
+
+## Beschrijving
+
+Zuur, kleverig vruchtvlees uit de peul van de tamarindeboom, ook asem. Oplossen in heet water en zeven.
+
+**Bron:** [FoodEx2 A019J, Tamarind](http://data.food.gov.uk/codes/foodtype/id/A019J)
 
 Zure vrucht gebruikt in Indonesische keuken als smaakmaker.
 

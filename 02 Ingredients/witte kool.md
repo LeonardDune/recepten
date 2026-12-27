@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - white cabbage
+foodex2: A00GC
 ---
+
+## Beschrijving
+
+Stevige sluitkool, rauw knapperig en gegaard zoet.
+
+**Bron:** [FoodEx2 A00GC, White cabbage](http://data.food.gov.uk/codes/foodtype/id/A00GC)
 
 ## Eigenschappen
 

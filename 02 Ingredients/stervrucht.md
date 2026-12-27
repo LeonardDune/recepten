@@ -10,7 +10,14 @@ aliases:
   - sterfruit
   - belimbing
   - star fruit
+foodex2: A01HM
 ---
+
+## Beschrijving
+
+Gele, ribbelige tropische vrucht, stervormig op doorsnede. Fris en zoetzuur.
+
+**Bron:** [FoodEx2 A01HM, Carambolas](http://data.food.gov.uk/codes/foodtype/id/A01HM)
 
 ## Eigenschappen
 

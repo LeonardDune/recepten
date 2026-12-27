@@ -9,7 +9,14 @@ origin:
 aliases:
   - cinnamon
   - gemalen kaneel
+foodex2: A019V
 ---
+
+## Beschrijving
+
+Gedroogde binnenbast van de kaneelboom, meestal gemalen. Zoet en warm.
+
+**Bron:** [FoodEx2 A019V, Cinnamon bark](http://data.food.gov.uk/codes/foodtype/id/A019V)
 
 ## Eigenschappen
 

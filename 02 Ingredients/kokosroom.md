@@ -9,7 +9,14 @@ origin:
 aliases:
   - coconut cream
   - kokoscrème
+foodex2: A01BK
 ---
+
+## Beschrijving
+
+Dikker en vetter dan kokosmelk, met minder water.
+
+**Bron:** [FoodEx2 A01BK, Coconut milk (cocos nucifera) liquid](http://data.food.gov.uk/codes/foodtype/id/A01BK) (bredere groep)
 
 ## Eigenschappen
 

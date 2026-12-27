@@ -9,7 +9,14 @@ origin:
 aliases:
   - rosemary
   - rosemary leaves
+foodex2: A00YF
 ---
+
+## Beschrijving
+
+Naaldvormig, harsig kruid. Kan goed lang meegaren met vlees en aardappel.
+
+**Bron:** [FoodEx2 A00YF, Rosemary](http://data.food.gov.uk/codes/foodtype/id/A00YF)
 
 ## Eigenschappen
 

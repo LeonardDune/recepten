@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A004V
 ---
+
+## Beschrijving
+
+Zacht gestoomd broodje van wit gistdeeg, meestal met een hartige vulling.
+
+**Bron:** [FoodEx2 A004V, Bread and similar products](http://data.food.gov.uk/codes/foodtype/id/A004V) (bredere groep)
 
 ## Eigenschappen
 

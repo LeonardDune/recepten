@@ -15,7 +15,14 @@ aliases:
   - ground black pepper
   - ground pepper
 winkelnaam: zwarte peper
+foodex2: A019C
 ---
+
+## Beschrijving
+
+Gemalen zwarte peper: gedroogde onrijpe bessen van de peperplant. Vers gemalen het geurigst.
+
+**Bron:** [FoodEx2 A019C, Black pepper](http://data.food.gov.uk/codes/foodtype/id/A019C)
 
 ## Eigenschappen
 

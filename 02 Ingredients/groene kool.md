@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - green cabbage
+foodex2: A00GB
 ---
+
+## Beschrijving
+
+Sluitkool met groene bladeren, zoals savooiekool. Steviger van smaak dan witte kool.
+
+**Bron:** [FoodEx2 A00GB, Savoy cabbages](http://data.food.gov.uk/codes/foodtype/id/A00GB) (bredere groep)
 
 ## Eigenschappen
 

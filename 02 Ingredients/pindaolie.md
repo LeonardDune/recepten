@@ -9,7 +9,14 @@ origin:
 aliases:
   - arachideolie
   - peanut oil
+foodex2: A037A
 ---
+
+## Beschrijving
+
+Olie van pinda's die goed tegen hoge hitte kan. Let op bij een pinda-allergie.
+
+**Bron:** [FoodEx2 A037A, Peanut oil, edible](http://data.food.gov.uk/codes/foodtype/id/A037A)
 
 ## Eigenschappen
 

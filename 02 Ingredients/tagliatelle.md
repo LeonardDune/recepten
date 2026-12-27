@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A007M
 ---
+
+## Beschrijving
+
+Lange, platte pastalinten met ei.
+
+**Bron:** [FoodEx2 A007M, Dried egg pasta](http://data.food.gov.uk/codes/foodtype/id/A007M) (bredere groep)
 
 ## Eigenschappen
 

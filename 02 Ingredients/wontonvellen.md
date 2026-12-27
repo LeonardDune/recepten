@@ -18,7 +18,14 @@ aliases:
   - pangsiet
   - wonton wrappers
   - dumpling wrappers
+foodex2: A008T
 ---
+
+## Beschrijving
+
+Dunne vierkante vellen van tarwebloem, meestal met ei, om te vullen en te stomen, koken of frituren.
+
+**Bron:** [FoodEx2 A008T, Unleavened doughs](http://data.food.gov.uk/codes/foodtype/id/A008T) (bredere groep)
 
 ## Eigenschappen
 

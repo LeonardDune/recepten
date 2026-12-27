@@ -10,7 +10,14 @@ aliases:
   - anijszaad
   - aniseed
   - anise
+foodex2: A017Y
 ---
+
+## Beschrijving
+
+Kleine zaden met een zoete dropsmaak. Iets anders dan steranijs, al lijkt de smaak erop.
+
+**Bron:** [FoodEx2 A017Y, Anise seed](http://data.food.gov.uk/codes/foodtype/id/A017Y)
 
 ## Eigenschappen
 

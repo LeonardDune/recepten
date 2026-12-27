@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A024Q
 ---
+
+## Beschrijving
+
+Zachte, smeerbare varkensworst uit Calabrië met veel chilipeper. Smelt in een warme saus.
+
+**Bron:** [FoodEx2 A024Q, Cured unripened raw sausages](http://data.food.gov.uk/codes/foodtype/id/A024Q) (bredere groep)
 
 ## Eigenschappen
 

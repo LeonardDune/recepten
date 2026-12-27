@@ -9,7 +9,14 @@ origin:
 aliases:
   - ice cubes
   - ice
+foodex2: A03DM
 ---
+
+## Beschrijving
+
+Bevroren water, om te koelen.
+
+**Bron:** [FoodEx2 A03DM, Ice from tap water](http://data.food.gov.uk/codes/foodtype/id/A03DM)
 
 ## Eigenschappen
 

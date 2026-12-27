@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A0B9J
 ---
+
+## Beschrijving
+
+Japanse bouillon van gedroogd zeewier (kombu) en vlokken gedroogde bonito.
+
+**Bron:** [FoodEx2 A0B9J, Soups (dry mixture uncooked)](http://data.food.gov.uk/codes/foodtype/id/A0B9J) (bredere groep)
 
 ## Eigenschappen
 

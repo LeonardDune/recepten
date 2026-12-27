@@ -9,7 +9,14 @@ origin:
 aliases:
   - chocolade met een smaakje
   - dark chocolate
+foodex2: A034G
 ---
+
+## Beschrijving
+
+Donkere chocolade met veel cacao en zonder melk.
+
+**Bron:** [FoodEx2 A034G, Bitter chocolate](http://data.food.gov.uk/codes/foodtype/id/A034G)
 
 ## Eigenschappen
 

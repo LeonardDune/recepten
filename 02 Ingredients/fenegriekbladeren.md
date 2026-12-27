@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A0DJF
 ---
+
+## Beschrijving
+
+Blad van de fenegriek, vers of gedroogd (kasuri methi). Bitter en kruidig, voor Indiase gerechten.
+
+**Bron:** [FoodEx2 A0DJF, Fenugreek leaves](http://data.food.gov.uk/codes/foodtype/id/A0DJF)
 
 ## Eigenschappen
 

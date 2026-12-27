@@ -10,7 +10,14 @@ aliases:
   - marsala wijn
   - marsalawijn
   - marsala wine
+foodex2: A03NG
 ---
+
+## Beschrijving
+
+Versterkte wijn van Sicilië, droog of zoet. Voor sauzen en nagerechten.
+
+**Bron:** [FoodEx2 A03NG, Fortified and liqueur wines](http://data.food.gov.uk/codes/foodtype/id/A03NG) (bredere groep)
 
 ## Eigenschappen
 

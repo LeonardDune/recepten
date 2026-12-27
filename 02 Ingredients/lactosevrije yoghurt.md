@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02NG
 ---
+
+## Beschrijving
+
+Gewone yoghurt waarvan de melksuiker met een enzym is gesplitst.
+
+**Bron:** [FoodEx2 A02NG, Yoghurt, cow milk, plain](http://data.food.gov.uk/codes/foodtype/id/A02NG) (bredere groep)
 
 ## Eigenschappen
 

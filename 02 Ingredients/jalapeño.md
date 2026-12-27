@@ -14,7 +14,14 @@ aliases:
   - jalapeno
   - jalapenopeper
   - jalapeno pepper
+foodex2: A00JB
 ---
+
+## Beschrijving
+
+Dikke groene Mexicaanse chilipeper, mild tot middelheet. Ook ingelegd verkrijgbaar.
+
+**Bron:** [FoodEx2 A00JB, Chili peppers](http://data.food.gov.uk/codes/foodtype/id/A00JB) (bredere groep)
 
 ## Eigenschappen
 

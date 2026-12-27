@@ -15,7 +15,14 @@ aliases:
   - carrot
   - carrots
   - young carrots
+foodex2: A00QH
 ---
+
+## Beschrijving
+
+Zoete oranje wortelgroente, rauw knapperig en gegaard zacht.
+
+**Bron:** [FoodEx2 A00QH, Carrots](http://data.food.gov.uk/codes/foodtype/id/A00QH)
 
 ## Eigenschappen
 

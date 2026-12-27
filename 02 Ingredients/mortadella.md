@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A025Q
 ---
+
+## Beschrijving
+
+Italiaanse gekookte varkensworst uit Bologna met blokjes vet, soms met pistachenoten.
+
+**Bron:** [FoodEx2 A025Q, Mortadella-type sausage](http://data.food.gov.uk/codes/foodtype/id/A025Q)
 
 ## Eigenschappen
 

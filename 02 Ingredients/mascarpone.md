@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - mascarpone cheese
+foodex2: A02QH
 ---
+
+## Beschrijving
+
+Dikke, romige Italiaanse verse kaas van room. Zacht en zoet, klassiek in tiramisu.
+
+**Bron:** [FoodEx2 A02QH, Mascarpone](http://data.food.gov.uk/codes/foodtype/id/A02QH)
 
 ## Eigenschappen
 

@@ -11,7 +11,14 @@ aliases:
   - volkoren tarwe
   - whole wheat flour
   - wholemeal flour
+foodex2: A004B
 ---
+
+## Beschrijving
+
+Meel van de hele tarwekorrel, met zemelen en kiem. Neemt meer water op dan bloem.
+
+**Bron:** [FoodEx2 A004B, Wheat wholemeal flour](http://data.food.gov.uk/codes/foodtype/id/A004B)
 
 ## Eigenschappen
 

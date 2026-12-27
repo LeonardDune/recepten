@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A0F4S
 ---
+
+## Beschrijving
+
+Helder, licht zoet vocht uit een jonge kokosnoot.
+
+**Bron:** [FoodEx2 A0F4S, Coconut water](http://data.food.gov.uk/codes/foodtype/id/A0F4S)
 
 ## Eigenschappen
 

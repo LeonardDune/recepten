@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - vegetarisch gehackt
+foodex2: A03TE
 ---
+
+## Beschrijving
+
+Vleesvervanger in rulle vorm, meestal van soja, erwten of tarwe.
+
+**Bron:** [FoodEx2 A03TE, Meat imitates](http://data.food.gov.uk/codes/foodtype/id/A03TE) (bredere groep)
 
 ## Eigenschappen
 

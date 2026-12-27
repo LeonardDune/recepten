@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - pomegranate
+foodex2: A01LH
 ---
+
+## Beschrijving
+
+Vrucht vol rode, sappige zaadjes, zoet en zuur tegelijk.
+
+**Bron:** [FoodEx2 A01LH, Granate apples](http://data.food.gov.uk/codes/foodtype/id/A01LH)
 
 ## Eigenschappen
 

@@ -9,7 +9,14 @@ origin:
 aliases:
   - coconut milk
   - can coconut milk
+foodex2: A01BK
 ---
+
+## Beschrijving
+
+Vloeistof van geperst kokosvlees met water. Romig en mild.
+
+**Bron:** [FoodEx2 A01BK, Coconut milk (cocos nucifera) liquid](http://data.food.gov.uk/codes/foodtype/id/A01BK)
 
 ## Eigenschappen
 

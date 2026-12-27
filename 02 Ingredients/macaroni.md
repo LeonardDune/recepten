@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - maccheroni
+foodex2: A007P
 ---
+
+## Beschrijving
+
+Korte, gebogen pastabuisjes.
+
+**Bron:** [FoodEx2 A007P, Dried durum pasta](http://data.food.gov.uk/codes/foodtype/id/A007P) (bredere groep)
 
 ## Eigenschappen
 

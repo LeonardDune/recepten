@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A046G
 ---
+
+## Beschrijving
+
+Zoetzure Chinese saus van pruimen, suiker, azijn en specerijen.
+
+**Bron:** [FoodEx2 A046G, Fruit sauce](http://data.food.gov.uk/codes/foodtype/id/A046G) (bredere groep)
 
 ## Eigenschappen
 

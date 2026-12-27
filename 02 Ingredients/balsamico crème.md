@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A04JG
 ---
+
+## Beschrijving
+
+Ingedikte, zoete saus op basis van balsamicoazijn, om gerechten mee te besprenkelen.
+
+**Bron:** [FoodEx2 A04JG, Balsamic vinegar and similar](http://data.food.gov.uk/codes/foodtype/id/A04JG) (bredere groep)
 
 ## Eigenschappen
 

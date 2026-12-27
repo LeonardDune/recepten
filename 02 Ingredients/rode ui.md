@@ -10,7 +10,14 @@ aliases:
   - rode uien
   - red onion
   - red onions
+foodex2: A0DND
 ---
+
+## Beschrijving
+
+Ui met een paarsrode schil. Milder dan de gele en daarom geschikt om rauw te eten.
+
+**Bron:** [FoodEx2 A0DND, Onion bulbs for fresh consumption](http://data.food.gov.uk/codes/foodtype/id/A0DND) (bredere groep)
 
 ## Eigenschappen
 

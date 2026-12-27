@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A01NK
 ---
+
+## Beschrijving
+
+Jam van sinaasappel met stukjes schil. Zoet en licht bitter.
+
+**Bron:** [FoodEx2 A01NK, Marmalade, oranges](http://data.food.gov.uk/codes/foodtype/id/A01NK)
 
 ## Eigenschappen
 

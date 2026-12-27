@@ -9,7 +9,14 @@ origin:
 aliases:
   - pasilla pepers
   - pasilla peppers
+foodex2: A019K
 ---
+
+## Beschrijving
+
+Lange, donkere gedroogde Mexicaanse chilipeper. Mild, met iets van cacao en rozijn.
+
+**Bron:** [FoodEx2 A019K, Peppers, dried](http://data.food.gov.uk/codes/foodtype/id/A019K) (bredere groep)
 
 ## Eigenschappen
 

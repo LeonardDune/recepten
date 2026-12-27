@@ -12,7 +12,14 @@ aliases:
   - chicken breasts
   - chicken fillets
   - kippenvlees
+foodex2: A01SP
 ---
+
+## Beschrijving
+
+De borst van de kip, zonder vel en bot. Mager en snel droog.
+
+**Bron:** [FoodEx2 A01SP, Chicken fresh meat](http://data.food.gov.uk/codes/foodtype/id/A01SP) (bredere groep)
 
 ## Eigenschappen
 

@@ -9,7 +9,14 @@ origin:
 aliases:
   - lettuce
   - salade
+foodex2: A00KX
 ---
+
+## Beschrijving
+
+Verzamelnaam voor bladgroenten die je rauw eet, zoals kropsla en ijsbergsla.
+
+**Bron:** [FoodEx2 A00KX, Lettuces (generic)](http://data.food.gov.uk/codes/foodtype/id/A00KX)
 
 ## Eigenschappen
 

@@ -9,7 +9,14 @@ origin:
 aliases:
   - cannellini bonen
   - cannellini beans
+foodex2: A012S
 ---
+
+## Beschrijving
+
+Witte, niervormige bonen uit Italië. Romig van binnen en mild.
+
+**Bron:** [FoodEx2 A012S, Beans (dry) and similar](http://data.food.gov.uk/codes/foodtype/id/A012S) (bredere groep)
 
 ## Eigenschappen
 

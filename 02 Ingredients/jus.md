@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A043V
 ---
+
+## Beschrijving
+
+Saus van het bakvocht en de aanbaksels van vlees.
+
+**Bron:** [FoodEx2 A043V, Savoury sauces](http://data.food.gov.uk/codes/foodtype/id/A043V) (bredere groep)
 
 ## Eigenschappen
 

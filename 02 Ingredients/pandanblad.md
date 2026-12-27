@@ -11,7 +11,14 @@ aliases:
   - pandanbladeren
   - pandan leaf
   - pandan leaves
+foodex2: A00VQ
 ---
+
+## Beschrijving
+
+Lang groen blad met een zoete, nootachtige geur. Geeft rijst en gebak smaak en kleur.
+
+**Bron:** [FoodEx2 A00VQ, Herbs and edible flowers](http://data.food.gov.uk/codes/foodtype/id/A00VQ) (bredere groep)
 
 ## Eigenschappen
 

@@ -12,7 +12,14 @@ aliases:
   - instant yeast
   - dry yeast
   - gedroogde gist
+foodex2: A049A
 ---
+
+## Beschrijving
+
+Fijne gedroogde gist die direct door de bloem kan, zonder eerst op te lossen.
+
+**Bron:** [FoodEx2 A049A, Baking yeast](http://data.food.gov.uk/codes/foodtype/id/A049A)
 
 ## Eigenschappen
 

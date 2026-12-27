@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A011V
 ---
+
+## Beschrijving
+
+Krokante gefrituurde chips van cassave, uit de Indonesische keuken.
+
+**Bron:** [FoodEx2 A011V, Tapioca starch-based snacks](http://data.food.gov.uk/codes/foodtype/id/A011V) (bredere groep)
 
 ## Eigenschappen
 

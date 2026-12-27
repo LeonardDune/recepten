@@ -9,7 +9,14 @@ origin:
 aliases:
   - ground pork
   - minced pork
+foodex2: A04AC
 ---
+
+## Beschrijving
+
+Fijngemalen varkensvlees. Vetter en zachter dan rundergehakt; altijd goed garen.
+
+**Bron:** [FoodEx2 A04AC, Pig minced meat](http://data.food.gov.uk/codes/foodtype/id/A04AC)
 
 ## Eigenschappen
 

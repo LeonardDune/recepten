@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A038X
 ---
+
+## Beschrijving
+
+Geklaarde boter uit de Indiase keuken. Bevat bijna geen water en melkeiwit meer en kan daardoor heet worden.
+
+**Bron:** [FoodEx2 A038X, Butter oil](http://data.food.gov.uk/codes/foodtype/id/A038X) (bredere groep)
 
 ## Eigenschappen
 

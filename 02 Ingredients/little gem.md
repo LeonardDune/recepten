@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - little gem lettuce
+foodex2: A00LC
 ---
+
+## Beschrijving
+
+Kleine, stevige kropsla met knapperige, licht zoete bladeren.
+
+**Bron:** [FoodEx2 A00LC, Romaines](http://data.food.gov.uk/codes/foodtype/id/A00LC) (bredere groep)
 
 ## Eigenschappen
 

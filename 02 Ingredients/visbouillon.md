@@ -3,9 +3,16 @@ type: ingredient
 tags:
   - ingredient
   - cuisine/indonesisch
+foodex2: A041X
 ---
 
 # Visbouillon
+
+## Beschrijving
+
+Bouillon getrokken van visgraten en koppen met groente. Hooguit een half uur laten trekken.
+
+**Bron:** [FoodEx2 A041X, Fish soup](http://data.food.gov.uk/codes/foodtype/id/A041X) (bredere groep)
 
 Bouillon getrokken van vis of viskoppen.
 

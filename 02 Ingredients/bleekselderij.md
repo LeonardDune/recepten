@@ -10,7 +10,14 @@ aliases:
   - celery stalk
   - celery stalks
   - celery stick
+foodex2: A00RY
 ---
+
+## Beschrijving
+
+Knapperige groene stengelgroente met een frisse, licht zoute smaak.
+
+**Bron:** [FoodEx2 A00RY, Celeries](http://data.food.gov.uk/codes/foodtype/id/A00RY)
 
 ## Eigenschappen
 

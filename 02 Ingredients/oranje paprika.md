@@ -6,7 +6,14 @@ category: groente
 season: 
 smoke_point: 
 origin: 
+foodex2: A00JA
 ---
+
+## Beschrijving
+
+Rijpe zoete paprika, mild en fruitig.
+
+**Bron:** [FoodEx2 A00JA, Sweet peppers](http://data.food.gov.uk/codes/foodtype/id/A00JA)
 
 ## Eigenschappen
 

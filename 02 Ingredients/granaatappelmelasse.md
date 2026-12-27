@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A033R
 ---
+
+## Beschrijving
+
+Dikke, donkere stroop van ingekookt granaatappelsap. Vooral zuur, uit het Midden-Oosten.
+
+**Bron:** [FoodEx2 A033R, Syrups (molasses and other syrups)](http://data.food.gov.uk/codes/foodtype/id/A033R) (bredere groep)
 
 ## Eigenschappen
 

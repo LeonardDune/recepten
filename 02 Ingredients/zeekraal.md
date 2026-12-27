@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - samphire
+foodex2: A00MS
 ---
+
+## Beschrijving
+
+Zilte, knapperige kwelderplant. Kort blancheren of rauw, zonder extra zout.
+
+**Bron:** [FoodEx2 A00MS, Glassworts](http://data.food.gov.uk/codes/foodtype/id/A00MS)
 
 ## Eigenschappen
 

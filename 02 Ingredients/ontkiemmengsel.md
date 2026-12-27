@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A001X
 ---
+
+## Beschrijving
+
+Mengsel van granen en peulvruchten om zelf te laten kiemen.
+
+**Bron:** [FoodEx2 A001X, Mixture of grains](http://data.food.gov.uk/codes/foodtype/id/A001X) (bredere groep)
 
 ## Eigenschappen
 

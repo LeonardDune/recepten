@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00KT
 ---
+
+## Beschrijving
+
+Zachte kleine blaadjes met een nootachtige smaak, voor salades.
+
+**Bron:** [FoodEx2 A00KT, Lamb's lettuces](http://data.food.gov.uk/codes/foodtype/id/A00KT)
 
 ## Eigenschappen
 

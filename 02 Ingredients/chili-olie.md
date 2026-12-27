@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A036N
 ---
+
+## Beschrijving
+
+Olie met chilipeper erin getrokken, vaak met chilivlokken. Pittig.
+
+**Bron:** [FoodEx2 A036N, Vegetable fats and oils, edible](http://data.food.gov.uk/codes/foodtype/id/A036N) (bredere groep)
 
 ## Eigenschappen
 

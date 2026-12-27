@@ -13,7 +13,14 @@ aliases:
   - "mals schapen-, lams- of geitenvlees"
   - mals schape-
   - mals schapen-
+foodex2: A01RK
 ---
+
+## Beschrijving
+
+Mals vlees van jonge schapen, met een kruidige smaak.
+
+**Bron:** [FoodEx2 A01RK, Lamb fresh meat](http://data.food.gov.uk/codes/foodtype/id/A01RK)
 
 ## Eigenschappen
 

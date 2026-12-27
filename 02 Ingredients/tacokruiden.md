@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A042Y
 ---
+
+## Beschrijving
+
+Mengsel van chilipoeder, komijn, paprikapoeder, knoflook en oregano, vaak met zout.
+
+**Bron:** [FoodEx2 A042Y, Seasoning mixes](http://data.food.gov.uk/codes/foodtype/id/A042Y)
 
 ## Eigenschappen
 

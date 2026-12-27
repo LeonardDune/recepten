@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A010D
 ---
+
+## Beschrijving
+
+Grote, zetmeelrijke tropische knol. Drogig en neutraal; altijd garen. Iets anders dan zoete aardappel.
+
+**Bron:** [FoodEx2 A010D, Yams](http://data.food.gov.uk/codes/foodtype/id/A010D)
 
 ## Eigenschappen
 

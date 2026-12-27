@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02QL
 ---
+
+## Beschrijving
+
+Geperste, gezouten en gedroogde ricotta. Stevig en raspbaar, klassiek op pasta alla norma.
+
+**Bron:** [FoodEx2 A02QL, Ricotta](http://data.food.gov.uk/codes/foodtype/id/A02QL) (bredere groep)
 
 ## Eigenschappen
 

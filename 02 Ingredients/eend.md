@@ -9,7 +9,14 @@ origin:
 aliases:
   - deboned duck
   - duck
+foodex2: A01SR
 ---
+
+## Beschrijving
+
+Gevogelte met donker, vol vlees en een dikke vetlaag onder de huid.
+
+**Bron:** [FoodEx2 A01SR, Duck fresh meat](http://data.food.gov.uk/codes/foodtype/id/A01SR) (bredere groep)
 
 ## Eigenschappen
 

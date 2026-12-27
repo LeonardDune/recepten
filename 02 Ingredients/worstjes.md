@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A024F
 ---
+
+## Beschrijving
+
+Kleine worsten van gekruid gemalen vlees.
+
+**Bron:** [FoodEx2 A024F, Sausages](http://data.food.gov.uk/codes/foodtype/id/A024F) (bredere groep)
 
 ## Eigenschappen
 

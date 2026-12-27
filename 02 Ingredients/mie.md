@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A04LF
 ---
+
+## Beschrijving
+
+Aziatische noedels van tarwe, met of zonder ei. Gaar in enkele minuten.
+
+**Bron:** [FoodEx2 A04LF, Pasta-like products](http://data.food.gov.uk/codes/foodtype/id/A04LF) (bredere groep)
 
 ## Eigenschappen
 

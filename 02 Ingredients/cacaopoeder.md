@@ -9,7 +9,14 @@ origin:
 aliases:
   - cocoa powder
   - cacao
+foodex2: A03HG
 ---
+
+## Beschrijving
+
+Gemalen cacao waar een deel van de cacaoboter uit is geperst. Bitter en ongezoet.
+
+**Bron:** [FoodEx2 A03HG, Cocoa powder](http://data.food.gov.uk/codes/foodtype/id/A03HG)
 
 ## Eigenschappen
 

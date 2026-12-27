@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00KY
 ---
+
+## Beschrijving
+
+Kropsla met zachte, soepele bladeren en een milde smaak.
+
+**Bron:** [FoodEx2 A00KY, Head lettuces](http://data.food.gov.uk/codes/foodtype/id/A00KY) (bredere groep)
 
 ## Eigenschappen
 

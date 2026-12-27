@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A044M
 ---
+
+## Beschrijving
+
+Azijn van wijn, wit of rood. Fris en veelzijdig.
+
+**Bron:** [FoodEx2 A044M, Vinegar, wine](http://data.food.gov.uk/codes/foodtype/id/A044M)
 
 ## Eigenschappen
 

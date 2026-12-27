@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - sunflower oil
+foodex2: A037D
 ---
+
+## Beschrijving
+
+Neutrale plantaardige olie, geschikt om te bakken.
+
+**Bron:** [FoodEx2 A037D, Sunflower seed oil, edible](http://data.food.gov.uk/codes/foodtype/id/A037D)
 
 ## Eigenschappen
 

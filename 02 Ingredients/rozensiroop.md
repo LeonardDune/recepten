@@ -9,7 +9,14 @@ origin:
 aliases:
   - rozenstroop
   - rose syrup
+foodex2: A033Z
 ---
+
+## Beschrijving
+
+Zoete siroop met rozensmaak, voor dranken en nagerechten.
+
+**Bron:** [FoodEx2 A033Z, Syrups](http://data.food.gov.uk/codes/foodtype/id/A033Z) (bredere groep)
 
 ## Eigenschappen
 

@@ -9,7 +9,14 @@ origin:
 aliases:
   - komkommers
   - cucumber
+foodex2: A00JM
 ---
+
+## Beschrijving
+
+Waterige, frisse vruchtgroente, meestal rauw gegeten.
+
+**Bron:** [FoodEx2 A00JM, Cucumbers](http://data.food.gov.uk/codes/foodtype/id/A00JM)
 
 ## Eigenschappen
 

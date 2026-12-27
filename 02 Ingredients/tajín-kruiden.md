@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A042Y
 ---
+
+## Beschrijving
+
+Mexicaans strooimengsel van chilipeper, limoen en zout, van het merk Tajín.
+
+**Bron:** [FoodEx2 A042Y, Seasoning mixes](http://data.food.gov.uk/codes/foodtype/id/A042Y) (bredere groep)
 
 ## Eigenschappen
 

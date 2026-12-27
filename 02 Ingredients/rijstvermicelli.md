@@ -10,7 +10,14 @@ aliases:
   - bihoen
   - bihun
   - rice vermicelli
+foodex2: A008F
 ---
+
+## Beschrijving
+
+Heel dunne noedels van rijstmeel. Weken in heet water is genoeg.
+
+**Bron:** [FoodEx2 A008F, Noodle, rice](http://data.food.gov.uk/codes/foodtype/id/A008F)
 
 ## Eigenschappen
 

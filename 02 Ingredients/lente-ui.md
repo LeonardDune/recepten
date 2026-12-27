@@ -24,7 +24,14 @@ aliases:
   - green onions
   - ui of lente-ui
 winkelnaam: bosui
+foodex2: A00HH
 ---
+
+## Beschrijving
+
+Jonge ui met groen blad, ook bosui. Mild; wit en groen zijn allebei te gebruiken.
+
+**Bron:** [FoodEx2 A00HH, Spring onions](http://data.food.gov.uk/codes/foodtype/id/A00HH)
 
 ## Eigenschappen
 

@@ -9,7 +9,14 @@ origin:
 aliases:
   - vanilla pod
   - vanilla bean
+foodex2: A019H
 ---
+
+## Beschrijving
+
+Hele vanillepeul. Snijd hem open, schraap het merg eruit en laat de peul meetrekken.
+
+**Bron:** [FoodEx2 A019H, Vanilla](http://data.food.gov.uk/codes/foodtype/id/A019H)
 
 ## Eigenschappen
 

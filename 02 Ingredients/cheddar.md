@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - cheddar cheese
+foodex2: A02YK
 ---
+
+## Beschrijving
+
+Harde Engelse koemelkkaas, van mild tot pittig. Smelt goed.
+
+**Bron:** [FoodEx2 A02YK, Cheese, cheddar](http://data.food.gov.uk/codes/foodtype/id/A02YK)
 
 ## Eigenschappen
 

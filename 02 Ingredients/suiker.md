@@ -18,7 +18,14 @@ aliases:
   - kwart schijf suiker
   - kwart plak suiker
   - pinch of sugar
+foodex2: A032J
 ---
+
+## Beschrijving
+
+Gewone witte kristalsuiker uit suikerbiet of suikerriet.
+
+**Bron:** [FoodEx2 A032J, White sugar](http://data.food.gov.uk/codes/foodtype/id/A032J)
 
 ## Eigenschappen
 

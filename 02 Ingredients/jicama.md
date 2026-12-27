@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A010E
 ---
+
+## Beschrijving
+
+Knapperige, sappige witte knol uit Mexico. Vaak rauw gegeten.
+
+**Bron:** [FoodEx2 A010E, Mexican yam beans](http://data.food.gov.uk/codes/foodtype/id/A010E)
 
 ## Eigenschappen
 

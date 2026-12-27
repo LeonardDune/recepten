@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00YH
 ---
+
+## Beschrijving
+
+Tuinkruid met fluwelige blaadjes en een sterke smaak. Lekker krokant gebakken in boter.
+
+**Bron:** [FoodEx2 A00YH, Sage](http://data.food.gov.uk/codes/foodtype/id/A00YH)
 
 ## Eigenschappen
 

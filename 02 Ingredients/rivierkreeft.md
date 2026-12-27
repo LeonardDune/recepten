@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - crayfish
+foodex2: A02FG
 ---
+
+## Beschrijving
+
+Kleine zoetwaterkreeft met zacht, zoet staartvlees.
+
+**Bron:** [FoodEx2 A02FG, Freshwater crayfishes](http://data.food.gov.uk/codes/foodtype/id/A02FG)
 
 ## Eigenschappen
 

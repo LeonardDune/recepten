@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - vinegar
+foodex2: A044L
 ---
+
+## Beschrijving
+
+Zure vloeistof, ontstaan door het vergisten van alcohol tot azijnzuur. Voor dressings, marinades en inmaak.
+
+**Bron:** [FoodEx2 A044L, Vinegar](http://data.food.gov.uk/codes/foodtype/id/A044L)
 
 ## Eigenschappen
 

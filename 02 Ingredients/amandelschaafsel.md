@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A014D
 ---
+
+## Beschrijving
+
+Amandelen in heel dunne plakjes. Lekker kort geroosterd als garnering.
+
+**Bron:** [FoodEx2 A014D, Almonds](http://data.food.gov.uk/codes/foodtype/id/A014D) (bredere groep)
 
 ## Eigenschappen
 

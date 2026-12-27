@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A008E
 ---
+
+## Beschrijving
+
+In oudere Indische recepten de naam voor dunne glasnoedels, ook soe-oen. Eerst weken in lauw water.
+
+**Bron:** [FoodEx2 A008E, Glass noodle](http://data.food.gov.uk/codes/foodtype/id/A008E) (bredere groep)
 
 ## Eigenschappen
 

@@ -9,7 +9,14 @@ origin:
 aliases:
   - eiernoodles
   - egg noodles
+foodex2: A04LF
 ---
+
+## Beschrijving
+
+Tarwenoedels met ei. Geel en stevig, gaar in enkele minuten.
+
+**Bron:** [FoodEx2 A04LF, Pasta-like products](http://data.food.gov.uk/codes/foodtype/id/A04LF) (bredere groep)
 
 ## Eigenschappen
 

@@ -7,9 +7,16 @@ aliases:
   - bouillonblokjes
   - stock cube
   - stock cubes
+foodex2: A0BZ7
 ---
 
 # Bouillonblokje
+
+## Beschrijving
+
+Ingedikte bouillon in een blokje, met veel zout. Oplossen in heet water.
+
+**Bron:** [FoodEx2 A0BZ7, Stock cubes or granulate, meat](http://data.food.gov.uk/codes/foodtype/id/A0BZ7)
 
 Geconcentreerd bouillonblokje voor soepen en sauzen.
 

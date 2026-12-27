@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - burger buns
+foodex2: A00BL
 ---
+
+## Beschrijving
+
+Zachte ronde broodjes, vaak met sesamzaad.
+
+**Bron:** [FoodEx2 A00BL, Buns](http://data.food.gov.uk/codes/foodtype/id/A00BL) (bredere groep)
 
 ## Eigenschappen
 

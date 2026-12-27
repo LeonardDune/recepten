@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A023S
 ---
+
+## Beschrijving
+
+Gegaarde en gerookte kipfilet, klaar om te eten.
+
+**Bron:** [FoodEx2 A023S, Cooked cured (or seasoned) poultry meat](http://data.food.gov.uk/codes/foodtype/id/A023S) (bredere groep)
 
 ## Eigenschappen
 

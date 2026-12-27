@@ -10,7 +10,14 @@ aliases:
   - poblano peppers
   - poblano pepper
   - poblano
+foodex2: A00JB
 ---
+
+## Beschrijving
+
+Grote, donkergroene en milde Mexicaanse peper, vaak gevuld. Gedroogd heet hij ancho.
+
+**Bron:** [FoodEx2 A00JB, Chili peppers](http://data.food.gov.uk/codes/foodtype/id/A00JB) (bredere groep)
 
 ## Eigenschappen
 

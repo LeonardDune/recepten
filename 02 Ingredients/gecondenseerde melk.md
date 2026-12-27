@@ -10,7 +10,14 @@ aliases:
   - condensed milk
   - sweetened condensed milk
   - gezoete gecondenseerde melk
+foodex2: A02PE
 ---
+
+## Beschrijving
+
+Ingedikte melk met suiker. Dik, zoet en romig.
+
+**Bron:** [FoodEx2 A02PE, Milk and dairy concentrate](http://data.food.gov.uk/codes/foodtype/id/A02PE) (bredere groep)
 
 ## Eigenschappen
 

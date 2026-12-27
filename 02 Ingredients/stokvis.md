@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - dried cod
+foodex2: A02JR
 ---
+
+## Beschrijving
+
+Aan de lucht gedroogde vis, meestal kabeljauw, zonder zout. Lang weken voor gebruik.
+
+**Bron:** [FoodEx2 A02JR, Stockfish](http://data.food.gov.uk/codes/foodtype/id/A02JR)
 
 ## Eigenschappen
 

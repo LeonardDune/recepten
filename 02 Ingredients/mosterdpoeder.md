@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - mustard powder
+foodex2: A015S
 ---
+
+## Beschrijving
+
+Gemalen mosterdzaad. Wordt pas scherp als er water bij komt.
+
+**Bron:** [FoodEx2 A015S, Mustard seeds](http://data.food.gov.uk/codes/foodtype/id/A015S) (bredere groep)
 
 ## Eigenschappen
 

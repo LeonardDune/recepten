@@ -9,7 +9,14 @@ origin:
 aliases:
   - asperges
   - asparagus
+foodex2: A00RT
 ---
+
+## Beschrijving
+
+Voorjaarsgroente. Groene asperges hoef je nauwelijks te schillen, witte wel.
+
+**Bron:** [FoodEx2 A00RT, Asparagus](http://data.food.gov.uk/codes/foodtype/id/A00RT)
 
 ## Eigenschappen
 

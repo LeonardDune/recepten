@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A008F
 ---
+
+## Beschrijving
+
+Dunne noedels van rijstmeel. Weken of heel kort koken.
+
+**Bron:** [FoodEx2 A008F, Noodle, rice](http://data.food.gov.uk/codes/foodtype/id/A008F)
 
 ## Eigenschappen
 

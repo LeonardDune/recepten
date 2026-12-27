@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A014C
 ---
+
+## Beschrijving
+
+Verzamelnaam voor eetbare noten, zoals walnoot, amandel en hazelnoot.
+
+**Bron:** [FoodEx2 A014C, Tree nuts](http://data.food.gov.uk/codes/foodtype/id/A014C)
 
 ## Eigenschappen
 

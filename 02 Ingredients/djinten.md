@@ -15,7 +15,14 @@ aliases:
   - ground cumin
   - cumin powder
 winkelnaam: gemalen komijn
+foodex2: A018E
 ---
+
+## Beschrijving
+
+Komijn, meestal gemalen. Warm en aards; een basisspecerij in de Indonesische, Indiase en Mexicaanse keuken.
+
+**Bron:** [FoodEx2 A018E, Cumin seed](http://data.food.gov.uk/codes/foodtype/id/A018E)
 
 ## Eigenschappen
 

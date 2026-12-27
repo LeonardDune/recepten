@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A043V
 ---
+
+## Beschrijving
+
+Indonesische pasta van gemalen chilipepers, vaak met zout en andere smaakmakers.
+
+**Bron:** [FoodEx2 A043V, Savoury sauces](http://data.food.gov.uk/codes/foodtype/id/A043V) (bredere groep)
 
 ## Eigenschappen
 

@@ -10,7 +10,14 @@ aliases:
   - gehakt kippenvlees
   - kippengehakt
   - ground chicken
+foodex2: A04DS
 ---
+
+## Beschrijving
+
+Fijngemalen kippenvlees, mager en mild. Altijd goed garen.
+
+**Bron:** [FoodEx2 A04DS, Chicken, minced meat](http://data.food.gov.uk/codes/foodtype/id/A04DS)
 
 ## Eigenschappen
 

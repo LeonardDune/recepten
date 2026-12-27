@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00VC
 ---
+
+## Beschrijving
+
+Zacht, zilt zeewier, meestal gedroogd. Zwelt snel op in water.
+
+**Bron:** [FoodEx2 A00VC, Wakame](http://data.food.gov.uk/codes/foodtype/id/A00VC)
 
 ## Eigenschappen
 

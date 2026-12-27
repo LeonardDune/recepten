@@ -11,7 +11,14 @@ aliases:
   - roma-tomaten
   - roma tomatoes
   - roma tomato
+foodex2: A0DMX
 ---
+
+## Beschrijving
+
+Langwerpige, vlezige tomaat met weinig zaad en vocht. Geschikt voor saus.
+
+**Bron:** [FoodEx2 A0DMX, Tomatoes](http://data.food.gov.uk/codes/foodtype/id/A0DMX) (bredere groep)
 
 ## Eigenschappen
 

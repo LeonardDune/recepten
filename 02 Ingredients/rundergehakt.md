@@ -11,7 +11,14 @@ aliases:
   - beef minced meat
   - minced beef
   - ground beef
+foodex2: A049S
 ---
+
+## Beschrijving
+
+Fijngemalen rundvlees. Goed doorgaren.
+
+**Bron:** [FoodEx2 A049S, Bovine, minced meat](http://data.food.gov.uk/codes/foodtype/id/A049S)
 
 ## Eigenschappen
 

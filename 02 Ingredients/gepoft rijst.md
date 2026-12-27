@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00DR
 ---
+
+## Beschrijving
+
+Rijstkorrels die door hitte zijn opgezwollen. Licht en krokant.
+
+**Bron:** [FoodEx2 A00DR, Rice, popped](http://data.food.gov.uk/codes/foodtype/id/A00DR)
 
 ## Eigenschappen
 

@@ -9,7 +9,14 @@ origin:
 aliases:
   - aziatische basilicum
   - thai basil
+foodex2: A00VV
 ---
+
+## Beschrijving
+
+Basilicum met paarse stelen en een anijsachtige smaak.
+
+**Bron:** [FoodEx2 A00VV, Basil](http://data.food.gov.uk/codes/foodtype/id/A00VV) (bredere groep)
 
 ## Eigenschappen
 

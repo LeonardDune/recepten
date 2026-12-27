@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - gekookte ham
+foodex2: A022T
 ---
+
+## Beschrijving
+
+Gezouten vlees van de achterpoot van het varken, gekookt of gedroogd.
+
+**Bron:** [FoodEx2 A022T, Ham, pork](http://data.food.gov.uk/codes/foodtype/id/A022T)
 
 ## Eigenschappen
 

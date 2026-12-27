@@ -12,7 +12,14 @@ aliases:
   - "carrot & cabbage slaw mix"
   - slaw mix
 winkelnaam: koolmix
+foodex2: A00FY
 ---
+
+## Beschrijving
+
+Fijngesneden rauwe kool, vaak met wortel, als basis voor een salade.
+
+**Bron:** [FoodEx2 A00FY, Head cabbages](http://data.food.gov.uk/codes/foodtype/id/A00FY) (bredere groep)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A01AB
 ---
+
+## Beschrijving
+
+Gekonfijte gember in kleine stukjes, bedoeld om mee te bakken in koek en cake.
+
+**Bron:** [FoodEx2 A01AB, Ginger roots](http://data.food.gov.uk/codes/foodtype/id/A01AB) (bredere groep)
 
 ## Eigenschappen
 

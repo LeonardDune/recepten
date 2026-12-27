@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A01GM
 ---
+
+## Beschrijving
+
+Zoete, sappige steenvrucht met een fluwelige schil.
+
+**Bron:** [FoodEx2 A01GM, Common peaches](http://data.food.gov.uk/codes/foodtype/id/A01GM) (bredere groep)
 
 ## Eigenschappen
 

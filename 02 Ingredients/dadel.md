@@ -9,7 +9,14 @@ origin:
 aliases:
   - dadels
   - dates
+foodex2: A01HF
 ---
+
+## Beschrijving
+
+Heel zoete, kleverige vrucht van de dadelpalm.
+
+**Bron:** [FoodEx2 A01HF, Dates](http://data.food.gov.uk/codes/foodtype/id/A01HF)
 
 ## Eigenschappen
 

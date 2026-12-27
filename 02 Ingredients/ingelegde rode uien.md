@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00ZJ
 ---
+
+## Beschrijving
+
+Ringen rode ui in azijn met suiker en zout. Fris, zuur en felroze.
+
+**Bron:** [FoodEx2 A00ZJ, Pickled / marinated vegetables](http://data.food.gov.uk/codes/foodtype/id/A00ZJ)
 
 ## Eigenschappen
 

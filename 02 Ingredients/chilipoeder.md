@@ -10,7 +10,14 @@ aliases:
   - chilipoeier
   - chili powder
   - chilli powder
+foodex2: A00JB
 ---
+
+## Beschrijving
+
+Gemalen gedroogde chilipeper. In Amerikaanse mengsels zitten vaak ook komijn, oregano en zout.
+
+**Bron:** [FoodEx2 A00JB, Chili peppers](http://data.food.gov.uk/codes/foodtype/id/A00JB) (bredere groep)
 
 ## Eigenschappen
 

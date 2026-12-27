@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - paprika powder
+foodex2: A019L
 ---
+
+## Beschrijving
+
+Gemalen gedroogde paprika, mild (edelzoet) of pittig.
+
+**Bron:** [FoodEx2 A019L, Paprika powder](http://data.food.gov.uk/codes/foodtype/id/A019L)
 
 ## Eigenschappen
 

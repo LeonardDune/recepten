@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A037L
 ---
+
+## Beschrijving
+
+Neutrale olie uit de zemelen van rijst, die goed tegen hoge hitte kan.
+
+**Bron:** [FoodEx2 A037L, Other plant oils](http://data.food.gov.uk/codes/foodtype/id/A037L) (bredere groep)
 
 ## Eigenschappen
 

@@ -9,7 +9,14 @@ origin:
 aliases:
   - ancho chiles
   - ancho chile
+foodex2: A019K
 ---
+
+## Beschrijving
+
+Gedroogde poblanopeper uit Mexico. Mild, donkerrood en fruitig, met iets van rozijn.
+
+**Bron:** [FoodEx2 A019K, Peppers, dried](http://data.food.gov.uk/codes/foodtype/id/A019K) (bredere groep)
 
 ## Eigenschappen
 

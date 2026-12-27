@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - eventueel kimchi
+foodex2: A0ETT
 ---
+
+## Beschrijving
+
+Koreaanse gefermenteerde groente, meestal Chinese kool met chili, knoflook en gember.
+
+**Bron:** [FoodEx2 A0ETT, Fermented vegetables](http://data.food.gov.uk/codes/foodtype/id/A0ETT) (bredere groep)
 
 ## Eigenschappen
 

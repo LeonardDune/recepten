@@ -7,9 +7,16 @@ tags:
 aliases:
   - chives
   - bieslook of selderij
+foodex2: A00XD
 ---
 
 # Bieslook
+
+## Beschrijving
+
+Dun, hol kruid met een milde uiensmaak. Rauw op het laatst toevoegen.
+
+**Bron:** [FoodEx2 A00XD, Chives](http://data.food.gov.uk/codes/foodtype/id/A00XD)
 
 Bieslook of Indonesische bieslook (daun bawang), fijngehakt als garnering.
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A024G
 ---
+
+## Beschrijving
+
+Verse, ongegaarde worstjes van gekruid varkensvlees of half-om-half.
+
+**Bron:** [FoodEx2 A024G, Fresh raw sausages](http://data.food.gov.uk/codes/foodtype/id/A024G) (bredere groep)
 
 ## Eigenschappen
 

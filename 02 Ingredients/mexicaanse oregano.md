@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - mexican oregano
+foodex2: A00XV
 ---
+
+## Beschrijving
+
+Kruid dat niet verwant is aan gewone oregano, maar er wel op lijkt. Sterker en citrusachtig.
+
+**Bron:** [FoodEx2 A00XV, Oregano](http://data.food.gov.uk/codes/foodtype/id/A00XV) (bredere groep)
 
 ## Eigenschappen
 

@@ -15,7 +15,14 @@ aliases:
   - sherry tomaten
   - cherry tomatoes
 winkelnaam: cherry tomaten
+foodex2: A00HY
 ---
+
+## Beschrijving
+
+Kleine, zoete tomaatjes.
+
+**Bron:** [FoodEx2 A00HY, Cherry tomatoes](http://data.food.gov.uk/codes/foodtype/id/A00HY)
 
 ## Eigenschappen
 

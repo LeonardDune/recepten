@@ -11,6 +11,10 @@ aliases:
 geen_ingredient: true
 ---
 
+## Beschrijving
+
+Vorm om taart of cake in te bakken.
+
 ## Eigenschappen
 
 ## Gebruik in recepten

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A024F
 ---
+
+## Beschrijving
+
+Gekruid gemalen vlees in een darm, vers, gerookt of gedroogd.
+
+**Bron:** [FoodEx2 A024F, Sausages](http://data.food.gov.uk/codes/foodtype/id/A024F)
 
 ## Eigenschappen
 

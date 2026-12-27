@@ -9,7 +9,14 @@ origin:
 aliases:
   - goat or mutton
   - goat
+foodex2: A01RL
 ---
+
+## Beschrijving
+
+Mager rood vlees met een kruidige smaak, geschikt om lang te stoven.
+
+**Bron:** [FoodEx2 A01RL, Goat fresh meat](http://data.food.gov.uk/codes/foodtype/id/A01RL)
 
 ## Eigenschappen
 

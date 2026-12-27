@@ -10,7 +10,14 @@ aliases:
   - large shrimp
   - large shrimps
   - large prawns
+foodex2: A02FX
 ---
+
+## Beschrijving
+
+Garnalen van een groot formaat, meestal gekweekt en rauw verkocht.
+
+**Bron:** [FoodEx2 A02FX, Shrimps and prawns](http://data.food.gov.uk/codes/foodtype/id/A02FX) (bredere groep)
 
 ## Eigenschappen
 

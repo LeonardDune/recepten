@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A032L
 ---
+
+## Beschrijving
+
+Suiker uit suikerriet, wit of bruin.
+
+**Bron:** [FoodEx2 A032L, Refined cane sugar](http://data.food.gov.uk/codes/foodtype/id/A032L) (bredere groep)
 
 ## Eigenschappen
 

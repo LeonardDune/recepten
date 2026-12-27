@@ -13,7 +13,14 @@ aliases:
   - olive oil
   - extra virgin olive oil
   - olive oil or melted butter
+foodex2: A036P
 ---
+
+## Beschrijving
+
+Olie van geperste olijven. Extra vierge heeft de meeste smaak.
+
+**Bron:** [FoodEx2 A036P, Olive oils](http://data.food.gov.uk/codes/foodtype/id/A036P)
 
 ## Eigenschappen
 

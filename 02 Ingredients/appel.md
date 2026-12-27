@@ -11,7 +11,14 @@ aliases:
   - appels
   - apple
   - apples
+foodex2: A01DJ
 ---
+
+## Beschrijving
+
+Pitvrucht. Zure, stevige soorten zijn het geschiktst om te bakken.
+
+**Bron:** [FoodEx2 A01DJ, Apples](http://data.food.gov.uk/codes/foodtype/id/A01DJ)
 
 ## Eigenschappen
 

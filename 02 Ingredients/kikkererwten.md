@@ -10,7 +10,14 @@ aliases:
   - chickpeas
   - chick peas
   - garbanzo beans
+foodex2: A013M
 ---
+
+## Beschrijving
+
+Ronde, nootachtige peulvrucht. Basis voor hummus en falafel.
+
+**Bron:** [FoodEx2 A013M, Chickpeas (dry)](http://data.food.gov.uk/codes/foodtype/id/A013M)
 
 ## Eigenschappen
 

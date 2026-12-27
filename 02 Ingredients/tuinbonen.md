@@ -9,7 +9,14 @@ origin:
 aliases:
   - broad beans
   - fava beans
+foodex2: A012A
 ---
+
+## Beschrijving
+
+Grote, platte groene bonen uit de peul. Jonge zijn zacht; van oudere verwijder je het velletje.
+
+**Bron:** [FoodEx2 A012A, Broad beans (without pods)](http://data.food.gov.uk/codes/foodtype/id/A012A)
 
 ## Eigenschappen
 

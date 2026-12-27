@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00XX
 ---
+
+## Beschrijving
+
+Tuinkruid, familie van oregano, maar zoeter en zachter.
+
+**Bron:** [FoodEx2 A00XX, Marjoram](http://data.food.gov.uk/codes/foodtype/id/A00XX)
 
 ## Eigenschappen
 

@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - pecans
+foodex2: A014N
 ---
+
+## Beschrijving
+
+Zachte, vette noot met een zoete smaak, familie van de walnoot.
+
+**Bron:** [FoodEx2 A014N, Pecans](http://data.food.gov.uk/codes/foodtype/id/A014N)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A020F
 ---
+
+## Beschrijving
+
+Kleine, stevige harten van de kip, om te bakken of te stoven.
+
+**Bron:** [FoodEx2 A020F, Chicken edible offal, non-muscle, other than liver and kidney](http://data.food.gov.uk/codes/foodtype/id/A020F) (bredere groep)
 
 ## Eigenschappen
 

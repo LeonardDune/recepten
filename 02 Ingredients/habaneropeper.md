@@ -11,7 +11,14 @@ aliases:
   - habanero pepper
   - habanero chile
   - red habanero
+foodex2: A00JB
 ---
+
+## Beschrijving
+
+Kleine, zeer scherpe chilipeper met een fruitige smaak.
+
+**Bron:** [FoodEx2 A00JB, Chili peppers](http://data.food.gov.uk/codes/foodtype/id/A00JB) (bredere groep)
 
 ## Eigenschappen
 

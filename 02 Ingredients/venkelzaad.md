@@ -9,7 +9,14 @@ origin:
 aliases:
   - fennel seeds
   - fennel seed
+foodex2: A018G
 ---
+
+## Beschrijving
+
+Gedroogd zaad met een zoete anijssmaak, voor worst, brood en vis.
+
+**Bron:** [FoodEx2 A018G, Fennel seed](http://data.food.gov.uk/codes/foodtype/id/A018G)
 
 ## Eigenschappen
 

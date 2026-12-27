@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00DD
 ---
+
+## Beschrijving
+
+Maïskorrels die met kalk zijn behandeld en gepeld. Groot, zacht en stevig; onmisbaar in pozole.
+
+**Bron:** [FoodEx2 A00DD, Processed maize-based flakes](http://data.food.gov.uk/codes/foodtype/id/A00DD) (bredere groep)
 
 ## Eigenschappen
 

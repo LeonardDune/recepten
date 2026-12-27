@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - peanut butter
+foodex2: A01BN
 ---
+
+## Beschrijving
+
+Smeerbare pasta van gemalen geroosterde pinda's.
+
+**Bron:** [FoodEx2 A01BN, Peanut butter](http://data.food.gov.uk/codes/foodtype/id/A01BN)
 
 ## Eigenschappen
 

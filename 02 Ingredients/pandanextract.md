@@ -12,7 +12,14 @@ aliases:
   - druppels pandanextract
   - pandan aroma
   - pandan of andere kleurstof
+foodex2: A00VQ
 ---
+
+## Beschrijving
+
+Groen extract van pandanblad, voor gebak en nagerechten.
+
+**Bron:** [FoodEx2 A00VQ, Herbs and edible flowers](http://data.food.gov.uk/codes/foodtype/id/A00VQ) (bredere groep)
 
 ## Eigenschappen
 

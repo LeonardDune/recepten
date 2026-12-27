@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - goat cheese
+foodex2: A02QE
 ---
+
+## Beschrijving
+
+Kaas van geitenmelk, van zacht en fris tot hard en pittig.
+
+**Bron:** [FoodEx2 A02QE, Cheese](http://data.food.gov.uk/codes/foodtype/id/A02QE) (bredere groep)
 
 ## Eigenschappen
 

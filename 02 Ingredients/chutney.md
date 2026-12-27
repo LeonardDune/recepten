@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A045Q
 ---
+
+## Beschrijving
+
+Zoetzure, gekruide saus van ingekookt fruit of groente, uit de Indiase keuken.
+
+**Bron:** [FoodEx2 A045Q, Chutneys](http://data.food.gov.uk/codes/foodtype/id/A045Q) (bredere groep)
 
 ## Eigenschappen
 

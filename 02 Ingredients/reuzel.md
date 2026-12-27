@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A037V
 ---
+
+## Beschrijving
+
+Gesmolten varkensvet, om in te bakken of voor deeg.
+
+**Bron:** [FoodEx2 A037V, Pork lard](http://data.food.gov.uk/codes/foodtype/id/A037V)
 
 ## Eigenschappen
 

@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - chinese sherry
+foodex2: A03NJ
 ---
+
+## Beschrijving
+
+Versterkte Spaanse witte wijn uit de streek rond Jerez, van droog tot heel zoet.
+
+**Bron:** [FoodEx2 A03NJ, Sherry](http://data.food.gov.uk/codes/foodtype/id/A03NJ)
 
 ## Eigenschappen
 

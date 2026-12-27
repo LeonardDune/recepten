@@ -11,7 +11,14 @@ aliases:
   - beefsteaks
   - beefsteak
   - steak
+foodex2: A01QV
 ---
+
+## Beschrijving
+
+Mager, mals stuk rundvlees om kort en heet te bakken.
+
+**Bron:** [FoodEx2 A01QV, Bovine fresh meat](http://data.food.gov.uk/codes/foodtype/id/A01QV) (bredere groep)
 
 ## Eigenschappen
 

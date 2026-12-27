@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A020S
 ---
+
+## Beschrijving
+
+Stevig orgaanvlees dat na lang koken zacht wordt. Trek het vel er daarna af.
+
+**Bron:** [FoodEx2 A020S, Bovine tongue](http://data.food.gov.uk/codes/foodtype/id/A020S)
 
 ## Eigenschappen
 

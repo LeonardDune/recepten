@@ -9,7 +9,14 @@ origin:
 aliases:
   - teri
   - dried anchovies
+foodex2: A02JP
 ---
+
+## Beschrijving
+
+Kleine gedroogde en gezouten ansjovisjes uit de Indonesische keuken. Vaak krokant gebakken.
+
+**Bron:** [FoodEx2 A02JP, Dried fish](http://data.food.gov.uk/codes/foodtype/id/A02JP) (bredere groep)
 
 ## Eigenschappen
 

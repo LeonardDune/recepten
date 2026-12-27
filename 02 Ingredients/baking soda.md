@@ -12,7 +12,14 @@ aliases:
   - bicarbonate
   - bicarbonate of soda
   - zuiveringszout
+foodex2: A046L
 ---
+
+## Beschrijving
+
+Natriumbicarbonaat, ook zuiveringszout. Laat deeg rijzen als er iets zuurs in zit.
+
+**Bron:** [FoodEx2 A046L, Major isolated ingredients, additives, flavours, baking and processing aids](http://data.food.gov.uk/codes/foodtype/id/A046L) (bredere groep)
 
 ## Eigenschappen
 

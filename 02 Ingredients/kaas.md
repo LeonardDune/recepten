@@ -9,7 +9,14 @@ origin:
 aliases:
   - geraspte kaas
   - cheese
+foodex2: A02QE
 ---
+
+## Beschrijving
+
+Product van gestremde melk, vers of gerijpt.
+
+**Bron:** [FoodEx2 A02QE, Cheese](http://data.food.gov.uk/codes/foodtype/id/A02QE)
 
 ## Eigenschappen
 

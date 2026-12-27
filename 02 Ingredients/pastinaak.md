@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00QR
 ---
+
+## Beschrijving
+
+Witte wortelgroente, zoet en kruidig. Lekker geroosterd.
+
+**Bron:** [FoodEx2 A00QR, Parsnip roots](http://data.food.gov.uk/codes/foodtype/id/A00QR)
 
 ## Eigenschappen
 

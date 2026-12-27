@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A015S
 ---
+
+## Beschrijving
+
+Kleine gele, bruine of zwarte zaadjes. Bakken in olie maakt ze nootachtig.
+
+**Bron:** [FoodEx2 A015S, Mustard seeds](http://data.food.gov.uk/codes/foodtype/id/A015S)
 
 ## Eigenschappen
 

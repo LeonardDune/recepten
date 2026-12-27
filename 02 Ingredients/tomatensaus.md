@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A044C
 ---
+
+## Beschrijving
+
+Gekookte saus van tomaat, vaak met ui, knoflook en kruiden.
+
+**Bron:** [FoodEx2 A044C, Tomato-containing cooked sauces](http://data.food.gov.uk/codes/foodtype/id/A044C)
 
 ## Eigenschappen
 

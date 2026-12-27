@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A008E
 ---
+
+## Beschrijving
+
+Dunne noedels van zetmeel, vaak van mungbonen. Doorschijnend na weken.
+
+**Bron:** [FoodEx2 A008E, Glass noodle](http://data.food.gov.uk/codes/foodtype/id/A008E)
 
 ## Eigenschappen
 

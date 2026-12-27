@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - white vinegar
+foodex2: A044L
 ---
+
+## Beschrijving
+
+Heldere, neutrale en scherpe azijn, vooral om mee in te maken.
+
+**Bron:** [FoodEx2 A044L, Vinegar](http://data.food.gov.uk/codes/foodtype/id/A044L) (bredere groep)
 
 ## Eigenschappen
 

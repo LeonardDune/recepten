@@ -14,7 +14,14 @@ aliases:
   - melted butter
   - ongezouten boter
   - knob of softened butter
+foodex2: A039C
 ---
+
+## Beschrijving
+
+Vet van gekarnde room, met minstens 80% melkvet. In recepten meestal ongezouten.
+
+**Bron:** [FoodEx2 A039C, Butter](http://data.food.gov.uk/codes/foodtype/id/A039C)
 
 ## Eigenschappen
 

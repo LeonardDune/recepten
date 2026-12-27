@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - vegetable stock cube
+foodex2: A04QK
 ---
+
+## Beschrijving
+
+Ingedikte groentebouillon in een blokje, met veel zout.
+
+**Bron:** [FoodEx2 A04QK, Seasonings](http://data.food.gov.uk/codes/foodtype/id/A04QK) (bredere groep)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02VL
 ---
+
+## Beschrijving
+
+Halfharde Engelse koemelkkaas met een oranjerode kleur van annatto. Mild en nootachtig.
+
+**Bron:** [FoodEx2 A02VL, Cheese, leicester](http://data.food.gov.uk/codes/foodtype/id/A02VL)
 
 ## Eigenschappen
 

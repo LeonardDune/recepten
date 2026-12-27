@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A034J
 ---
+
+## Beschrijving
+
+Chocolade met melkbestanddelen. Zoet en zacht.
+
+**Bron:** [FoodEx2 A034J, Milk chocolate](http://data.food.gov.uk/codes/foodtype/id/A034J)
 
 ## Eigenschappen
 

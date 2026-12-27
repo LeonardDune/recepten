@@ -9,7 +9,14 @@ origin:
 aliases:
   - soybeans
   - edamame
+foodex2: A0DCH
 ---
+
+## Beschrijving
+
+Eiwitrijke peulvrucht, de grondstof voor tofu, tempeh en sojasaus. Gedroogde bonen weken en lang koken.
+
+**Bron:** [FoodEx2 A0DCH, Soyabeans for consumption (dry)](http://data.food.gov.uk/codes/foodtype/id/A0DCH)
 
 ## Eigenschappen
 

@@ -9,7 +9,14 @@ origin:
 aliases:
   - sushi rijst
   - sushi rice
+foodex2: A001D
 ---
+
+## Beschrijving
+
+Kortkorrelige Japanse rijst die na het koken licht plakt.
+
+**Bron:** [FoodEx2 A001D, Rice grain](http://data.food.gov.uk/codes/foodtype/id/A001D) (bredere groep)
 
 ## Eigenschappen
 

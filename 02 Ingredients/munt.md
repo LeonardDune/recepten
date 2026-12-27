@@ -13,7 +13,14 @@ aliases:
   - mint
   - fresh mint
   - mint leaves
+foodex2: A00XZ
 ---
+
+## Beschrijving
+
+Fris kruid, voor thee, salades en desserts.
+
+**Bron:** [FoodEx2 A00XZ, Mints](http://data.food.gov.uk/codes/foodtype/id/A00XZ) (bredere groep)
 
 ## Eigenschappen
 

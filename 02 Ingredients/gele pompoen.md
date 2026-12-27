@@ -6,7 +6,14 @@ category: groente
 season: 
 smoke_point: 
 origin: 
+foodex2: A00KH
 ---
+
+## Beschrijving
+
+Pompoen met geel tot oranje vruchtvlees. Zoet en zacht na het koken.
+
+**Bron:** [FoodEx2 A00KH, Pumpkins](http://data.food.gov.uk/codes/foodtype/id/A00KH) (bredere groep)
 
 ## Eigenschappen
 

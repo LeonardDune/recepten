@@ -9,7 +9,14 @@ origin:
 aliases:
   - aardbeien
   - strawberries
+foodex2: A01EA
 ---
+
+## Beschrijving
+
+Zachte, zoete rode zomervrucht met de pitjes aan de buitenkant.
+
+**Bron:** [FoodEx2 A01EA, Strawberries](http://data.food.gov.uk/codes/foodtype/id/A01EA)
 
 ## Eigenschappen
 

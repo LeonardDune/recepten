@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A0DLT
 ---
+
+## Beschrijving
+
+Peervormige pompoen met zoet, glad oranje vruchtvlees. De schil wordt meestal verwijderd.
+
+**Bron:** [FoodEx2 A0DLT, Butternut squashes](http://data.food.gov.uk/codes/foodtype/id/A0DLT)
 
 ## Eigenschappen
 

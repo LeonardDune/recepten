@@ -9,7 +9,14 @@ origin:
 aliases:
   - madame-jeanette
   - scotch bonnet
+foodex2: A00JB
 ---
+
+## Beschrijving
+
+Zeer scherpe, geurige peper uit de Surinaamse keuken. Kan heel meestoven voor geur met minder hitte.
+
+**Bron:** [FoodEx2 A00JB, Chili peppers](http://data.food.gov.uk/codes/foodtype/id/A00JB) (bredere groep)
 
 ## Eigenschappen
 

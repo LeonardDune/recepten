@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00SA
 ---
+
+## Beschrijving
+
+Knapperige witte knol met een anijssmaak. Rauw fris, gegaard zoet.
+
+**Bron:** [FoodEx2 A00SA, Florence fennels](http://data.food.gov.uk/codes/foodtype/id/A00SA)
 
 ## Eigenschappen
 

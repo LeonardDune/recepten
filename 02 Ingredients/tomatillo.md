@@ -9,7 +9,14 @@ origin:
 aliases:
   - "tomatillo's"
   - tomatillos
+foodex2: A0DMN
 ---
+
+## Beschrijving
+
+Groene, zurige vrucht in een papierachtig omhulsel. Basis van Mexicaanse salsa verde.
+
+**Bron:** [FoodEx2 A0DMN, Tomatillos](http://data.food.gov.uk/codes/foodtype/id/A0DMN)
 
 ## Eigenschappen
 

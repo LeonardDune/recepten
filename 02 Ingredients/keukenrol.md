@@ -12,6 +12,10 @@ aliases:
 geen_ingredient: true
 ---
 
+## Beschrijving
+
+Absorberend papier om bijvoorbeeld vlees mee droog te deppen.
+
 ## Eigenschappen
 
 ## Gebruik in recepten

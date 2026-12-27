@@ -14,7 +14,14 @@ aliases:
   - zoete ketjap
   - zoete sojasaus
   - sweet soy sauce
+foodex2: A044R
 ---
+
+## Beschrijving
+
+Dikke, zoete Indonesische sojasaus met palmsuiker.
+
+**Bron:** [FoodEx2 A044R, Soy sauce](http://data.food.gov.uk/codes/foodtype/id/A044R) (bredere groep)
 
 ## Eigenschappen
 

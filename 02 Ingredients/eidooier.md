@@ -15,7 +15,14 @@ aliases:
   - egg yolks
 koop_als: ei
 koop_per: 1
+foodex2: A031S
 ---
+
+## Beschrijving
+
+Het gele deel van het ei. Bevat het vet en bindt sauzen en vla.
+
+**Bron:** [FoodEx2 A031S, Hen egg yolk](http://data.food.gov.uk/codes/foodtype/id/A031S)
 
 ## Eigenschappen
 

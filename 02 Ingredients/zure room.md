@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - sour cream
+foodex2: A02NB
 ---
+
+## Beschrijving
+
+Room, aangezuurd met melkzuurbacteriën. Dik en fris; kan schiften als hij kookt.
+
+**Bron:** [FoodEx2 A02NB, Sour cream, plain](http://data.food.gov.uk/codes/foodtype/id/A02NB)
 
 ## Eigenschappen
 

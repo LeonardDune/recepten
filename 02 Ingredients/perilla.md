@@ -8,6 +8,10 @@ smoke_point:
 origin: 
 ---
 
+## Beschrijving
+
+Bladkruid uit de Koreaanse en Japanse keuken, ook shiso. Smaakt naar munt en anijs.
+
 ## Eigenschappen
 
 ## Gebruik in recepten

@@ -9,7 +9,14 @@ origin:
 aliases:
   - tortillas
   - tortilla
+foodex2: A006V
 ---
+
+## Beschrijving
+
+Dun Mexicaans plat brood van tarwe of maïs.
+
+**Bron:** [FoodEx2 A006V, Tortilla](http://data.food.gov.uk/codes/foodtype/id/A006V) (bredere groep)
 
 ## Eigenschappen
 

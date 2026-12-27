@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - flatbreads
+foodex2: A04KZ
 ---
+
+## Beschrijving
+
+Verzamelnaam voor plat brood, met of zonder gist.
+
+**Bron:** [FoodEx2 A04KZ, Unleavened or flat bread and similar](http://data.food.gov.uk/codes/foodtype/id/A04KZ) (bredere groep)
 
 ## Eigenschappen
 

@@ -9,7 +9,14 @@ origin:
 aliases:
   - brioche hot dog buns
   - hot dog buns
+foodex2: A00BL
 ---
+
+## Beschrijving
+
+Zachte, langwerpige witte broodjes.
+
+**Bron:** [FoodEx2 A00BL, Buns](http://data.food.gov.uk/codes/foodtype/id/A00BL) (bredere groep)
 
 ## Eigenschappen
 

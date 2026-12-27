@@ -11,7 +11,14 @@ aliases:
   - tapioca
   - tapioca flour
   - tapioca starch
+foodex2: A011J
 ---
+
+## Beschrijving
+
+Zetmeel van cassave. Bindt helder en geeft een elastische structuur. Glutenvrij.
+
+**Bron:** [FoodEx2 A011J, Tapioca starch](http://data.food.gov.uk/codes/foodtype/id/A011J)
 
 ## Eigenschappen
 

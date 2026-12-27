@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A044V
 ---
+
+## Beschrijving
+
+Italiaanse koude saus van basilicum, pijnboompitten, harde kaas, knoflook en olijfolie.
+
+**Bron:** [FoodEx2 A044V, Pesto](http://data.food.gov.uk/codes/foodtype/id/A044V) (bredere groep)
 
 ## Eigenschappen
 

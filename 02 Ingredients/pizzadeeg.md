@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - pizza dough
+foodex2: A008J
 ---
+
+## Beschrijving
+
+Gistdeeg van bloem, water en zout, dun uitgerekt.
+
+**Bron:** [FoodEx2 A008J, Yeast bread – pizza dough](http://data.food.gov.uk/codes/foodtype/id/A008J)
 
 ## Eigenschappen
 

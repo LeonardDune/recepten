@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A0CYK
 ---
+
+## Beschrijving
+
+Gemalen gedroogde rode bessen uit het Midden-Oosten. Zuur en fruitig, als alternatief voor citroen.
+
+**Bron:** [FoodEx2 A0CYK, Sumac fruit](http://data.food.gov.uk/codes/foodtype/id/A0CYK)
 
 ## Eigenschappen
 

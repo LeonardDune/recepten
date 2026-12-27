@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A02CG
 ---
+
+## Beschrijving
+
+Kleine witte zeevis, familie van de kabeljauw, met zacht vlees.
+
+**Bron:** [FoodEx2 A02CG, Whiting](http://data.food.gov.uk/codes/foodtype/id/A02CG)
 
 ## Eigenschappen
 

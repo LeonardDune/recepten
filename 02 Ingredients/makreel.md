@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - mackerel
+foodex2: A02CV
 ---
+
+## Beschrijving
+
+Vette zeevis met een volle smaak, vers of gerookt.
+
+**Bron:** [FoodEx2 A02CV, Mackerel, atlantic](http://data.food.gov.uk/codes/foodtype/id/A02CV)
 
 ## Eigenschappen
 

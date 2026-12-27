@@ -10,7 +10,14 @@ aliases:
   - radijsjes
   - radishes
   - radish
+foodex2: A00QV
 ---
+
+## Beschrijving
+
+Kleine knapperige knol met een scherpe smaak, meestal rauw gegeten.
+
+**Bron:** [FoodEx2 A00QV, Radishes](http://data.food.gov.uk/codes/foodtype/id/A00QV)
 
 ## Eigenschappen
 

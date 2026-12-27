@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A044R
 ---
+
+## Beschrijving
+
+Dunne, zoute Chinese sojasaus, bedoeld om op smaak te brengen. Licht slaat op de kleur, niet op het zout.
+
+**Bron:** [FoodEx2 A044R, Soy sauce](http://data.food.gov.uk/codes/foodtype/id/A044R)
 
 ## Eigenschappen
 

@@ -9,7 +9,14 @@ origin:
 aliases:
   - maple syrup
   - ahornsiroop
+foodex2: A033Z
 ---
+
+## Beschrijving
+
+Ingekookt sap van de esdoorn, vooral uit Canada. Zoet, met een karamelsmaak.
+
+**Bron:** [FoodEx2 A033Z, Syrups](http://data.food.gov.uk/codes/foodtype/id/A033Z) (bredere groep)
 
 ## Eigenschappen
 

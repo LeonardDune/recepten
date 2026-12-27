@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A01DP
 ---
+
+## Beschrijving
+
+Sappige, zoete pitvrucht. Stoofperen blijven stevig bij lang koken.
+
+**Bron:** [FoodEx2 A01DP, Pears](http://data.food.gov.uk/codes/foodtype/id/A01DP)
 
 ## Eigenschappen
 

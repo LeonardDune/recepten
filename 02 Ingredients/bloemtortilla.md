@@ -10,7 +10,14 @@ aliases:
   - "bloemtortilla's"
   - flour tortillas
   - flour tortilla
+foodex2: A006V
 ---
+
+## Beschrijving
+
+Zacht, dun plat brood van tarwebloem, onder meer voor wraps en burrito's.
+
+**Bron:** [FoodEx2 A006V, Tortilla](http://data.food.gov.uk/codes/foodtype/id/A006V) (bredere groep)
 
 ## Eigenschappen
 

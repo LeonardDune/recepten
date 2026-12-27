@@ -9,7 +9,14 @@ origin:
 aliases:
   - salmon fillet
   - salmon fillets
+foodex2: A0C75
 ---
+
+## Beschrijving
+
+Stuk zalm zonder graat, met of zonder huid.
+
+**Bron:** [FoodEx2 A0C75, Salmons](http://data.food.gov.uk/codes/foodtype/id/A0C75) (bredere groep)
 
 ## Eigenschappen
 

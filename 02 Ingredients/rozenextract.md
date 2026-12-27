@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A047B
 ---
+
+## Beschrijving
+
+Geconcentreerde smaakstof met rozengeur. Een paar druppels is genoeg.
+
+**Bron:** [FoodEx2 A047B, Flavourings](http://data.food.gov.uk/codes/foodtype/id/A047B) (bredere groep)
 
 ## Eigenschappen
 

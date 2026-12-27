@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A008T
 ---
+
+## Beschrijving
+
+Eenvoudig deeg van bloem en water, dun uitgerold om te vullen.
+
+**Bron:** [FoodEx2 A008T, Unleavened doughs](http://data.food.gov.uk/codes/foodtype/id/A008T) (bredere groep)
 
 ## Eigenschappen
 

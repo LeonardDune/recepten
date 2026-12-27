@@ -9,7 +9,14 @@ origin:
 aliases:
   - gezeefde tomaten
   - passata
+foodex2: A00ZD
 ---
+
+## Beschrijving
+
+Gezeefde tomaten zonder vel en zaad. Glad en vloeibaar.
+
+**Bron:** [FoodEx2 A00ZD, Tomato puree](http://data.food.gov.uk/codes/foodtype/id/A00ZD) (bredere groep)
 
 ## Eigenschappen
 

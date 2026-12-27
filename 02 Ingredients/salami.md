@@ -9,7 +9,14 @@ origin:
 aliases:
   - zoete of milde salami
   - salami napoli
+foodex2: A024X
 ---
+
+## Beschrijving
+
+Gedroogde, gerijpte worst van gemalen vlees en vet, dun gesneden.
+
+**Bron:** [FoodEx2 A024X, Salami-type sausage](http://data.food.gov.uk/codes/foodtype/id/A024X)
 
 ## Eigenschappen
 

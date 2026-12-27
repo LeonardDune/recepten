@@ -24,7 +24,14 @@ aliases:
   - medium eggs
   - large eggs
 winkelnaam: eieren
+foodex2: A031G
 ---
+
+## Beschrijving
+
+Kippenei. Bindt, laat rijzen en geeft smaak en kleur.
+
+**Bron:** [FoodEx2 A031G, Hen eggs](http://data.food.gov.uk/codes/foodtype/id/A031G)
 
 ## Eigenschappen
 

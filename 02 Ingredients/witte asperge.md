@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A00RT
 ---
+
+## Beschrijving
+
+Asperge die onder de grond is gegroeid. Zacht en mild; goed schillen en de houtige onderkant verwijderen.
+
+**Bron:** [FoodEx2 A00RT, Asparagus](http://data.food.gov.uk/codes/foodtype/id/A00RT) (bredere groep)
 
 ## Eigenschappen
 

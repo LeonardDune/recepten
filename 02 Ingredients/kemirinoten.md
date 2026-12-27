@@ -20,7 +20,14 @@ aliases:
   - candlenuts
   - candle nuts
   - candle nut
+foodex2: A019N
 ---
+
+## Beschrijving
+
+Vette, romige noten uit de Indonesische keuken die een boemboe binden. Rauw licht giftig; altijd meebakken of koken.
+
+**Bron:** [FoodEx2 A019N, Candlenut seeds](http://data.food.gov.uk/codes/foodtype/id/A019N)
 
 ## Eigenschappen
 

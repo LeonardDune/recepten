@@ -13,7 +13,14 @@ aliases:
   - natuurlijke voedselkleurstof
   - food coloring
   - food colouring
+foodex2: A047N
 ---
+
+## Beschrijving
+
+Eetbare kleurstof, vloeibaar, als poeder of als gel. Gel kleurt het sterkst.
+
+**Bron:** [FoodEx2 A047N, Food colours](http://data.food.gov.uk/codes/foodtype/id/A047N)
 
 ## Eigenschappen
 

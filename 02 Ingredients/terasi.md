@@ -8,9 +8,16 @@ aliases:
   - trasi
   - shrimp paste
 winkelnaam: trassi
+foodex2: A0EZD
 ---
 
 # Terasi
+
+## Beschrijving
+
+Indonesische pasta van gefermenteerde garnalen. Sterk van geur; roosteren of meebakken maakt hem milder.
+
+**Bron:** [FoodEx2 A0EZD, Sauces from fermented/hydrolised sources and similar](http://data.food.gov.uk/codes/foodtype/id/A0EZD) (bredere groep)
 
 Garnalenpasta (trassi), een gefermenteerd en gedroogd product. Essentieel in sambals.
 

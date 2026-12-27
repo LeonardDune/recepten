@@ -9,7 +9,14 @@ origin:
 aliases:
   - ancho chilipoeier
   - ancho chili powder
+foodex2: A019K
 ---
+
+## Beschrijving
+
+Gemalen gedroogde poblanopeper, zonder andere specerijen. Mild en fruitig.
+
+**Bron:** [FoodEx2 A019K, Peppers, dried](http://data.food.gov.uk/codes/foodtype/id/A019K) (bredere groep)
 
 ## Eigenschappen
 

@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - lentils
+foodex2: A013Q
 ---
+
+## Beschrijving
+
+Kleine platte peulvrucht die niet geweekt hoeft te worden.
+
+**Bron:** [FoodEx2 A013Q, Lentils (dry)](http://data.food.gov.uk/codes/foodtype/id/A013Q)
 
 ## Eigenschappen
 

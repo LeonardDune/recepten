@@ -9,7 +9,14 @@ origin:
 aliases:
   - aubergines
   - eggplant
+foodex2: A00JD
 ---
+
+## Beschrijving
+
+Paarse vruchtgroente met sponzig vruchtvlees, dat zacht en romig wordt door bakken of stoven.
+
+**Bron:** [FoodEx2 A00JD, Aubergines](http://data.food.gov.uk/codes/foodtype/id/A00JD)
 
 ## Eigenschappen
 

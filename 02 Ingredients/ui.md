@@ -17,7 +17,14 @@ aliases:
   - yellow onion
   - yellow onions
   - "ui (ui)"
+foodex2: A0DND
 ---
+
+## Beschrijving
+
+Scherpe bolgroente die zoet wordt door langzaam te bakken. Basis van talloze gerechten.
+
+**Bron:** [FoodEx2 A0DND, Onion bulbs for fresh consumption](http://data.food.gov.uk/codes/foodtype/id/A0DND)
 
 ## Eigenschappen
 

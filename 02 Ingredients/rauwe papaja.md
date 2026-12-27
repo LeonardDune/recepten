@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A01LG
 ---
+
+## Beschrijving
+
+Onrijpe, stevige groene papaja die als groente wordt gebruikt, bijvoorbeeld geraspt in salades.
+
+**Bron:** [FoodEx2 A01LG, Papayas](http://data.food.gov.uk/codes/foodtype/id/A01LG) (bredere groep)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A025C
 ---
+
+## Beschrijving
+
+Spaanse varkensworst met paprikapoeder en knoflook. Er is een gedroogde en een verse soort.
+
+**Bron:** [FoodEx2 A025C, Chorizo and similar](http://data.food.gov.uk/codes/foodtype/id/A025C)
 
 ## Eigenschappen
 

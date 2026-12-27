@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - witte basterd suiker
+foodex2: A032J
 ---
+
+## Beschrijving
+
+Fijne, vochtige witte suiker die gebak smeuïg houdt.
+
+**Bron:** [FoodEx2 A032J, White sugar](http://data.food.gov.uk/codes/foodtype/id/A032J) (bredere groep)
 
 ## Eigenschappen
 

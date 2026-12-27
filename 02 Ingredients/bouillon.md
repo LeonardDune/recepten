@@ -11,9 +11,16 @@ aliases:
   - chicken or vegetable stock
   - water of bouillon
   - water of kip- of groentebouillon
+foodex2: A0B9J
 ---
 
 # Bouillon
+
+## Beschrijving
+
+Vocht waarin vlees, vis of groente met kruiden is getrokken. Basis voor soep en saus.
+
+**Bron:** [FoodEx2 A0B9J, Soups (dry mixture uncooked)](http://data.food.gov.uk/codes/foodtype/id/A0B9J) (bredere groep)
 
 Vlees- of groentebouillon als kookbasis.
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A045F
 ---
+
+## Beschrijving
+
+Warme Franse saus van eidooier, boter, azijn, sjalot en dragon.
+
+**Bron:** [FoodEx2 A045F, Hollandaise type sauce](http://data.food.gov.uk/codes/foodtype/id/A045F) (bredere groep)
 
 ## Eigenschappen
 

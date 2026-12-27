@@ -9,7 +9,14 @@ origin:
 aliases:
   - smoked bacon
   - bacon slices
+foodex2: A022X
 ---
+
+## Beschrijving
+
+Gezouten en meestal gerookt varkensvlees in dunne plakken, van de buik of de rug.
+
+**Bron:** [FoodEx2 A022X, Bacon](http://data.food.gov.uk/codes/foodtype/id/A022X)
 
 ## Eigenschappen
 

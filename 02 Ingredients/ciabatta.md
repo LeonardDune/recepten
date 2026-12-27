@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A004Y
 ---
+
+## Beschrijving
+
+Plat Italiaans witbrood met een open kruim en een krokante korst.
+
+**Bron:** [FoodEx2 A004Y, Wheat bread and rolls, white (refined flour)](http://data.food.gov.uk/codes/foodtype/id/A004Y) (bredere groep)
 
 ## Eigenschappen
 

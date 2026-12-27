@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A008E
 ---
+
+## Beschrijving
+
+Koreaanse glasnoedels van zetmeel van zoete aardappel. Doorschijnend en veerkrachtig.
+
+**Bron:** [FoodEx2 A008E, Glass noodle](http://data.food.gov.uk/codes/foodtype/id/A008E) (bredere groep)
 
 ## Eigenschappen
 

@@ -9,7 +9,14 @@ origin:
 aliases:
   - chipotle chilipasta
   - chipotle paste
+foodex2: A019K
 ---
+
+## Beschrijving
+
+Pasta van gerookte jalapeñopepers. Rokerig en pittig.
+
+**Bron:** [FoodEx2 A019K, Peppers, dried](http://data.food.gov.uk/codes/foodtype/id/A019K) (bredere groep)
 
 ## Eigenschappen
 

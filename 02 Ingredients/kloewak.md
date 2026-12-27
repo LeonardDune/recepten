@@ -12,6 +12,10 @@ aliases:
   - keluak
 ---
 
+## Beschrijving
+
+Zwarte, gefermenteerde pit van de kepayangboom, voor rawon. Rauw giftig; alleen bewerkte pitten gebruiken.
+
 ## Eigenschappen
 
 ## Gebruik in recepten

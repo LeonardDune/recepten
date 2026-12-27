@@ -11,7 +11,14 @@ aliases:
   - kentjur
   - kaempferia galanga
   - mespuntje kentjoer
+foodex2: A010M
 ---
+
+## Beschrijving
+
+Kleine wortelstok, familie van gember, met een kamferachtige geur. Typisch Javaans.
+
+**Bron:** [FoodEx2 A010M, Lesser galangal roots](http://data.food.gov.uk/codes/foodtype/id/A010M) (bredere groep)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A008Y
 ---
+
+## Beschrijving
+
+Kruimelig deeg van bloem, boter, water en zout, voor quiches en hartige taarten.
+
+**Bron:** [FoodEx2 A008Y, Short pastry dough (pate brisee)](http://data.food.gov.uk/codes/foodtype/id/A008Y)
 
 ## Eigenschappen
 

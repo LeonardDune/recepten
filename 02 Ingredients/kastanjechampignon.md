@@ -11,7 +11,14 @@ aliases:
   - cremini mushrooms
   - cremini
   - chestnut mushrooms
+foodex2: A00TQ
 ---
+
+## Beschrijving
+
+Bruine champignon, steviger en voller van smaak dan de witte.
+
+**Bron:** [FoodEx2 A00TQ, Common mushrooms](http://data.food.gov.uk/codes/foodtype/id/A00TQ) (bredere groep)
 
 ## Eigenschappen
 

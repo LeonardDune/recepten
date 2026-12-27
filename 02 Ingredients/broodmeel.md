@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A003X
 ---
+
+## Beschrijving
+
+Meel of bloem van tarwe met veel eiwit, zodat brooddeeg goed rijst.
+
+**Bron:** [FoodEx2 A003X, Wheat flour](http://data.food.gov.uk/codes/foodtype/id/A003X) (bredere groep)
 
 ## Eigenschappen
 

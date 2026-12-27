@@ -9,7 +9,14 @@ origin:
 aliases:
   - tahoe
   - tahu
+foodex2: A03TT
 ---
+
+## Beschrijving
+
+Gestremde en geperste sojamelk, in Indonesië tahoe. Neutraal; neemt smaken goed op.
+
+**Bron:** [FoodEx2 A03TT, Tofu](http://data.food.gov.uk/codes/foodtype/id/A03TT)
 
 ## Eigenschappen
 

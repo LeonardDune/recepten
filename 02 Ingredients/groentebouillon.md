@@ -9,7 +9,14 @@ origin:
 aliases:
   - vegetable stock
   - vegetable broth
+foodex2: A0BZ8
 ---
+
+## Beschrijving
+
+Bouillon getrokken van groente en kruiden, zonder vlees of vis.
+
+**Bron:** [FoodEx2 A0BZ8, Mixed vegetables soup, clear](http://data.food.gov.uk/codes/foodtype/id/A0BZ8) (bredere groep)
 
 ## Eigenschappen
 

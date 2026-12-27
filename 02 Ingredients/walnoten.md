@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - walnuts
+foodex2: A014R
 ---
+
+## Beschrijving
+
+Gerimpelde noot met een volle, licht bittere smaak.
+
+**Bron:** [FoodEx2 A014R, Walnuts](http://data.food.gov.uk/codes/foodtype/id/A014R)
 
 ## Eigenschappen
 

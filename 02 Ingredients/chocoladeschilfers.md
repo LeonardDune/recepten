@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A0EQD
 ---
+
+## Beschrijving
+
+Dunne krullen of schaafsel van chocolade, om te garneren.
+
+**Bron:** [FoodEx2 A0EQD, Chocolate and similar](http://data.food.gov.uk/codes/foodtype/id/A0EQD) (bredere groep)
 
 ## Eigenschappen
 

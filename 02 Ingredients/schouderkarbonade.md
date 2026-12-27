@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - schouderkarbonades
+foodex2: A01RG
 ---
+
+## Beschrijving
+
+Plak varkensvlees met been uit de nek of schouder. Doorregen en sappig.
+
+**Bron:** [FoodEx2 A01RG, Pig fresh meat](http://data.food.gov.uk/codes/foodtype/id/A01RG) (bredere groep)
 
 ## Eigenschappen
 

@@ -13,7 +13,14 @@ aliases:
   - kardemon
   - kardemompeulen
   - cardamom pods
+foodex2: A018V
 ---
+
+## Beschrijving
+
+Groene peulen met geurige zwarte zaadjes. Fris en zoet; een basisspecerij in India.
+
+**Bron:** [FoodEx2 A018V, Cardamom fruit](http://data.food.gov.uk/codes/foodtype/id/A018V)
 
 ## Eigenschappen
 

@@ -13,6 +13,10 @@ aliases:
 geen_ingredient: true
 ---
 
+## Beschrijving
+
+Metalen folie om eten in te verpakken of mee af te dekken.
+
 ## Eigenschappen
 
 ## Gebruik in recepten

@@ -9,7 +9,14 @@ origin:
 aliases:
   - witte-wijnazijn
   - white wine vinegar
+foodex2: A044M
 ---
+
+## Beschrijving
+
+Azijn van witte wijn. Fris en licht van kleur.
+
+**Bron:** [FoodEx2 A044M, Vinegar, wine](http://data.food.gov.uk/codes/foodtype/id/A044M)
 
 ## Eigenschappen
 

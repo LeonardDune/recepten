@@ -9,7 +9,14 @@ origin:
 aliases:
   - chickpea flour
   - gram flour
+foodex2: A01BH
 ---
+
+## Beschrijving
+
+Meel van gemalen kikkererwten, in India besan. Glutenvrij en geschikt voor beslag.
+
+**Bron:** [FoodEx2 A01BH, Chickpea flour](http://data.food.gov.uk/codes/foodtype/id/A01BH)
 
 ## Eigenschappen
 

@@ -11,7 +11,14 @@ aliases:
   - groene chilipeper
   - groene chilipepers
   - green chili
+foodex2: A00JB
 ---
+
+## Beschrijving
+
+Onrijpe, langwerpige chilipeper. Fris en scherp.
+
+**Bron:** [FoodEx2 A00JB, Chili peppers](http://data.food.gov.uk/codes/foodtype/id/A00JB)
 
 ## Eigenschappen
 

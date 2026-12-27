@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A01BS
 ---
+
+## Beschrijving
+
+Verzamelnaam voor eetbare zoete of zure vruchten.
+
+**Bron:** [FoodEx2 A01BS, Fruit and fruit products](http://data.food.gov.uk/codes/foodtype/id/A01BS) (bredere groep)
 
 ## Eigenschappen
 

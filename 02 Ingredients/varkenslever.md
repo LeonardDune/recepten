@@ -9,7 +9,14 @@ origin:
 aliases:
   - varkenslevertjes
   - pork liver
+foodex2: A01XJ
 ---
+
+## Beschrijving
+
+Lever met een sterke smaak en fijne structuur. Kort bakken, maar wel gaar.
+
+**Bron:** [FoodEx2 A01XJ, Pig liver](http://data.food.gov.uk/codes/foodtype/id/A01XJ)
 
 ## Eigenschappen
 

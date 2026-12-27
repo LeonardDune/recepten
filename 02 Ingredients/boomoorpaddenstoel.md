@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A0DDQ
 ---
+
+## Beschrijving
+
+Donkere, geleiachtige paddenstoel uit de Aziatische keuken, vaak gedroogd. Knapperig en neutraal van smaak.
+
+**Bron:** [FoodEx2 A0DDQ, Jew's ears](http://data.food.gov.uk/codes/foodtype/id/A0DDQ)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A033Z
 ---
+
+## Beschrijving
+
+Vloeibare zoetstof uit het sap van de agaveplant. Dunner dan honing en neutraal van smaak.
+
+**Bron:** [FoodEx2 A033Z, Syrups](http://data.food.gov.uk/codes/foodtype/id/A033Z) (bredere groep)
 
 ## Eigenschappen
 

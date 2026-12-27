@@ -10,7 +10,14 @@ aliases:
   - "maïstortilla's"
   - corn tortillas
   - corn tortilla
+foodex2: A006V
 ---
+
+## Beschrijving
+
+Dun Mexicaans plat brood van met kalk behandelde maïs. Bevat van nature geen gluten.
+
+**Bron:** [FoodEx2 A006V, Tortilla](http://data.food.gov.uk/codes/foodtype/id/A006V) (bredere groep)
 
 ## Eigenschappen
 

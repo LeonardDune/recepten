@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A03PE
 ---
+
+## Beschrijving
+
+Franse brandewijn van druiven, gerijpt op eikenhout, uit de streek Cognac.
+
+**Bron:** [FoodEx2 A03PE, Brandy](http://data.food.gov.uk/codes/foodtype/id/A03PE) (bredere groep)
 
 ## Eigenschappen
 

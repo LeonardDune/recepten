@@ -17,7 +17,14 @@ aliases:
   - salt
   - kosher salt
   - sea salt
+foodex2: A042P
 ---
+
+## Beschrijving
+
+Natriumchloride. Haalt andere smaken naar voren. Grof zout weegt per lepel minder dan fijn zout.
+
+**Bron:** [FoodEx2 A042P, Salt](http://data.food.gov.uk/codes/foodtype/id/A042P)
 
 ## Eigenschappen
 

@@ -6,7 +6,14 @@ category:
 season: 
 smoke_point: 
 origin: 
+foodex2: A008Y
 ---
+
+## Beschrijving
+
+Deeg voor een hartige taart, meestal kant-en-klaar gekocht.
+
+**Bron:** [FoodEx2 A008Y, Short pastry dough (pate brisee)](http://data.food.gov.uk/codes/foodtype/id/A008Y) (bredere groep)
 
 ## Eigenschappen
 

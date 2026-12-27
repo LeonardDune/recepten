@@ -9,7 +9,14 @@ origin:
 aliases:
   - apple cider vinegar
   - cider vinegar
+foodex2: A044N
 ---
+
+## Beschrijving
+
+Milde, fruitige azijn van gegist appelsap.
+
+**Bron:** [FoodEx2 A044N, Vinegar, apple](http://data.food.gov.uk/codes/foodtype/id/A044N)
 
 ## Eigenschappen
 

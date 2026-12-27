@@ -8,7 +8,14 @@ smoke_point:
 origin: 
 aliases:
   - herbs
+foodex2: A00VQ
 ---
+
+## Beschrijving
+
+Verzamelnaam voor geurige bladeren en stengels die smaak geven, vers of gedroogd.
+
+**Bron:** [FoodEx2 A00VQ, Herbs and edible flowers](http://data.food.gov.uk/codes/foodtype/id/A00VQ)
 
 ## Eigenschappen
 
