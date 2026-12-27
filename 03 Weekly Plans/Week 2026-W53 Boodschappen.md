@@ -81,7 +81,7 @@ app: weekmenu
 - [ ] [[honing]] (2¼ el)
 - [ ] [[kokosmelk]] (115 ml)
 - [ ] [[runderbouillon]] (360 ml)
-- [ ] [[sambal terasi]] (¾ tl)
+- [x] [[sambal terasi]] (¾ tl)
 - [ ] [[santen]] (1/11 blok)
 - [x] [[sojasaus]] (3 el)
 - [ ] [[tamarinde]]
