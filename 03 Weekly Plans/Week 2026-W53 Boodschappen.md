@@ -70,7 +70,7 @@ app: weekmenu
 
 - [ ] [[ancho chilipoeder]] (2 el)
 - [x] [[djinten]] (2 tl)
-- [ ] [[gerookte paprikapoeder]] (1/8 tl)
+- [x] [[gerookte paprikapoeder]] (1/8 tl)
 - [ ] [[kurkuma]] (1 tl)
 - [ ] [[laurierblad]] (½)
 - [ ] [[oregano]] (1 tl)
