@@ -98,14 +98,14 @@ app: weekmenu
 - [x] [[djinten]] (2 tl)
 - [x] [[gerookte paprikapoeder]] (1/11 tl)
 - [ ] [[ketoembar]] (¾ tl)
-- [ ] [[kruidnagel]] (3)
-- [ ] [[kurkuma]] (¾ tl + ¾)
+- [x] [[kruidnagel]] (3)
+- [x] [[kurkuma]] (¾ tl + ¾)
 - [ ] [[laos]] (¾ tl + 1¼)
-- [ ] [[laurierblad]] (½)
+- [x] [[laurierblad]] (½)
 - [ ] [[maanzaad]] (20 g)
-- [ ] [[oregano]] (¾ tl)
+- [x] [[oregano]] (¾ tl)
 - [ ] [[salamblad]] (2¼)
-- [ ] [[sesamzaad]] (¾ el + 25 g)
+- [x] [[sesamzaad]] (¾ el + 25 g)
 
 **Nog in huis?**
 
