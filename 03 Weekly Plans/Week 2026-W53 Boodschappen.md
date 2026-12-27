@@ -97,14 +97,14 @@ app: weekmenu
 - [ ] [[ancho chilipoeder]] (1½ el)
 - [x] [[djinten]] (2 tl)
 - [x] [[gerookte paprikapoeder]] (1/11 tl)
-- [ ] [[ketoembar]] (¾ tl)
+- [x] [[ketoembar]] (¾ tl)
 - [x] [[kruidnagel]] (3)
 - [x] [[kurkuma]] (¾ tl + ¾)
 - [ ] [[laos]] (¾ tl + 1¼)
 - [x] [[laurierblad]] (½)
 - [ ] [[maanzaad]] (20 g)
 - [x] [[oregano]] (¾ tl)
-- [ ] [[salamblad]] (2¼)
+- [x] [[salamblad]] (2¼)
 - [x] [[sesamzaad]] (¾ el + 25 g)
 
 **Nog in huis?**
