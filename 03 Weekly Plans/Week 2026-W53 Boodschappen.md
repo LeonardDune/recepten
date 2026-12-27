@@ -7,9 +7,9 @@ app: weekmenu
 # Boodschappen Week 53 (28 dec t/m 3 jan)
 
 *Weekplan: [[Week 2026-W53]]*  
-*Recepten: [[Jollofrijst]], [[Pestobonen]], [[Honingchampignons met Udon]], [[Kaas-enchiladas]], [[Sambal Goreng Bruine Bonen met Spek]], [[Hachee (Dutch-Indonesian Meat Stew)]], [[Duck with Chinese Pancakes]], [[Meergranenbrood]]*
+*Recepten: [[Jollofrijst]], [[Pestobonen]], [[Honingchampignons met Udon]], [[Kaas-enchiladas]], [[Sambal Goreng Bruine Bonen met Spek]], [[Hachee (Dutch-Indonesian Meat Stew)]], [[Ajam Kari (Kip Curry)]], [[Meergranenbrood]]*
 
-*Hoeveelheden voor 4 personen; dinsdag 3.*
+*Hoeveelheden voor 3 personen; dinsdag 3.*
 
 ---
 
@@ -20,70 +20,69 @@ app: weekmenu
 
 **Groente, fruit en kruiden**
 
-- [ ] [[aardappel]] (2)
+- [ ] [[aardappel]] (1½)
 - [ ] [[basilicum]] (270 ml)
-- [ ] [[chilipeper]]
-- [ ] [[chinese kool]] (450 g)
+- [ ] [[chinese kool]] (340 g)
 - [ ] [[citroen]] (¾)
-- [ ] [[gember]] (8½)
+- [ ] [[gember]] (½)
 - [ ] [[habaneropeper]] (½)
-- [ ] [[kastanjechampignon]] (450 g)
-- [ ] [[knoflook]] (17¾ tenen)
-- [ ] [[komkommer]]
-- [ ] [[lente-ui]] (2)
+- [ ] [[kastanjechampignon]] (340 g)
+- [ ] [[knoflook]] (15¾ tenen)
+- [ ] [[koriander]]
+- [ ] [[lente-ui]] (1½)
+- [ ] [[limoen]] (1)
 - [ ] [[peterselie]]
 - [ ] [[rode paprika]] (½)
-- [ ] [[rode ui]] (1¼)
-- [ ] [[sereh]] (1)
+- [ ] [[rode ui]] (1)
+- [ ] [[sereh]] (1½)
 - [ ] [[sjalot]] (2¼)
-- [ ] [[tijm]] (2½ takjes)
-- [ ] [[ui]] (8 el)
-- [ ] [[witte ui]] (70 g)
+- [ ] [[tijm]] (2 takjes)
+- [ ] [[ui]] (9¾ el)
+- [ ] [[witte ui]] (55 g)
 
 **Vlees en vis**
 
-- [ ] [[rookspek]] (100 g)
-- [ ] [[vlees]] (300 g)
-- [ ] [[wilde eend]] (700 g)
+- [ ] [[kipfilet]] (1½)
+- [ ] [[rookspek]] (75 g)
+- [ ] [[vlees]] (225 g)
 
 **Zuivel en eieren**
 
-- [ ] [[boter]] (1 el)
-- [ ] [[cheddar]] (450 g)
-- [ ] [[gezouten boter]] (4 el)
+- [ ] [[boter]] (¾ el)
+- [ ] [[cheddar]] (340 g)
+- [ ] [[gezouten boter]] (3 el)
 - [ ] [[parmezaanse kaas]] (85 g)
 
 **Pasta, granen, bakken**
 
-- [x] [[bloem]] (3 el + 470 g)
+- [x] [[bloem]] (2¼ el + 220 g)
 - [x] [[brood]]
 - [ ] [[havermout]] (30 g)
 - [ ] [[instantgist]] (7 g)
-- [ ] [[javaanse suiker]] (1 tl)
-- [ ] [[laksa]] (10 g)
-- [ ] [[maïstortilla]] (10)
-- [ ] [[parboiled rijst]] (285 g)
+- [ ] [[javaanse suiker]] (¾ tl)
+- [ ] [[laksa]] (7½ g)
+- [ ] [[maïstortilla]] (7½)
+- [ ] [[parboiled rijst]] (215 g)
 - [ ] [[pijnboompitten]] (25 g)
 - [ ] [[roggebloem]] (40 g)
 - [ ] [[speltmeel]] (140 g)
-- [ ] [[udonnoedels]] (680 g)
+- [ ] [[udonnoedels]] (510 g)
 - [ ] [[zonnebloempitten]] (30 g)
 
 **Blik, pot, fles**
 
-- [ ] [[azijn]] (2 el)
-- [ ] [[bouillon]] (440 ml)
-- [ ] [[bruine bonen]] (250 g)
+- [ ] [[azijn]] (1½ el)
+- [ ] [[bouillon]] (330 ml)
+- [ ] [[bruine bonen]] (190 g)
 - [ ] [[cannellinibonen]] (1½ blikken)
 - [ ] [[gepelde tomaten]] (½ blik)
 - [ ] [[groentebouillon]] (180 ml)
-- [ ] [[hoisinsaus]]
-- [ ] [[honing]] (3 el)
-- [ ] [[pruimensaus]]
-- [ ] [[runderbouillon]] (480 ml)
-- [ ] [[sambal terasi]] (1 tl)
-- [ ] [[santen]] (1/8 blok)
-- [x] [[sojasaus]] (4 el)
+- [ ] [[honing]] (2¼ el)
+- [ ] [[kokosmelk]] (115 ml)
+- [ ] [[runderbouillon]] (360 ml)
+- [ ] [[sambal terasi]] (¾ tl)
+- [ ] [[santen]] (1/11 blok)
+- [x] [[sojasaus]] (3 el)
 - [ ] [[tamarinde]]
 - [ ] [[tomatenpuree]] (½ el)
 
@@ -94,23 +93,23 @@ app: weekmenu
 
 **Specerijen**
 
-- [ ] [[5-kruidenpoeder]] (3 tl)
-- [ ] [[ancho chilipoeder]] (2 el)
+- [ ] [[ancho chilipoeder]] (1½ el)
 - [x] [[djinten]] (2 tl)
-- [x] [[gerookte paprikapoeder]] (1/8 tl)
-- [ ] [[kruidnagel]] (4)
-- [ ] [[kurkuma]] (1 tl)
-- [ ] [[laos]] (1 tl)
+- [x] [[gerookte paprikapoeder]] (1/11 tl)
+- [ ] [[ketoembar]] (¾ tl)
+- [ ] [[kruidnagel]] (3)
+- [ ] [[kurkuma]] (¾ tl + ¾)
+- [ ] [[laos]] (¾ tl + 1¼)
 - [ ] [[laurierblad]] (½)
 - [ ] [[maanzaad]] (20 g)
-- [ ] [[oregano]] (1 tl)
-- [ ] [[salamblad]] (3)
-- [ ] [[sesamzaad]] (1 el + 25 g)
+- [ ] [[oregano]] (¾ tl)
+- [ ] [[salamblad]] (2¼)
+- [ ] [[sesamzaad]] (¾ el + 25 g)
 
 **Nog in huis?**
 
-- [ ] [[olie]] (1 el)
+- [ ] [[olie]] (¾ el)
 - [ ] [[olijfolie]] (6 el)
-- [ ] [[peper]] (½ tl)
-- [ ] [[plantaardige olie]] (6 el + 60 ml)
-- [ ] [[zout]] (1 tl + 9 g)
+- [ ] [[peper]] (½ tl + 1½)
+- [ ] [[plantaardige olie]] (4½ el + 45 ml)
+- [ ] [[zout]] (¾ tl + 9 g)
