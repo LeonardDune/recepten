@@ -7,7 +7,7 @@ app: weekmenu
 # Boodschappen Week 53 (28 dec t/m 3 jan)
 
 *Weekplan: [[Week 2026-W53]]*  
-*Recepten: [[Jollofrijst]], [[Pestobonen]], [[Kaas-enchiladas]]*
+*Recepten: [[Jollofrijst]], [[Pestobonen]], [[Honingchampignons met Udon]], [[Kaas-enchiladas]]*
 
 *Hoeveelheden voor 4 personen; dinsdag 3.*
 
@@ -21,10 +21,13 @@ app: weekmenu
 **Groente, fruit en kruiden**
 
 - [ ] [[basilicum]] (270 ml)
+- [ ] [[chinese kool]] (450 g)
 - [ ] [[citroen]] (¾)
 - [ ] [[gember]] (½)
 - [ ] [[habaneropeper]] (½)
-- [ ] [[knoflook]] (11¾ tenen)
+- [ ] [[kastanjechampignon]] (450 g)
+- [ ] [[knoflook]] (15¾ tenen)
+- [ ] [[lente-ui]] (2)
 - [ ] [[peterselie]]
 - [ ] [[rode paprika]] (½)
 - [ ] [[rode ui]] (1¼)
@@ -35,6 +38,7 @@ app: weekmenu
 **Zuivel en eieren**
 
 - [ ] [[cheddar]] (450 g)
+- [ ] [[gezouten boter]] (4 el)
 - [ ] [[parmezaanse kaas]] (85 g)
 
 **Pasta, granen, bakken**
@@ -44,6 +48,7 @@ app: weekmenu
 - [ ] [[maïstortilla]] (10)
 - [ ] [[parboiled rijst]] (285 g)
 - [ ] [[pijnboompitten]] (25 g)
+- [ ] [[udonnoedels]] (680 g)
 
 **Blik, pot, fles**
 
@@ -51,7 +56,9 @@ app: weekmenu
 - [ ] [[cannellinibonen]] (1½ blikken)
 - [ ] [[gepelde tomaten]] (½ blik)
 - [ ] [[groentebouillon]] (180 ml)
+- [ ] [[honing]] (3 el)
 - [ ] [[runderbouillon]] (480 ml)
+- [ ] [[sojasaus]] (3 el)
 - [ ] [[tomatenpuree]] (½ el)
 
 **Dranken**
@@ -67,10 +74,11 @@ app: weekmenu
 - [ ] [[kurkuma]] (1 tl)
 - [ ] [[laurierblad]] (½)
 - [ ] [[oregano]] (1 tl)
+- [ ] [[sesamzaad]] (1 el)
 
 **Nog in huis?**
 
 - [ ] [[olijfolie]] (6 el)
 - [ ] [[peper]] (½ tl)
-- [ ] [[plantaardige olie]] (4 el + 60 ml)
+- [ ] [[plantaardige olie]] (6 el + 60 ml)
 - [ ] [[zout]]
