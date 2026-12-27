@@ -1,0 +1,39 @@
+name: Tijdstempels
+
+# Elk nieuw recept krijgt een eigen added_at, ook als het zonder is binnengekomen.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "01 Recipes/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tijdstempels
+
+jobs:
+  stempelen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Stempelen en opslaan
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for poging in 1 2 3; do
+            python3 brain.py --tijd
+            git add -A "01 Recipes"
+            git diff --cached --quiet && exit 0
+            git commit -qm "tijdstip bij nieuwe recepten"
+            git push && exit 0
+            git fetch -q origin main
+            git reset -q --hard origin/main
+          done
+          exit 1

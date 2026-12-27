@@ -48,6 +48,7 @@ aliases:          # andere namen; bij een vertaald recept altijd de oorspronkeli
   - "Original title"
 source: "URL van het originele recept"
 date_added: YYYY-MM-DD
+added_at: YYYY-MM-DDTHH:MM:SS   # eigen tijdstip, zie CLAUDE.md
 cuisine: [lowercase: italiaans, mexicaans, amerikaans, nl, aziatisch, ...]
 course: [lowercase: voorgerecht, hoofdgerecht, bijgerecht, soep, nagerecht, snack, tapas, ontbijt, lunch]
 servings: [getal]

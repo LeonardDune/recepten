@@ -17,12 +17,13 @@ import argparse
 import difflib
 import json
 import re
+import subprocess
 import sys
 import unicodedata
 import urllib.request
 import urllib.error
 from collections import Counter
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 # Forceer UTF-8 output op Windows (anders cp1252 in cmd/PowerShell)
@@ -132,6 +133,67 @@ def cmd_links() -> int:
             print(f"nakijken  {naam[:-3]}: {x}")
     print(f"Links midden in een woord: {fout}")
     return 1 if fout else 0
+
+
+# Elk recept heeft een eigen tijdstip in `added_at` (Nederlandse tijd). Recepten van voor TIJD_VANAF houden alleen hun datum.
+TIJD_VANAF = "2026-12-27T21:40:00"
+TIJD_RE = re.compile(r"^added_at:[ \t]*[\"']?(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d)[\"']?[ \t]*$", re.M)
+
+
+def _plek(naam: str, bericht: str) -> int:
+    """Plaats van een titel in het commitbericht, ook als daar alleen het begin van de titel staat."""
+    w = [x for x in re.split(r"[\s,]+", nfc(naam)) if x]
+    for n in range(len(w), 0, -1):
+        m = re.search(r"(?:^|, )" + r"[\s,]+".join(map(re.escape, w[:n])) + r"(?!\w)", bericht)
+        if m:
+            return m.start()
+    return -1
+
+
+def cmd_tijd() -> int:
+    """Geeft elk nieuw recept zonder tijdstip er een, en haalt dubbele tijdstippen uit elkaar."""
+    from zoneinfo import ZoneInfo
+    nl, vorm, map_ = ZoneInfo("Europe/Amsterdam"), "%Y-%m-%dT%H:%M:%S", VAULT / "01 Recipes"
+    uit = subprocess.run(["git", "-c", "core.quotepath=off", "log", "-M", "--diff-filter=A", "--format=%x01%ct %s", "--name-only", "--", "01 Recipes"],
+                         cwd=VAULT, capture_output=True, text=True, encoding="utf-8", check=True).stdout
+    erbij: dict[str, tuple[str, int]] = {}
+    for blok in uit.split("\x01")[1:]:
+        kop, *namen = blok.split("\n")
+        tijd, _, bericht = kop.partition(" ")
+        moment = datetime.fromtimestamp(int(tijd), nl).strftime(vorm)
+        for f in filter(None, namen):
+            naam = Path(f).stem
+            erbij.setdefault(nfc(naam), (moment, _plek(naam, nfc(re.sub(r"^recept: *", "", bericht)))))
+    # Een hernoemd recept is niet nieuw.
+    namen_in_git = {nfc(Path(x).stem) for x in subprocess.run(["git", "-c", "core.quotepath=off", "ls-files", "--", "01 Recipes"], cwd=VAULT, capture_output=True, text=True, encoding="utf-8", check=True).stdout.split("\n") if x}
+    nu, bezet, doen = datetime.now(nl).strftime(vorm), set(), []
+    for p in sorted(map_.glob("*.md")):
+        t = p.read_bytes().decode("utf-8")
+        kop = re.match(r"---\r?\n.*?\r?\n---", t, re.S)
+        if not kop:
+            continue
+        m, k = TIJD_RE.search(kop[0].replace("\r\n", "\n")), nfc(p.stem)
+        if m and m[1] not in bezet:
+            bezet.add(m[1])
+        elif m:
+            doen.append((m[1], 0, p, t))
+        elif k in erbij or k not in namen_in_git:
+            moment, plek = erbij.get(k, (nu, 0))
+            if moment >= TIJD_VANAF:
+                doen.append((moment, plek, p, t))
+    for moment, _, p, t in sorted(doen, key=lambda x: x[:2]):
+        while moment in bezet:
+            moment = (datetime.strptime(moment, vorm) + timedelta(seconds=1)).strftime(vorm)
+        bezet.add(moment)
+        eind = "\r\n" if "\r\n" in t else "\n"
+        n = re.search(r"\r?\n---", t[3:]).start() + 3
+        kop, rest = re.sub(r"\r?\nadded_at:[^\r\n]*", "", t[:n]), t[n:]
+        d = re.search(r"^date_added:[^\r\n]*", kop, re.M)
+        i = d.end() if d else len(kop)
+        p.write_bytes((kop[:i] + f"{eind}added_at: {moment}" + kop[i:] + rest).encode("utf-8"))
+        print(f"{moment}  {p.stem}")
+    print(f"Tijdstip gezet: {len(doen)}")
+    return 0
 
 
 def zonder_beschrijving() -> list[str]:
@@ -413,6 +475,7 @@ def main() -> None:
     parser.add_argument("--gaps",   action="store_true", help="toon ingrediënten zonder note")
     parser.add_argument("--namen",  action="store_true", help="vergelijk ingrediëntnamen met de synoniemen in 02 Ingredients")
     parser.add_argument("--links", action="store_true", help="controleer of links om het hele woord staan")
+    parser.add_argument("--tijd", action="store_true", help="geef nieuwe recepten zonder tijdstip een eigen added_at")
     parser.add_argument("--beschrijving", action="store_true", help="ingrediëntnotities zonder beschrijving")
     parser.add_argument("--koppel", action="store_true", help="zet bekende synoniemen om naar de hoofdnaam (samen met --namen)")
     parser.add_argument("--dagen",  type=int, default=0, metavar="N", help="losse tekstregels alleen bekijken in recepten van de laatste N dagen (samen met --namen)")
@@ -426,6 +489,8 @@ def main() -> None:
         cmd_namen(koppel=args.koppel, dagen=args.dagen)
     elif args.links:
         sys.exit(cmd_links())
+    elif args.tijd:
+        sys.exit(cmd_tijd())
     elif args.beschrijving:
         print("\n".join(zonder_beschrijving()) or "Alle ingrediënten hebben een beschrijving.")
     elif args.gaps:

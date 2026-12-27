@@ -3,6 +3,7 @@ title:
 aliases: 
 source: 
 date_added: {{date:YYYY-MM-DD}}
+added_at: {{date:YYYY-MM-DDTHH:mm:ss}}
 cuisine: 
 course: 
 main_ingredient: 

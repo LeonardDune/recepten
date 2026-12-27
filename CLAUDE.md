@@ -28,6 +28,7 @@ Elk recept in `01 Recipes/` heeft:
 | `aliases` | list | Andere namen, in elk geval de oorspronkelijke titel van een vertaald recept: "Cheese Enchiladas" |
 | `source` | text | URL van het originele recept |
 | `date_added` | date | 2026-04-10 |
+| `added_at` | datetime | 2026-12-28T20:51:07, Nederlandse tijd, voor elk recept anders |
 | `cuisine` | text | italiaans |
 | `course` | text | hoofdgerecht |
 | `main_ingredient` | text | kip |
@@ -42,6 +43,8 @@ Elk recept in `01 Recipes/` heeft:
 | `tags` | multitext | recipe, cuisine/italiaans, course/hoofdgerecht |
 
 **Categorieën (`course`)**, precies één per recept: voorgerecht, hoofdgerecht, bijgerecht, nagerecht, brood, taart, cake en gebak, koekjes, cocktail, drankje, hapje, ontbijt en lunch, saus, inmaak, deeg en basis. Verzamelartikelen zonder eigen recept krijgen `artikel`. Soep is `voorgerecht` met de extra tag `soep`. In de tag worden spaties koppeltekens: `course/cake-en-gebak`.
+
+**Tijdstip (`added_at`)**: elk nieuw recept heeft een eigen tijdstip, tot op de seconde, ook als er meer recepten tegelijk worden opgeslagen. De weekmenu-app sorteert daarop bij "Nieuwste eerst". Draai na het schrijven van recepten en vóór de commit `python brain.py --tijd`; dat vult ontbrekende tijdstippen in en haalt dubbele uit elkaar. Schrijf je meer recepten achter elkaar, draai het dan na elk recept. Wijzig een bestaand tijdstip nooit. De GitHub Action `tijdstempels.yml` doet hetzelfde na elke push, voor recepten die van elders komen.
 
 **Dubbelen (`dubbel_van`)**: staat een recept er al (ook in een andere taal of met een net andere titel), maak dan geen tweede note, maar zet de andere titel in `aliases` van het bestaande recept. Bestaat de dubbele note al, zet dan `dubbel_van: "[[Naam van het zichtbare recept]]"` in de frontmatter van de dubbele. Die note blijft bestaan, maar is niet zichtbaar in de weekmenu-app, het dashboard en het weekmenuscript.
 
@@ -100,7 +103,7 @@ Elke avond haalt de routine "Recept Monitor" nieuwe recepten op van de sites in 
 
 - Site erbij of eraf: tabel in `_Setup/Receptfeeds.md`.
 - Overgeslagen links staan onderaan datzelfde bestand.
-- Commitbericht bij nieuwe recepten, ook buiten de routine: `recept: ` en dan alle titels met een komma ertussen, het laatst gemaakte recept achteraan. De weekmenu-app leest daaruit de volgorde voor "Nieuwste eerst".
+- Commitbericht bij nieuwe recepten, ook buiten de routine: `recept: ` en dan alle titels met een komma ertussen, het laatst gemaakte recept achteraan.
 - De routine opent zelf geen websites, want daar vraagt een cloudtaak toestemming voor. De GitHub Action `.github/workflows/receptfeeds.yml` draait `_Setup/feeds_ophalen.py` rond 18:17 of 19:17. Die bekijkt de feeds en haalt alleen receptpagina's op die nog niet in de vault staan.
 - Opgehaalde pagina's staan in `_Setup/Binnengekomen/`, met `overzicht.json` erbij. De routine verwijdert een bestand zodra het verwerkt of overgeslagen is.
 
@@ -135,7 +138,7 @@ Als een foto van een recept wordt gedeeld (zonder andere context, of met alleen 
    - `title`: vertaalde Nederlandse titel
    - `aliases`: de oorspronkelijke titel, letterlijk zoals op de foto, als het recept vertaald is
    - `source`: naam van boek of tijdschrift als zichtbaar in de foto, anders leeg
-   - `date_added`: vandaag
+   - `date_added`: vandaag; `added_at`: zet `python brain.py --tijd`
    - `cuisine` / `course`: bepaal zelf op basis van het gerecht (lowercase); `course` alleen uit de lijst categorieën hierboven
    - `main_ingredient` / `method`: hoofdingrediënt en kookmethode, bepaal zelf (lowercase); gebruik waarden die al in de vault voorkomen
    - `time_total`: ontbreekt de tijd in de bron, schat hem dan en zet `time_estimated: true`
