@@ -57,6 +57,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | rode ui | Picnic | Losse gele ui | 1 stuk | s1185456 | voorgesteld |
 | room | Picnic | Te gebruiken als kookroom | 250 ml | s1005074 | voorgesteld |
 | roomkaas | Picnic | Original | 200 gram | s1011325 | voorgesteld |
+| runderbouillon | Picnic | Bio runderbouillon | 400 ml | s1014843 | zelf gekozen |
 | rundergehakt | Picnic | Rundergehakt | 300 gram | s1160788 | voorgesteld |
 | saffraan | Picnic | Saffraan | 0.05 gram | s1007147 | voorgesteld |
 | sambal oelek | Picnic | Sambal badjak | 200 gram | s1018238 | voorgesteld |
