@@ -23,10 +23,10 @@ app: weekmenu
 - [ ] [[aardappel]] (1½)
 - [ ] [[basilicum]] (270 ml)
 - [ ] [[chilipeper]] (1½)
-- [ ] [[chinese kool]] (340 g)
+- [x] [[chinese kool]] (340 g)
 - [ ] [[citroen]] (¾)
 - [ ] [[gember]] (½)
-- [ ] [[habaneropeper]] (½)
+- [x] [[habaneropeper]] (½)
 - [ ] [[kastanjechampignon]] (340 g)
 - [ ] [[knoflook]] (15¾ tenen)
 - [ ] [[koriander]]
@@ -35,7 +35,7 @@ app: weekmenu
 - [ ] [[peterselie]]
 - [ ] [[rode paprika]] (½)
 - [x] [[rode ui]] (1)
-- [ ] [[sereh]] (1½)
+- [x] [[sereh]] (1½)
 - [ ] [[sjalot]] (2¼)
 - [ ] [[tijm]] (2 takjes)
 - [ ] [[ui]] (9¾ el)
@@ -50,42 +50,42 @@ app: weekmenu
 **Zuivel en eieren**
 
 - [x] [[boter]] (¾ el)
-- [ ] [[cheddar]] (340 g)
+- [x] [[cheddar]] (340 g)
 - [x] [[gezouten boter]] (3 el)
-- [ ] [[parmezaanse kaas]] (85 g)
+- [x] [[parmezaanse kaas]] (85 g)
 
 **Pasta, granen, bakken**
 
 - [x] [[bloem]] (2¼ el + 220 g)
 - [x] [[brood]]
-- [ ] [[havermout]] (30 g)
+- [x] [[havermout]] (30 g)
 - [x] [[instantgist]] (7 g)
 - [ ] [[javaanse suiker]] (¾ tl)
 - [ ] [[laksa]] (7½ g)
-- [ ] [[maïstortilla]] (7½)
+- [x] [[maïstortilla]] (7½)
 - [ ] [[parboiled rijst]] (215 g)
-- [ ] [[pijnboompitten]] (25 g)
+- [x] [[pijnboompitten]] (25 g)
 - [ ] [[roggebloem]] (40 g)
 - [ ] [[speltmeel]] (140 g)
-- [ ] [[udonnoedels]] (510 g)
-- [ ] [[zonnebloempitten]] (30 g)
+- [x] [[udonnoedels]] (510 g)
+- [x] [[zonnebloempitten]] (30 g)
 
 **Blik, pot, fles**
 
 - [ ] [[azijn]] (1½ el)
 - [ ] [[bouillon]] (330 ml)
-- [ ] [[bruine bonen]] (190 g)
-- [ ] [[cannellinibonen]] (1½ blikken)
-- [ ] [[gepelde tomaten]] (½ blik)
+- [x] [[bruine bonen]] (190 g)
+- [x] [[cannellinibonen]] (1½ blikken)
+- [x] [[gepelde tomaten]] (½ blik)
 - [ ] [[groentebouillon]] (180 ml)
-- [ ] [[honing]] (2¼ el)
-- [ ] [[kokosmelk]] (115 ml)
-- [ ] [[runderbouillon]] (360 ml)
+- [x] [[honing]] (2¼ el)
+- [x] [[kokosmelk]] (115 ml)
+- [x] [[runderbouillon]] (360 ml)
 - [x] [[sambal terasi]] (¾ tl)
-- [ ] [[santen]] (1/11 blok)
+- [x] [[santen]] (1/11 blok)
 - [x] [[sojasaus]] (3 el)
 - [x] [[tamarinde]]
-- [ ] [[tomatenpuree]] (½ el)
+- [x] [[tomatenpuree]] (½ el)
 
 **Dranken**
 
@@ -102,7 +102,7 @@ app: weekmenu
 - [x] [[kurkuma]] (¾ tl + ¾)
 - [ ] [[laos]] (¾ tl + 1¼)
 - [x] [[laurierblad]] (½)
-- [ ] [[maanzaad]] (20 g)
+- [x] [[maanzaad]] (20 g)
 - [x] [[oregano]] (¾ tl)
 - [x] [[salamblad]] (2¼)
 - [x] [[sesamzaad]] (¾ el + 25 g)
