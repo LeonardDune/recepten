@@ -58,7 +58,7 @@ app: weekmenu
 - [ ] [[groentebouillon]] (180 ml)
 - [ ] [[honing]] (3 el)
 - [ ] [[runderbouillon]] (480 ml)
-- [ ] [[sojasaus]] (3 el)
+- [x] [[sojasaus]] (3 el)
 - [ ] [[tomatenpuree]] (½ el)
 
 **Dranken**
@@ -69,7 +69,7 @@ app: weekmenu
 **Specerijen**
 
 - [ ] [[ancho chilipoeder]] (2 el)
-- [ ] [[djinten]] (2 tl)
+- [x] [[djinten]] (2 tl)
 - [ ] [[gerookte paprikapoeder]] (1/8 tl)
 - [ ] [[kurkuma]] (1 tl)
 - [ ] [[laurierblad]] (½)
