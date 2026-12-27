@@ -42,8 +42,8 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 |---|---|---|---|
 | Harira | marokkaans | zoek op https://tasteofmaroc.com/category/moroccan-food/moroccan-recipes/moroccan-soups/ | Harira, Marokkaanse soep met linzen en kikkererwten |
 | Ofada stew | nigeriaans | zoek op https://www.myactivekitchen.com/category/nigerian-soup-recipes/ | Ofada stew, Nigeriaanse stoof van rode paprika |
-| Ecuadoriaanse visceviche | ecuadoriaans | zoek op https://www.laylita.com/recipes/ | open |
-| Kip rfissa | marokkaans | zoek op https://tasteofmaroc.com/category/moroccan-food/moroccan-recipes/moroccan-chicken-and-poultry/ | open |
+| Ecuadoriaanse visceviche | ecuadoriaans | zoek op https://www.laylita.com/recipes/ | Ceviche de pescado, Ecuadoriaanse visceviche |
+| Kip rfissa | marokkaans | zoek op https://tasteofmaroc.com/category/moroccan-food/moroccan-recipes/moroccan-chicken-and-poultry/ | Kip rfissa, Marokkaanse kip met linzen en msemen |
 | Banga soup | nigeriaans | zoek op https://www.myactivekitchen.com/category/nigerian-soup-recipes/ | open |
 | Ají criollo | ecuadoriaans | https://www.laylita.com/recipes/aji-criollo-or-hot-sauce/ | open |
 | Bastilla met zeevruchten | marokkaans | https://tasteofmaroc.com/moroccan-seafood-bastilla-recipe/ | open |
@@ -57,3 +57,15 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 
 | datum | link | reden |
 |---|---|---|
+| 2026-12-27 | https://cheflolaskitchen.com/10-christmas-chicken-recipes-for-a-festive-holiday-dinner/ | verzamelartikel |
+| 2026-12-27 | https://italianfoodforever.com/2026/12/an-italian-christmas/ | artikel zonder recept |
+| 2026-12-27 | https://italianfoodforever.com/2026/12/feast-of-the-seven-fishes/ | verzamelartikel |
+| 2026-12-27 | https://www.africanbites.com/lamb-loin-chops/ | algemeen gerecht, niet Afrikaans of Caribisch |
+| 2026-12-27 | https://www.africanbites.com/egg-fried-rice/ | algemeen gerecht, niet Afrikaans of Caribisch |
+| 2026-12-27 | https://www.africanbites.com/spiced-nuts/ | algemeen gerecht, niet Afrikaans of Caribisch |
+| 2026-12-27 | https://cheflolaskitchen.com/christmas-salad-recipes/ | verzamelartikel |
+| 2026-12-27 | https://www.saveur.com/recipes/most-popular-recipes-2026/ | verzamelartikel |
+| 2026-12-27 | https://www.saveur.com/culture/amused-bouche-tom-colicchio/ | artikel zonder recept |
+| 2026-12-27 | https://www.saveur.com/culture/best-food-travel-stories-2026/ | artikel zonder recept |
+| 2026-12-27 | https://www.mycolombianrecipes.com/weekly-dinner-ideas-9/ | verzamelartikel |
+| 2026-12-27 | https://www.themediterraneandish.com/healthy-air-fryer-recipes/ | verzamelartikel |
