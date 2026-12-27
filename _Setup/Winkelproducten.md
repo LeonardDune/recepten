@@ -75,4 +75,4 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | zoete aardappel | Picnic | Zoete aardappelen | 1 kilo | s1016570 | voorgesteld |
 | zwarte bonen | Picnic | Zwarte bonen | 200 gram | s1010820 | voorgesteld |
 
-**Niet bestellen:** chilipeper, chilipoeder, kalfsvlees, tamarinde, ui
+**Niet bestellen:** azijn, bouillon, chilipeper, chilipoeder, kalfsvlees, tamarinde, ui
