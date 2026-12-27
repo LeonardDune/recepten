@@ -6,6 +6,8 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - strikjespasta
 foodex2: A007P
 ---
 

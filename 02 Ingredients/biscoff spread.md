@@ -6,6 +6,8 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - lotus biscoff gladde spread
 foodex2: A04PE
 ---
 
