@@ -72,6 +72,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | sperziebonen | Picnic | Sperziebonen gebroken | 400 gram | s1003578 | voorgesteld |
 | tagliolini | Picnic | Tagliatelle all'uovo | 500 gram | s1001523 | voorgesteld |
 | tijm | Picnic | Italiaanse kruidenmix | 15 gram | s1016544 | voorgesteld |
+| udonnoedels | Picnic | Udon noedels | 300 gram | s1015603 | zelf gekozen |
 | vissaus | Picnic | Vissaus | 145 ml | s1090442 | voorgesteld |
 | witte ui | Picnic | Witte uien | 3 stuks | s1115351 | voorgesteld |
 | zoete aardappel | Picnic | Zoete aardappelen | 1 kilo | s1016570 | voorgesteld |
