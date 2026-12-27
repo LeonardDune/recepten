@@ -100,6 +100,7 @@ Elke avond haalt de routine "Recept Monitor" nieuwe recepten op van de sites in 
 
 - Site erbij of eraf: tabel in `_Setup/Receptfeeds.md`.
 - Overgeslagen links staan onderaan datzelfde bestand.
+- Commitbericht bij nieuwe recepten, ook buiten de routine: `recept: ` en dan alle titels met een komma ertussen, het laatst gemaakte recept achteraan. De weekmenu-app leest daaruit de volgorde voor "Nieuwste eerst".
 - De routine opent zelf geen websites, want daar vraagt een cloudtaak toestemming voor. De GitHub Action `.github/workflows/receptfeeds.yml` draait `_Setup/feeds_ophalen.py` rond 18:17 of 19:17. Die bekijkt de feeds en haalt alleen receptpagina's op die nog niet in de vault staan.
 - Opgehaalde pagina's staan in `_Setup/Binnengekomen/`, met `overzicht.json` erbij. De routine verwijdert een bestand zodra het verwerkt of overgeslagen is.
 
