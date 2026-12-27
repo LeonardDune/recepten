@@ -44,8 +44,8 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | Ofada stew | nigeriaans | zoek op https://www.myactivekitchen.com/category/nigerian-soup-recipes/ | Ofada stew, Nigeriaanse stoof van rode paprika |
 | Ecuadoriaanse visceviche | ecuadoriaans | zoek op https://www.laylita.com/recipes/ | Ceviche de pescado, Ecuadoriaanse visceviche |
 | Kip rfissa | marokkaans | zoek op https://tasteofmaroc.com/category/moroccan-food/moroccan-recipes/moroccan-chicken-and-poultry/ | Kip rfissa, Marokkaanse kip met linzen en msemen |
-| Banga soup | nigeriaans | zoek op https://www.myactivekitchen.com/category/nigerian-soup-recipes/ | open |
-| Ají criollo | ecuadoriaans | https://www.laylita.com/recipes/aji-criollo-or-hot-sauce/ | open |
+| Banga soup | nigeriaans | zoek op https://www.myactivekitchen.com/category/nigerian-soup-recipes/ | Banga soup, Nigeriaanse palmvruchtensoep met meerval |
+| Ají criollo | ecuadoriaans | https://www.laylita.com/recipes/aji-criollo-or-hot-sauce/ | Ají criollo, Ecuadoriaanse hete saus |
 | Bastilla met zeevruchten | marokkaans | https://tasteofmaroc.com/moroccan-seafood-bastilla-recipe/ | open |
 | Catfish pepper soup | nigeriaans | zoek op https://www.myactivekitchen.com/category/nigerian-soup-recipes/ | open |
 | Alfajores | argentijns | https://www.laylita.com/recipes/alfajores-dulce-de-leche-sandwich-cookies/ | open |
