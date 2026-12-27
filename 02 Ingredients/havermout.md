@@ -7,6 +7,7 @@ season:
 smoke_point: 
 origin: 
 aliases:
+  - havervlokken
   - oats
   - rolled oats
 ---
