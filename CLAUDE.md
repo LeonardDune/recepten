@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-Obsidian vault voor een "Karpathy-style" Second Brain voor recepten en ingrediënten. Taal: Nederlands. Geautomatiseerde capture via n8n + AI; handmatige capture via de Obsidian Web Clipper browser-extensie.
+Obsidian vault voor een "Karpathy-style" Second Brain voor recepten en ingrediënten. Taal: Nederlands. Geautomatiseerde capture via de Claude-routine "Recept Monitor"; handmatige capture via de Obsidian Web Clipper browser-extensie.
 
 ## Vault Structuur
 
@@ -12,7 +12,7 @@ Obsidian vault voor een "Karpathy-style" Second Brain voor recepten en ingredië
 01 Recipes/       ← alle recepten als Markdown notes
 02 Ingredients/   ← atomische notes per ingrediënt
 04 Templates/     ← Obsidian core-template bestanden
-_Setup/           ← importbestanden (Web Clipper JSON, n8n workflow JSON)
+_Setup/           ← importbestanden (Web Clipper JSON) en Receptfeeds.md
 00 Dashboard.md   ← Dataview overzicht
 ```
 
@@ -86,23 +86,20 @@ Het `00 Dashboard.md` vereist de [Dataview](https://github.com/blacksmithgu/obsi
 ## Synchronisatie-architectuur
 
 ```
-n8n (cloud)
+Claude-routine "Recept Monitor" (cloud)
   └─→ GitHub private repo (bridge)
         └─→ Obsidian Git plugin (pull bij opstarten)
               └─→ Lokale vault op laptop
 ```
 
-n8n schrijft **niet** direct naar de laptop. GitHub fungeert als tussenlaag.
+De routine schrijft **niet** direct naar de laptop. GitHub fungeert als tussenlaag.
 
-## n8n Workflow Setup
+## Recept Monitor (routine)
 
-Bestand: `_Setup/n8n - Recept Monitor.json` — importeer via n8n > Workflows > Import.
+Elke avond haalt de routine "Recept Monitor" nieuwe recepten op van de sites in `_Setup/Receptfeeds.md` en zet ze volgens de regels in dit bestand in `01 Recipes/`. Hij vervangt de n8n-workflow met dezelfde naam. Die workflow plaatste links met zoeken en vervangen op letters (`safeLinkify`) en was zo de oorzaak van `c[[ham]]pignons`. Zet hem niet weer aan.
 
-Na import configureer je drie dingen:
-
-1. **RSS Feed node** — verander de URL naar de feed van de site die je wilt monitoren. Meerdere sites: dupliceer de node en verbind alle feeds naar "Filter Nieuwe Items".
-2. **Extraheer Recept (AI) node** — koppel je OpenAI API credential in n8n.
-3. **Sla Op in GitHub node** — maak een [GitHub Personal Access Token](https://github.com/settings/tokens) aan met `repo` scope. Voeg toe als GitHub credential in n8n. Pas `owner` en `repository` aan in de node-parameters.
+- Site erbij of eraf: tabel in `_Setup/Receptfeeds.md`.
+- Overgeslagen links staan onderaan datzelfde bestand.
 
 ## Laptop Sync: Obsidian Git
 
