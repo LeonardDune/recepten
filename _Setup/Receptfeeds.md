@@ -12,6 +12,17 @@ De routine "Recept Monitor" leest dit bestand elke avond. Een site erbij of eraf
 | Spanish Sabores | https://spanishsabores.com/all-recipes/feed/ | ja | feed bevatte op 27-12-2026 niets nieuwer dan januari 2025 |
 | Isabel Eats | https://www.isabeleats.com/feed | ja | Mexicaans |
 | Muy Bueno | https://muybuenoblog.com/feed/ | ja | Mexicaans |
+| Spain on a Fork | https://spainonafork.com/feed/ | ja | Spaans; maten deels metrisch |
+| Chef Lola's Kitchen | https://cheflolaskitchen.com/feed/ | ja | Nigeriaans; ook lijstjes |
+| Immaculate Bites | https://www.africanbites.com/feed/ | ja | alleen Afrikaanse en Caribische gerechten; algemene Amerikaanse gerechten overslaan |
+| Eat with Afia | https://eatwithafia.com/feed/ | ja | Ghanees en Nigeriaans |
+| The Mediterranean Dish | https://www.themediterraneandish.com/feed/ | ja | mediterraan; lange feed, zo nodig verder lezen met offset |
+| Ozlem's Turkish Table | https://ozlemsturkishtable.com/feed/ | ja | Turks |
+| Mia Kouppa | https://www.miakouppa.com/feed/ | ja | Grieks; lange feed |
+| Salima's Kitchen | https://salimaskitchen.com/feed/ | ja | Cubaans, Puerto Ricaans en Marokkaans |
+| Laylita's Recipes | https://www.laylita.com/recipes/feed/ | ja | Ecuadoriaans en Zuid-Amerikaans; algemene gerechten overslaan |
+| My Colombian Recipes | https://www.mycolombianrecipes.com/feed/ | ja | Colombiaans; feed op 27-12-2026 nog niet getest |
+| Pilar's Chilean Food & Garden | https://www.chileanfoodandgarden.com/feed/ | ja | Chileens; feed op 27-12-2026 nog niet getest |
 | Culy | https://www.culy.nl/recepten/feed/ | nee | geblokkeerd voor Claude; zelf clippen |
 | BBC Good Food | https://www.bbcgoodfood.com/recipes/feed/atom | nee | geblokkeerd voor Claude; zelf clippen |
 
@@ -20,7 +31,27 @@ De routine "Recept Monitor" leest dit bestand elke avond. Een site erbij of eraf
 - Alleen items van de laatste 10 dagen (publicatiedatum in de feed).
 - Alleen een pagina met één recept. Artikelen, lijstjes en productkeuzes: overslaan.
 - Hoogstens 10 recepten per keer, de oudste eerst. De rest komt de volgende avond.
+- Gebruik voor `cuisine` een naam die de weekmenu-app kent, zoals marokkaans, nigeriaans, ghanees, senegalees, keniaans, ethiopisch, tunesisch, zuid-afrikaans, ecuadoriaans, colombiaans, chileens, peruaans, argentijns, braziliaans, venezolaans, cubaans, puerto ricaans, spaans, turks, grieks. Past er niets, gebruik dan afrikaans, caraibisch of mediterraans.
 - Een link die hieronder staat of al `source` is van een recept, wordt niet opnieuw gelezen.
+
+## Klassiekers
+
+Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eerste twee met status `open` verwerkt, bovenop de nieuwe recepten. Daarna wordt de status de naam van de notitie, of `overgeslagen: reden`. Een gerecht erbij: zet een regel onderaan.
+
+| gerecht | keuken | link | status |
+|---|---|---|---|
+| Harira | marokkaans | zoek op https://tasteofmaroc.com/category/moroccan-food/moroccan-recipes/moroccan-soups/ | open |
+| Ofada stew | nigeriaans | zoek op https://www.myactivekitchen.com/category/nigerian-soup-recipes/ | open |
+| Ecuadoriaanse visceviche | ecuadoriaans | zoek op https://www.laylita.com/recipes/ | open |
+| Kip rfissa | marokkaans | zoek op https://tasteofmaroc.com/category/moroccan-food/moroccan-recipes/moroccan-chicken-and-poultry/ | open |
+| Banga soup | nigeriaans | zoek op https://www.myactivekitchen.com/category/nigerian-soup-recipes/ | open |
+| Ají criollo | ecuadoriaans | https://www.laylita.com/recipes/aji-criollo-or-hot-sauce/ | open |
+| Bastilla met zeevruchten | marokkaans | https://tasteofmaroc.com/moroccan-seafood-bastilla-recipe/ | open |
+| Catfish pepper soup | nigeriaans | zoek op https://www.myactivekitchen.com/category/nigerian-soup-recipes/ | open |
+| Alfajores | argentijns | https://www.laylita.com/recipes/alfajores-dulce-de-leche-sandwich-cookies/ | open |
+| Meloui | marokkaans | https://tasteofmaroc.com/moroccan-meloui-recipe/ | open |
+| Ewedu | nigeriaans | https://www.myactivekitchen.com/ewedu-soup/ | open |
+| Briouats met amandel | marokkaans | https://tasteofmaroc.com/almond-briouat-recipe/ | open |
 
 ## Overgeslagen links
 
