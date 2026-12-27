@@ -1,6 +1,8 @@
 ---
 status: processed
 title: "Bakso - Chinese mie soep met visballetjes"
+aliases:
+  - "Bakso - Chinese noodle soup with fish balls"
 source: "https://pisangsusu.com/129-chinese-mie-soep-met-visballetjes-bakso-mie/"
 date_added: 2026-04-26
 cuisine: indonesisch

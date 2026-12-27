@@ -1,5 +1,7 @@
 ---
 title: "Sajoer asem van bruine bonen"
+aliases:
+  - "Sayur Asem with Brown Beans"
 source: "https://pisangsusu.com/sajoer-asem-bruine-bonen/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Zoute Eitjes (Telor Asin)"
+aliases:
+  - "Salty Eggs (Telor Asin)"
 source: "https://pisangsusu.com/zoute-eitjes/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Sambal Belimbing"
+aliases:
+  - "Sambal Belimbing - Indonesian Chili Salsa with Star Fruit"
 source: "https://pisangsusu.com/sambal-belimbing/"
 date_added: 2026-04-27
 cuisine: indonesisch

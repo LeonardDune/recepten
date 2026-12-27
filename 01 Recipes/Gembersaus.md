@@ -1,5 +1,7 @@
 ---
 title: "Gembersaus"
+aliases:
+  - "Ginger Sauce"
 source: "https://pisangsusu.com/gembersaus/"
 date_added: 2026-04-27
 cuisine: indonesisch

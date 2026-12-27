@@ -1,5 +1,7 @@
 ---
 title: "Lasagne alla Norma (vegetarische aubergine lasagne)"
+aliases:
+  - "Lasagna alla Norma"
 source: "https://www.the-pasta-project.com/lasagna-alla-norma/"
 date_added: 2026-05-26
 tags:

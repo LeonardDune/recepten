@@ -1,5 +1,8 @@
 ---
 title: "Mexicaanse Straatmaïssalade"
+aliases:
+  - "Mexicaanse Straatmais Salade"
+  - "Mexican Street Corn Salad"
 source: "https://www.bbcgoodfood.com/recipes/mexican-street-corn-salad"
 date_added: 2026-05-26
 course: bijgerecht

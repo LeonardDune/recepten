@@ -1,5 +1,7 @@
 ---
 title: "Gulai Telor (Gulai met gekookte eieren)"
+aliases:
+  - "Gulai with Boiled Eggs"
 source: "https://pisangsusu.com/326-gulai-with-boiled-eggs/"
 date_added: 2026-04-27
 cuisine: indonesisch

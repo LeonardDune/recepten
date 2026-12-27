@@ -1,5 +1,7 @@
 ---
 title: "Sambal Goreng Prei"
+aliases:
+  - "Sambal Goreng Leek"
 source: "https://pisangsusu.com/sambal-goreng-prei/"
 date_added: 2026-04-27
 cuisine: indonesisch

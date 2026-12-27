@@ -1,5 +1,7 @@
 ---
 title: "Gestoomde Lava Cake Pedis"
+aliases:
+  - "Steamed Lava Cake Pedis"
 source: "https://pisangsusu.com/gestoomde-lava-cake-pedis/"
 date_added: 2026-04-27
 cuisine: indonesisch

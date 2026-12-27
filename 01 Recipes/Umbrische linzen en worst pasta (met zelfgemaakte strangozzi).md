@@ -1,5 +1,7 @@
 ---
 title: "Umbrische linzen en worst pasta (met zelfgemaakte strangozzi)"
+aliases:
+  - "Umbrian Lentil and Sausage Pasta"
 source: "https://www.the-pasta-project.com/umbrian-lentil-and-sausage-pasta-recipe/"
 date_added: 2026-06-12
 cuisine: italiaans

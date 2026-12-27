@@ -1,5 +1,7 @@
 ---
 title: "Indonesische pastei (pastel)"
+aliases:
+  - "Indonesian Pie Pastel"
 source: "https://pisangsusu.com/indonesian-pie-pastel/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Koekjes van Jonge Mais III (van mais uit blik) - Perkedèl Djagung"
+aliases:
+  - "Perkedel Jagung III (Corn Fritters)"
 source: "https://pisangsusu.com/koekjes-jonge-mais-iii/"
 date_added: 2026-04-27
 cuisine: indonesisch

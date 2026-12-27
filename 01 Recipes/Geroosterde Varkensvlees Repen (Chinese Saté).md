@@ -1,5 +1,7 @@
 ---
 title: "Geroosterde Varkensvlees Repen (Chinese Saté)"
+aliases:
+  - "Roasted Pork Strips - Chinese Pork Satay"
 source: "https://pisangsusu.com/geroosterde-varkensvlees-repen/"
 date_added: 2026-04-27
 cuisine: indonesisch

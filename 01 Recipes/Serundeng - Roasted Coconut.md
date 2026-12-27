@@ -1,5 +1,8 @@
 ---
 title: "Serundeng | Roasted Coconut"
+aliases:
+  - "Serundeng - Roasted Coconut with 8 Spices"
+  - "Serundeng"
 source: "https://pisangsusu.com/84-serundeng/"
 date_added: 2026-04-27
 cuisine: indonesisch

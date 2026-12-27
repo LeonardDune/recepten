@@ -1,5 +1,7 @@
 ---
 title: "Belado van Eieren"
+aliases:
+  - "Belado with Eggs"
 source: "https://pisangsusu.com/322-belado-van-eieren/"
 date_added: 2026-04-27
 status: processed

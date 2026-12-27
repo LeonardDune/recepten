@@ -1,5 +1,7 @@
 ---
 title: "Loempiavulling III"
+aliases:
+  - "Egg or Spring Roll Filling"
 source: "https://pisangsusu.com/537-loempia-iii/"
 date_added: 2026-04-27
 cuisine: indonesisch

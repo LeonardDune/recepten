@@ -1,5 +1,7 @@
 ---
 title: "Atjar Ikan"
+aliases:
+  - "Acar Ikan - Indonesian Sour Fish with Vegetables"
 source: "https://pisangsusu.com/atjar-ikan/"
 date_added: 2026-04-27
 status: processed

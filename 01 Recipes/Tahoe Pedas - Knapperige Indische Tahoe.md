@@ -1,5 +1,7 @@
 ---
 title: "Tahoe Pedas - Knapperige Indische Tahoe"
+aliases:
+  - "Tahu Pedas - Knapperige Indische Tahoe"
 source: "https://pisangsusu.com/tahoe-pedas/"
 date_added: 2026-04-27
 cuisine: indonesisch

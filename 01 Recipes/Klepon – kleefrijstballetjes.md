@@ -1,5 +1,7 @@
 ---
 title: "Klepon – kleefrijstballetjes"
+aliases:
+  - "Klepon"
 source: "https://pisangsusu.com/klepon/"
 date_added: 2026-04-27
 cuisine: indonesisch

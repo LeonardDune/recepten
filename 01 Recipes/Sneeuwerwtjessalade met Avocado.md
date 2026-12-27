@@ -1,5 +1,8 @@
 ---
 title: "Sneeuwerwtjessalade met Avocado"
+aliases:
+  - "Sneeuwerwtenssalade met Avocado"
+  - "Snow Pea Salad with Avocado"
 source: "https://smittenkitchen.com/2026/06/snow-pea-salad-with-avocado/"
 date_added: 2026-06-13
 cuisine: amerikaans

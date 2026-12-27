@@ -1,5 +1,7 @@
 ---
 title: "Carne Asada Vampiro Taco's"
+aliases:
+  - "Vampiro Tacos"
 source: "https://www.isabeleats.com/vampiro-tacos/"
 date_added: 2026-05-20
 status: processed

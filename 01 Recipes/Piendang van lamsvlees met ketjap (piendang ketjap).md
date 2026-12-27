@@ -1,5 +1,7 @@
 ---
 title: "Piendang van lamsvlees met ketjap (piendang ketjap)"
+aliases:
+  - "Piendang with Lamb (Piendang Kecap)"
 source: "https://pisangsusu.com/151-piendang-rund-schapevlees-ketjap-piendang-ketjap/"
 date_added: 2026-04-27
 cuisine: indonesisch

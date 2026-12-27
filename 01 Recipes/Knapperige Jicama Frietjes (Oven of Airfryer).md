@@ -1,5 +1,7 @@
 ---
 title: "Knapperige Jicama Frietjes (Oven of Airfryer)"
+aliases:
+  - "Baked Jicama Fries"
 source: "https://www.isabeleats.com/baked-jicama-fries/"
 date_added: 2026-06-20
 cuisine: mexicaans

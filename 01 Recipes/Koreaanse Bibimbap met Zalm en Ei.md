@@ -1,5 +1,7 @@
 ---
 title: "Koreaanse Bibimbap met Zalm en Ei"
+aliases:
+  - "Korean Bibimbap"
 source: "https://pisangsusu.com/koreaanse-bibimbap/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Sajoer Oelih (Bali)"
+aliases:
+  - "Sayur Ulih (Bali)"
 source: "https://pisangsusu.com/sajoer-oelih-bali/"
 date_added: 2026-04-27
 cuisine: indonesisch

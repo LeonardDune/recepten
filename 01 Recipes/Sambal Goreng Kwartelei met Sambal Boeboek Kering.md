@@ -1,5 +1,7 @@
 ---
 title: "Sambal Goreng Kwartelei met Sambal Boeboek Kering"
+aliases:
+  - "Sambal Goreng Quail Eggs"
 source: "https://pisangsusu.com/sambal-goreng-kwartelei/"
 date_added: 2026-04-27
 cuisine: indonesisch

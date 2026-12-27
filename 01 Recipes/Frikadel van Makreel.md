@@ -1,5 +1,7 @@
 ---
 title: "Frikadel van Makreel"
+aliases:
+  - "Perkedel with Fish (Indonesian Mackerel from the Oven)"
 source: "https://pisangsusu.com/233-frikadel-van-vis/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Pittige Eieren & Pancetta uit de Oven"
+aliases:
+  - "Spicy Egg Pancetta Bake"
 source: "https://italianfoodforever.com/2026/05/spicy-egg-pancetta-bake/"
 date_added: 2026-05-16
 status: processed

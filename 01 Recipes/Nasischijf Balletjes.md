@@ -1,5 +1,7 @@
 ---
 title: "Nasischijf Balletjes"
+aliases:
+  - "Nasi Balls - Rice Fritters Dutch-Indonesian Style"
 source: "https://pisangsusu.com/nasischijf-a-la-pisang-susu/"
 date_added: 2026-04-27
 cuisine: indonesisch

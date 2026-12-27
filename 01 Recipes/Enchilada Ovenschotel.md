@@ -1,5 +1,7 @@
 ---
 title: "Enchilada Ovenschotel"
+aliases:
+  - "Enchilada Casserole"
 source: "https://www.bbcgoodfood.com/recipes/enchilada-casserole"
 date_added: 2026-05-26
 tags:

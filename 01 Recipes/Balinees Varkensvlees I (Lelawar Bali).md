@@ -1,5 +1,7 @@
 ---
 title: "Balinees Varkensvlees I (Lelawar Bali)"
+aliases:
+  - "Balinese Minced Pork (Lelawar Bali)"
 source: "https://pisangsusu.com/balinees-varkensvlees-lelawar-bali/"
 date_added: 2026-04-27
 status: processed

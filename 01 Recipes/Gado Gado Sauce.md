@@ -1,5 +1,7 @@
 ---
 title: "Gado Gado Sauce"
+aliases:
+  - "Gado Gado saus"
 source: "https://pisangsusu.com/4128-2/"
 date_added: 2026-04-27
 cuisine: indonesisch

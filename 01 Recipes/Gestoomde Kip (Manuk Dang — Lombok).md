@@ -1,5 +1,7 @@
 ---
 title: "Gestoomde Kip (Manuk Dang — Lombok)"
+aliases:
+  - "Steamed Chicken (Manuk Dang – Lombok)"
 source: "https://pisangsusu.com/4303-2/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Indische omelet – Telor Gambuang"
+aliases:
+  - "Indonesian Omelet - Telor Gambuang"
 source: "https://pisangsusu.com/telor-gambuang-indische-omelet/"
 date_added: 2026-04-27
 cuisine: indonesisch

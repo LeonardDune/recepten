@@ -1,5 +1,9 @@
 ---
 title: "Kue Mangkok (zoete stoomcakes)"
+aliases:
+  - "Kue Mangkok (Indische stoomcakejes)"
+  - "Kue Mangkok – Sweet Steamed Coconut Cakes"
+  - "Kue Mangkok"
 source: "https://pisangsusu.com/kue-mangkok/"
 date_added: 2026-04-27
 cuisine: indonesisch

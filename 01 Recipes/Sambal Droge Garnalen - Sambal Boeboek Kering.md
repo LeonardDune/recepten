@@ -1,5 +1,7 @@
 ---
 title: "Sambal Droge Garnalen - Sambal Boeboek Kering"
+aliases:
+  - "Sambal Bubuk Kering"
 source: "https://pisangsusu.com/sambal-boeboek-kering/"
 date_added: 2026-04-27
 cuisine: indonesisch

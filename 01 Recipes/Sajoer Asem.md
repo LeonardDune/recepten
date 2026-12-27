@@ -1,5 +1,8 @@
 ---
 title: "Sajoer Asem"
+aliases:
+  - "Sayur Asem (Summer recipe)"
+  - "Sayur Asem"
 source: "https://pisangsusu.com/sajoer-asem/"
 date_added: 2026-04-27
 cuisine: indonesisch

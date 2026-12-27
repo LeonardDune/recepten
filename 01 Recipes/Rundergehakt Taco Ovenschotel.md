@@ -1,5 +1,8 @@
 ---
 title: "Rundergehakt Taco Ovenschotel"
+aliases:
+  - "Rundvlees Taco Ovenschotel"
+  - "Beef Taco Casserole"
 source: "https://www.bbcgoodfood.com/recipes/beef-taco-casserole"
 date_added: 2026-05-26
 tags:

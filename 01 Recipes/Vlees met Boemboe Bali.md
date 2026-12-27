@@ -1,5 +1,7 @@
 ---
 title: "Vlees met Boemboe Bali"
+aliases:
+  - "Bumbu Bali Lamb"
 source: "https://pisangsusu.com/146-vlees-met-boemboe-bali/"
 date_added: 2026-04-27
 cuisine: indonesisch

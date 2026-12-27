@@ -1,5 +1,7 @@
 ---
 title: "Sambal Djeroek (Citroen)"
+aliases:
+  - "Sambal Jeruk (Lemon)"
 source: "https://pisangsusu.com/sambal-djeroek-citroen/"
 date_added: 2026-04-27
 cuisine: indonesisch

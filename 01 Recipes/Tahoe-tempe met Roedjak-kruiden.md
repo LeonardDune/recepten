@@ -1,5 +1,7 @@
 ---
 title: "Tahoe-tempe met Roedjak-kruiden"
+aliases:
+  - "Tofu Tempeh with Rujak Sauce"
 source: "https://pisangsusu.com/tofu-tempeh-with-rujak-sauce/"
 date_added: 2026-04-27
 cuisine: indonesisch

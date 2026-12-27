@@ -1,5 +1,7 @@
 ---
 title: "Zomerse Minestrone"
+aliases:
+  - "Summer Minestrone"
 source: "https://italianfoodforever.com/2026/06/summer-minestrone/"
 date_added: 2026-06-24
 cuisine: italiaans

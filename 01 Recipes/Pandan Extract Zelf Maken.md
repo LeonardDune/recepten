@@ -1,5 +1,7 @@
 ---
 title: "Pandan Extract Zelf Maken"
+aliases:
+  - "Pandan Extract"
 source: "https://pisangsusu.com/pandan/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Soto Madoera"
+aliases:
+  - "Soto Madura"
 source: "https://pisangsusu.com/133-soto-madoera/"
 date_added: 2026-04-27
 cuisine: indonesisch

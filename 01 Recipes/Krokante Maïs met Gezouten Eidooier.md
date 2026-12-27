@@ -1,5 +1,7 @@
 ---
 title: "Krokante Maïs met Gezouten Eidooier"
+aliases:
+  - "Crispy Corn with Salted Egg Yolk"
 source: "https://www.chinasichuanfood.com/crispy-corn-with-salted-egg-yolk/"
 date_added: 2026-05-16
 tags:

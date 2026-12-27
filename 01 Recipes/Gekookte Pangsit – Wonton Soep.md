@@ -1,5 +1,7 @@
 ---
 title: "Gekookte Pangsit – Wonton Soep"
+aliases:
+  - "Wonton Soep - Cooked Pangsit"
 source: "https://pisangsusu.com/gekookte-pangsit-wonton-soep/"
 date_added: 2026-04-27
 cuisine: indonesisch

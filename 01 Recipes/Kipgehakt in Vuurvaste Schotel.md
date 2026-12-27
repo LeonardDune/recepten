@@ -1,5 +1,7 @@
 ---
 title: "Kipgehakt in Vuurvaste Schotel"
+aliases:
+  - "Minced Chicken in Oven Dish"
 source: "https://pisangsusu.com/kipgehakt-vuurvaste-schotel/"
 date_added: 2026-04-27
 cuisine: indonesisch

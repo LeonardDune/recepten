@@ -1,5 +1,7 @@
 ---
 title: "Tahoe Shiitake Loempia"
+aliases:
+  - "Vegan Tofu Shiitake Spring Rolls"
 source: "https://pisangsusu.com/tahoe-shiitake-loempia/"
 date_added: 2026-04-27
 cuisine: indonesisch

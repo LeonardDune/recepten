@@ -1,5 +1,7 @@
 ---
 title: "Sambal Goreng Bruine Bonen met Spek"
+aliases:
+  - "Sambal Goreng Brown Beans with Bacon"
 source: "https://pisangsusu.com/bruine-bonen-spek/"
 date_added: 2026-04-27
 cuisine: indonesisch

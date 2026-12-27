@@ -1,5 +1,7 @@
 ---
 title: "Gestoomde kokosbroodjes"
+aliases:
+  - "Steamed Coconut Buns (Pisang Susu)"
 source: "https://pisangsusu.com/gestoomde-kokos-broodjes/"
 date_added: 2026-04-27
 cuisine: indonesisch

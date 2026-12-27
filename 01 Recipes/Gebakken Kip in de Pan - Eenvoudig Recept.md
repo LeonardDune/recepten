@@ -1,5 +1,9 @@
 ---
 title: "Gebakken Kip in de Pan - Eenvoudig Recept"
+aliases:
+  - "Gebakken Kip - Makkelijk Recept"
+  - "Gebakken Kip - Makkelijke Versie"
+  - "Chinese Pan Fried Chicken"
 source: "https://www.chinasichuanfood.com/chinese-pan-fried-chicken/"
 date_added: 2026-05-27
 cuisine: chinees

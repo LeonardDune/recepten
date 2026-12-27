@@ -1,5 +1,7 @@
 ---
 title: "Kip met Makasaarse kruiden (boendoe-boendoe Makasar)"
+aliases:
+  - "Chicken Makassar (Boendoe-Boendoe Makasar)"
 source: "https://pisangsusu.com/kip-makasaarse-kruiden-boendoe-boendoe-makasar/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Bebotok van Rundergehakt"
+aliases:
+  - "Bebotok with beef"
 source: "https://pisangsusu.com/bebotok-rund/"
 date_added: 2026-04-27
 status: processed

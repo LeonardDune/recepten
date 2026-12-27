@@ -1,5 +1,7 @@
 ---
 title: "Zoet-Zure Gembersaus I"
+aliases:
+  - "Sweet and Sour Ginger Sauce"
 source: "https://pisangsusu.com/zoet-zure-gembersaus-i/"
 date_added: 2026-04-27
 cuisine: indonesisch

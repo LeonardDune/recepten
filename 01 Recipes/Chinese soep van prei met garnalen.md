@@ -1,5 +1,7 @@
 ---
 title: "Chinese soep van prei met garnalen"
+aliases:
+  - "Chinese Soup of Leek with Shrimps"
 source: "https://pisangsusu.com/chinese-soup-of-leek-with-shrimps/"
 date_added: 2026-04-27
 status: processed

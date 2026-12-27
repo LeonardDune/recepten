@@ -1,5 +1,7 @@
 ---
 title: "Lotek – Indonesische Salade met Pindadressing"
+aliases:
+  - "Lotek - Vegan Indonesian Salad"
 source: "https://pisangsusu.com/lotek/"
 date_added: 2026-04-27
 cuisine: indonesisch

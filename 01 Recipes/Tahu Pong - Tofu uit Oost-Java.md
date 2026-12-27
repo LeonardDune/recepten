@@ -1,5 +1,7 @@
 ---
 title: "Tahu Pong - Tofu uit Oost-Java"
+aliases:
+  - "Tahu Pong - Tofu from East Java"
 source: "https://pisangsusu.com/tahu-pong-tahu-tofu-from-east-java/"
 date_added: 2026-04-27
 cuisine: indonesisch

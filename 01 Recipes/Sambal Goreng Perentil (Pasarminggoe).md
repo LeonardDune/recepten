@@ -1,5 +1,7 @@
 ---
 title: "Sambal Goreng Perentil (Pasarminggoe)"
+aliases:
+  - "Sambal Goreng Perentil (Pasarminggu)"
 source: "https://pisangsusu.com/sambal-goreng-perentil-pasarminggoe/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Javaanse Omelet met Santen en Kentjoer"
+aliases:
+  - "Javanese Omelet with Coconut Cream and Kencur"
 source: "https://pisangsusu.com/javanese-omelet-with-coconut-cream-and-kencur/"
 date_added: 2026-04-27
 cuisine: indonesisch

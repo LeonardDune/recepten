@@ -1,5 +1,7 @@
 ---
 title: "Makkelijke doordeweekse pastarecepten uit Italië"
+aliases:
+  - "Easy Weeknight Pasta Recipes from Italy"
 source: "https://www.the-pasta-project.com/easy-weeknight-pasta-recipes-from-italy/"
 date_added: 2026-05-17
 tags:

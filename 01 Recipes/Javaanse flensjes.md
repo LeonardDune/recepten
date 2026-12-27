@@ -1,5 +1,7 @@
 ---
 title: "Javaanse flensjes"
+aliases:
+  - "Javanese 'Valentine' Pancakes"
 source: "https://pisangsusu.com/569-javaanse-flensjes/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Pickled Cucumbers (Acar Ketimun)"
+aliases:
+  - "Atjar Ketimoen (Indonesische Ingemaakte Komkommers)"
 source: "https://pisangsusu.com/413-pickled-cucumbers-atjar-ketimun/"
 date_added: 2026-04-27
 cuisine: indonesisch

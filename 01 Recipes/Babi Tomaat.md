@@ -1,5 +1,7 @@
 ---
 title: "Babi Tomaat"
+aliases:
+  - "Babi Tomat"
 source: "https://pisangsusu.com/babi-tomaat/"
 date_added: 2026-04-27
 status: processed

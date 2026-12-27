@@ -1,5 +1,7 @@
 ---
 title: "Atjar Tjampoer - Indisch zuur van groenten"
+aliases:
+  - "Acar Campur – Indonesian Pickles"
 source: "https://pisangsusu.com/atjar-tjampoer/"
 date_added: 2026-04-27
 status: processed

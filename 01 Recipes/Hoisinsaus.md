@@ -1,5 +1,7 @@
 ---
 title: "Hoisinsaus"
+aliases:
+  - "Hoisin Sauce"
 source: "https://pisangsusu.com/hoisinsaus/"
 date_added: 2026-04-27
 cuisine: indonesisch

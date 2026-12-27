@@ -1,5 +1,8 @@
 ---
 title: "Kalfsvlees Marsala met Paddenstoelen"
+aliases:
+  - "Paddenstoelen Kalfsvlees Marsala"
+  - "Mushroom Veal Marsala"
 source: "https://italianfoodforever.com/2026/05/mushroom-veal-marsala/"
 date_added: 2026-05-18
 tags:

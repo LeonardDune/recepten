@@ -1,5 +1,10 @@
 ---
 title: "Frambozenwerveling Cheesecake Repen"
+aliases:
+  - "Framboos Swirl Cheesecake Repen"
+  - "Frambozenwirvel Cheesecake Repen"
+  - "Frambozenzwirl Cheesecake Repen"
+  - "Raspberry Swirl Cheesecake Bars"
 source: "https://smittenkitchen.com/2026/05/raspberry-swirl-cheesecake-bars/"
 date_added: 2026-05-16
 status: processed

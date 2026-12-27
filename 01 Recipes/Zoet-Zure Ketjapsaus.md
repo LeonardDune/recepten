@@ -1,5 +1,7 @@
 ---
 title: "Zoet-Zure Ketjapsaus"
+aliases:
+  - "Sweet and Sour Satay Soy Sauce"
 source: "https://pisangsusu.com/zoet-zure-ketjapsaus/"
 date_added: 2026-04-27
 cuisine: indonesisch

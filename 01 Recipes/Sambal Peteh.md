@@ -1,5 +1,7 @@
 ---
 title: "Sambal Peteh"
+aliases:
+  - "Sambal Petai"
 source: "https://pisangsusu.com/sambal-peteh/"
 date_added: 2026-04-27
 cuisine: indonesisch

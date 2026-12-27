@@ -1,5 +1,7 @@
 ---
 title: "Pepesan - Gestoomde Vis in Pakjes"
+aliases:
+  - "Pepesan - gestoomde vispakketjes Indonesische stijl"
 source: "https://pisangsusu.com/238-gestoomde-vis-pakjes-pepesan/"
 date_added: 2026-04-27
 cuisine: indonesisch

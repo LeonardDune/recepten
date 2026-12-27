@@ -1,5 +1,7 @@
 ---
 title: "Rokerige Salsa Verde"
+aliases:
+  - "Smoky Salsa Verde"
 source: "https://www.bbcgoodfood.com/recipes/smoky-salsa-verde"
 date_added: 2026-05-26
 tags:

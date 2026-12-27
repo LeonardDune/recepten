@@ -1,5 +1,7 @@
 ---
 title: "Vegan Bapao with Tofu Filling"
+aliases:
+  - "Vegan Bapao"
 source: "https://pisangsusu.com/vegan-bapao/"
 date_added: 2026-04-27
 cuisine: indonesisch

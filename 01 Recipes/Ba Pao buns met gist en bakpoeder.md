@@ -1,5 +1,7 @@
 ---
 title: "Ba Pao buns met gist en bakpoeder"
+aliases:
+  - "Ba Pao Buns with Yeast and Baking Powder"
 source: "https://pisangsusu.com/ba-pao-buns-with-yeast-and-baking-powder/"
 date_added: 2026-04-27
 status: processed

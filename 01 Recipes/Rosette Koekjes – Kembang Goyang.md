@@ -1,5 +1,7 @@
 ---
 title: "Rosette Koekjes – Kembang Goyang"
+aliases:
+  - "Rosette Cookies Indonesian Style - Kembang Goyang"
 source: "https://pisangsusu.com/rosette-koekjes-kembang-goyang/"
 date_added: 2026-04-27
 cuisine: indonesisch

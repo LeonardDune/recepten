@@ -1,5 +1,7 @@
 ---
 title: "Sambal Goreng Toemis Boerenkool"
+aliases:
+  - "Stir-fry Spicy Kale – Sambal Goreng Tumis Kale"
 source: "https://pisangsusu.com/sambal-goreng-toemis-boerenkool/"
 date_added: 2026-04-27
 cuisine: indonesisch

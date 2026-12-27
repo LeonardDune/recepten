@@ -1,5 +1,7 @@
 ---
 title: "Mexicaanse bruidscookies"
+aliases:
+  - "Mexican Wedding Cookies"
 source: "https://www.bbcgoodfood.com/recipes/mexican-wedding-cookies"
 date_added: 2026-05-26
 tags:

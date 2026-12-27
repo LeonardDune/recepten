@@ -1,5 +1,7 @@
 ---
 title: "Gevulde Koolrolletjes"
+aliases:
+  - "Indonesian Cabbage Rolls"
 source: "https://pisangsusu.com/gevulde-koolrolletjes/"
 date_added: 2026-04-27
 cuisine: indonesisch

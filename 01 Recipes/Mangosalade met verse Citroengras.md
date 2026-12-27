@@ -1,5 +1,7 @@
 ---
 title: "Mangosalade met verse Citroengras"
+aliases:
+  - "Thai Mango Salad with Lemongrass"
 source: "https://pisangsusu.com/mangosalade/"
 date_added: 2026-04-27
 cuisine: indonesisch

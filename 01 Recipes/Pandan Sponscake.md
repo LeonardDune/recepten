@@ -1,5 +1,7 @@
 ---
 title: "Pandan Sponscake"
+aliases:
+  - "Pandan Sponge Cake"
 source: "https://pisangsusu.com/pandan-sponscake/"
 date_added: 2026-04-27
 cuisine: indonesisch

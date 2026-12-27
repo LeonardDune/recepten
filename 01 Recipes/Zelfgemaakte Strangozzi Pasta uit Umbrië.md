@@ -1,5 +1,7 @@
 ---
 title: "Zelfgemaakte Strangozzi Pasta uit Umbrië"
+aliases:
+  - "Homemade Strangozzi Pasta from Umbria"
 source: "https://www.the-pasta-project.com/how-to-make-homemade-strangozzi-pasta-from-umbria/"
 date_added: 2026-06-12
 course: deeg en basis

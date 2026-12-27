@@ -1,6 +1,8 @@
 ---
 status: processed
 title: "Sambal Bieslook"
+aliases:
+  - "Sambal with Chives"
 source: "https://pisangsusu.com/24-sambal-bieslook/"
 date_added: 2026-04-26
 cuisine: indonesisch

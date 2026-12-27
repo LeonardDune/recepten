@@ -1,5 +1,7 @@
 ---
 title: "Karedok (Preanger) - Veganistische Salade met Pindadressing"
+aliases:
+  - "Karedok (Preanger) - Authentieke Indonesische Veganistische Salade"
 source: "https://pisangsusu.com/karedok-preanger/"
 date_added: 2026-04-27
 cuisine: indonesisch

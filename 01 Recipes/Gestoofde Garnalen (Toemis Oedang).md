@@ -1,5 +1,7 @@
 ---
 title: "Gestoofde Garnalen (Toemis Oedang)"
+aliases:
+  - "Braised Shrimps (Tumis Udang)"
 source: "https://pisangsusu.com/261-gestoofde-garnalen-toemis-oedang/"
 date_added: 2026-04-27
 cuisine: indonesisch

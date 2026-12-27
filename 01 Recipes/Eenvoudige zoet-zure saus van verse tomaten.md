@@ -1,5 +1,7 @@
 ---
 title: "Eenvoudige zoet-zure saus van verse tomaten"
+aliases:
+  - "Simple Sweet and Sour Sauce with Tomatoes"
 source: "https://pisangsusu.com/eenvoudige-zoet-zure-saus/"
 date_added: 2026-04-27
 cuisine: indonesisch

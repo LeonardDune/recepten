@@ -1,5 +1,7 @@
 ---
 title: "Tahoe Balletjes (Perkedel Tahu)"
+aliases:
+  - "Tofu Balls"
 source: "https://pisangsusu.com/tahoe-balletjes/"
 date_added: 2026-04-27
 cuisine: indonesisch

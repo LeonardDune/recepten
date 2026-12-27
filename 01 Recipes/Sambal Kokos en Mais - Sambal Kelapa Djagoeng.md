@@ -1,5 +1,7 @@
 ---
 title: "Sambal Kokos en Mais - Sambal Kelapa Djagoeng"
+aliases:
+  - "Sambal Kelapa Jagung - Chili Salsa met Kokos en Maïs"
 source: "https://pisangsusu.com/sambal-kelapa-djagoeng/"
 date_added: 2026-04-27
 cuisine: indonesisch

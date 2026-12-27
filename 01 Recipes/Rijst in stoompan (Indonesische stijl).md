@@ -1,5 +1,8 @@
 ---
 title: "Rijst in stoompan (Indonesische stijl)"
+aliases:
+  - "Rijst in stoompan (Indonesische stoomrijst)"
+  - "Rice in Steam Pan"
 source: "https://pisangsusu.com/1-rice-in-steam-pan/"
 date_added: 2026-04-27
 cuisine: indonesisch

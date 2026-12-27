@@ -1,5 +1,7 @@
 ---
 title: "Doedoeh van Vis"
+aliases:
+  - "Duduh with Fish"
 source: "https://pisangsusu.com/232-doedoeh-van-vis/"
 date_added: 2026-04-27
 status: processed

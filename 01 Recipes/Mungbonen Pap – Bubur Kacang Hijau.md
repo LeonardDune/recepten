@@ -1,5 +1,7 @@
 ---
 title: "Mungbonen Pap – Bubur Kacang Hijau"
+aliases:
+  - "Mung Bean Porridge - Bubur Kacang Hijau"
 source: "https://pisangsusu.com/bubur-kacang-hijau-mungbonen-pap/"
 date_added: 2026-04-27
 cuisine: indonesisch

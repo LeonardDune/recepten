@@ -1,5 +1,7 @@
 ---
 title: "Kokoskoek"
+aliases:
+  - "Coconut Pie – Kue Kelapa"
 source: "https://pisangsusu.com/568-kokoskoek/"
 date_added: 2026-04-27
 cuisine: indonesisch

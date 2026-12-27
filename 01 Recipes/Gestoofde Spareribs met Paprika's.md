@@ -1,5 +1,8 @@
 ---
 title: "Gestoofde Spareribs met Paprika's"
+aliases:
+  - "Gestoofde Spareribs met Pepers"
+  - "Simmered Ribs with Peppers"
 source: "https://www.chinasichuanfood.com/simmered-ribs-with-peppers/"
 date_added: 2026-05-16
 tags:

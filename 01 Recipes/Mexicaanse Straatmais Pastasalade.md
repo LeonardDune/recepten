@@ -1,5 +1,7 @@
 ---
 title: "Mexicaanse Straatmais Pastasalade"
+aliases:
+  - "Mexican Street Corn Pasta Salad"
 source: "https://www.isabeleats.com/mexican-street-corn-pasta-salad/"
 date_added: 2026-05-16
 tags:

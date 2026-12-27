@@ -1,5 +1,7 @@
 ---
 title: "Pandan Kerstboom"
+aliases:
+  - "Pandan Christmas Tree"
 source: "https://pisangsusu.com/padan-meringue-kerstboom/"
 date_added: 2026-04-27
 cuisine: indonesisch

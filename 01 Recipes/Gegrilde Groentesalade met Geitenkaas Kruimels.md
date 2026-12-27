@@ -1,5 +1,7 @@
 ---
 title: "Gegrilde Groentesalade met Geitenkaas Kruimels"
+aliases:
+  - "Grilled Vegetable Salad with Goat Cheese Crumbles"
 source: "https://italianfoodforever.com/2026/05/grilled-vegetable-salad-with-goat-cheese-crumbles/"
 date_added: 2026-05-20
 status: processed

@@ -1,5 +1,7 @@
 ---
 title: "Nasi Goerih"
+aliases:
+  - "Nasi Gurih"
 source: "https://pisangsusu.com/nasi-goerih/"
 date_added: 2026-04-27
 cuisine: indonesisch

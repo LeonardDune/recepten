@@ -1,5 +1,7 @@
 ---
 title: "Pastei | Indonesisch-Chinees versie"
+aliases:
+  - "Pastel Chinese"
 source: "https://pisangsusu.com/pastei-chinees-indonesisch-versie/"
 date_added: 2026-04-27
 cuisine: indonesisch

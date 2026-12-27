@@ -1,5 +1,7 @@
 ---
 title: "Pisang Susu's Draken Pandan Meringue"
+aliases:
+  - "Pisang Susu's Dragon Pandan Meringue"
 source: "https://pisangsusu.com/pandan-meringue-2/"
 date_added: 2026-04-27
 cuisine: indonesisch

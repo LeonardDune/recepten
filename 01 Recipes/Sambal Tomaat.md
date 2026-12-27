@@ -1,5 +1,7 @@
 ---
 title: "Sambal Tomaat"
+aliases:
+  - "Sambal Tomato (Indonesische Chili Salsa met Tomaat)"
 source: "https://pisangsusu.com/sambal-tomaat/"
 date_added: 2026-04-27
 cuisine: indonesisch

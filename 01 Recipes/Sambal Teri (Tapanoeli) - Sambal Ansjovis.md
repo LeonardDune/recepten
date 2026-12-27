@@ -1,5 +1,7 @@
 ---
 title: "Sambal Teri (Tapanoeli) - Sambal Ansjovis"
+aliases:
+  - "Sambal Teri (Tapanuli)"
 source: "https://pisangsusu.com/sambal-teri-tapanoeli/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,8 @@
 ---
 title: "Roti Kukus die altijd lukt"
+aliases:
+  - "Pisang Susu's Roti Kukus"
+  - "Roti Kukus"
 source: "https://pisangsusu.com/roti-kukus-die-altijd-lukt/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Lalab van Kool (Lalab Koebis)"
+aliases:
+  - "Lalab with cabbage (Lalab Kubis)"
 source: "https://pisangsusu.com/438-lalab-kool-lalab-koebis/"
 date_added: 2026-04-27
 cuisine: indonesisch

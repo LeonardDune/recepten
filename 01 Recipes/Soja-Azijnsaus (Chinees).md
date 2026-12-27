@@ -1,5 +1,7 @@
 ---
 title: "Soja-Azijnsaus (Chinees)"
+aliases:
+  - "Chinese Soy-Vinegar Sauce"
 source: "https://pisangsusu.com/soja-azijnsaus-chinees/"
 date_added: 2026-04-27
 cuisine: indonesisch

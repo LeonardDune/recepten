@@ -1,5 +1,7 @@
 ---
 title: "Pasta Recepten uit Umbrië"
+aliases:
+  - "Pasta Recipes from Umbria"
 source: "https://www.the-pasta-project.com/pasta-recipes-from-umbria/"
 date_added: 2026-06-19
 cuisine: italiaans

@@ -1,5 +1,7 @@
 ---
 title: "Sambal Ui"
+aliases:
+  - "Sambal Onion (Sambal Ui)"
 source: "https://pisangsusu.com/sambal-ui/"
 date_added: 2026-04-27
 cuisine: indonesisch

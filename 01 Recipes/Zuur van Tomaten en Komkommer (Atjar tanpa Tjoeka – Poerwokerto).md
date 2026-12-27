@@ -1,5 +1,7 @@
 ---
 title: "Zuur van Tomaten en Komkommer (Atjar tanpa Tjoeka – Poerwokerto)"
+aliases:
+  - "Pickled Tomato and Cucumber Chutney without vinegar (Atjar Tanpa Tjuka)"
 source: "https://pisangsusu.com/416-zuur-van-tomaten-en-komkommer-zonder-azijn-atjar-tanpa-tjoeka-poerwokerto/"
 date_added: 2026-04-27
 cuisine: indonesisch

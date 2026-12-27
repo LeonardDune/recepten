@@ -1,5 +1,7 @@
 ---
 title: "Jollofrijst"
+aliases:
+  - "Jollof Rice"
 source: "https://cooking.nytimes.com/recipes/1020288-jollof-rice"
 date_added: 2026-12-27
 status: processed

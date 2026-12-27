@@ -1,5 +1,7 @@
 ---
 title: "Menadonese kip (Ajam boemboe Menado)"
+aliases:
+  - "Chicken from Menado (Ayam bumbu Menado)"
 source: "https://pisangsusu.com/menadonese-kip/"
 date_added: 2026-04-27
 cuisine: indonesisch

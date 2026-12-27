@@ -1,5 +1,7 @@
 ---
 title: "Zoet-zure Sambal Goreng"
+aliases:
+  - "Sweet and Sour Sambal Goreng"
 source: "https://pisangsusu.com/zoet-zure-sambal-goreng/"
 date_added: 2026-04-27
 cuisine: indonesisch

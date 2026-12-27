@@ -1,5 +1,7 @@
 ---
 title: "Aziatische Wilde Paddenstoelensoep"
+aliases:
+  - "Asian Wild Mushroom Soup"
 source: "https://pisangsusu.com/aziatische-wilde-paddenstoelsoep/"
 date_added: 2026-04-27
 status: processed

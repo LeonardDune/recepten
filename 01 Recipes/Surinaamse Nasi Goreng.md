@@ -1,5 +1,7 @@
 ---
 title: "Surinaamse Nasi Goreng"
+aliases:
+  - "Nasi Goreng from Suriname"
 source: "https://pisangsusu.com/surinaamse-nasi-goreng/"
 date_added: 2026-04-27
 cuisine: indonesisch

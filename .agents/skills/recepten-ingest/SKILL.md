@@ -44,6 +44,8 @@ Elk recept heeft deze frontmatter-velden nodig. Bepaal de waarden op basis van d
 ```yaml
 ---
 title: "Naam van het recept"
+aliases:          # andere namen; bij een vertaald recept altijd de oorspronkelijke titel
+  - "Original title"
 source: "URL van het originele recept"
 date_added: YYYY-MM-DD
 cuisine: [lowercase: italiaans, mexicaans, amerikaans, nl, aziatisch, ...]
@@ -91,6 +93,7 @@ Bestaat het al, link dan naar de hoofdnaam (de bestandsnaam), nooit naar een syn
 ### 2b-2. Engelstalige recepten
 
 - Vertaal titel, ingrediënten, bereiding en notities. Geef het bestand de Nederlandse titel.
+- Zet de oorspronkelijke titel letterlijk in `aliases` van het recept, vóór je `title` en de bestandsnaam vertaalt. De weekmenu-app zoekt daar ook op.
 - Bewaar de Engelse naam van elk ingrediënt als synoniem in de ingrediëntnotitie (`aliases`), als hij daar nog niet staat.
 - Kijk eerst of het recept Amerikaans of Brits is en reken dan alle maten en oventemperaturen om met `_Setup/Maten omrekenen.md`.
 

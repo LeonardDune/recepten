@@ -1,5 +1,7 @@
 ---
 title: "Groene Kip (Ajam Boemboe Hidjau)"
+aliases:
+  - "Green Chicken (Ajam Bumbu Hidjau)"
 source: "https://pisangsusu.com/groene-kip/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Vegetarische zoete aardappel bami"
+aliases:
+  - "Vegetarian Sweet Potato Noodles"
 source: "https://pisangsusu.com/vegetarische-zoete-aardappel-bami/"
 date_added: 2026-04-27
 cuisine: indonesisch

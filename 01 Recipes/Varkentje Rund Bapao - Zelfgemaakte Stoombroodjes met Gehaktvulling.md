@@ -1,5 +1,7 @@
 ---
 title: "Varkentje Rund Bapao - Zelfgemaakte Stoombroodjes met Gehaktvulling"
+aliases:
+  - "Piglet Bapao"
 source: "https://pisangsusu.com/varkentje-rund-bapao/"
 date_added: 2026-04-27
 cuisine: indonesisch

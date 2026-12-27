@@ -1,5 +1,7 @@
 ---
 title: "Bapao met tempé-vulling (veganistisch)"
+aliases:
+  - "Bapao met tempeh vulling (vegan)"
 source: "https://pisangsusu.com/bakpao-vegetarisch/"
 date_added: 2026-04-27
 status: processed

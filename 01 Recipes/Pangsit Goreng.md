@@ -1,5 +1,7 @@
 ---
 title: "Pangsit Goreng"
+aliases:
+  - "Pangsit Goreng Dough (Wonton - Dumpling Dough)"
 source: "https://pisangsusu.com/pangsit/"
 date_added: 2026-04-27
 cuisine: indonesisch

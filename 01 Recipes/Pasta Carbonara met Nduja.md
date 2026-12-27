@@ -1,5 +1,7 @@
 ---
 title: "Pasta Carbonara met Nduja"
+aliases:
+  - "Pasta Carbonara with Nduja"
 source: "https://italianfoodforever.com/2026/06/pasta-carbonara-with-nduja/"
 date_added: 2026-06-17
 cuisine: italiaans

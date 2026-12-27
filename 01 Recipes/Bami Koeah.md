@@ -1,5 +1,7 @@
 ---
 title: "Bami Koeah"
+aliases:
+  - "Bami Kuah"
 source: "https://pisangsusu.com/bami-koeah/"
 date_added: 2026-04-27
 status: processed

@@ -1,6 +1,8 @@
 ---
 status: processed
 title: "Eenvoudige Sajoer Boontjes"
+aliases:
+  - "Simple Sayur with Green Beans"
 source: "https://pisangsusu.com/90-eenvoudige-sajoer-boontjes/"
 date_added: 2026-04-26
 cuisine: indonesisch

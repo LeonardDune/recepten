@@ -1,5 +1,7 @@
 ---
 title: "Atjar Tahoe"
+aliases:
+  - "Acar Tofu"
 source: "https://pisangsusu.com/atjar-tahoe/"
 date_added: 2026-04-27
 status: processed

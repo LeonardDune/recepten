@@ -1,5 +1,8 @@
 ---
 title: "Aspergesalade met Tomaten & Gorgonzola"
+aliases:
+  - "Aspergesalade met Tomaten en Gorgonzola"
+  - "Asparagus Salad with Tomatoes Gorgonzola"
 source: "https://italianfoodforever.com/asparagus-salad-with-tomatoes-gorgonzola/"
 date_added: 2026-05-27
 cuisine: italiaans

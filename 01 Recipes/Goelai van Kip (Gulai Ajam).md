@@ -1,5 +1,7 @@
 ---
 title: "Goelai van Kip (Gulai Ajam)"
+aliases:
+  - "Gulai Ajam - Indonesian Chicken Curry"
 source: "https://pisangsusu.com/goelai-kip-gulai-ajam/"
 date_added: 2026-04-27
 cuisine: indonesisch

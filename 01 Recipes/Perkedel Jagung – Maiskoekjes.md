@@ -1,5 +1,7 @@
 ---
 title: "Perkedel Jagung – Maiskoekjes"
+aliases:
+  - "Perkedel Jagung (Corn Fritters)"
 source: "https://pisangsusu.com/perkedel-jagung/"
 date_added: 2026-04-27
 cuisine: indonesisch

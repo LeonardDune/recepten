@@ -1,5 +1,7 @@
 ---
 title: "Es Tjendol of Dawet"
+aliases:
+  - "Es Cendol or Dawet"
 source: "https://pisangsusu.com/tjendol/"
 date_added: 2026-04-27
 cuisine: indonesisch

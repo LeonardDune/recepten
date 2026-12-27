@@ -1,5 +1,7 @@
 ---
 title: "Krab à la Pisang Susu"
+aliases:
+  - "Crabs Indonesian Style (Pisang Susu Style)"
 source: "https://pisangsusu.com/krab-a-la-pisang-susu/"
 date_added: 2026-04-27
 cuisine: indonesisch

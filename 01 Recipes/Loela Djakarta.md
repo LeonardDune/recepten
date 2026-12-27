@@ -1,5 +1,7 @@
 ---
 title: "Loela Djakarta"
+aliases:
+  - "Lula Jakarta with Lamb"
 source: "https://pisangsusu.com/loela-djakarta/"
 date_added: 2026-04-27
 cuisine: indonesisch

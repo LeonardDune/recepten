@@ -1,5 +1,7 @@
 ---
 title: "Zure Makreel – Asem Ikan"
+aliases:
+  - "Sour Mackerel – Asem Ikan"
 source: "https://pisangsusu.com/zure-vis/"
 date_added: 2026-04-27
 cuisine: indonesisch

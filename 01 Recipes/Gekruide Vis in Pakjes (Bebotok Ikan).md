@@ -1,5 +1,7 @@
 ---
 title: "Gekruide Vis in Pakjes (Bebotok Ikan)"
+aliases:
+  - "Bebotok Ikan – spiced cod in packets"
 source: "https://pisangsusu.com/237-gekruide-vis-in-pakjes-bebotok-ikan/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Gegrilde Maïs & Courgette Orzo Salade"
+aliases:
+  - "Grilled Corn Zucchini Orzo Salad"
 source: "https://italianfoodforever.com/2026/05/grilled-corn-zucchini-orzo-salad/"
 date_added: 2026-05-18
 status: processed

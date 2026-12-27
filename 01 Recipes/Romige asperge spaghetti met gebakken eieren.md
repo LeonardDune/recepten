@@ -1,5 +1,7 @@
 ---
 title: "Romige asperge spaghetti met gebakken eieren"
+aliases:
+  - "Creamy Asparagus Spaghetti with Fried Eggs"
 source: "https://www.the-pasta-project.com/creamy-asparagus-spaghetti-with-fried-eggs/"
 date_added: 2026-05-16
 status: processed

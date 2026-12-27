@@ -1,5 +1,7 @@
 ---
 title: "Tahoe Pindasaus"
+aliases:
+  - "Tofu Peanut Sauce"
 source: "https://pisangsusu.com/tahoe-pindasaus/"
 date_added: 2026-04-27
 cuisine: indonesisch

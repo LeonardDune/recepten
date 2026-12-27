@@ -1,5 +1,7 @@
 ---
 title: "Ternataanse Kip"
+aliases:
+  - "Chicken from Ternate"
 source: "https://pisangsusu.com/ternataanse-kip/"
 date_added: 2026-04-27
 cuisine: indonesisch

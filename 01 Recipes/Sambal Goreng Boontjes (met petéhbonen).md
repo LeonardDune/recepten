@@ -1,6 +1,8 @@
 ---
 status: processed
 title: "Sambal Goreng Boontjes (met petéhbonen)"
+aliases:
+  - "Sambal Goreng Buncis (Green Beans)"
 source: "https://pisangsusu.com/41-sambal-goreng-boontjes-petehbonen/"
 date_added: 2026-04-26
 cuisine: indonesisch

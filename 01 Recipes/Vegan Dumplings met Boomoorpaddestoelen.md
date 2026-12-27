@@ -1,5 +1,7 @@
 ---
 title: "Vegan Dumplings met Boomoorpaddestoelen"
+aliases:
+  - "Vegan Dumplings with Black Fungus Mushrooms"
 source: "https://pisangsusu.com/vegetarische-dumplings/"
 date_added: 2026-04-27
 cuisine: indonesisch

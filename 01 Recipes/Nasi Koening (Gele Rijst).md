@@ -1,5 +1,7 @@
 ---
 title: "Nasi Koening (Gele Rijst)"
+aliases:
+  - "Nasi Kuning – Indonesian Yellow Party Rice"
 source: "https://pisangsusu.com/nasi-kuning/"
 date_added: 2026-04-27
 cuisine: indonesisch

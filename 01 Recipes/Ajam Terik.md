@@ -1,5 +1,7 @@
 ---
 title: "Ajam Terik"
+aliases:
+  - "Ayam Terik"
 source: "https://pisangsusu.com/ajam-terik/"
 date_added: 2026-04-27
 status: processed

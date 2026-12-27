@@ -1,5 +1,7 @@
 ---
 title: "Atjar Biet - Zoet-Zuur van gekookte Bietjes"
+aliases:
+  - "Acar Beetroot – Pickled Beet"
 source: "https://pisangsusu.com/ajar-biet/"
 date_added: 2026-04-27
 status: processed

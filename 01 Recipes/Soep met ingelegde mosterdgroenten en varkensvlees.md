@@ -1,5 +1,8 @@
 ---
 title: "Soep met ingelegde mosterdgroenten en varkensvlees"
+aliases:
+  - "Ingelegde Mosterdgroente en Varkenssoep"
+  - "Pickled Mustard Green and Pork Soup"
 source: "https://www.chinasichuanfood.com/picked-mustard-green-and-pork-soup/"
 date_added: 2026-05-18
 status: processed

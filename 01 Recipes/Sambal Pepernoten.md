@@ -1,5 +1,7 @@
 ---
 title: "Sambal Pepernoten"
+aliases:
+  - "Chili Pepernoten"
 source: "https://pisangsusu.com/sambalpepernoten/"
 date_added: 2026-04-27
 cuisine: indonesisch

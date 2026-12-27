@@ -1,5 +1,7 @@
 ---
 title: "Saté Babi – Saté van Karbonades"
+aliases:
+  - "Satay Babi (satay met varkensvlees)"
 source: "https://pisangsusu.com/197-sate-babi-sate-van-varkensvlees/"
 date_added: 2026-04-27
 cuisine: indonesisch

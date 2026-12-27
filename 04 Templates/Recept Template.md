@@ -1,5 +1,6 @@
 ---
 title: 
+aliases: 
 source: 
 date_added: {{date:YYYY-MM-DD}}
 cuisine: 

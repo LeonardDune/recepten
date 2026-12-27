@@ -1,5 +1,7 @@
 ---
 title: "Rozenbottelsoep"
+aliases:
+  - "Rosehip Soup (Nypesuppe - Nyponsoppa)"
 source: "https://pisangsusu.com/rozenbottelsoep/"
 date_added: 2026-04-27
 cuisine: indonesisch

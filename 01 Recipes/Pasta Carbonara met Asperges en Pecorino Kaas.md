@@ -1,5 +1,7 @@
 ---
 title: "Pasta Carbonara met Asperges en Pecorino Kaas"
+aliases:
+  - "Pasta Carbonara with Asparagus Pecorino Cheese"
 source: "https://italianfoodforever.com/2023/06/pasta-carbonara-with-asparagus-pecorino-cheese/"
 date_added: 2026-05-26
 tags:

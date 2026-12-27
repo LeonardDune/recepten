@@ -1,5 +1,7 @@
 ---
 title: "Sajoer Toemis Taugé"
+aliases:
+  - "Sayur Tumis Tauge - Stir-fry Bean Sprouts"
 source: "https://pisangsusu.com/sajoer-toemis-tauge/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Geroosterde Bietensalade met Burrata"
+aliases:
+  - "Roasted Beet Salad with Burrata"
 source: "https://italianfoodforever.com/2026/06/roasted-beet-salad-with-burrata/"
 date_added: 2026-06-07
 status: processed

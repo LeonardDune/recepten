@@ -1,5 +1,9 @@
 ---
 title: "Hunan Sesamkip met Groene Pepers"
+aliases:
+  - "Hunan Sesam Kip met Groene Pepers"
+  - "Hunan Sesamscharrel met Groene Pepers"
+  - "Hunan Chicken with Green Peppers"
 source: "https://www.chinasichuanfood.com/hunan-chicken-with-green-peppers/"
 date_added: 2026-06-20
 cuisine: chinees

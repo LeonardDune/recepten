@@ -1,5 +1,7 @@
 ---
 title: "Sajoer Toemis van Kool"
+aliases:
+  - "Sayur Tumis with Cabbage"
 source: "https://pisangsusu.com/sajoer-toemis-kool/"
 date_added: 2026-04-27
 cuisine: indonesisch

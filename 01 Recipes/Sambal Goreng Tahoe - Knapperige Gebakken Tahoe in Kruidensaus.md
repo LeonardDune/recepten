@@ -1,5 +1,7 @@
 ---
 title: "Sambal Goreng Tahoe - Knapperige Gebakken Tahoe in Kruidensaus"
+aliases:
+  - "Sambal Goreng Tofu"
 source: "https://pisangsusu.com/sambal-goreng-tahoe/"
 date_added: 2026-04-27
 cuisine: indonesisch

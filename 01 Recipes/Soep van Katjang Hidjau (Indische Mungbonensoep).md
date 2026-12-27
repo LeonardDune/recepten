@@ -1,5 +1,7 @@
 ---
 title: "Soep van Katjang Hidjau (Indische Mungbonensoep)"
+aliases:
+  - "Mung Bean Soup (Kacang Hidjau)"
 source: "https://pisangsusu.com/soep-van-katjang-hidjau/"
 date_added: 2026-04-27
 cuisine: indonesisch

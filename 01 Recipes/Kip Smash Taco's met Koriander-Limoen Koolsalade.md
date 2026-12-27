@@ -1,5 +1,7 @@
 ---
 title: "Kip Smash Taco's met Koriander-Limoen Koolsalade"
+aliases:
+  - "Kip Smash Taco's met Koriander-Limoen Slaw"
 source: "Isabel Eats"
 date_added: 2026-06-24
 cuisine: mexicaans

@@ -1,5 +1,7 @@
 ---
 title: "Tollo Pamarasan (Toradja)"
+aliases:
+  - "Tollo Pamarasan (Toraja)"
 source: "https://pisangsusu.com/tollo-pamarasan-toradja/"
 date_added: 2026-04-27
 cuisine: indonesisch

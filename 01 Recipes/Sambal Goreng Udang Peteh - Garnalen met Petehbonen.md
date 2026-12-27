@@ -1,5 +1,7 @@
 ---
 title: "Sambal Goreng Udang Peteh - Garnalen met Petehbonen"
+aliases:
+  - "Sambal Goreng Udang Petai (Stir-Fried Shrimp with Stinky Beans)"
 source: "https://pisangsusu.com/sambal-goreng-udang-peteh/"
 date_added: 2026-04-27
 cuisine: indonesisch

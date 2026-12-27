@@ -1,5 +1,7 @@
 ---
 title: "Ketoprak - Veganistische Indische Salade"
+aliases:
+  - "Ketoprak – Vegan Tofu Salad"
 source: "https://pisangsusu.com/ketoprak/"
 date_added: 2026-04-27
 cuisine: indonesisch

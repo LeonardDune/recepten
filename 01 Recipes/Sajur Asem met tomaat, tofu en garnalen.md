@@ -1,6 +1,9 @@
 ---
 status: processed
 title: "Sajur Asem met tomaat, tofu en garnalen"
+aliases:
+  - "Sajur Asem with Tomato, Tofu and Prawns"
+  - "Sajur Asem with Tomato Tahu and Shrimps"
 source: "https://pisangsusu.com/106-sajur-asem-with-tomato-tahu-and-shrimps/"
 date_added: 2026-04-26
 cuisine: indonesisch

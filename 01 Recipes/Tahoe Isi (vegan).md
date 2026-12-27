@@ -1,5 +1,7 @@
 ---
 title: "Tahoe Isi (vegan)"
+aliases:
+  - "Tahu Isi"
 source: "https://pisangsusu.com/tahoe-isi-vegan/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Pruimensaus"
+aliases:
+  - "Plum Sauce"
 source: "https://pisangsusu.com/pruimensaus/"
 date_added: 2026-04-27
 cuisine: indonesisch

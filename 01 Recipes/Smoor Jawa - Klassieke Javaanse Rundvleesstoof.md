@@ -1,5 +1,7 @@
 ---
 title: "Smoor Jawa - Klassieke Javaanse Rundvleesstoof"
+aliases:
+  - "Smoor Jawa - Classic Meat Dish Javanese Way"
 source: "https://pisangsusu.com/138-smoor-jawa-classic-meat-dish-javanese-way/"
 date_added: 2026-04-27
 cuisine: indonesisch

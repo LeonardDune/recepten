@@ -1,5 +1,7 @@
 ---
 title: "Sambal Goreng van Ei"
+aliases:
+  - "Sambal Goreng Eggs"
 source: "https://pisangsusu.com/sambal-goreng-ei/"
 date_added: 2026-04-27
 cuisine: indonesisch

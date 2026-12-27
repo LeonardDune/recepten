@@ -1,5 +1,7 @@
 ---
 title: "Makkelijke Koreaanse BBQ"
+aliases:
+  - "Easy Korean BBQ"
 source: "https://pisangsusu.com/makkelijke-koreaanse-bbq/"
 date_added: 2026-04-27
 cuisine: indonesisch

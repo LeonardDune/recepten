@@ -1,5 +1,7 @@
 ---
 title: "Timorees Zuur (Atjar Timor)"
+aliases:
+  - "Acar from Timor (pickled vegetables)"
 source: "https://pisangsusu.com/417-timorees-zuur-atjar-timor/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Bika Ambon - Glutenvrije Tapiocacake"
+aliases:
+  - "Bika Ambon"
 source: "https://pisangsusu.com/bika-ambon/"
 date_added: 2026-04-27
 status: processed

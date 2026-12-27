@@ -1,5 +1,7 @@
 ---
 title: "Zelf yoghurt maken met machine"
+aliases:
+  - "Homemade Yogurt"
 source: "https://pisangsusu.com/zelf-yogurt-maken/"
 date_added: 2026-04-27
 cuisine: indonesisch

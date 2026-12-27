@@ -1,5 +1,8 @@
 ---
 title: "Aardbeien Chiffon Shortcake, Geperfectioneerd"
+aliases:
+  - "Aardbei Chiffon Shortcake, Geperfectioneerd"
+  - "Strawberry Chiffon Shortcake Perfected"
 source: "https://smittenkitchen.com/2026/06/strawberry-chiffon-shortcake-perfected/"
 date_added: 2026-06-17
 cuisine: amerikaans

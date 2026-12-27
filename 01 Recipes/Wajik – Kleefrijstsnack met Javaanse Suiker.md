@@ -1,5 +1,7 @@
 ---
 title: "Wajik – Kleefrijstsnack met Javaanse Suiker"
+aliases:
+  - "Wajik – Sticky Rice Snack with Gula Jawa"
 source: "https://pisangsusu.com/wajik/"
 date_added: 2026-04-27
 cuisine: indonesisch

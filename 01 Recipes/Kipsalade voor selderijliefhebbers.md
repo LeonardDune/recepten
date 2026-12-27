@@ -1,5 +1,7 @@
 ---
 title: "Kipsalade voor selderijliefhebbers"
+aliases:
+  - "Chicken Salad for Celery Enthusiasts"
 source: "https://smittenkitchen.com/2026/05/chicken-salad-for-celery-enthusiasts/"
 date_added: 2026-05-26
 status: processed

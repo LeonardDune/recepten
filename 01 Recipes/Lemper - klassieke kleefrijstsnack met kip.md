@@ -1,5 +1,7 @@
 ---
 title: "Lemper - klassieke kleefrijstsnack met kip"
+aliases:
+  - "Lemper – Sticky Rice Snack"
 source: "https://pisangsusu.com/lemper/"
 date_added: 2026-04-27
 cuisine: indonesisch

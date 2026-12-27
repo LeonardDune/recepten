@@ -1,6 +1,8 @@
 ---
 status: processed
 title: "Sajoer Toemis Bajam (Indische Spinazie)"
+aliases:
+  - "Sayur Tumis Bayam (spinach)"
 source: "https://pisangsusu.com/95-sajoer-toemis-bajambayam-spinazie/"
 date_added: 2026-04-26
 cuisine: indonesisch

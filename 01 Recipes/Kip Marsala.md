@@ -1,5 +1,7 @@
 ---
 title: "Kip Marsala"
+aliases:
+  - "Chicken Marsala"
 source: "https://www.bbcgoodfood.com/recipes/chicken-marsala"
 date_added: 2026-06-23
 cuisine: italiaans-amerikaans

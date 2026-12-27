@@ -1,5 +1,7 @@
 ---
 title: "Ananas prol - Indische wentelteefjes met ananas"
+aliases:
+  - "Ananas-prol (Pineapple French Toast Cake)"
 source: "https://pisangsusu.com/567-ananas-prol/"
 date_added: 2026-04-27
 status: processed

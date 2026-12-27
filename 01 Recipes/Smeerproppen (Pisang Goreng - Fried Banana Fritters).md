@@ -1,6 +1,8 @@
 ---
 status: processed
 title: "Smeerproppen (Pisang Goreng / Fried Banana Fritters)"
+aliases:
+  - "Pisang Goreng (Gebakken Banaan)"
 source:
 date_added: 2026-04-25
 cuisine: indonesisch

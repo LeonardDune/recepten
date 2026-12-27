@@ -1,5 +1,7 @@
 ---
 title: "Masak Kambing (gekookt geite- of schapevlees)"
+aliases:
+  - "Masak Kambing (goat or mutton dish)"
 source: "https://pisangsusu.com/147-masak-kambing-gekookt-geite-schapevlees/"
 date_added: 2026-04-27
 cuisine: indonesisch

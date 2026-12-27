@@ -1,5 +1,7 @@
 ---
 title: "Tagliolini met saffraan, citroen en boter"
+aliases:
+  - "Saffron, Lemon and Butter Pasta"
 source: "https://www.the-pasta-project.com/saffron-lemon-and-butter-pasta-recipe/"
 date_added: 2026-05-28
 cuisine: italiaans

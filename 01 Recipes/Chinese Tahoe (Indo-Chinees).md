@@ -1,5 +1,7 @@
 ---
 title: "Chinese Tahoe (Indo-Chinees)"
+aliases:
+  - "Chinese Tofu"
 source: "https://pisangsusu.com/chinese-tahoe-indo-chinees/"
 date_added: 2026-04-27
 status: processed

@@ -1,5 +1,7 @@
 ---
 title: "Sambal Kemiri"
+aliases:
+  - "Sambal Kemiri (Chili Salsa with Candle Nuts)"
 source: "https://pisangsusu.com/sambal-kemiri/"
 date_added: 2026-04-27
 cuisine: indonesisch

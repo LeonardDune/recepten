@@ -1,5 +1,7 @@
 ---
 title: "Dumpling Deeg"
+aliases:
+  - "Dumpling Dough"
 source: "https://pisangsusu.com/dumpling-deeg/"
 date_added: 2026-04-27
 status: processed

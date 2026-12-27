@@ -1,5 +1,7 @@
 ---
 title: "Kayaku Gohan - Japanse Rijst"
+aliases:
+  - "Kayaku Gohan - Japanese Rice"
 source: "https://pisangsusu.com/japanse-rijst-kayaku-gohan/"
 date_added: 2026-04-27
 cuisine: indonesisch

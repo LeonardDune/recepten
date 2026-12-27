@@ -1,5 +1,7 @@
 ---
 title: "Kaber-Kabertoe (Gevulde Indische Omelet)"
+aliases:
+  - "Kaber Kebertu (Filled Indonesian Omelet)"
 source: "https://pisangsusu.com/kaber-kabertoe/"
 date_added: 2026-04-27
 cuisine: indonesisch

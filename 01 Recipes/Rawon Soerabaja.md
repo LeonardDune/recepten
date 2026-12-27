@@ -1,5 +1,7 @@
 ---
 title: "Rawon Soerabaja"
+aliases:
+  - "Rawon Surabaya"
 source: "https://pisangsusu.com/rawon-soerabaja/"
 date_added: 2026-04-27
 cuisine: indonesisch

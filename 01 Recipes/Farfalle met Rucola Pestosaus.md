@@ -1,5 +1,7 @@
 ---
 title: "Farfalle met Rucola Pestosaus"
+aliases:
+  - "Farfalle with Arugula Pesto Sauce"
 source: "https://italianfoodforever.com/2026/06/farfalle-with-arugula-pesto-sauce/"
 date_added: 2026-06-22
 cuisine: italiaans

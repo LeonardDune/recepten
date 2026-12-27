@@ -1,5 +1,7 @@
 ---
 title: "Awuk Awuk – Indonesische Kleefrijst Cake"
+aliases:
+  - "Awuk Awuk - Indonesian Glutenfree Sticky Rice Cake"
 source: "https://pisangsusu.com/awuk-awuk-kleefrijstcakes/"
 date_added: 2026-04-27
 status: processed

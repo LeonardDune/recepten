@@ -1,5 +1,7 @@
 ---
 title: "Mexicaanse Kip Ovenschotel"
+aliases:
+  - "Mexican Chicken Casserole"
 source: "https://www.bbcgoodfood.com/recipes/mexican-chicken-casserole"
 date_added: 2026-05-26
 status: processed

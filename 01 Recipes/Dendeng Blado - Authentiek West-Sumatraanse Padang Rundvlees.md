@@ -1,5 +1,7 @@
 ---
 title: "Dendeng Blado - Authentiek West-Sumatraanse Padang Rundvlees"
+aliases:
+  - "Dendeng Blado"
 source: "https://pisangsusu.com/dendeng-blado/"
 date_added: 2026-04-27
 status: processed

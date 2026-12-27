@@ -1,5 +1,7 @@
 ---
 title: "Onde-Onde (sesamballen)"
+aliases:
+  - "Onde-Onde (Sesame Seed Balls)"
 source: "https://pisangsusu.com/onde-onde/"
 date_added: 2026-04-27
 cuisine: indonesisch

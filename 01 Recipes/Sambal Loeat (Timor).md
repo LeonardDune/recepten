@@ -1,5 +1,7 @@
 ---
 title: "Sambal Loeat (Timor)"
+aliases:
+  - "Sambal Luat (Timor)"
 source: "https://pisangsusu.com/sambal-loeat/"
 date_added: 2026-04-27
 cuisine: indonesisch

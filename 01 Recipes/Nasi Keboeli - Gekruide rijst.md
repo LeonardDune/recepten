@@ -1,5 +1,7 @@
 ---
 title: "Nasi Keboeli - Gekruide rijst"
+aliases:
+  - "Nasi Kebuli - Indonesian Steamed Rice with Clove, Nutmeg and Cinnamon"
 source: "https://pisangsusu.com/nasi-keboeli/"
 date_added: 2026-04-27
 cuisine: indonesisch

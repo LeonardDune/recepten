@@ -1,5 +1,7 @@
 ---
 title: "Tjarantjam Salade met Radijsjes"
+aliases:
+  - "Trancam Salad with Radish and Kencur"
 source: "https://pisangsusu.com/tjarantjam-salade/"
 date_added: 2026-04-27
 cuisine: indonesisch

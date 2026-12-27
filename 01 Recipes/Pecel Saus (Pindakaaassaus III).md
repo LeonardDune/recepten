@@ -1,5 +1,7 @@
 ---
 title: "Pecel Saus (Pindakaaassaus III)"
+aliases:
+  - "Peanut Sauce III (Pecel Sauce)"
 source: "https://pisangsusu.com/470-peanut-sauce-iii-pecel-sauce/"
 date_added: 2026-04-27
 cuisine: indonesisch

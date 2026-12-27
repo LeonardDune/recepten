@@ -1,5 +1,9 @@
 ---
 title: "Bananencake – Kue Pisang"
+aliases:
+  - "Banana Cake – Kue Pisang"
+  - "Kue Pisang (Indische Bananencake)"
+  - "Kue Pisang (Indonesische Bananencake)"
 source: "https://pisangsusu.com/bananen-cake-kue-pisang/"
 date_added: 2026-04-27
 status: processed

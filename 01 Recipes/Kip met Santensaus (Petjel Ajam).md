@@ -1,5 +1,7 @@
 ---
 title: "Kip met Santensaus (Petjel Ajam)"
+aliases:
+  - "Chicken in coconut saus (Petjel Ajam)"
 source: "https://pisangsusu.com/298-kip-met-santensaus-petjel-ajam/"
 date_added: 2026-04-27
 cuisine: indonesisch

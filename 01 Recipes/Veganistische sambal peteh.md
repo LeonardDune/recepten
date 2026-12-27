@@ -1,5 +1,7 @@
 ---
 title: "Veganistische sambal peteh"
+aliases:
+  - "Vegan Sambal Peteh"
 source: "https://pisangsusu.com/veganistische-sambal-peteh/"
 date_added: 2026-04-27
 cuisine: indonesisch

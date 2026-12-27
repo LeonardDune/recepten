@@ -1,5 +1,7 @@
 ---
 title: "Seekh Kebab (Pakistaanse Runderspiesjes)"
+aliases:
+  - "Seekh Kebab (Pakistaanse Rundergehakt Spiesjes)"
 source: ""
 date_added: 2026-06-24
 cuisine: pakistaans

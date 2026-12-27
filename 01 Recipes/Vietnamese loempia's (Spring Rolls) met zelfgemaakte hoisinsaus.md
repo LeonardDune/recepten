@@ -1,5 +1,7 @@
 ---
 title: "Vietnamese loempia's (Spring Rolls) met zelfgemaakte hoisinsaus"
+aliases:
+  - "Vietnamese Spring Rolls with Homemade Hoisin Sauce"
 source: "https://pisangsusu.com/vietnamese-loempias-spring-rolls/"
 date_added: 2026-04-27
 cuisine: indonesisch

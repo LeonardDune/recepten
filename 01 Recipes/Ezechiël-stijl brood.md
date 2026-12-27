@@ -1,5 +1,7 @@
 ---
 title: "Ezechiël-stijl brood"
+aliases:
+  - "Ezekiel-Style Bread"
 source: "https://www.bbcgoodfood.com/recipes/ezekiel-style-bread"
 date_added: 2026-06-23
 cuisine: internationaal

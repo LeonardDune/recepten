@@ -1,5 +1,9 @@
 ---
 title: "Gepocheerde Varkenslevertjes met Lente-uitjessaus"
+aliases:
+  - "Gepocheerde Varkenslevers met Lente-uitjessaus"
+  - "Gepocheerde Varkenslevers met Lentesausje"
+  - "Poached Pork Liver"
 source: "https://www.chinasichuanfood.com/poached-pork-liver/"
 date_added: 2026-06-12
 cuisine: chinees

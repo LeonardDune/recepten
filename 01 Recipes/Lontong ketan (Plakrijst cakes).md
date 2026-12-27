@@ -1,5 +1,7 @@
 ---
 title: "Lontong ketan (Plakrijst cakes)"
+aliases:
+  - "Lontong ketan (sticky rice)"
 source: "https://pisangsusu.com/lontong-ketan/"
 date_added: 2026-04-27
 cuisine: indonesisch

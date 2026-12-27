@@ -1,5 +1,7 @@
 ---
 title: "Zelf gemberbier maken (geen alcohol)"
+aliases:
+  - "Ginger Beer (No Alcohol)"
 source: "https://pisangsusu.com/gemberbier-maken/"
 date_added: 2026-04-27
 cuisine: indonesisch

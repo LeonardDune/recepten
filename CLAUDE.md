@@ -25,6 +25,7 @@ Elk recept in `01 Recipes/` heeft:
 | Property | Type | Voorbeeld |
 |---|---|---|
 | `title` | text | "Spaghetti Carbonara" |
+| `aliases` | list | Andere namen, in elk geval de oorspronkelijke titel van een vertaald recept: "Cheese Enchiladas" |
 | `source` | text | URL van het originele recept |
 | `date_added` | date | 2026-04-10 |
 | `cuisine` | text | italiaans |
@@ -42,7 +43,7 @@ Elk recept in `01 Recipes/` heeft:
 
 **Categorieën (`course`)**, precies één per recept: voorgerecht, hoofdgerecht, bijgerecht, nagerecht, brood, taart, cake en gebak, koekjes, cocktail, drankje, hapje, ontbijt en lunch, saus, inmaak, deeg en basis. Verzamelartikelen zonder eigen recept krijgen `artikel`. Soep is `voorgerecht` met de extra tag `soep`. In de tag worden spaties koppeltekens: `course/cake-en-gebak`.
 
-**Dubbelen (`dubbel_van`)**: staat een recept er al (ook in een andere taal of met een net andere titel), maak dan geen tweede note. Bestaat de dubbele note al, zet dan `dubbel_van: "[[Naam van het zichtbare recept]]"` in de frontmatter van de dubbele. Die note blijft bestaan, maar is niet zichtbaar in de weekmenu-app, het dashboard en het weekmenuscript.
+**Dubbelen (`dubbel_van`)**: staat een recept er al (ook in een andere taal of met een net andere titel), maak dan geen tweede note, maar zet de andere titel in `aliases` van het bestaande recept. Bestaat de dubbele note al, zet dan `dubbel_van: "[[Naam van het zichtbare recept]]"` in de frontmatter van de dubbele. Die note blijft bestaan, maar is niet zichtbaar in de weekmenu-app, het dashboard en het weekmenuscript.
 
 **Bron:** elke recept-note heeft onder de titel een regel `**Bron:**`, gelijk aan `source`. Website: `[Naam van de site](url naar het originele recept)`. Boek: titel, auteur en pagina. Niet te achterhalen: `source` leeg en `**Bron:** onbekend`. Zet nooit een link neer die niet bij het recept hoort.
 
@@ -59,7 +60,7 @@ Ingrediënten worden als `[[wikilinks]]` geschreven zodat ze linken naar notes i
 - `geen_ingredient: true`: bakpapier en dergelijke. Komt niet op de boodschappenlijst.
 - `python brain.py --namen` laat nieuwe en dubbele namen zien, `--koppel` zet synoniemen om naar de hoofdnaam.
 
-**Engelstalige recepten:** vertaal alles naar het Nederlands: titel, ingrediënten, bereiding en notities. Bewaar de Engelse naam van een ingrediënt als synoniem in de ingrediëntnotitie, als hij daar nog niet staat. Reken maten om met `_Setup/Maten omrekenen.md` en kijk eerst of het recept Amerikaans of Brits is.
+**Engelstalige recepten:** vertaal alles naar het Nederlands: titel, ingrediënten, bereiding en notities. Bewaar de Engelse naam van een ingrediënt als synoniem in de ingrediëntnotitie, als hij daar nog niet staat. Zet de oorspronkelijke titel van het recept altijd letterlijk in `aliases` van het recept; de weekmenu-app zoekt daar ook op. Reken maten om met `_Setup/Maten omrekenen.md` en kijk eerst of het recept Amerikaans of Brits is.
 
 ## Dataview Queries
 
@@ -121,6 +122,7 @@ Als een foto van een recept wordt gedeeld (zonder andere context, of met alleen 
 
 4. **Maak de note aan** conform `04 Templates/Recept Template.md`:
    - `title`: vertaalde Nederlandse titel
+   - `aliases`: de oorspronkelijke titel, letterlijk zoals op de foto, als het recept vertaald is
    - `source`: naam van boek of tijdschrift als zichtbaar in de foto, anders leeg
    - `date_added`: vandaag
    - `cuisine` / `course`: bepaal zelf op basis van het gerecht (lowercase); `course` alleen uit de lijst categorieën hierboven

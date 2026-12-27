@@ -1,5 +1,7 @@
 ---
 title: "Dadar Goeloeng - Indisch flensje met kokos en Javaanse suiker"
+aliases:
+  - "Dadar Gulung (Dadar Urap)"
 source: "https://pisangsusu.com/dadar-oerap/"
 date_added: 2026-04-27
 status: processed

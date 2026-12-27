@@ -1,5 +1,7 @@
 ---
 title: "Knapperige Tempé Mie met Petehbonen"
+aliases:
+  - "Tempeh Fritters with Noodles and Petai Beans"
 source: "https://pisangsusu.com/knapperige-tempe-mie/"
 date_added: 2026-04-27
 cuisine: indonesisch

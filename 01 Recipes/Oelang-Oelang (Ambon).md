@@ -1,5 +1,7 @@
 ---
 title: "Oelang-Oelang (Ambon)"
+aliases:
+  - "Ulang-Ulang (Ambon) - Slightly Spicy Indonesian Salad"
 source: "https://pisangsusu.com/oelang-oelang-ambon/"
 date_added: 2026-04-27
 cuisine: indonesisch

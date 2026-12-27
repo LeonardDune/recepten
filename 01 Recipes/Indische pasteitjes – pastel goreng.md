@@ -1,5 +1,7 @@
 ---
 title: "Indische pasteitjes – pastel goreng"
+aliases:
+  - "Indonesian Pasties (Pastel Goreng)"
 source: "https://pisangsusu.com/indische-pasteitjes/"
 date_added: 2026-04-27
 cuisine: indonesisch

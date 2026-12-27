@@ -1,5 +1,7 @@
 ---
 title: "Sambal Asem Kemamah (Atjeh)"
+aliases:
+  - "Sambal Asem Kemamah (Aceh) - Sambal Stockfish"
 source: "https://pisangsusu.com/sambal-asem-kemamah-atjeh/"
 date_added: 2026-04-27
 cuisine: indonesisch

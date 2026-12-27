@@ -1,5 +1,7 @@
 ---
 title: "Perkedel Peteh - Indische Gehaktballetjes"
+aliases:
+  - "Perkedel Petai - Indonesische gehaktballen met petai bonen"
 source: "https://pisangsusu.com/perkedel-peteh/"
 date_added: 2026-04-27
 cuisine: indonesisch

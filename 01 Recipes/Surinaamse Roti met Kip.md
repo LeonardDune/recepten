@@ -1,5 +1,7 @@
 ---
 title: "Surinaamse Roti met Kip"
+aliases:
+  - "Surinamese Roti"
 source: "https://pisangsusu.com/surinaamse-roti/"
 date_added: 2026-04-27
 cuisine: indonesisch

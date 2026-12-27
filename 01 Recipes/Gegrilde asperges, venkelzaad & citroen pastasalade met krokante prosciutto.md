@@ -1,5 +1,8 @@
 ---
 title: "Gegrilde asperges, venkelzaad & citroen pastasalade met krokante prosciutto"
+aliases:
+  - "Gegrilde asperge, venkelzaad & citroen pastasalade met krokante prosciutto"
+  - "Pasta salade met gegrilde asperges, venkelzaad & citroen met krokante prosciutto"
 source:
 date_added: 2026-06-02
 course: hoofdgerecht

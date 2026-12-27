@@ -1,5 +1,7 @@
 ---
 title: "Saté Prentoel (sate van gehakt) / Saté Lilit"
+aliases:
+  - "Satay Prentul (minced meat) or Satay Lilit"
 source: "https://pisangsusu.com/sate-prentoel/"
 date_added: 2026-04-27
 cuisine: indonesisch

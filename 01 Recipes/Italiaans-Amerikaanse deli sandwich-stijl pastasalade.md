@@ -1,5 +1,7 @@
 ---
 title: "Italiaans-Amerikaanse deli sandwich-stijl pastasalade"
+aliases:
+  - "Italiaans-Amerikaanse deli sandwich pastasalade"
 source:
 date_added: 2026-05-30
 cuisine: italiaans-amerikaans

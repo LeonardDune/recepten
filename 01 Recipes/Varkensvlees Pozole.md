@@ -1,5 +1,7 @@
 ---
 title: "Varkensvlees Pozole"
+aliases:
+  - "Pork Pozole"
 source: "https://www.bbcgoodfood.com/recipes/pork-pozole"
 date_added: 2026-05-26
 tags:

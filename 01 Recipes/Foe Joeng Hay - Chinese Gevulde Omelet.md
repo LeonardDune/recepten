@@ -1,5 +1,7 @@
 ---
 title: "Foe Joeng Hay - Chinese Gevulde Omelet"
+aliases:
+  - "Fu Yong Hai - Chinese Omelet"
 source: "https://pisangsusu.com/foe-joeng-hay/"
 date_added: 2026-04-27
 cuisine: indonesisch

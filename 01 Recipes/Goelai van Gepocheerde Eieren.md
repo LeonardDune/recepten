@@ -1,5 +1,7 @@
 ---
 title: "Goelai van Gepocheerde Eieren"
+aliases:
+  - "Gulai Telor – Indonesian poached eggs"
 source: "https://pisangsusu.com/328-goelai-van-gepocheerde-eieren-iii/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,8 @@
 ---
 title: "Gevulde Focaccia met Prosciutto Cotto, Provolone Kaas & Zongedroogde Tomaten Pesto"
+aliases:
+  - "Focaccia Gevuld met Prosciutto Cotto, Provolone Kaas & Zongedroogde Tomaten Pesto"
+  - "Focaccia Stuffed with Prosciutto Cotto, Provolone Cheese & Sun Dried Tomato Pesto"
 source: "https://italianfoodforever.com/2026/06/focaccia-stuffed-with-prosciutto-cotto-provolone-cheese-sun-dried-tomato-pesto/"
 date_added: 2026-06-12
 cuisine: italiaans

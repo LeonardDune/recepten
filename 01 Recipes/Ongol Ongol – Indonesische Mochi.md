@@ -1,5 +1,7 @@
 ---
 title: "Ongol Ongol – Indonesische Mochi"
+aliases:
+  - "Ongol Ongol - Indonesian Mochi"
 source: "https://pisangsusu.com/ongol-ongol/"
 date_added: 2026-04-27
 cuisine: indonesisch

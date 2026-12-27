@@ -1,5 +1,7 @@
 ---
 title: "Wakame salade - Japanse zeewier in pittige sesamdressing"
+aliases:
+  - "Wakame Salad"
 source: "https://pisangsusu.com/wakame-salade/"
 date_added: 2026-04-27
 cuisine: indonesisch

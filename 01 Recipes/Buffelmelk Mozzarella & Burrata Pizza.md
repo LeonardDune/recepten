@@ -1,5 +1,8 @@
 ---
 title: "Buffelmelk Mozzarella & Burrata Pizza"
+aliases:
+  - "Buffalo Mozzarella & Burrata Pizza"
+  - "Buffel Mozzarella & Burrata Pizza"
 source: "https://italianfoodforever.com/2026/05/buffalo-mozzarella-burrata-pizza/"
 date_added: 2026-05-17
 status: processed

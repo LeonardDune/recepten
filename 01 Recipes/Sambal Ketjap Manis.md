@@ -1,5 +1,8 @@
 ---
 title: "Sambal Ketjap Manis"
+aliases:
+  - "Sambal Kecap Manis"
+  - "Sambal Ketjap"
 source: "https://pisangsusu.com/sambal-ketjap-manis/"
 date_added: 2026-04-27
 cuisine: indonesisch

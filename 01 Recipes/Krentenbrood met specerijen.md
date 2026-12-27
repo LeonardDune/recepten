@@ -1,5 +1,7 @@
 ---
 title: "Krentenbrood met specerijen"
+aliases:
+  - "Raisin bread with spices"
 source: "https://pisangsusu.com/krentenbrood-met-specerijen/"
 date_added: 2026-04-27
 cuisine: indonesisch

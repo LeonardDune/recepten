@@ -1,5 +1,7 @@
 ---
 title: "Sambal Goreng van Vlees"
+aliases:
+  - "Sambal Goreng of Meat"
 source: "https://pisangsusu.com/sambal-goreng-vlees/"
 date_added: 2026-04-27
 cuisine: indonesisch

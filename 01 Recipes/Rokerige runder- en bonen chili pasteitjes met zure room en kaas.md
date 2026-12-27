@@ -1,5 +1,7 @@
 ---
 title: "Rokerige runder- en bonen chili pasteitjes met zure room en kaas"
+aliases:
+  - "Rokerige runder- en bonenchiliweggetjes met zure room en kaas"
 source:
 date_added: 2026-06-17
 cuisine: internationaal

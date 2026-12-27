@@ -1,5 +1,7 @@
 ---
 title: "Koude Wortel Soep (Wortel Gazpacho)"
+aliases:
+  - "Japanese Carrot Gazpacho"
 source: "https://pisangsusu.com/koude-wortel-soep/"
 date_added: 2026-04-27
 cuisine: indonesisch

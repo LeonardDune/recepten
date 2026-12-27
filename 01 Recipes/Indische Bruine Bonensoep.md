@@ -1,5 +1,7 @@
 ---
 title: "Indische Bruine Bonensoep"
+aliases:
+  - "Indonesian Brown Bean Soup"
 source: "https://pisangsusu.com/indische-bruine-bonensoep/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Rotskoekjes"
+aliases:
+  - "Rock Cakes"
 source: "https://www.bbcgoodfood.com/recipes/rock-cakes"
 date_added: 2026-06-18
 cuisine: brits

@@ -1,5 +1,8 @@
 ---
 title: "Geroosterde asperges (met alternatieve bereidingswijzen)"
+aliases:
+  - "Geroosterde asperges"
+  - "How to Cook Asparagus"
 source:
 date_added: 2026-05-07
 cuisine: internationaal

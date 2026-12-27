@@ -1,5 +1,10 @@
 ---
 title: "Chipotle Kip (Copycat Recept)"
+aliases:
+  - "Copycat Chipotle Kip Recept"
+  - "Namaak Chipotle Kip Recept"
+  - "Namaak Chipotle Kip"
+  - "Chipotle Chicken"
 source: "https://www.isabeleats.com/chipotle-chicken-recipe/"
 date_added: 2026-06-20
 cuisine: mexicaans

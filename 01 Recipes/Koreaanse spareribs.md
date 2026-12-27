@@ -1,5 +1,7 @@
 ---
 title: "Koreaanse spareribs"
+aliases:
+  - "Korean Spare Ribs"
 source: "https://pisangsusu.com/koreaanse-spareribs/"
 date_added: 2026-04-27
 cuisine: indonesisch

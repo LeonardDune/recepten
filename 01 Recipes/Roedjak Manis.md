@@ -1,5 +1,7 @@
 ---
 title: "Roedjak Manis"
+aliases:
+  - "Rujak - Indonesian Sweet and Sour Fruit and Veggie Salad"
 source: "https://pisangsusu.com/roedjak/"
 date_added: 2026-04-27
 cuisine: indonesisch

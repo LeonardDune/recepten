@@ -1,5 +1,7 @@
 ---
 title: "Spekkoek Bolletjes - Noorse broodjes op z'n Indisch"
+aliases:
+  - "Spekuk Buns"
 source: "https://pisangsusu.com/spekkoek-bolletjes/"
 date_added: 2026-04-27
 cuisine: indonesisch

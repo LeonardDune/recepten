@@ -1,5 +1,7 @@
 ---
 title: "Hete Ketjapsaus II"
+aliases:
+  - "Spicy Kecap Sauce (Spice, Sweet Soy Sauce)"
 source: "https://pisangsusu.com/hete-ketjapsaus-ii/"
 date_added: 2026-04-27
 cuisine: indonesisch

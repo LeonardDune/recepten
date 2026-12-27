@@ -1,5 +1,7 @@
 ---
 title: "Kaas-enchiladas"
+aliases:
+  - "Cheese Enchiladas"
 source: "https://cooking.nytimes.com/recipes/1023152-cheese-enchiladas"
 date_added: 2026-12-27
 status: processed

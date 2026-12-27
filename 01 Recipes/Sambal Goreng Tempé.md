@@ -1,5 +1,7 @@
 ---
 title: "Sambal Goreng Tempé"
+aliases:
+  - "Sambal Goreng Tempeh"
 source: "https://pisangsusu.com/sambal-goreng-tempe/"
 date_added: 2026-04-27
 cuisine: indonesisch

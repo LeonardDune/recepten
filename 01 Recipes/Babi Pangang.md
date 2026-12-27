@@ -1,5 +1,7 @@
 ---
 title: "Babi Pangang"
+aliases:
+  - "Babi Pangang - Crispy and Juicy Asian Style Pork Chops"
 source: "https://pisangsusu.com/babi-pangang/"
 date_added: 2026-04-27
 status: processed

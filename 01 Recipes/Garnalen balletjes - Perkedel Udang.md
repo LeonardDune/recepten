@@ -1,5 +1,7 @@
 ---
 title: "Garnalen balletjes | Perkedel Udang"
+aliases:
+  - "Perkedel Udang - Shrimp Fritters"
 source: "https://pisangsusu.com/garnalen-balletjes-perkedel-udang/"
 date_added: 2026-04-27
 cuisine: indonesisch

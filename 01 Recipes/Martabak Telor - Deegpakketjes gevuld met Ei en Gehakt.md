@@ -1,5 +1,7 @@
 ---
 title: "Martabak Telor - Deegpakketjes gevuld met Ei en Gehakt"
+aliases:
+  - "Martabak Telor - Indonesian Savory Crunchy Egg Snack"
 source: "https://pisangsusu.com/martabak-telor/"
 date_added: 2026-04-27
 cuisine: indonesisch

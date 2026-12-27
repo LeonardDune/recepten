@@ -1,5 +1,7 @@
 ---
 title: "Sambal Kelapa"
+aliases:
+  - "Sambal Kelapa - Indonesian Chili Salsa with Coconut"
 source: "https://pisangsusu.com/sambal-kelapa/"
 date_added: 2026-04-27
 cuisine: indonesisch

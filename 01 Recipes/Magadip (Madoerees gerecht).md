@@ -1,5 +1,7 @@
 ---
 title: "Magadip (Madoerees gerecht)"
+aliases:
+  - "Magadip – Lamb in Christmas Sauce"
 source: "https://pisangsusu.com/magadip-madoerees-gerecht/"
 date_added: 2026-04-27
 cuisine: indonesisch

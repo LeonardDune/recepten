@@ -1,5 +1,7 @@
 ---
 title: "Kleurrijke Linzensalade met Verse Kruiden"
+aliases:
+  - "Colorful Lentil Salad with Fresh Herbs"
 source: "https://italianfoodforever.com/2026/06/colorful-lentil-salad-with-fresh-herbs/"
 date_added: 2026-06-12
 cuisine: italiaans

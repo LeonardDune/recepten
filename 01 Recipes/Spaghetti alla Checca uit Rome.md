@@ -1,5 +1,7 @@
 ---
 title: "Spaghetti alla Checca uit Rome"
+aliases:
+  - "Spaghetti alla Checca from Rome"
 source: "https://www.the-pasta-project.com/spaghetti-alla-checca-recipe-from-rome/"
 date_added: 2026-06-23
 cuisine: italiaans

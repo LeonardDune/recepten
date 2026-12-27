@@ -1,5 +1,7 @@
 ---
 title: "Citroencrème (Lemon Curd)"
+aliases:
+  - "Lemon Curd"
 source: "https://pisangsusu.com/citroen-creme/"
 date_added: 2026-04-27
 status: processed

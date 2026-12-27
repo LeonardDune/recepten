@@ -1,5 +1,7 @@
 ---
 title: "Lams Karahi met Venkel en Koriander"
+aliases:
+  - "Lamskarahi met venkel en koriander"
 source: ""
 date_added: 2026-06-24
 cuisine: pakistaans

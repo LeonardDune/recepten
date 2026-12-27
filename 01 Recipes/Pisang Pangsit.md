@@ -1,5 +1,7 @@
 ---
 title: "Pisang Pangsit"
+aliases:
+  - "Pisang Pangsit - Crispy Wonton Snack filled with Banana"
 source: "https://pisangsusu.com/pisang-pangsit/"
 date_added: 2026-04-27
 cuisine: indonesisch

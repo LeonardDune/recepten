@@ -1,6 +1,8 @@
 ---
 status: processed
 title: "Soto Ayam (Indonesian Chicken Soup)"
+aliases:
+  - "Soto Ayam"
 source:
 date_added: 2026-04-25
 cuisine: indonesisch

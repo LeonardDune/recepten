@@ -1,5 +1,7 @@
 ---
 title: "Gekookte Noodles (Klassieke Methode)"
+aliases:
+  - "Boil Noodles"
 source: "https://pisangsusu.com/488-boil-noodles/"
 date_added: 2026-04-27
 cuisine: indonesisch

@@ -1,5 +1,7 @@
 ---
 title: "Sambal Asem"
+aliases:
+  - "Sambal Asem - Chili Salsa with Tamarind"
 source: "https://pisangsusu.com/sambal-asem/"
 date_added: 2026-04-27
 cuisine: indonesisch

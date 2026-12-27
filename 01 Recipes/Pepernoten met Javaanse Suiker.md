@@ -1,5 +1,7 @@
 ---
 title: "Pepernoten met Javaanse Suiker"
+aliases:
+  - "Spekuk Peppernuts (Kruidnoten met Javaanse Suiker)"
 source: "https://pisangsusu.com/spekkoek-pepernoten/"
 date_added: 2026-04-27
 cuisine: indonesisch

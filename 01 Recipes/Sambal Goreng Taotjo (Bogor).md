@@ -1,5 +1,7 @@
 ---
 title: "Sambal Goreng Taotjo (Bogor)"
+aliases:
+  - "Sambal Goreng Taoco (Bogor)"
 source: "https://pisangsusu.com/sambal-goreng-taotjo-bogor/"
 date_added: 2026-04-27
 cuisine: indonesisch

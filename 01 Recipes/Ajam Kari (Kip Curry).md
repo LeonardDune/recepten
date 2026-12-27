@@ -1,5 +1,7 @@
 ---
 title: "Ajam Kari (Kip Curry)"
+aliases:
+  - "Ayam Kari – Indonesian Chicken Curry"
 source: "https://pisangsusu.com/ajam-kari-huishoudbeurs-2017/"
 date_added: 2026-04-27
 status: processed

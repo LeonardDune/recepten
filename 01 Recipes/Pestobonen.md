@@ -1,5 +1,7 @@
 ---
 title: "Pestobonen"
+aliases:
+  - "Pesto Beans"
 source: "https://cooking.nytimes.com/recipes/1025675-pesto-beans"
 date_added: 2026-12-27
 status: processed

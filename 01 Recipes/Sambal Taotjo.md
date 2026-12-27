@@ -1,5 +1,7 @@
 ---
 title: "Sambal Taotjo"
+aliases:
+  - "Sambal Taoco - Chili salsa with Taoco Soy Beans"
 source: "https://pisangsusu.com/sambal-taotjo/"
 date_added: 2026-04-27
 cuisine: indonesisch

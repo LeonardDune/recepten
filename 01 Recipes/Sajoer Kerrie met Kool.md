@@ -1,5 +1,7 @@
 ---
 title: "Sajoer Kerrie met Kool"
+aliases:
+  - "Sayur Curry – Vegan Cabbage Curry"
 source: "https://pisangsusu.com/sajoer-kerrie/"
 date_added: 2026-04-27
 cuisine: indonesisch
