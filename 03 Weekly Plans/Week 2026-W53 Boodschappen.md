@@ -43,7 +43,7 @@ app: weekmenu
 
 **Pasta, granen, bakken**
 
-- [ ] [[bloem]] (3 el)
+- [x] [[bloem]] (3 el)
 - [x] [[brood]]
 - [ ] [[maïstortilla]] (10)
 - [ ] [[parboiled rijst]] (285 g)
