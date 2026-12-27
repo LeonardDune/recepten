@@ -22,6 +22,7 @@ app: weekmenu
 
 - [ ] [[aardappel]] (1½)
 - [ ] [[basilicum]] (270 ml)
+- [ ] [[chilipeper]] (1½)
 - [ ] [[chinese kool]] (340 g)
 - [ ] [[citroen]] (¾)
 - [ ] [[gember]] (½)
@@ -110,6 +111,6 @@ app: weekmenu
 
 - [ ] [[olie]] (¾ el)
 - [ ] [[olijfolie]] (6 el)
-- [ ] [[peper]] (½ tl + 1½)
+- [ ] [[peper]] (½ tl)
 - [ ] [[plantaardige olie]] (4½ el + 45 ml)
 - [ ] [[zout]] (¾ tl + 9 g)
