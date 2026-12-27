@@ -7,6 +7,7 @@ season:
 smoke_point: 
 origin: 
 aliases:
+  - whole peeled tomatoes
   - gecannede gepelde tomaten
   - pruimtomaten
   - peeled tomatoes

@@ -7,6 +7,7 @@ season:
 smoke_point: 
 origin: 
 aliases:
+  - neutral oil
   - vegetable oil
   - vegetable oil for frying
 ---
