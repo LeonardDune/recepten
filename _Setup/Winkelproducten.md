@@ -9,6 +9,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | bloemtortilla | Picnic | Tortillawraps volkoren medium | 8 stuks | s1004843 | voorgesteld |
 | boter | Picnic | Ongezouten roomboter | 125 gram | s1155677 | voorgesteld |
 | bouillon | Picnic | Kippenbouillon | 12 blokjes | s1016967 | voorgesteld |
+| bruine bonen | Picnic | Bruine bonen | 370 gram | s1002376 | zelf gekozen |
 | chips | Albert Heijn | Lay's Max naturel | 275 g | 574349 | voorgesteld |
 | chips | Picnic | Naturel | 250 gram | s1090550 | voorgesteld |
 | chorizo | Picnic | Chorizo met paprika | 200 gram | s1072318 | voorgesteld |
@@ -75,4 +76,4 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | zoete aardappel | Picnic | Zoete aardappelen | 1 kilo | s1016570 | voorgesteld |
 | zwarte bonen | Picnic | Zwarte bonen | 200 gram | s1010820 | voorgesteld |
 
-**Niet bestellen:** azijn, bouillon, chilipeper, chilipoeder, kalfsvlees, tamarinde, ui
+**Niet bestellen:** azijn, bouillon, chilipeper, chilipoeder, groentebouillon, kalfsvlees, tamarinde, ui
