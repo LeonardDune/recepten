@@ -38,7 +38,7 @@ status: processed
 ## Ingrediënten
 - 1 blok [[tofu|tahoe]]
 - 100 gram [[taugé]] (taugé)
-- 100 gram fijngesneden [[kool]] (witte, savooye- of groene [[kool]])
+- 100 gram fijngesneden [[kool]] (witte, savooye- of [[groene kool]])
 - 1 eetlepel [[pindakaas]]
 - [[olie]]
 - [[azijn]] (ca. 2 eetlepels)

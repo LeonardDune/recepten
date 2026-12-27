@@ -54,8 +54,8 @@ status: processed
 2. Leg verse [[dille]] op de stukken [[zalm]] en smeer de bumbu erop.
 3. Wikkel de [[zalm]] in [[bananenblad]] en daarna in [[aluminiumfolie]].
 4. Leg de pakketjes op de barbecue en laat de vis garen in het stoomende [[bananenblad]].
-5. Voor de saté lilit: meng [[gehakt]] van varken en rund en vorm dit om [[sereh|citroengras]]pennen.
-6. Marineer het vlees (varken, geit of kip) in een mengsel van [[knoflook]]sap, [[citroensap]], [[sojasaus]], [[peper]] en [[zout]] gedurende minimaal 1 uur, bij voorkeur een nacht.
+5. Voor de saté lilit: meng [[gehakt]] van varken en rund en vorm dit om [[sereh|citroengraspennen]].
+6. Marineer het vlees (varken, geit of kip) in een mengsel van [[knoflook|knoflooksap]], [[citroensap]], [[sojasaus]], [[peper]] en [[zout]] gedurende minimaal 1 uur, bij voorkeur een nacht.
 7. Voeg optioneel verse [[gember]], Chinese [[5-kruidenpoeder|5-spices]] of een scheutje Chinese [[sherry]] toe aan de marinade.
 8. Prik 3 à 4 stukjes vlees per spies.
 9. Zorg dat de kolen wit zijn van de hitte voordat je de saté op de barbecue legt.

@@ -58,7 +58,7 @@ status: processed
 1. Wrijf eerst de [[sereh]] met het [[zout]] fijn.
 2. Wrijf daarna de andere kruiden fijn: [[ui|uien]], [[knoflook]], sambal, [[laos]], [[ketoembar]], [[djinten]], [[kurkuma|koenjit]], [[gemberpoeder]], [[kentjoer]] en [[tamarinde|asem]] tot een brij.
 3. Meng het gehakt goed door de kruidenbrij met de gesnipperde [[santen]].
-4. Kneed de massa tot de [[santen]]snippers geheel zijn opgelost en zich een stevige massa heeft gevormd.
+4. Kneed de massa tot de [[santen|santensnippers]] geheel zijn opgelost en zich een stevige massa heeft gevormd.
 5. Maak ballen van het gehakt met een doorsnee van ongeveer 2,5 cm.
 6. Steek de ballen op sterke pennen of bamboestokjes (of citroengras stengels).
 7. Rooster de satés op de BBQ of grillplaat gedurende 15 tot 20 minuten tot het gehakt door en door gaar is.

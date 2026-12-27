@@ -33,7 +33,7 @@ tags:
 > Bebotok Ikan is een traditioneel Indonesisch gerecht waarbij kabeljauwfilets worden gemarineerd in een aromatische kruidenpasta van ui, sambal, koriander, komijn en galanga, gecombineerd met tamarinde en kokosroom. De vis wordt vervolgens in aluminiumfolie verpakt en in de oven gegaard, zodat hij stooft in de smaakvolle pasta. Het resultaat is een sappig, gezond en heerlijk geurig gerecht.
 
 ## Ingrediënten
-- 1/2 kg [[kabeljauw]]filets
+- 1/2 kg [[kabeljauw|kabeljauwfilets]]
 - 1/10 blok [[santen]] (kokosroom)
 - 1 kop [[water]]
 - 1 eetlepel [[olie]]

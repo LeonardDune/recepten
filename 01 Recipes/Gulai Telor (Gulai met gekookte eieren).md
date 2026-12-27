@@ -42,7 +42,7 @@ status: processed
 - 3 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]
-- 1 theelepel gemalen [[gember]]
+- 1 theelepel [[gemberpoeder|gemalen gember]]
 - 1 theelepel [[laos]] (laos)
 - 1/2 theelepel [[kurkuma]] (kunjit)
 - 1 theelepel asemwater (gemaakt van een stukje [[tamarinde]] ter grootte van een halve walnoot)

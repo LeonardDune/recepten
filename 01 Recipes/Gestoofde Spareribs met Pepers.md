@@ -38,7 +38,7 @@ tags:
 - 8 [[groene peper|groene chilipepers]], verdeeld in twee porties
 - 4 teentjes [[knoflook]]
 - 1 duimstuk [[gember]], in plakjes gesneden
-- 1 eetlepel lichte [[sojasaus]]
+- 1 eetlepel [[lichte sojasaus]]
 - ¼ theelepel [[zout]]
 - snufje [[witte peper]]
 - [[olie]] om in te bakken

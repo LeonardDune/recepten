@@ -30,7 +30,7 @@ tags:
 > Een eenvoudig Chinees-Indonesisch recept van Beb Vuyk met krabvlees uit blik, aardappel, champignons en prei. De balletjes worden gepaneerd en gebakken tot ze goudbruin en knapperig zijn. Een heerlijk gerecht dat je kunt maken met restjes en ingrediënten uit de voorraadkast.
 
 ## Ingrediënten
-- 1 klein blikje [[krab]]vlees
+- 1 klein blikje [[krab|krabvlees]]
 - 100 gram [[champignon|champignons]]
 - 200 gram gehakte [[prei]]
 - 1 grote gekookte [[aardappel]]
@@ -44,7 +44,7 @@ tags:
 
 ## Bereiding
 1. Hak de [[champignon|champignons]] en [[prei]] zo fijn mogelijk.
-2. Meng de gehakte [[champignon|champignons]] en [[prei]] met het [[krab]]vlees, gepureerde [[aardappel]], geklopt [[ei]], [[zout]], [[peper]], [[knoflook]]sap en [[vetsin]].
+2. Meng de gehakte [[champignon|champignons]] en [[prei]] met het [[krab|krabvlees]], gepureerde [[aardappel]], geklopt [[ei]], [[zout]], [[peper]], [[knoflook|knoflooksap]] en [[vetsin]].
 3. Draai het mengsel tot kleine balletjes ter grootte van een walnoot.
 4. Rol de balletjes door het [[paneermeel]].
 5. Bak de balletjes in [[olie]] tot ze goudbruin zijn.

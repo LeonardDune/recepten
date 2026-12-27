@@ -42,7 +42,7 @@ tags:
 ## Bereiding
 1. Wrijf de lomboks goed in met [[zout]].
 2. Bak ze in de [[olie]] (of blend de chilipepers met een staafmixer voor een grotere hoeveelheid).
-3. Maak [[terasi|trassi]]water door de [[terasi]] voorzichtig te wrijven in 4 eetlepels warm [[water]].
+3. Maak [[terasi|trassiwater]] door de [[terasi]] voorzichtig te wrijven in 4 eetlepels warm [[water]].
 4. Voeg het trassiwater toe aan de lomboks.
 5. Laat de sambal sudderen totdat hij voldoende is ingedikt; blijf roeren om aanbranden te voorkomen.
 6. Wanneer het meeste [[water]] is verdampt en de saus iets donkerder wordt, vul dan schone potten.

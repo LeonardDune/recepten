@@ -44,14 +44,14 @@ status: processed
 - 1/2 kleine [[komkommer]]
 - 100 gram [[taugé]]
 - 100 gram [[sperziebonen|boontjes]] (snijbonen)
-- 100 gram [[kool]] (spits[[kool]] of witte [[kool]])
+- 100 gram [[kool]] ([[spitskool]] of [[witte kool]])
 - 1 kleine [[aubergine]]
 - 5 eetlepels [[pindakaas]] (100%)
 - 2 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
 - 1/2 theelepel [[kentjoer]]
 - 2 theelepels [[sambal oelek]]
-- 4 eetlepels keuken-[[tamarinde]] (zoete asembrij)
+- 4 eetlepels [[tamarinde|keuken-tamarinde]] (zoete asembrij)
 - 3 à 4 eetlepels [[water]]
 - [[zout]] naar smaak
 

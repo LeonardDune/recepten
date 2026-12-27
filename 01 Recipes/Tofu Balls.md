@@ -44,7 +44,7 @@ status: processed
 - [[zout]] naar smaak
 - [[nootmuskaat]] naar smaak
 - 1 eetlepel [[paneermeel]] (extra, om de ballen te binden)
-- 2 eetlepels zoete [[sojasaus]] (ketjap ABC)
+- 2 eetlepels [[ketjap manis|zoete sojasaus]] (ketjap ABC)
 
 ## Bereiding
 1. Kook de [[tofu]] in een beetje water met een theelepel [[zout]]. Laat het water aan de kook komen en laat 2 minuten sudderen.
@@ -53,7 +53,7 @@ status: processed
 4. Meng de verkruimelde [[tofu]] met de [[ei|eieren]], [[prei]], [[knoflook]], [[selderij]], [[peper]], [[zout]], [[nootmuskaat]] en een eetlepel [[paneermeel]].
 5. Vorm balletjes ter grootte van een walnoot.
 6. Bak de balletjes in de [[olie]] tot ze goudbruin en gaar zijn, ongeveer 15 minuten.
-7. Giet twee eetlepels zoete [[sojasaus]] (ketjap ABC) over de balletjes en laat de [[tofu]] de saus opnemen.
+7. Giet twee eetlepels [[ketjap manis|zoete sojasaus]] (ketjap ABC) over de balletjes en laat de [[tofu]] de saus opnemen.
 8. Serveer warm.
 
 ## Notities

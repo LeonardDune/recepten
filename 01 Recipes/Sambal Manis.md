@@ -38,9 +38,9 @@ tags:
 > Sambal Manis is een eenvoudige en snelle Indonesische zoete chilisalsa die in slechts 15 minuten klaar is. Het recept is gebaseerd op het Groot Indonesisch Kookboek van Beb Vuyk. De sambal kan worden bereid in een vijzel of met een staafmixer en is heerlijk als bijgerecht of diepsaus bij Indonesische maaltijden.
 
 ## Ingrediënten
-- 5 [[lombok]]s (chilies)
+- 5 [[lombok|lomboks]] (chilies)
 - asem (tamarind) ter grootte van een walnoot
-- 2 theelepels Javaanse [[suiker]]
+- 2 theelepels [[javaanse suiker|Javaanse suiker]]
 - een snufje [[zout]]
 
 ## Bereiding

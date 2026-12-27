@@ -7,6 +7,7 @@ season:
 smoke_point: 
 origin: 
 aliases:
+  - savooiekool
   - green cabbage
 foodex2: A00GB
 ---

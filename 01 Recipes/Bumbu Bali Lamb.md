@@ -41,7 +41,7 @@ tags:
 - 2 gehakte teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]]
 - 1 theelepel [[laos]] (galangal)
-- 1/2 theelepel gemalen [[gember]]
+- 1/2 theelepel [[gemberpoeder|gemalen gember]]
 - 1 stengel [[sereh]] (citroengras)
 - 1 [[salamblad]]
 - 2 theelepels [[zout]]

@@ -41,7 +41,7 @@ status: processed
 - 1½ tl zout, verdeeld
 - 450 g [[sperziebonen]], uiteinden verwijderd en in stukken van 5 cm gesneden
 - 250 g [[kerstomaatjes]], gehalveerd
-- 75 g krokant gebakken [[spek]]stukjes (optioneel)
+- 75 g krokant gebakken [[spek|spekstukjes]] (optioneel)
 
 **Dressing**
 - 2 à 3 el [[rode wijnazijn]]
@@ -58,7 +58,7 @@ status: processed
 4. Giet de [[sperziebonen]] af en doe ze direct in een kom gevuld met ijswater. Laat ze afkoelen, giet daarna af en dep droog met keukenpapier.
 5. Giet de [[aardappel|aardappelen]] af en snijd ze in hapklare stukken.
 6. Klop [[rode wijnazijn]], [[dijonmosterd]], [[olijfolie]], [[knoflook]] en [[peterselie]] in een kleine kom door elkaar en breng op smaak met zout en [[peper]].
-7. Doe de [[aardappel|aardappelen]], [[sperziebonen]], [[kerstomaatjes]] en eventueel de [[spek]]stukjes in een grote kom en schenk de dressing erover.
+7. Doe de [[aardappel|aardappelen]], [[sperziebonen]], [[kerstomaatjes]] en eventueel de [[spek|spekstukjes]] in een grote kom en schenk de dressing erover.
 8. Schep de salade voorzichtig om zodat alle groenten goed bedekt zijn met de dressing.
 9. Laat de salade bij voorkeur een paar uur rusten zodat de aardappelen de dressing opnemen, en serveer.
 

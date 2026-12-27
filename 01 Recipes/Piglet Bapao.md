@@ -43,15 +43,15 @@ status: processed
 - 4 teentjes [[knoflook]]
 - 4 eetlepels [[ketjap manis|zoete sojasaus]]
 - 1 eetlepel [[hete ketjap|pittige zoete sojasaus]]
-- 2 [[lente-ui]]tjes, fijngehakt
+- 2 [[lente-ui|lente-uitjes]], fijngehakt
 - zwarte [[sesamzaad|sesamzaadjes]]
 
 ## Bereiding
 1. Bak het [[gehakt]] zonder olie direct in de pan. Het varkensvlees bevat genoeg vet dat vanzelf vrijkomt.
-2. Voeg zodra het vet begint vrij te komen de fijn[[gehakt]]e uien en [[knoflook]] toe.
+2. Voeg zodra het vet begint vrij te komen de fijngehakte uien en [[knoflook]] toe.
 3. Zorg dat het [[gehakt]] volledig gaar is.
 4. Voeg alle sojasaus toe. Het [[gehakt]] kleurt nu mooi donker.
-5. Zet het gas uit en schep de fijn[[gehakt]]e [[lente-ui]]tjes door het mengsel zodat ze knapperig blijven.
+5. Zet het gas uit en schep de fijngehakte [[lente-ui|lente-uitjes]] door het mengsel zodat ze knapperig blijven.
 6. Verdeel het bapao-deeg in 24 gelijke stukken. Houd één stuk apart voor de neus, oren en staartjes.
 7. Vul 23 stukken deeg met de vulling en vorm er bolletjes van.
 8. Maak kleine oortjes en staartjes van een stukje deeg (ca. 1 gram), dip één kant in water en plak ze op de bapao.

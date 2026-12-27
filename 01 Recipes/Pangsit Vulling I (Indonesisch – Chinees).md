@@ -38,7 +38,7 @@ status: processed
 - 1 eetlepel [[olie]]
 - 4 gesnipperde teentjes [[knoflook]]
 - 1 eetlepel [[oestersaus]]
-- 1 eetlepel zoute [[sojasaus]] (kikkoman) of zoete [[sojasaus]] (ketjap manis)
+- 1 eetlepel [[ketjap asin|zoute sojasaus]] (kikkoman) of [[ketjap manis|zoete sojasaus]] (ketjap manis)
 - handje fijn gehakte [[peterselie]]
 - mespuntje [[peper|zwarte peper]]
 

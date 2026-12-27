@@ -45,7 +45,7 @@ status: processed
 - sap van 1/2 [[limoen]]
 - 1/2 theelepel [[mirin]]
 - 1/2 theelepel [[tahin]] (sesampasta)
-- 1 theelepel zoute [[ketjap manis|ketjap]]
+- 1 theelepel [[ketjap asin|zoute ketjap]]
 - 1 theelepel [[rietsuikersiroop]] of suiker
 - 1 eetlepel [[sesamzaad|sesamzaadjes]]
 
@@ -55,7 +55,7 @@ status: processed
 3. Laat de [[wakame]] uitlekken en knijp het een beetje uit zodat het de dressing kan opzuigen.
 4. Snij de [[wakame]] in dunne reepjes.
 5. Meng in een klein schaaltje de [[tahin]], [[mirin]], rietsuikerstroop, sap van een halve [[limoen]] en de sojasaus. Roer goed door totdat alles is opgelost.
-6. Snij de verse [[gember]] zo fijn mogelijk en pers de [[knoflook]]teen uit. Voeg toe aan de dressing.
+6. Snij de verse [[gember]] zo fijn mogelijk en pers de [[knoflook|knoflookteen]] uit. Voeg toe aan de dressing.
 7. Snij de [[rawit]] fijn en voeg toe aan de dressing.
 8. Snij de [[rode ui]] in dunne ringen.
 9. Meng de [[wakame]], [[rode ui]] en dressing goed door elkaar samen met de [[sesamzaad|sesamzaadjes]].

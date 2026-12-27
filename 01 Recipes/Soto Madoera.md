@@ -36,7 +36,7 @@ status: processed
 > Soto Madoera is een geurige en romige Indonesische soep met kip, gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. Het kleine beetje santen brengt het geheel bij elkaar en de kentjoer geeft het gerecht een unieke, zoete smaak. Geserveerd met laksa, taogé, hardgekookte eieren, aardappelen en diverse verse kruiden.
 
 ## Ingrediënten
-- 1 grote vette [[kip]] (geen diepvries[[kip]])
+- 1 grote vette [[kip]] (geen [[kip|diepvrieskip]])
 - 4 hardgekookte [[ei|eieren]]
 - 2 grote gekookte [[aardappel|aardappelen]]
 - 250 gram [[taugé]]
@@ -45,7 +45,7 @@ status: processed
 - 1 grote [[citroen]] in partjes gesneden
 - 10 eetlepels gesnipperde [[ui|uien]]
 - 3 gesnipperde teentjes [[knoflook]]
-- 3 gepofte [[kemirinoten|kemirie]]s
+- 3 gepofte [[kemirinoten|kemiries]]
 - 1 theelepel [[kentjoer]]
 - 3 theelepels [[laos]]
 - 4 blaadjes [[jeruk purut]]
@@ -67,11 +67,11 @@ status: processed
 8. Spoel de [[taugé]] af onder de warmwaterkraan en laat ze uitlekken.
 9. Rangschik al deze apart bereide ingrediënten op kleine schaaltjes.
 10. Bak het restant van de [[ui|uien]] in de [[olie]] bruin en knappend en doe ze ook op een schaaltje, samen met de gehakte [[selderij]] en gehakte [[bieslook]].
-11. Doe de bouillon met de [[kip]]penstukjes op in een terrine.
+11. Doe de bouillon met de [[kip|kippenstukjes]] op in een terrine.
 12. Schik in een kommetje of diep bord een paar stukjes aardappel, een weinig [[taugé]], wat [[laksa]], [[bieslook]] en [[selderij]].
-13. Overgiet dit alles ruim met de bouillon waarin de [[kip]]pestukjes drijven.
-14. Druppel er wat [[citroen]]sap op, plaats een paar partjes ei er bovenop en bestrooi het geheel met gefruite uitjes.
-15. Serveer er gekookte rijst, sambal oelek en [[zout]]e ketjap bij.
+13. Overgiet dit alles ruim met de bouillon waarin de [[kip|kippestukjes]] drijven.
+14. Druppel er wat [[citroensap]] op, plaats een paar partjes ei er bovenop en bestrooi het geheel met gefruite uitjes.
+15. Serveer er gekookte rijst, sambal oelek en zoute ketjap bij.
 
 ## Notities
 

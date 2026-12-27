@@ -39,8 +39,8 @@ tags:
 > Een kleurrijke en smaakvolle orzo salade met gegrilde maïs en courgette, verse kruiden en een frisse limoendressing, afgemaakt met romige geitenkaaskruimels. Perfect als bijgerecht bij de barbecue of voor een picknick.
 
 ## Ingrediënten
-- 3 [[maïs]]kolven
-- 450 g middelgrote [[courgette]]s
+- 3 [[maïskolf|maïskolven]]
+- 450 g middelgrote [[courgette|courgettes]]
 - 60 ml [[olijfolie]]
 - [[zout]] en [[peper]]
 - 225 g [[orzo]] pasta
@@ -54,12 +54,12 @@ tags:
 
 ## Bereiding
 1. Verwarm de grill voor op middelhoog vuur.
-2. Verwijder de bladeren van de [[maïs]]kolven. Snijd de uiteinden van de [[courgette]]s en snijd ze in de lengte in plakken van ongeveer 1,5 cm dik.
+2. Verwijder de bladeren van de [[maïskolf|maïskolven]]. Snijd de uiteinden van de [[courgette|courgettes]] en snijd ze in de lengte in plakken van ongeveer 1,5 cm dik.
 3. Klop [[zout]], [[peper]] en [[olijfolie]] samen tot een mengsel.
-4. Grill de [[maïs]]kolven en [[courgette]]repen, bestrijk ze met de gekruide [[olijfolie]] en keer ze regelmatig om, totdat ze gaar en licht geblakerd zijn. Dit duurt ongeveer 10 minuten voor de [[courgette]] en 15 minuten voor de [[maïs]].
+4. Grill de [[maïskolf|maïskolven]] en [[courgette|courgetterepen]], bestrijk ze met de gekruide [[olijfolie]] en keer ze regelmatig om, totdat ze gaar en licht geblakerd zijn. Dit duurt ongeveer 10 minuten voor de [[courgette]] en 15 minuten voor de [[maïs]].
 5. Zet de [[maïs]] en [[courgette]] opzij om af te koelen.
 6. Kook de [[orzo]] in licht gezouten kokend water tot al dente. Giet af en doe in een grote kom.
-7. Snijd met een scherp mes de [[maïs]]korrels van de kolven en snijd de [[courgette]] in stukken van ongeveer 2,5 cm.
+7. Snijd met een scherp mes de [[maïs|maïskorrels]] van de kolven en snijd de [[courgette]] in stukken van ongeveer 2,5 cm.
 8. Voeg de groenten toe aan de [[orzo]] samen met de verse [[peterselie]], [[munt]] en [[basilicum]] en schep alles goed door elkaar.
 9. Klop de [[limoensap]] met de [[olijfolie|extra vierge olijfolie]], [[zout]] en [[peper]] tot een gladde dressing.
 10. Giet de dressing over de salade en schep alles goed door elkaar. Proef en breng op smaak.

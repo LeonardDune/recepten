@@ -35,7 +35,7 @@ status: processed
 ### Deeg
 - 500 g [[broodmeel]], plus extra om te bestuiven
 - 10 g fijn [[zout|zeezout]]
-- 1 tl gedroogde [[gist]]
+- 1 tl [[instantgist|gedroogde gist]]
 - 50 ml [[olijfolie]] extra vierge, plus extra om in te vetten en te besprenkelen
 - 400 ml water
 
@@ -43,7 +43,7 @@ status: processed
 - 250 g [[spekblokjes]]
 - 1 grote [[ui]], in dikke ringen
 - [[zout]] en versgemalen [[peper|zwarte peper]]
-- 1 flinke bos gemengde kruiden, zoals [[salie]]blaadjes, [[tijm]]blaadjes en gescheurde [[rozemarijn]]takjes
+- 1 flinke bos gemengde kruiden, zoals [[salie|salieblaadjes]], [[tijm|tijmblaadjes]] en gescheurde [[rozemarijn|rozemarijntakjes]]
 
 ### Verder nodig
 - [[bloem]] of [[polenta]], om de bakplaat te bestrooien

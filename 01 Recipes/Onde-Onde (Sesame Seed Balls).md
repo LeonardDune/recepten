@@ -53,10 +53,10 @@ status: processed
 3. Giet de [[mungbonen]] af en doe ze terug in de pan.
 4. Voeg 2 eetlepels [[keukenstroop]], de helft van het [[zout]] en alle [[vanillesuiker]] toe.
 5. Roer alles op laag vuur ongeveer 5 minuten totdat het een dikke pasta vormt. Gebruik eventueel een blender.
-6. Laat de [[mungbonen]]pasta afkoelen.
+6. Laat de [[mungbonen|mungbonenpasta]] afkoelen.
 7. Meng het kleefrijstmeel, de gewone [[bloem]], de rest van het [[zout]] en de [[kokosmelk]] tot een dik en glanzend deeg. Voeg de [[kokosmelk]] beetje bij beetje toe. Voeg indien nodig extra water of [[kokosmelk]] toe.
 8. Vorm balletjes ter grootte van een pingpongbal van het deeg.
-9. Maak een holte in elk balletje en vul het met de afgekoelde [[mungbonen]]pasta.
+9. Maak een holte in elk balletje en vul het met de afgekoelde [[mungbonen|mungbonenpasta]].
 10. Sluit het balletje zoals een dumpling, druk de randen goed dicht en rol het opnieuw tot een bal.
 11. Rol de gevulde balletjes door de [[sesamzaad|sesamzaadjes]].
 12. Verhit [[plantaardige olie]] op middelhoog vuur (niet te heet, anders barsten de balletjes).

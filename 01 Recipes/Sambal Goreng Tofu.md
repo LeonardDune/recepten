@@ -52,7 +52,7 @@ status: processed
 ## Bereiding
 1. Snijd het blok [[tofu]] in plakken van ongeveer 2 cm dik en snijd elke plak in zes stukken.
 2. Los de asem ([[tamarinde]]) samen met [[zout]] op in 4 eetlepels water en zeef dit.
-3. Bestrooi de [[tofu]] met zwarte [[peper]] en marineer de stukken [[tofu]] 1 uur in het [[tamarinde]]water, schep af en toe om.
+3. Bestrooi de [[tofu]] met zwarte [[peper]] en marineer de stukken [[tofu]] 1 uur in het [[tamarinde|tamarindewater]], schep af en toe om.
 4. Laat de [[tofu]] uitlekken en bak de stukken in de [[olie]] goudbruin (ongeveer 5 minuten per portie). Bak ze in kleine porties zodat de [[olie]] niet te veel afkoelt.
 5. Wrijf of blend uien, [[knoflook]], sambal en galangal samen tot een pasta (bumbu).
 6. Bak de bumbu in wat [[olie]] tot de uien zacht zijn.

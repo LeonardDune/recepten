@@ -51,7 +51,7 @@ status: processed
 1. Laat de [[bruine bonen]] uitlekken en bewaar het vocht.
 2. Breng de [[bouillon]] aan de kook samen met het uitgelekte bonenvocht, het [[salamblad]] en de asem (tamarinde).
 3. Voeg de ui, [[knoflook]], sambal trassi, [[laos]] en suiker toe.
-4. Voeg het vlees ([[gehakt]]balletjes) toe en laat een paar minuten sudderen tot gaar.
+4. Voeg het vlees ([[gehaktballetjes]]) toe en laat een paar minuten sudderen tot gaar.
 5. Voeg de [[bruine bonen]] toe en laat alles sudderen totdat de uien zacht zijn (ongeveer 5 minuten).
 6. Serveer met acar ketimun en witte rijst.
 

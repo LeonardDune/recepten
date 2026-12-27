@@ -41,7 +41,7 @@ status: processed
 - 100 gram [[petehbonen]]
 - 1 ei
 - [[olie]] of boter
-- 2 geroosterde [[boter]]hammen of 2 eetlepels paneermeel
+- 2 geroosterde [[witbrood|boterhammen]] of 2 eetlepels paneermeel
 - 4 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes knoflook
 - 1 theelepel peper

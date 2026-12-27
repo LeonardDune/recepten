@@ -38,26 +38,26 @@ tags:
 - 1 middelgrote [[rode ui]], zeer fijn geraspt en uitgeknepen
 - 5 teentjes [[knoflook]], geperst
 - 20 g [[gember]], geraspt
-- 3 [[groene peper|groene chilipeper]]s, zeer fijn gehakt
+- 3 [[groene peper|groene chilipepers]], zeer fijn gehakt
 - 30 g [[koriander|verse koriander]], fijngehakt
-- 15 g [[munt|verse munt]]blaadjes, fijngehakt
+- 15 g [[munt|verse muntblaadjes]], fijngehakt
 - 1½ tl [[djinten|gemalen komijn]]
 - 1 tl [[ketoembar|gemalen koriander]]
 - 1 tl [[chilipoeder]], plus extra om over te strooien
 - ½ tl [[garam masala]]
-- 2 [[eiwit]]ten
+- 2 [[eiwit|eiwitten]]
 - 1 el [[olie]] om mee te bestrijken, plus extra om in te vetten
 - 1 tl [[chaat masala]] (om te serveren)
 - [[chutney]], rauwe uienringen en partjes [[citroen]] (om te serveren)
 - [[yoghurt]] (om te serveren)
-- [[flatbread]]s, glutenvrij indien nodig (optioneel)
+- [[flatbread|flatbreads]], glutenvrij indien nodig (optioneel)
 
 ## Bereiding
-1. Meng het [[rundergehakt]], de [[rode ui]], [[knoflook]], [[gember]], [[groene peper|groene chilipeper]]s, [[koriander|verse koriander]], [[munt|verse munt]], kruiden en 1 tl fijn [[zout]] in een grote kom met je handen tot alles gelijkmatig verdeeld is.
-2. Voeg de [[eiwit]]ten toe en meng voorzichtig tot alles gecombineerd is. Dek af en zet minimaal 3 uur, of bij voorkeur een nacht, in de koelkast om te rusten. Dit is cruciaal: het helpt de [[eiwit]]ten steviger te worden en verdiept de smaken. Een koud mengsel blijft ook beter aan de spiesjes kleven.
+1. Meng het [[rundergehakt]], de [[rode ui]], [[knoflook]], [[gember]], [[groene peper|groene chilipepers]], [[koriander|verse koriander]], [[munt|verse munt]], kruiden en 1 tl fijn [[zout]] in een grote kom met je handen tot alles gelijkmatig verdeeld is.
+2. Voeg de [[eiwit|eiwitten]] toe en meng voorzichtig tot alles gecombineerd is. Dek af en zet minimaal 3 uur, of bij voorkeur een nacht, in de koelkast om te rusten. Dit is cruciaal: het helpt de [[eiwit|eiwitten]] steviger te worden en verdiept de smaken. Een koud mengsel blijft ook beter aan de spiesjes kleven.
 3. Als je bamboespiesjes gebruikt, week ze dan 30 minuten in koud water. Pak met vochtige handen een royale handvol mengsel (ongeveer 80 g) en vorm het stevig rondom een spiesje tot een worstje van 12-15 cm. Druk stevig en gelijkmatig aan zonder gaten. Leg opzij. Herhaal tot al het mengsel op is.
 4. Verhit een grote grillpan op hoog vuur (of gaar boven hete kolen op een barbecue). Bestrijk de kebabs met een beetje [[olie]] en bak 4-5 minuten per kant (eventueel in porties), bestrijk met extra [[olie]] na het omdraaien. De buitenkant moet licht geblakerd zijn en de binnenkant net gaar. Druk niet op de kebabs en laat ze op natuurlijke wijze kleuren.
-5. Leg de kebabs op een serveerschaal en strooi de [[chaat masala]] erover. Schuif het vlees van de spiesjes en voeg [[chutney]], rauwe uienringen en partjes [[citroen]] toe, plus een snufje [[chilipoeder]]. Serveer met [[yoghurt]] en [[flatbread]]s.
+5. Leg de kebabs op een serveerschaal en strooi de [[chaat masala]] erover. Schuif het vlees van de spiesjes en voeg [[chutney]], rauwe uienringen en partjes [[citroen]] toe, plus een snufje [[chilipoeder]]. Serveer met [[yoghurt]] en [[flatbread|flatbreads]].
 
 ## Notities
 

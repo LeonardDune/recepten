@@ -36,27 +36,27 @@ tags:
 > Een klassiek en eenvoudig Indonesisch recept van Beb Vuyk voor sambal goreng kip. De kip wordt gemarineerd in tamarinde, waarna het wordt gesauteerd met een aromatische bumbu van ui, knoflook, sambal en specerijen zoals komijn en koriander. Het gerecht is licht vochtig en vol van smaak.
 
 ## Ingrediënten
-- 500 gram [[kip]]penvleugels of restjes rauwe [[kip]]
+- 500 gram [[kip|kippenvleugels]] of restjes rauwe [[kip]]
 - 4 eetlepels gehakte ui
 - 1 teentje gehakte [[knoflook]]
 - 1/2 theelepel [[sambal oelek]]
 - 1 theelepel [[laos]] (laos)
-- 2 theelepels gemalen [[gember]]
-- 1 theelepel [[koriander]]poeder (ketumbar)
-- 1/2 theelepel [[djinten|komijn]]poeder (djinten)
+- 2 theelepels [[gemberpoeder|gemalen gember]]
+- 1 theelepel [[ketoembar|korianderpoeder]] (ketumbar)
+- 1/2 theelepel [[djinten|komijnpoeder]] (djinten)
 - 1 stengel sereh ([[sereh|citroengras]])
-- asem ([[tamarinde]]pasta) ter grootte van een walnoot
+- asem ([[tamarinde|tamarindepasta]]) ter grootte van een walnoot
 - 4 eetlepels [[olie]]
 - sap van een halve [[citroen]]
 - [[zout]]
 - scheutje water
 
 ## Bereiding
-1. Meng 1 eetlepel [[tamarinde]]pasta met 3-4 eetlepels water en een snufje [[zout]].
-2. Wrijf de [[kip]]stukken goed in met het [[tamarinde]]mengsel en laat ze minimaal 1 uur marineren in de koelkast.
-3. Maal of meng de ui, [[knoflook]], sambal, [[laos]], [[gember]], [[koriander]]poeder en [[djinten|komijn]]poeder samen tot een bumbu (kruidenpasta).
+1. Meng 1 eetlepel [[tamarinde|tamarindepasta]] met 3-4 eetlepels water en een snufje [[zout]].
+2. Wrijf de [[kip|kipstukken]] goed in met het [[tamarinde|tamarindemengsel]] en laat ze minimaal 1 uur marineren in de koelkast.
+3. Maal of meng de ui, [[knoflook]], sambal, [[laos]], [[gember]], [[ketoembar|korianderpoeder]] en [[djinten|komijnpoeder]] samen tot een bumbu (kruidenpasta).
 4. Breek de sereh ([[sereh|citroengras]]) doormidden en kneus het een paar keer met een stamper zodat het zijn smaak vrijgeeft.
-5. Bak de [[kip]]stukken in de [[olie]] op middelhoog vuur gedurende ongeveer 5 minuten lichtbruin.
+5. Bak de [[kip|kipstukken]] in de [[olie]] op middelhoog vuur gedurende ongeveer 5 minuten lichtbruin.
 6. Schuif de [[kip]] opzij en bak de bumbu in het midden van de pan tot de uien geel zijn.
 7. Meng de bumbu met de [[kip]].
 8. Voeg een scheutje water en het sap van een halve [[citroen]] toe, en leg de sereh erbij.

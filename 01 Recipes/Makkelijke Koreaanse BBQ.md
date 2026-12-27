@@ -45,7 +45,7 @@ status: processed
 - 1 grote ui
 - 2 theelepels [[gochujang]] (Koreaanse chilipasta)
 - 4 tenen [[knoflook]]
-- 5 eetlepels zoute [[ketjap manis|ketjap]] (bijv. Kikkoman minder zoute versie)
+- 5 eetlepels [[ketjap asin|zoute ketjap]] (bijv. Kikkoman minder zoute versie)
 - 5 theelepels [[sesamolie]]
 - 1 eetlepel [[suiker]]
 - 1 grote krop [[botersla]]
@@ -62,7 +62,7 @@ status: processed
 6. Laat het vlees ongeveer een half uur marineren.
 7. Maak de BBQ ondertussen aan.
 8. Dep de vleesreepjes even droog met keukenpapier zodat ze niet te nat zijn.
-9. Rooster het vlees op de BBQ en laat het dicht schroeien; zet de gril telkens wat lager zodat de [[peer]] en [[suiker]]s in de marinade karameliseren.
+9. Rooster het vlees op de BBQ en laat het dicht schroeien; zet de gril telkens wat lager zodat de [[peer]] en [[suiker|suikers]] in de marinade karameliseren.
 10. Rol het geroosterde vlees samen met wat [[sushirijst]] in een blaadje [[botersla]] en doop in [[hoisinsaus]] of miso-mayonaise.
 
 ## Notities

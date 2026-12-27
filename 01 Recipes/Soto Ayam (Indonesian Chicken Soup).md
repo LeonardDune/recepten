@@ -45,7 +45,7 @@ tags:
 - 1 grote [[citroen]], in partjes gesneden
 - 10 eetlepels gehakte uien
 - 3 gehakte teentjes [[knoflook]]
-- 100 gram [[gember]]wortel
+- 100 gram [[gember|gemberwortel]]
 - 1 theelepel [[kurkuma]]
 - 3 theelepels [[laos]]
 - 1/2 theelepel [[peperkorrels]]
@@ -70,7 +70,7 @@ tags:
 9. Bak de rest van de uien in de [[olie]] goudbruin en knapperig.
 10. Snijd de gepelde [[ei|eieren]] in partjes.
 11. Schik alle ingrediënten in kleine schaaltjes; doe hetzelfde met de gehakte [[bieslook]].
-12. Giet de Indonesische [[kip]]pensoep in een terrine.
+12. Giet de Indonesische kippensoep in een terrine.
 13. Serveer door in een grote soepkom een beetje van alles te doen, eventueel sambal of kecap ([[sojasaus]]) toe te voegen en de dampend hete soep erover te gieten.
 
 ## Notities

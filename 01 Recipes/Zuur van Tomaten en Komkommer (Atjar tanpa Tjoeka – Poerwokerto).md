@@ -49,7 +49,7 @@ status: processed
 - 5 [[sjalot|sjalotten]] (niet te vervangen door grote uien)
 - 2 gesnipperde teentjes [[knoflook]]
 - 2 theelepels [[kurkuma|koenjit]]
-- 5 [[lombok]]s (Spaanse pepers)
+- 5 [[lombok|lomboks]] (Spaanse pepers)
 - 4 theelepels [[suiker]]
 - [[peper]] naar smaak
 - [[zout]] naar smaak
@@ -58,13 +58,13 @@ status: processed
 1. Schil de [[komkommer]], halveer haar in de lengte en verwijder het zaad met een theelepel.
 2. Snijd de [[komkommer]] in stukjes.
 3. Schil de [[sjalot|sjalotten]] en snijd ze in tweeën.
-4. Verwijder de pitten uit de [[lombok]]s en snijd ze in de lengte in dunne repen van ongeveer 2 cm.
+4. Verwijder de pitten uit de [[lombok|lomboks]] en snijd ze in de lengte in dunne repen van ongeveer 2 cm.
 5. Was de [[tomaat|tomaten]] en snijd ze in vieren.
 6. Wrijf [[knoflook]], [[kurkuma|koenjit]], [[suiker]], [[peper]] en [[zout]] met elkaar fijn in een vijzel tot een gladde kruidenpasta.
 7. Fruit de kruidenbrij in de [[olie]] op een klein pitje.
 8. Voeg de [[sjalot|sjalotten]] en de [[lombok]] toe en fruit die ook even mee. De [[sjalot|sjalotten]] mogen niet uiteen vallen.
 9. Voeg daarna de [[komkommer]] en de [[tomaat|tomaten]] bij en schep de massa goed om en om zodat de boemboe overal aanplakt.
-10. Doe er het [[citroen]]sap bij en breng het gerecht aan de kook.
+10. Doe er het [[citroensap]] bij en breng het gerecht aan de kook.
 11. Schep nog een keer door en dien direct op, nog warm.
 
 ## Notities

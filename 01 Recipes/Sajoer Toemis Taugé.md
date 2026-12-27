@@ -51,7 +51,7 @@ status: processed
 2. Wrijf uien, [[knoflook]], sambal, [[laos]] en [[gemberpoeder]] samen tot een brij (boemboe) en bak die in de [[olie]] tot de uien geel zijn.
 3. Voeg met een handvol tegelijk de [[taugé]] toe en bak die 1 minuut mee.
 4. Doe er daarna het in warm water opgeloste [[bouillonblokje]] bij en laat dit alles aan de kook komen.
-5. Draai daarna onmiddellijk het vuur uit en roer er de [[selderij]], [[citroen]]sap en [[ketjap manis|ketjap]] doorheen.
+5. Draai daarna onmiddellijk het vuur uit en roer er de [[selderij]], [[citroensap]] en [[ketjap manis|ketjap]] doorheen.
 
 ## Notities
 

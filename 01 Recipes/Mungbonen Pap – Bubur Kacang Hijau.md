@@ -50,7 +50,7 @@ status: processed
 ## Bereiding
 1. Week de [[mungbonen]] 12 uur in [[water]]. Ze worden een stuk groter na het weken.
 2. Schil de [[gember|gemberwortel]] en leg de [[pandanblad|pandanbladeren]] klaar. Leg een losse knoop in 3 [[pandanblad|pandanbladeren]] zodat ze goed tussen de boontjes blijven liggen.
-3. Doe de geweekte bonen in een pan en voeg 350 ml [[water]] toe (gebruik het week[[water]] aangevuld tot 350 ml).
+3. Doe de geweekte bonen in een pan en voeg 350 ml [[water]] toe (gebruik het [[water|weekwater]] aangevuld tot 350 ml).
 4. Voeg de [[gember|gemberwortel]], 3 [[pandanblad|pandanbladeren]], [[javaanse suiker|gula jawa]], gewone [[suiker]] en het [[zout]] toe aan de pan.
 5. Breng de bonen aan de kook, zet het vuur laag en laat rustig sudderen. Roer elke 10 minuten om zodat de pap niet aan de bodem plakt.
 6. Verwarm ondertussen de [[kokosmelk]] met een half kopje [[water]], 2 [[pandanblad|pandanbladeren]] en een mespuntje [[zout]]. Breng aan de kook, roer om, zet het gas uit en leg de deksel erop zodat de [[pandanblad|pandanbladeren]] smaak kunnen afgeven.

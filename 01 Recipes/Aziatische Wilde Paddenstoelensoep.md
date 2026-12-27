@@ -35,9 +35,9 @@ tags:
 > Een aromatische Aziatische wilde paddenstoelensoep met kokosmelk, verse gember, laos, citroengras en Aziatische basilicum. De kokosmelk geeft de soep een romige, volle smaak. Geserveerd met noodles of rijst, knapperige paksoi en optioneel gehaktballetjes.
 
 ## Ingrediënten
-- 300-400 gram sponszwam / wilde [[paddenstoel|paddenstoelen]]
+- 300-400 gram sponszwam / [[wilde paddenstoelen]]
 - 250 milliliter [[kokosmelk]]
-- 1 grote hand Aziatische [[basilicum]]
+- 1 grote hand [[thaise basilicum|Aziatische basilicum]]
 - 1 grote [[ui]]
 - 3 tenen [[knoflook]]
 - 1 theelepel [[citroensap]]
@@ -69,7 +69,7 @@ tags:
 8. Zet het gas uit en laat de soep goed trekken.
 9. Warm de soep weer op en voeg de [[paddenstoelenbouillonblokje|paddenstoelenbouillonblokjes]] toe.
 10. Giet de [[kokosmelk]] erbij en proef of er nog [[zout]] nodig is.
-11. Snij de Aziatische [[basilicum]] grof en voeg toe aan de soep.
+11. Snij de [[thaise basilicum|Aziatische basilicum]] grof en voeg toe aan de soep.
 12. Maak soepgehaktballetjes: breng het [[gehakt]] op smaak met [[peper]], [[zout]], verse [[gember]] en een theelepel [[sesamolie]] en vorm balletjes.
 13. Kook de [[noedels]] volgens de verpakking en spoel koud af.
 14. Was en snij de [[paksoi]] in grove stukken en roerbak in wat [[olie]] met [[knoflook]] en [[zout]] tot knapperig.

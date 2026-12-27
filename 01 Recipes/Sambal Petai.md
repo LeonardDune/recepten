@@ -50,7 +50,7 @@ status: processed
 
 ## Bereiding
 1. Voeg de [[chilipeper|chilipepers]], [[knoflook]] en uien in een kom en blend tot een gladde massa. Houd je gezicht weg van de damp tijdens het blenden.
-2. Voeg het [[laos]]poeder toe aan het gemixte mengsel en roer door.
+2. Voeg het [[laos|laospoeder]] toe aan het gemixte mengsel en roer door.
 3. Snijd de [[terasi]] in kleinere stukjes zodat het goed oplost in de wok.
 4. Verhit twee eetlepels [[plantaardige olie]] in de wok en voeg het chilimengsel samen met de [[terasi]] toe.
 5. Roerbak de sambal goed en blijf roeren. Na een paar minuten verdampt een deel van het vocht.

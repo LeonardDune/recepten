@@ -40,7 +40,7 @@ status: processed
 - 150 ml [[citroensap]]
 - 135 gram [[suiker]] (voor lemon curd)
 - 200 gram [[bloem]]
-- 100 gram onge[[zout]]en roomboter (voor deeg)
+- 100 gram ongezouten roomboter (voor deeg)
 - 1/2 theelepel zout
 - 2-3 eiwitten
 - 100 gram suiker (voor meringue)

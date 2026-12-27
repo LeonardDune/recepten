@@ -37,7 +37,7 @@ tags:
 
 ## Ingrediënten
 - 60 ml [[olijfolie]]
-- 2 [[knoflook]]teentjes, fijngehakt
+- 2 [[knoflook|knoflookteentjes]], fijngehakt
 - 720-960 ml verse gewassen [[rucola]] (ongeveer 2 bossen)
 - [[zout]] en peper naar smaak
 - snufje [[chilivlokken|rode pepervlokken]]
@@ -53,7 +53,7 @@ tags:
 2. Voeg de geraspte [[parmezaanse kaas]], [[zout]], [[peper]] en [[chilivlokken|rode pepervlokken]] toe en pulseer kort.
 3. Voeg de [[kippenbouillon]] er beetje bij beetje (een paar eetlepels tegelijk) aan toe en maal tot de saus dik en gebonden is. Je hebt waarschijnlijk niet alle bouillon nodig.
 4. Kook de pasta al dente volgens de verpakking. Giet af en bewaar een klein beetje van het kookwater in een kopje.
-5. Doe de hete pasta terug in de pan en voeg de [[rucola]]pesto, de [[kerstomaatjes]] en de resterende [[pijnboompitten]] toe.
+5. Doe de hete pasta terug in de pan en voeg de [[rucola|rucolapesto]], de [[kerstomaatjes]] en de resterende [[pijnboompitten]] toe.
 6. Verwarm kort op middelhoog vuur en meng alles goed door elkaar. Voeg een klein beetje van het bewaarde kookwater toe als de pasta te droog lijkt.
 7. Serveer direct, eventueel bestrooid met geschaafde of geraspte [[parmezaanse kaas]].
 

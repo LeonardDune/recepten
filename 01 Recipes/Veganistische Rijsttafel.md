@@ -35,7 +35,7 @@ status: processed
 - [[kokosrasp|kokos]]
 - [[kruiden]] voor boemboe
 - [[tomaat|tomaten]]
-- Aziatische [[basilicum]]
+- [[thaise basilicum|Aziatische basilicum]]
 - [[rijst]]
 - [[kurkuma|koenjit]] (kurkuma)
 - groenten voor gado gado
@@ -53,23 +53,23 @@ status: processed
 - spekkoek (gekocht)
 
 ## Bereiding
-1. Stel het menu samen met aandacht voor kleur en smaak: wit ([[rijst]] of [[tofu|tahoe]]), zwart (smoren met [[ketjap manis|ketjap]]), geel (nasi kuning of [[kokosrasp|kokos]]gerecht met [[kurkuma|koenjit]]), rood (sambal goreng of sambal), groen (gerecht met groene [[groenten]]).
+1. Stel het menu samen met aandacht voor kleur en smaak: wit ([[rijst]] of [[tofu|tahoe]]), zwart (smoren met [[ketjap manis|ketjap]]), geel (nasi kuning of kokosgerecht met [[kurkuma|koenjit]]), rood (sambal goreng of sambal), groen (gerecht met groene [[groenten]]).
 2. Vervang trassi door [[taotjo]] voor een gefermenteerde umami-smaak in veganistische recepten.
 3. Bereid de Oesih van [[tempeh]] als basisgerecht: kruidige boemboe met [[kokosrasp|kokos]] en [[tempeh]].
-4. Maak de Lalab van tomaat: romige [[tomaat|tomaten]] overgoten met zoet-zure [[ketjap manis|ketjap]]saus.
-5. Bereid de Tjarantjam salade: typisch Indische salade met Aziatische [[basilicum]].
-6. Kook de Nasi kuning: Indische gele feest[[rijst]] met [[kurkuma|koenjit]].
+4. Maak de Lalab van tomaat: romige [[tomaat|tomaten]] overgoten met zoet-zure [[ketjap manis|ketjapsaus]].
+5. Bereid de Tjarantjam salade: typisch Indische salade met [[thaise basilicum|Aziatische basilicum]].
+6. Kook de Nasi kuning: Indische gele [[rijst|feestrijst]] met [[kurkuma|koenjit]].
 7. Maak de Gado gado: geblancheerde [[groenten]] overgoten met kruidige [[pindasaus]].
 8. Bak de [[tofu|tahoe]] goreng: knapperig gebakken [[tofu|tahoe]] in een jasje van [[rijstmeel]].
-9. Bereid de Roedjak manis: Indische vruchtensalade in pittige [[ketjap manis|ketjap]]saus.
+9. Bereid de Roedjak manis: Indische vruchtensalade in pittige [[ketjap manis|ketjapsaus]].
 10. Maak de Atjar: knapperige [[groenten]] in zuur.
 11. Rooster de Serundeng: [[kokosrasp|kokosschaafsel]] met 8 [[kruiden]].
 12. Bereid de [[pindasaus]] voor over de gado gado.
 13. Maak de Sambal Boet: milde sambal.
 14. Bereid de Sambal manis: iets pittigere sambal met Javaanse suiker.
 15. Maak de Klepon: [[rijstmeel]] balletjes gevuld met [[javaanse suiker|gula jawa]].
-16. Bak de Wingko babat: plakkerige cake van [[plak[[rijst]]meel]].
-17. Frituur de [[emping]] en [[cassave]] krupuk.
+16. Bak de Wingko babat: plakkerige cake van [[kleefrijstmeel|plakrijstmeel]].
+17. Frituur de [[emping]] en [[cassave krupuk]].
 18. Optioneel voor vegetariërs: maak een Indische omelet met [[kokosrasp|kokos]].
 19. Koop de [[spekkoek]] bij een betrouwbare toko; controleer op smeuïgheid en rijke smaak.
 

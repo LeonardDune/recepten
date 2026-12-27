@@ -35,7 +35,7 @@ status: processed
 
 ## Ingrediënten
 - 400 ml [[kokosmelk]]
-- 400 gram witte [[basterdsuiker]]
+- 400 gram [[witte basterdsuiker]]
 - 250 gram [[kleefrijstmeel]] (kleefrijstmeel)
 - 100 gram [[kokosrasp|geraspte kokos]]
 - 50 gram volle [[boter]]

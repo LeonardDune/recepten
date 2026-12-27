@@ -48,7 +48,7 @@ status: processed
 - 1 tl zout
 - ½ tl [[suiker]]
 - ½ tl [[peper|gemalen peper]]
-- 1 el lichte [[sojasaus]]
+- 1 el [[lichte sojasaus]]
 - 1 el [[sesamolie|geroosterde sesamolie]] (optioneel)
 
 ## Bereiding
@@ -57,9 +57,9 @@ status: processed
 2. Voeg een kleine hoeveelheid [[sesamolie]] toe aan een droge pan en verdeel de kip erin.
 3. Bak op middelhoog vuur. In het begin komt er veel vocht vrij — blijf bakken tot het vocht verdampt is.
 4. Voeg de [[shaoxing rijstwijn]] toe en laat verdampen.
-5. Voeg de [[gember]]plakjes toe en bak nog 10 minuten op middelhoog vuur.
+5. Voeg de [[gember|gemberplakjes]] toe en bak nog 10 minuten op middelhoog vuur.
 6. Als er veel olie in de pan zit, giet die dan af. Bewaar de olie voor noodles of salades.
-7. Zet het vuur laag en voeg [[gedroogde chilipepers]], [[sichuan peperkorrels]], [[knoflook]]plakjes, zout, [[sojasaus]] en [[suiker]] toe.
+7. Zet het vuur laag en voeg [[gedroogde chilipepers]], [[sichuan peperkorrels]], [[knoflook|knoflookplakjes]], zout, [[sojasaus]] en [[suiker]] toe.
 8. Blijf bakken en draai de kip regelmatig om tot hij lichtgoudbruin en knapperig is, nog circa 5 minuten.
 9. Voeg optioneel de [[sesamolie|geroosterde sesamolie]] toe en serveer direct.
 

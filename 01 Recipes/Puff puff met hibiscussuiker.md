@@ -38,7 +38,7 @@ status: processed
 - 1/8 theelepel [[nootmuskaat]]
 - 180 ml warm [[water]]
 - [[olie]], om in te frituren
-- 50 gram [[suiker]] (voor hibiscus[[suiker]])
+- 50 gram [[suiker]] (voor hibiscussuiker)
 - 5 gram [[hibiscusbloemen]]
 
 ## Bereiding
@@ -49,8 +49,8 @@ status: processed
 5. Schep met een lepel of ijsschep de puff puff in de [[olie]]. Je kunt ook je handen gebruiken volgens traditionele wijze. Let op de spetterende hete [[olie]].
 6. Frituur de deegballetjes 3 tot 5 minuten tot ze rondom goudbruin zijn. Ze draaien vanzelf om, maar houd ze in de gaten en draai ze zelf indien nodig.
 7. Laat de deegballetjes uitlekken op keukenpapier.
-8. Maak ondertussen de hibiscus[[suiker]]: maal de [[hibiscus[[bloem]]en]] fijn en voeg de [[suiker]] toe. Meng tot een fijn mengsel, het beste in een keukenmachine.
-9. Bestrooi de puff puff met de hibiscus[[suiker]] en schud goed, zodat alle deegballetjes zijn bedekt.
+8. Maak ondertussen de hibiscussuiker: maal de [[hibiscusbloemen]] fijn en voeg de [[suiker]] toe. Meng tot een fijn mengsel, het beste in een keukenmachine.
+9. Bestrooi de puff puff met de hibiscussuiker en schud goed, zodat alle deegballetjes zijn bedekt.
 10. Serveer terwijl ze nog warm zijn of afgekoeld.
 
 ## Notities

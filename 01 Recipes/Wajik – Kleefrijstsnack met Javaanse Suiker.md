@@ -40,14 +40,14 @@ status: processed
 - 500 gram [[javaanse suiker|gula jawa]]
 - 300 ml [[kokosmelk]]
 - 100 gram [[santen]] (half blok)
-- 3 [[pandanblad]]eren
+- 3 [[pandanblad|pandanbladeren]]
 - 1 [[sereh|citroengras]]
 - 1 theelepel [[zout]]
 
 ## Bereiding
 1. Week de ketanrijst minstens 3 uur in water.
 2. Was de rijst 3 keer voorzichtig totdat het water doorzichtig is.
-3. Stoom de rijst in een rijststomer met twee [[pandanblad]]eren gedurende 35 minuten. Schep na 20 minuten de rijst rustig om.
+3. Stoom de rijst in een rijststomer met twee [[pandanblad|pandanbladeren]] gedurende 35 minuten. Schep na 20 minuten de rijst rustig om.
 4. Smelt de [[javaanse suiker|gula jawa]] in 1/4 liter water op zacht vuur tot een suikersiroop.
 5. Verwarm de [[kokosmelk]] met de [[santen]], 1 [[pandanblad]], gekneusd [[sereh|citroengras]] en [[zout]] tot net onder het kookpunt totdat de [[santen]] is gesmolten. Zet het vuur uit en laat de smaken intrekken.
 6. Doe de gestoomde rijst in een grote wok. Verwijder de kruiden uit de kokossaus en voeg de kokossaus en suikersiroop toe aan de rijst. Roer alles goed door.

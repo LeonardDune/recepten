@@ -52,10 +52,10 @@ tags:
 ## Bereiding
 1. Snijd het vlees schuin in plakken van 2-3 cm dikte.
 2. Doe de stukken vlees in een pan en zet net onder water. Voeg de helft van het [[zout]] toe.
-3. Voeg 2 gesneden [[ui|uien]], 2 fijngevijzelde [[knoflook]]teentjes, 1 theelepel [[tamarinde]], 4 cm [[gember|gemberwortel]] (doormidden), 5 [[salamblad|salamblaadjes]], 1 hele [[rode peper]], 1/2 theelepel [[laos|laospoeder]] en 1/2 theelepel [[ketoembar]] toe.
+3. Voeg 2 gesneden [[ui|uien]], 2 fijngevijzelde [[knoflook|knoflookteentjes]], 1 theelepel [[tamarinde]], 4 cm [[gember|gemberwortel]] (doormidden), 5 [[salamblad|salamblaadjes]], 1 hele [[rode peper]], 1/2 theelepel [[laos|laospoeder]] en 1/2 theelepel [[ketoembar]] toe.
 4. Breng aan de kook en laat met deksel 1,5 tot 2 uur zachtjes sudderen.
 5. Maak ondertussen de saus: snijd 2 [[ui|uien]] met de vezelrichting mee in halve maandjes.
-6. Vijzel de helft van de gesneden [[ui|uien]] samen met 2 [[knoflook]]teentjes en 1 [[rode peper]] fijn. Voeg de rest van het [[zout]] toe tijdens het vijzelen.
+6. Vijzel de helft van de gesneden [[ui|uien]] samen met 2 [[knoflook|knoflookteentjes]] en 1 [[rode peper]] fijn. Voeg de rest van het [[zout]] toe tijdens het vijzelen.
 7. Ontvel de [[tomaat|tomaten]] door er heet water over te schenken, 1 minuut te laten staan en het velletje los te trekken.
 8. Fruit de inhoud van de vijzel in [[zonnebloemolie]] totdat de uitjes geel kleuren.
 9. Voeg de rest van de [[ui|uien]], de [[salamblad|salamblaadjes]], de kruidenpoeders en de [[javaanse suiker|gula jawa]] toe. Laat zachtjes smelten.

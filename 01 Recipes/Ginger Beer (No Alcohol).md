@@ -37,14 +37,14 @@ status: processed
 ## Ingrediënten
 - 100 gram verse [[gember]]
 - 100 gram [[suiker]]
-- 1/2 theelepel instant [[gist]]
+- 1/2 theelepel [[instantgist|instant gist]]
 - 1/2 uitgeperste [[limoen]]
 - 1 liter [[water]]
 
 ## Bereiding
 1. Rasp de [[gember]] fijn zodat de stukjes door de opening van de fles passen. Schil de [[gember]] niet, maar spoel hem goed af. Prik een vork er schuin in als handvat om makkelijk te raspen.
 2. Kook een kopje [[water]] en los de 100 gram [[suiker]] erin op. Laat afkoelen.
-3. Doe de geraspte [[gember]] in de plastic fles. Voeg het [[suiker]][[water]] en het [[limoen]]sap toe via een trechter.
+3. Doe de geraspte [[gember]] in de plastic fles. Voeg het [[suiker|suikerwater]] en het [[limoensap]] toe via een trechter.
 4. Schud de fles en voeg 1/2 theelepel [[gist]] toe.
 5. Vul de fles met [[water]], maar laat ruimte over aan de bovenkant zodat het koolzuurgas van de [[gist]] kan ontsnappen.
 6. Laat de fles 24 uur op een warme plek staan. Ontlucht de fles af en toe voorzichtig door de dop heel langzaam te openen.

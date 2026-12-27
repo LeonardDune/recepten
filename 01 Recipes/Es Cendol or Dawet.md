@@ -64,17 +64,17 @@ tags:
 - ice cubes
 
 ## Bereiding
-1. Bereid een grote pan met ijs[[water]] voor door twee handen vol [[ijsblokjes]] toe te voegen.
-2. Verwarm de [[kokosmelk]] met een beetje [[water]] op laag vuur. Voeg eventueel [[pandanblad]]en toe. Niet laten koken.
+1. Bereid een grote pan met [[water|ijswater]] voor door twee handen vol [[ijsblokjes]] toe te voegen.
+2. Verwarm de [[kokosmelk]] met een beetje [[water]] op laag vuur. Voeg eventueel [[pandanblad|pandanbladen]] toe. Niet laten koken.
 3. Smelt de [[javaanse suiker|gula jawa]] met een beetje [[water]] tot een dunne siroop.
 4. Meng [[zout]] en [[suiker]] met de bloem(soorten) in een pan.
 5. Roer een eetlepel [[pandanextract]] door het [[water]] en voeg dit toe aan het bloemmengsel.
 6. Verhit het mengsel op middelhoog vuur en blijf roeren totdat het dik wordt en gaat glanzen en langzaam van de lepel druipt.
-7. Plaats een zeef of schuimspaan boven de pan met ijs[[water]] en giet het warme mengsel op de zeef.
-8. Druk het mengsel met een lepel of spatel door de zeef zodat groene vermicelli in het ijs[[water]] valt en direct stolt.
+7. Plaats een zeef of schuimspaan boven de pan met [[water|ijswater]] en giet het warme mengsel op de zeef.
+8. Druk het mengsel met een lepel of spatel door de zeef zodat groene vermicelli in het [[water|ijswater]] valt en direct stolt.
 9. Bewaar de pandan vermicelli in de koelkast (niet in het [[water]], anders verliest het de groene kleur).
-10. Vul een cocktailglas voor een derde met cendol en wat cendol[[water]] en een paar [[ijsblokjes]].
-11. Vul het glas met [[kokosmelk]] en giet de palm[[suiker]]siroop in het midden.
+10. Vul een cocktailglas voor een derde met cendol en wat cendolwater en een paar [[ijsblokjes]].
+11. Vul het glas met [[kokosmelk]] en giet de [[javaanse suiker|palmsuikersiroop]] in het midden.
 12. Meng de lagen voor het serveren en eet direct.
 
 ## Notities

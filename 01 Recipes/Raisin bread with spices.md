@@ -40,14 +40,14 @@ status: processed
 - 1 volle hand [[cranberry's]]
 - 20 gram ongezouten [[boter]]
 - 4 gram [[zout]]
-- 7 gram droge [[gist]]
+- 7 gram [[instantgist|droge gist]]
 - 320 ml lauwwarm [[water]]
-- 1 theelepel [[kaneel]]poeder
-- 1 theelepel [[kardemom]]poeder
-- 1/2 theelepel [[anijs]]poeder
-- 1/2 theelepel [[piment|pimento]]poeder
-- 1/2 theelepel [[gember]]poeder
-- 1/2 theelepel [[kruidnagel]]poeder
+- 1 theelepel [[kaneel|kaneelpoeder]]
+- 1 theelepel [[kardemom|kardemompoeder]]
+- 1/2 theelepel [[anijs|anijspoeder]]
+- 1/2 theelepel [[piment|pimentopoeder]]
+- 1/2 theelepel [[gemberpoeder]]
+- 1/2 theelepel [[kruidnagelpoeder]]
 
 ## Bereiding
 1. Week de [[rozijnen]] en [[cranberry's]] 15 minuten in [[water]] en spoel ze daarna goed af. Dep ze droog met keukenpapier, maar ze hoeven niet volledig droog te zijn.

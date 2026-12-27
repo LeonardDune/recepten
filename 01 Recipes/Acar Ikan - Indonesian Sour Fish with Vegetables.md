@@ -39,7 +39,7 @@ tags:
 - 200 gram [[rode ui|rode uien]]
 - 3 teentjes [[knoflook]]
 - 5 cm verse [[gember]]
-- 2 cm verse [[kentjoer]] (of 1/2 theelepel [[kentjoer|kencur]]poeder)
+- 2 cm verse [[kentjoer]] (of 1/2 theelepel [[kentjoer|kencurpoeder]])
 - 4-5 blaadjes [[jeruk purut]] (kaffir limoenblad)
 - 4 [[kemirinoten]] (kaarsnoten)
 - 1 theelepel kunjit ([[kurkuma]])
@@ -47,7 +47,7 @@ tags:
 - 2 stengels [[sereh|citroengras]] (sereh)
 - 1/2 [[komkommer]]
 - 2 [[tomaat|tomaten]]
-- 2 [[chilipeper]]s
+- 2 [[chilipeper|chilipepers]]
 - 1 theelepel [[zout]]
 - 10 gram [[tamarinde|asem]] (tamarinde) uit een pot
 - [[frituurolie]]
@@ -59,7 +59,7 @@ tags:
 4. Verwijder het meeste olie uit de pan en laat een laagje van 2 eetlepels over.
 5. Bak de [[jeruk purut]] (kaffir limoenblaadjes) kort in de olie.
 6. Voeg de bumbu toe en sauteer deze op middelhoog vuur.
-7. Snijd de [[komkommer]] in reepjes (met schil), de overige uien in grove plakken, de [[chilipeper]]s in ringen en de [[tomaat|tomaten]] in vieren.
+7. Snijd de [[komkommer]] in reepjes (met schil), de overige uien in grove plakken, de [[chilipeper|chilipepers]] in ringen en de [[tomaat|tomaten]] in vieren.
 8. Voeg uien, [[komkommer]], pepers en [[tomaat|tomaten]] toe aan de pan.
 9. Sla de serehstengels plat, snijd ze in drieën en voeg toe aan de pan.
 10. Roer goed door en voeg 100 ml water toe.

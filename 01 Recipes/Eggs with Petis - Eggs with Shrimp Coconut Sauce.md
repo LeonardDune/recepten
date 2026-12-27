@@ -54,8 +54,8 @@ tags:
 ## Bereiding
 1. Kook de [[ei|eieren]] 3,5 minuten en pel ze.
 2. Snijd de uien, [[knoflook]] en chilipepers in grote stukken en voeg dit samen met de galangal, [[javaanse suiker]], petis en trassi toe aan een blender of staafmixer en maal tot een pasta.
-3. Verhit 2 eetlepels [[olie]] in een pan en bak het kruidenmengsel samen met de [[sereh]]-stengel tot de uien geel worden.
-4. Giet de kokosmelk en het [[water]] erbij en voeg de [[salamblad]]en toe.
+3. Verhit 2 eetlepels [[olie]] in een pan en bak het kruidenmengsel samen met de [[sereh|sereh-stengel]] tot de uien geel worden.
+4. Giet de kokosmelk en het [[water]] erbij en voeg de [[salamblad|salambladen]] toe.
 5. Breng het geheel aan de kook en leg de [[ei|eieren]] voorzichtig in de saus.
 6. Laat alles ongeveer 8-10 minuten sudderen totdat de saus indikt.
 7. Verdeel wat [[lamsoor]] over de bovenkant en besprenkel met het sap van de jeruk of gewone [[citroen]] vlak voor het serveren.

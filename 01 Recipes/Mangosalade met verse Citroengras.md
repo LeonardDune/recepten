@@ -48,7 +48,7 @@ status: processed
 - 1 theelepel [[sesamolie]]
 - 1 theelepel [[vissaus]]
 - 1 eetlepel [[rijstazijn]]
-- 1 eetlepel zoute [[sojasaus]]
+- 1 eetlepel [[ketjap asin|zoute sojasaus]]
 - 1 eetlepel [[bruine basterdsuiker|bruine suiker]]
 
 ## Bereiding

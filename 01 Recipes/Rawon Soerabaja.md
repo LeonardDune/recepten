@@ -40,7 +40,7 @@ status: processed
 - 3 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[terasi]] (geen rauwe)
-- 3 [[kloewak]]noten
+- 3 [[kloewak|kloewaknoten]]
 - 2 theelepels [[ketoembar]]
 - 1 theelepel [[kurkuma|koenjit]]
 - 1 theelepel [[laos]]
@@ -54,7 +54,7 @@ status: processed
 ## Bereiding
 1. Snijd het vlees in flinke dobbelstenen en kook het half gaar in [[water]] met wat [[zout]] (ongeveer 1,5 uur).
 2. Wrijf uien, [[knoflook]], [[terasi]], [[ketoembar]], [[kurkuma|koenjit]], [[laos]], suiker en [[tamarinde|asem]] tot een brij.
-3. Kraak de [[kloewak]]noten, haal de pitten eruit en wrijf ze fijn met een weinig kokend [[water]]. Zeef ze en voeg het papje toe aan het mengsel van kruiden.
+3. Kraak de [[kloewak|kloewaknoten]], haal de pitten eruit en wrijf ze fijn met een weinig kokend [[water]]. Zeef ze en voeg het papje toe aan het mengsel van kruiden.
 4. Roer alles goed door elkaar en fruit het op in de [[olie]]. Bak de boemboe 5 tot 8 minuten op goed vuur tot de uien geel zijn en de boemboe gaar ruikt.
 5. Voeg het halfgare vlees toe met de bouillon, de [[jeruk purut]] en de [[sereh]].
 6. Maak het gerecht af met [[ketjap manis|ketjap]] en laat het smoren tot het vlees gaar is (ongeveer 1,5 uur met deksel op de pan).

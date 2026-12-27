@@ -43,7 +43,7 @@ status: processed
 - optioneel: [[bananenblad]] of plasticfolie
 
 ## Bereiding
-1. Was de [[rijst]] gemengd met de [[kleefrijst|ketan]][[rijst]] twee keer.
+1. Was de [[rijst]] gemengd met de [[kleefrijst|ketanrijst]] twee keer.
 2. Breng de [[rijst]] met 1,5 liter [[water]] en een halve theelepel [[zout]] aan de kook. Voeg eventueel [[sereh|citroengras]] toe.
 3. Zodra de [[rijst]] kookt, zet het vuur laag en gebruik een warmteverdeler. Laat de [[rijst]] met het deksel op de pan nog 20 minuten zachtjes sudderen totdat al het [[water]] is opgenomen.
 4. Roer de [[rijst]] door; de korrels moeten uit elkaar vallen.

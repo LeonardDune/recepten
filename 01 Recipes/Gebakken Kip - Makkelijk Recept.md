@@ -46,18 +46,18 @@ tried: false
 - 1 theelepel [[zout]]
 - 0,5 theelepel [[suiker]]
 - 1,2 theelepel [[peper|gemalen peper]]
-- 1 eetlepel lichte [[sojasaus]]
+- 1 eetlepel [[lichte sojasaus]]
 - 1 eetlepel [[sesamolie|geroosterde sesamolie]] (optioneel)
 
 ## Bereiding
 1. Snijd de [[kip]] in kleine stukken, was ze goed en laat ze volledig uitlekken. Gebruik bij voorkeur jonge [[kip]].
-2. Voeg een kleine hoeveelheid [[sesamolie]] toe aan de pan en verdeel de [[kip]]stukken erin.
+2. Voeg een kleine hoeveelheid [[sesamolie]] toe aan de pan en verdeel de [[kip|kipstukken]] erin.
 3. In het begin zal er veel vocht vrijkomen. Blijf bakken totdat het vocht verdampt is en voeg dan de [[shaoxing rijstwijn]] toe.
-4. Voeg de [[gember]]plakjes toe om de eventuele onaangename geur te verwijderen.
+4. Voeg de [[gember|gemberplakjes]] toe om de eventuele onaangename geur te verwijderen.
 5. Bak verder gedurende ongeveer 10 minuten op middelhoog vuur.
 6. Als er veel olie in de pan zit, giet deze dan volledig af. Je kunt deze olie bewaren voor noodles of salades.
-7. Zet het vuur laag en voeg de kruiden toe: [[gedroogde chilipepers]], [[sichuan peperkorrels]], [[knoflook]]plakjes, [[zout]], lichte [[sojasaus]] en [[suiker]].
-8. Blijf bakken totdat de [[kip]]penhuid lichtgoudbruin en knapperig is.
+7. Zet het vuur laag en voeg de kruiden toe: [[gedroogde chilipepers]], [[sichuan peperkorrels]], [[knoflook|knoflookplakjes]], [[zout]], [[lichte sojasaus]] en [[suiker]].
+8. Blijf bakken totdat de [[kip|kippenhuid]] lichtgoudbruin en knapperig is.
 9. Bestrooi optioneel met geroosterde witte sesamzaadjes en besprenkel met [[sesamolie|geroosterde sesamolie]] voor het serveren.
 
 ## Notities

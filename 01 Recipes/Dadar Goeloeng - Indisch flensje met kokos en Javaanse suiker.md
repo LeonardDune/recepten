@@ -54,7 +54,7 @@ tags:
 4. Bak de dadar in een beetje [[olie]] als dunne pannenkoekjes in een kleine pan.
 5. Rol ze op terwijl ze nog warm zijn, anders worden ze te stijf om te rollen.
 6. Serveer met [[kokosrasp|geraspte kokos]] en giet de [[javaanse suiker|gula jawa]] siroop erover.
-7. Optioneel: vul de dadar met een beetje [[kokosrasp|geraspte kokos]] en een flinke scheut [[suiker]]siroop voor het oprollen.
+7. Optioneel: vul de dadar met een beetje [[kokosrasp|geraspte kokos]] en een flinke scheut [[suiker|suikersiroop]] voor het oprollen.
 
 ## Notities
 

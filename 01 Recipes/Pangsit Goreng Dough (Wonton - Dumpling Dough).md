@@ -45,7 +45,7 @@ status: processed
 1. Zeef de [[bloem]] samen met de [[maizena]] en het [[zout]].
 2. Klop het [[eiwit]] los en maak een deeg van de [[bloem]], het [[water]] en het [[eiwit]].
 3. Kneed het stevig met de hand of met een mixer tot een bal die niet meer kruimelt.
-4. Rol het deeg uit op een be[[bloem]]d oppervlak, zo dun dat het half transparant is. Zorg dat het deeg overal even dik is. Je kunt ook een pastamachine gebruiken: werk van dik naar dun en vouw het deeg de eerste 3-5 ronden (op de breedste stand) telkens één keer voordat je het er opnieuw doorheen haalt.
+4. Rol het deeg uit op een bebloemd oppervlak, zo dun dat het half transparant is. Zorg dat het deeg overal even dik is. Je kunt ook een pastamachine gebruiken: werk van dik naar dun en vouw het deeg de eerste 3-5 ronden (op de breedste stand) telkens één keer voordat je het er opnieuw doorheen haalt.
 5. Snijd het deeg, als het dun genoeg is, in vierkanten van 10 bij 10 centimeter.
 6. Bewaar de vellen zo plat mogelijk op een bakplaat of schaal en dek af met een vochtige doek. Ze kunnen een paar dagen in de koelkast bewaard worden, verpakt in aluminiumfolie. Stapel ze met plastic of aluminiumfolie tussen de lagen.
 7. Leg in het midden van elk vierkant een theelepel vulling.

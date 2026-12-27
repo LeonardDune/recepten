@@ -38,7 +38,7 @@ status: processed
 ## Ingrediënten
 - 250 gram mager [[lamsvlees]] (of schapenvlees)
 - 1/4 blok [[santen]] (kokosroom)
-- 1 grote gekookte [[aardappel]] (of zoete [[aardappel]])
+- 1 grote gekookte [[aardappel]] (of [[zoete aardappel]])
 - 1 klein ei
 - [[olie]] (of boter) om in te bakken
 - [[paneermeel]]

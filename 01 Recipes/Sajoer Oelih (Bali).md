@@ -58,7 +58,7 @@ status: processed
 7. Bak ondertussen de [[ui|uien]] goudbruin in wat olie op een laag vuurtje.
 8. Schep op het laatste moment de uitgelekte [[taugé]] door de sajoer (niet meekoken, de warme bouillon maakt de [[taugé]] vanzelf half zacht).
 9. Roer de gebakken [[ui|uien]] voor het opdoen door de sajoer.
-10. Maak het geheel af met het [[citroen]]sap en [[zout]] naar smaak.
+10. Maak het geheel af met het [[citroensap]] en [[zout]] naar smaak.
 11. Meteen serveren, eventueel met witte rijst, lontong en/of gekookte eieren.
 
 ## Notities

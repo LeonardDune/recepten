@@ -60,7 +60,7 @@ status: processed
 
 ## Bereiding
 1. Verwarm de oven voor op 180 °C en vet een ovenschaal in met [[boter]].
-2. Meng de [[appel]]blokjes, [[rozijnen]], [[suiker]], [[kaneel]] en [[custardpoeder]] en schep dit in de ovenschaal.
+2. Meng de [[appel|appelblokjes]], [[rozijnen]], [[suiker]], [[kaneel]] en [[custardpoeder]] en schep dit in de ovenschaal.
 3. Wrijf alle crumble-ingrediënten behalve het [[amandelschaafsel]] met je vingers tot kruimels.
 4. Meng het [[amandelschaafsel]] erdoor en verdeel de kruimels over de appelvulling.
 5. Bak de crumble in 35 tot 40 minuten gaar.

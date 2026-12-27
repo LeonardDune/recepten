@@ -37,7 +37,7 @@ status: processed
 
 ## Ingrediënten
 - 4 [[spareribs]]
-- 4-5 [[knoflook]]tenen
+- 4-5 [[knoflook|knoflooktenen]]
 - 5 [[lente-ui|lente-uitjes]]
 - 4 theelepels [[sesamolie]]
 - 3 theelepels [[sesamzaad]]
@@ -56,7 +56,7 @@ status: processed
 1. Zorg dat de [[spareribs]] ontdaan zijn van het witte vlies dat over de ribben ligt. Door het verwijderen van het vlies kan de marinade beter in het vlees trekken.
 2. Rasp de [[peer]] helemaal fijn (laat de schil zitten, maar was de [[peer]] goed).
 3. Snij de [[knoflook]] en de [[lente-ui|lente-uitjes]] fijn.
-4. Doe de geraspte [[peer]], de [[knoflook]] en [[lente-ui|lente-uitjes]] in een kan en voeg de ketjaps, [[sesamolie]], [[citroen]]sap en [[sesamzaad]]jes toe. Voeg voor een hetere versie 2 eetlepels Koreaanse [[chilipasta]] toe.
+4. Doe de geraspte [[peer]], de [[knoflook]] en [[lente-ui|lente-uitjes]] in een kan en voeg de ketjaps, [[sesamolie]], [[citroensap]] en [[sesamzaad|sesamzaadjes]] toe. Voeg voor een hetere versie 2 eetlepels Koreaanse [[chilipasta]] toe.
 5. Schep twee eetlepels marinade op drie lagen zilverfolie, leg de sparerib erop en schep er nog twee eetlepels marinade bovenop. Zorg dat alles goed bedekt is en vouw zorgvuldig dicht zodat er niets kan lekken.
 6. Marineer de [[spareribs]] 24 uur in de koelkast in de dichtgevouwen zilverpapier pakketten.
 7. Verwarm de pakketjes op de BBQ (of boven een houtkachel) voor ongeveer 40 minuten zodat de ribs gaar worden en sappig blijven.

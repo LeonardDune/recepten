@@ -35,11 +35,11 @@ status: processed
 > Sambal Matah is een rauwe, gesneden sambal uit Bali die niet fijngemalen wordt in een vijzel maar met de hand gekneed. Het heeft heerlijke citrusachtige smaken door kaffir limoen, limoensap en citroengras, en combineert uitstekend met visgerechten. In dit recept worden lente-uitjes gebruikt in plaats van de traditionele sjalotten.
 
 ## Ingrediënten
-- 2 [[lente-ui]]tjes
+- 2 [[lente-ui|lente-uitjes]]
 - 1 stengel [[sereh|citroengras]]
 - sap van 1/2 [[limoen]]
 - 1 teentje [[knoflook]]
-- 4 [[chilipeper]]s
+- 4 [[chilipeper|chilipepers]]
 - 5 jeruk purut blaadjes (kaffir limoen)
 - 1 theelepel [[terasi]] (gefermenteerde garnalenpasta)
 - [[zout]] (optioneel)

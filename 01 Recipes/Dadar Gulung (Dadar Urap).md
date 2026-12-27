@@ -52,7 +52,7 @@ tags:
 3. Giet 250 ml kokend water over 100 gram [[javaanse suiker|gula jawa]] en laat een paar minuten staan, roer daarna de [[suiker]] erdoor.
 4. Bak de dadar in een kleine koekenpan met een beetje [[olie]], zo dun mogelijk als pannenkoeken.
 5. Rol de dadar op terwijl ze nog warm zijn, anders worden ze te stijf om te rollen.
-6. Serveer met [[kokosrasp|geraspte kokos]] en giet de [[suiker]]siroop erover. Je kunt ze ook vullen met [[kokosrasp|geraspte kokos]] en siroop.
+6. Serveer met [[kokosrasp|geraspte kokos]] en giet de [[suiker|suikersiroop]] erover. Je kunt ze ook vullen met [[kokosrasp|geraspte kokos]] en siroop.
 
 ## Notities
 

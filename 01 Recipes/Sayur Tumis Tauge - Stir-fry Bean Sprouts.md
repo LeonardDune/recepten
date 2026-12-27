@@ -50,7 +50,7 @@ status: processed
 2. Maal ui, [[knoflook]], sambal, [[laos]] en [[gemberpoeder]] samen tot een pasta en bak in de [[olie]] tot de uien geel zijn.
 3. Voeg de [[taugé]] een handvol tegelijk toe en roerbak 1 minuut.
 4. Voeg dan het [[bouillonblokje]] opgelost in warm water toe en laat alles aan de kook komen.
-5. Zet het vuur onmiddellijk uit en roer de [[selderij]], [[citroen]]sap en [[sojasaus]] erdoor.
+5. Zet het vuur onmiddellijk uit en roer de [[selderij]], [[citroensap]] en [[sojasaus]] erdoor.
 
 ## Notities
 

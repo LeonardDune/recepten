@@ -42,7 +42,7 @@ status: processed
 - 1 middelgrote [[aubergine]]
 - 1/2 [[komkommer]]
 - 100 gram [[taugé]]
-- 100 gram [[kool]] (bijv. Chinese [[kool]], witte [[kool]] of savooie[[kool]])
+- 100 gram [[kool]] (bijv. [[chinese kool|Chinese kool]], [[witte kool]] of [[groene kool|savooiekool]])
 - 100 gram [[kenari]] (te vervangen door amandelen of geroosterde zaden zoals pompoenpitjes, havermout en zonnebloempitten)
 - 2 eetlepels azijn
 - 2 eetlepels gesnipperde uien

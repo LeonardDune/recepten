@@ -47,8 +47,8 @@ tags:
 1. Snijd de [[tofu]] in plakken van ongeveer 2 cm dik en snijd elke plak nogmaals in vieren.
 2. Bak de [[tofu]] in de [[olie]] goudbruin en laat ze uitlekken op keukenpapier.
 3. Bak in dezelfde [[olie]] de [[ui|uien]] en [[knoflook]], voeg dan de [[prei]] toe en tot slot de [[taugé]].
-4. Maak de saus af met [[ketjap manis|ketjap]], [[citroen]]sap en [[vetsin]] en roer de [[tofu]] erdoor.
-5. Schep alles in een schaal en giet het [[citroen]]sap en de [[ketjap manis|ketjap]] erover. Laat 5 minuten intrekken voor het serveren.
+4. Maak de saus af met [[ketjap manis|ketjap]], [[citroensap]] en [[vetsin]] en roer de [[tofu]] erdoor.
+5. Schep alles in een schaal en giet het [[citroensap]] en de [[ketjap manis|ketjap]] erover. Laat 5 minuten intrekken voor het serveren.
 
 ## Notities
 

@@ -33,7 +33,7 @@ status: processed
 > Lalab Bajem is een eenvoudige Indonesische salade van licht gestoomde spinazie, geserveerd met sambal. De spinazie wordt niet geblancheerd maar in een plastic zak boven hete rijst gelegd, waardoor hij iets malser wordt maar toch knapperig blijft. Een typisch Indonesisch bijgerecht uit het Groot Indonesisch Kookboek van Beb Vuyk.
 
 ## Ingrediënten
-- een handvol baby [[spinazie]]blaadjes
+- een handvol baby [[spinazie|spinazieblaadjes]]
 - [[sambal]] (chilisaus), naar keuze
 
 ## Bereiding

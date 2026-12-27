@@ -45,9 +45,9 @@ status: processed
 - 20 gram [[tapiocameel]]
 - 5 gram [[jeruk purut]] (kaffir lime blad / citroenblad)
 - 4 [[kemirinoten]] (of twee theelepels kemiripasta)
-- 3 dikke [[knoflook]]tenen
+- 3 dikke [[knoflook|knoflooktenen]]
 - 3 handen gepelde ongezouten [[pinda's]]
-- 3 cm [[kurkuma|koenjit]] (of 1 theelepel [[kurkuma|koenjit]]poeder)
+- 3 cm [[kurkuma|koenjit]] (of 1 theelepel [[kurkuma|koenjitpoeder]])
 - 1 ei
 - 1 theelepel [[kentjoer]] (of 3 cm verse [[kentjoer]])
 - 1,5 theelepel grove [[korianderzaad]] (ketoembar)

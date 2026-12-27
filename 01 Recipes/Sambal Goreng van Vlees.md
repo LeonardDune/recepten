@@ -42,7 +42,7 @@ status: processed
 - 1 teentje gesneden [[knoflook]]
 - 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek en 1/2 theelepel terasi)
 - 1 theelepel [[laos]] (galangal)
-- 1 dl asemwater (gemaakt van een stukje asem ter grootte van een walnoot, of 1 theelepel [[tamarinde]]pasta verdund met 1 dl water)
+- 1 dl asemwater (gemaakt van een stukje asem ter grootte van een walnoot, of 1 theelepel [[tamarinde|tamarindepasta]] verdund met 1 dl water)
 - 1 theelepel Javaanse suiker ([[javaanse suiker|palmsuiker]])
 - 1 spriet sereh ([[sereh|citroengras]])
 - 1 salamblaadje

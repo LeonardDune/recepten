@@ -46,7 +46,7 @@ tags:
 - droge [[garnalen]]
 - [[ikan teri|teri]] (gedroogde ansjovis)
 - [[taotjo]]
-- rode [[lombok]]
+- [[rode lombok]]
 - groene lombok
 - asem (tamarinde)
 - peteh (stinkbonen)
@@ -67,7 +67,7 @@ tags:
 
 ## Bereiding
 1. Maak een basissambal oelek door [[chilipeper|pepers]] fijn te wrijven in een vijzel met wat [[zout]]. Het [[zout]] geeft smaak, trekt vocht uit de peper en helpt als schuurmiddel.
-2. Voor sambal [[terasi]]: wrijf een beetje [[terasi]] mee met de sambal oelek in de vijzel.
+2. Voor [[sambal terasi]]: wrijf een beetje [[terasi]] mee met de sambal oelek in de vijzel.
 3. Voor verse sambals: gebruik een vijzel of staafmixer om de ingrediënten fijn te malen. Door wrijven komt meer smaak vrij.
 4. Voor sambals die lang bewaard moeten worden: bak de sambal in de wok totdat de saus goed inkookt en de sambal heet is.
 5. Kook schone jampotjes minimaal 5 minuten uit. Vul ze direct met de hete sambal en draai het deksel er met ovenwanten op zodat de pot vacuüm trekt.

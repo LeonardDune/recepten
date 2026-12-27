@@ -46,7 +46,7 @@ tags:
 - 1 eetlepel fijngehakt [[bieslook]]
 - [[sojasaus]]
 - [[citroensap]]
-- [[komkommer]]schijfjes
+- [[komkommer|komkommerschijfjes]]
 - [[peper]]
 - [[zout]]
 
@@ -61,7 +61,7 @@ tags:
 8. Werk alle [[mie]] door het mengsel terwijl het vuur aan blijft totdat het hele gerecht goed doorverwarmd is.
 9. Meng [[sojasaus]], [[bieslook]], de helft van de [[selderij]], [[zout]] en [[peper]] door het gerecht.
 10. Schep het gerecht op een schaal en garneer de bovenkant met de rest van de [[selderij]], de reepjes omelet en de gebakken uien.
-11. Leg ongepelde [[komkommer]]schijfjes rondom de rand.
+11. Leg ongepelde [[komkommer|komkommerschijfjes]] rondom de rand.
 12. Besprenkel vlak voor het serveren met een paar druppels [[citroensap]].
 
 ## Notities

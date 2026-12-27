@@ -50,7 +50,7 @@ tags:
 5. Voeg de fijngehakte [[selderij]] toe en schep alles goed door.
 6. Zet het gas meteen uit zodat de [[selderij]] knapperig blijft.
 7. Laat de vulling volledig afkoelen voordat je de bapao vult.
-8. Maak het bapaodeeg volgens een apart recept, vul de bapao met de afgekoelde [[tempeh]]vulling en stoom de bapao gaar.
+8. Maak het bapaodeeg volgens een apart recept, vul de bapao met de afgekoelde [[tempeh|tempehvulling]] en stoom de bapao gaar.
 
 ## Notities
 

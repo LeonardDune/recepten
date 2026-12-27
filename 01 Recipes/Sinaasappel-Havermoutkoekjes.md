@@ -42,7 +42,7 @@ status: processed
 - rasp van 1 [[sinaasappel]]
 - 100 g [[boter]], op kamertemperatuur
 - 135 g [[suiker]]
-- 135 g bruine [[basterdsuiker]]
+- 135 g [[bruine basterdsuiker]]
 - ¼ tl [[zout]]
 - 1 tl [[vanille-extract]]
 - 200 g [[bloem]]
@@ -51,7 +51,7 @@ status: processed
 - 50 g [[walnoten]], grofgehakt
 
 ## Bereiding
-1. Meng de [[ei|eieren]], [[rozijnen]], [[kaneel]] en [[sinaasappel]]rasp en laat dit 1 uur staan. Verwarm intussen de oven voor op 180 °C.
+1. Meng de [[ei|eieren]], [[rozijnen]], [[kaneel]] en [[sinaasappel|sinaasappelrasp]] en laat dit 1 uur staan. Verwarm intussen de oven voor op 180 °C.
 2. Mix de [[boter]], [[suiker]], [[basterdsuiker]], [[zout]] en [[vanille-extract]] kort door elkaar in een kom.
 3. Meng de [[bloem]] en het [[bakpoeder]] erdoor.
 4. Voeg het ei-rozijnenmengsel toe en roer alles goed door.

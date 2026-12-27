@@ -54,7 +54,7 @@ tags:
 4. Bak de kruidenpasta in de [[olie]] tot de uien geel worden.
 5. Voeg de uitgelekte [[andijvie]] toe en roerbak.
 6. Voeg het [[bouillonblokje]] toe en indien nodig een scheutje water.
-7. Maak het gerecht af met [[azijn]] of [[citroen]]sap.
+7. Maak het gerecht af met [[azijn]] of [[citroensap]].
 8. Tip: verkruimel het [[bouillonblokje]] over het gerecht zodat het sneller oplost en alles goed bedekt is.
 
 ## Notities

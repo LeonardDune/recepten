@@ -49,8 +49,8 @@ status: processed
 - sap van 1 [[citroen]]
 - 3 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
-- 2 [[salamblad]]en (Aziatisch laurierblad)
-- 3 plakjes [[gember]]wortel
+- 2 [[salamblad|salambladen]] (Aziatisch laurierblad)
+- 3 plakjes [[gember|gemberwortel]]
 - 2 theelepels [[koriander]]
 - 1 theelepel [[djinten|komijn]]
 - 1 theelepel [[kurkuma]]
@@ -64,14 +64,14 @@ status: processed
 - 1 eetlepel gehakte [[selderij]]
 
 ## Bereiding
-1. Doe de [[kip]] in kokend water met de [[sereh|citroengras]], [[jeruk purut|kaffirlimoenblad]]en en [[salamblad]]en en [[zout]]. Laat sudderen tot de [[kip]] halfgaar is.
+1. Doe de [[kip]] in kokend water met de [[sereh|citroengras]], [[jeruk purut|kaffirlimoenbladen]] en [[salamblad|salambladen]] en [[zout]]. Laat sudderen tot de [[kip]] halfgaar is.
 2. Wrijf ui, [[knoflook]] en [[gember]] tot een pasta met [[koriander]], [[djinten|komijn]], [[kurkuma]], [[terasi]], [[zout]] en [[peper]].
 3. Week de [[laksa]] noedels.
 4. Fruit de kruidenpasta tot de uien goudgeel zijn.
 5. Snijd de [[kip]] in stukken en voeg toe aan de pan.
 6. Voeg de [[bouillon]], de gesneden [[prei]], de [[rauwe garnalen|garnalen]], het blok [[santen]] en de [[laksa]] toe.
 7. Laat het gerecht 15 minuten sudderen.
-8. Maak het gerecht af met 1 eetlepel [[sojasaus]] en [[citroen]]sap.
+8. Maak het gerecht af met 1 eetlepel [[sojasaus]] en [[citroensap]].
 9. Serveer met rijst.
 
 ## Notities

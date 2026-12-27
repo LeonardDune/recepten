@@ -40,7 +40,7 @@ status: processed
 - 8 eetlepels [[olie]]
 - sap van 1 [[citroen]]
 - 5 eetlepels gehakte ui
-- 2 gehakte [[knoflook]]teentjes
+- 2 gehakte [[knoflook|knoflookteentjes]]
 - 2 theelepels [[sambal oelek]]
 - 2 theelepels [[javaanse suiker]]
 - 3 eetlepels [[sojasaus]]
@@ -50,10 +50,10 @@ status: processed
 ## Bereiding
 1. Snijd de [[tofu]] in blokjes.
 2. Bak de uien goudbruin en knapperig in de [[olie]] en laat ze uitlekken.
-3. Bak de [[tofu]]blokjes in dezelfde [[olie]] en laat ze uitlekken.
+3. Bak de [[tofu|tofublokjes]] in dezelfde [[olie]] en laat ze uitlekken.
 4. Maal [[knoflook]], sambal, [[javaanse suiker]] en [[pindakaas]] samen tot een pasta en bak dit op laag vuur in de resterende [[olie]].
-5. Maak de saus af met de [[sojasaus]] en roer dan de [[tofu]]blokjes erdoor.
-6. Maak het gerecht af met het [[citroen]]sap en bestrooi met de gebakken uien en gehakte [[selderij]].
+5. Maak de saus af met de [[sojasaus]] en roer dan de [[tofu|tofublokjes]] erdoor.
+6. Maak het gerecht af met het [[citroensap]] en bestrooi met de gebakken uien en gehakte [[selderij]].
 
 ## Notities
 

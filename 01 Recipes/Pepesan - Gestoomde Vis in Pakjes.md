@@ -54,9 +54,9 @@ status: processed
 2. Wrijf de stukken vis in met een weinig [[zout]] en besprenkel ze met een paar druppels [[citroensap]].
 3. Wrijf uien, [[knoflook]], sambal, [[laos]] en [[kurkuma|koenjit]] met elkaar tot een brij en vermeng dit met 1 eetlepel [[tamarinde|asemwater]].
 4. Bestrijk de binnenkant van de stukken [[aluminiumfolie]] met wat [[olie]].
-5. Leg de stukken vis op de ge[[olie]]de [[aluminiumfolie]].
+5. Leg de stukken vis op de geoliede [[aluminiumfolie]].
 6. Bedek de vis met het kruidenmengsel (boemboe) en leg eventueel verse [[basilicum]] bovenop.
-7. Vouw de f[[olie]] dicht zodat de pakjes goed sluiten.
+7. Vouw de folie dicht zodat de pakjes goed sluiten.
 8. Stoom de pakjes in een stoompan gedurende ongeveer 30 tot 45 minuten.
 9. Rooster ze zo nodig nog even na in de oven of op een houtskoolvuurtje.
 

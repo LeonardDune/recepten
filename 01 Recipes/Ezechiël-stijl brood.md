@@ -40,7 +40,7 @@ tags:
 - 100 g droog [[ontkiemmengsel]] of 220 g vooraf ontkiemde granen
 - 450 g sterk [[volkorenmeel]] voor brood
 - 50 g volkorenmeel van rogge
-- 7 g snelwerkende gedroogde [[gist]]
+- 7 g snelwerkende [[instantgist|gedroogde gist]]
 - 1 eetlepel vloeibare [[honing]]
 - 1 eetlepel [[olijfolie]]
 - 275 g warm [[water]]

@@ -56,7 +56,7 @@ tags:
 ## Bereiding
 1. Snij het bot uit de karbonades.
 2. Doe de uien in stukken met de [[knoflook]] en fijngehakte [[gember]] in een kan en maal fijn met staafmixer of keukenmachine.
-3. Doe dit mengsel met de [[ketjap manis|zoete ketjap]], [[ketjap asin|zoute ketjap]], [[5-kruidenpoeder|5-spices mix]] en de gekonfijte [[gember]] in een schaal.
+3. Doe dit mengsel met de [[ketjap manis|zoete ketjap]], [[ketjap asin|zoute ketjap]], [[5-kruidenpoeder|5-spices mix]] en de [[gekonfijte gember]] in een schaal.
 4. Doe de karbonades erbij en meng goed.
 5. Knijp de halve [[citroen]] erover uit en roer nog een keer om.
 6. Laat de marinade zo lang mogelijk staan – kan ook een hele nacht in de koelkast.

@@ -56,10 +56,10 @@ status: processed
 
 ## Bereiding
 1. Bak de [[ui|uien]] en [[knoflook]] samen met de [[kippendij|kippendijen]] aan. De dijen hoeven nog niet gaar te zijn.
-2. Voeg alle kruiden ([[garam masala]], [[djinten]], [[ketoembar]], [[kurkuma]]) en het [[tomaat]]je toe.
+2. Voeg alle kruiden ([[garam masala]], [[djinten]], [[ketoembar]], [[kurkuma]]) en het [[tomaat|tomaatje]] toe.
 3. Als het vlees verkleurd is, voeg dan de geschilde aardappelen toe en schep alles goed door.
 4. Voeg beetje bij beetje bouillon (gemaakt van de [[bouillonblokje|bouillonblokjes]]) toe, zodat de [[aardappel|aardappels]] garen maar de saus niet te dun wordt.
-5. Knijp het halve [[limoen]]tje uit over de mix.
+5. Knijp het halve [[limoen|limoentje]] uit over de mix.
 6. Kook ondertussen de [[ei|eieren]] hard.
 7. Laat het geheel een half uur zachtjes sudderen samen met de kip.
 8. Voeg de boontjes toe en laat nog 10 minuten pruttelen. De boontjes mogen knapperig blijven.

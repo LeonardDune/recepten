@@ -54,7 +54,7 @@ tags:
 1. Verwarm de oven voor op 160°C. Bekleed de bodem en zijkanten van een vierkante bakvorm van 20×20 cm met een groot vel bakpapier, druk het in de hoeken en langs de zijkanten.
 2. **Bodem:** Meng de kruimels, suiker, [[zout]] en gesmolten [[boter]] met een vork tot alles gelijkmatig gemengd is. Druk het mengsel stevig op de bodem van de voorbereide bakvorm. Bak 10 minuten.
 3. **Frambozensaus:** Pureer de [[framboos|frambozen]] met de suiker in een keukenmachine of blender. Zeef de puree door een fijne zeef in een kleine kom en gooi de pitjes weg. Zet apart.
-4. **Cheesecake:** Klop de [[roomkaas]] met de suiker luchtig. Klop de [[ei|eieren]] er één voor één door, schraap de zijkanten en bodem van de kom tussendoor. Klop de [[citroen]]rasp en het [[citroen]]sap erdoor.
+4. **Cheesecake:** Klop de [[roomkaas]] met de suiker luchtig. Klop de [[ei|eieren]] er één voor één door, schraap de zijkanten en bodem van de kom tussendoor. Klop de [[citroenschil|citroenrasp]] en het [[citroensap]] erdoor.
 5. Giet het cheesecakebeslag over de voorbereide bodem (nog warm uit de oven is prima).
 6. **Assembleren:** Doe de frambozensaus in een spuitzak of een ziplock-zakje met een klein hoekje afgeknipt. Druk de tip eerst in het beslag en deponeer frambozensaus in de onderste helft, verspreid over de hele vorm. Druppel daarna ook saus over het oppervlak. Gebruik alle saus.
 7. Gebruik een tandenstoker of satéprikker om de frambozensaus decoratief te wervelen.

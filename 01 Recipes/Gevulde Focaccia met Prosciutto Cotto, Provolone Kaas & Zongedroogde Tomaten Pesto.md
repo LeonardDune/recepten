@@ -39,7 +39,7 @@ tags:
 
 ## Ingrediënten
 - 1200 ml (5 cups) ongebleekt [[bloem|tarwebloem]] voor alle doeleinden
-- 2 theelepels instant actieve droge [[gist]]
+- 2 theelepels instant actieve [[instantgist|droge gist]]
 - 2 à 3 eetlepels [[olijfolie|extra vergine olijfolie]] (plus 2 extra eetlepels om de kom in te vetten)
 - 1 theelepel [[zout]]
 - 480 ml+ warm [[water]]
@@ -47,7 +47,7 @@ tags:
 - 12 plakjes [[provolone]]
 - 240 ml [[zongedroogde tomaten]] op olijfolie
 - 1 teentje [[knoflook]]
-- 2 eetlepels verse [[peterselie]]blaadjes
+- 2 eetlepels verse [[peterselie|peterselieblaadjes]]
 - zout en [[peper]] naar smaak
 - 80 ml [[olijfolie]] (voor de pesto)
 - extra vergine olijfolie (om af te werken)

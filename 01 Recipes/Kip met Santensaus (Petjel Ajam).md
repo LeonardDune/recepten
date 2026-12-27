@@ -42,7 +42,7 @@ status: processed
 - 1/4 liter [[melk]]
 - 6 eetlepels [[olie]]
 - 5 eetlepels gesnipperde uien
-- 2 gesneden, ontpitte [[lombok]]s (of rode pepers)
+- 2 gesneden, ontpitte [[lombok|lomboks]] (of rode pepers)
 - [[zout]]
 
 ## Bereiding
@@ -53,7 +53,7 @@ status: processed
 5. Rooster het [[kokosrasp|kokosmeel]] (of kokossnippers) droog in een koekepan tot het egaal geel is.
 6. Roer de [[santen]] en [[melk]] door het geroosterde [[kokosrasp|kokosmeel]].
 7. Doe dit mengsel bij de [[kip]] en laat het geheel warm worden maar niet meer koken.
-8. Serveer de [[kip]] in het [[melk]]bad.
+8. Serveer de [[kip]] in het melkbad.
 
 ## Notities
 

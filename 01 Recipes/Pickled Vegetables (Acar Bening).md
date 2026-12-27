@@ -40,7 +40,7 @@ status: processed
 - 1/2 [[komkommer]]
 - 100 gram [[wortel|wortels]]
 - 1 kop [[water]]
-- 100 gram [[kool]] (witte, groene of savooie[[kool]])
+- 100 gram [[kool]] (witte, groene of [[groene kool|savooiekool]])
 - 100 gram [[sjalot|sjalotten]] of kleine uien
 - 4-6 eetlepels [[azijn]]
 - 1 theelepel [[suiker]]

@@ -41,14 +41,14 @@ status: processed
 - 3 eetlepels gehakte uien
 - 2 gehakte teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]
-- 3 [[groene lombok]]s/chilipepers (met zaadjes)
+- 3 [[groene lombok|groene lomboks]]/chilipepers (met zaadjes)
 - 1 theelepel [[laos]] (laoswortel)
 - 1 theelepel [[javaanse suiker]]
 - 1 [[salamblad]]
 - [[zout]]
 
 ## Bereiding
-1. Week de ge[[zout]]en of gedroogde peteh bonen enkele uren in [[water]].
+1. Week de gezouten of gedroogde peteh bonen enkele uren in [[water]].
 2. Haal de bonen uit hun schil en snijd ze in dunne reepjes.
 3. Wrijf uien, [[knoflook]], chili, suiker en [[laos]] met [[zout]] samen tot een pasta.
 4. Snijd de [[groene lombok]] in ringen.

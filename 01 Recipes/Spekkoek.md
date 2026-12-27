@@ -46,7 +46,7 @@ status: processed
 - 3 theelepels [[kruidnagelpoeder|nagelgruis]] (kruidnagelpoeder)
 - 3 theelepels gemalen [[kardemom]]
 - 2 eetlepels [[koffieroom]]
-- zaadjes geschrapt uit 1 stokje [[vanille]] of 5 theelepels [[vanille]]suiker
+- zaadjes geschrapt uit 1 stokje [[vanille]] of 5 theelepels [[vanillesuiker]]
 - [[zout]]
 
 ## Bereiding
@@ -54,7 +54,7 @@ status: processed
 2. Scheid de [[ei|eieren]] in dooiers en eiwit.
 3. Klop de dooiers schuimig met het restant suiker.
 4. Klop het eiwit stijf.
-5. Roer het [[boter]]-[[vanille]]-suikermengsel luchtig door elkaar met het geklopte eiwit en de schuimig geroerde eierdooiers.
+5. Roer het [[boter]]-[[vanille]]-[[suiker|suikermengsel]] luchtig door elkaar met het geklopte eiwit en de schuimig geroerde eierdooiers.
 6. Zeef de [[bloem]] en het [[zout]] erdoorheen en schep het met de melk nogmaals goed om en om.
 7. Verdeel het beslag over 2 kommen in gelijke hoeveelheden.
 8. Voeg aan één kom de kruiden toe. Dit beslag wordt beige-bruin, het andere blijft lichtgeel.

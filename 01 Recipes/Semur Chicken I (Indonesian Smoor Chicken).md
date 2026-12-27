@@ -49,7 +49,7 @@ status: processed
 2. Wrijf de [[kip]] in met een pasta van [[tamarinde|asem]], [[zout]] en [[peper]], gemengd met 1 tot 2 eetlepels water.
 3. Laat de [[kip]] minimaal 1 uur marineren.
 4. Verhit de [[boter]] langzaam totdat het bruin wordt (wacht tot het schuim van de [[boter]] begint weg te trekken).
-5. Bak de [[kip]]stukken aan alle kanten goudbruin op hoog vuur.
+5. Bak de [[kip|kipstukken]] aan alle kanten goudbruin op hoog vuur.
 6. Voeg de ui en [[knoflook]] toe en bak mee totdat ze geel zijn.
 7. Maak de saus met een beetje water, [[sojasaus]] en [[citroensap]].
 8. Zet het vuur laag en laat de [[kip]] langzaam gaar worden, af en toe omdraaien, gedurende minimaal 45 minuten totdat het vlees gaar is.

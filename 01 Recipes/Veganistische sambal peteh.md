@@ -52,7 +52,7 @@ status: processed
 1. Hak de uien en [[knoflook]] fijn in een keukenmachine.
 2. Bak de uien en [[knoflook]] op in de pan met een eetlepel [[olie]].
 3. Hak de [[rode peper|spaanse pepers]] fijn in de keukenmachine en voeg toe aan de pan.
-4. Voeg de [[jeruk purut]]blaadjes, [[laos]], [[miso]], [[tamarinde|asem]] en [[sereh]] toe aan de pan.
+4. Voeg de [[jeruk purut|jeruk purutblaadjes]], [[laos]], [[miso]], [[tamarinde|asem]] en [[sereh]] toe aan de pan.
 5. Bak alles goed op en voeg dan de [[petehbonen]] toe.
 6. Laat alles (eventueel met een eetlepel of twee water) op een rustig vuurtje 10 tot 15 minuten sudderen totdat de sambal wat donkerder van kleur wordt.
 7. Vul direct een grote jampot die je net uit het kokend water hebt gehaald, zodat de pot vacuum trekt. Dit kan je zeker een maand in je voorraadkast bewaren.

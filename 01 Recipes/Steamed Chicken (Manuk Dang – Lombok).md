@@ -38,7 +38,7 @@ status: processed
 - 1 [[kip]] van ongeveer 1000 tot 1200 gram
 - 2 theelepels [[sambal terasi]] (trassi/chilisaus met garnalenpasta)
 - 1,5 theelepel [[laos]]/galangal
-- 1 theelepel gemalen [[gember]]
+- 1 theelepel [[gemberpoeder|gemalen gember]]
 - 1 theelepel [[kurkuma]]
 - 0,5 theelepel [[kentjoer]] (Kaempferia galanga)
 - asem ([[tamarinde]]) ter grootte van een walnoot

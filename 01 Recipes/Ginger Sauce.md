@@ -37,11 +37,11 @@ status: processed
 
 ## Ingrediënten
 - 3 plakjes [[gember|gemberwortel]]
-- 2 eetlepels [[azijn]] (bij voorkeur appelcider[[azijn]])
+- 2 eetlepels [[azijn]] (bij voorkeur [[appelciderazijn]])
 - 2-3 theelepels [[suiker]]
 - 1 eetlepel [[sojasaus]] (kecap asin)
 - 2 theelepels [[maizena]]
-- 1 dl [[bouillon]] (groente[[bouillon]] voor vegan versie)
+- 1 dl [[bouillon]] ([[groentebouillon]] voor vegan versie)
 
 ## Bereiding
 1. Breng de [[bouillon]] met de [[gember|gemberwortel]] zachtjes aan de kook en laat 15 minuten sudderen.

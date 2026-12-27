@@ -42,7 +42,7 @@ status: processed
 - zout
 
 ## Bereiding
-1. Klop de [[ei|eieren]] met [[water]], [[peper]], [[zout]], [[gemberpoeder]], [[selderij]] en [[krab]]vlees (of [[garnalen]]) in een kom en meng goed met een vork.
+1. Klop de [[ei|eieren]] met [[water]], [[peper]], [[zout]], [[gemberpoeder]], [[selderij]] en [[krab|krabvlees]] (of [[garnalen]]) in een kom en meng goed met een vork.
 2. Verhit twee eetlepels [[olie]] in een pan op laag vuur.
 3. Giet het eimengsel in de pan en laat langzaam garen op laag vuur.
 4. Draai de omelet niet om; laat de binnenkant sappig blijven.

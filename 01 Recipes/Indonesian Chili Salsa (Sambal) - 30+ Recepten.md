@@ -42,7 +42,7 @@ status: processed
 ## Bereiding
 1. Kies het type sambal dat je wilt maken: een verse sambal (klaar in 3-10 minuten) of een sambal om in te maken (gebakken sambal).
 2. Voor een sambal ulek: maal de [[chilipeper|chilipepers]] fijn in een vijzel (ulek) of gebruik een staafmixer voor een gladder resultaat.
-3. Voeg naar keuze extra kruiden en specerijen toe aan de basis sambal ulek of sambal [[terasi]].
+3. Voeg naar keuze extra kruiden en specerijen toe aan de basis sambal ulek of [[sambal terasi]].
 4. Voor verse sambals: direct serveren bij het gerecht.
 5. Voor in te maken sambals: bak de sambal en schep hem gloeiend heet in schone potten zodat er een vacuüm ontstaat. Bewaar in de koelkast.
 6. Alternatief: vries (basis)sambal in in ijsblokjesvormen voor kleine porties.

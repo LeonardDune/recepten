@@ -38,10 +38,10 @@ tags:
 > Sambal Boet is een milde, geurige zelfgemaakte sambal gebaseerd op recept #31 uit Beb Vuyk's Groot Indonesisch Kookboek. De sambal dankt zijn naam aan de bijnaam van Beb Vuyk's man, Boet, die het recept zelf creëerde. Kenmerkend is het gebruik van kentjoer, dat een bijna bloemige, anijsachtige smaak geeft. De sambal is mild van smaak doordat de zaadlijsten uit de pepers worden verwijderd, en kan lang bewaard worden in een afgesloten pot in de koelkast.
 
 ## Ingrediënten
-- 10 rode [[lombok]]s zonder pit
+- 10 [[rode lombok|rode lomboks]] zonder pit
 - 1 teentje [[knoflook]]
 - 1 stukje [[tamarinde|asem]] ter grootte van 3 walnoten
-- 5 [[kemirinoten|kemirie]]s (gepoft)
+- 5 [[kemirinoten|kemiries]] (gepoft)
 - 1 theelepel [[terasi]]
 - 3 theelepels [[javaanse suiker]]
 - 1/2 theelepel [[ketoembar]]

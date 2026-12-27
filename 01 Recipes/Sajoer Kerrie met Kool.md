@@ -41,7 +41,7 @@ status: processed
 ## Ingrediënten
 - 1/2 kg [[kool]] (witte, groene of savooye [[kool]])
 - 1/2 blok [[tofu|tahoe]]
-- 3/4 liter [[bouillon]] (restjes of gemaakt van [[bouillon]]blokjes)
+- 3/4 liter [[bouillon]] (restjes of gemaakt van [[bouillonblokje|bouillonblokjes]])
 - 1/6 blokje [[santen]]
 - 1 eetlepel in lauw water geweekte, daarna in stukjes van 2 cm lengte geknipte [[laksa]]
 - 3 eetlepels gesnipperde uien
@@ -53,7 +53,7 @@ status: processed
 - 1 theelepel [[ketoembar]]
 - 1/2 theelepel [[djinten]]
 - 2 theelepels [[javaanse suiker]]
-- 4 gepofte [[kemirinoten|kemiri]]s
+- 4 gepofte [[kemirinoten|kemiris]]
 - 1 eetlepel [[tamarinde|asemwater]], gemaakt van asem ter grootte van 1/2 walnoot
 - [[zout]]
 

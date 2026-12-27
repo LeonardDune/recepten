@@ -46,9 +46,9 @@ status: processed
 1. Bak de bevroren [[vissticks]] in de [[olie]].
 2. Haal de [[vissticks]] uit de [[olie]].
 3. Fruit de ui, [[knoflook]] en [[sambal oelek]] in de resterende [[olie]].
-4. Voeg de [[sojasaus]] en het [[citroen]]sap toe en meng dit met de gebakken [[vissticks]].
+4. Voeg de [[sojasaus]] en het [[citroensap]] toe en meng dit met de gebakken [[vissticks]].
 5. Laat de [[vissticks]] niet te lang bakken, want ze garen nog iets door in de [[sojasaus]].
-6. Serveer met wat extra [[citroen]]sap en gesneden lente-uitjes erover.
+6. Serveer met wat extra [[citroensap]] en gesneden lente-uitjes erover.
 
 ## Notities
 

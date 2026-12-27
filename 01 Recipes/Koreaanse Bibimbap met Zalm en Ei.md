@@ -38,7 +38,7 @@ status: processed
 
 ## Ingrediënten
 - 300 gram [[champignon|champignons]]
-- 300 gram [[rijst]] (sushi [[rijst]] of pandan [[rijst]])
+- 300 gram [[rijst]] ([[sushirijst|sushi rijst]] of pandan [[rijst]])
 - 250 gram rauwe [[zalm]]
 - 4 eetlepels [[sesamzaad]]
 - 125 gram [[taugé]]
@@ -50,7 +50,7 @@ status: processed
 - 4 x [[eidooier|eigeel]]
 - [[peper]]
 - [[zout]]
-- zoute [[ketjap manis|ketjap]]
+- [[ketjap asin|zoute ketjap]]
 - 2 [[chilipeper|chili pepers]]
 - 1 uitgeperste teen [[knoflook]]
 - 1 eetlepel rode geroosterde [[paprikapoeder]]
@@ -67,15 +67,15 @@ status: processed
 2. Verhit een koekenpan zonder olie en rooster het [[sesamzaad]] 3 minuten. Laat apart afkoelen.
 3. Snijd [[komkommer]] en [[tomaat|tomaten]] in plakjes en daarna in reepjes.
 4. Snijd de [[zalm]] en [[champignon|champignons]] in plakjes.
-5. Besprenkel de [[zalm]] en [[champignon|champignons]] met [[limoen]]sap, [[peper]] en [[zout]].
+5. Besprenkel de [[zalm]] en [[champignon|champignons]] met [[limoensap]], [[peper]] en [[zout]].
 6. Verhit de olie in een wok en roerbak de [[zalm]] met de [[sambal]] en twee eetlepels [[ketjap manis|ketjap]] op hoog vuur in 3 minuten gaar.
 7. Bak daarna de [[champignon|champignons]] kort op met [[peper]], [[zout]] en 2 eetlepels [[ketjap manis|ketjap]].
 8. Verdeel de [[rijst]] over de kommen en vervolgens de [[komkommer]], tomaat, [[taugé]], [[champignon|champignons]] en de [[zalm]]; wissel af in kleur.
 9. Besprenkel met sesam, leg het [[eidooier|eigeel]] erop en serveer.
 10. Schep alles door elkaar voor het eten met stokjes.
-11. Voor de saus: pers de [[knoflook]] uit, snij de [[chili [[peper]]s]] in grove stukken en doe in een kan voor de staafmixer of in de bak van de keukenmachine.
-12. Voeg de [[sesamolie]], [[suiker]], [[taotjo]], [[chilipoeder]] en [[rijst]]azijn toe en maal fijn.
-13. Voeg [[water]] en [[zout]]e [[ketjap manis|ketjap]] toe zodat het een dikke saus wordt.
+11. Voor de saus: pers de [[knoflook]] uit, snij de chili [[chilipeper|pepers]] in grove stukken en doe in een kan voor de staafmixer of in de bak van de keukenmachine.
+12. Voeg de [[sesamolie]], [[suiker]], [[taotjo]], [[chilipoeder]] en [[rijstazijn]] toe en maal fijn.
+13. Voeg [[water]] en [[ketjap asin|zoute ketjap]] toe zodat het een dikke saus wordt.
 14. Serveer de saus naast de bibimbap of doe een eetlepel eroverheen.
 
 ## Notities

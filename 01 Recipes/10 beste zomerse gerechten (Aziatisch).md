@@ -46,7 +46,7 @@ tags:
 ## Ingrediënten
 - [[varkensvlees]] (schouderkarbonades)
 - geiten- of [[schapenvlees]] (alternatief voor saté kambing)
-- [[vis]] (voor pepesan en [[vis]]balletjes)
+- [[vis]] (voor pepesan en [[visballetjes]])
 - [[rijstvellen|rijstvelletjes]]
 - [[avocado]]
 - [[hoisinsaus]]
@@ -56,7 +56,7 @@ tags:
 - [[nootmuskaat]]
 - [[garnalen]]
 - [[udonnoedels]]
-- kikkoman (zoute [[ketjap manis|ketjap]])
+- kikkoman ([[ketjap asin|zoute ketjap]])
 - [[mie]]
 - [[visballetjes]] (bakso)
 - [[tamarinde]] (asem)
@@ -77,15 +77,15 @@ tags:
 
 ## Bereiding
 1. Maak Indonesische Saté Babi: marineer schouderkarbonades en gril ze op de BBQ.
-2. Maak Indonesische Pepesan: meng [[vis]] met een kruidenmengsel en stoom de pakketjes in aluminiumfolie of [[banaan|bananen]]blad.
+2. Maak Indonesische Pepesan: meng [[vis]] met een kruidenmengsel en stoom de pakketjes in aluminiumfolie of [[bananenblad]].
 3. Maak Vietnamese loempia's: rol verse ingrediënten inclusief [[avocado]] in [[rijstvellen|rijstvelletjes]] en serveer met [[hoisinsaus]].
 4. Maak Indonesische Frikadel: meng [[rundergehakt]] (of half rund/half varken) met [[nootmuskaat]] en [[aardappel]], vorm balletjes en bak ze.
 5. Maak Japanse [[udonnoedels]]: kook udon 10 minuten, combineer met [[garnalen]] en [[avocado]], breng op smaak met kikkoman en [[hoisinsaus]].
-6. Maak Chinese [[mie]]-soep met [[visballetjes]] (Bakso-[[mie]]): bereid [[visballetjes]] voor en bewaar ze, kook [[mie]] en serveer in een smaakvolle soep.
+6. Maak Chinese [[mie|mie-soep]] met [[visballetjes]] ([[mie|Bakso-mie]]): bereid [[visballetjes]] voor en bewaar ze, kook [[mie]] en serveer in een smaakvolle soep.
 7. Maak Indonesische Sajoer Asem: combineer [[zomergroenten]], vlees en [[tamarinde]], voeg [[salamblad|salamblaadjes]] toe en serveer warm.
 8. Maak Japanse Gyoza Dumplings met [[zeekraal]]: maak zelf het deeg, vul met gehakt en [[garnalen]], en bak of stoom de dumplings.
 9. Maak Indonesische Oerapan: meng [[andijvie]] (en eventueel [[taugé]]) met een saus van [[kokosrasp|kokosmeel]] en kruiden.
-10. Maak Kue Pisang: combineer [[banaan|bananen]], [[boter]], [[suiker]], [[vanillesuiker]] en [[bloem]] en bak de [[banaan|bananen]]koek in 30 minuten.
+10. Maak Kue Pisang: combineer [[banaan|bananen]], [[boter]], [[suiker]], [[vanillesuiker]] en [[bloem]] en bak de [[banaan|bananenkoek]] in 30 minuten.
 
 ## Notities
 

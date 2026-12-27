@@ -44,7 +44,7 @@ status: processed
 ## Bereiding
 1. Snijd het grootste deel van het vet aan de randen weg.
 2. Snijd het vlees en het vet in blokjes van ongeveer 2 cm.
-3. Meng [[knoflook]]sap, [[citroensap]], [[sojasaus]], [[zout]] en [[peper]] tot een marinade.
+3. Meng [[knoflook|knoflooksap]], [[citroensap]], [[sojasaus]], [[zout]] en [[peper]] tot een marinade.
 4. Voeg de marinade toe aan het vlees en laat minimaal 1 uur marineren (of een nacht in de koelkast voor meer smaak).
 5. Rijg het vlees op satéprikkers, met minimaal 2 stukjes vet per prikker.
 6. Dep het vlees droog met een keukenpapier.

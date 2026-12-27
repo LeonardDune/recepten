@@ -42,7 +42,7 @@ status: processed
 - 8 [[groene peper|groene chilipepers]], verdeeld in twee porties
 - 4 teentjes [[knoflook]]
 - 1 duimstuk [[gember]], in plakjes gesneden
-- 1 eetlepel lichte [[sojasaus]]
+- 1 eetlepel [[lichte sojasaus]]
 - 1/4 theelepel [[zout]]
 - snufje [[witte peper]]
 - [[olie]] om in te bakken
@@ -53,7 +53,7 @@ status: processed
 2. Verhit [[olie]] in een wok en bak de [[spareribs]] goudbruin en geurig. Neem hier de tijd voor, dit kan enkele minuten duren.
 3. Voeg kokend water toe samen met de plakjes [[gember]] en de helft van de chilipepers. Doe het deksel op de wok en kook 15 minuten, totdat de [[spareribs]] gaar zijn.
 4. Verwijder de chilipepers en gooi ze weg.
-5. Voeg de resterende verse chilipepers en de [[knoflook]] toe. Breng op smaak met [[zout]], lichte [[sojasaus]] en [[witte peper]], en kook nog ongeveer 5 minuten op hoog vuur zodat de soep iets indikt.
+5. Voeg de resterende verse chilipepers en de [[knoflook]] toe. Breng op smaak met [[zout]], [[lichte sojasaus]] en [[witte peper]], en kook nog ongeveer 5 minuten op hoog vuur zodat de soep iets indikt.
 6. Serveer met gestoomde rijst of gebruik als basis voor een noedelsoep.
 
 ## Notities

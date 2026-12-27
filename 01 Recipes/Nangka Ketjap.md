@@ -39,7 +39,7 @@ status: processed
 - [[limoen]]
 - [[knoflook]]
 - [[terasi]]
-- [[sambal]] trassi
+- [[sambal terasi|sambal trassi]]
 - pittige ketjap saus
 
 ## Bereiding

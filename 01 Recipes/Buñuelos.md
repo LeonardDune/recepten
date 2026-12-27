@@ -32,7 +32,7 @@ tried: false
 > Buñuelos zijn knapperige, gefrituurd gebakjes die een populair straatvoedsel zijn in heel Mexico. Bestrooid met kaneelsuiker en warm geserveerd zijn ze op hun allerbest.
 
 ## Ingrediënten
-- 480 ml [[bloem]] (patent[[bloem]]), plus extra om te bestuiven
+- 480 ml [[bloem]] ([[bloem|patentbloem]]), plus extra om te bestuiven
 - ½ tl gemalen [[kaneel]]
 - 1 tl [[bakpoeder]]
 - 2 el [[suiker|kristalsuiker]]
@@ -50,7 +50,7 @@ tried: false
 4. Meng voor de topping de [[kaneel]] en suiker in een klein kommetje.
 5. Verhit de olie in een zware, diepe koekenpan op middelhoog vuur totdat een klein stukje deeg sist en naar boven drijft wanneer je het erin laat vallen.
 6. Leg voorzichtig één deegschijfje in de hete olie en duw het met een metalen tang onder het oppervlak. Bak 2-3 minuten tot goudbruin en leg daarna op een afkoelrek boven een bakplaat om uit te lekken.
-7. Bestrooi beide kanten met het [[kaneel]]suikermengsel. Herhaal met de overige deegschijfjes en serveer direct.
+7. Bestrooi beide kanten met het [[kaneel|kaneelsuikermengsel]]. Herhaal met de overige deegschijfjes en serveer direct.
 
 ## Notities
 

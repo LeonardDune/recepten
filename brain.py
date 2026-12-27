@@ -6,6 +6,7 @@ Gebruik:
   python brain.py --gaps               # ingrediënten zonder eigen note (gesorteerd op frequentie)
   python brain.py --gaps --create      # zelfde + maak de ontbrekende stubs meteen aan
   python brain.py --namen              # nieuwe, dubbele en Engelse ingrediëntnamen (tegen de aliases in 02 Ingredients)
+  python brain.py --links              # links midden in een woord (moet 0 zijn) en links op een deel van een naam
   python brain.py --beschrijving       # ingrediëntnotities zonder beschrijving
   python brain.py --namen --koppel     # zelfde + zet bekende synoniemen meteen om naar de hoofdnaam
   python brain.py --stats              # overzicht van de vault
@@ -86,6 +87,51 @@ def add_alias(path: Path, alias: str) -> None:
     else:
         t = re.sub(r"\n---", lambda m: f"\naliases:\n{regel}---", t, count=1)
     path.write_text(t, encoding="utf-8")
+
+
+# Een link staat altijd om het hele woord. Niet goed: c[[ham]]pignons, [[sla]]ger, [[chili[[peper]]s]], eende-[[ei]].
+_LINK = r"\[\[[^\[\]\n]*\]\]"
+IN_WOORD_RE = re.compile(rf"\[\[[^\]\n]*\[\[|[^\W\d_]{_LINK}|{_LINK}[^\W\d_]|(?<!\]\])(?<=[^\W\d_]-){_LINK}|{_LINK}-(?=[^\W\d_])")
+
+
+def foute_links(tekst: str) -> list[str]:
+    """Links midden in een woord. Geeft per fout het woord zoals het er staat."""
+    romp = FRONTMATTER_RE.sub("", tekst.replace("\r\n", "\n"), count=1)
+    uit = []
+    for m in IN_WOORD_RE.finditer(romp):
+        a = max(romp.rfind(" ", 0, m.start()), romp.rfind("\n", 0, m.start())) + 1
+        uit.append(re.match(r"(?:\[\[[^\n]*?\]\]|\S)*", romp[a:])[0][:60])
+    return list(dict.fromkeys(uit))
+
+
+def smalle_links(tekst: str, names: dict[str, str]) -> list[str]:
+    """Links op een deel van een langere, bekende naam: rode [[ui]] terwijl rode ui een eigen ingrediënt is."""
+    uit = []
+    for m in re.finditer(r"(?:(?<![\w'\]-])([\w'-]+) )?\[\[([^\[\]|\n]+)(?:\|([^\[\]\n]+))?\]\]", tekst):
+        naam = nfc(f"{m[1]} {m[3] or m[2]}") if m[1] else ""
+        if naam in names and nfc(m[2]) in names and names[naam] != names[nfc(m[2])]:
+            uit.append(f"{m[0]} -> {names[naam]}")
+    return list(dict.fromkeys(uit))
+
+
+def geldige_naam(naam: str, titels: set[str]) -> bool:
+    """Alleen een gewone naam wordt een notitie: geen haakjes, geen titel van een recept."""
+    return bool(naam.strip()) and not re.search(r"[\[\]|#<>:/\\*?\"]", naam) and nfc(naam) not in titels
+
+
+def cmd_links() -> int:
+    """Controleert alle recepten op links die niet om het hele woord of de hele naam staan."""
+    names = read_aliases()[0]
+    fout = 0
+    for naam, tekst in load_recipes().items():
+        f = foute_links(tekst)
+        fout += len(f)
+        for x in f:
+            print(f"FOUT      {naam[:-3]}: {x}")
+        for x in smalle_links(tekst, names):
+            print(f"nakijken  {naam[:-3]}: {x}")
+    print(f"Links midden in een woord: {fout}")
+    return 1 if fout else 0
 
 
 def zonder_beschrijving() -> list[str]:
@@ -176,8 +222,13 @@ def cmd_gaps(create: bool) -> None:
         print(f"{ing:<30} {cnt:>12}  {recepten}{meer}")
 
     if create:
+        titels = {nfc(n[:-3]) for n in recipes}
+        besmet = {n for n, t in recipes.items() if foute_links(t)}
         print(f"\n→ Stubs aanmaken voor {len(gaps)} ingrediënten...")
         for ing in gaps:
+            if not geldige_naam(ing, titels) or set(sources[ing]) <= besmet:
+                print(f"  ✗ {ing}: overgeslagen, herstel eerst de link (python brain.py --links)")
+                continue
             path = ING_DIR / f"{ing}.md"
             path.write_text(ingredient_stub(ing), encoding="utf-8")
             print(f"  ✓ {path.name}")
@@ -361,6 +412,7 @@ def main() -> None:
     )
     parser.add_argument("--gaps",   action="store_true", help="toon ingrediënten zonder note")
     parser.add_argument("--namen",  action="store_true", help="vergelijk ingrediëntnamen met de synoniemen in 02 Ingredients")
+    parser.add_argument("--links", action="store_true", help="controleer of links om het hele woord staan")
     parser.add_argument("--beschrijving", action="store_true", help="ingrediëntnotities zonder beschrijving")
     parser.add_argument("--koppel", action="store_true", help="zet bekende synoniemen om naar de hoofdnaam (samen met --namen)")
     parser.add_argument("--dagen",  type=int, default=0, metavar="N", help="losse tekstregels alleen bekijken in recepten van de laatste N dagen (samen met --namen)")
@@ -372,6 +424,8 @@ def main() -> None:
 
     if args.namen:
         cmd_namen(koppel=args.koppel, dagen=args.dagen)
+    elif args.links:
+        sys.exit(cmd_links())
     elif args.beschrijving:
         print("\n".join(zonder_beschrijving()) or "Alle ingrediënten hebben een beschrijving.")
     elif args.gaps:

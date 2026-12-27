@@ -43,9 +43,9 @@ tags:
 
 ## Bereiding
 1. Snijd de [[aubergine]] met schil in dikke plakken, bestrooi met [[zout]] en bak aan beide kanten bruin. Haal ze eruit voordat ze helemaal gaar zijn.
-2. Wrijf uien, sambaloelek en suiker samen met de gepelde [[tomaat|tomaten]].
+2. Wrijf uien, sambaloelek en suiker samen met de [[gepelde tomaten]].
 3. Bak het tomatenmengsel in de resterende [[olie]] en laat de saus iets indikken.
-4. Meng [[sojasaus]] en [[citroensap]] door het mengsel en verdeel het over de [[aubergine]]plakken.
+4. Meng [[sojasaus]] en [[citroensap]] door het mengsel en verdeel het over de [[aubergine|aubergineplakken]].
 5. Tip: om tomaten te pellen, maak kleine insnijdingen in de schil en leg ze ongeveer 10 minuten in heet water. De schil laat dan gemakkelijk los.
 
 ## Notities

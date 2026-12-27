@@ -53,9 +53,9 @@ status: processed
 
 ## Bereiding
 1. Meet alle ingrediënten af en voeg ze samen in een pan op middelhoog vuur.
-2. Plet de [[knoflook]]teentjes, verwijder de schil en laat ze groot en grof in de saus sudderen.
+2. Plet de [[knoflook|knoflookteentjes]], verwijder de schil en laat ze groot en grof in de saus sudderen.
 3. Laat de saus ongeveer 15 minuten sudderen totdat de saus indikt en de kruiden goed oplossen.
-4. Giet de saus door een zeef om de [[knoflook]]stukjes eruit te filteren.
+4. Giet de saus door een zeef om de [[knoflook|knoflookstukjes]] eruit te filteren.
 5. Laat de saus afkoelen; hij wordt nog dikker bij het afkoelen.
 6. Als de saus te dik wordt, verwarm hem dan een paar seconden (5 sec.) in de magnetron met een of twee eetlepels [[water]] en roer goed door.
 7. Bewaar de hoisinsaus wekenlang in de koelkast in een schone pot.

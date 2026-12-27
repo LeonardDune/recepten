@@ -46,7 +46,7 @@ tags:
 ## Bereiding
 1. Hak de [[sjalot|sjalotten]] en [[knoflook]] fijn.
 2. Wrijf de [[sjalot|sjalotten]], [[knoflook]] en [[sambal oelek]] samen tot een pasta in een vijzel. Voeg een beetje [[zout]] toe om het wrijven te vergemakkelijken.
-3. Voeg het [[citroen]]sap, de [[ketjap manis|kecap manis]] en de [[olie]] toe aan de vijzel en roer alles goed door.
+3. Voeg het [[citroensap]], de [[ketjap manis|kecap manis]] en de [[olie]] toe aan de vijzel en roer alles goed door.
 4. Proef de saus en breng op smaak: zoet, zuur, hartig en [[zout]] moeten in balans zijn.
 5. Snijd de [[aubergine]] (en eventueel de [[courgette]]) in flinterdunne plakjes.
 6. Bestrooi de plakjes met een beetje [[zout]] en meng ze door de colo-colo saus.

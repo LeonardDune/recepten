@@ -37,7 +37,7 @@ status: processed
 - 210 ml lauwwarm [[water]]
 - 50 gram [[margarine]]
 - 50 gram [[suiker]]
-- 13 gram instant [[gist]]
+- 13 gram [[instantgist|instant gist]]
 - 8 gram [[bakpoeder]]
 - snufje [[zout]]
 - 250 gram [[vegetarisch gehakt]] (bijv. van De Vegetarische Slager)

@@ -48,15 +48,15 @@ tags:
 - 1 gehakt teentje [[knoflook]]
 - 2 theelepels [[sambal oelek]]
 - 1 theelepel [[laos]] (galangal)
-- 1 theelepel gemalen [[gember]]
+- 1 theelepel [[gemberpoeder|gemalen gember]]
 - 1/2 theelepel [[kurkuma]]
 - 1 stengel [[sereh]] (citroengras)
 
 ## Bereiding
-1. Snijd de [[aardappel]]en in blokjes en breek de [[sperziebonen]] in stukken.
+1. Snijd de [[aardappel|aardappelen]] in blokjes en breek de [[sperziebonen]] in stukken.
 2. Wrijf de kruiden samen zonder de [[sereh]].
-3. Breng de bouillon aan de kook en voeg de kruiden, [[aardappel]]blokjes, [[sperziebonen]], [[santen]] en de [[sereh]] toe.
-4. Laat koken totdat de [[aardappel]]en bijna gaar zijn.
+3. Breng de bouillon aan de kook en voeg de kruiden, [[aardappel|aardappelblokjes]], [[sperziebonen]], [[santen]] en de [[sereh]] toe.
+4. Laat koken totdat de [[aardappel|aardappelen]] bijna gaar zijn.
 5. Breek de [[ei|eieren]] één voor één in de sayur en laat ze stollen zonder te roeren, zoals gepocheerde [[ei|eieren]].
 6. Serveer direct.
 

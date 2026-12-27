@@ -44,7 +44,7 @@ status: processed
 1. Verdun de asem ([[tamarinde]]) met een paar eetlepels [[water]] (ongeveer vier) en een theelepel [[zout]].
 2. Snijd de [[tempeh]] cake in de lengte doormidden.
 3. Snijd de twee stukken in plakjes van 1 cm dik.
-4. Marineer de plakjes minimaal een uur in het [[tamarinde]][[water]] (afgedekt in de koelkast). De [[tempeh]] absorbeert het [[tamarinde]][[water]] volledig.
+4. Marineer de plakjes minimaal een uur in het [[tamarinde|tamarindewater]] (afgedekt in de koelkast). De [[tempeh]] absorbeert het [[tamarinde|tamarindewater]] volledig.
 5. Verhit ruim olie in een pan.
 6. Bak 4 à 5 plakjes tegelijk (niet te veel tegelijk, anders koelt de olie te snel af).
 7. Bak de plakjes goudbruin en knapperig, ongeveer 4 minuten.

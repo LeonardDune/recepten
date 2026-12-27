@@ -44,7 +44,7 @@ tags:
 ## Bereiding
 1. Meng de [[maizena]] met 100 milliliter [[water]] in een kom tot een dikke saus. Zet apart.
 2. Breng in een steelpan op middelhoog vuur de [[kokosmelk]] met de [[vanillesuiker]], [[javaanse suiker|palmsuiker]] en het [[pandanblad]] aan de kook.
-3. Giet de [[maizena]]pasta al roerend bij het [[kokosmelk]]mengsel.
+3. Giet de [[maizena|maizenapasta]] al roerend bij het [[kokosmelk|kokosmelkmengsel]].
 4. Zet het vuur laag en roer met een garde tot het mengsel dik is. Dit duurt 3 tot 5 minuten.
 5. Verwijder het [[pandanblad]] en giet het mengsel in een ingevette bakvorm (20x25 cm) bekleed met bakpapier in een gelijkmatige laag.
 6. Strijk glad met de achterkant van een natte lepel en laat volledig afkoelen op het aanrecht.

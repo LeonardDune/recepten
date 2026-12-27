@@ -54,7 +54,7 @@ status: processed
 
 ## Bereiding
 1. Haal de [[loempiavellen]] uit de vriezer en laat ze ontdooien. Zodra je ze één voor één los kunt trekken, leg je de stapel velletjes onder een klamme theedoek zodat ze niet uitdrogen.
-2. Bak het [[gehakt]] op in een eetlepel [[olie]] met de fijn[[gehakt]]e teen [[knoflook]], fijn[[gehakt]]e verse [[gember]] en de helft van het [[zout]]. Zorg dat het [[gehakt]] gaar is en haal het van het vuur zodat het kan afkoelen.
+2. Bak het [[gehakt]] op in een eetlepel [[olie]] met de fijngehakte teen [[knoflook]], fijngehakte verse [[gember]] en de helft van het [[zout]]. Zorg dat het [[gehakt]] gaar is en haal het van het vuur zodat het kan afkoelen.
 3. Klop de 4 [[ei|eieren]] goed los en voeg de fijngesneden [[prei]], [[rode ui]] en [[lente-ui]] toe, samen met de [[ketoembar]], [[djinten]], [[kurkuma|koenjit]], [[kardemom]] en de rest van het [[zout]].
 4. Voeg het afgekoelde [[gehakt]] toe aan het eibeslag en schep alles goed door zodat de ingrediënten goed bedekt zijn met eibeslag.
 5. Leg een loempiavelletje als een ruit op een plank. Schep met een kleine sauslepel een portie vulling iets onder het midden van de ruit.

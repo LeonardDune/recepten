@@ -36,7 +36,7 @@ status: processed
 
 ## Ingrediënten
 - 200 gram [[maïs]] uit blik
-- 40 gram [[wortel]]plakjes
+- 40 gram [[wortel|wortelplakjes]]
 - 2 tenen [[knoflook]]
 - 2 eetlepels [[rode ui]]
 - 1 ei
@@ -56,11 +56,11 @@ status: processed
 ## Bereiding
 1. Doe de helft van de [[maïs]] (100 gram) in een kan samen met het ei, de [[knoflook]], de poederkruiden ([[laos]], [[ketoembar]], [[djinten]], [[kentjoer]]) en het [[zout]].
 2. Zet 3 seconden de staafmixer op het mengsel zodat je een grof beslag krijgt.
-3. Giet het beslag in een schaal en voeg de [[rode ui]], verse [[selderij]], verse [[koriander]], [[wortel]]plakjes en de rest van de [[maïs|mais]]korrels toe.
+3. Giet het beslag in een schaal en voeg de [[rode ui]], verse [[selderij]], verse [[koriander]], [[wortel|wortelplakjes]] en de rest van de [[maïs|maiskorrels]] toe.
 4. Schep het [[rijstmeel]] door het mengsel. Voeg eventueel de [[chilipeper]] of rawit toe.
 5. Verhit [[olie]] in een pan op matig vuur (niet te heet, anders wordt de binnenkant niet gaar).
 6. Frituur de koekjes een paar minuten tot ze goudbruin zijn, keer ze halverwege.
-7. Serveer met [[chilisaus]] of zoete [[ketjap manis|ketjap]] en sprenkel vlak voor het opdienen wat [[limoen]]sap over de perkedel.
+7. Serveer met [[chilisaus]] of zoete [[ketjap manis|ketjap]] en sprenkel vlak voor het opdienen wat [[limoensap]] over de perkedel.
 
 ## Notities
 

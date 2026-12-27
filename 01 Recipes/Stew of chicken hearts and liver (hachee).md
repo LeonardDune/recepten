@@ -46,7 +46,7 @@ status: processed
 - peper
 
 ## Bereiding
-1. Kook de harties (en levers) in licht ge[[zout]]en water. Kook de harties 10 minuten en voeg de levers 3 minuten later toe. Schep het schuim van de bouillon af.
+1. Kook de harties (en levers) in licht gezouten water. Kook de harties 10 minuten en voeg de levers 3 minuten later toe. Schep het schuim van de bouillon af.
 2. Snijd de harties en levers doormidden.
 3. Laat de [[laksa]] (noedels) weken in heet water.
 4. Maal uien, [[knoflook]] en kaarsnoten met de [[suiker]] fijn tot een pasta en bak dit in de [[olie]] tot de uien lichtgeel worden.

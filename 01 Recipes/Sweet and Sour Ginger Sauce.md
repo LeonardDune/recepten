@@ -44,7 +44,7 @@ status: processed
 - 1/2 tablespoon of cornstarch
 
 ## Bereiding
-1. Hak de [[sjalot]]ten en [[knoflook]] fijn en bak ze in de [[olie]] in een steelpan.
+1. Hak de [[sjalot|sjalotten]] en [[knoflook]] fijn en bak ze in de [[olie]] in een steelpan.
 2. Voeg het [[gemberpoeder]], de [[tomatenpuree]], de [[bouillon]] en de [[azijn]] toe.
 3. Bind de saus met de [[maizena]] en laat een minuutje sudderen.
 4. Roer de [[stemgember]] erdoor.

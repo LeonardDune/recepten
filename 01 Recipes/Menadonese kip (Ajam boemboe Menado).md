@@ -40,8 +40,8 @@ status: processed
 - 1 ei
 - 1/2 liter [[water]]
 - 5 eetlepels gesnipperde uien
-- 2 [[rode lombok]]s
-- 5 [[groene lombok]]s
+- 2 [[rode lombok|rode lomboks]]
+- 5 [[groene lombok|groene lomboks]]
 - 1 theelepel [[gemberpoeder]]
 - 2 eetlepels gesneden [[prei]]
 - 2 eetlepels gesneden [[bieslook]]

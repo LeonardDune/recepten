@@ -47,7 +47,7 @@ tried: false
 - 2 el [[appelciderazijn]]
 - 2 blikken (à 425 g) [[hominy]] (pozole), uitgelekt
 - [[radijs|radijsjes]], in plakjes (om te serveren)
-- [[koriander]]blad (om te serveren)
+- [[koriander|korianderblad]] (om te serveren)
 - gefrituurde [[tortillachips]] (totopos) (om te serveren)
 - [[witte ui]], gehakt (om te serveren)
 - [[kool]], fijngesneden (om te serveren)

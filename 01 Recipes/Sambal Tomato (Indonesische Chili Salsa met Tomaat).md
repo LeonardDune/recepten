@@ -35,13 +35,13 @@ status: processed
 > Sambal Tomato is een eenvoudige Indonesische chili salsa waarbij tomatenpuree wordt gemengd met sambal ulek of sambal trassi. Door de tomatenpuree is deze sambal minder pittig dan een gewone sambal. Gebruik bij voorkeur een kwalitatieve Italiaanse tomatenpuree van pomodori-tomaten voor de beste smaak. Heerlijk bij groentegerechten of nasi kuning.
 
 ## Ingrediënten
-- 5 [[lombok]]s (rode pepers)
+- 5 [[lombok|lomboks]] (rode pepers)
 - 1/2 theelepel [[zout]]
 - 1 theelepel [[tomatenpuree]]
 - [[terasi]] (optioneel, weglaten voor vegetarisch)
 
 ## Bereiding
-1. Wrijf de [[lombok]]s samen met [[terasi]] en [[zout]] fijn in een vijzel tot een sambal ulek of sambal [[terasi]].
+1. Wrijf de [[lombok|lomboks]] samen met [[terasi]] en [[zout]] fijn in een vijzel tot een sambal ulek of [[sambal terasi]].
 2. Voeg een theelepel [[tomatenpuree]] toe en roer dit er goed doorheen.
 3. Serveer direct. Deze sambal is niet lang houdbaar, ook niet in de koelkast.
 

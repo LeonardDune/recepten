@@ -50,7 +50,7 @@ tags:
 1. Doe de [[ui|uien]], [[knoflook]], 2/3 van de [[petehbonen]], [[chilipeper]], [[javaanse suiker|gula jawa]], [[zout]] en [[mosterd]] in een mengbeker voor de staafmixer of in de keukenmachine en maal fijn.
 2. Snijd de [[biefstuk]] in grove stukken.
 3. Voeg [[olie]] toe aan de pan en voeg het kruidenmengsel, het vlees en de rest van de [[petehbonen]] toe samen met het [[water]]; roer kort door.
-4. Voeg de [[ketjap manis|kecap manis]], [[ketjap asin|kecap asin]] en het [[limoen]]sap toe.
+4. Voeg de [[ketjap manis|kecap manis]], [[ketjap asin|kecap asin]] en het [[limoensap]] toe.
 5. Breng aan de kook, zet het vuur laag en laat 2 uur sudderen.
 6. Verwijder het deksel tijdens het laatste uur zodat de saus kan inkoken.
 

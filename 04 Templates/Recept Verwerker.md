@@ -67,6 +67,7 @@ INSTRUCTIES:
    - Hoeveelheid + eenheid als platte tekst, ingrediëntnaam als [[wikilink]]
    - Gebruik enkelvoud en lowercase voor de wikilink-naam
    - Als de wikilink-naam verschilt van de weergavenaam, gebruik dan [[wikilink|weergavenaam]]
+   - Leg links op betekenis, nooit op letters: bepaal eerst welk ingrediënt bedoeld is. De link staat om het hele woord of de hele naam: [[champignon|champignons]], [[knoflook|knoflookteentjes]], [[rode ui]]. Nooit c[[ham]]pignons, [[sla]]ger of rode [[ui]]. Geen ingrediënt (folie, bebloemd, rijstkoker) betekent geen link
    - Voorbeelden:
      * "500 gr [[gehakt]]"
      * "1 [[ei]]"

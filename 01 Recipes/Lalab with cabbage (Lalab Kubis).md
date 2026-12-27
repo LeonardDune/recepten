@@ -38,7 +38,7 @@ status: processed
 - [[sambal]] (chili salsa)
 
 ## Bereiding
-1. Giet kokend water over de [[kool]]bladeren totdat ze zacht zijn.
+1. Giet kokend water over de [[kool|koolbladeren]] totdat ze zacht zijn.
 2. Laat ze ongeveer 3 minuten in het water staan totdat de bladeren zacht zijn.
 3. Giet het water af.
 4. Smeer [[sambal]] op elk blad.

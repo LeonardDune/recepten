@@ -39,7 +39,7 @@ status: processed
 
 ## Ingrediënten
 - 1/2 [[komkommer]]
-- de kern van 2 [[sla]]kroppen
+- de kern van 2 [[sla|slakroppen]]
 - 50 gram geraspte kokos ([[kokosrasp]])
 - 1 eetlepel geraspte [[santen]]
 - [[citroensap]]

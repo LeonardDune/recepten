@@ -38,7 +38,7 @@ tags:
 - 3 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]]
-- 2 theelepels gemalen [[gember]]
+- 2 theelepels [[gemberpoeder|gemalen gember]]
 - 1 stuk [[sereh]] (citroengras)
 - [[zout]]
 

@@ -46,7 +46,7 @@ tried: false
 - 2 el [[chipotlepepers in adobosaus]], fijngehakt
 - 2 el [[tomatenpuree]]
 - 3 el [[appelciderazijn]]
-- 720 ml kip- of groente[[bouillon]]
+- 720 ml kip- of [[groentebouillon]]
 - 1 el plantaardige olie (voor de vulling)
 - 1 middelgrote ui, gesnipperd
 - 2 verse jalapeños, zonder zaadjes en fijngehakt (of gebruik jalapeños uit blik)

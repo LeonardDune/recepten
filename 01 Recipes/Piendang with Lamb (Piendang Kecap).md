@@ -40,7 +40,7 @@ status: processed
 - 1 gehakt teentje [[knoflook]]
 - 1 theelepel [[sambal terasi]]
 - 1 theelepel [[laos]] (galangal)
-- 1 theelepel gemalen [[gember]]
+- 1 theelepel [[gemberpoeder|gemalen gember]]
 - 1 stengel [[sereh|citroengras]]
 - [[tamarinde]] ter grootte van een walnoot
 - 2 eetlepels [[ketjap manis|kecap]] (sojasaus)

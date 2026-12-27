@@ -36,7 +36,7 @@ status: processed
 - ½ [[wortel]] (ca. 75 g)
 - 1 kleine [[pastinaak]] (ca. 150 g)
 - ¼ tl gemalen [[nootmuskaat]]
-- 2 el fijngehakte [[tijm]]blaadjes
+- 2 el fijngehakte [[tijm|tijmblaadjes]]
 - 1 [[ei]]
 - 20 g [[boter]]
 - 1 el [[olijfolie]]

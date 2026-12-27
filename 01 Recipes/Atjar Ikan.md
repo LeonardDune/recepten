@@ -39,7 +39,7 @@ tags:
 - 200 gram [[rode ui]]
 - 3 tenen [[knoflook]]
 - 5 cm verse [[gember]]
-- 2 cm verse [[kentjoer]] (of 1/2 theelepel [[kentjoer]]poeder)
+- 2 cm verse [[kentjoer]] (of 1/2 theelepel [[kentjoer|kentjoerpoeder]])
 - 4-5 blaadjes [[jeruk purut]]
 - 4 [[kemirinoten]]
 - 1 theelepel [[kurkuma|koenjit]]
@@ -53,7 +53,7 @@ tags:
 - [[frituurolie]]
 
 ## Bereiding
-1. Ontdooi de [[visfilet]]s en dep ze droog.
+1. Ontdooi de [[visfilet|visfilets]] en dep ze droog.
 2. Frituur de vis in een paar minuten gaar en laat uitlekken op keukenpapier.
 3. Wrijf de helft van de uien samen met [[knoflook]], [[gember]], [[kentjoer]], [[kurkuma|koenjit]], [[zout]], [[kemirinoten]] en [[suiker]] tot een boemboe.
 4. Schep het meeste olie uit de pan en laat een laag van ongeveer 2 eetlepels over.

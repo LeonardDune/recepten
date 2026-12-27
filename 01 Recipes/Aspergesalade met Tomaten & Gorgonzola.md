@@ -58,7 +58,7 @@ status: processed
 4. Doe de [[asperge|asperges]], [[kerstomaatjes|cherrytomaatjes]] en [[rode ui]] in een grote schaal.
 5. Klop in een kleine kom de [[rode wijnazijn]], [[honing]], [[zout]], peper, [[oregano]] en [[olijfolie]] door elkaar tot een gladde dressing.
 6. Giet de dressing over de salade en schep alles goed door.
-7. Schik de salade op een serveerschaal en strooi de [[gorgonzola]]kruimels en het geroosterde [[amandelschaafsel]] erover.
+7. Schik de salade op een serveerschaal en strooi de [[gorgonzola|gorgonzolakruimels]] en het geroosterde [[amandelschaafsel]] erover.
 8. Serveer direct of gekoeld.
 
 ## Notities

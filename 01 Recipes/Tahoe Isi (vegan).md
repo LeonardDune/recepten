@@ -38,7 +38,7 @@ status: processed
 ## Ingrediënten
 - 1 blok [[tofu|tahoe]] (500 gram)
 - 1 eetlepel [[zout]] (voor marinade)
-- 2 [[knoflook]]tenen uitgeperst (voor marinade)
+- 2 [[knoflook|knoflooktenen]] uitgeperst (voor marinade)
 - lauwwarm [[water]] (voor marinade)
 - 1 [[ui|uitje]] (voor vulling)
 - 1 teen knoflook (voor vulling)
@@ -59,10 +59,10 @@ status: processed
 ## Bereiding
 1. Snij het blok [[tofu|tahoe]] door de helft, nog eens door de helft en snij dan dikke plakjes die je nog een keer diagonaal snijdt.
 2. Schep het midden van elk stuk [[tofu|tahoe]] met een theelepel eruit en bewaar de uitgeschepte [[tofu|tahoe]] voor iets anders.
-3. Marineer alle [[tofu|tahoe]] blokken 1 uur in lauwwarm [[water]] met 1 eetlepel [[zout]] en twee uitgeperste [[knoflook]]tenen. Draai ze na een half uur even om.
+3. Marineer alle [[tofu|tahoe]] blokken 1 uur in lauwwarm [[water]] met 1 eetlepel [[zout]] en twee uitgeperste [[knoflook|knoflooktenen]]. Draai ze na een half uur even om.
 4. Maak ondertussen de vulling door 1 [[ui|uitje]], 1 teen [[knoflook]], 1 [[wortel|winterpeen]], [[kool]] en [[selderij]] met een halve theelepel [[zout]] en [[sambal]] fijn te malen in de blender.
 5. Bak de vulling kort op in wat olie zodat de smaken goed binden.
-6. Rooster de [[kemirinoten]] en maal of wrijf ze fijn in de vijzel. Voeg de [[ketoembar]], [[kurkuma|koenjit]], [[zout]] en uitgeperste [[knoflook]]teen toe.
+6. Rooster de [[kemirinoten]] en maal of wrijf ze fijn in de vijzel. Voeg de [[ketoembar]], [[kurkuma|koenjit]], [[zout]] en uitgeperste [[knoflook|knoflookteen]] toe.
 7. Maak met deze kruiden een dik papje van [[rijstmeel]] en [[water]] (vergelijkbaar met de dikte van slasaus), zodat het goed plakt aan de [[tofu|tahoe]].
 8. Vul de uitgehohlde [[tofu|tahoe]] stukken met de gebakken vulling en druk goed aan.
 9. Haal de gevulde [[tofu|tahoe]] stukken door het beslag.

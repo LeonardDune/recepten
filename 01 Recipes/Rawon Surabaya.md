@@ -38,7 +38,7 @@ status: processed
 - 2 eetlepels [[olie]]
 - 1/2 L [[water]]
 - 3 eetlepels gehakte uien
-- 2 gehakte [[knoflook]]teentjes
+- 2 gehakte [[knoflook|knoflookteentjes]]
 - 1 theelepel [[terasi]]
 - 3 [[kloewak]]
 - 2 theelepels [[ketoembar|korianderpoeder]]

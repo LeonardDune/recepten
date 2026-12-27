@@ -35,11 +35,11 @@ status: processed
 
 ## Ingrediënten
 - 3 schijfjes [[gember|gemberwortel]]
-- 2 eetlepels [[azijn]] (bijv. appel[[azijn]])
+- 2 eetlepels [[azijn]] (bijv. [[appelciderazijn|appelazijn]])
 - 2 theelepels [[suiker]] (of iets meer naar smaak)
 - 1 eetlepel soya ([[ketjap asin]])
 - 2 theelepels [[maizena]]
-- 1 dl [[bouillon]] (bij voorkeur groenten[[bouillon]])
+- 1 dl [[bouillon]] (bij voorkeur [[groentebouillon|groentenbouillon]])
 
 ## Bereiding
 1. Trek de [[bouillon]] ongeveer een kwartier met de [[gember|gemberwortel]] (schilletje verwijderd) op laag vuur.

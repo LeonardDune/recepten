@@ -33,7 +33,7 @@ status: processed
 > Rendang Telor is een snel en 100% vegetarisch rendang recept uit Padang, Sumatra, waarbij hardgekookte eieren worden gestoofd in een rijke, kruidige kokossaus gekleurd met kurkuma. Het gerecht is een stuk sneller klaar dan een traditionele rendang en heeft heldere kleuren en smaken.
 
 ## Ingrediënten
-- 6 eend[[ei|eieren]] of 10 kippenieren, hardgekookt
+- 6 [[eendenei|eendeieren]] of 10 kippenieren, hardgekookt
 - 1/4 blok [[santen]] (kokosroom) met 2 dl water
 - 1/2 liter [[water]] of bouillon
 - 2 eetlepels gehakte ui

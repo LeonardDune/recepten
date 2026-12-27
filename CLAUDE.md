@@ -49,6 +49,14 @@ Elk recept in `01 Recipes/` heeft:
 
 Ingrediënten worden als `[[wikilinks]]` geschreven zodat ze linken naar notes in `02 Ingredients/`.
 
+**Links leggen (altijd):**
+
+- Kies de link op betekenis, niet op letters. Lees de zin, bepaal welk ingrediënt bedoeld is en link daarnaar. Champignons zijn geen ham, een slager is geen sla, folie is geen olie, beslag is geen sla.
+- Gebruik nooit zoeken en vervangen om links te plaatsen, ook niet op hele woorden.
+- De link staat om het hele woord of de hele naam: `[[champignon|champignons]]`, `[[knoflook|knoflookteentjes]]`, `[[rode ui]]`. Nooit `c[[ham]]pignons`, `[[knoflook]]teentjes` of `rode [[ui]]`.
+- Is het geen ingrediënt (folie, bebloemd, rijstkoker), dan komt er geen link. Bij twijfel ook niet.
+- Na elke wijziging: `python brain.py --links`. Het aantal links midden in een woord moet 0 zijn. Kijk de regels met "nakijken" zelf na.
+
 **Ingrediëntnamen (altijd, ook bij een foto, een clip of een recept uit de chat):**
 
 - Elke notitie in `02 Ingredients/` is één ingrediënt. De bestandsnaam is de hoofdnaam. Andere namen, ook Engelse en andere spellingen, staan in `aliases`.

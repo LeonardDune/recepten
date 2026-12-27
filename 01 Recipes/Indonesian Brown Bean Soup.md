@@ -65,7 +65,7 @@ tags:
 3. Fruit de bumbu samen met de stukjes [[varkensbuik]].
 4. Voeg de tomaten in stukken toe samen met de rest van de fijngesneden ui. Roerbak goed in de pan.
 5. Leg het [[kluifbeen]] en het [[rundvlees]] in de pan en voeg 1,5 liter water toe (of tot de rand van de pan).
-6. Voeg de [[salamblad]]en toe.
+6. Voeg de [[salamblad|salambladen]] toe.
 7. Breng aan de kook, zet het vuur laag en laat 50 minuten sudderen.
 8. Verwijder indien nodig het schuim dat zich op het oppervlak vormt.
 9. Was en snijd de [[prei]] in zeer fijne stukjes.

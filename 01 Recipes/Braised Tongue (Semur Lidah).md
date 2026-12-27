@@ -40,7 +40,7 @@ tags:
 - 1 theelepel [[sambal oelek]]
 - 2 grote [[tomaat|tomaten]], in plakken
 - 2 eetlepels fijngehakte [[selderij]]
-- 1 eetlepel zoete [[sojasaus]] (kecap manis)
+- 1 eetlepel [[ketjap manis|zoete sojasaus]] (kecap manis)
 - [[peper]]
 - [[zout]]
 
@@ -50,7 +50,7 @@ tags:
 3. Verhit de [[boter]] in een pan op laag vuur en bak de plakken tong zachtjes aan beide kanten, ongeveer 10 minuten per kant.
 4. Voeg de [[ui|uien]], [[knoflook]], [[sambal oelek]] en gesneden [[tomaat|tomaten]] toe.
 5. Voeg 2 deciliter van het kookvocht toe en laat het geheel nog circa 30 minuten op laag vuur sudderen.
-6. Voeg vlak voor het serveren de zoete [[sojasaus]] en de [[selderij]] toe.
+6. Voeg vlak voor het serveren de [[ketjap manis|zoete sojasaus]] en de [[selderij]] toe.
 7. Serveer met witte rijst, komkommersalade of atjar.
 
 ## Notities

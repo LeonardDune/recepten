@@ -41,7 +41,7 @@ tags:
 - 40 g [[panko|panko paneermeel]]
 - 1 tl gemalen [[paprikapoeder]]
 - [[plantaardige olie]], om in te bakken
-- 2 [[kipfilet]]s, in reepjes gesneden
+- 2 [[kipfilet|kipfilets]], in reepjes gesneden
 - 40 g [[rode thaise currypasta]]
 - 50 ml [[mayonaise]]
 - 160 g [[koolsalade mix|wortel- en koolsla mix]]

@@ -59,7 +59,7 @@ status: processed
 9. Vet de pan van de rijstkoker in met [[boter]].
 10. Giet het beslag in de rijstkoker en zet hem op cake-, dessert- of gewone rijststand.
 11. Laat de cake in totaal een uur garen, ook als de rijstkoker op warmtestand staat.
-12. Strooi meer dan de helft van de fijn[[kokosrasp|geraspte kokos]] over de cake.
+12. Strooi meer dan de helft van de [[kokosrasp|fijngeraspte kokos]] over de cake.
 13. Laat de cake een half uur afkoelen in de kom op het aanrecht.
 14. Serveer meteen of zet 24 uur in de koelkast voor een stevigere taart.
 15. Serveer met de rest van de [[kokosrasp|geraspte kokos]] en de grote [[kokosrasp|kokosschaafsel]] erover.

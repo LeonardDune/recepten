@@ -39,7 +39,7 @@ tags:
 - 2 blikken (440 g) [[cannellinibonen]], uitgelekt
 - 240 ml [[groentebouillon]] of kippenbouillon
 - 115 g fijn geraspte [[parmezaanse kaas]], plus extra voor erbij
-- 360 ml verse [[basilicum]]blaadjes, stevig aangedrukt
+- 360 ml verse [[basilicum|basilicumblaadjes]], stevig aangedrukt
 - 1 [[citroen]], in partjes
 
 ## Bereiding

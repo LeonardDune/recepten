@@ -36,7 +36,7 @@ status: processed
 
 ## Ingrediënten
 - 200 gram ingeblikte [[maïs|maïskorrels]]
-- 40 gram [[wortel]]schijfjes
+- 40 gram [[wortel|wortelschijfjes]]
 - 2 teentjes [[knoflook]]
 - 2 eetlepels [[rode ui]]
 - 1 ei
@@ -48,7 +48,7 @@ status: processed
 - 1 tl [[ketoembar]] (koriander)
 - 1 tl [[djinten]] (komijn)
 - snufje [[kentjoer]]
-- [[limoen]]partje
+- [[limoen|limoenpartje]]
 - [[chilisaus]] of zoete sojasaus als condiment
 
 ## Bereiding
@@ -58,7 +58,7 @@ status: processed
 4. Voeg eventueel fijngehakte [[chilipeper]] toe aan het beslag.
 5. Verhit olie in een pan op middelhoog vuur (niet te heet, anders verbrandt de buitenkant terwijl de binnenkant nog rauw is).
 6. Bak de perkedel een paar minuten aan elke kant, halverwege omdraaien, tot ze goudbruin zijn.
-7. Serveer met [[chilisaus]] of zoete [[sojasaus]] en besprenkel vlak voor het serveren met [[limoen]]sap.
+7. Serveer met [[chilisaus]] of [[ketjap manis|zoete sojasaus]] en besprenkel vlak voor het serveren met [[limoensap]].
 
 ## Notities
 

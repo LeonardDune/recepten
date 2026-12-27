@@ -50,12 +50,12 @@ status: processed
 - [[zout]] en peper naar smaak
 
 ## Bereiding
-1. Kruid de [[bloem]] met [[zout]] en [[peper]]. Doe de gekruide [[bloem]] in een plastic zak en voeg de [[kalfsvlees]]lapjes toe. Schud totdat ze goed bedekt zijn en zet apart.
+1. Kruid de [[bloem]] met [[zout]] en [[peper]]. Doe de gekruide [[bloem]] in een plastic zak en voeg de [[kalfsvlees|kalfsvleeslapjes]] toe. Schud totdat ze goed bedekt zijn en zet apart.
 2. Verhit in een grote koekenpan de helft van de [[olie]] en de [[boter]] totdat het begint te bruisen. Voeg de [[paddenstoel|paddenstoelen]] toe en bak ze goudbruin, ongeveer 15 minuten. Verwijder de [[paddenstoel|paddenstoelen]] naar een apart bord.
-3. Voeg de resterende [[olie]] toe aan de koekenpan en bak, zodra de [[olie]] heet is, de [[kalfsvlees]]lapjes één minuut per kant. Verwijder de lapjes naar het bord met de [[paddenstoel|paddenstoelen]].
+3. Voeg de resterende [[olie]] toe aan de koekenpan en bak, zodra de [[olie]] heet is, de [[kalfsvlees|kalfsvleeslapjes]] één minuut per kant. Verwijder de lapjes naar het bord met de [[paddenstoel|paddenstoelen]].
 4. Voeg de [[marsala]] toe en blus de pan af, waarbij je de aangebakken stukjes van de bodem schraapt.
 5. Voeg de [[kippenbouillon]], [[slagroom]] en verse [[tijm]] toe. Kook op hoog vuur totdat de saus tot de helft is ingekookt en ingedikt. Proef en voeg [[zout]] en [[peper]] toe naar smaak.
-6. Doe de [[paddenstoel|paddenstoelen]] en het [[kalfsvlees]] terug in de pan om op te warmen. Serveer het [[kalfsvlees]] met een flinke lepel [[paddenstoel|paddenstoelen]]-marsalasaus.
+6. Doe de [[paddenstoel|paddenstoelen]] en het [[kalfsvlees]] terug in de pan om op te warmen. Serveer het [[kalfsvlees]] met een flinke lepel [[paddenstoel|paddenstoelen-marsalasaus]].
 
 ## Notities
 

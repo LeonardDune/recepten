@@ -48,12 +48,12 @@ tags:
 - 1 [[courgette]], in kwarten gesneden
 - 120 ml gele [[maïs|maïskorrels]]
 - 2 tl gemalen [[djinten|komijn]]
-- 2 tl gedroogde Mexicaanse [[oregano]]
+- 2 tl gedroogde [[mexicaanse oregano|Mexicaanse oregano]]
 - 1½ tl grof zout, plus extra naar smaak
 - ½ tl versgemalen zwarte peper
 - 5 takjes [[koriander]]
 - [[queso fresco]], voor het serveren
-- vers [[limoen]]sap, voor het serveren
+- vers [[limoensap]], voor het serveren
 - [[avocado]], in plakjes of blokjes, voor het serveren
 
 ## Bereiding
@@ -64,8 +64,8 @@ tags:
 5. Verhit de [[olijfolie]] op middelhoog vuur in een grote pan of Dutch oven. Voeg de [[wortel]] toe en bak 2 tot 3 minuten tot ze beginnen zacht te worden.
 6. Giet het tomatenmengsel erbij en kook nog 5 minuten mee.
 7. Voeg de [[groentebouillon]], [[courgette]], [[maïs|maïskorrels]], [[djinten|komijn]], [[oregano]], zout en zwarte peper toe. Breng alles aan de kook en zet het vuur daarna laag zodat de soep zachtjes pruttelt.
-8. Laat de chochoyotes voorzichtig in de pan zakken en leg de [[koriander]]takjes erbovenop. Dek af en kook nog 15 minuten tot de groenten en chochoyotes gaar en zacht zijn.
-9. Proef en breng op smaak indien nodig. Serveer in kommen en garneer met [[limoen]]sap, [[queso fresco]] en gesneden [[avocado]].
+8. Laat de chochoyotes voorzichtig in de pan zakken en leg de [[koriander|koriandertakjes]] erbovenop. Dek af en kook nog 15 minuten tot de groenten en chochoyotes gaar en zacht zijn.
+9. Proef en breng op smaak indien nodig. Serveer in kommen en garneer met [[limoensap]], [[queso fresco]] en gesneden [[avocado]].
 
 ## Notities
 

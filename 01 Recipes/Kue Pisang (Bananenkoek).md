@@ -43,7 +43,7 @@ status: processed
 - snufje [[zout]]
 
 ## Bereiding
-1. Be[[boter]] een lage vuurvaste schotel met de [[boter]] en bedek de bodem met de in stukken gesneden [[banaan|bananen]].
+1. Beboter een lage vuurvaste schotel met de [[boter]] en bedek de bodem met de in stukken gesneden [[banaan|bananen]].
 2. Klop [[ei|eieren]], [[suiker]], [[vanillesuiker]] en [[bloem]] tot een luchtig beslag.
 3. Giet het beslag over de [[banaan|bananen]] in de schotel.
 4. Verdeel de [[boter]] in klontjes over het oppervlak.

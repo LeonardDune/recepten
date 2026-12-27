@@ -45,7 +45,7 @@ status: processed
 
 ## Bereiding
 1. Snijd het vlees in grove stukken.
-2. Breng 250 ml [[water]] aan de kook samen met het [[citroen]]sap, [[ketjap manis|kecap manis]], alle kruiden en de uien.
+2. Breng 250 ml [[water]] aan de kook samen met het [[citroensap]], [[ketjap manis|kecap manis]], alle kruiden en de uien.
 3. Voeg het vlees op kamertemperatuur toe aan het kokende vocht. Het vlees hoeft niet eerst aangebakken te worden.
 4. Laat alles zonder deksel op middelhoog vuur sudderen en roer regelmatig zodat het vocht goed blijft verdampen.
 5. Laat het geheel ongeveer 40 minuten sudderen totdat het grootste deel van het vocht verdampt is en een heerlijke zoete, kleverige saus overblijft.

@@ -43,7 +43,7 @@ status: processed
 - 1 ei - versie 1
 - 1 eetlepel gehakte ui - versie 1
 - 1 gehakt teentje [[knoflook]] - versie 1
-- 2 geroosterde [[kemirinoten|kemirie]]s (kaarsnoten) - versie 1
+- 2 geroosterde [[kemirinoten|kemiries]] (kaarsnoten) - versie 1
 - 1 theelepel [[laos]] (galanga) - versie 1
 - 1 theelepel [[ketoembar]] (koriander) - versie 1
 - 1/2 theelepel [[djinten]] (komijn) - versie 1
@@ -62,9 +62,9 @@ status: processed
 
 ## Bereiding
 1. Laat de maïs goed uitlekken.
-2. Versie 1 - Wrijf ui, [[knoflook]], [[kemirinoten|kemirie]]s, [[laos]], [[ketoembar]], [[djinten]], [[kentjoer]] en [[zout]] samen fijn.
+2. Versie 1 - Wrijf ui, [[knoflook]], [[kemirinoten|kemiries]], [[laos]], [[ketoembar]], [[djinten]], [[kentjoer]] en [[zout]] samen fijn.
 3. Versie 1 - Klop het ei los en meng de kruiden, de kokosroom en de maïs erdoor.
-4. Versie 2 - Wrijf de ui met de [[knoflook]] en de [[kemirinoten|kemirie]]s samen met [[zout]], [[peper]] en de gehakte [[santen]] fijn.
+4. Versie 2 - Wrijf de ui met de [[knoflook]] en de [[kemirinoten|kemiries]] samen met [[zout]], [[peper]] en de gehakte [[santen]] fijn.
 5. Versie 2 - Klop het ei los. Meng de [[maïs|maïskorrels]] samen met het ei, de gewreven kruiden, de gehakte [[prei]] en [[selderij]].
 6. Voeg 2 tot 3 eetlepels [[bloem]] toe aan het beslag (voor binding bij gebruik van blikmaïs).
 7. Verhit de [[olie]] en bak de fritters ter grootte van een grote eetlepel.

@@ -41,7 +41,7 @@ status: processed
 - 75 gram [[suiker]]
 - snufje [[zout]]
 - [[olie]] (om in te frituren)
-- plakjes [[kaas]] (bijv. Hollandse [[kaas]], geiten[[kaas]] of Noorse bruine [[kaas]]/gjetost)
+- plakjes [[kaas]] (bijv. Hollandse [[kaas]], [[geitenkaas]] of Noorse bruine [[kaas]]/gjetost)
 - [[poedersuiker]] (om te bestrooien)
 
 ## Bereiding

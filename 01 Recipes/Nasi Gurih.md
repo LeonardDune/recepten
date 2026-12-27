@@ -38,7 +38,7 @@ status: processed
 - 1,5 liter [[water]]
 - 1/4 blok [[santen]] (kokosroom)
 - 5 eetlepels gehakte uien
-- 2 [[salamblad]]en (Aziatisch laurierblad)
+- 2 [[salamblad|salambladen]] (Aziatisch laurierblad)
 - 2 eetlepels [[olie]]
 - [[zout]] naar smaak
 

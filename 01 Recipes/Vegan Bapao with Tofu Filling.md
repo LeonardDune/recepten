@@ -57,10 +57,10 @@ status: processed
 1. Fruit de ui (niet de [[lente-ui]]), [[knoflook]] en fijngehakte verse [[gember]] met [[zout]] en [[peper]] in wat olie.
 2. Verkruimel de [[tofu]] met je handen en voeg toe aan de pan. Roer goed door.
 3. Voeg de [[hoisinsaus]] en [[ketjap manis|kecap manis]] toe en roer door.
-4. Voeg de gesneden [[lente-ui]]tjes toe en bak het geheel nog 3 minuten. Zet de vulling apart.
+4. Voeg de gesneden [[lente-ui|lente-uitjes]] toe en bak het geheel nog 3 minuten. Zet de vulling apart.
 5. Doe alle deegingredimenten in een kom. Zorg dat het [[zout]] het gist niet raakt.
 6. Voeg het [[water]] in twee porties toe en kneed het deeg ongeveer 10 minuten tot het glanzend is en je het kunt uitrekken zonder dat het breekt.
-7. Weeg stukjes deeg van 15 gram, rol ze plat (houd het midden iets dikker dan de randen) en vul elk stukje met een theelepel [[tofu]]vulling.
+7. Weeg stukjes deeg van 15 gram, rol ze plat (houd het midden iets dikker dan de randen) en vul elk stukje met een theelepel [[tofu|tofuvulling]].
 8. Sluit de bapao door de randen samen te vouwen en te draaien.
 9. Leg de bapao op stukjes bakpapier in een bamboestomer. Laat ze 15 minuten rijzen.
 10. Stoom de bapao 15 minuten. Zorg dat ze elkaar niet raken in de stomer.

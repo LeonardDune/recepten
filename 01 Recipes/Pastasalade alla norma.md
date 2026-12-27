@@ -33,7 +33,7 @@ status: processed
 > Deze pastasalade is geïnspireerd op het Siciliaanse gerecht pasta alla norma, met geroosterde aubergine en stukjes zuurdesembrood die dienst doen als een soort pangrattato. Een smakelijke vegetarische salade met een romige ricottadressing.
 
 ## Ingrediënten
-- 2 [[aubergine]]s, in stukken van 3-4 cm gesneden
+- 2 [[aubergine|aubergines]], in stukken van 3-4 cm gesneden
 - 100 g [[zuurdesembrood]], in stukken van 3-4 cm gesneden
 - 115 ml [[olijfolie]]
 - 350 g [[pasta]] (elke buisvormige [[pasta]] voldoet)
@@ -46,11 +46,11 @@ status: processed
 - 20 g [[basilicum]], gehakt, plus een paar blaadjes om te serveren
 
 ## Bereiding
-1. Verwarm de oven voor op 200°C (180°C hetelucht). Verdeel de [[aubergine]]- en broodstukken over een grote bakplaat bekleed met bakpapier. Besprenkel met 3 eetlepels [[olijfolie]] en breng goed op smaak. Bak 30 minuten, schud de bakplaat halverwege, totdat het brood goudbruin is en de [[aubergine]]stukken lichtgoudbruin en zacht zijn. Laat iets afkoelen (het mag nog licht warm zijn wanneer je gaat samenstellen).
+1. Verwarm de oven voor op 200°C (180°C hetelucht). Verdeel de [[aubergine]]- en broodstukken over een grote bakplaat bekleed met bakpapier. Besprenkel met 3 eetlepels [[olijfolie]] en breng goed op smaak. Bak 30 minuten, schud de bakplaat halverwege, totdat het brood goudbruin is en de [[aubergine|auberginestukken]] lichtgoudbruin en zacht zijn. Laat iets afkoelen (het mag nog licht warm zijn wanneer je gaat samenstellen).
 2. Kook de [[pasta]] in een pan met kokend gezouten water volgens de verpakkingsinstructies. Giet goed af en spoel af onder koud water om af te koelen.
 3. Meng ondertussen de [[zongedroogde tomaten]] met de olie uit het potje, de [[kappertjes]] en [[chilivlokken]] in een grote kom. Klop de resterende [[olijfolie]], de [[rode wijnazijn]] en wat zout en peper erdoor. Zet apart.
-4. Klop de [[ricotta]] los in een middelgrote kom en klop de [[citroen]]rasp en het [[citroen]]sap erdoor. Het mengsel kan iets schiften, maar blijf kloppen – het zal indikken. Breng op smaak en zet apart.
-5. Roer de gekookte [[pasta]], [[aubergine]], knapperig [[zuurdesembrood]] en gehakt [[basilicum]] door de dressing. Schep over op een serveerschaal, verdeel er dan klodders van het [[ricotta]]mengsel over. Bestrooi met wat [[chilivlokken]] en een paar [[basilicum]]blaadjes om te serveren. Maximaal drie dagen gekoeld houdbaar, maar het brood wordt na verloop van tijd iets zachter.
+4. Klop de [[ricotta]] los in een middelgrote kom en klop de [[citroenschil|citroenrasp]] en het [[citroensap]] erdoor. Het mengsel kan iets schiften, maar blijf kloppen – het zal indikken. Breng op smaak en zet apart.
+5. Roer de gekookte [[pasta]], [[aubergine]], knapperig [[zuurdesembrood]] en gehakt [[basilicum]] door de dressing. Schep over op een serveerschaal, verdeel er dan klodders van het [[ricotta|ricottamengsel]] over. Bestrooi met wat [[chilivlokken]] en een paar [[basilicum|basilicumblaadjes]] om te serveren. Maximaal drie dagen gekoeld houdbaar, maar het brood wordt na verloop van tijd iets zachter.
 
 ## Notities
 

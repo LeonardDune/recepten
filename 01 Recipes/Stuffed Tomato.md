@@ -44,9 +44,9 @@ status: processed
 
 ## Bereiding
 1. Snijd de [[tomaat|tomaten]] doormidden, verwijder de zaadjes en bewaar het vruchtvlees.
-2. Bestrooi de holte van de [[tomaat|tomaten]] met [[zout]], [[peper]] en [[knoflook]]sap.
+2. Bestrooi de holte van de [[tomaat|tomaten]] met [[zout]], [[peper]] en [[knoflook|knoflooksap]].
 3. Meng het [[gehakt]] met de kruiden ([[peper]], [[zout]]) en het hele ei.
-4. Vul de [[tomaat|tomaten]] met het [[gehakt]]mengsel en laat de vulling er iets bovenuit steken.
+4. Vul de [[tomaat|tomaten]] met het [[gehakt|gehaktmengsel]] en laat de vulling er iets bovenuit steken.
 5. Bestrooi de [[tomaat|tomaten]] met [[paneermeel]] en leg op elke tomaat een stukje [[boter]].
 6. Verwarm de [[bouillon]] met het zaadvruchtvlees en een eetlepel [[ketjap manis|kecap]]. Laat ongeveer 10 minuten sudderen en zeef het mengsel.
 7. Giet de warme [[bouillon]] in een ovenschaal.

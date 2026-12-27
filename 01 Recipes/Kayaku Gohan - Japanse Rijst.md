@@ -43,20 +43,20 @@ status: processed
 - 150 gram uitgelekte [[tofu]]
 - 200 gram [[zoete aardappel]]
 - 2 eetlepels [[mirin]]
-- 2 eetlepels zoute [[sojasaus]] (bijvoorbeeld Kikkoman)
+- 2 eetlepels [[ketjap asin|zoute sojasaus]] (bijvoorbeeld Kikkoman)
 - platte peterselie of een [[lente-ui|lenteuitje]]
 
 ## Bereiding
-1. Snij het [[speklap]]je of karbonade in blokjes.
+1. Snij het [[speklap|speklapje]] of karbonade in blokjes.
 2. Breng een beetje water aan de kook en voeg het vlees 3 minuten toe. Haal het vlees eruit en spoel af met koud water.
 3. Was de [[rijst]] even kort, doe het in de pan van de stomer en giet er de afgekoelde [[dashi]] bij.
-4. Voeg de 2 eetlepels [[mirin]] en zoute [[sojasaus]] toe en roer even door.
+4. Voeg de 2 eetlepels [[mirin]] en [[ketjap asin|zoute sojasaus]] toe en roer even door.
 5. Verdeel het vlees boven op de [[rijst]] en bouillon.
 6. Snij de [[zoete aardappel]] in stukken (niet te klein) en leg die op het vlees.
 7. Snij de [[tofu]] en [[shiitake]] paddestoelen in blokjes en voeg dat ook toe.
-8. Snij de [[lente-ui|lenteuitje]]s in fijne stukjes; die gaan er pas bij als de [[rijst]] klaar is.
-9. Zet de pan in de [[rijst]]stomer en kook de kayaku gohan op normale instelling (witte [[rijst]]/quick rice) gaar.
-10. Als de [[rijst]] klaar is en op warmhoudstand staat, haal dan de pan uit de [[rijst]]stomer en schep alles door.
+8. Snij de [[lente-ui|lenteuitjes]] in fijne stukjes; die gaan er pas bij als de [[rijst]] klaar is.
+9. Zet de pan in de rijststomer en kook de kayaku gohan op normale instelling (witte [[rijst]]/quick rice) gaar.
+10. Als de [[rijst]] klaar is en op warmhoudstand staat, haal dan de pan uit de rijststomer en schep alles door.
 11. Serveer in een mooie schaal met wat stukjes lenteui erover.
 
 ## Notities

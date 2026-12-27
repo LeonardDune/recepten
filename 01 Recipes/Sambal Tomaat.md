@@ -36,7 +36,7 @@ status: processed
 > Een klassiek en simpel recept van Beb Vuyk voor sambal tomaat. Door een theelepel tomatenpuree toe te voegen aan sambal oelek of sambal terasi ontstaat een heerlijk romige sambal. Kies bij voorkeur voor een zachte Italiaanse tomatenpuree van pomodori tomaten. Lekker bij nasi kuning en geroerbakte kool.
 
 ## Ingrediënten
-- 5 [[lombok]]s (rode pepers)
+- 5 [[lombok|lomboks]] (rode pepers)
 - 1/2 theelepel [[zout]]
 - 1 theelepel [[tomatenpuree]]
 - [[terasi]] (optioneel, voor sambal terasi variant)

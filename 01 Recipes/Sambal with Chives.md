@@ -42,7 +42,7 @@ status: processed
 - few drops of lemon juice
 
 ## Bereiding
-1. Maak een sambal [[terasi]] met [[knoflook]].
+1. Maak een [[sambal terasi]] met [[knoflook]].
 2. Meng de [[bieslook]] erdoor zonder te wrijven.
 3. Maak de sambal af met een paar druppels [[citroensap]].
 

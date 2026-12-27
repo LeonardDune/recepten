@@ -36,9 +36,9 @@ status: processed
 - 225 g [[sinaasappelmarmelade]]
 - 60 ml [[grand marnier]] (naar keuze)
 - 3 [[ei|eieren]]
-- 100 g bruine [[basterdsuiker]]
+- 100 g [[bruine basterdsuiker]]
 - 500 ml [[slagroom]], plus extra voor erbij
-- bruine [[basterdsuiker]] of ruwe [[rietsuiker]], om te bestrooien
+- [[bruine basterdsuiker]] of ruwe [[rietsuiker]], om te bestrooien
 - [[poedersuiker]], om te bestuiven
 
 ## Bereiding

@@ -37,7 +37,7 @@ status: processed
 > Een authentiek en eenvoudig Indonesisch recept voor sayur tumis met kool. De sambal terasi en laos (galangal) geven dit gerecht een heerlijke Indonesische smaak. Klaar in slechts 15 minuten en naar wens pittig te maken.
 
 ## Ingrediënten
-- 1/4 kg [[kool]] (groene, savooie[[kool]] of witte [[kool]])
+- 1/4 kg [[kool]] (groene, [[groene kool|savooiekool]] of [[witte kool]])
 - 3 eetlepels gehakte uien
 - 1 gehakt teentje [[knoflook]]
 - 1/2 theelepel [[sambal terasi]]

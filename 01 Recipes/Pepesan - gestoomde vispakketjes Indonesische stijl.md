@@ -53,8 +53,8 @@ status: processed
 2. Wrijf de stukken in met een beetje [[zout]] en besprenkel met een paar druppels [[citroensap]].
 3. Wrijf uien, [[knoflook]], sambal, [[laos]] en [[kurkuma]] samen tot een pasta en meng dit met één lepel asemwater.
 4. Leg de stukken vis op de [[aluminiumfolie]] die licht ingevet is met [[olie]].
-5. Bedek de vis met het kruidenmengsel en voeg eventueel verse [[basilicum]]blaadjes toe.
-6. Vouw de f[[olie]]pakketjes goed dicht zodat er niets uit kan lekken.
+5. Bedek de vis met het kruidenmengsel en voeg eventueel verse [[basilicum|basilicumblaadjes]] toe.
+6. Vouw de foliepakketjes goed dicht zodat er niets uit kan lekken.
 7. Stoom de pakketjes in een rijststomer gedurende ongeveer 30 tot 45 minuten.
 8. Indien gewenst, rooster ze daarna nog even in de oven of op een houtskoolvuur.
 9. Serveer de pakketjes op een groot bord, samen met witte rijst.

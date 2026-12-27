@@ -52,7 +52,7 @@ status: processed
 6. Breng de saus van de 500 gram verse [[rozenbottels]] aan de kook met de 100 gram [[suiker]].
 7. Meng een eetlepel [[maizena]] met water, roer tot een pasta en voeg toe aan de [[rozenbottels]].
 8. Breng opnieuw aan de kook.
-9. Serveer warm of koud met een klodder [[room]] of crème fraîche. [[rozenbottels]]oep wordt ook gegeten met amandelschaafsel of macarons.
+9. Serveer warm of koud met een klodder [[room]] of crème fraîche. rozenbottelsoep wordt ook gegeten met amandelschaafsel of macarons.
 
 ## Notities
 

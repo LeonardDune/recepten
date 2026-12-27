@@ -52,7 +52,7 @@ status: processed
 1. Snijd het vlees in dobbelstenen.
 2. Sla de schil van de [[kloewak|kloewaknoten]] stuk en stamp de pitten fijn. Voeg ± 2 dl warm water toe en laat de kloewak een half uur weken. Zeef daarna het vocht. (Bij gebruik van [[petehbonen]]: leg deze in lauw water voor een half uur.)
 3. Wrijf de [[ui|uien]], [[knoflook]], sambal, [[zout]] en peper fijn tot een boemboe. Wrijf eventueel een eetlepel [[petehbonen]] mee.
-4. Doe de boemboe in de pan samen met het gezeefde kloewak- of [[petehbonen]]vocht (± 2 dl).
+4. Doe de boemboe in de pan samen met het gezeefde kloewak- of [[petehbonen|petehbonenvocht]] (± 2 dl).
 5. Voeg het vlees en de rest van de [[petehbonen]] toe. Voeg bij gebruik van hamlappen ook een eetlepel [[azijn]] toe.
 6. Laat het geheel langzaam aan de kook komen en laat het zachtjes sudderen. Voeg ook de [[peperkorrels|zwarte peperkorrels]] toe.
 7. Na 30 minuten de staafjes [[prei]] toevoegen en nog 10 minuten laten doorkoken tot het vlees gaar is (totaal ± 40 minuten sudderen).

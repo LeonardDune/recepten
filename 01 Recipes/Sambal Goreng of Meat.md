@@ -53,7 +53,7 @@ status: processed
 3. Wrijf uien, [[knoflook]], sambal, [[laos]], suiker en [[zout]] samen tot een pasta.
 4. Voeg de kruidenpasta toe aan het [[vlees]] dat ongeveer 5 tot 6 minuten heeft gebakken en bak samen.
 5. Voeg het asemwater, het blok santen, de sereh, de [[jeruk purut]] en het salamblad toe.
-6. Laat alles samen sudderen totdat het [[vlees]] gaar is (voor varkens[[vlees]] ongeveer 10 minuten op middelhoog vuur).
+6. Laat alles samen sudderen totdat het [[vlees]] gaar is (voor [[varkensvlees]] ongeveer 10 minuten op middelhoog vuur).
 7. Haal de pan van het vuur en laat het [[vlees]] 5 minuten rusten in de pan voor het serveren.
 
 ## Notities

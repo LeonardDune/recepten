@@ -37,7 +37,7 @@ tags:
 - 200 gram [[rijst]] (paella- of risottorijst)
 - 1 ui, fijngesneden
 - 2 teentjes [[knoflook]], geperst
-- 1 rode [[paprika]], in blokjes
+- 1 [[rode paprika]], in blokjes
 - 400 ml [[visbouillon]] of kippenbouillon
 - 2 eetlepels [[olijfolie]]
 - 1 theelepel [[paprikapoeder]]

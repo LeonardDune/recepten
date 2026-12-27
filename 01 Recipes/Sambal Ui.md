@@ -37,15 +37,15 @@ status: processed
 > Een klassiek en super simpel Indisch sambal recept van Beb Vuyk uit haar Groot Indonesisch kookboek. Sambal ui is in slechts 5 minuten klaar en wordt gemaakt door lomboks, knoflook, terasi en ui samen te wrijven in een vijzel. Verser kan niet. De sambal kan pittiger gemaakt worden door een scherpere peper te gebruiken.
 
 ## Ingrediënten
-- 5 [[lombok]]s (rode Spaanse pepers)
+- 5 [[lombok|lomboks]] (rode Spaanse pepers)
 - 1/2 teentje [[knoflook]]
 - 1 theelepel [[terasi]] (garnalenpasta)
 - 1 eetlepel fijn gesneden ui (of lenteui)
 - mespuntje [[zout]]
 
 ## Bereiding
-1. Snij de [[lombok]]s, [[knoflook]] en ui in gelijke stukken, maar laat het grof.
-2. Wrijf de [[lombok]]s, [[knoflook]], [[terasi]] en fijngesneden ui samen in een cobek (vijzel) met een mespuntje [[zout]].
+1. Snij de [[lombok|lomboks]], [[knoflook]] en ui in gelijke stukken, maar laat het grof.
+2. Wrijf de [[lombok|lomboks]], [[knoflook]], [[terasi]] en fijngesneden ui samen in een cobek (vijzel) met een mespuntje [[zout]].
 3. Wrijf net zolang tot alle pepers en uitjes slap zijn en de sappen eruit lopen. De [[terasi]] lost daarin goed op.
 4. Serveer direct. Deze sambal is ook in de koelkast niet lang houdbaar.
 

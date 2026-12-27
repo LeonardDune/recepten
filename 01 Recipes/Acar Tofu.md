@@ -37,7 +37,7 @@ tags:
 - 200 gram [[rode ui|rode uien]]
 - 3 teentjes [[knoflook]]
 - 5 cm verse [[gember]]
-- 2 cm verse [[kentjoer]] (of 1/2 theelepel [[kentjoer|kencur]]poeder)
+- 2 cm verse [[kentjoer]] (of 1/2 theelepel [[kentjoer|kencurpoeder]])
 - 4-5 blaadjes [[jeruk purut]] (kaffir limoenblaadjes)
 - 4 [[kemirinoten]] (candlenuts)
 - 1 theelepel kunjit ([[kurkuma]])

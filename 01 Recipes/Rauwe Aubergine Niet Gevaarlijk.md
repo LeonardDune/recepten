@@ -35,7 +35,7 @@ status: processed
 1. [[aubergine]] kan rauw gegeten worden zonder gevaar voor de gezondheid.
 2. De blaadjes en bloemen van de [[aubergine]] zijn wel giftig en mogen niet gegeten worden.
 3. [[aubergine]] behoort tot de nachtschade familie en bevat een solanine-achtige stof, maar in normale hoeveelheden geeft dit geen problemen.
-4. Om in de gevarenzone te komen zou iemand 36 rauwe [[aubergine]]s moeten eten.
+4. Om in de gevarenzone te komen zou iemand 36 rauwe [[aubergine|aubergines]] moeten eten.
 5. Solanine wordt niet afgebroken tijdens koken, bakken of frituren, dus verhitting maakt de [[aubergine]] niet veiliger.
 6. Bij gevoelige darmen is het eten van rauwe groenten, waaronder [[aubergine]], minder aan te raden omdat rauwe groenten moeilijker te verteren zijn.
 

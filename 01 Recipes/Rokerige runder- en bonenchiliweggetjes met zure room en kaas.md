@@ -40,12 +40,12 @@ tags:
 - 2 el [[bloem]]
 - 500 g [[schenkel|runderschenkel]], in stukken van 4-5 cm gesneden
 - 1 el [[plantaardige olie]], plus een beetje extra indien nodig
-- 2 [[rode ui]]en, grof gehakt
+- 2 [[rode ui|rode uien]], grof gehakt
 - 2 teentjes [[knoflook]], geraspt
 - 1 el [[chipotlepasta]]
 - 2 el [[tomatenpuree]]
 - 2 tl gemalen [[djinten|komijn]]
-- 1 tl gemalen [[koriander]]
+- 1 tl [[ketoembar|gemalen koriander]]
 - 2 tl [[chilipoeder]]
 - 400 g blik [[tomatenblokjes|gehakte tomaten]]
 - 1 [[runderbouillonblokje]]
@@ -57,7 +57,7 @@ tags:
 - 1,5 tl Engelse [[mosterd]]
 - 2 [[ei|eieren]]
 - 700 g [[bloem]]
-- 150 g koude gezouten [[boter]], in blokjes gesneden
+- 150 g koude [[gezouten boter]], in blokjes gesneden
 - 100 g [[rode leicester kaas]], grof geraspt
 
 ## Bereiding

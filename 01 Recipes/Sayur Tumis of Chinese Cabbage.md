@@ -47,7 +47,7 @@ status: processed
 3. Snijd de Chinese kool in grove stukken, vergelijkbaar met andijvie. Was en laat uitlekken.
 4. Verhit de [[olie]] in een pan en bak de kruidenmix. De [[ebi]] geeft direct veel smaak.
 5. Voeg de Chinese kool per handvol toe en roerbak alles samen met de kruiden.
-6. Voeg 1/2 liter [[bouillon]] toe (gemaakt van een [[bouillon]]blokje) en laat de sayur nog 5 tot 6 minuten zachtjes sudderen. Niet te lang, anders wordt de kool te zacht.
+6. Voeg 1/2 liter [[bouillon]] toe (gemaakt van een [[bouillonblokje]]) en laat de sayur nog 5 tot 6 minuten zachtjes sudderen. Niet te lang, anders wordt de kool te zacht.
 
 ## Notities
 

@@ -40,7 +40,7 @@ status: processed
 - 1 dl [[water]]
 - 6 eetlepels [[azijn]]
 - 10 [[sjalot|sjalotten]]
-- 3 gehakte [[knoflook]]teentjes
+- 3 gehakte [[knoflook|knoflookteentjes]]
 - 10 [[lombok|lomboks]] (chilipepers)
 - 5 gepufte [[kemirinoten|kemiries]] (kaarsnoten)
 - 1 eetlepel [[suiker]]

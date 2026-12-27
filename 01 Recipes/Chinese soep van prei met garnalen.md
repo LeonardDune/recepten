@@ -49,7 +49,7 @@ tags:
 ## Bereiding
 1. Week de [[laksa]] minimaal 15 minuten in lauwwarm water.
 2. Snijd de [[prei]] in stukjes van circa 2 cm en snijd deze stukjes in de lengte in zeer dunne reepjes.
-3. Breng de [[kippenbouillon]] aan de kook met het [[knoflook]]sap en [[gemberpoeder]].
+3. Breng de [[kippenbouillon]] aan de kook met het [[knoflook|knoflooksap]] en [[gemberpoeder]].
 4. Voeg de uitgeknepen [[laksa]], de [[prei]] en de [[vetsin]] toe en laat alles 3 minuten koken.
 5. Maak de soep af met de [[sherry]] en [[sojasaus]]. Voeg [[peper]] en [[zout]] naar smaak toe.
 6. Leg de [[garnalen]] in soepkommen of een terrine en giet de kokende soep erover.

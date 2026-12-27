@@ -43,7 +43,7 @@ status: processed
 - zilverpapier of [[bananenblad]]
 
 ## Bereiding
-1. Snijd [[bananenblad]]eren in rechthoeken van dezelfde grootte.
+1. Snijd [[bananenblad|bananenbladeren]] in rechthoeken van dezelfde grootte.
 2. Snijd de [[banaan]] in 12 stukken.
 3. Overgiet elk vel met heet [[water]].
 4. Voeg een paar eetlepels [[kokosmelk]] toe aan het tapiocameel en roer het tot een dun mengsel.

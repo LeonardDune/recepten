@@ -43,7 +43,7 @@ status: processed
 - 1 [[bouillonblokje]]
 - 1/2 liter [[water]]
 - 3 eetlepels gehakte uien
-- 2 gehakte [[knoflook]]teentjes
+- 2 gehakte [[knoflook|knoflookteentjes]]
 - 1 theelepel [[sambal terasi]]
 - 4 geroosterde [[kemirinoten]]
 - 2 eetlepels [[tamarinde|asemwater]] (gemaakt van een walnootgroot stuk asem)

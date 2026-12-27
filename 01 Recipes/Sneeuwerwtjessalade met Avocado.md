@@ -51,7 +51,7 @@ tags:
 2. Week de [[peultjes|sneeuwerwtjes]] 10 tot 20 minuten in een grote kom met ijswater (langer mag ook). Giet af en dep droog met een theedoek.
 3. Stapel de erwtjes in kleine stapeltjes en snijd ze in de lengte in dunne reepjes.
 4. Hak de [[walnoten]] in grove stukjes en doe ze in een grote kom.
-5. Voeg de [[olijfolie]], het [[citroen]]sap, een halve tot één theelepel koosjer [[zout]] (naar smaak), veel gemalen [[peper|zwarte peper]] en pepervlokken naar smaak toe (aanbevolen: een halve theelepel). Klop alles door elkaar.
+5. Voeg de [[olijfolie]], het [[citroensap]], een halve tot één theelepel koosjer [[zout]] (naar smaak), veel gemalen [[peper|zwarte peper]] en pepervlokken naar smaak toe (aanbevolen: een halve theelepel). Klop alles door elkaar.
 6. Voeg de [[peultjes|sneeuwerwtjes]] toe en schep om totdat de groenten goed bedekt zijn met de dressing.
 7. Voeg de [[avocado]] toe en schep voorzichtig om. Direct serveren.
 

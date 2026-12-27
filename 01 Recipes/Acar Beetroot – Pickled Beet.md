@@ -48,8 +48,8 @@ tags:
 3. Snijd de [[gember|gemberwortel]] in plakjes (schillen is niet nodig).
 4. Breng de [[azijn]] aan de kook samen met de [[gember|gemberwortel]], [[kruidnagel|kruidnagels]], [[peperkorrels]], [[salamblad|salambladen]], [[suiker]] en [[zout]].
 5. Laat het mengsel 5 minuten zachtjes sudderen zodat de smaken goed samenkomen.
-6. Vul de schone potten met de [[biet|bieten]]blokjes.
-7. Giet het hete kruiden[[azijn]]mengsel over de [[biet|bieten]] totdat alles ondergedompeld is. Voeg de kruiden uit de pan toe aan de potten.
+6. Vul de schone potten met de [[biet|bietenblokjes]].
+7. Giet het hete [[azijn|kruidenazijnmengsel]] over de [[biet|bieten]] totdat alles ondergedompeld is. Voeg de kruiden uit de pan toe aan de potten.
 8. Sluit de potten af met een deksel en bewaar ze op een koele, donkere plek (of in de koelkast).
 9. Laat de acar bij voorkeur twee weken staan voor de beste smaak, maar je kunt hem ook direct eten.
 

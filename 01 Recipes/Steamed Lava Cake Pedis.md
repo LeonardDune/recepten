@@ -49,7 +49,7 @@ status: processed
 ## Bereiding
 1. Smelt de 90 gram [[pure chocolade]] samen met de [[boter]] au bain-marie (in een kom boven heet water). Voeg de fijngehakte [[chilipeper]] toe aan de gesmolten [[chocolade]].
 2. Klop de [[ei|eieren]], suiker, [[vanillesuiker]] en het snufje [[zout]] op hoge stand op tot het mengsel super luchtig en lichtgekleurd is (ongeveer 3-5 minuten).
-3. Laat het [[chocolade]]-[[boter]]mengsel een paar minuten afkoelen en voeg het daarna toe aan het eimengsel. Schep het er voorzichtig doorheen met een spatel (gebruik geen garde meer).
+3. Laat het [[chocolade]]-[[boter|botermengsel]] een paar minuten afkoelen en voeg het daarna toe aan het eimengsel. Schep het er voorzichtig doorheen met een spatel (gebruik geen garde meer).
 4. Zeef de [[bloem]] en schep deze in twee porties door het beslag met een spatel.
 5. Vet 5 vormpjes in met [[boter]] en vul ze met het beslag. Leg eventueel een stukje gearomatiseerde [[pure chocolade]] in het midden van elk vormpje.
 6. Breng het water in de stoomkoker of rijstkoker aan de kook. Plaats de vormpjes in de vergiet van de stoompan en stoom op hoog vuur gedurende 5-8 minuten, afhankelijk van de grootte en vorm van de vormpjes.

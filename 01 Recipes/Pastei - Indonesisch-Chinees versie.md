@@ -62,7 +62,7 @@ status: processed
 5. Bak de [[saucijsjes]] op met de [[prei]] en de gesnipperde [[knoflook]].
 6. Maak de jus af met een restje oud jus en het weekwater van de [[boomoorpaddenstoelen|koeping tikoes]].
 7. Snijd de [[boomoorpaddenstoelen|koeping tikoes]] en de [[sedep malam]] in stukjes. Stoof ze mee met de [[saucijsjes]] en voeg ook de [[laksa]] toe, die even mee moet stoven.
-8. Doe de massa over in een be[[boter]]de vuurvaste schotel. Strooi er de [[selderij]] overheen en bedek met de in partjes gesneden hardgekookte [[ei|eieren]] en de gebakken [[ui|uien]].
+8. Doe de massa over in een beboterde vuurvaste schotel. Strooi er de [[selderij]] overheen en bedek met de in partjes gesneden hardgekookte [[ei|eieren]] en de gebakken [[ui|uien]].
 9. Strijk over dit alles de aardappelpuree, bestrooi het oppervlak met [[paneermeel]] en leg er wat klontjes [[boter]] op.
 10. Zet de schotel 30 minuten in een oven van 250°C (gasovenstand 5-6) en laat er een bruin korstje op komen.
 

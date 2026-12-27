@@ -34,14 +34,14 @@ status: processed
 > Een basis sambal goreng kool gerecht uit Beb Vuyk's Groot Indonesisch Kookboek. Licht pittig, umami en heerlijk knapperig. Te maken met witte, groene, savooye- of spitskool. Zonder sambal trassi ook volledig veganistisch.
 
 ## Ingrediënten
-- 1/4 kg [[kool]] (witte, groene, savooye- of spits[[kool]], bloem[[kool]] of spruitjes)
+- 1/4 kg [[kool]] (witte, groene, savooye- of [[spitskool]], [[bloemkool]] of spruitjes)
 - 3 eetlepels gesneden ui
 - 1 teentje gesneden [[knoflook]]
 - 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek en een 1/2 theelepel terasi)
 - 1 theelepel [[laos]]
 - 1 theelepel [[javaanse suiker]]
 - 1 spriet [[sereh]]
-- 1 [[salamblad|salam]]blaadje
+- 1 [[salamblad|salamblaadje]]
 - 1/8 blok [[santen]] (of ca. 125 ml kokosmelk)
 - 2 eetlepels [[olie]]
 - wat [[zout]]
@@ -51,9 +51,9 @@ status: processed
 2. Wrijf (of blend met staafmixer) ui, [[knoflook]], sambal en [[laos]] met de suiker en het [[zout]] tot een brij. Gebruikt men sambal oelek, dan ook de terasi meewrijven.
 3. Fruit dit alles in twee eetlepels [[olie]] tot de uien geel en slap zijn en de smaken goed los zijn gebakken.
 4. Voeg de [[kool]] toe en roerbak een paar minuten mee tot ze slap is.
-5. Doe er vervolgens het blokje [[santen]] (of kokosmelk) bij, de [[sereh]] en het [[salamblad|salam]]blad en, als de massa erg droog is, een scheutje water.
+5. Doe er vervolgens het blokje [[santen]] (of kokosmelk) bij, de [[sereh]] en het [[salamblad]] en, als de massa erg droog is, een scheutje water.
 6. Laat het gerecht stoven met de deksel op de pan tot de [[olie]] uit de [[santen]] komt, ongeveer 5 à 6 minuten. De [[kool]] mag niet helemaal gaar worden.
-7. Verwijder voor het opdienen de [[sereh]] en het [[salamblad|salam]]blaadje.
+7. Verwijder voor het opdienen de [[sereh]] en het [[salamblad|salamblaadje]].
 
 ## Notities
 

@@ -36,7 +36,7 @@ status: processed
 > Een makkelijke, verse en zurige sambal citroen op basis van sambal oelek of sambal trassi, aangevuld met citroensap. Recept nummer 19 uit het Groot Indonesisch Kookboek van Beb Vuyk (pagina 58). Heerlijk als bijgerecht bij bijvoorbeeld soto ajam. Door de citroen kleurt de sambal felrood.
 
 ## Ingrediënten
-- 5 [[lombok]]s (of 2 [[lombok]]s en 3 Spaanse pepers)
+- 5 [[lombok|lomboks]] (of 2 [[lombok|lomboks]] en 3 Spaanse pepers)
 - 1 theelepel zout
 - sap van 1/4 citroen
 

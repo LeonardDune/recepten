@@ -40,12 +40,12 @@ status: processed
 - 1 el [[olijfolie]]
 - 1 recept [[Korstdeeg (Hartig)|hartig korstdeeg]]
 - 40 g [[boter]]
-- 2 [[prei]]en, alleen het witte deel, in dunne ringen
+- 2 [[prei|preien]], alleen het witte deel, in dunne ringen
 - 3 tenen [[knoflook]], grof gehakt
 - 60 ml droge [[witte wijn]]
 - 300 ml [[slagroom]]
 - 2 [[ei|eieren]] + 1 [[eidooier]]
-- 2 tl gehakte [[tijm]]blaadjes
+- 2 tl gehakte [[tijm|tijmblaadjes]]
 - 2 el fijngesneden [[peterselie|bladpeterselie]]
 - 125 g geraspte [[gruyère]]
 - snuf versgemalen [[nootmuskaat]]

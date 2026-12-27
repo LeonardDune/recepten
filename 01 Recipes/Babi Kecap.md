@@ -34,9 +34,9 @@ tags:
 - 4 eetlepels [[olie]]
 - 2 eetlepels [[water]]
 - 10 eetlepels fijngehakte [[ui|uien]]
-- 4 gehakte [[knoflook]]teentjes
+- 4 gehakte [[knoflook|knoflookteentjes]]
 - 1/2 theelepel [[peper]]
-- 3 theelepels gemalen [[gember]]
+- 3 theelepels [[gemberpoeder|gemalen gember]]
 - 2 eetlepels fijngehakte [[stemgember|gember op siroop]]
 - 1 eetlepel suikersiroop van de [[stemgember|gember op siroop]]
 - 2 eetlepels [[azijn]]

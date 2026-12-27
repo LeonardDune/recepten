@@ -46,7 +46,7 @@ status: processed
 1. Snij de pepers, [[knoflook]] en uien fijn.
 2. Wrijf dit fijn (of gebruik een keukenmachine of staafmixer) samen met het [[zout]], [[terasi]] en [[javaanse suiker|gula jawa]].
 3. Bak deze mix op in twee eetlepels [[olie]].
-4. Voeg de [[ananas]]stukjes toe en de 3 eetlepels [[ananassap]] en laat dit ongeveer 5 minuten goed doorkoken.
+4. Voeg de [[ananas|ananasstukjes]] toe en de 3 eetlepels [[ananassap]] en laat dit ongeveer 5 minuten goed doorkoken.
 5. Schep in een schone jampot of serveer meteen.
 
 ## Notities

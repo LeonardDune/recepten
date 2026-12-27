@@ -29,7 +29,7 @@ status: processed
 > Carbonara met kleine balletjes van verse chorizo in plaats van spek. De romige saus van eidooiers, room en Parmezaanse kaas wordt gaar door de hitte van de pasta.
 
 ## Ingrediënten
-- 4 verse [[chorizo]]worstjes van goede kwaliteit (of andere pittige saucijsjes)
+- 4 verse [[chorizo|chorizoworstjes]] van goede kwaliteit (of andere pittige saucijsjes)
 - 2 el [[olijfolie]]
 - 4 [[eidooier|eidooiers]]
 - 300 ml [[slagroom]]

@@ -54,7 +54,7 @@ status: processed
 3. Laat het geheel ongeveer 2,5 uur sudderen op laag vuur met het deksel op de pan, totdat het vlees bijna gaar is.
 4. Haal het vlees uit de bouillon en bewaar de bouillon.
 5. Verhit de [[boter]] in een pan en bak de plakken vlees hierin aan.
-6. Voeg de bouillon, [[sojasaus]] en het [[citroen]]sap toe aan de pan.
+6. Voeg de bouillon, [[sojasaus]] en het [[citroensap]] toe aan de pan.
 7. Laat nog even doorwarmen en serveer met witte rijst.
 
 ## Notities

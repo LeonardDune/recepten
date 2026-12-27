@@ -39,8 +39,8 @@ status: processed
 ## Bereiding
 1. Snijd 5 [[pandanblad|pandanbladeren]] in stukjes van 1 cm.
 2. Doe de stukjes in een blender en voeg net genoeg [[water]] toe zodat de blender kan werken. Blend de bladeren zo fijn mogelijk.
-3. Zeef het mengsel door een theedoek en knijp goed uit. Het [[water]] is nu mooi groen; dit is pandan[[water]].
-4. Laat het pandan[[water]] minimaal 24 uur staan zodat er bezinksel ontstaat. Dit bezinksel is het pandanextract.
+3. Zeef het mengsel door een theedoek en knijp goed uit. Het [[water]] is nu mooi groen; dit is [[pandanblad|pandanwater]].
+4. Laat het [[pandanblad|pandanwater]] minimaal 24 uur staan zodat er bezinksel ontstaat. Dit bezinksel is het pandanextract.
 5. Schep voorzichtig het [[water]] bovenop weg. Het overgebleven bezinksel is het pandanextract.
 
 ## Notities

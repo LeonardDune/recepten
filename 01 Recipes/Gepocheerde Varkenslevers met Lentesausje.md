@@ -51,7 +51,7 @@ tags:
 1. Voeg ongeveer 3 eetlepels [[maizena]] en een snufje [[zout]] toe aan de [[varkenslever]]. Meng goed zodat de [[maizena]] de ongewenste geuren opneemt. Was de lever daarna zorgvuldig totdat hij schoon en niet meer slijmerig is.
 2. Voeg 120 ml [[bier]] toe en laat de lever een tijdje weken. Was daarna opnieuw en laat volledig uitlekken.
 3. Voeg een klein snufje [[zout]] en [[witte peper]] toe aan de lever. Meng goed en voeg vervolgens 2 eetlepels [[maizena]] toe om de lever gelijkmatig te bedekken.
-4. Verhit de olie in een kleine pan tot hij heet is. Haal de pan van het vuur. Voeg de gehakte [[lente-ui]] toe, gevolgd door de [[oestersaus]] en lichte [[sojasaus]]. Meng goed. Dit is de saus.
+4. Verhit de olie in een kleine pan tot hij heet is. Haal de pan van het vuur. Voeg de gehakte [[lente-ui]] toe, gevolgd door de [[oestersaus]] en [[lichte sojasaus]]. Meng goed. Dit is de saus.
 5. Breng een grote pot water aan de kook in een wok of pan. Voeg de plakjes [
 
 ## Notities

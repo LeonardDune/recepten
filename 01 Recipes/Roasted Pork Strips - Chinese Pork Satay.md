@@ -48,11 +48,11 @@ status: processed
 1. Snijd het [[varkensvlees]] in lange reepjes van 5 cm breed, 15 cm lang en ongeveer 5 cm dik.
 2. Wrijf de uien, [[knoflook]], [[suiker]] en geraspte gember samen tot een pasta in een vijzel.
 3. Voeg de [[sojasaus]], [[olie]] en [[sherry]] toe aan de pasta en meng alles goed door elkaar.
-4. Marineer de vleesreepjes minimaal 2 uur (bij voorkeur langer) in de marinade in de koelkast, afgedekt met f[[olie]].
+4. Marineer de vleesreepjes minimaal 2 uur (bij voorkeur langer) in de marinade in de koelkast, afgedekt met folie.
 5. Dep de vleesreepjes goed droog en bestrijk ze met wat [[olie]].
 6. Steek de reepjes op spiesen (gebruik satéstokjes of dikke ijzeren spiesen).
 7. Rooster de vleesreepjes op een grillplaat of boven een houtskoolbarbecue tot ze gaar en mooi van kleur zijn.
-8. Serveer met witte rijst, een salade en zoete [[sojasaus]].
+8. Serveer met witte rijst, een salade en [[ketjap manis|zoete sojasaus]].
 
 ## Notities
 

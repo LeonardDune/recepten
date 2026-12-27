@@ -36,9 +36,9 @@ status: processed
 
 ## Ingrediënten
 - 1 blok [[tofu|tahoe]] (ongeveer 400 gram)
-- 6 eetlepels [[olie]] (zonnebloem[[olie]])
+- 6 eetlepels [[olie]] ([[zonnebloemolie]])
 - 5 eetlepels gehakte ui
-- 2 gehakte [[knoflook]]teentjes
+- 2 gehakte [[knoflook|knoflookteentjes]]
 - 2 theelepels [[sambal oelek]] (of een stuk chilipeper)
 - 1 theelepel [[laos]] (galangal)
 - 1 theelepel [[javaanse suiker]]

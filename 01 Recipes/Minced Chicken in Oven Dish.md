@@ -40,7 +40,7 @@ status: processed
 - 1/2 theelepel [[zout]]
 - 1 theelepel [[peper]]
 - 2 theelepels [[nootmuskaat]]
-- 3 eetlepels [[bouillon]] (van een [[bouillon]]blokje, bij voorkeur runder[[bouillon]])
+- 3 eetlepels [[bouillon]] (van een [[bouillonblokje]], bij voorkeur [[runderbouillon]])
 - 1 ei, losgeklopt
 - [[paneermeel]]
 - een paar klontjes [[boter]]

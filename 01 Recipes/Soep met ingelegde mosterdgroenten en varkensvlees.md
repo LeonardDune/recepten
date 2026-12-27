@@ -46,7 +46,7 @@ tags:
 - 1 eetlepel [[lichte sojasaus]]
 - 1500 ml heet [[water]]
 - 3 eetlepels [[olie|hete olie]]
-- 2 [[lente-ui]]tjes, fijngehakt
+- 2 [[lente-ui|lente-uitjes]], fijngehakt
 - 150 g [[varkensschouder]] of varkenshaas
 - ½ theelepel [[zout]]
 - 1 eetlepel [[oestersaus]]

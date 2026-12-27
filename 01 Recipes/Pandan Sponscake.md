@@ -38,10 +38,10 @@ status: processed
 > Een luchtige Indische pandan sponscake zonder boter, met een mooie groene kleur door pandanextract. Dit is een basiscake die perfect is als basis voor taarten of heerlijk te eten met poedersuiker, slagroom, vers fruit of marshmallow meringue. Het geheim zit in het voorzichtig mengen van eiwit en eigeel en het omgekeerd laten afkoelen zodat de cake niet inzakt.
 
 ## Ingrediënten
-- 4 [[eiwit]]ten
+- 4 [[eiwit|eiwitten]]
 - 4 eigelen
 - 1 theelepel [[pandanextract]]
-- 120 gram witte [[basterdsuiker]]
+- 120 gram [[witte basterdsuiker]]
 - 120 gram [[bloem]]
 - 1/2 theelepel [[bakpoeder]]
 - 1/2 theelepel [[zout]]
@@ -54,7 +54,7 @@ status: processed
 3. Mix het [[pandanextract]] (ongeveer 1 theelepel) door het [[eidooier|eigeel]].
 4. Mix het [[eiwit]] in een vetvrije metalen schaal met schone klutsers op halve stand tot het slappe pieken vormt.
 5. Schep per eetlepel de suiker door het [[eiwit]] en mix tussen elke schep op de hoogste stand. Ga door totdat het [[eiwit]] stijve pieken vormt (meringue).
-6. Schep het [[eidooier|eigeel]]mengsel rustig met een spatel door het [[eiwit]] (niet meer mixen om de lucht erin te houden).
+6. Schep het [[eidooier|eigeelmengsel]] rustig met een spatel door het [[eiwit]] (niet meer mixen om de lucht erin te houden).
 7. Meng [[bloem]], [[zout]] en [[bakpoeder]]. Zeef dit in kleine hoeveelheden door het beslag en spatel voorzichtig door. Gebruik geen mixer.
 8. Bekleed een ronde bakvorm (Ø 23 cm) of tulbandvorm met [[bakpapier]] of vet de bodem licht in met boter. Vet het middenstuk en de zijkanten NIET in.
 9. Schep het beslag voorzichtig in de bakvorm en ga met een spatel door het beslag om grote luchtbellen te verwijderen.

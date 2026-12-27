@@ -57,7 +57,7 @@ tags:
 5. Doe de [[jicama]] in een grote kom en schep om met de [[olijfolie]], het gerookte paprikapoeder, het [[zout]] en het [[knoflookpoeder]].
 6. Verdeel de frietjes in een enkele laag over de voorbereide bakplaten.
 7. Bak 35 tot 40 minuten, draai de frietjes halverwege om, totdat ze aan beide kanten bruin en knapperig zijn.
-8. Garneer eventueel met grof zee[[zout]] en gehakte [[peterselie]] en serveer direct.
+8. Garneer eventueel met grof [[zout|zeezout]] en gehakte [[peterselie]] en serveer direct.
 
 ## Notities
 

@@ -40,7 +40,7 @@ status: processed
 - 1 blik à 400 ml [[tomatenblokjes]]
 - 125 ml [[kippenbouillon]] of [[groentebouillon]]
 - 1 blik à 400 g [[kikkererwten]], afgespoeld en uitgelekt
-- 400 g kleine [[pasta]]vormpjes (bijv. [[orecchiette]] of [[penne]])
+- 400 g kleine [[pasta|pastavormpjes]] (bijv. [[orecchiette]] of [[penne]])
 - 30 g [[munt]], plus extra voor erbij
 - 30 g [[peterselie]], plus extra voor erbij
 - 30 g [[koriander]], plus extra voor erbij
@@ -57,7 +57,7 @@ status: processed
 4. Roer de [[kikkererwten]] door de saus en warm ze 1-2 minuten mee.
 5. Kook intussen de [[pasta]] volgens de verpakking en giet af.
 6. Roer de pasta met de gesneden kruiden door de saus, schep goed om en breng op smaak met [[zout]] en [[peper]].
-7. Stort de pasta in een schaal en bestrooi met [[pijnboompitten]], extra kruiden, verkruimelde [[feta]] en [[sumak]]. Geef de [[citroen]]partjes erbij om uit te knijpen.
+7. Stort de pasta in een schaal en bestrooi met [[pijnboompitten]], extra kruiden, verkruimelde [[feta]] en [[sumak]]. Geef de [[citroen|citroenpartjes]] erbij om uit te knijpen.
 
 ## Notities
 - Gemarineerde feta is te koop bij de supermarkt of delicatessenwinkel.

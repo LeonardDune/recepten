@@ -50,7 +50,7 @@ status: processed
 
 ## Bereiding
 1. Schil de [[zoete aardappel]], snijd in grove stukken en kook gaar.
-2. Hak de ui, [[lente-ui]]tjes en [[knoflook]] fijn.
+2. Hak de ui, [[lente-ui|lente-uitjes]] en [[knoflook]] fijn.
 3. Meng de aardappelen, uien en [[knoflook]] met het [[gehakt]] en voeg [[zout]], [[peper]] en [[nootmuskaat]] toe. Wees niet zuinig met de [[nootmuskaat]].
 4. Pureer de aardappel en meng door het vlees, of laat grove stukken voor een robuuste textuur.
 5. Voeg het ei en 3 eetlepels [[ketjap manis]] toe aan het [[gehakt]]. Werk het vlees niet te lang door, anders worden de balletjes te compact.

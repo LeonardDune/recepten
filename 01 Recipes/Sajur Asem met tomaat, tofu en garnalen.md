@@ -55,7 +55,7 @@ tags:
 - [[zout]]
 
 ## Bereiding
-1. Breng de [[bouillon]] aan de kook met het [[tamarinde]]water en het [[salamblad]].
+1. Breng de [[bouillon]] aan de kook met het [[tamarinde|tamarindewater]] en het [[salamblad]].
 2. Snijd de [[tofu]] in blokjes van ongeveer 2 cm en voeg toe aan de [[bouillon]].
 3. Laat dit zachtjes ongeveer 5 minuten sudderen.
 4. Voeg de [[tomaat|tomaten]] toe en breng kort aan de kook.

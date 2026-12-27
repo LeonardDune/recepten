@@ -39,7 +39,7 @@ status: processed
 - 2 eetlepels [[azijn]]
 - 1 eetlepel [[olie]]
 - 3 eetlepels gehakte ui
-- 2 gehakte [[knoflook]]teentjes
+- 2 gehakte [[knoflook|knoflookteentjes]]
 - 1 eetlepel [[sambal oelek]]
 - 1 theelepel [[laos]]
 - 4 eetlepels zoete sojasaus ([[ketjap manis|kecap manis]])

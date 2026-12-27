@@ -38,7 +38,7 @@ status: processed
 > Een klassiek Indisch recept van Beb Vuyk voor geroerbakte kool met sambal trassi en laoswortel. Snel klaar in 15 minuten en perfect als bijgerecht bij witte rijst. De sambal trassi en laos geven dit eenvoudige groentegerecht een typisch Indische smaak.
 
 ## Ingrediënten
-- 1/4 kg [[kool]] (groene, savooye- of witte [[kool]])
+- 1/4 kg [[kool]] (groene, savooye- of [[witte kool]])
 - 3 eetlepels gesnipperde ui
 - 1 gesnipperd teentje [[knoflook]]
 - 1/2 theelepel [[sambal terasi]]

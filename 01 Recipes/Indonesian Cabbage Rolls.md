@@ -53,7 +53,7 @@ status: processed
 
 ## Bereiding
 1. Snijd het uitstekende deel van de koolnerven weg om een egaal oppervlak te creëren.
-2. Kook de [[kool|koolbladeren]] 5 tot 6 minuten in een pan met ge[[zout]]en water. Laat ze uitlekken.
+2. Kook de [[kool|koolbladeren]] 5 tot 6 minuten in een pan met gezouten water. Laat ze uitlekken.
 3. Meng het gehakt met [[nootmuskaat]], [[zout]], [[peper]], [[koriander]], [[knoflook]], gehakte ui en een ei.
 4. Verdeel het gehakt in 8 (of 6) gelijke porties en leg één portie in het midden van elk koolblad. Voeg eventueel apart wat gekookte [[aardappel]] toe.
 5. Vouw de [[kool|koolbladeren]] dicht en leg ze in een ovenschaal.

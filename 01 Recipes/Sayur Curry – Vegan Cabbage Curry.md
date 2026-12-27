@@ -35,7 +35,7 @@ status: processed
 > Sayur Curry is een heerlijke vegan Indonesische groentesoep/curry met kool en tahoe of tempeh in een kruidige kokosboullion. Het gerecht is gebaseerd op recept #108 uit Beb Vuyk's Groot Indonesisch Kookboek. De tempeh absorbeert de smaakvolle currybouillon uitstekend. Klaar in 40 minuten en genoeg voor 2 tot 3 personen.
 
 ## Ingrediënten
-- 1/2 kg [[kool]] (witte, groene of savooie[[kool]])
+- 1/2 kg [[kool]] (witte, groene of [[groene kool|savooiekool]])
 - 1/2 blok [[tofu|tahoe]] (of tempeh)
 - 3/4 liter bouillon (restjes of van bouillonblokjes)
 - 1/6 blok santen (of 350 ml kokosmelk)
@@ -60,7 +60,7 @@ status: processed
 4. Voeg de bumbu en het blok [[santen]] (of [[kokosmelk]]) toe aan de [[bouillon]] en laat dit mengsel ongeveer 15 minuten trekken.
 5. Snijd de [[kool]] in grote stukken en de [[tofu|tahoe]] (of [[tempeh]]) in blokjes van circa 2 cm.
 6. Voeg de groenten en [[tofu|tahoe]]/[[tempeh]] toe aan de [[bouillon]] en kook ze mee. Doe de deksel op de pan zodat de groenten half koken en half stomen.
-7. Voeg na ongeveer 10 minuten het [[tamarinde|asem]]water en de goed uitgeknepen [[laksa]] toe.
+7. Voeg na ongeveer 10 minuten het [[tamarinde|asemwater]] en de goed uitgeknepen [[laksa]] toe.
 8. Laat de sayur nog 6 tot 8 minuten zachtjes sudderen totdat de groenten al dente zijn.
 9. Proef en voeg indien nodig extra [[zout]] toe.
 10. Zet het vuur uit. De groenten garen nog iets na in de [[bouillon]].

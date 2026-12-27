@@ -65,7 +65,7 @@ status: processed
 7. Voeg de [[tamarinde]] en het [[zout]] toe en meng goed. Voeg eventueel een theelepel suiker toe als je gewone [[tamarinde]] gebruikt.
 8. Schep de dikke saus goed door de rauwe groenten ([[komkommer]], [[radijs|radijsjes]], [[taugé]], [[wortel|worteltjes]] of [[zoete aardappel]]).
 9. Proef op [[zout]] en zuur. Voeg eventueel enkele druppels [[citroensap]] toe.
-10. Voeg de verse Thaise [[basilicum]] toe en schep alles goed door zodat alle groenten bedekt zijn met de saus.
+10. Voeg de verse [[thaise basilicum|Thaise basilicum]] toe en schep alles goed door zodat alle groenten bedekt zijn met de saus.
 11. Serveer direct.
 
 ## Notities

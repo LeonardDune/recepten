@@ -55,7 +55,7 @@ tags:
 - bawang goreng / gefrituurde uitjes (voor serveren)
 
 ## Bereiding
-1. Doe de vis, [[knoflook]]sap, [[peper]], [[zout]] en een eetlepel [[maizena]] in een hoge beker.
+1. Doe de vis, [[knoflook|knoflooksap]], [[peper]], [[zout]] en een eetlepel [[maizena]] in een hoge beker.
 2. Blend het mengsel op hoge snelheid met een staafmixer tot een gladde pasta.
 3. Verwarm ondertussen 1 liter bouillon in een pan.
 4. Vorm met een kleine lepel kleine balletjes ter grootte van een grote knikker en leg ze voorzichtig in de zachtjes kokende bouillon.
@@ -65,7 +65,7 @@ tags:
 8. Laat de soep 2 à 3 minuten koken.
 9. Voeg de visballetjes toe om ze weer op te warmen.
 10. Roer de fijngehakte [[selderij]] (of verse koriander) door de soep.
-11. Serveer met zoete [[sojasaus]], een paar druppels [[citroen]]sap en [[gebakken uitjes|bawang goreng]].
+11. Serveer met [[ketjap manis|zoete sojasaus]], een paar druppels [[citroensap]] en [[gebakken uitjes|bawang goreng]].
 
 ## Notities
 

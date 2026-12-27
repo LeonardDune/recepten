@@ -35,7 +35,7 @@ status: processed
 > Sambal Asem is een klassiek zoet-zuur recept van Beb Vuyk. De sambal combineert de zure smaak van tamarinde (asem) met de zoetheid van Javaanse suiker en de pittigheid van lombok. Een uitstekende begeleider bij groentegerechten en vegetarische maaltijden, zonder trassi.
 
 ## Ingrediënten
-- 10 gesnipperde [[lombok]]s
+- 10 gesnipperde [[lombok|lomboks]]
 - 100 gram gesnipperde ui
 - 1 stuk [[tamarinde|asem]] ter grootte van 2 walnoten
 - 2 eetlepels [[javaanse suiker]]
@@ -47,7 +47,7 @@ status: processed
 2. Wrijf de [[tamarinde|asem]] door een zeef en kook zachtjes op met de [[javaanse suiker]].
 3. Wrijf [[lombok]] en uien met het [[zout]] fijn.
 4. Fruit de [[lombok]] en uien in de [[olie]].
-5. Voeg als de uien geel zijn het [[tamarinde|asem]]-suikermengsel toe.
+5. Voeg als de uien geel zijn het [[tamarinde|asem-suikermengsel]] toe.
 6. Laat zachtjes doorkoken tot de massa dik wordt.
 
 ## Notities

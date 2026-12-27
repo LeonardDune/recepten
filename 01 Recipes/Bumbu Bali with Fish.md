@@ -41,7 +41,7 @@ tags:
 - 5 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
 - 1 theelepel [[sambal terasi]] (chilisaus met garnalenpasta)
-- 2 theelepels gemalen [[gember]]
+- 2 theelepels [[gemberpoeder|gemalen gember]]
 - 1 theelepel [[laos]] (galangal)
 - 1 klein blikje [[tomatenpuree]]
 - 2 stengels [[sereh]] (citroengras)

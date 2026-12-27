@@ -35,15 +35,15 @@ status: processed
 > Luchtige, knapperige en niet te zoete pandan meringues met een prachtige groene kleur, ook wel 'Draken Meringues' genoemd. Een origineel recept van Pisang Susu, gemaakt met overgebleven eiwit. Perfect als kersttraktatie en eenvoudig te maken in circa 2 uur.
 
 ## Ingrediënten
-- 4 [[eiwit]]ten
+- 4 [[eiwit|eiwitten]]
 - 200 gram gewone [[suiker]] (50 gram per eiwit)
 - [[pandanextract]]
 
 ## Bereiding
 1. Verwarm de oven voor op 100 graden celsius (heteluchtoven), 110 graden (conventionele oven) of gas stand 1/4.
 2. Gebruik gewoon bakpapier (geen vetvrij papier of zilverfolie).
-3. Gebruik een metalen of glazen kom om de [[eiwit]]ten in te kloppen, geen plastic.
-4. Klop de [[eiwit]]ten op gemiddelde snelheid tot het mengsel eruitziet als een wolk en stijve pieken maakt.
+3. Gebruik een metalen of glazen kom om de [[eiwit|eiwitten]] in te kloppen, geen plastic.
+4. Klop de [[eiwit|eiwitten]] op gemiddelde snelheid tot het mengsel eruitziet als een wolk en stijve pieken maakt.
 5. Verhoog de mixersnelheid en voeg langzaam, lepel voor lepel, de [[suiker]] toe. Voeg pas een nieuwe lepel toe als de vorige volledig is opgenomen.
 6. Voeg halverwege het [[suiker]] toevoegen wat pandanextract toe voor smaak en een groene kleur.
 7. Mix tot het mengsel stevig, glad en glanzend is en de pieken rechtop blijven staan.

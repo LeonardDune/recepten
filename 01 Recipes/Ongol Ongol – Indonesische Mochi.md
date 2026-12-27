@@ -51,7 +51,7 @@ status: processed
 ## Bereiding
 1. Smelt de [[javaanse suiker|gula jawa]] met een beetje [[water]] en het [[pandanblad]] op laag vuur.
 2. Meng de [[tapiocameel]] en [[kleefrijstmeel]] en voeg daar 3 eetlepels [[kokosmelk]] bij, het [[zout]] en de rest van het [[water]].
-3. Laat het gesmolten suiker[[water]] 5 minuten afkoelen en giet het dan bij het beslag.
+3. Laat het gesmolten [[suiker|suikerwater]] 5 minuten afkoelen en giet het dan bij het beslag.
 4. Giet het mengsel terug in de pan en verwarm langzaam op laag vuur.
 5. Roer constant totdat het een dikke, kleverige pasta is geworden.
 6. Schep de pasta in een plastic bakje bekleed met bakpapier.

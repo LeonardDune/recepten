@@ -37,7 +37,7 @@ status: processed
 
 ## Ingrediënten
 - 300 gram [[champignon|champignons]]
-- 300 gram [[rijst]] (sushi[[rijst]] of pandan[[rijst]])
+- 300 gram [[rijst]] ([[sushirijst]] of [[pandanrijst]])
 - 250 gram (rauwe) [[zalm]]
 - 4 eetlepels [[sesamzaad|sesamzaadjes]]
 - 125 gram [[taugé]]
@@ -66,14 +66,14 @@ status: processed
 2. Verhit een koekenpan zonder olie en rooster de [[sesamzaad|sesamzaadjes]] 3 minuten.
 3. Snijd de [[komkommer]] en [[tomaat|tomaten]] in plakjes en vervolgens in reepjes.
 4. Snijd de [[zalm]] en [[champignon|champignons]] in stukken.
-5. Bestrooi de [[zalm]] en [[champignon|champignons]] met [[limoen]]sap, [[peper]] en [[zout]].
+5. Bestrooi de [[zalm]] en [[champignon|champignons]] met [[limoensap]], [[peper]] en [[zout]].
 6. Verhit de olie in een wok en roerbak de [[zalm]] met de sambal en twee eetlepels sojasaus op hoog vuur gedurende 3 minuten.
 7. Bak daarna kort de [[champignon|champignons]] met [[peper]], [[zout]] en 2 eetlepels sojasaus.
 8. Verdeel de [[rijst]] over de kommen en beleg met [[komkommer]], tomaat, [[taugé]], [[champignon|champignons]] en [[zalm]]; wissel af in kleur.
 9. Bestrooi met [[sesamzaad|sesamzaadjes]], leg het ei erop en serveer. Meng alles voor het eten door elkaar met eetstokjes.
-10. Voor de rode saus: pers de [[knoflook]], snijd de [[chili[[peper]]s]] in grote stukken en doe ze in een beker voor de staafmixer of in de keukenmachine.
+10. Voor de rode saus: pers de [[knoflook]], snijd de [[chilipeper|chilipepers]] in grote stukken en doe ze in een beker voor de staafmixer of in de keukenmachine.
 11. Voeg de olie, [[suiker]], [[taotjo]], [[chilipoeder]] en azijn toe en maal tot een pasta.
-12. Voeg [[water]] en [[zout]]e sojasaus toe zodat het een (dikke) saus wordt.
+12. Voeg [[water]] en zoute sojasaus toe zodat het een (dikke) saus wordt.
 13. Serveer de rode saus naast de bibimbap of klodder er bovenop.
 
 ## Notities

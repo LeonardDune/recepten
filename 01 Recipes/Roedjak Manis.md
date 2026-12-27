@@ -48,7 +48,7 @@ status: processed
 - 1 à 2 eetlepels zoete [[ketjap manis|ketjap]]
 - 1 à 2 eetlepels [[water]]
 - mespuntje [[zout]]
-- 1 eetlepel keuken-[[tamarinde]]
+- 1 eetlepel [[tamarinde|keuken-tamarinde]]
 
 ## Bereiding
 1. Wrijf de sambal met de suiker, [[zout]] en [[tamarinde]] tot een brij.

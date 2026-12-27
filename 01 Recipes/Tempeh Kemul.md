@@ -44,7 +44,7 @@ tags:
 - 1/10 blok [[santen]] (kokosroom)
 - 1/2 kop [[water]] (1 dl)
 - [[olie]]
-- 4 gehakte [[knoflook]]teentjes
+- 4 gehakte [[knoflook|knoflookteentjes]]
 - 1/2 theelepel [[ketoembar|korianderpoeder]]
 - 1/2 theelepel [[kurkuma|kurkumapoeder]]
 - [[zout]]

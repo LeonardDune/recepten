@@ -101,7 +101,7 @@ Bestaat het al, link dan naar de hoofdnaam (de bestandsnaam), nooit naar een syn
 
 - Genummerde lijst van stappen
 - Helder Nederlands, geen reclametekst
-- Verwijs naar ingrediënten met `[[wikilink]]` waar logisch
+- Verwijs naar ingrediënten met `[[wikilink]]` waar logisch, volgens Links leggen in `CLAUDE.md`: op betekenis en om het hele woord, nooit met zoeken en vervangen
 
 ### 2d. Verwijder ongewenste content
 
@@ -118,7 +118,13 @@ Verwijder volledig:
 <!-- verwerkt -->
 ```
 
-## Stap 3 — Controleer ingrediëntstubs
+## Stap 3 — Controleer links en ingrediëntstubs
+
+Eerst de links. Er mag geen enkele link midden in een woord staan. Herstel elke FOUT en beoordeel elke regel met "nakijken" op betekenis, vóór je verdergaat:
+
+```bash
+python brain.py --links
+```
 
 Na het verwerken, controleer op ontbrekende ingrediëntstubs:
 

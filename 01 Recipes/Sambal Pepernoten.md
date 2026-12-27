@@ -35,7 +35,7 @@ status: processed
 
 ## Ingrediënten
 - 125 gram [[zelfrijzend bakmeel]]
-- 100 gram donkerbruine [[basterdsuiker]]
+- 100 gram [[bruine basterdsuiker|donkerbruine basterdsuiker]]
 - 50 gram echte [[boter]]
 - 2 eetlepels [[water]]
 - 1,25 theelepel [[kaneel]]
@@ -49,7 +49,7 @@ status: processed
 - mespuntje [[zout]]
 
 ## Bereiding
-1. Meng het [[zelfrijzend bakmeel]] met de donkerbruine [[basterdsuiker]], [[boter]], [[kaneel]], [[chilipoeder]], [[kruidnagel]], [[nootmuskaat]], [[gember]], [[koriander]], [[anijs|anijszaad]], [[kardemom]] en een mespuntje [[zout]].
+1. Meng het [[zelfrijzend bakmeel]] met de [[bruine basterdsuiker|donkerbruine basterdsuiker]], [[boter]], [[kaneel]], [[chilipoeder]], [[kruidnagel]], [[nootmuskaat]], [[gember]], [[koriander]], [[anijs|anijszaad]], [[kardemom]] en een mespuntje [[zout]].
 2. Voeg twee eetlepels [[water]] toe zodat het deeg beter mengt en vorm het tot een mooie glanzende bal.
 3. Laat het deeg minimaal een half uur rusten in de koelkast, bij voorkeur een hele nacht zodat de specerijen goed kunnen intrekken.
 4. Haal het deeg uit de koelkast en laat het even op kamertemperatuur komen totdat het soepeler wordt.

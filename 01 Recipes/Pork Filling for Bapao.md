@@ -43,7 +43,7 @@ status: processed
 1. Verhit de [[olie]] in de pan.
 2. Bak het gehakte [[varkensvlees]].
 3. Verlaag het vuur en kook ongeveer 1 minuut.
-4. Voeg de uien, [[knoflook]]sap, [[selderij]], [[suiker]] en [[sojasaus]] toe en kook nog 2 minuten.
+4. Voeg de uien, [[knoflook|knoflooksap]], [[selderij]], [[suiker]] en [[sojasaus]] toe en kook nog 2 minuten.
 5. Laat afkoelen en vul de bapao-broodjes.
 
 ## Notities

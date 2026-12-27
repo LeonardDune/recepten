@@ -51,7 +51,7 @@ status: processed
 - [[munt]]
 - [[avocado]]
 - [[grote garnalen]]
-- [[rundvlees]]reepjes (rosbief)
+- [[rundvlees|rundvleesreepjes]] (rosbief)
 - [[rode peper]]
 - [[olie]]
 - peper en [[zout]]
@@ -61,11 +61,11 @@ status: processed
 2. Was de [[koriander]] en [[munt]] en pluk de blaadjes los.
 3. Snij de rosbief in dunne reepjes en bak ze in [[olie]] met peper en [[zout]].
 4. Overgiet de [[rijstmie]] met kokend heet water en laat een paar minuten staan totdat de mie zacht is. Spoel af in een vergiet met koud water.
-5. Giet warm water in een schaal. Leg een rijstvel in het water en wacht een paar seconden totdat het vel helemaal [[sla]]p is.
+5. Giet warm water in een schaal. Leg een rijstvel in het water en wacht een paar seconden totdat het vel helemaal slap is.
 6. Haal het vel eruit en laat even uitlekken. Leg het op een bord of sushi rolmatje.
 7. Plaats de ingrediënten net onder het midden van het vel. Begin met een dun laagje mie, dan de groenten, daarna het vlees of de [[grote garnalen|garnalen]].
 8. Eindig met een blaadje [[munt]] en een blaadje [[koriander]].
-9. Rol één [[sla]]g, vouw dan de zijkanten dicht, druk aan en rol strak dicht.
+9. Rol één slag, vouw dan de zijkanten dicht, druk aan en rol strak dicht.
 10. Serveer met hoisinsaus, zoete ketjap, pindасaus of chilisaus.
 
 ## Notities

@@ -38,11 +38,11 @@ status: processed
 ## Ingrediënten
 - 1/2 kg semi-vet [[varkensvlees]] (hamkoteletten of schouderkoteletten)
 - 3 eetlepels gehakte ui
-- 2 gehakte [[knoflook]]teentjes
+- 2 gehakte [[knoflook|knoflookteentjes]]
 - 1 theelepel [[sambal oelek]]
 - 1 eetlepel gehakte [[bieslook]]
 - 1 dikke [[prei]] (wit gedeelte gesneden in ± 3 cm stukjes)
-- 6 [[kruidnagel]]s
+- 6 [[kruidnagel|kruidnagels]]
 - 5 tot 6 [[peperkorrels|zwarte peperkorrels]]
 - [[zout]]
 - 2 eetlepels [[petehbonen]] (als vervanger voor keluak)
@@ -54,7 +54,7 @@ status: processed
 2. Maal de bumbu: ui, [[knoflook]], sambal, [[zout]] en peper fijn in een vijzel of keukenmachine.
 3. Wrijf een eetlepel [[petehbonen]] in met de bumbu voor extra smaak.
 4. Snijd het vlees in stukken en de [[prei]] in reepjes.
-5. Doe de bumbu in de pan samen met 2 dl peteh-[[water]] en een eetlepel [[azijn]] (voor de malsheid van de hamkoteletten).
+5. Doe de bumbu in de pan samen met 2 dl [[petehbonen|peteh-water]] en een eetlepel [[azijn]] (voor de malsheid van de hamkoteletten).
 6. Laat dit langzaam aan de kook komen.
 7. Voeg het vlees toe en laat het ongeveer 40 minuten sudderen op laag vuur.
 8. Voeg na 30 minuten de [[prei]] toe en laat nog 10 minuten meekoken.

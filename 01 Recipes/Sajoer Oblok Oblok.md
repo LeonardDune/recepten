@@ -39,9 +39,9 @@ tags:
 
 ## Ingrediënten
 - 200 gram [[sperziebonen|prinsesseboontjes]]
-- 200 gram [[kool]] (groene, witte of savooye-[[kool]])
+- 200 gram [[kool]] (groene, witte of [[groene kool|savooye-kool]])
 - 1/2 plak [[tempeh]]
-- 3 groene [[lombok|lomboks]]
+- 3 [[groene lombok|groene lomboks]]
 - 5 [[petehbonen]] (gezouten of verse)
 - 2 eetlepels [[ebi]] (gedroogde garnalen)
 - 1/4 blok [[santen]]
@@ -56,7 +56,7 @@ tags:
 1. Week de [[ebi]] minstens 1 uur van tevoren in water.
 2. Schil de [[petehbonen]] en snijd ze in vieren. Gezouten peteh moet eerst in water geweekt worden.
 3. Wrijf de kruiden met elkaar, uitgezonderd de [[salamblad|salamblaadjes]].
-4. Breng de sperziebonen en de groene [[lombok|lomboks]] (opengespleten en van de pitten ontdaan) in de bouillon aan de kook.
+4. Breng de sperziebonen en de [[groene lombok|groene lomboks]] (opengespleten en van de pitten ontdaan) in de bouillon aan de kook.
 5. Voeg de kruiden, de peteh en de geweekte [[ebi]] toe en laat dit even meetrekken.
 6. Snijd de [[kool]] in grove stukken, de [[tempeh]] in blokjes van circa 2 cm en breek de boontjes.
 7. Kook de [[kool]], [[tempeh]] en boontjes mee in de bouillon samen met de [[santen]] en de [[salamblad|salamblaadjes]] tot de groenten gaar maar nog knapperig zijn.

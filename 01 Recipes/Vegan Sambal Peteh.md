@@ -38,7 +38,7 @@ status: processed
 - 100 gram [[petehbonen]]
 - 10 grote [[chilipeper|chilipepers]]
 - 3 teentjes [[knoflook]]
-- 3 [[rode ui]]en
+- 3 [[rode ui|rode uien]]
 - 1 stengel [[sereh]] (citroengras)
 - 2 theelepels [[javaanse suiker|gula jawa]]
 - 4 [[jeruk purut]] blaadjes

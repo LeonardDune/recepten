@@ -54,8 +54,8 @@ status: processed
 - een klein schaaltje melk (om de broodjes mee in te smeren voor het stomen)
 
 ## Bereiding
-1. Maak pandan[[water]] door 5 [[pandanblad|pandanbladeren]] in stukjes van 1 cm te snijden en ze met 100 ml [[water]] fijn te malen met een staafmixer. Zeef door een theedoek en knijp 100 ml pandan[[water]] uit.
-2. Voeg ei, [[zout]], [[maizena]], [[pandanextract]], pandan[[water]], [[suiker]] en geraspte [[santen]] in een kom en roer met een garde.
+1. Maak [[pandanblad|pandanwater]] door 5 [[pandanblad|pandanbladeren]] in stukjes van 1 cm te snijden en ze met 100 ml [[water]] fijn te malen met een staafmixer. Zeef door een theedoek en knijp 100 ml [[pandanblad|pandanwater]] uit.
+2. Voeg ei, [[zout]], [[maizena]], [[pandanextract]], [[pandanblad|pandanwater]], [[suiker]] en geraspte [[santen]] in een kom en roer met een garde.
 3. Verhit au bain marie en blijf roeren met de garde totdat de custard mooi dik wordt. Ga door totdat de garde strepen achterlaat in de custard.
 4. Zet de custard in de koelkast en laat opstijven. Verwijder de gestolde kokosboter die bovenop is komen drijven.
 5. Meng voor het deeg: [[bloem]], [[suiker]], [[gist]], [[bakpoeder]], [[zout]], [[kokosmelk]] en kort verwarmd [[water]] (magnetron) en kneed zachtjes tot een deeg.

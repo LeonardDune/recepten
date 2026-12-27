@@ -40,13 +40,13 @@ tried: false
 - 1 kleine [[witte ui]], in dikke plakken gesneden
 - 2 verse [[jalapeño]]'s of serrano pepers, steeltjes verwijderd
 - 3 [[chipotlepeper|chipotle pepers]] in adobosaus
-- 120 ml [[koriander]]bladen
-- 2 [[limoen]]en, uitgeperst
+- 120 ml [[koriander|korianderbladen]]
+- 2 [[limoen|limoenen]], uitgeperst
 
 ## Bereiding
-1. Verwarm de grill voor. Leg de [[tomatillo|tomatillo's]], [[knoflook]]teentjes, uien en pepers op een bakplaat en grill ze 5 minuten op het rek dat het dichtst bij het grilllement zit, totdat ze zwartgeblakerd zijn.
-2. Haal de bakplaat uit de oven, pel de [[knoflook]]teentjes en knijp ze in een keukenmachine of blender.
-3. Voeg de rest van de gegrilde groenten van de bakplaat toe, samen met 1 theelepel zout, de [[chipotlepeper|chipotle pepers]], [[koriander]]bladen en [[limoen]]sap.
+1. Verwarm de grill voor. Leg de [[tomatillo|tomatillo's]], [[knoflook|knoflookteentjes]], uien en pepers op een bakplaat en grill ze 5 minuten op het rek dat het dichtst bij het grilllement zit, totdat ze zwartgeblakerd zijn.
+2. Haal de bakplaat uit de oven, pel de [[knoflook|knoflookteentjes]] en knijp ze in een keukenmachine of blender.
+3. Voeg de rest van de gegrilde groenten van de bakplaat toe, samen met 1 theelepel zout, de [[chipotlepeper|chipotle pepers]], [[koriander|korianderbladen]] en [[limoensap]].
 4. Blend alles glad, proef en voeg indien nodig meer zout toe.
 
 ## Notities

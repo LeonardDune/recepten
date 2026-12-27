@@ -36,13 +36,13 @@ tags:
 > Een eenvoudige maar bijzondere Margherita pizza met verse buffel mozzarella, ongekookte tomatensaus en verse basilicum. Het geheim zit in de romige burrata die direct na het bakken over de hete pizza wordt gelepeld, zodat de warmte de kaas zacht verwarmt zonder hem te koken. Gebruik uitsluitend ingrediënten van de beste kwaliteit voor het beste resultaat.
 
 ## Ingrediënten
-- 2 [[pizzadeeg]]ballen (elk ca. 255 g), op kamertemperatuur
+- 2 [[pizzadeeg|pizzadeegballen]] (elk ca. 255 g), op kamertemperatuur
 - ongekookte [[tomatensaus]] (zie bereiding)
 - 60 ml extra vergine [[olijfolie]]
 - 480 ml verse [[mozzarella]], in blokjes gesneden
 - 1 bol verse [[burrata]]
 - grof [[zout|zeezout]]
-- verse [[basilicum]]blaadjes
+- verse [[basilicum|basilicumblaadjes]]
 - **Voor de tomatensaus:**
 - 1 blik goede kwaliteit [[tomatenblokjes|gehakte tomaten]] (bij voorkeur Mutti)
 - 2 teentjes [[knoflook]], fijngehakt
@@ -57,7 +57,7 @@ tags:
 4. Leg het deeg op een pizzaschep die licht bestrooid is met maïsmeel of bloem.
 5. Bestrijk de buitenste 5 cm van het deeg met [[olijfolie]].
 6. Schep een flinke lepel saus op elke pizza en verdeel gelijkmatig, waarbij je een rand van ca. 2,5 cm vrijlaat.
-7. Verdeel de [[mozzarella]] over elke pizza en leg er wat [[basilicum]]blaadjes op.
+7. Verdeel de [[mozzarella]] over elke pizza en leg er wat [[basilicum|basilicumblaadjes]] op.
 8. Bestrooi met een beetje grof [[zout|zeezout]] en bak elke pizza ca. 10 minuten, of tot de pizza bruin en bubbelig is. Draai de pizza halverwege indien nodig voor gelijkmatige garing.
 9. Zodra de pizza uit de oven komt, snijd je de [[burrata]] open en schep je wat van de romige wrongel over de bovenkant van elke pizza.
 10. Serveer direct.

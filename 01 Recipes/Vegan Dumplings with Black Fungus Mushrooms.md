@@ -42,7 +42,7 @@ status: processed
 - 3 cm [[gember]]
 - 2 teentjes [[knoflook]]
 - 2 eetlepels [[peterselie|bladpeterselie]]
-- 1 eetlepel lichte [[sojasaus]]
+- 1 eetlepel [[lichte sojasaus]]
 - 1 theelepel [[sesamolie]]
 - 1/2 theelepel [[peper]]
 - 1/2 theelepel [[zout]]
@@ -64,7 +64,7 @@ status: processed
 11. Vouw de bovenste rand naar je toe en plak de hoeken aan de andere kant vast met een natte vinger.
 12. Leg de dumplings op bakpapier in een bamboestoommandje (het papier iets kleiner dan de bodem zodat stoom kan passeren).
 13. Stoom de dumplings 15 minuten boven kokend water in een wok.
-14. Serveer warm in het mandje met chilisaus en [[zout]]e [[sojasaus]].
+14. Serveer warm in het mandje met chilisaus en [[ketjap asin|zoute sojasaus]].
 
 ## Notities
 

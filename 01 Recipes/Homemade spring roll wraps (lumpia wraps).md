@@ -41,8 +41,8 @@ status: processed
 ## Bereiding
 1. Zeef de [[bloem]] en [[maizena]] samen met het [[zout]].
 2. Klop het geheel met het geslagen [[eiwit]] en [[water]] tot een glad beslag.
-3. Leg het op een be[[bloem]]d bord, bestrooi de bovenkant met [[bloem]] en laat het afgedekt 1 uur in de koelkast rusten.
-4. Rol het deeg uit op een be[[bloem]]d werkblad met een be[[bloem]]de deegroller.
+3. Leg het op een bebloemd bord, bestrooi de bovenkant met [[bloem]] en laat het afgedekt 1 uur in de koelkast rusten.
+4. Rol het deeg uit op een bebloemd werkblad met een bebloemde deegroller.
 5. Rol het één keer uit en snijd het deeg doormidden.
 6. Rol verder en gebruik extra [[bloem]] totdat het deeg doorschijnend is.
 7. Snijd het in vier vierkante stukken.

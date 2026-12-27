@@ -38,7 +38,7 @@ status: processed
 - 1 ei
 - [[olie]]
 - [[paneermeel]]
-- sap van 1 [[knoflook]]teentje
+- sap van 1 [[knoflook|knoflookteentje]]
 - 1 eetlepel gesneden [[bieslook]] of selderie
 - peper
 

@@ -35,7 +35,7 @@ status: processed
 
 ## Ingrediënten
 - 5 [[rawit]] (groen of een mix met rood)
-- 2 [[sjalot]]ten
+- 2 [[sjalot|sjalotten]]
 - 1 teentje [[knoflook]]
 - 1 blokje [[terasi]], 2 kubieke cm
 - een halve stengel [[sereh|citroengras]], fijn gehakt
@@ -49,7 +49,7 @@ status: processed
 1. Snijd alles heel fijn, inclusief de halve stengel [[sereh|citroengras]].
 2. Voeg alles toe aan een vijzel en stamp samen met de [[terasi]], het [[zout]] en de [[suiker]] totdat alles goed gemengd en papperig is.
 3. Voeg het [[citroensap]] en de [[tamarinde]] toe en meng goed.
-4. Serveer rauw met de ge[[zout]]en visjes erbovenop.
+4. Serveer rauw met de gezouten visjes erbovenop.
 
 ## Notities
 

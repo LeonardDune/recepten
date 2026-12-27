@@ -50,7 +50,7 @@ status: processed
 2. Voeg [[ui|uien]], [[terasi]], [[zout]], [[ketoembar]], [[suiker]] en [[tomatenpuree]] samen in een kom of maatbeker.
 3. Blend of wrijf alles fijn tot een gladde massa.
 4. Verhit een eetlepel [[olie]] in een wok of pan en bak de sambal tot de [[ui|uien]] geel worden.
-5. Voeg het [[citroen]]sap toe en blijf roeren tot het meeste vocht is verdampt.
+5. Voeg het [[citroensap]] toe en blijf roeren tot het meeste vocht is verdampt.
 6. Zet het vuur uit en meng de gehakte [[bieslook]] door de sambal.
 7. Serveer direct of bewaar warm in een schone, gesteriliseerde pot.
 

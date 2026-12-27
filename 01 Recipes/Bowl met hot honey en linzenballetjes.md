@@ -57,19 +57,19 @@ tags:
 - 1 eetlepel [[witte azijn]]
 - zout en peper
 - 2 [[flatbread|flatbreads]]
-- 4 [[limoen]]partjes
+- 4 [[limoen|limoenpartjes]]
 
 ## Bereiding
 1. Verhit de oven voor op 220 graden.
-2. Doe alle ingrediënten van de [[linzen]]balletjes in een keukenapparaat en meng tot een grof mengsel; je wil het niet te fijn.
+2. Doe alle ingrediënten van de [[linzen|linzenballetjes]] in een keukenapparaat en meng tot een grof mengsel; je wil het niet te fijn.
 3. Vorm kleine balletjes met je handen en leg ze op een met bakpapier beklede bakplaat.
-4. Meng 2 eetlepels [[olijfolie]] met 2 eetlepels [[hot honey]] en bestrijk de [[linzen]]balletjes met het mengsel.
+4. Meng 2 eetlepels [[olijfolie]] met 2 eetlepels [[hot honey]] en bestrijk de [[linzen|linzenballetjes]] met het mengsel.
 5. Zet de bakplaat 25 minuten in de oven.
-6. Meng ondertussen de ingrediënten van de [[yoghurt]]-[[tahin]]saus met elkaar en verdeel over de kommen.
+6. Meng ondertussen de ingrediënten van de [[yoghurt]]-[[tahin|tahinsaus]] met elkaar en verdeel over de kommen.
 7. Snijd [[ananas]], tomaat, groene [[paprika]] en ui in blokjes en doe in een kom samen met fijngehakte [[koriander]].
-8. Voeg [[witte azijn]], [[olijfolie]], zout en peper toe aan de [[ananas]]salsa. Meng goed en verdeel over de bowls.
+8. Voeg [[witte azijn]], [[olijfolie]], zout en peper toe aan de [[ananas|ananassalsa]]. Meng goed en verdeel over de bowls.
 9. Snijd de avocado doormidden, verwijder de schil en de pit. Snijd in dunne plakjes en vorm tot een mooie roos.
-10. Maak de bowl af met een extra drizzle [[hot honey]] en serveer met [[flatbread|flatbreads]] en [[limoen]]partjes.
+10. Maak de bowl af met een extra drizzle [[hot honey]] en serveer met [[flatbread|flatbreads]] en [[limoen|limoenpartjes]].
 
 ## Notities
 

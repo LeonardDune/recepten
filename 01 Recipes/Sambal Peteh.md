@@ -52,9 +52,9 @@ status: processed
 
 ## Bereiding
 1. Doe de pepers, ui en [[knoflook]] in een kan en zet de staafmixer erop tot een smeuïge massa. Niet met je neus erboven hangen tijdens het hakken.
-2. Schep de [[laos]]poeder door het pepermengsel.
+2. Schep de [[laos|laospoeder]] door het pepermengsel.
 3. Snij de [[terasi]] klein zodat het goed oplost in de wok.
-4. Verwarm twee eetlepels [[olie]] in de wok en voeg de peper-ui-[[knoflook]]mix samen met de [[terasi]] toe.
+4. Verwarm twee eetlepels [[olie]] in de wok en voeg de [[knoflook|peper-ui-knoflookmix]] samen met de [[terasi]] toe.
 5. Roerbak de sambal rustig en houd hem in beweging totdat alles goed is aangebakken en wat vocht verdampt is (een paar minuten).
 6. Voeg de [[santen]], sereh en asem ([[tamarinde]], aangelengd met 2 eetlepels [[water]] tot een papje) toe.
 7. Laat nog een paar minuten pruttelen totdat er weer wat vocht verdampt is, voeg dan de 50 ml [[water]] toe.

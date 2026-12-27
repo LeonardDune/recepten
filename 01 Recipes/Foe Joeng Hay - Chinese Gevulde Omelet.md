@@ -59,7 +59,7 @@ status: processed
 1. Kook de [[bouillon]] met de [[gember|gemberwortel]] gedurende een kwartier voor de gembersaus.
 2. Bak het spek in de [[olie]] in een pan, voeg de gesneden [[knoflook]] en [[prei]] toe en bak even mee.
 3. Voeg de [[rauwe garnalen|garnalen]] toe en bak mee.
-4. Roer de [[doperwt|doperwten]] en [[tomatenketchup]] door het [[rauwe garnalen|garnalen]]mengsel.
+4. Roer de [[doperwt|doperwten]] en [[tomatenketchup]] door het [[rauwe garnalen|garnalenmengsel]].
 5. Klop de [[ei|eieren]] los met het sap van een teentje [[knoflook]], [[peper]] en [[zout]].
 6. Bak de omelet rustig in een anti-aanbakpan op laag vuur. Bak niet aan beide kanten om breken te voorkomen.
 7. Als de omelet bijna gaar is aan de bovenkant, schep de vulling erop en vouw de omelet dubbel.

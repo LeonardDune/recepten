@@ -40,7 +40,7 @@ status: processed
 - 1 ontzaaid en dun gesneden [[chilipeper]]
 - 1 theelepel [[laos]] (galangal)
 - asem ([[tamarinde]]) ter grootte van een walnoot
-- 1 theelepel gemalen [[gember]]
+- 1 theelepel [[gemberpoeder|gemalen gember]]
 - 2 eetlepels [[sojasaus]]
 - sap van 1/2 [[citroen]]
 - [[zout]]
@@ -48,11 +48,11 @@ status: processed
 
 ## Bereiding
 1. Snijd de [[kip]] in vier stukken.
-2. Wrijf de huid in met [[tamarinde]] (asem). Maak de [[tamarinde]]saus met 2 eetlepels water en laat de [[kip]] minimaal 1 uur marineren.
+2. Wrijf de huid in met [[tamarinde]] (asem). Maak de [[tamarinde|tamarindesaus]] met 2 eetlepels water en laat de [[kip]] minimaal 1 uur marineren.
 3. Dep de huid droog en bak de stukken in [[boter]] goudbruin.
 4. Voeg in de laatste minuut de uien en [[knoflook]] toe.
-5. Maak het gerecht af met een beetje water, [[sojasaus]] en [[citroen]]sap.
-6. Voeg de [[gember]]poeder, [[laos]] en [[chilipeper]] toe aan de saus.
+5. Maak het gerecht af met een beetje water, [[sojasaus]] en [[citroensap]].
+6. Voeg de [[gemberpoeder]], [[laos]] en [[chilipeper]] toe aan de saus.
 7. Laat het geheel sudderen op laag vuur gedurende ongeveer 40 minuten, af en toe omdraaien, totdat de [[kip]] gaar is.
 
 ## Notities

@@ -50,10 +50,10 @@ tried: false
 2. Blancheer de [[asperge|asperges]] in kokend water tot ze beetgaar zijn, en laat ze daarna direct in een kom met ijswater vallen.
 3. Bak de [[guanciale]] of [[pancetta]] in een koekenpan tot ze knapperig en bruin zijn. Haal het vlees uit de pan en bewaar het vet in de pan.
 4. Klop in een kom de [[ei|eieren]], [[eidooier|eidooiers]], geraspte kaas en peper goed door elkaar.
-5. Kook de [[pasta]] in een grote pan met kokend gezouten water tot hij 'al dente' is. Giet af en bewaar 240 ml van het [[pasta]]water. Doe de [[pasta]] terug in de pan.
+5. Kook de [[pasta]] in een grote pan met kokend gezouten water tot hij 'al dente' is. Giet af en bewaar 240 ml van het [[water|pastawater]]. Doe de [[pasta]] terug in de pan.
 6. Voeg de [[guanciale]] en [[asperge|asperges]] toe aan de [[pasta]] en bak alles op hoog vuur gedurende één minuut.
-7. Voeg het eimengsel toe aan de koekenpan, voeg dan 120 ml van het [[pasta]]water toe en klop continu zodat de [[ei|eieren]] niet stollen.
-8. Voeg het eimengsel toe aan de [[pasta]]pan en roer continu totdat de saus de [[pasta]] volledig bedekt.
+7. Voeg het eimengsel toe aan de koekenpan, voeg dan 120 ml van het [[water|pastawater]] toe en klop continu zodat de [[ei|eieren]] niet stollen.
+8. Voeg het eimengsel toe aan de pastapan en roer continu totdat de saus de [[pasta]] volledig bedekt.
 9. Serveer in individuele kommen en bied extra geraspte Pecorino kaas aan tafel aan.
 
 ## Notities

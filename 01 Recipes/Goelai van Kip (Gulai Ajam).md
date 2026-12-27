@@ -39,7 +39,7 @@ status: processed
 - 1/4 L [[water]]
 - 5 eetlepels gesnipperde uien
 - 3 gesnipperde teentjes [[knoflook]]
-- 5 gepofte [[kemirinoten|kemirie]]s
+- 5 gepofte [[kemirinoten|kemiries]]
 - 2 theelepels [[ketoembar]]
 - 2 theelepels [[laos]]
 - 2 theelepels [[kurkuma|koenjit]]
@@ -50,12 +50,12 @@ status: processed
 
 ## Bereiding
 1. Snijd de [[kip]] in grove stukken.
-2. Wrijf uien, [[knoflook]], [[kemirinoten|kemirie]]s, [[ketoembar]], [[laos]], [[kurkuma|koenjit]], suiker, [[peper]] en [[zout]] tot een brij en fruit die op in de [[olie]].
+2. Wrijf uien, [[knoflook]], [[kemirinoten|kemiries]], [[ketoembar]], [[laos]], [[kurkuma|koenjit]], suiker, [[peper]] en [[zout]] tot een brij en fruit die op in de [[olie]].
 3. Zet de [[kip]] op met [[water]] en [[zout]] en voeg er de gefruite kruiden en de salamblaadjes bij.
 4. Laat dit alles zachtjes koken tot de [[kip]] half gaar is.
 5. Doe er nu ook het blokje [[santen]] bij en laat de [[kip]] verder doorstoven tot ze gaar is.
-6. Haal de [[kip]]petjes even eruit en kook de saus nog wat verder in tot een iets dikkere saus.
-7. Leg de [[kip]]petjes terug in de saus en laat nog zeker 5 minuten meekoken.
+6. Haal de [[kip|kippetjes]] even eruit en kook de saus nog wat verder in tot een iets dikkere saus.
+7. Leg de [[kip|kippetjes]] terug in de saus en laat nog zeker 5 minuten meekoken.
 8. Serveer met stukjes citroen en serundeng.
 
 ## Notities

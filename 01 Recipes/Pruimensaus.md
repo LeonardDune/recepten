@@ -47,7 +47,7 @@ status: processed
 - 1/2 theelepel [[zout]]
 - 1/2 theelepel [[kaneel]]
 - 1/4 theelepel [[peper]]
-- 1/4 theelepel nagelgruis (gemalen [[kruidnagel]]s)
+- 1/4 theelepel nagelgruis (gemalen [[kruidnagel|kruidnagels]])
 - 300 milliliter [[water]]
 - 1 eetlepel [[olie]]
 
@@ -57,7 +57,7 @@ status: processed
 3. Bak de fijngehakte uien en [[knoflook]] in een eetlepel [[olie]] samen met de verse [[gember]].
 4. Wacht tot de uien geel zijn en voeg dan de kruiden, [[zout]], [[suiker]], azijn en de [[pruimen]] toe.
 5. Laat alles rustig indikken op zacht vuur gedurende minimaal 10 minuten.
-6. Serveer de [[pruimen]]saus direct (eventueel nog warm) of bewaar in de koelkast of vriezer.
+6. Serveer de [[pruimensaus]] direct (eventueel nog warm) of bewaar in de koelkast of vriezer.
 
 ## Notities
 

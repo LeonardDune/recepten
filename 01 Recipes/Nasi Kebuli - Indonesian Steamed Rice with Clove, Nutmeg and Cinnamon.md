@@ -40,8 +40,8 @@ status: processed
 - [[zout]] naar smaak
 - 150 gram fijngehakte uien
 - 3 fijngehakte teentjes [[knoflook]]
-- 1/4 [[kaneel]]stokje
-- 3 [[kruidnagel]]s
+- 1/4 [[kaneelstokje]]
+- 3 [[kruidnagel|kruidnagels]]
 - 1 snufje [[nootmuskaat]]
 - 8 eetlepels [[olie]] of boter
 
@@ -50,7 +50,7 @@ status: processed
 2. Bak het kruidenmengsel (bumbu) in de [[olie]] of boter tot de uien goudgeel en zacht zijn.
 3. Voeg het [[water]] en [[zout]] toe en breng aan de kook. Laat even trekken zodat de smaken in het vocht komen.
 4. Voeg de gewassen [[rijst]] toe en kook zachtjes gedurende 8 minuten.
-5. Schep het bumbu mengsel door de [[rijst]] in de pan van de elektrische [[rijst]]koker. Voeg het [[kaneel]]stokje toe samen met het [[water]] (een vingerbreedte boven de [[rijst]]).
+5. Schep het bumbu mengsel door de [[rijst]] in de pan van de elektrische rijstkoker. Voeg het [[kaneelstokje]] toe samen met het [[water]] (een vingerbreedte boven de [[rijst]]).
 6. Stoom de [[rijst]] op de instelling voor gewone witte [[rijst]] totdat de [[rijst]] gaar is.
 
 ## Notities

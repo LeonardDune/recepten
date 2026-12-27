@@ -44,7 +44,7 @@ tried: false
 1. Verwarm de oven voor op 175°C en bekleed twee bakplaten met bakpapier.
 2. Strooi de [[pecannoten]] over één van de bakplaten en rooster ze 5 minuten in de oven tot ze licht geroosterd zijn. Haal ze uit de oven en laat afkoelen. Maal ze daarna in een keukenmachine tot een grof meel.
 3. Doe 120 ml van de [[poedersuiker]], de [[boter]] en ½ tl [[zout]] in de kom van een standmixer en klop tot het licht en luchtig is, ongeveer 3 minuten.
-4. Voeg de [[bloem]] en het [[pecannoten]]-meel toe en meng tot een deeg.
+4. Voeg de [[bloem]] en het [[pecannoten|pecannoten-meel]] toe en meng tot een deeg.
 5. Verdeel het deeg in 40 stukjes en rol elk stukje tot een balletje. Verdeel 20 deegballetjes over elke bakplaat en bak 15 minuten tot de onderkanten van de koekjes goudbruin zijn.
 6. Haal de koekjes uit de oven en laat ze 5 minuten afkoelen op de bakplaat. Doop de koekjes daarna in de resterende [[poedersuiker]].
 7. Leg de koekjes op een afkoelrek en laat volledig afkoelen.

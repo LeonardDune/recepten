@@ -46,7 +46,7 @@ status: processed
 - zout
 
 ## Bereiding
-1. Wrijf de sambal samen met [[gember]]poeder, [[citroen]]sap en asem[[water]] tot een pasta.
+1. Wrijf de sambal samen met [[gemberpoeder]], [[citroensap]] en [[tamarinde|asemwater]] tot een pasta.
 2. Meng de gehakte ui en [[knoflook]] door de pasta zonder ze fijn te wrijven.
 3. Fruit het kruidenmengsel in [[olie]] tot de uien goudgeel zijn.
 4. Voeg het [[water]] of de [[bouillon]] toe samen met het [[salamblad]].

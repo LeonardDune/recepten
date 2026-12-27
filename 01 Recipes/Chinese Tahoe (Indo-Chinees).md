@@ -51,7 +51,7 @@ tags:
 4. Voeg de [[prei]] toe en bak mee tot alles lekker zacht is.
 5. Schep op het allerlaatst de [[taugé]] erdoor zonder deze echt mee te bakken.
 6. Schep alles in een schaal en leg de gebakken [[tofu|tahoe]] er bovenop.
-7. Giet het [[citroen]]sap en de [[ketjap manis|ketjap]] over het geheel en laat dit 5 minuten intrekken.
+7. Giet het [[citroensap]] en de [[ketjap manis|ketjap]] over het geheel en laat dit 5 minuten intrekken.
 
 ## Notities
 

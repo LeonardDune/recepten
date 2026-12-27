@@ -42,7 +42,7 @@ status: processed
 - pepper
 
 ## Bereiding
-1. Maal de gehakte uien samen met de [[kokosrasp|kokos]], de sambal en het [[knoflook]]sap tot een pasta.
+1. Maal de gehakte uien samen met de [[kokosrasp|kokos]], de sambal en het [[knoflook|knoflooksap]] tot een pasta.
 2. Klop de eieren met [[zout]] en [[peper]] en meng de geraspte [[kokosrasp|kokos]] erdoor.
 3. Bak een omelet in de hete [[olie]]; dek de pan af tijdens het bakken.
 4. Bak de omelet aan beide kanten gaar.

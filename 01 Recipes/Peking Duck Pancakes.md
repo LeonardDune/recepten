@@ -38,7 +38,7 @@ status: processed
 - 140 milliliter heet [[water]]
 - Snufje [[zout]]
 - [[komkommer]]
-- [[lente-ui]]tjes
+- [[lente-ui|lente-uitjes]]
 - [[chilipeper]]
 - [[hoisinsaus]]
 - [[pruimensaus]]
@@ -52,7 +52,7 @@ status: processed
 6. Leg het eerste pannenkoekje in het stoommandje en sluit het deksel. Stoom terwijl je de volgende pannenkoekjes uitrolt en voeg ze toe aan het mandje.
 7. Wanneer alle pannenkoekjes zijn uitgerold, stoom ze nog 3-5 minuten extra.
 8. Haal de pannenkoekjes onmiddellijk van het vuur en scheid ze voorzichtig één voor één van elkaar. Leg ze op een bord of terug in het mandje.
-9. Snijd [[komkommer]] en [[lente-ui]]tjes in lange dunne reepjes.
+9. Snijd [[komkommer]] en [[lente-ui|lente-uitjes]] in lange dunne reepjes.
 10. Schep een theelepel [[pruimensaus]] op een pannenkoekje, voeg eendenreepjes, [[komkommer]], [[lente-ui]] en [[chilipeper]] toe, en besprenkel met [[hoisinsaus]] of [[pruimensaus]]. Rol het pannenkoekje op en serveer.
 
 ## Notities

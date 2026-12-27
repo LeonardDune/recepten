@@ -42,7 +42,7 @@ status: processed
 - 150 gram witte basterd suiker
 - 130 milliliter [[zonnebloemolie]]
 - 1 theelepel vanille suiker
-- geraspte schil van 2 [[limoen]]en
+- geraspte schil van 2 [[limoen|limoenen]]
 - 3 eetlepels [[limoensap]]
 - 250 gram [[kokosyoghurt|kokosyogurt]]
 - 1 eetlepel [[poedersuiker]]
@@ -50,7 +50,7 @@ status: processed
 
 ## Bereiding
 1. Doe [[bloem]], [[bakpoeder]], [[baking soda|bicarbonaat]] en [[zout]] bij elkaar en roer door.
-2. In een aparte schaal voeg [[kokosmelk]], [[basterdsuiker]], [[limoen]]schilrasp, [[limoensap]] en de olie toe.
+2. In een aparte schaal voeg [[kokosmelk]], [[basterdsuiker]], [[limoen|limoenschilrasp]], [[limoensap]] en de olie toe.
 3. Roer goed door en giet daarna beetje voor beetje op de droge ingrediënten. Het lijkt te klonteren, maar na goed roeren zijn ook die weg.
 4. Vet de bodem van een ronde bakvorm van 20 cm in met olie en leg bakpapier op de bodem.
 5. Giet het beslag in de ronde vorm van 20 cm doorsnede.

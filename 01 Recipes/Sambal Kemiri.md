@@ -36,9 +36,9 @@ status: processed
 > Sambal Kemiri is een Indonesische sambal gemaakt met kemirinoten, chilipepers, knoflook en zout. De kemirinoten geven de sambal een vettige textuur en maken hem iets minder heet. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch kookboek en is binnen 10 minuten klaar.
 
 ## Ingrediënten
-- 5 [[lombok]]s (rode chilipepers)
+- 5 [[lombok|lomboks]] (rode chilipepers)
 - 1/2 teentje [[knoflook]]
-- 5 stuks [[kemirinoten|kemiri]] (of 2,5 theelepel [[kemirinoten|kemiri]]pasta)
+- 5 stuks [[kemirinoten|kemiri]] (of 2,5 theelepel [[kemirinotenpasta|kemiripasta]])
 - 1 theelepel [[zout]]
 
 ## Bereiding

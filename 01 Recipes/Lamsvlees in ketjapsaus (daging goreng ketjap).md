@@ -42,9 +42,9 @@ status: processed
 
 ## Bereiding
 1. Wrijf de [[ui|uien]] en [[knoflook]] met [[zout]] tot een brij in een vijzel.
-2. Fruit de [[ui|uien]]-[[knoflook]]brij in de [[boter]] op in een gietijzeren pan tot de [[ui|uien]] geel zijn.
+2. Fruit de [[ui|uien]]-[[knoflook|knoflookbrij]] in de [[boter]] op in een gietijzeren pan tot de [[ui|uien]] geel zijn.
 3. Snijd de [[lamslappen]] in kleine blokjes en bak het vlees mee tot het wat verkleurt.
-4. Voeg warm [[water]], het [[citroen]]sap en de [[ketjap manis|ketjap]] toe.
+4. Voeg warm [[water]], het [[citroensap]] en de [[ketjap manis|ketjap]] toe.
 5. Laat het geheel sudderen op laag vuur tot het vlees gaar en mals is, ongeveer 25 minuten.
 6. Serveer met witte rijst en een komkommersalade, eventueel gegarneerd met gebakken uitjes.
 

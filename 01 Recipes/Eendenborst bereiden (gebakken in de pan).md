@@ -30,11 +30,11 @@ tags:
 > Een perfect bereide, in de pan gebakken eendenborst met een knapperige, goudbruine huid en sappig rosé vlees. Dit recept legt uit hoe je dit vlees op de juiste manier voorbereidt en bereidt.
 
 ## Ingrediënten
-- 2 [[eendenborst]]en
+- 2 [[eendenborst|eendenborsten]]
 - een klontje [[boter]]
 
 ## Bereiding
-1. Snijd de [[eendenborst]]en in een ruitpatroon of met parallelle sneden door de huid, pas op dat je niet tot aan het vlees snijdt. Breng goed op smaak en laat het vlees op kamertemperatuur komen.
+1. Snijd de [[eendenborst|eendenborsten]] in een ruitpatroon of met parallelle sneden door de huid, pas op dat je niet tot aan het vlees snijdt. Breng goed op smaak en laat het vlees op kamertemperatuur komen.
 2. Leg de borsten met de huidkant naar beneden in een koude koekenpan en verwarm de pan langzaam. Dit smelt het vet en zorgt ervoor dat de huid knapperig wordt zonder te verbranden.
 3. Bak de borsten terwijl het vet uitsmelt en de huid knapperig wordt. Blijf bakken totdat de huid knapperig en bruin is en zoveel mogelijk van het zichtbare witte vet is uitgebakken. Dit kan 10 tot 15 minuten duren.
 4. Giet het overtollige vet in een keramische of glazen schaal (bewaar het voor het roosteren van aardappelen).

@@ -33,7 +33,7 @@ status: processed
 
 ## Ingrediënten
 - 2 el [[olijfolie]]
-- 2 [[chorizo]]worstjes, in plakjes
+- 2 [[chorizo|chorizoworstjes]], in plakjes
 - 800 g mager [[varkensvlees]], in blokjes
 - 2 [[ui|uien]], fijngesneden
 - 2 tenen [[knoflook]], fijngehakt

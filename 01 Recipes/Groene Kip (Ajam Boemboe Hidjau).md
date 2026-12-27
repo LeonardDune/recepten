@@ -39,8 +39,8 @@ status: processed
 - 1 eetlepel [[olie]]
 - 1 1/4 liter [[water]]
 - 5 eetlepels gesnipperde uien
-- 5 [[groene lombok]]s (fijn gesneden en zonder zaad)
-- 5 gepofte [[kemirinoten|kemirie]]s
+- 5 [[groene lombok|groene lomboks]] (fijn gesneden en zonder zaad)
+- 5 gepofte [[kemirinoten|kemiries]]
 - 1 theelepel [[laos]]
 - 1 theelepel [[gemberpoeder]]
 - 1/2 theelepel [[kurkuma|koenjit]]
@@ -49,9 +49,9 @@ status: processed
 
 ## Bereiding
 1. Snijd de [[kip]] in grove stukken.
-2. Rooster de [[kemirinoten|kemirie]]noten zodat ze veilig zijn en makkelijker fijn te wrijven.
-3. Ontpit de [[groene lombok]]s en snijd ze fijn.
-4. Wrijf uien, [[groene lombok]]s, [[kemirinoten|kemirie]]s, [[laos]], [[gemberpoeder]], [[kurkuma|koenjit]] en [[zout]] samen tot een brij (boemboe).
+2. Rooster de [[kemirinoten|kemirienoten]] zodat ze veilig zijn en makkelijker fijn te wrijven.
+3. Ontpit de [[groene lombok|groene lomboks]] en snijd ze fijn.
+4. Wrijf uien, [[groene lombok|groene lomboks]], [[kemirinoten|kemiries]], [[laos]], [[gemberpoeder]], [[kurkuma|koenjit]] en [[zout]] samen tot een brij (boemboe).
 5. Fruit de boemboe in de [[olie]] tot de uien slap en geel zijn.
 6. Voeg het (voorgekookte) [[water]] toe samen met de [[sereh]] en de stukken [[kip]].
 7. Kook alles zonder deksel op de pan voor zeker 50 minuten, tot de [[kip]] gaar en mals is en de bouillon tot ongeveer de helft is ingedampt.

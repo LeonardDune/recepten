@@ -31,7 +31,7 @@ status: processed
 > Orak Arik is een snel gerecht met groenten, ei en gehakt. Voeg rijst of aardappelen toe als bijgerecht voor een gezonde maaltijd. Je kunt allerlei soorten groenten gebruiken, maar traditioneel wordt groene kool of spitskool gebruikt. Ook lekker met peultjes of sperziebonen.
 
 ## Ingrediënten
-- 1/2 kg [[kool]] (groene of spits[[kool]])
+- 1/2 kg [[kool]] (groene of [[spitskool]])
 - 100 gram [[gehakt]]
 - 2 [[ei|eieren]]
 - 2 eetlepels [[olie]]

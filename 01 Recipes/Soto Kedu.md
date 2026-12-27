@@ -43,7 +43,7 @@ status: processed
 - 2 gehakte teentjes [[knoflook]]
 - 1/2 theelepel [[koriander]] (ketumbar)
 - 1 theelepel [[laos]] (laos)
-- 1/2 theelepel gemalen [[gember]]
+- 1/2 theelepel [[gemberpoeder|gemalen gember]]
 - 1 eetlepel [[javaanse suiker]]
 - 2 [[salamblad|salambladen]] (Aziatische laurierbladeren)
 - [[peper]]

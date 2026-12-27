@@ -36,13 +36,13 @@ status: processed
 > Lalab Koebis of lalab van kool is een handig vegetarisch bijgerecht. Het is een zeer makkelijk gerecht dat klaar is in 20 minuten. Spitskool wordt overgoten met kokend water tot de bladeren slap worden, waarna ze worden ingesmeerd met sambal en opgerold geserveerd. Heerlijk in combinatie met sambal manis.
 
 ## Ingrediënten
-- 4 á 6 [[kool]]bladeren uit het hart van de [[kool]]
+- 4 á 6 [[kool|koolbladeren]] uit het hart van de [[kool]]
 - [[sambal]], onverschillig welke
 
 ## Bereiding
-1. Overgiet de [[kool]]bladeren met kokend water en laat ze daarin afgedekt een poosje staan, totdat ze slap worden.
+1. Overgiet de [[kool|koolbladeren]] met kokend water en laat ze daarin afgedekt een poosje staan, totdat ze slap worden.
 2. Laat ze uitlekken.
-3. Besmeer de [[kool]]bladeren met [[sambal]] (bijvoorbeeld [[sambal]] manis).
+3. Besmeer de [[kool|koolbladeren]] met [[sambal]] (bijvoorbeeld [[sambal manis]]).
 4. Rol de bladeren op en serveer.
 
 ## Notities

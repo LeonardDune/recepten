@@ -46,7 +46,7 @@ status: processed
 - zout naar smaak
 
 ## Bereiding
-1. Gebruik dikke [[prei]]en. Spoel ze af onder koud water. Verwijder de wortels en de donkergroene bladeren. Snijd de [[prei]] in stukjes van 1/2 centimeter. Gebruik alleen de gele en lichtgroene delen.
+1. Gebruik dikke [[prei|preien]]. Spoel ze af onder koud water. Verwijder de wortels en de donkergroene bladeren. Snijd de [[prei]] in stukjes van 1/2 centimeter. Gebruik alleen de gele en lichtgroene delen.
 2. Maal de ui, [[knoflook]], sambal en de [[laos]] samen met de suiker en het [[zout]] tot een pasta. Als je [[sambal oelek]] gebruikt, wrijf dan ook de [[terasi]] (garnalenpasta) erdoorheen.
 3. Fruit de pasta totdat de uien geel zijn.
 4. Voeg de [[prei]] toe en kook een paar minuten tot ze zacht zijn.

@@ -36,8 +36,8 @@ tags:
 - 1 [[ei]]
 - 1/2 liter [[water]]
 - 5 eetlepels gehakte [[ui|uien]]
-- 2 [[rode lombok]]s
-- 5 [[groene lombok]]s
+- 2 [[rode lombok|rode lomboks]]
+- 5 [[groene lombok|groene lomboks]]
 - 1 theelepel [[gemberpoeder]]
 - 2 eetlepels gehakte [[prei]]
 - 2 eetlepels gehakte [[bieslook]]
@@ -48,10 +48,10 @@ tags:
 ## Bereiding
 1. Wrijf de [[ui|uien]] fijn met het [[gemberpoeder]] tot een kruidenpasta (bumbu).
 2. Snijd de [[kip]] in grote stukken en leg ze in 1/2 liter kokend [[water]] met [[zout]] en de kruidenpasta. Kook tot gaar, minimaal 35 minuten.
-3. Voeg de ontpitte lomboks, in reepjes gesneden, toe aan de bouillon (de [[rode lombok]]s kunnen eventueel eerst langer worden gekookt).
+3. Voeg de ontpitte lomboks, in reepjes gesneden, toe aan de bouillon (de [[rode lombok|rode lomboks]] kunnen eventueel eerst langer worden gekookt).
 4. Klop het [[ei]] los met de [[prei]], [[bieslook]] en [[basilicum]].
-5. Voeg al roerend ongeveer 250 ml van de kokende [[kip]]penbouillon toe aan het eimengsel. De saus moet licht indikken maar mag geen omelet worden.
-6. Leg de [[kip]]stukken in een schaal en giet de saus erover.
+5. Voeg al roerend ongeveer 250 ml van de kokende [[kippenbouillon]] toe aan het eimengsel. De saus moet licht indikken maar mag geen omelet worden.
+6. Leg de [[kip|kipstukken]] in een schaal en giet de saus erover.
 7. Garneer met [[basilicum]], [[peterselie]] en [[bieslook]] en serveer direct.
 
 ## Notities

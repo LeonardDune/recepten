@@ -49,6 +49,7 @@ INSTRUCTIES:
    - Gebruik enkelvoud en lowercase voor de wikilink-naam
    - Als de wikilink-naam verschilt van de weergavenaam: [[wikilink|weergavenaam]]
    - Voorbeelden: "500 gr [[gehakt]]", "2 [[sjalot|sjalotjes]]", "snuf [[paprikapoeder]]"
+   - Leg links op betekenis, nooit op letters: bepaal eerst welk ingrediënt bedoeld is. De link staat om het hele woord of de hele naam: [[champignon|champignons]], [[knoflook|knoflookteentjes]], [[rode ui]]. Nooit c[[ham]]pignons, [[sla]]ger of rode [[ui]]. Geen ingrediënt (folie, bebloemd, rijstkoker) betekent geen link
    - Water en zout/peper hoeven geen wikilink
    - Gebruik als wikilink-naam een hoofdnaam uit de lijst BEKENDE INGREDIENTEN. Achter elke hoofdnaam staan de synoniemen; link nooit naar een synoniem. Verzin alleen een nieuwe naam als er niets past
    - Is het recept Engelstalig: vertaal alles naar het Nederlands en reken alle maten en oventemperaturen om volgens OMREKENEN. Kijk eerst of het recept Amerikaans of Brits is
@@ -97,6 +98,17 @@ OUTPUT: uitsluitend schone Obsidian markdown, begin direct met ---, geen uitleg,
         $parsed        = $responseText | ConvertFrom-Json
         $cleaned       = $parsed.content[0].text.Trim()
 
+        # Een link midden in een woord (c[[ham]]pignons) is altijd fout: haal de haakjes weg, het woord blijft staan
+        $delen = [regex]::Match($cleaned, '(?s)^(---\r?\n.*?\r?\n---)(.*)$')
+        $kop   = if ($delen.Success) { $delen.Groups[1].Value } else { '' }
+        $romp  = if ($delen.Success) { $delen.Groups[2].Value } else { $cleaned }
+        $een   = '\[\[(?:[^\[\]|\n]*\|)?([^\[\]|\n]*)\]\]'
+        do {
+            $vorige = $romp
+            $romp = [regex]::Replace($romp, "(?<=\[\[[^\[\]\n]*)$een|(?<=\p{L})$een|$een(?=\p{L})", '$1$2$3')
+        } while ($romp -ne $vorige)
+        $cleaned = $kop + $romp
+
         # Schrijf het opgeschoonde recept terug
         [System.IO.File]::WriteAllText($filePath, $cleaned, [System.Text.Encoding]::UTF8)
 
@@ -107,8 +119,10 @@ OUTPUT: uitsluitend schone Obsidian markdown, begin direct met ---, geen uitleg,
 
         $nieuw = 0
         foreach ($naam in $wikilinks) {
+            # Geen notitie voor een kapotte naam of voor een link naar een recept
+            if ($naam -match '[\[\]<>:/\\*?"]' -or (Test-Path -LiteralPath "$recipesDir\$naam.md")) { continue }
             $stub = "$ingDir\$naam.md"
-            if (-not (Test-Path $stub)) {
+            if (-not (Test-Path -LiteralPath $stub)) {
                 $stubContent = "---`ntitle: $naam`ntags:`n  - ingredient`ncategory: `nseason: `nsmoke_point: `norigin: `n---`n`n## Eigenschappen`n`n## Gebruik in recepten`n`n``````dataview`nLIST FROM `"01 Recipes`"`nWHERE contains(file.outlinks, this.file.link)`n``````````n`n## Notities`n"
                 [System.IO.File]::WriteAllText($stub, $stubContent, [System.Text.Encoding]::UTF8)
                 $nieuw++

@@ -47,9 +47,9 @@ tags:
 
 ## Bereiding
 1. Wrijf de [[chilipeper|chilipepers]], [[ui|uien]] en [[zout]] samen in een vijzel tot een grove massa.
-2. Verhit de [[olie]] in een wok en fruit het chili-[[ui|uien]]mengsel kort.
-3. Maak [[terasi]]water door 4 theelepels [[terasi]] op te lossen in heet water.
-4. Voeg het [[terasi]]water toe aan het mengsel in de wok.
+2. Verhit de [[olie]] in een wok en fruit het [[chilipeper|chili]]-[[ui|uienmengsel]] kort.
+3. Maak [[terasi|terasiwater]] door 4 theelepels [[terasi]] op te lossen in heet water.
+4. Voeg het [[terasi|terasiwater]] toe aan het mengsel in de wok.
 5. Laat de sambal sudderen totdat de [[ui|uien]] zacht zijn en de saus voldoende is ingedikt, ongeveer 3 minuten.
 6. Optioneel: meng er wat lente-ui door voor extra smaak en kleur.
 

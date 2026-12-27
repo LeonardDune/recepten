@@ -46,7 +46,7 @@ tags:
 
 ## Bereiding
 1. Snijd de [[lever]] in blokjes van ongeveer 2 cm.
-2. Bak de [[lever]]blokjes in de [[olie]] op middelhoog vuur tot ze lichtbruin zijn, ongeveer 4 tot 6 minuten. De buitenkant mag dichtgeschroeid worden, maar de [[lever]] hoeft nog niet volledig gaar te zijn.
+2. Bak de [[lever|leverblokjes]] in de [[olie]] op middelhoog vuur tot ze lichtbruin zijn, ongeveer 4 tot 6 minuten. De buitenkant mag dichtgeschroeid worden, maar de [[lever]] hoeft nog niet volledig gaar te zijn.
 3. Maal ondertussen ui, [[knoflook]], sambal, [[laos]], suiker en [[zout]] samen fijn tot een pasta (bumbu) in een vijzel. Het toevoegen van [[zout]] helpt bij het malen doordat het vocht onttrekt aan de pepers en ui.
 4. Voeg de bumbu toe aan de [[lever]] en roerbak alles goed door elkaar.
 5. Voeg het asemwater, het blok [[santen]], de sereh en het [[salamblad]] toe.

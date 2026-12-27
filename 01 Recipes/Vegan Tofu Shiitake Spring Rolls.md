@@ -51,9 +51,9 @@ status: processed
 
 ## Bereiding
 1. Week de gedroogde [[shiitake]] paddenstoelen minimaal een half uur in [[water]] totdat ze volledig gehydrateerd zijn.
-2. Maak het [[rijstmeel]] be[[sla]]g: meng [[rijstmeel]] met [[water]], [[zout]] en [[ketoembar]] en pers de [[knoflook]]teentjes erbij. Roer glad.
+2. Maak het [[rijstmeel]] beslag: meng [[rijstmeel]] met [[water]], [[zout]] en [[ketoembar]] en pers de [[knoflook|knoflookteentjes]] erbij. Roer glad.
 3. Snijd de [[tofu]] in reepjes van 2 cm.
-4. Doop de [[tofu]] in het be[[sla]]g en frituur in een laagje olie goudbruin. Laat uitlekken op keukenpapier.
+4. Doop de [[tofu]] in het beslag en frituur in een laagje olie goudbruin. Laat uitlekken op keukenpapier.
 5. Snijd de [[shiitake]] in dunne reepjes en bak ze circa 5 minuten in de pan met wat [[zout]] (eventueel met [[knoflook]] of kecap).
 6. Snijd de [[prei]] en [[komkommer]] in dunne reepjes.
 7. Pel voorzichtig de [[loempiavellen]] van elkaar en dek ze af zodat ze niet uitdrogen.

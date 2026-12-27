@@ -41,7 +41,7 @@ status: processed
 - 1 theelepel [[laos]]
 - [[tamarinde|asem]] ter grootte van een walnoot
 - 1 spriet [[sereh]]
-- 1 [[salamblad|salam]]blaadje
+- 1 [[salamblad|salamblaadje]]
 - 1 eetlepel zoete [[ketjap manis|ketjap]]
 - 1/8 blok [[santen]]
 - 6 eetlepels [[olie]]
@@ -54,8 +54,8 @@ status: processed
 3. Laat de [[tofu|tahoe]] uitlekken en bak ze vervolgens in de [[olie]] geel (knapperig en bruin).
 4. Wrijf uien, [[knoflook]], sambal en [[laos]] tesamen tot een brij (boemboe). Dit kan in een vijzel of keukenmachine.
 5. Bak de boemboe op in [[olie]] totdat de smaken loskomen en de kruiden gaar zijn.
-6. Voeg de [[sereh]], [[santen]] en het [[salamblad|salam]]blaadje toe aan de gebakken boemboe. Voeg eventueel een paar eetlepels water toe zodat het een sausje wordt.
-7. Warm de gefrituurde [[tofu|tahoe]]blokjes op in de saus.
+6. Voeg de [[sereh]], [[santen]] en het [[salamblad|salamblaadje]] toe aan de gebakken boemboe. Voeg eventueel een paar eetlepels water toe zodat het een sausje wordt.
+7. Warm de gefrituurde [[tofu|tahoeblokjes]] op in de saus.
 8. Voeg voor het opdoen de zoete [[ketjap manis|ketjap]] toe.
 
 ## Notities

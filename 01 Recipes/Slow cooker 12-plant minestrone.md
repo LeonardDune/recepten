@@ -58,10 +58,10 @@ tags:
 
 ## Bereiding
 
-1. Doe de [[ui]], [[bleekselderij]] en [[wortel]] in een slowcooker (minimaal 3,5 liter inhoud – halveer het recept voor een kleiner model). Roer de [[courgette]] en [[peterselie]]stelen erdoor. Voeg de [[gemengde bonen]] toe samen met het vocht uit het blik, de [[tomatenblokjes|gehakte tomaten]] en [[tomatenpuree]], en meng goed.
+1. Doe de [[ui]], [[bleekselderij]] en [[wortel]] in een slowcooker (minimaal 3,5 liter inhoud – halveer het recept voor een kleiner model). Roer de [[courgette]] en [[peterselie|peterseliestelen]] erdoor. Voeg de [[gemengde bonen]] toe samen met het vocht uit het blik, de [[tomatenblokjes|gehakte tomaten]] en [[tomatenpuree]], en meng goed.
 2. Voeg de [[groentebouillon]], [[knoflookpoeder|knoflookgranulaat]], [[oregano]] en [[laurierblad|laurierblaadjes]] toe. Meng alles en kook op hoog gedurende 3–4 uur totdat de groenten gaar en zacht zijn.
 3. Voeg de [[volkoren spaghetti]] toe 20 minuten voor het einde van de kooktijd. Voeg 10 minuten later de [[boerenkool]] en [[doperwt|diepvrieserwten]] toe. Blijf koken totdat de spaghetti en erwten gaar zijn.
-4. Besprenkel met [[olijfolie]] en strooi de [[peterselie]]blaadjes en [[pompoenpitten]] erover. Serveer met knapperige broodjes.
+4. Besprenkel met [[olijfolie]] en strooi de [[peterselie|peterselieblaadjes]] en [[pompoenpitten]] erover. Serveer met knapperige broodjes.
 
 ## Notities
 

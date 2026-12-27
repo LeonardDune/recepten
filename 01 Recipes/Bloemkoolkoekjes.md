@@ -49,7 +49,7 @@ tags:
 2. Maak een beslag van [[bloem]] en [[water]]. Roer tot een glad beslag en roer dan het [[ei]] erdoor.
 3. Rooster de [[kemirinoten|kemirinoot]] in een pan zonder [[olie]] of boter tot het lichtbruin is met wat roosterplekjes.
 4. Wrijf uien, [[knoflook]], [[kemirinoten|kemirinoot]], [[zout]] en [[nootmuskaat]] samen tot een brij (bijv. in een cobek).
-5. Meng de kruidenbrij samen met de [[bloemkool]]kruimels en de gehakte [[selderij]] door het beslag.
+5. Meng de kruidenbrij samen met de [[bloemkool|bloemkoolkruimels]] en de gehakte [[selderij]] door het beslag.
 6. Bak in medium hete [[olie]] koekjes ter grootte van een eetlepel, ongeveer 2-3 minuten per kant, tot ze lichtbruin en knapperig zijn.
 7. Serveer met sambal, witte rijst en een vleesgerechtje.
 

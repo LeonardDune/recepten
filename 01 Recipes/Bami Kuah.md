@@ -40,7 +40,7 @@ tags:
 
 ## Ingrediënten
 - 1/4 kg [[noedels]]
-- 2 [[kip]]penborsten +/- 500 gram (of [[kip]]pendijen)
+- 2 [[kipfilet|kippenborsten]] +/- 500 gram (of [[kippendij|kippendijen]])
 - 3 eetlepels rauwe [[ham]]
 - 1 eetlepel [[gedroogde chinese paddenstoelen]]
 - 100 gram [[prei]] (alleen het gele deel)

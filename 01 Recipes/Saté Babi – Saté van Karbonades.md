@@ -46,7 +46,7 @@ status: processed
 ## Bereiding
 1. Snijd het breedste gedeelte van de vetrand weg.
 2. Snijd zowel het vlees als de losse vetrandjes in dobbelsteentjes van ongeveer 2 cm.
-3. Meng het [[knoflook]]sap, [[citroensap]], ketjap, [[peper]] en [[zout]] tot een marinade.
+3. Meng het [[knoflook|knoflooksap]], [[citroensap]], ketjap, [[peper]] en [[zout]] tot een marinade.
 4. Bestrooi de dobbelsteentjes met de marinade en laat ze minimaal 1 uur marineren (een nacht in de koelkast is nog lekkerder).
 5. Rijg het vlees aan de satéprikkers met aan iedere pen minstens 2 stukjes vet.
 6. Droog het vlees af met keukenpapier.

@@ -37,7 +37,7 @@ status: processed
 > Kuluban is een Indonesische salade vergelijkbaar met Urapan: een mix van groenten met kokosrasp en verschillende kruiden en specerijen. Het gerecht is afkomstig uit Purwokerto en bevat kencur (Kaempferia galanga), wat een kenmerkende sterke smaak geeft. Het kan vegetarisch worden gemaakt door gewone chilisalsa te gebruiken in plaats van sambal terasi.
 
 ## Ingrediënten
-- 1 kleine [[andijvie]]plant (krop)
+- 1 kleine [[andijvie|andijvieplant]] (krop)
 - 100 gram [[sperziebonen]]
 - 100 gram verse [[spinazie]]
 - 100 gram [[taugé]]

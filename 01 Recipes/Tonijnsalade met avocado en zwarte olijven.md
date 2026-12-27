@@ -33,9 +33,9 @@ tags:
 
 ## Ingrediënten
 - 1 blikje [[tonijn]] in water (160 gram)
-- 0,5 kleine rode [[ui]]
+- 0,5 kleine [[rode ui]]
 - 0,5 [[avocado]]
-- 6 zwarte [[olijven]]
+- 6 [[zwarte olijven]]
 - 5 takjes platte [[peterselie]]
 - 2 tl [[limoensap]]
 - 3 el [[mayonaise|glutenvrije mayonaise]]

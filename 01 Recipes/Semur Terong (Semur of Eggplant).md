@@ -40,15 +40,15 @@ status: processed
 - 2 eetlepels [[olie]]
 - 1 eetlepel gehakte ui
 - 1 theelepel [[sambal oelek]]
-- zoete [[sojasaus]] (kecap manis)
+- [[ketjap manis|zoete sojasaus]] (kecap manis)
 - [[zout]]
 
 ## Bereiding
 1. Snijd de [[aubergine]] in dikke plakken van 1,5 cm en bestrooi met [[zout]].
 2. Fruit de uien met de sambal in de [[olie]] in een grote wok.
-3. Bak de [[aubergine]]plakken mee totdat ze donkerder van kleur beginnen te worden. Ze hoeven nog niet volledig gaar te zijn.
+3. Bak de [[aubergine|aubergineplakken]] mee totdat ze donkerder van kleur beginnen te worden. Ze hoeven nog niet volledig gaar te zijn.
 4. Voeg de [[bouillon]], [[sojasaus]] en het [[citroensap]] toe.
-5. Laat het gerecht 3 tot 4 minuten sudderen totdat de [[aubergine]]plakken gaar zijn. Wacht niet tot ze te gaar en slijmerig worden.
+5. Laat het gerecht 3 tot 4 minuten sudderen totdat de [[aubergine|aubergineplakken]] gaar zijn. Wacht niet tot ze te gaar en slijmerig worden.
 
 ## Notities
 

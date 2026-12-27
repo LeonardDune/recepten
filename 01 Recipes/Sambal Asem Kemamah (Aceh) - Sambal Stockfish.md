@@ -37,8 +37,8 @@ status: processed
 
 ## Ingrediënten
 - 1 stuk geweekte [[stokvis]] van +/- 150 gram
-- 5 fijngehakte [[lombok]]s (chilipepers)
-- 4 fijngehakte [[knoflook]]teentjes
+- 5 fijngehakte [[lombok|lomboks]] (chilipepers)
+- 4 fijngehakte [[knoflook|knoflookteentjes]]
 - 10 eetlepels gehakte uien
 - asem ter grootte van een walnoot ([[tamarinde]])
 - 1/2 eetlepel witte [[suiker]]

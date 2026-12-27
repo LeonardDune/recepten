@@ -33,9 +33,9 @@ tags:
 
 ## Ingrediënten
 - 2 tbsp [[olijfolie]]
-- 2 [[rode ui]]en, fijngehakt
-- 2 geroosterde [[rode paprika]]'s uit een pot, fijngehakt
-- 3 [[knoflook]]teentjes, fijngehakt
+- 2 [[rode ui|rode uien]], fijngehakt
+- 2 [[geroosterde rode paprika]]'s uit een pot, fijngehakt
+- 3 [[knoflook|knoflookteentjes]], fijngehakt
 - 1 [[rode peper|rode chili]], fijngehakt
 - 2 tsp gerookte zoete [[paprikapoeder]]
 - 2 tsp gemalen [[djinten|komijn]]
@@ -57,7 +57,7 @@ tags:
 2. Voeg de [[paprikapoeder]], [[djinten|komijn]], [[chipotlepasta]] en [[tomatenpuree]] toe en bak 2-3 minuten totdat het aromatisch is en iets donkerder van kleur. Giet de [[tomatenblokjes|gehakte tomaten]] erbij, spoel het blik om met water, en voeg dan de [[zwarte bonen]] toe.
 3. Breng aan de kook, verlaag dan het vuur naar een sudderstand. Voeg de [[rode wijnazijn]] en [[suiker]] toe en roer goed door. Blijf op middelhoog vuur, zonder deksel, 35 minuten koken totdat de chili is ingedikt en gereduceerd.
 4. Als de chili nog 20 minuten nodig heeft, bak dan de [[zoete aardappelfrietjes]] volgens de verpakkingsinstructies.
-5. Leg de knapperige [[zoete aardappelfrietjes]] op een grote schaal of bord. Schep er lepels chili over, verkruimel er de [[feta]] over. Verdeel de ingelegde uien en [[avocado]] erover (indien gebruikt), bestrooi met [[koriander]]. Serveer met [[limoen]]partjes om over te knijpen.
+5. Leg de knapperige [[zoete aardappelfrietjes]] op een grote schaal of bord. Schep er lepels chili over, verkruimel er de [[feta]] over. Verdeel de ingelegde uien en [[avocado]] erover (indien gebruikt), bestrooi met [[koriander]]. Serveer met [[limoen|limoenpartjes]] om over te knijpen.
 
 ## Notities
 

@@ -52,7 +52,7 @@ status: processed
 6. Breng de saus die van de 500 gram verse [[rozenbottels]] afkomt aan de kook met de 100 gram [[suiker]].
 7. Leng een eetlepel [[maizena]] aan met water, roer tot papje en voeg toe.
 8. Breng opnieuw aan de kook.
-9. Eet warm of koud met een scheut [[room]], zure [[room]] of crème fraiche erdoor.
+9. Eet warm of koud met een scheut [[room]], [[zure room]] of crème fraiche erdoor.
 
 ## Notities
 

@@ -40,14 +40,14 @@ tags:
 > Een klassieke Chinese bereidingswijze van bami (noedels) uit Beb Vuyk's Groot Indonesisch Kookboek. Het gerecht combineert dunne eiNoedels met mager varkensvlees, prei, bleekselderij en gedroogde shiitake paddenstoelen, op smaak gebracht met zoute sojasaus. Snel klaar en heerlijk als lunch of hoofdmaaltijd, geserveerd met emping en rode chilisaus.
 
 ## Ingrediënten
-- 250 gram [[noedels]] (dunne ei[[noedels]])
+- 250 gram [[noedels]] (dunne [[eiernoedels|einoedels]])
 - 250 gram mager [[varkensvlees]]
 - 1 dl [[bouillon]]
 - 2 eetlepels [[olie]]
-- 2 grote [[prei]]en
+- 2 grote [[prei|preien]]
 - 1 eetlepel Chinese paddenstoelen (gedroogd, bijv. shiitake)
 - 4 grote stengels [[bleekselderij]]
-- 2 eetlepels zoute [[sojasaus]]
+- 2 eetlepels [[ketjap asin|zoute sojasaus]]
 - [[peterselie]] (fijngehakt, ter garnering)
 - hardgekookte [[ei|eieren]] in plakjes of omeletreepjes (ter garnering)
 

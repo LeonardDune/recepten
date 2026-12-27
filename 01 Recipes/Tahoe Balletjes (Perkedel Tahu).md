@@ -41,7 +41,7 @@ status: processed
 - 2 eetlepels [[olie]]
 - 1 theelepel [[boter]]
 - 3 eetlepels [[paneermeel]]
-- [[knoflook]]sap van 2 teentjes
+- [[knoflook|knoflooksap]] van 2 teentjes
 - 1 eetlepel fijn gehakte platte [[peterselie]]
 - 1 theelepel [[peper]]
 - 1 theelepel [[zout]]
@@ -50,7 +50,7 @@ status: processed
 
 ## Bereiding
 1. Leg het stuk [[tofu|tahoe]] op een bord met een bord erbovenop en iets zwaars om druk uit te oefenen op de [[tofu|tahoe]]. Laat de [[tofu|tahoe]] zeker 10 minuten vocht kwijtraken.
-2. Snij de [[prei]] en de [[peterselie]] fijn en pers de [[knoflook]]teentjes uit.
+2. Snij de [[prei]] en de [[peterselie]] fijn en pers de [[knoflook|knoflookteentjes]] uit.
 3. Doe de [[knoflook]], [[nootmuskaat]], [[peper]] en [[zout]] in een schaal en verkruimel de uitgeperste [[tofu|tahoe]] erover.
 4. Schep het [[paneermeel]] erbij en roer er een klein eitje door.
 5. Goed mengen met de hand en balletjes vormen ter grootte van een pingpongbal.

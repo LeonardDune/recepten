@@ -41,8 +41,8 @@ status: processed
 ## Bereiding
 1. Snij 5 [[pandanblad|pandanbladeren]] in stukjes van 1 cm.
 2. Voeg net genoeg [[water]] toe zodat de staafmixer werkt en maal alles heel fijn tot gruis.
-3. Zeef de mix door een handdoek en knijp het goed uit. Het [[water]] is nu prachtig groen; dit is pandan[[water]].
-4. Wil je pandanextract maken, laat het pandan[[water]] dan minstens 24 uur staan.
+3. Zeef de mix door een handdoek en knijp het goed uit. Het [[water]] is nu prachtig groen; dit is [[pandanblad|pandanwater]].
+4. Wil je pandanextract maken, laat het [[pandanblad|pandanwater]] dan minstens 24 uur staan.
 5. Het bezinksel dat ontstaat is pandanextract. Schep het [[water]] dat bovenop staat voorzichtig weg.
 6. De vezels die overblijven in de zeef kunnen gebruikt worden in het [[water]] waarboven je rijst of groenten stoomt. Het lichtgroene [[water]] kan ook hergebruikt worden, bijvoorbeeld in kokossoep of sajoer lodeh.
 

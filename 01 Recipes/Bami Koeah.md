@@ -47,25 +47,25 @@ tags:
 - 100 gram [[prei]] (alleen het gele gedeelte)
 - 100 gram [[spitskool]]
 - 1,5 eetlepel [[maizena]]
-- 1 eetlepel soya (zoute [[ketjap manis|ketjap]])
+- 1 eetlepel soya ([[ketjap asin|zoute ketjap]])
 - 2 eetlepels [[olie]]
 - 3/4 liter [[kippenbouillon]]
 - [[zout]] naar smaak
 
 ## Bereiding
-1. Week de c[[ham]]pignons minstens 1 uur in water.
+1. Week de [[champignon|champignons]] minstens 1 uur in water.
 2. Kook de [[kip]] half gaar in water met een weinig [[zout]] (ongeveer 3 minuten in kokend water).
 3. Kook de [[mie]] volgens de aanwijzingen.
 4. Snijd de [[prei]] in stukken van circa 2 cm en vervolgens in de lengte tot dunne reepjes.
-5. Knip de geweekte c[[ham]]pignons in stukjes.
+5. Knip de geweekte [[champignon|champignons]] in stukjes.
 6. Snijd de [[ham]] in reepjes en schaaf de kool zo fijn mogelijk.
-7. Snijd het half gare [[kip]]pevlees in lange plakjes.
+7. Snijd het half gare [[kip|kippevlees]] in lange plakjes.
 8. Maak de [[olie]] heet in een wok en bak de kool 2 à 3 minuten tot ze slap wordt.
-9. Voeg de [[prei]], c[[ham]]pignons en de helft van de [[ham]] toe en laat een minuut meebakken.
+9. Voeg de [[prei]], [[champignon|champignons]] en de helft van de [[ham]] toe en laat een minuut meebakken.
 10. Voeg de stukken [[kip]] toe en roerbak kort mee.
-11. Giet 3/4 liter [[kippenbouillon]] (en eventueel het weekwater van de c[[ham]]pignons) erbij.
+11. Giet 3/4 liter [[kippenbouillon]] (en eventueel het weekwater van de [[champignon|champignons]]) erbij.
 12. Maak de [[maizena]] aan met een weinig water en bind hiermee de saus.
-13. Breng op smaak met [[zout]]e [[ketjap manis|ketjap]] en proef goed.
+13. Breng op smaak met [[ketjap asin|zoute ketjap]] en proef goed.
 14. Doe de [[mie]] in kommen of schaaltjes en giet de saus erover.
 15. Versier met de rest van de [[ham]].
 

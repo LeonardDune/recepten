@@ -50,7 +50,7 @@ status: processed
 ## Bereiding
 1. Crumble the [[tofu]] and mix it with the finely chopped leek, pepper, salt, [[vetsin]] and the squeezed garlic.
 2. Beat the eggs and add them to the [[tofu]] mixture.
-3. Heat oil in a heavy-based frying pan on low heat and pour in the [[tofu]]-egg mixture.
+3. Heat oil in a heavy-based frying pan on low heat and pour in the [[tofu|tofu-egg]] mixture.
 4. Bake the omelette slowly until the edges turn slightly dark and the bottom is lightly browned.
 5. Slide the omelette onto a plate, then flip it onto a lid and let it slide back into the pan with the unbaked side down.
 6. Fry gently for another 5 minutes until lightly brown and done.

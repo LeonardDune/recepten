@@ -34,7 +34,7 @@ tags:
 ## Ingrediënten
 - 700 gram [[aardappel|aardappels]]
 - 1 rode punt [[paprika]]
-- 1 kleine rode [[ui]]
+- 1 kleine [[rode ui]]
 - 3 [[lente-ui|lente-uitjes]]
 - 6 [[radijs|radijsjes]]
 - 10 gram verse [[bieslook]]

@@ -66,8 +66,8 @@ tags:
 
 ## Bereiding
 1. Roti koekoes met [[pandanblad|pandan]] die altijd lukt
-2. [[pandanblad|pandan]] [[citroen]]taart
-3. [[gember]] [[kokosrasp|kokos]]koek
+2. [[pandanblad|pandan]] citroentaart
+3. [[gember]] kokoskoek
 4. Wingko Babat
 5. Nai Wong Bao – stoombroodjes gevuld met zoete custard
 6. Tjendol

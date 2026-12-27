@@ -45,10 +45,10 @@ status: processed
 - 1/2 liter of [[water]]
 
 ## Bereiding
-1. Kook de [[varkenskotelet]]jes met 1/2 liter heet [[water]], [[zout]] en [[foelie]] tot ze gaar zijn (ongeveer 5 minuten) en mooi bruin zijn.
+1. Kook de [[varkenskotelet|varkenskoteletjes]] met 1/2 liter heet [[water]], [[zout]] en [[foelie]] tot ze gaar zijn (ongeveer 5 minuten) en mooi bruin zijn.
 2. Bak ze in [[olie]] in een pan.
 3. Voeg de uien, [[peper]] en [[gemberpoeder]] toe en roer een minuut of twee.
-4. Maak de saus met de helft van het kookvocht en het [[citroen]]sap.
+4. Maak de saus met de helft van het kookvocht en het [[citroensap]].
 5. Laat het gerecht 30 minuten sudderen.
 6. Laat de koteletjes 5 minuten rusten in de saus voordat je opdient.
 

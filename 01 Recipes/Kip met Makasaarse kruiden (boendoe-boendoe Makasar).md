@@ -55,8 +55,8 @@ status: processed
 3. Voeg de gewreven kruiden, de [[sereh]], het salamblad en het [[zout]] toe aan het kokende [[water]].
 4. Snijd de [[kip]] in stukken en doe deze bij het kokende mengsel.
 5. Laat de [[kip]] zachtjes koken tot ze gaar is en de saus ingedikt is, ongeveer 20 minuten.
-6. Maak [[tamarinde|asem]][[water]] door de [[tamarinde|asem]] te verdunnen met 3 eetlepels [[water]].
-7. Voeg het [[tamarinde|asem]][[water]] toe aan het gerecht en serveer.
+6. Maak [[tamarinde|asemwater]] door de [[tamarinde|asem]] te verdunnen met 3 eetlepels [[water]].
+7. Voeg het [[tamarinde|asemwater]] toe aan het gerecht en serveer.
 
 ## Notities
 

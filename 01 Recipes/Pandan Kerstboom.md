@@ -34,8 +34,8 @@ status: processed
 > Een prachtige eetbare kerstboom gemaakt van pandan meringue. De boom bestaat uit verschillende schijven meringue die van groot naar klein worden gestapeld en bestrooid met poedersuiker. Pandan geeft de meringue een mooie groene kleur en een heerlijke geur en smaak. Het toetje is glutenvrij en kan een week van tevoren worden voorbereid.
 
 ## Ingrediënten
-- 2 [[eiwit]]ten (van grote tot middelgrote eieren)
-- 100 gram witte [[basterdsuiker]] (50 gram per eiwit)
+- 2 [[eiwit|eiwitten]] (van grote tot middelgrote eieren)
+- 100 gram [[witte basterdsuiker]] (50 gram per eiwit)
 - 2 theelepels [[pandanextract]] (toko)
 - [[poedersuiker]]
 - eetbare [[zilveren parels]] om te garneren
@@ -43,7 +43,7 @@ status: processed
 ## Bereiding
 1. Verwarm de oven voor op 100 graden Celsius, bij voorkeur op hete lucht stand.
 2. Zorg voor een super schone schaal en gardes, vrij van vet.
-3. Klop 2 [[eiwit]]ten op met de mixer op halve stand totdat het [[eiwit]] wolkerige pieken vormt.
+3. Klop 2 [[eiwit|eiwitten]] op met de mixer op halve stand totdat het [[eiwit]] wolkerige pieken vormt.
 4. Voeg de suiker eetlepel voor eetlepel toe en mix tussen elke schep op de hoogste stand.
 5. Voeg twee theelepels [[pandanextract]] toe als al het suiker erin zit en mix nog een paar minuten goed door totdat het schuim glimt en stevige, bewegingsloze pieken vormt.
 6. Vul een spuitzak met een smal mondje en spuit op een met bakpapier beklede bakplaat meerdere schijven van groot naar klein (ongeveer 1,5 centimeter dik).

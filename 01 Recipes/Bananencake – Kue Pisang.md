@@ -56,7 +56,7 @@ tags:
 1. Doe de [[banaan|bananen]], verse babygember en de [[gember|verse gember]] in grove stukken, plus het sap van een halve [[limoen]] in een kan en maak het fijn met een staafmixer of keukenmachine.
 2. Doe de [[ei|eieren]], het [[suiker]], [[zout]], cardamon-extract met het [[bakpoeder]] en de [[baking soda]] in een kom en meng met de hand- of staande mixer tot het licht en luchtig is (ongeveer 5 minuten).
 3. Voeg de olie toe en vouw dit met een spatel door het beslag (gebruik geen mixer meer).
-4. Voeg de [[banaan|bananen]]mix toe en vouw deze door het beslag.
+4. Voeg de [[banaan|bananenmix]] toe en vouw deze door het beslag.
 5. Zeef de [[bloem]] en voeg deze in 3 porties toe aan het beslag.
 6. Vet de pan van de rijstkoker in en giet het beslag erbij.
 7. Bak in de rijststomer 50 tot 55 minuten.

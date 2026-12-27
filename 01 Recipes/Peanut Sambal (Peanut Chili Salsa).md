@@ -37,7 +37,7 @@ tags:
 > Een authentieke Indonesische pindakaas sambal die in slechts 5 minuten klaar is. Sticky, pittig en perfect als BBQ-saus voor warme zomeravonden. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten
-- 5 [[lombok]]s (chili peppers)
+- 5 [[lombok|lomboks]] (chili peppers)
 - 1/2 clove of garlic
 - 1 teaspoon of salt
 - 1 tablespoon of peanut butter

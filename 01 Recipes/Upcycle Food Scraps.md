@@ -39,7 +39,7 @@ status: processed
 - [[gember]]
 - [[sereh|citroengras]]
 - [[lente-ui]]
-- [[wortel]]en
+- [[wortel|wortelen]]
 - [[ananas]]
 - [[basilicum]]
 - [[kool]]
@@ -49,12 +49,12 @@ status: processed
 
 ## Bereiding
 1. Bewaar de onderkanten van groenten en kruiden zoals [[sla]], [[lente-ui]], [[sereh|citroengras]], [[gember]] en [[kurkuma]].
-2. Week [[wortel]]s zoals [[gember]] en [[kurkuma]] een nacht in water voordat je ze in de grond plant.
-3. Laat [[lente-ui]] en [[sereh|citroengras]] eerst kleine [[wortel]]tjes ontwikkelen in water voordat je ze in verse grond plaatst.
+2. Week [[wortel|wortels]] zoals [[gember]] en [[kurkuma]] een nacht in water voordat je ze in de grond plant.
+3. Laat [[lente-ui]] en [[sereh|citroengras]] eerst kleine [[wortel|worteltjes]] ontwikkelen in water voordat je ze in verse grond plaatst.
 4. Plant [[gember]] direct als het al een spruit heeft gevormd.
 5. Gebruik vochtige maar niet te natte aarde en geef regelmatig kleine hoeveelheden water om de grond vochtig te houden.
 6. Zet de planten op een vensterbank met veel licht.
-7. Herhaal het proces voor [[basilicum]] elke zes weken door stelen in water te plaatsen totdat ze [[wortel]]s ontwikkelen, en plant ze daarna in grond.
+7. Herhaal het proces voor [[basilicum]] elke zes weken door stelen in water te plaatsen totdat ze [[wortel|wortels]] ontwikkelen, en plant ze daarna in grond.
 
 ## Notities
 

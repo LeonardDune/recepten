@@ -73,11 +73,11 @@ status: processed
 4. Meng het [[zout]] en [[suiker]] met het gekozen meel.
 5. Meng een scheut [[pandanextract]] door het [[water]] zodat het mooi groen wordt.
 6. Roer het groene [[water]] door het meel in een pan op een zacht vuur. Blijf roeren totdat het [[water]] begint te verdampen en de meelsubstantie behoorlijk dik is. Als het gaat glanzen en heel langzaam van de lepel afglijdt, is het klaar.
-7. Zet de pandanzeef op de pan met ijs[[water]] en giet het warme beslag in de zeef. Druk met een lepel of spatel de groene substantie door de gaatjes. Door het ijskoude [[water]] stollen de sliertjes meteen en houden ze hun vorm.
+7. Zet de pandanzeef op de pan met [[water|ijswater]] en giet het warme beslag in de zeef. Druk met een lepel of spatel de groene substantie door de gaatjes. Door het ijskoude [[water]] stollen de sliertjes meteen en houden ze hun vorm.
 8. Giet het [[water]] af en bewaar de tjendol in de koelkast als je het de volgende dag wilt gebruiken.
 9. Schep als eerste de groene rijstsliertjes met wat [[water]] in een cocktailglas.
 10. Voeg de [[kokosmelk]] toe.
-11. Giet rustig de gesmolten en afgekoelde [[javaanse suiker|gula jawa]] stroop in het midden van het glas zodat op de bodem een mooie laag [[suiker]]stroop ontstaat.
+11. Giet rustig de gesmolten en afgekoelde [[javaanse suiker|gula jawa]] stroop in het midden van het glas zodat op de bodem een mooie laag [[keukenstroop|suikerstroop]] ontstaat.
 12. Serveer met een lepel. Roer alles door elkaar bij het eten.
 
 ## Notities

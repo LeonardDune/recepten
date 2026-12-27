@@ -43,11 +43,11 @@ status: processed
 - 5 [[pandanblad|pandanbladeren]]
 - 1/2 theelepel [[zout]]
 - 450 ml [[water]]
-- 10 cm verse [[gember]]wortel
+- 10 cm verse [[gember|gemberwortel]]
 
 ## Bereiding
 1. Week de [[mungbonen]] 12 uur in [[water]] zodat ze zacht worden en groter worden.
-2. Doe de geweekte bonen in een pan en voeg 350 ml [[water]] toe (gebruik het week[[water]] en vul aan tot 350 ml).
+2. Doe de geweekte bonen in een pan en voeg 350 ml [[water]] toe (gebruik het [[water|weekwater]] en vul aan tot 350 ml).
 3. Schil de [[gember]] en maak knopen in 3 [[pandanblad|pandanbladeren]] en voeg ze toe aan de pan.
 4. Voeg de [[javaanse suiker|gula jawa]], gewone [[suiker]] en het halve theelepel [[zout]] toe aan de pan.
 5. Breng de bonen aan de kook en zet het vuur laag zodat alles zachtjes kan sudderen.

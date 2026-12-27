@@ -58,7 +58,7 @@ status: processed
 3. Vouw de deegjes dicht om de vulling en vorm de wontons naar wens.
 4. Breng 1 liter bouillon aan de kook. Voeg eventueel een half fijngesneden uitje, een [[salamblad]] en twee citroenblaadjes toe voor extra smaak.
 5. Laat de [[wontonvellen|pangsits]] (10 à 12 stuks per liter bouillon) 10 minuten meekoken in de bouillon. Gebruik een ruime pan, want de wontons groeien tijdens het koken.
-6. Meng vlak voor het opdienen een eetlepel fijn[[gehakt]]e [[selderij]] (of [[peterselie]]) en een eetlepel fijn[[gehakt]]e [[prei]] door de soep.
+6. Meng vlak voor het opdienen een eetlepel fijngehakte [[selderij]] (of [[peterselie]]) en een eetlepel fijngehakte [[prei]] door de soep.
 7. Dien op per 3 stuks en garneer met wat extra [[peterselie]].
 
 ## Notities

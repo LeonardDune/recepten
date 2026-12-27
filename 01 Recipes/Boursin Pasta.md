@@ -37,14 +37,14 @@ tags:
 - 20 [[kerstomaatjes]]
 - 1 [[rode ui]], fijngehakt
 - enkele takjes [[tijm]] (optioneel)
-- 250g diepvries[[spinazie]]
+- 250g [[spinazie|diepvriesspinazie]]
 - 400g [[pasta]]
 - 25g [[parmezaanse kaas]], fijn geraspt
 
 ## Bereiding
-1. Verwarm de oven voor op 180°C (160°C hetelucht/gasstand 4). Leg de Boursin in een ovenschaal en voeg de [[kerstomaatjes]], [[rode ui]] en [[tijm]] toe. Bak 10 minuten en voeg dan de diepvries[[spinazie]] toe. Bak nog 15 minuten, of totdat de Boursin zacht is en de [[spinazie]] ontdooid is.
-2. Kook ondertussen de [[pasta]] volgens de verpakkingsinstructies (ongeveer 10-12 minuten). Schep een mok [[pasta]]water op voordat je de [[pasta]] afgiet, giet de [[pasta]] af en zet apart.
-3. Giet een paar eetlepels [[pasta]]water in de ovenschaal en meng alles goed door elkaar. De tomaatjes zullen beginnen uit elkaar te vallen en het water helpt een romige kaassaus te vormen. Meng de saus en [[pasta]] in de ovenschaal of in de [[pasta]]pan samen met de [[parmezaanse kaas]]. Verdeel over 4 [[pasta]]borden of -schalen en serveer direct.
+1. Verwarm de oven voor op 180°C (160°C hetelucht/gasstand 4). Leg de Boursin in een ovenschaal en voeg de [[kerstomaatjes]], [[rode ui]] en [[tijm]] toe. Bak 10 minuten en voeg dan de [[spinazie|diepvriesspinazie]] toe. Bak nog 15 minuten, of totdat de Boursin zacht is en de [[spinazie]] ontdooid is.
+2. Kook ondertussen de [[pasta]] volgens de verpakkingsinstructies (ongeveer 10-12 minuten). Schep een mok [[water|pastawater]] op voordat je de [[pasta]] afgiet, giet de [[pasta]] af en zet apart.
+3. Giet een paar eetlepels [[water|pastawater]] in de ovenschaal en meng alles goed door elkaar. De tomaatjes zullen beginnen uit elkaar te vallen en het water helpt een romige kaassaus te vormen. Meng de saus en [[pasta]] in de ovenschaal of in de pastapan samen met de [[parmezaanse kaas]]. Verdeel over 4 pastaborden of -schalen en serveer direct.
 
 ## Notities
 

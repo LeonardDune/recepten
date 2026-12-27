@@ -39,7 +39,7 @@ status: processed
 
 ## Ingrediënten
 - 250 gram [[zelfrijzend bakmeel]]
-- 250 gram [[suiker]] (riet[[suiker]], bruine [[suiker]], of naar smaak)
+- 250 gram [[suiker]] ([[rietsuiker]], [[bruine basterdsuiker|bruine suiker]], of naar smaak)
 - 300 ml [[water]] met daarin een stuk santen (ter grootte van 2 walnoten) opgelost
 - twee flinke handen geraspte kokos
 - twee zakjes vanillesuiker

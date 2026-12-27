@@ -39,7 +39,7 @@ status: processed
 - 2 eetlepels [[olie]]
 - 3 eetlepels gehakte uien (bij voorkeur rode uien)
 - 2 gehakte teentjes [[knoflook]]
-- 1 theelepel gemalen [[gember]]
+- 1 theelepel [[gemberpoeder|gemalen gember]]
 - 1/2 theelepel Kaempferia galanga ([[kentjoer]])
 - 2 tot 3 [[peperkorrels]]
 - 2 eetlepels [[sojasaus]]

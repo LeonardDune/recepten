@@ -43,7 +43,7 @@ status: processed
 - 1 stengel sereh ([[sereh|citroengras]])
 - 1 [[salamblad]] blad (Aziatisch laurierblad)
 - asem ter grootte van een walnoot ([[tamarinde]])
-- 2 jeruk purut ([[jeruk purut|kaffirlimoenblad]]en)
+- 2 jeruk purut ([[jeruk purut|kaffirlimoenbladen]])
 - 1/8 blok santen ([[kokosroom]])
 - 4 eetlepels [[olie]]
 - [[zout]] naar smaak
@@ -58,7 +58,7 @@ status: processed
 5. Laat dit op middelhoog vuur 10 minuten sudderen.
 6. Roer goed door en zorg dat de santen goed smelt.
 7. Laat nog 5 minuten sudderen totdat de bonen al dente zijn.
-8. Zet het gas uit en voeg de [[garnalen]] toe. Meng goed en laat de [[garnalen]] opwarmen in het gerecht. Als je rauwe [[garnalen]] gebruikt, voeg ze eerder toe totdat ze gaar zijn.
+8. Zet het gas uit en voeg de [[garnalen]] toe. Meng goed en laat de [[garnalen]] opwarmen in het gerecht. Als je [[rauwe garnalen]] gebruikt, voeg ze eerder toe totdat ze gaar zijn.
 
 ## Notities
 

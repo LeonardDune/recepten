@@ -40,7 +40,7 @@ status: processed
 ## Ingrediënten
 - 100 gram [[tapiocameel]] (stevige versie)
 - 25 gram [[rijstmeel]] (stevige versie)
-- 100 gram [[suiker]] (gewone kristal[[suiker]]) (stevige versie)
+- 100 gram [[suiker]] (gewone [[suiker|kristalsuiker]]) (stevige versie)
 - 225 ml [[kokosmelk]] (stevige versie)
 - 1/4 theelepel [[zout]] (stevige versie)
 - 1/2 theelepel [[vanillesuiker]] (stevige versie)

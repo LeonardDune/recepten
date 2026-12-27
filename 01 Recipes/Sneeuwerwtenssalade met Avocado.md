@@ -50,7 +50,7 @@ tags:
 2. Week de [[peultjes|sneeuwerwten]] 10 tot 20 minuten in een grote kom met ijswater (langer mag ook). Giet af en dep droog met een theedoek.
 3. Stapel de erwten in kleine stapeltjes en snijd ze in de lengte in dunne reepjes.
 4. Hak de [[walnoten]] grof en doe ze in een grote kom.
-5. Voeg de [[olijfolie]], het [[citroen]]sap, ½ tot 1 theelepel koosjer [[zout]] (naar smaak), veel gemalen [[peper|zwarte peper]] en pepervlokken naar smaak toe (gebruik ½ theelepel als richtlijn). Klop alles door elkaar.
+5. Voeg de [[olijfolie]], het [[citroensap]], ½ tot 1 theelepel koosjer [[zout]] (naar smaak), veel gemalen [[peper|zwarte peper]] en pepervlokken naar smaak toe (gebruik ½ theelepel als richtlijn). Klop alles door elkaar.
 6
 
 ## Notities

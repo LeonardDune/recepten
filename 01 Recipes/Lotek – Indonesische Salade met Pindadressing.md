@@ -50,18 +50,18 @@ status: processed
 - 5 eetlepels [[pindakaas]]
 - 2 theelepels [[sambal oelek]]
 - 1/2 theelepel [[kentjoer]]
-- 2 eetlepels keuken[[tamarinde]] (zoete asembrij)
+- 2 eetlepels [[tamarinde|keukentamarinde]] (zoete asembrij)
 - 1/2 theelepel [[zout]]
 - 1-2 eetlepels [[water]]
 
 ## Bereiding
-1. Maak de [[pindakaas]]dressing: maal de gekookte [[aardappel]] fijn en vermeng met de [[pindakaas]], [[sambal oelek]], [[kentjoer]], keuken[[tamarinde]] en [[zout]].
+1. Maak de [[pindakaas|pindakaasdressing]]: maal de gekookte [[aardappel]] fijn en vermeng met de [[pindakaas]], [[sambal oelek]], [[kentjoer]], [[tamarinde|keukentamarinde]] en [[zout]].
 2. Voeg 1 à 2 eetlepels [[water]] toe aan de dressing zodat het goed te roeren is. Proef en pas eventueel het [[zout]] aan.
-3. Kook de [[kool]] en de [[sperziebonen|boontjes]] kort in ge[[zout]]en [[water]], ongeveer 3 minuten, zodat ze knapperig blijven.
+3. Kook de [[kool]] en de [[sperziebonen|boontjes]] kort in gezouten [[water]], ongeveer 3 minuten, zodat ze knapperig blijven.
 4. Giet de [[kool]] en [[sperziebonen|boontjes]] af en spoel direct na met koud [[water]] om de kleur te bewaren.
 5. Bewaar het hete kooknat en dompel de [[spinazie]] en [[taugé]] er kort in onder tot ze slap worden.
 6. Spoel ook de [[spinazie]] en [[taugé]] af met koud [[water]] en meng ze met de [[kool]] en [[sperziebonen|boontjes]].
-7. Meng de uitgelekte groenten voorzichtig door de [[pindakaas]]dressing totdat alles goed bedekt is.
+7. Meng de uitgelekte groenten voorzichtig door de [[pindakaas|pindakaasdressing]] totdat alles goed bedekt is.
 8. Serveer eventueel met grote kokosvlokken erover als garnering.
 
 ## Notities

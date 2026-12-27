@@ -49,14 +49,14 @@ status: processed
 - [[zout]] naar smaak
 
 ## Bereiding
-1. Snijd 4 stukken aluminiumf[[olie]] van ongeveer 12x15 cm.
+1. Snijd 4 stukken [[aluminiumfolie]] van ongeveer 12x15 cm.
 2. Snijd de [[kabeljauw|kabeljauwfilets]] in vier gelijke stukken en bestrooi ze met een weinig [[zout]].
 3. Wrijf de [[ui|uien]], [[sambal oelek]], [[ketoembar]], [[djinten]] en [[laos]] samen tot een brij (boemboe).
 4. Bak de boemboe even aan in de [[olie]] in een pan totdat het mengsel mooi donker kleurt.
 5. Voeg het [[tamarinde|asemwater]] toe en het blokje [[santen]], roer goed door. Voeg eventueel een scheutje [[water]] toe zodat de [[santen]] goed oplost. De boemboe moet een dikke consistentie hebben.
 6. Leg de visfilets op een bedje van de boemboe en smeer ook de bovenkant van de filets in met de boemboe. Laat de kruiden even intrekken.
 7. Rasp de resterende [[santen]] fijn en snipper deze over de vis.
-8. Leg de vis op de aluminiumf[[olie]] en vouw de f[[olie]] dicht tot pakjes. Laat de pakjes eventueel een halfuur marineren.
+8. Leg de vis op de [[aluminiumfolie]] en vouw de folie dicht tot pakjes. Laat de pakjes eventueel een halfuur marineren.
 9. Verwarm de oven voor op 180 graden Celsius.
 10. Leg de pakjes in de oven en laat ze in 20 à 30 minuten gaar worden. Controleer of de vis gaar is en verleng de tijd indien nodig.
 11. Serveer de bebotok ikan in het pakje. Snijd de bovenkant in een kruis open zodat de hoekjes openvouwen maar de boemboe er niet uitloopt.

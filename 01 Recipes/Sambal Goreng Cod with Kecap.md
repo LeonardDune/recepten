@@ -45,7 +45,7 @@ status: processed
 2. Laat de filets uitlekken en leg ze op een bord.
 3. Meng ui, [[knoflook]] en [[sambal oelek]] samen.
 4. Bak het kruidenmengsel in hete [[olie]] tot de uien geel worden.
-5. Voeg de [[ketjap manis|kecap manis]] en het [[citroen]]sap toe.
+5. Voeg de [[ketjap manis|kecap manis]] en het [[citroensap]] toe.
 6. Giet de warme saus over de gebakken filets en serveer direct.
 
 ## Notities

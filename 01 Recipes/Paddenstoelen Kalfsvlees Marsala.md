@@ -46,9 +46,9 @@ tags:
 - [[zout]] en [[peper]] naar smaak
 
 ## Bereiding
-1. Kruid de [[bloem]] met [[zout]] en [[peper]]. Doe de gekruide bloem in een plastic zak, voeg de [[kalfsoester]]s toe en schud tot ze goed bedekt zijn. Zet apart.
+1. Kruid de [[bloem]] met [[zout]] en [[peper]]. Doe de gekruide bloem in een plastic zak, voeg de [[kalfsoester|kalfsoesters]] toe en schud tot ze goed bedekt zijn. Zet apart.
 2. Verhit in een grote koekenpan de helft van de [[olie]] met de [[boter]] tot het begint te bruisen. Voeg de [[paddenstoel|paddenstoelen]] toe en bak goudbruin, ca. 15 minuten. Verwijder naar een apart bord.
-3. Voeg de resterende [[olie]] toe. Zodra heet, bak de [[kalfsoester]]s één minuut per kant. Verwijder naar het bord met de [[paddenstoel|paddenstoelen]].
+3. Voeg de resterende [[olie]] toe. Zodra heet, bak de [[kalfsoester|kalfsoesters]] één minuut per kant. Verwijder naar het bord met de [[paddenstoel|paddenstoelen]].
 4. Voeg de [[marsala]] toe en blus de pan af, waarbij je de aangebakken stukjes van de bodem schraapt.
 5. Voeg de [[kippenbouillon]], [[slagroom]] en verse [[tijm]] toe. Kook op hoog vuur tot de saus tot de helft is ingekookt en ingedikt. Breng op smaak met [[zout]] en [[peper]].
 6. Doe de [[paddenstoel|paddenstoelen]] en het kalfsvlees terug in de pan om op te warmen. Serveer met een flinke lepel paddenstoelen-marsalasaus.

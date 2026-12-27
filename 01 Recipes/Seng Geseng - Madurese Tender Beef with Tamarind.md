@@ -47,7 +47,7 @@ status: processed
 3. Voeg de gesneden uien en [[knoflook]] toe aan het vlees.
 4. Maak ondertussen asemwater van de [[tamarinde]] met 5 eetlepels water, verwijder de zaden en vezels en druk het door een zeef.
 5. Meng de [[terasi]] met 1 eetlepel lauwwarm water.
-6. Voeg het asem-[[terasi]] mengsel toe aan het vlees.
+6. Voeg het [[terasi|asem-terasi]] mengsel toe aan het vlees.
 7. Laat alles op laag vuur sudderen totdat het vlees gaar is en het gerecht bijna droog is (ongeveer 2,5 uur).
 8. Verwijder de laatste 45 minuten het deksel van de pan zodat het gerecht kan inkoken en bijna droog wordt.
 9. Voeg indien nodig een paar eetlepels water toe tijdens het koken.

@@ -50,12 +50,12 @@ status: processed
 - 1 theelepel [[ketoembar]]
 - 1/2 theelepel [[djinten]]
 - 2 theelepels [[javaanse suiker]]
-- 4 gepofte [[kemirinoten|kemiri]]s
+- 4 gepofte [[kemirinoten|kemiris]]
 - 1 eetlepel [[tamarinde|asemwater]], gemaakt van asem ter grootte van 1/2 walnoot
 - [[zout]]
 
 ## Bereiding
-1. Wrijf de kruiden (uien, [[knoflook]], [[sambal oelek]], [[laos]], [[kurkuma|koenjit]], [[gemberpoeder]], [[ketoembar]], [[djinten]], [[javaanse suiker]], [[kemirinoten|kemiri]]s en [[zout]]) met elkaar fijn tot een pasta.
+1. Wrijf de kruiden (uien, [[knoflook]], [[sambal oelek]], [[laos]], [[kurkuma|koenjit]], [[gemberpoeder]], [[ketoembar]], [[djinten]], [[javaanse suiker]], [[kemirinoten|kemiris]] en [[zout]]) met elkaar fijn tot een pasta.
 2. Doe de kruiden samen met het blokje [[santen]] bij de bouillon en laat dit een kwartier trekken op laag vuur.
 3. Snijd [[aardappel]] en [[wortel|worteltjes]] in grove stukken en doe ze bij de bouillon.
 4. Laat de [[aardappel]] en [[wortel|worteltjes]] ongeveer 10 minuten koken.

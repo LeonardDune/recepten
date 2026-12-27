@@ -53,11 +53,11 @@ status: processed
 2. Snij de [[prei]] en [[komkommer]] in dunne repen.
 3. Snij de [[shiitake]] in dunne plakjes en bak ze in een pan met een snufje [[zout]] en 1 eetlepel olie, ongeveer 5 minuten.
 4. Snij de [[tofu|tahoe]] in repen van 2 cm.
-5. Meng [[rijstmeel]] met [[water]], [[zout]] en [[ketoembar]] en knijp de [[knoflook]]tenen erboven uit. Roer tot een glad be[[sla]]g.
-6. Doop de [[tofu|tahoe]] in het be[[sla]]g en frituur tot goudbruin. Laat uitlekken op keukenpapier.
+5. Meng [[rijstmeel]] met [[water]], [[zout]] en [[ketoembar]] en knijp de [[knoflook|knoflooktenen]] erboven uit. Roer tot een glad beslag.
+6. Doop de [[tofu|tahoe]] in het beslag en frituur tot goudbruin. Laat uitlekken op keukenpapier.
 7. Trek voorzichtig een loempiavel los en leg met de punt naar beneden neer. Dek de overige vellen af tegen uitdrogen.
 8. Leg net onder het midden een beetje [[sla]], fijn gesneden [[prei]], [[komkommer]] en [[shiitake]] (wees gul met de [[shiitake]]).
-9. Rol de onderste punt om de vulling en rol een [[sla]]g naar boven. Druk de vulling stevig aan.
+9. Rol de onderste punt om de vulling en rol een slag naar boven. Druk de vulling stevig aan.
 10. [[sla]] de rechterkant en linkerkant over de vulling en plak vast met wat [[water]].
 11. Rol helemaal dicht en plak ook de bovenste punt vast met [[water]].
 12. Frituur de loempia's tot ze goudbruin van kleur zijn. Serveer warm en knapperig.

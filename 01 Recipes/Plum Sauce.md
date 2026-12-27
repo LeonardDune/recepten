@@ -35,7 +35,7 @@ status: processed
 
 ## Ingrediënten
 - 30-40 [[pruimen]] zonder pit
-- 5 eetlepels [[ui|uien]] (rode [[ui|uien]])
+- 5 eetlepels [[ui|uien]] ([[rode ui|rode uien]])
 - 2 teentjes [[knoflook]]
 - verse [[gember]] van ongeveer 4 cm
 - 150 gram [[suiker]]

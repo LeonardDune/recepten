@@ -34,7 +34,7 @@ status: processed
 > Indonesische gevulde komkommer is een klassiek gerecht uit Beb Vuyk's Groot Indonesisch Kookboek. Komkommers worden geblancheerd, gevuld met gekruid gehakt en vervolgens in de oven gebakken in een bouillon met kokosroom en kecap manis. Het resultaat is een smaakvol gerecht met mals vlees en een licht knapperig korstje. Ook geschikt als fingerfood voor een feestje.
 
 ## Ingrediënten
-- 2 grote [[komkommer]]s
+- 2 grote [[komkommer|komkommers]]
 - 500 gram [[gehakt]] (lam gemengd met rund)
 - 1 ei
 - 2 theelepels [[ketoembar]] (koriander)
@@ -47,16 +47,16 @@ status: processed
 - [[paneermeel]]
 - [[boter]]
 - [[santen]] (kokosroom)
-- 1 kop [[bouillon]] (runder[[bouillon]])
+- 1 kop [[bouillon]] ([[runderbouillon]])
 - [[ketjap manis|kecap manis]] (zoete sojasaus)
 - zout (voor kookwater)
 
 ## Bereiding
-1. Was de [[komkommer]]s. Snijd ze in de lengte doormidden en verwijder de zaden. Hol de stukken verder uit indien nodig.
-2. Breng water met [[zout]] aan de kook en kook de [[komkommer]]stukken 5 minuten. Spoel ze daarna af met koud water om het kookproces te stoppen. Laat uitlekken.
+1. Was de [[komkommer|komkommers]]. Snijd ze in de lengte doormidden en verwijder de zaden. Hol de stukken verder uit indien nodig.
+2. Breng water met [[zout]] aan de kook en kook de [[komkommer|komkommerstukken]] 5 minuten. Spoel ze daarna af met koud water om het kookproces te stoppen. Laat uitlekken.
 3. Meng het [[gehakt]] met het ei, [[ketoembar]], [[zout]], [[peper]], [[nootmuskaat]], ui, [[knoflook]] en [[aardappel]].
-4. Vul elk [[komkommer]]stuk met het vleesmengsel, zodat het vlees er iets bovenuit steekt als een klein heuveltje.
-5. Schik de gevulde [[komkommer]]stukken in een ovenschaal. Bestrooi met [[paneermeel]] en leg klontjes [[boter]] erop.
+4. Vul elk [[komkommer|komkommerstuk]] met het vleesmengsel, zodat het vlees er iets bovenuit steekt als een klein heuveltje.
+5. Schik de gevulde [[komkommer|komkommerstukken]] in een ovenschaal. Bestrooi met [[paneermeel]] en leg klontjes [[boter]] erop.
 6. Meng de [[bouillon]] met de [[ketjap manis|kecap manis]] en de [[santen]]. Giet dit mengsel in de ovenschaal.
 7. Bak de schotel in een voorverwarmde oven op 180 graden Celsius gedurende ongeveer 30 minuten, totdat het vlees gaar is en knapperig van buiten.
 8. Serveer eventueel met sambal badjak.

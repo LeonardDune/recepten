@@ -40,7 +40,7 @@ status: processed
 - 1 theelepel [[javaanse suiker]]
 - 1/2 theelepel [[djinten]] (komijnpoeder)
 - 3 eetlepels [[ketjap manis|ketjap]]
-- 2 eetlepels keuken-[[tamarinde]] (gezoete asembrij)
+- 2 eetlepels [[tamarinde|keuken-tamarinde]] (gezoete asembrij)
 - 2 eetlepels [[olie]]
 
 ## Bereiding

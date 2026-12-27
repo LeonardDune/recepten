@@ -47,12 +47,12 @@ tags:
 
 ## Bereiding
 1. Snijd de [[kip]] in grote stukken.
-2. Wrijf de [[ui|uien]], [[knoflook]], [[sambal terasi]], geroosterde [[kemirinoten|kemiri]]noten en [[gemberpoeder]] samen tot een pasta.
+2. Wrijf de [[ui|uien]], [[knoflook]], [[sambal terasi]], geroosterde [[kemirinoten]] en [[gemberpoeder]] samen tot een pasta.
 3. Bak de pasta in de [[olie]] tot de [[ui|uien]] geel zijn.
 4. Voeg 1/4 liter kokend [[water]] en de [[sereh]] toe.
 5. Laat de stukken [[kip]] in dit mengsel sudderen tot ze half gaar zijn.
 6. Voeg de [[santen]] toe en laat sudderen tot de saus is ingekookt en de [[kip]] gaar is.
-7. Roer het [[citroen]]sap voorzichtig door voor het serveren.
+7. Roer het [[citroensap]] voorzichtig door voor het serveren.
 
 ## Notities
 

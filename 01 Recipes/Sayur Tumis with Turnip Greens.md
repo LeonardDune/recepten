@@ -54,7 +54,7 @@ tags:
 4. Wanneer de uien geel worden, voeg de [[raapstelen]] toe, een handvol tegelijk.
 5. Roerbak kort. Voeg het [[bouillonblokje]] toe.
 6. De [[raapstelen]] moeten helder groen blijven en zo rauw mogelijk. Haal de pan van het vuur zodra ze bijna gaar zijn.
-7. Serveer de sayur tumis en besprenkel met wat [[citroen]]sap.
+7. Serveer de sayur tumis en besprenkel met wat [[citroensap]].
 
 ## Notities
 

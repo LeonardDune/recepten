@@ -51,10 +51,10 @@ status: processed
 ## Bereiding
 1. Schil de [[komkommer]], snijd hem in de lengte en verwijder de zaadjes.
 2. Schil de [[sjalot|sjalotten]] en snijd ze doormidden.
-3. Verwijder de zaadjes uit de chili[[peper]]s en snijd ze in de lengte in dunne reepjes van ongeveer 2 cm.
+3. Verwijder de zaadjes uit de [[chilipeper|chilipepers]] en snijd ze in de lengte in dunne reepjes van ongeveer 2 cm.
 4. Was de [[tomaat|tomaten]] en snijd ze in vieren.
 5. Wrijf [[knoflook]], [[kurkuma]], [[suiker]], [[zout]] en [[peper]] samen en bak dit op laag vuur in [[olie]].
-6. Voeg de [[sjalot|sjalotten]] en chili[[peper]]s toe en meng kort. De [[sjalot|sjalotten]] mogen niet uit elkaar vallen.
+6. Voeg de [[sjalot|sjalotten]] en [[chilipeper|chilipepers]] toe en meng kort. De [[sjalot|sjalotten]] mogen niet uit elkaar vallen.
 7. Voeg de rest van de groenten toe en meng goed door elkaar.
 8. Voeg het [[citroensap]] toe, breng het gerecht aan de kook en serveer direct.
 

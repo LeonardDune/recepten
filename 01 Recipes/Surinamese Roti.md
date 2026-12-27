@@ -56,7 +56,7 @@ status: processed
 1. Bak de uien en [[knoflook]] samen met de [[kippenbouten]]. De bouten hoeven nu nog niet volledig gaar te zijn.
 2. Voeg alle kruiden en de [[tomaat]] toe.
 3. Als het vlees licht van kleur is veranderd, voeg dan de geschilde [[aardappel|aardappelen]] toe.
-4. Roer alles goed door en voeg dan een beetje van de bouillon (gemaakt van de [[bouillonblokje]]s) toe. Voeg dit beetje bij beetje toe zodat de [[aardappel|aardappelen]] garen maar de saus niet te dun wordt.
+4. Roer alles goed door en voeg dan een beetje van de bouillon (gemaakt van de [[bouillonblokje|bouillonblokjes]]) toe. Voeg dit beetje bij beetje toe zodat de [[aardappel|aardappelen]] garen maar de saus niet te dun wordt.
 5. Pers een halve [[limoen]] boven het mengsel uit.
 6. Kook ondertussen de [[ei|eieren]] hard.
 7. Laat het gerecht samen met de kip minstens een half uur sudderen.

@@ -56,9 +56,9 @@ status: processed
 - paar [[kerstomaatjes]] (ter garnering)
 
 ## Bereiding
-1. Snij de [[tempeh|tempé]]plak eerst doormidden in de lengte, dan in plakjes van 1 centimeter.
-2. Maak het tempurabe[[sla]]g door koud [[water]] toe te voegen aan de [[tempurameel|tempura batter mix]] volgens de aanwijzingen op de verpakking. Laat klontjes in het be[[sla]]g zitten voor extra knapperigheid.
-3. Verhit [[olie]] in een wok op hoog vuur of gebruik een friteuse. Haal de [[tempeh|tempé]]plakjes door het be[[sla]]g en frituur ze in kleine porties tot ze mooi bruin zijn.
+1. Snij de [[tempeh|tempéplak]] eerst doormidden in de lengte, dan in plakjes van 1 centimeter.
+2. Maak het tempurabeslag door koud [[water]] toe te voegen aan de [[tempurameel|tempura batter mix]] volgens de aanwijzingen op de verpakking. Laat klontjes in het beslag zitten voor extra knapperigheid.
+3. Verhit [[olie]] in een wok op hoog vuur of gebruik een friteuse. Haal de [[tempeh|tempéplakjes]] door het beslag en frituur ze in kleine porties tot ze mooi bruin zijn.
 4. Laat de gefrituurde [[tempeh]] uitlekken op keukenpapier.
 5. Versnipper de [[knoflook]] en de gewassen [[prei]]. Snij een klein handje stinkboontjes in 4 stukken.
 6. Roerbak de [[knoflook]] en [[prei]] tot ze gaan glimmen. Voeg de bevroren stinkboontjes toe.

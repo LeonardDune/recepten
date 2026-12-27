@@ -55,7 +55,7 @@ tags:
 1. Voeg ongeveer 3 eetlepels [[maizena]] en een snufje [[zout]] toe aan de [[varkenslever|varkenslevertjes]]. Meng goed zodat de [[maizena]] de ongewenste geuren opneemt. Was daarna zorgvuldig totdat de lever schoon is en niet meer glibberig aanvoelt.
 2. Voeg 120 ml [[bier]] toe en laat de lever een tijdje weken. Was daarna opnieuw en laat volledig uitlekken.
 3. Voeg een klein snufje [[zout]] en [[witte peper]] toe aan de lever. Meng goed en voeg vervolgens 2 eetlepels [[maizena]] toe om de lever gelijkmatig te bedekken.
-4. Verhit de [[plantaardige olie]] in een kleine pan tot hij heet is. Haal de pan van het vuur en voeg de gehakte [[lente-ui]] toe. Voeg daarna de [[oestersaus]] en lichte [[sojasaus]] toe en meng goed. Dit is de saus voor de gepocheerde lever.
+4. Verhit de [[plantaardige olie]] in een kleine pan tot hij heet is. Haal de pan van het vuur en voeg de gehakte [[lente-ui]] toe. Voeg daarna de [[oestersaus]] en [[lichte sojasaus]] toe en meng goed. Dit is de saus voor de gepocheerde lever.
 5. Breng een grote pot water aan de kook in een wok of pan. Voeg de plakjes [[varkenslever|varkenslevertjes]] toe. Zet het vuur op de laagste stand en doe het deksel op de pan. Laat 2 minuten sudderen.
 6. Leg de lever op een serveerschaal. Giet de saus uit de vorige stap over de gesuderde lever en serveer direct warm.
 

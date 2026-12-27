@@ -58,22 +58,22 @@ status: processed
 - reepjes [[rundvlees]]
 - [[zout]] en peper
 - olie (om in te bakken)
-- sesam[[olie]] (optioneel)
+- [[sesamolie]] (optioneel)
 - zoete sojasaus (optioneel)
 - hoisinsaus
 
 ## Bereiding
 1. Snijd de [[lente-ui|lente-uitjes]], [[komkommer]], [[sla]], [[avocado]] en [[rode peper]] in dunne reepjes (julienne).
-2. Was de [[koriander]]- en [[munt]]blaadjes en selecteer de mooiste en grootste bladeren.
+2. Was de [[koriander]]- en [[munt|muntblaadjes]] en selecteer de mooiste en grootste bladeren.
 3. Snijd het [[rundvlees]] in dunne reepjes en bak ze in hete [[olie]] met [[zout]] en [[peper]].
 4. Giet kokend heet water over de [[rijstnoedels]] en laat ze een paar minuten weken. Giet af en spoel met koud water.
 5. Leg één rijstvel een paar seconden in een laag warm water totdat het volledig zacht is geworden.
 6. Haal het vel voorzichtig uit het water, laat het overtollige water aflopen en leg het op een bord of bamboesushimat.
 7. Leg de vulling net onder het midden van het vel: begin met een dun laagje noedels, voeg dan een beetje van elke groente toe.
-8. Voeg [[garnalen]] en/of [[rundvlees]] toe naar keuze. Leg bovenop elk loempia één [[munt]]blaadje en één [[koriander]]blaadje.
+8. Voeg [[garnalen]] en/of [[rundvlees]] toe naar keuze. Leg bovenop elk loempia één [[munt|muntblaadje]] en één [[koriander|korianderblaadje]].
 9. Rol het vel één keer op, vouw dan één zijkant naar binnen, daarna de andere zijkant.
 10. Druk licht aan om de loempia stevig te sluiten. Het rijstvel is plakkerig, dus sluiten gaat gemakkelijk.
-11. Serveer met [[hoisinsaus]], chilisaus, zoete of [[zout]]e [[sojasaus]], een pittige pindasaus of een mengsel van [[sesamolie]] en zoete [[sojasaus]].
+11. Serveer met [[hoisinsaus]], chilisaus, zoete of [[ketjap asin|zoute sojasaus]], een pittige pindasaus of een mengsel van [[sesamolie]] en [[ketjap manis|zoete sojasaus]].
 
 ## Notities
 

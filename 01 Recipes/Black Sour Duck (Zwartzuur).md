@@ -38,7 +38,7 @@ tags:
 - 6 [[kruidnagel|kruidnagels]]
 - 1 klein [[kaneelstokje]] (± 3 cm)
 - 10 zwarte [[peperkorrels]]
-- 1 eetlepel zoete [[sojasaus]] (ketjap manis)
+- 1 eetlepel [[ketjap manis|zoete sojasaus]] (ketjap manis)
 - 2 eetlepels [[azijn]]
 - 1 glas [[rode wijn]]
 - [[zout]]

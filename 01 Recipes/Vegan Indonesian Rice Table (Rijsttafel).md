@@ -37,7 +37,7 @@ status: processed
 - [[kokosrasp|kokos]]
 - [[kruiden]] voor bumbu
 - [[tomaat|tomaten]]
-- Aziatische [[basilicum]]
+- [[thaise basilicum|Aziatische basilicum]]
 - [[rijst]] (voor nasi kuning)
 - [[kurkuma]] (kurkuma)
 - [[sperziebonen|groene bonen]] (buncis)
@@ -61,18 +61,18 @@ status: processed
 2. Gebruik [[taotjo]] (gefermenteerde sojabonen) als vervanger voor trassi (garnalenpasta) voor een umami-smaak.
 3. Bereid usih of [[tempeh]]: [[tempeh]] gestoofd in een gekruide bumbu met [[kokosrasp|kokos]].
 4. Bereid tomato lalab: romige [[tomaat|tomaten]] met zoetzure [[sojasaus]].
-5. Bereid tjarantjam salade: Indonesische salade met Aziatische [[basilicum]].
+5. Bereid tjarantjam salade: Indonesische salade met [[thaise basilicum|Aziatische basilicum]].
 6. Bereid nasi kuning: feestelijke gele [[rijst]] met [[kurkuma]].
 7. Bereid gado gado: geblancheerde [[groenten]] met pittige pindasaus.
 8. Bereid [[tofu]] goreng: krokant gebakken [[tofu]] gedoopt in [[rijstmeel]].
-9. Bereid rudjak manis: Indonesische [[fruit]]salade in pittige [[sojasaus]].
+9. Bereid rudjak manis: Indonesische fruitsalade in pittige [[sojasaus]].
 10. Bereid acar: krokante, ingelegde [[groenten]].
 11. Bereid serundeng: geroosterde [[kokosrasp]] met 8 [[kruiden]].
 12. Bereid pindasaus voor over de gado gado of andere gerechten.
 13. Bereid sambal boet (milde sambal).
 14. Bereid sambal manis (licht pittige sambal met [[javaanse suiker]]).
-15. Bereid klepon: [[rijstmeel]]ballen gevuld met [[javaanse suiker|gula jawa]].
-16. Bereid wingko babat: kleef[[rijstmeel]]koek.
+15. Bereid klepon: [[rijstmeel|rijstmeelballen]] gevuld met [[javaanse suiker|gula jawa]].
+16. Bereid wingko babat: [[kleefrijstmeel|kleefrijstmeelkoek]].
 17. Serveer [[emping]] en [[cassave krupuk]] als alternatief voor garnalenkrupuk.
 18. Optioneel voor vegetariërs: voeg een pittige omelet gevuld met krokante [[kokosrasp|kokos]] en gekookte eieren toe.
 

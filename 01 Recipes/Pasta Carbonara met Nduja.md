@@ -53,7 +53,7 @@ tags:
 4. Voeg de pasta toe aan het kokende water en kook al dente volgens de aanwijzingen op de verpakking.
 5. Verwarm ondertussen een grote serveerschaal. Doe de [[eidooier|eidooiers]] samen met de geraspte kaas en de gemalen peper in de schaal. Klop alles goed door elkaar met een garde.
 6. Giet de pasta af en bewaar een klein kopje van het pastawater. Doe de pasta terug in de pan.
-7. Voeg het warme [[guanciale]]- of [[pancetta]]mensel met [[nduja]] toe aan de pasta en schep goed door.
+7. Voeg het warme [[guanciale]]- of [[pancetta|pancettamensel]] met [[nduja]] toe aan de pasta en schep goed door.
 8. Doe de hete, dampende pasta in de schaal met de [[eidooier|eidooiers]], voeg een scheutje pastawater toe en schep krachtig door zodat een romige saus ontstaat zonder dat de eieren schiften. Voeg indien nodig nog wat pastawater toe.
 9. Bestrooi met de fijngehakte [[peterselie]] en extra geraspte [[pecorino|pecorino romano]] en serveer direct.
 

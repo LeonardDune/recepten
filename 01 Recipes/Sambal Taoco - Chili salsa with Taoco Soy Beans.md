@@ -34,7 +34,7 @@ status: processed
 > Sambal Taoco is an Indonesian chili salsa made with fermented soybeans (taoco), chili peppers, onions, garlic, candlenuts, shrimp paste and tamarind. The taoco gives the sambal a silky, intense and umami-rich flavor. This recipe is based on recipe #39 from Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten
-- 10 finely chopped [[lombok]]s (chili peppers)
+- 10 finely chopped [[lombok|lomboks]] (chili peppers)
 - 100 grams finely chopped onions
 - 3 cloves finely chopped garlic
 - 5 pieces of [[kemirinoten|kemiri]] (candlenuts)

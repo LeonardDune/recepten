@@ -45,7 +45,7 @@ status: processed
 - 3 cm [[gember]]
 - 2 tenen [[knoflook]]
 - 2 eetlepels platte [[peterselie]]
-- 1 eetlepel lichte [[sojasaus]]
+- 1 eetlepel [[lichte sojasaus]]
 - 1 theelepel [[sesamolie]]
 - 1/2 theelepel [[peper]]
 - 1/2 theelepel [[zout]]
@@ -66,7 +66,7 @@ status: processed
 9. Flip het bovenste randje om, pak het deegje op en plak de hoeken aan elkaar vast met een natte vinger.
 10. Leg een stukje [[bakpapier]] (iets kleiner dan de bodem) in het stoommandje en zet de dumplings erop.
 11. Vul een wok met kokend heet water en zet het stoommandje erop, zodat het mandje net boven het water hangt.
-12. Stoom de dumplings 15 minuten en serveer warm in het mandje met chili en [[zout]]e [[ketjap asin|ketjapsaus]].
+12. Stoom de dumplings 15 minuten en serveer warm in het mandje met chili en zoute [[ketjap asin|ketjapsaus]].
 
 ## Notities
 

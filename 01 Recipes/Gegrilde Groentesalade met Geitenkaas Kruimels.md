@@ -44,7 +44,7 @@ tags:
 - 1 middelgrote [[gele pompoen]], in de lengte in plakken van ca. 8 mm
 - 2 [[maïskolf|maïskolven]], schoongemaakt
 - 4 el fijngehakte verse [[basilicum]]
-- 4 el fijngehakte verse [[munt]]blaadjes
+- 4 el fijngehakte verse [[munt|muntblaadjes]]
 - 360 ml gehalveerde [[kerstomaatjes|cherrytomaatjes]]
 - 80 ml extra vergine [[olijfolie]], verdeeld
 - 3 el [[balsamicoazijn]]

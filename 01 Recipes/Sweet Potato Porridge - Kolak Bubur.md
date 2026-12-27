@@ -34,7 +34,7 @@ status: processed
 > Kolak bubur is een traditionele Indonesische pap van zoete aardappelen gestoofd in kokosmelk en Javaanse suiker. Het gerecht is romig, zoet en licht karamelachtig van smaak. Een kleine kom is meer dan genoeg; ideaal als dessert bij een kopje koffie of thee.
 
 ## Ingrediënten
-- 500 gram ubi jalar ([[zoete aardappel]]en)
+- 500 gram ubi jalar ([[zoete aardappel|zoete aardappelen]])
 - 100 gram [[javaanse suiker]] (gula jawa)
 - 200 ml [[kokosmelk]] (of 1/4 blok santen)
 - een snufje [[zout]]
@@ -42,7 +42,7 @@ status: processed
 - water om in te koken
 
 ## Bereiding
-1. Schil de [[zoete aardappel]]en en snijd ze in blokjes van ongeveer 3 cm.
+1. Schil de [[zoete aardappel|zoete aardappelen]] en snijd ze in blokjes van ongeveer 3 cm.
 2. Doe de aardappelblokjes in een pan en vul de pan tot 1/3 met [[water]]. Voeg 1/2 theelepel [[zout]] toe.
 3. Breng aan de kook en laat de aardappelen op middelhoog vuur ongeveer 5 minuten sudderen met het deksel op de pan, totdat ze half gaar zijn.
 4. Los ondertussen de [[javaanse suiker]] op in 100 ml heet [[water]] op middelhoog vuur en laat rustig smelten tot een siroop.

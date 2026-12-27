@@ -43,7 +43,7 @@ tags:
 ## Bereiding
 1. Was de [[aubergine]] en snijd haar in dunne plakken van ongeveer 1 centimeter.
 2. Bestrooi de plakken rijkelijk met [[peper]] en [[zout]].
-3. Maak een beslagje van [[ei]], [[bloem]], [[water]] en een halve theelepel [[zout]]. Voeg indien nodig wat extra [[bloem]] toe zodat het beslag goed aan de [[aubergine]]s blijft plakken.
+3. Maak een beslagje van [[ei]], [[bloem]], [[water]] en een halve theelepel [[zout]]. Voeg indien nodig wat extra [[bloem]] toe zodat het beslag goed aan de [[aubergine|aubergines]] blijft plakken.
 4. Zet een pan op het vuur en laat een klontje [[boter]] smelten.
 5. Haal de plakjes [[aubergine]] door het beslag en bak ze op een rustig vuurtje knapperig en geelbruin aan beide kanten.
 

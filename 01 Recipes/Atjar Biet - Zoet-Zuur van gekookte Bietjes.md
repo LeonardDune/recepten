@@ -50,7 +50,7 @@ tags:
 3. Snijd de [[gember|gemberwortel]] (ongeschild) in schijfjes zodat hij goed smaak kan afgeven.
 4. Kook de [[azijn]] op met de [[gember|gemberwortel]], [[kruidnagel|kruidnagelen]], [[peperkorrels]], [[salamblad|salamblaadjes]], [[suiker]] en [[zout]]. Laat dit mengsel zeker 5 minuten zachtjes pruttelen.
 5. Vul de schone potten met de in blokjes gesneden bietjes.
-6. Overgiet de bietjes met de hete kruiden[[azijn]] totdat alles goed onderstaat. Verdeel de kruiden zoveel mogelijk over de potten.
+6. Overgiet de bietjes met de hete [[azijn|kruidenazijn]] totdat alles goed onderstaat. Verdeel de kruiden zoveel mogelijk over de potten.
 7. Sluit de potten zodat ze door de warmte vacuüm trekken.
 8. Laat de atjar minstens twee weken staan voordat je hem serveert. De smaak wordt beter naarmate hij langer staat.
 

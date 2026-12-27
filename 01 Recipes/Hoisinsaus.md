@@ -38,7 +38,7 @@ status: processed
 > Zelfgemaakte hoisinsaus: een superzoete, stroperige saus die na afkoelen goed aan hapjes blijft plakken. Traditioneel gebruikt in de Chinese en Vietnamese keuken als dipsaus bij loempia's, Pekingeend en varkensvlees, of als glaceer voor geroosterde kip. Ook heerlijk als smaakmaker in roerbakgerechten of als saladedressing.
 
 ## Ingrediënten
-- 6 eetlepels donkerbruine [[basterdsuiker]]
+- 6 eetlepels [[bruine basterdsuiker|donkerbruine basterdsuiker]]
 - 3 eetlepels [[water]]
 - 3 eetlepels [[sojasaus]] (kikkoman – zoute Japanse ketjap)
 - 2 eetlepels [[witte wijnazijn]] (of rijstwijnazijn)
@@ -52,9 +52,9 @@ status: processed
 
 ## Bereiding
 1. Meet alle ingrediënten af en doe ze bij elkaar in de pan.
-2. Laat de [[knoflook]] grof of knijp het fijn met een [[knoflook]]pers voor meer smaak.
+2. Laat de [[knoflook]] grof of knijp het fijn met een knoflookpers voor meer smaak.
 3. Laat de saus rustig ongeveer 15 minuten koken op laag vuur. De saus wordt langzaam dikker en de kruiden lossen op.
-4. Giet de saus door een vergiet om de [[knoflook]]stukjes eruit te filteren.
+4. Giet de saus door een vergiet om de [[knoflook|knoflookstukjes]] eruit te filteren.
 5. Laat de saus afkoelen; hij wordt dikker naarmate hij afkoelt. Als de saus te dik is, warm hem dan 5 seconden op in de magnetron met 1 of 2 eetlepels [[water]] en roer door.
 6. Bewaar de hoisinsaus ongeveer een week in de koelkast in een superschoon potje.
 

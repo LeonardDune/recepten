@@ -40,7 +40,7 @@ status: processed
 
 ## Ingrediënten
 - 1/4 [[komkommer]]
-- 2 bijna rijpe [[appel]]s
+- 2 bijna rijpe [[appel|appels]]
 - 1/2 [[ananas]]
 - 100 gram [[kruisbessen]] (niet rijp) of 100 gram rode bessen
 - 2 theelepels [[sambal oelek]] of sambal trassi

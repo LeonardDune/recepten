@@ -71,7 +71,7 @@ tags:
 - [[spaghetti]] (glutenvrij of normaal)
 - [[gepelde tomaten]]
 - [[marjolein]]
-- Oud [[brood]] (voor [[brood]]gnocchi)
+- Oud [[brood]] (voor [[brood|broodgnocchi]])
 - [[aardappelgnocchi]]
 - [[ricotta]]
 - [[melk]]
@@ -85,12 +85,12 @@ tags:
 3. 3. Umbrische linzensoep met pasta: Fruit ui, [[selderij]], [[wortel]] en [[knoflook]] aan. Voeg linzen, [[rozemarijn]] en [[tomatenpuree]] toe. Kook gaar en voeg pasta toe aan het einde.
 4. 4. Umbrische wilde erwtensoup met pasta: Bereid de Roveja wilde erwten (of alternatieve peulvruchten) en kook samen met pasta tot een hartige soep.
 5. 5. Pasta alla Norcina: Bak de Norcia worst en meng met ui, [[witte wijn]], [[room]], [[pecorino]] en [[truffel]]. Kook de pasta en schep door de saus.
-6. 6. [[rode ui]]enpasta met [[pancetta]] (pasta alla cipollara): Bak de guanciale of [[pancetta]]. Voeg [[rode ui]]en en wijn toe en laat sudderen. Meng met gekookte pasta en [[pecorino]].
-7. 7. Italiaanse rundvlees [[cannelloni]] ([[cannelloni]] alla Umbra): Maak een [[rundergehakt]] ragù zonder tomaten. Meng met [[bechamelsaus]] en [[parmezaanse kaas]]. Vul de [[cannelloni]]buizen, leg in een ovenschaal met [[bechamelsaus]], bestrooi met geraspte kaas en bak in de oven.
+6. 6. [[rode ui|rode uienpasta]] met [[pancetta]] (pasta alla cipollara): Bak de guanciale of [[pancetta]]. Voeg [[rode ui|rode uien]] en wijn toe en laat sudderen. Meng met gekookte pasta en [[pecorino]].
+7. 7. Italiaanse rundvlees [[cannelloni]] ([[cannelloni]] alla Umbra): Maak een [[rundergehakt]] ragù zonder tomaten. Meng met [[bechamelsaus]] en [[parmezaanse kaas]]. Vul de [[cannelloni|cannellonibuizen]], leg in een ovenschaal met [[bechamelsaus]], bestrooi met geraspte kaas en bak in de oven.
 8. 8. Umbrische linzen- en worstpasta met [[strangozzi]]: Maak zelfgemaakte [[strangozzi]] van bloem en water. Bak de worst en meng met [[rode ui]] en linzen. Schep de saus door de gekookte [[strangozzi]].
 9. 9. Glutenvrije [[spaghetti]] col rancetto: Bak [[pancetta]] met ui. Voeg [[gepelde tomaten]] en [[marjolein]] toe en laat sudderen. Kook de [[spaghetti]] en meng met de saus. Bestrooi met [[pecorino]].
-10. 10. [[brood]]gnocchi met worstragù: Maak gnocchi van oud [[brood]] of gebruik kant-en-klare [[aardappelgnocchi]]. Bereid een ragù van worst en bonen. Serveer de saus over de gnocchi.
-11. 11. Gnocchi met [[saffraan]][[room]]saus: Meng [[saffraan]] met [[ricotta]] en [[melk]] tot een romige saus. Kook de gnocchi en schep door de [[saffraan]]saus.
+10. 10. [[brood|broodgnocchi]] met worstragù: Maak gnocchi van oud [[brood]] of gebruik kant-en-klare [[aardappelgnocchi]]. Bereid een ragù van worst en bonen. Serveer de saus over de gnocchi.
+11. 11. Gnocchi met [[saffraan|saffraanroomsaus]]: Meng [[saffraan]] met [[ricotta]] en [[melk]] tot een romige saus. Kook de gnocchi en schep door de [[saffraan|saffraansaus]].
 12. 12. [[chocolade]] en [[walnoten]] zoete pastataart: Maak een pastabodem en vul met een mengsel van [[chocolade]] en [[walnoten]]. Bak af in de oven tot een unieke dessertpastataart.
 
 ## Notities

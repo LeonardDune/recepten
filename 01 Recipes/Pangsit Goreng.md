@@ -59,7 +59,7 @@ status: processed
 10. Vouw de losse linker- en rechterhoeken naar binnen over het vulsel zodat ze elkaar overlappen en plak ze vast. Zorg dat de lucht uit de dumpling is geduwd.
 11. Laat de pangsit 30 minuten rusten alvorens te bakken.
 12. Verhit een hoeveelheid [[olie]] tot de damp eraf komt.
-13. Bak de pangsit (op de manier van [[olie]]bollen) aan beide zijden bruin en knapperig.
+13. Bak de pangsit (op de manier van oliebollen) aan beide zijden bruin en knapperig.
 14. Laat ze uitlekken en serveer met een zoet-zure Chinese saus, zoete chilisaus of een taotjo-saus.
 
 ## Notities

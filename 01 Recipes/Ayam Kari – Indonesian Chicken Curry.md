@@ -33,7 +33,7 @@ tags:
 > Ayam Kari is een Indonesische kipkerrie die veel gegeten wordt op Sumatra en West-Java. Dit gerecht wordt bereid met een zelfgemaakte kruidenpasta (bumbu) van galangal, kurkuma, koriander en komijn, gecombineerd met kokosmelk. Het recept is klaar in 20 minuten en werd gepresenteerd op het Pasar Colors evenement in Amsterdam RAI.
 
 ## Ingrediënten
-- 2 [[kipfilet]]s
+- 2 [[kipfilet|kipfilets]]
 - 5 eetlepels gehakte [[ui|uien]]
 - 2 teentjes [[knoflook]]
 - 100-150 ml [[kokosmelk]]
@@ -42,7 +42,7 @@ tags:
 - 1 theelepel [[ketoembar]] (koriander)
 - 1/2 theelepel [[djinten]] (komijn)
 - 1 stengel [[sereh|citroengras]]
-- 2 [[chilipeper]]s
+- 2 [[chilipeper|chilipepers]]
 - 1 theelepel [[zout]]
 - heet [[water]]
 - [[koriander|verse koriander]]
@@ -51,7 +51,7 @@ tags:
 
 ## Bereiding
 1. Voeg de uien, [[knoflook]], [[laos]], [[kurkuma|koenjit]], ketoembar, djinten en een halve theelepel [[zout]] in een beker en blend het met een staafmixer (of in een machine). Voeg wat [[olie]] toe om het mengsel te smeren. De kruidenpasta wordt mooi glad.
-2. Snijd de [[kipfilet]]s in stukken van 2 cm. Voeg een halve theelepel [[zout]] toe en bak ze kort (3 minuten) in de pan met wat [[olie]].
+2. Snijd de [[kipfilet|kipfilets]] in stukken van 2 cm. Voeg een halve theelepel [[zout]] toe en bak ze kort (3 minuten) in de pan met wat [[olie]].
 3. Haal de kip uit de pan en bak de kruidenpasta in de pan totdat de uien geel worden.
 4. Voeg eventueel een in stukjes gesneden [[chilipeper]] toe aan de kruidenpasta in de pan voor extra pit.
 5. Voeg de kip toe en meng alles goed door elkaar.

@@ -49,7 +49,7 @@ status: processed
 1. Snijd de [[tomaat|tomaten]] in plakken en leg ze op een bord.
 2. Bestrooi met [[peper]], een beetje [[zout]] en de [[bieslook]].
 3. Wrijf de ui en [[knoflook]] samen met de [[sambal oelek]].
-4. Voeg de [[sojasaus]] en het [[citroen]]sap toe.
+4. Voeg de [[sojasaus]] en het [[citroensap]] toe.
 5. Giet deze saus over de [[tomaat|tomaten]].
 6. Laat de ingelegde [[tomaat|tomaten]] minimaal 30 minuten staan voor het serveren zodat ze de smaken kunnen opnemen.
 

@@ -45,7 +45,7 @@ status: processed
 - 1 grote [[citroen]] in partjes gesneden
 - 10 eetlepels gehakte uien
 - 3 gehakte teentjes [[knoflook]]
-- 3 geroosterde [[kemirinoten|kemirie]]s
+- 3 geroosterde [[kemirinoten|kemiries]]
 - 1 theelepel [[kentjoer]]
 - 3 theelepels [[laos]] (galangal)
 - 4 blaadjes [[jeruk purut]]
@@ -57,7 +57,7 @@ status: processed
 - [[zout]] naar smaak
 
 ## Bereiding
-1. Wrijf de uien samen met [[knoflook]], de geroosterde [[kemirinoten|kemirie]]s, [[kentjoer]] en galangal tot een pasta.
+1. Wrijf de uien samen met [[knoflook]], de geroosterde [[kemirinoten|kemiries]], [[kentjoer]] en galangal tot een pasta.
 2. Kook de [[kip]] in 2 liter water met 2 eetlepels [[zout]], [[peperkorrels]], [[jeruk purut]] en [[sereh|citroengras]].
 3. Wanneer het water kookt, voeg de fijngewreven kruidenpasta toe.
 4. Haal de [[kip]] na 45 minuten uit de soep en verwijder de botten. Verwijder ook de minder mooie delen.
@@ -68,11 +68,11 @@ status: processed
 9. Spoel de [[taugé]] af met heet kraanwater.
 10. Schik alle voorbereide ingrediënten in kleine schaaltjes. Doe hetzelfde met de gehakte [[selderij]], [[bieslook]] en de rest van de uien.
 11. Bak de uien in de [[olie]] tot ze bruin en knapperig zijn.
-12. Giet de bouillon met de [[kip]]penstukken in een terrine.
+12. Giet de bouillon met de [[kip|kippenstukken]] in een terrine.
 13. Schik in een kom of diep bord een paar stukjes aardappel, wat [[taugé]], wat [[laksa]], [[bieslook]] en [[selderij]].
-14. Giet de bouillon erover. Besprenkel met wat [[citroen]]sap.
+14. Giet de bouillon erover. Besprenkel met wat [[citroensap]].
 15. Leg er een paar stukjes ei op en strooi de gebakken uien erover.
-16. Serveer met witte rijst, sambal ulek en [[zout]]e sojasaus.
+16. Serveer met witte rijst, sambal ulek en zoute sojasaus.
 
 ## Notities
 

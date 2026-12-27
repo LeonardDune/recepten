@@ -38,7 +38,7 @@ tags:
 - 3 eetlepels gehakte [[ui|uien]]
 - 1 gehakt teentje [[knoflook]]
 - 1 theelepel [[sambal terasi]] (chilisalsa met garnalenpasta)
-- 2 theelepels gemalen [[gember]]
+- 2 theelepels [[gemberpoeder|gemalen gember]]
 - 1 eetlepel [[azijn]]
 - 1 eetlepel [[ketjap manis|kecap manis]] (zoete sojasaus)
 - [[zout]] naar smaak

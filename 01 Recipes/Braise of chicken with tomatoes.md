@@ -36,7 +36,7 @@ tags:
 - 5 eetlepels gehakte [[ui|uien]]
 - 3 gehakte teentjes [[knoflook]]
 - 2 middelgrote [[tomaat|tomaten]]
-- 3 eetlepels zoete [[sojasaus]]
+- 3 eetlepels [[ketjap manis|zoete sojasaus]]
 - [[peper]]
 - [[nootmuskaat]]
 - [[zout]]

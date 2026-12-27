@@ -38,14 +38,14 @@ tags:
 - 2 tot 3 dl heet [[water]]
 - 2 eetlepels gehakte [[ui|uien]]
 - 3 eetlepels [[ketjap manis|kecap manis]] (zoete sojasaus)
-- 1 theelepel [[tamarinde]]pasta (asem)
+- 1 theelepel [[tamarinde|tamarindepasta]] (asem)
 - 2 theelepels [[nootmuskaat]]
 - 1 theelepel [[zout]]
 - 1 theelepel [[peper]]
 - scheutje [[citroensap]]
 
 ## Bereiding
-1. Meng de [[tamarinde]]pasta met [[zout]] en warm [[water]] tot een marinade. Marineer het [[rundvlees]] hierin gedurende minimaal 1 uur.
+1. Meng de [[tamarinde|tamarindepasta]] met [[zout]] en warm [[water]] tot een marinade. Marineer het [[rundvlees]] hierin gedurende minimaal 1 uur.
 2. Dep het vlees droog en snijd het in dikke plakken of reepjes van ongeveer 1 cm dik.
 3. Bestrooi de plakken vlees met [[peper]] en [[nootmuskaat]].
 4. Fruit de gehakte [[ui|uien]] in de [[boter]] op middelhoog vuur tot ze goudgeel zijn.

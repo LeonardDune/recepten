@@ -35,7 +35,7 @@ status: processed
 > Een eenvoudige en verfrissende koude wortelsoep geïnspireerd op de Japanse keuken, vergelijkbaar met gazpacho maar zoeter en romiger. Gebaseerd op een recept van chef Rika Yukimasa van het NHK-programma 'Dining with the Chef'. Perfect als voorgerecht, lunch of bijgerecht.
 
 ## Ingrediënten
-- [[wortel]]s, in stukken gesneden
+- [[wortel|wortels]], in stukken gesneden
 - koude [[melk]]
 - snufje [[zout]]
 - 1 theelepel [[suiker]]
@@ -43,10 +43,10 @@ status: processed
 - [[olijfolie]], ter garnering
 
 ## Bereiding
-1. Schil de [[wortel]]s en snijd ze in vieren.
-2. Leg de [[wortel]]stukken in een kom en verwarm ze 6 minuten in de magnetron.
-3. Blend de [[wortel]]s met een staafmixer tot een dikke, gladde saus.
-4. Verdun de [[wortel]]purée met koude [[melk]] totdat de soep een romige, dunne consistentie heeft.
+1. Schil de [[wortel|wortels]] en snijd ze in vieren.
+2. Leg de [[wortel|wortelstukken]] in een kom en verwarm ze 6 minuten in de magnetron.
+3. Blend de [[wortel|wortels]] met een staafmixer tot een dikke, gladde saus.
+4. Verdun de [[wortel|wortelpurée]] met koude [[melk]] totdat de soep een romige, dunne consistentie heeft.
 5. Voeg een snufje [[zout]] en een theelepel [[suiker]] toe naar smaak.
 6. Serveer koud, gegarneerd met [[peterselie]] en een scheutje [[olijfolie]].
 

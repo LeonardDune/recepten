@@ -39,7 +39,7 @@ tags:
 > Een eenvoudige en sappige Indonesische groenteschotel met kool. Dit basisrecept is snel klaar en kan eenvoudig worden uitgebreid met extra ingrediënten zoals trassi, petai bonen of sambal. De kool blijft lekker knapperig en het gerecht past goed bij vis- of vleesgerechten zoals rendang.
 
 ## Ingrediënten
-- 1/4 kg fijngehakte [[kool]] (groene-, savooie- of witte [[kool]])
+- 1/4 kg fijngehakte [[kool]] (groene-, savooie- of [[witte kool]])
 - 3 eetlepels gehakte uien
 - 1 gehakt teentje [[knoflook]]
 - 1/2 theelepel [[sambal oelek]]

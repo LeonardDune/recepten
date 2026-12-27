@@ -55,7 +55,7 @@ status: processed
 
 ## Bereiding
 1. Ontdooi de [[loempiavellen]]. Zodra je er één van de stapel kunt halen, leg je de vellen onder een vochtige doek zodat ze niet uitdrogen.
-2. Bak het [[gehakt]] in een eetlepel olie met fijn[[gehakt]]e [[knoflook]], fijn[[gehakt]]e verse [[gember]] en de helft van het [[zout]]. Zorg dat het vlees gaar is en laat het daarna afkoelen.
+2. Bak het [[gehakt]] in een eetlepel olie met fijngehakte [[knoflook]], fijngehakte verse [[gember]] en de helft van het [[zout]]. Zorg dat het vlees gaar is en laat het daarna afkoelen.
 3. Klop vier [[ei|eieren]] goed los en voeg de fijngesneden [[prei]], [[rode ui]] en [[lente-ui]] toe samen met de [[ketoembar]], [[djinten]], [[kurkuma]], [[kardemom]] en de rest van het [[zout]].
 4. Voeg het afgekoelde vlees toe aan het eimengsel. Zorg dat het vlees niet te warm is, anders stolt het ei al.
 5. Leg een loempiavel als een ruit op een snijplank. Schep met een kleine sauslep wat vulling net onder het midden van de ruit.

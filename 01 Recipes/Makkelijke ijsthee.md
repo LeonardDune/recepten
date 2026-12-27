@@ -45,7 +45,7 @@ tags:
 ## Bereiding
 
 1. Doe de [[theezakje|theezakjes]], [[basterdsuiker]], [[honing]] en 1,5 liter water in een grote kan. Laat 10 minuten trekken, verwijder daarna de theezakjes. Zet koud tot gebruik.
-2. Roer het [[citroen]]sap, de [[citroen]]plakjes, [[sinaasappel]]plakjes en [[munt]]blaadjes erdoor. Vul de kan met veel [[ijs]] en roer nogmaals.
+2. Roer het [[citroensap]], de [[citroen|citroenplakjes]], [[sinaasappel|sinaasappelplakjes]] en [[munt|muntblaadjes]] erdoor. Vul de kan met veel [[ijs]] en roer nogmaals.
 3. Vul hoge glazen met [[ijs]] en schenk de ijsthee erover. Serveer met extra [[honing]] naar smaak.
 
 ## Notities

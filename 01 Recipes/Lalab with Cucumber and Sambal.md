@@ -40,7 +40,7 @@ status: processed
 ## Bereiding
 1. Schil de [[komkommer]], snijd hem in de lengte doormidden en verwijder de zaadjes.
 2. Snijd elke helft nogmaals in de lengte door, en verdeel de lange reepjes in stukken van ongeveer 4 tot 6 cm lengte.
-3. Stapel de [[komkommer]]stukjes op een schaal.
+3. Stapel de [[komkommer|komkommerstukjes]] op een schaal.
 4. Serveer apart met de sambal.
 5. Doe een lepel sambal op de rand van het bord en veeg het uiteinde van de [[komkommer]] door de sambal; bijt een stuk af en gebruik het resterende deel om het opnieuw te doen.
 

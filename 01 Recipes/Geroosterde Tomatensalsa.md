@@ -50,7 +50,7 @@ status: processed
 3. Plaats de bakplaat in de oven en grill 5 tot 8 minuten, totdat de schillen blaren vertonen en beginnen te verkolen.
 4. Draai de groenten om, voeg de [[knoflook]] toe aan de bakplaat en grill nog eens 5 tot 8 minuten, totdat alles goed geblakerd en geblaard is.
 5. Als je de salsa niet te pittig wilt, verwijder dan de zaadjes van de jalapeños en gooi ze weg.
-6. Doe alles in een keukenmachine of blender. Voeg de [[koriander]]takjes, het [[limoensap]] en het [[zout]] toe.
+6. Doe alles in een keukenmachine of blender. Voeg de [[koriander|koriandertakjes]], het [[limoensap]] en het [[zout]] toe.
 7. Pulseer een paar keer voor een grove salsa, of blend een minuut lang voor een gladde salsa.
 8. Proef en voeg indien nodig extra [[zout]] toe.
 

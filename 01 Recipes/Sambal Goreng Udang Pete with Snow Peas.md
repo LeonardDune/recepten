@@ -49,7 +49,7 @@ status: processed
 ## Bereiding
 1. Maak de [[peultjes]] schoon.
 2. Maal de uien, [[knoflook]], [[chilipeper]], [[terasi]], [[zout]] en de helft van de [[petehbonen]] fijn in een vijzel of gebruik de staafmixer.
-3. Verhit een eetlepel [[olie]] in de pan en bak de bumbu (kruidenmengsel uit stap 2) in de [[olie]]. Voeg ook de [[jeruk purut|citroenblad]]en toe.
+3. Verhit een eetlepel [[olie]] in de pan en bak de bumbu (kruidenmengsel uit stap 2) in de [[olie]]. Voeg ook de [[jeruk purut|citroenbladen]] toe.
 4. Wacht tot de uien zacht worden en verkleuren; voeg dan de gewassen [[peultjes]] toe.
 5. Voeg na 2 minuten de bevroren [[rauwe garnalen|garnalen]] toe. Roer een paar keer goed door en voeg indien nodig een paar eetlepels water toe.
 6. Voeg de rest van de [[petehbonen]] toe (gehalveerd of heel).
