@@ -41,6 +41,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | lente-ui | Albert Heijn | AH Bosui | per bosje | 169813 | voorgesteld |
 | lente-ui | Picnic | Bosui | 1 bosje | s1059821 | voorgesteld |
 | limoen | Picnic | Bio limoen | 1 stuk | s1188251 | voorgesteld |
+| maïstortilla | Picnic | Maïstortillawraps medium | 8 stuks | s1066419 | zelf gekozen |
 | marsala | Picnic | Kipfilet halal | 100 gram | s1184140 | voorgesteld |
 | mexicaanse oregano | Picnic | Oregano | 11 gram | s1006698 | voorgesteld |
 | mirin | Picnic | Mirin rijstwijn | 150 ml | s1123032 | voorgesteld |
@@ -59,7 +60,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | rundergehakt | Picnic | Rundergehakt | 300 gram | s1160788 | voorgesteld |
 | saffraan | Picnic | Saffraan | 0.05 gram | s1007147 | voorgesteld |
 | sambal oelek | Picnic | Sambal badjak | 200 gram | s1018238 | voorgesteld |
-| sereh | Picnic | Gemberhand | 200 gram | s1185404 | voorgesteld |
+| sereh | Picnic | Citroengras | 50 gram | s1015654 | zelf gekozen |
 | sesamolie | Picnic | Sesamolie | 250 ml | s1013348 | voorgesteld |
 | sesamzaad | Picnic | Sesamzaad | 44 gram | s1009599 | voorgesteld |
 | sinaasappel | Picnic | Bio handsinaasappels | 3 stuks | s1180302 | voorgesteld |
@@ -76,4 +77,4 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | zoete aardappel | Picnic | Zoete aardappelen | 1 kilo | s1016570 | voorgesteld |
 | zwarte bonen | Picnic | Zwarte bonen | 200 gram | s1010820 | voorgesteld |
 
-**Niet bestellen:** azijn, bouillon, chilipeper, chilipoeder, groentebouillon, javaanse suiker, kalfsvlees, laksa, tamarinde, ui
+**Niet bestellen:** azijn, bouillon, chilipeper, chilipoeder, groentebouillon, javaanse suiker, kalfsvlees, laksa, parboiled rijst, tamarinde, ui
