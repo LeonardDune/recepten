@@ -10,6 +10,9 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | boter | Picnic | Ongezouten roomboter | 125 gram | s1155677 | voorgesteld |
 | bouillon | Picnic | Kippenbouillon | 12 blokjes | s1016967 | voorgesteld |
 | bruine bonen | Picnic | Bruine bonen | 370 gram | s1002376 | zelf gekozen |
+| cannellinibonen | Picnic | Cannellinibonen | 200 gram | s1010166 | voorgesteld |
+| cheddar | Picnic | Cheddar | 8 plakjes | s1010932 | voorgesteld |
+| chinese kool | Picnic | Chinese kool | 1 stuk | s1001271 | voorgesteld |
 | chips | Albert Heijn | Lay's Max naturel | 275 g | 574349 | voorgesteld |
 | chips | Picnic | Naturel | 250 gram | s1090550 | voorgesteld |
 | chorizo | Picnic | Chorizo met paprika | 200 gram | s1072318 | voorgesteld |
@@ -22,6 +25,8 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | gepelde tomaten | Picnic | Gepelde tomaten | 400 gram | s1156414 | voorgesteld |
 | griekse yoghurt | Picnic | Yoghurt Griekse stijl 10% | 1 kilo | s1007186 | voorgesteld |
 | groentebouillonblokje | Picnic | Groentebouillon | 12 blokjes | s1016949 | voorgesteld |
+| habaneropeper | Picnic | Pepermix | 50 gram | s1002011 | voorgesteld |
+| havermout | Picnic | Volkoren havermout | 600 gram | s1002053 | voorgesteld |
 | hoisinsaus | Picnic | Hoisin saus | 210 gram | s1003789 | voorgesteld |
 | honing | Picnic | Weide- & veldbloemen honing | 500 gram | s1002461 | voorgesteld |
 | jalapeño | Picnic | Jalapeño mix | 200 gram | s1004760 | voorgesteld |
@@ -34,6 +39,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | kippenbouillon | Picnic | Kippenbouillon | 12 blokjes | s1016967 | voorgesteld |
 | knoflook | Picnic | Bio knoflook | 150 gram | s1015456 | voorgesteld |
 | kokosmeel | Picnic | Bio kokosmeel | 400 gram | s1006151 | voorgesteld |
+| kokosmelk | Picnic | Bio kokosmelk | 400 ml | s1090476 | voorgesteld |
 | komkommer | Picnic | Bio komkommer | 1 stuk | s1015473 | voorgesteld |
 | koolsalade mix | Picnic | Koolmix | 150 gram | s1170736 | zelf gekozen |
 | koriander | Picnic | Koriander | 15 gram | s1000060 | voorgesteld |
@@ -41,6 +47,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | lente-ui | Albert Heijn | AH Bosui | per bosje | 169813 | voorgesteld |
 | lente-ui | Picnic | Bosui | 1 bosje | s1059821 | voorgesteld |
 | limoen | Picnic | Bio limoen | 1 stuk | s1188251 | voorgesteld |
+| maanzaad | Picnic | Maanzaad | 54 gram | s1002216 | voorgesteld |
 | maïstortilla | Picnic | Maïstortillawraps medium | 8 stuks | s1066419 | zelf gekozen |
 | marsala | Picnic | Kipfilet halal | 100 gram | s1184140 | voorgesteld |
 | mexicaanse oregano | Picnic | Oregano | 11 gram | s1006698 | voorgesteld |
@@ -48,6 +55,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | paddenstoel | Picnic | Bio witte champignons | 250 gram | s1008738 | voorgesteld |
 | parmezaanse kaas | Picnic | Parmigiano reggiano | 100 gram | s1165255 | voorgesteld |
 | peterselie | Picnic | Koriander | 15 gram | s1000060 | voorgesteld |
+| pijnboompitten | Picnic | Bio pijnboompitten | 100 gram | s1189145 | voorgesteld |
 | poblano peper | Picnic | Pimientos de padrón | 200 gram | s1168784 | voorgesteld |
 | prosciutto | Picnic | Serranoham gran reserva | 110 gram | s1187086 | voorgesteld |
 | queso fresco | Picnic | Witte kaas | 250 gram | s1134116 | voorgesteld |
@@ -61,6 +69,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | rundergehakt | Picnic | Rundergehakt | 300 gram | s1160788 | voorgesteld |
 | saffraan | Picnic | Saffraan | 0.05 gram | s1007147 | voorgesteld |
 | sambal oelek | Picnic | Sambal badjak | 200 gram | s1018238 | voorgesteld |
+| santen | Picnic | Kokoscrème | 3 zakjes | s1139378 | voorgesteld |
 | sereh | Picnic | Citroengras | 50 gram | s1015654 | zelf gekozen |
 | sesamolie | Picnic | Sesamolie | 250 ml | s1013348 | voorgesteld |
 | sesamzaad | Picnic | Sesamzaad | 44 gram | s1009599 | voorgesteld |
@@ -73,10 +82,12 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | sperziebonen | Picnic | Sperziebonen gebroken | 400 gram | s1003578 | voorgesteld |
 | tagliolini | Picnic | Tagliatelle all'uovo | 500 gram | s1001523 | voorgesteld |
 | tijm | Picnic | Italiaanse kruidenmix | 15 gram | s1016544 | voorgesteld |
+| tomatenpuree | Picnic | Tomatenpuree | 70 gram | s1180880 | voorgesteld |
 | udonnoedels | Picnic | Udon noedels | 300 gram | s1015603 | zelf gekozen |
 | vissaus | Picnic | Vissaus | 145 ml | s1090442 | voorgesteld |
 | witte ui | Picnic | Witte uien | 3 stuks | s1115351 | voorgesteld |
 | zoete aardappel | Picnic | Zoete aardappelen | 1 kilo | s1016570 | voorgesteld |
+| zonnebloempitten | Picnic | Zonnebloempitten | 125 gram | s1152090 | voorgesteld |
 | zwarte bonen | Picnic | Zwarte bonen | 200 gram | s1010820 | voorgesteld |
 
 **Niet bestellen:** ancho chilipoeder, azijn, bouillon, chilipeper, chilipoeder, groentebouillon, javaanse suiker, kalfsvlees, laksa, laos, parboiled rijst, tamarinde, ui
