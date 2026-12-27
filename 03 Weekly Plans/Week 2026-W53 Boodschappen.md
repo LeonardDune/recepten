@@ -59,7 +59,7 @@ app: weekmenu
 - [x] [[bloem]] (2¼ el + 220 g)
 - [x] [[brood]]
 - [ ] [[havermout]] (30 g)
-- [ ] [[instantgist]] (7 g)
+- [x] [[instantgist]] (7 g)
 - [ ] [[javaanse suiker]] (¾ tl)
 - [ ] [[laksa]] (7½ g)
 - [ ] [[maïstortilla]] (7½)
