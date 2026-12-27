@@ -6,6 +6,11 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - kastanjechampignons
+  - cremini mushrooms
+  - cremini
+  - chestnut mushrooms
 ---
 
 ## Eigenschappen
