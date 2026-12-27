@@ -47,7 +47,7 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | Banga soup | nigeriaans | zoek op https://www.myactivekitchen.com/category/nigerian-soup-recipes/ | Banga soup, Nigeriaanse palmvruchtensoep met meerval |
 | Ají criollo | ecuadoriaans | https://www.laylita.com/recipes/aji-criollo-or-hot-sauce/ | Ají criollo, Ecuadoriaanse hete saus |
 | Bastilla met zeevruchten | marokkaans | https://tasteofmaroc.com/moroccan-seafood-bastilla-recipe/ | open |
-| Catfish pepper soup | nigeriaans | zoek op https://www.myactivekitchen.com/category/nigerian-soup-recipes/ | open |
+| Catfish pepper soup | nigeriaans | https://www.myactivekitchen.com/catfish-pepper-soup-6/ | open |
 | Alfajores | argentijns | https://www.laylita.com/recipes/alfajores-dulce-de-leche-sandwich-cookies/ | open |
 | Meloui | marokkaans | https://tasteofmaroc.com/moroccan-meloui-recipe/ | open |
 | Ewedu | nigeriaans | https://www.myactivekitchen.com/ewedu-soup/ | open |
