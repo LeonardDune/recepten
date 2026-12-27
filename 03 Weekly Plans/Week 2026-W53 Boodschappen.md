@@ -7,7 +7,7 @@ app: weekmenu
 # Boodschappen Week 53 (28 dec t/m 3 jan)
 
 *Weekplan: [[Week 2026-W53]]*  
-*Recepten: [[Jollofrijst]], [[Pestobonen]], [[Honingchampignons met Udon]], [[Kaas-enchiladas]]*
+*Recepten: [[Jollofrijst]], [[Pestobonen]], [[Honingchampignons met Udon]], [[Kaas-enchiladas]], [[Meergranenbrood]]*
 
 *Hoeveelheden voor 4 personen; dinsdag 3.*
 
@@ -43,12 +43,17 @@ app: weekmenu
 
 **Pasta, granen, bakken**
 
-- [x] [[bloem]] (3 el)
+- [x] [[bloem]] (3 el + 220 g)
 - [x] [[brood]]
+- [ ] [[havermout]] (30 g)
+- [ ] [[instantgist]] (7 g)
 - [ ] [[maïstortilla]] (10)
 - [ ] [[parboiled rijst]] (285 g)
 - [ ] [[pijnboompitten]] (25 g)
+- [ ] [[roggebloem]] (40 g)
+- [ ] [[speltmeel]] (140 g)
 - [ ] [[udonnoedels]] (680 g)
+- [ ] [[zonnebloempitten]] (30 g)
 
 **Blik, pot, fles**
 
@@ -73,12 +78,13 @@ app: weekmenu
 - [x] [[gerookte paprikapoeder]] (1/8 tl)
 - [ ] [[kurkuma]] (1 tl)
 - [ ] [[laurierblad]] (½)
+- [ ] [[maanzaad]] (20 g)
 - [ ] [[oregano]] (1 tl)
-- [ ] [[sesamzaad]] (1 el)
+- [ ] [[sesamzaad]] (1 el + 25 g)
 
 **Nog in huis?**
 
 - [ ] [[olijfolie]] (6 el)
 - [ ] [[peper]] (½ tl)
 - [ ] [[plantaardige olie]] (6 el + 60 ml)
-- [ ] [[zout]]
+- [ ] [[zout]] (9 g)
