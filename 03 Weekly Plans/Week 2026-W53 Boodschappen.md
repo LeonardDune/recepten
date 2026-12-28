@@ -29,7 +29,7 @@ app: weekmenu
 - [x] [[citroen]] (¾)
 - [x] [[gember]] (½)
 - [x] [[habaneropeper]] (½)
-- [ ] [[kastanjechampignon]] (340 g)
+- [x] [[kastanjechampignon]] (340 g)
 - [x] [[knoflook]] (15¾ tenen)
 - [x] [[koriander]]
 - [x] [[lente-ui]] (1½)
