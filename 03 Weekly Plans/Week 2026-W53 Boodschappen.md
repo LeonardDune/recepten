@@ -17,7 +17,7 @@ app: weekmenu
 
 - [x] maispap
 - [x] toast
-- [ ] vanillevla (1 pak)
+- [x] vanillevla (1 pak)
 - [x] vla
 
 **Groente, fruit en kruiden**
@@ -45,8 +45,8 @@ app: weekmenu
 
 **Vlees en vis**
 
-- [ ] [[kipfilet]] (1½)
-- [ ] [[rookspek]] (75 g)
+- [x] [[kipfilet]] (1½)
+- [x] [[rookspek]] (75 g)
 - [ ] [[vlees]] (225 g)
 
 **Zuivel en eieren**
@@ -54,7 +54,7 @@ app: weekmenu
 - [x] [[boter]] (¾ el)
 - [x] [[cheddar]] (340 g)
 - [x] [[gezouten boter]] (3 el)
-- [ ] [[melk]]
+- [x] [[melk]]
 - [x] [[parmezaanse kaas]] (85 g)
 
 **Pasta, granen, bakken**
@@ -112,7 +112,7 @@ app: weekmenu
 
 **Huishouden en verzorging**
 
-- [ ] toiletpapier
+- [x] toiletpapier
 
 **Nog in huis?**
 
