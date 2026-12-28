@@ -103,7 +103,7 @@ app: weekmenu
 - [x] [[ketoembar]] (¾ tl)
 - [x] [[kruidnagel]] (3)
 - [x] [[kurkuma]] (¾ tl + ¾)
-- [ ] [[laos]] (¾ tl + 1¼)
+- [x] [[laos]] (¾ tl + 1¼)
 - [x] [[laurierblad]] (½)
 - [x] [[maanzaad]] (20 g)
 - [x] [[oregano]] (¾ tl)
