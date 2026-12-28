@@ -15,7 +15,7 @@ app: weekmenu
 
 **Zelf toegevoegd**
 
-- [ ] maispap
+- [x] maispap
 - [x] toast
 - [ ] vanillevla (1 pak)
 - [x] vla
