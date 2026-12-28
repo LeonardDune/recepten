@@ -41,7 +41,7 @@ app: weekmenu
 - [x] [[sjalot]] (2¼)
 - [x] [[tijm]] (2 takjes)
 - [x] [[ui]] (9¾ el)
-- [ ] [[witte ui]] (55 g)
+- [x] [[witte ui]] (55 g)
 
 **Vlees en vis**
 
