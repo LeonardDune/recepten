@@ -27,15 +27,15 @@ app: weekmenu
 - [x] [[chilipeper]] (1½)
 - [x] [[chinese kool]] (340 g)
 - [x] [[citroen]] (¾)
-- [ ] [[gember]] (½)
+- [x] [[gember]] (½)
 - [x] [[habaneropeper]] (½)
 - [ ] [[kastanjechampignon]] (340 g)
-- [ ] [[knoflook]] (15¾ tenen)
-- [ ] [[koriander]]
+- [x] [[knoflook]] (15¾ tenen)
+- [x] [[koriander]]
 - [x] [[lente-ui]] (1½)
-- [ ] [[limoen]] (1)
-- [ ] [[peterselie]]
-- [ ] [[rode paprika]] (½)
+- [x] [[limoen]] (1)
+- [x] [[peterselie]]
+- [x] [[rode paprika]] (½)
 - [x] [[rode ui]] (1)
 - [x] [[sereh]] (1½)
 - [x] [[sjalot]] (2¼)
