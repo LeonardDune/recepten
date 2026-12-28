@@ -16,7 +16,7 @@ app: weekmenu
 **Zelf toegevoegd**
 
 - [x] toast
-- [ ] vanillevla
+- [ ] vanillevla (1 pak)
 - [x] vla
 
 **Groente, fruit en kruiden**
