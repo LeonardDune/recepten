@@ -16,13 +16,14 @@ app: weekmenu
 **Zelf toegevoegd**
 
 - [x] toast
+- [ ] vanillevla
 - [x] vla
 
 **Groente, fruit en kruiden**
 
 - [x] [[aardappel]] (1½)
 - [ ] [[basilicum]] (270 ml)
-- [ ] [[chilipeper]] (1½)
+- [x] [[chilipeper]] (1½)
 - [x] [[chinese kool]] (340 g)
 - [ ] [[citroen]] (¾)
 - [ ] [[gember]] (½)
@@ -52,6 +53,7 @@ app: weekmenu
 - [x] [[boter]] (¾ el)
 - [x] [[cheddar]] (340 g)
 - [x] [[gezouten boter]] (3 el)
+- [ ] [[melk]]
 - [x] [[parmezaanse kaas]] (85 g)
 
 **Pasta, granen, bakken**
@@ -72,12 +74,12 @@ app: weekmenu
 
 **Blik, pot, fles**
 
-- [ ] [[azijn]] (1½ el)
-- [ ] [[bouillon]] (330 ml)
+- [x] [[azijn]] (1½ el)
+- [x] [[bouillon]] (330 ml)
 - [x] [[bruine bonen]] (190 g)
 - [x] [[cannellinibonen]] (1½ blikken)
 - [x] [[gepelde tomaten]] (½ blik)
-- [ ] [[groentebouillon]] (180 ml)
+- [x] [[groentebouillon]] (180 ml)
 - [x] [[honing]] (2¼ el)
 - [x] [[kokosmelk]] (115 ml)
 - [x] [[runderbouillon]] (360 ml)
@@ -94,7 +96,7 @@ app: weekmenu
 
 **Specerijen**
 
-- [ ] [[ancho chilipoeder]] (1½ el)
+- [x] [[ancho chilipoeder]] (1½ el)
 - [x] [[djinten]] (2 tl)
 - [x] [[gerookte paprikapoeder]] (1/11 tl)
 - [x] [[ketoembar]] (¾ tl)
