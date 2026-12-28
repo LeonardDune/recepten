@@ -28,7 +28,7 @@ app: weekmenu
 - [ ] [[gember]] (½)
 - [x] [[habaneropeper]] (½)
 - [ ] [[kastanjechampignon]] (340 g)
-- [x] [[knoflook]] (15¾ tenen)
+- [ ] [[knoflook]] (15¾ tenen)
 - [ ] [[koriander]]
 - [ ] [[lente-ui]] (1½)
 - [ ] [[limoen]] (1)
