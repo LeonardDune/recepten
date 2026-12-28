@@ -20,7 +20,7 @@ app: weekmenu
 
 **Groente, fruit en kruiden**
 
-- [ ] [[aardappel]] (1½)
+- [x] [[aardappel]] (1½)
 - [ ] [[basilicum]] (270 ml)
 - [ ] [[chilipeper]] (1½)
 - [x] [[chinese kool]] (340 g)
@@ -36,9 +36,9 @@ app: weekmenu
 - [ ] [[rode paprika]] (½)
 - [x] [[rode ui]] (1)
 - [x] [[sereh]] (1½)
-- [ ] [[sjalot]] (2¼)
+- [x] [[sjalot]] (2¼)
 - [ ] [[tijm]] (2 takjes)
-- [ ] [[ui]] (9¾ el)
+- [x] [[ui]] (9¾ el)
 - [ ] [[witte ui]] (55 g)
 
 **Vlees en vis**
@@ -60,13 +60,13 @@ app: weekmenu
 - [x] [[brood]]
 - [x] [[havermout]] (30 g)
 - [x] [[instantgist]] (7 g)
-- [ ] [[javaanse suiker]] (¾ tl)
-- [ ] [[laksa]] (7½ g)
+- [x] [[javaanse suiker]] (¾ tl)
+- [x] [[laksa]] (7½ g)
 - [x] [[maïstortilla]] (7½)
-- [ ] [[parboiled rijst]] (215 g)
+- [x] [[parboiled rijst]] (215 g)
 - [x] [[pijnboompitten]] (25 g)
-- [ ] [[roggebloem]] (40 g)
-- [ ] [[speltmeel]] (140 g)
+- [x] [[roggebloem]] (40 g)
+- [x] [[speltmeel]] (140 g)
 - [x] [[udonnoedels]] (510 g)
 - [x] [[zonnebloempitten]] (30 g)
 
