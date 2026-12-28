@@ -57,5 +57,6 @@ tags:
 - In plaats van pijnboompitten kan ook amandelschaafsel, dan ongeveer 20 g.
 - Andere zachte witte bonen kunnen ook.
 - Lekker met knapperig brood of knoflookbrood.
+- Met polenta erbij geserveerd. Niet erg bijzonder.
 
 <!-- verwerkt -->
