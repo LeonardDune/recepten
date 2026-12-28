@@ -32,7 +32,7 @@ app: weekmenu
 - [ ] [[kastanjechampignon]] (340 g)
 - [ ] [[knoflook]] (15¾ tenen)
 - [ ] [[koriander]]
-- [ ] [[lente-ui]] (1½)
+- [x] [[lente-ui]] (1½)
 - [ ] [[limoen]] (1)
 - [ ] [[peterselie]]
 - [ ] [[rode paprika]] (½)
