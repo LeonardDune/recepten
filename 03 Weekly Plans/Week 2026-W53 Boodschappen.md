@@ -109,6 +109,10 @@ app: weekmenu
 - [x] [[salamblad]] (2¼)
 - [x] [[sesamzaad]] (¾ el + 25 g)
 
+**Huishouden en verzorging**
+
+- [ ] toiletpapier
+
 **Nog in huis?**
 
 - [x] [[olie]] (¾ el)
