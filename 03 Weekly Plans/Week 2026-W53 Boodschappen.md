@@ -23,10 +23,10 @@ app: weekmenu
 **Groente, fruit en kruiden**
 
 - [x] [[aardappel]] (1½)
-- [ ] [[basilicum]] (270 ml)
+- [x] [[basilicum]] (270 ml)
 - [x] [[chilipeper]] (1½)
 - [x] [[chinese kool]] (340 g)
-- [ ] [[citroen]] (¾)
+- [x] [[citroen]] (¾)
 - [ ] [[gember]] (½)
 - [x] [[habaneropeper]] (½)
 - [ ] [[kastanjechampignon]] (340 g)
