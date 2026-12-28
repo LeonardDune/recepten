@@ -46,8 +46,8 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | Kip rfissa | marokkaans | zoek op https://tasteofmaroc.com/category/moroccan-food/moroccan-recipes/moroccan-chicken-and-poultry/ | Kip rfissa, Marokkaanse kip met linzen en msemen |
 | Banga soup | nigeriaans | zoek op https://www.myactivekitchen.com/category/nigerian-soup-recipes/ | Banga soup, Nigeriaanse palmvruchtensoep met meerval |
 | Ají criollo | ecuadoriaans | https://www.laylita.com/recipes/aji-criollo-or-hot-sauce/ | Ají criollo, Ecuadoriaanse hete saus |
-| Bastilla met zeevruchten | marokkaans | https://tasteofmaroc.com/moroccan-seafood-bastilla-recipe/ | open |
-| Catfish pepper soup | nigeriaans | https://www.myactivekitchen.com/catfish-pepper-soup-6/ | open |
+| Bastilla met zeevruchten | marokkaans | https://tasteofmaroc.com/moroccan-seafood-bastilla-recipe/ | Bastilla met zeevruchten, Marokkaanse hartige taart |
+| Catfish pepper soup | nigeriaans | https://www.myactivekitchen.com/catfish-pepper-soup-6/ | Catfish pepper soup, Nigeriaanse pepersoep met meerval |
 | Alfajores | argentijns | https://www.laylita.com/recipes/alfajores-dulce-de-leche-sandwich-cookies/ | open |
 | Meloui | marokkaans | https://tasteofmaroc.com/moroccan-meloui-recipe/ | open |
 | Ewedu | nigeriaans | https://www.myactivekitchen.com/ewedu-soup/ | open |
