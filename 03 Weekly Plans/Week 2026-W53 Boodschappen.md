@@ -39,7 +39,7 @@ app: weekmenu
 - [x] [[rode ui]] (1)
 - [x] [[sereh]] (1½)
 - [x] [[sjalot]] (2¼)
-- [ ] [[tijm]] (2 takjes)
+- [x] [[tijm]] (2 takjes)
 - [x] [[ui]] (9¾ el)
 - [ ] [[witte ui]] (55 g)
 
