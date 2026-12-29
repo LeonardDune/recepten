@@ -50,6 +50,8 @@ Elk recept in `01 Recipes/` heeft:
 
 **Bron:** elke recept-note heeft onder de titel een regel `**Bron:**`, gelijk aan `source`. Website: `[Naam van de site](url naar het originele recept)`. Boek: titel, auteur en pagina. Niet te achterhalen: `source` leeg en `**Bron:** onbekend`. Zet nooit een link neer die niet bij het recept hoort.
 
+**Onderdelen:** groepeert de bron de ingrediënten per onderdeel (deeg, vulling, saus), neem die indeling dan altijd over, met een kopje per onderdeel: `### Vulling`. Elk ingrediënt staat onder het onderdeel waar het bij hoort, ook als het daardoor vaker voorkomt; tel niets samen. Noemt de receptkaart (`recept` in een opgehaald json-bestand) geen onderdelen, kijk dan in `tekst`. De weekmenu-app toont de kopjes.
+
 Ingrediënten worden als `[[wikilinks]]` geschreven zodat ze linken naar notes in `02 Ingredients/`.
 
 **Links leggen (altijd):**

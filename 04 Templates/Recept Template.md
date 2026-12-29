@@ -22,6 +22,8 @@ tags:
 
 ## Ingrediënten
 
+<!-- Per onderdeel een kopje als de bron dat ook doet: ### Vulling -->
+
 - 
 
 ## Bereiding
