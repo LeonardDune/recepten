@@ -60,10 +60,10 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | Ají criollo | ecuadoriaans | https://www.laylita.com/recipes/aji-criollo-or-hot-sauce/ | Ají criollo, Ecuadoriaanse hete saus |
 | Bastilla met zeevruchten | marokkaans | https://tasteofmaroc.com/moroccan-seafood-bastilla-recipe/ | Bastilla met zeevruchten, Marokkaanse hartige taart |
 | Catfish pepper soup | nigeriaans | https://www.myactivekitchen.com/catfish-pepper-soup-6/ | Catfish pepper soup, Nigeriaanse pepersoep met meerval |
-| Alfajores | argentijns | https://www.laylita.com/recipes/alfajores-dulce-de-leche-sandwich-cookies/ | open |
-| Meloui | marokkaans | https://tasteofmaroc.com/moroccan-meloui-recipe/ | open |
-| Ewedu | nigeriaans | https://www.myactivekitchen.com/ewedu-soup/ | open |
-| Briouats met amandel | marokkaans | https://tasteofmaroc.com/almond-briouat-recipe/ | open |
+| Alfajores | argentijns | https://www.laylita.com/recipes/alfajores-dulce-de-leche-sandwich-cookies/ | Alfajores, koekjes met dulce de leche |
+| Meloui | marokkaans | https://tasteofmaroc.com/moroccan-meloui-recipe/ | Meloui, ronde Marokkaanse laagjespannenkoeken |
+| Ewedu | nigeriaans | https://www.myactivekitchen.com/ewedu-soup/ | Ewedu, Nigeriaanse soep van jutebladeren |
+| Briouats met amandel | marokkaans | https://tasteofmaroc.com/almond-briouat-recipe/ | Briouats met amandel, Marokkaanse honinggebakjes |
 | Wit brood | nederlands | https://rutgerbakt.nl/brood-recepten/basisrecept-voor-wit-brooddeeg/ | Wit brood, basisrecept |
 | Volkorenbrood | nederlands | https://rutgerbakt.nl/brood-recepten/volkoren-brood-recept/ | Volkorenbrood, basisrecept |
 | Zuurdesemstarter | nederlands | https://rutgerbakt.nl/brood-recepten/how-to-zuurdesemstarter-maken/ | Zuurdesemstarter maken |
@@ -153,3 +153,7 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | 2026-12-27 | https://www.saveur.com/culture/best-food-travel-stories-2026/ | artikel zonder recept |
 | 2026-12-27 | https://www.mycolombianrecipes.com/weekly-dinner-ideas-9/ | verzamelartikel |
 | 2026-12-27 | https://www.themediterraneandish.com/healthy-air-fryer-recipes/ | verzamelartikel |
+| 2026-12-29 | https://www.weekendbakery.com/posts/sugar-plum-sourdough/ | dubbel van Zuurdesembrood met pruimen, kersen en kaneel (Engelse versie) |
+| 2026-12-29 | https://www.africanbites.com/taco-pasta/ | algemeen gerecht, niet Afrikaans of Caribisch |
+| 2026-12-29 | https://www.africanbites.com/roast-cornish-hens/ | algemeen gerecht, niet Afrikaans of Caribisch |
+| 2026-12-29 | https://www.saveur.com/travel/best-hotels-2026/ | artikel zonder recept |

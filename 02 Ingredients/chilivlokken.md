@@ -13,6 +13,7 @@ aliases:
   - chilli flakes
   - chili flakes
   - red pepper flakes
+  - crushed red pepper
 foodex2: A00JB
 ---
 

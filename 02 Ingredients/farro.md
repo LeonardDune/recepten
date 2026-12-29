@@ -19,6 +19,7 @@ Italiaanse naam voor oude tarwesoorten, meestal emmer. Stevige korrel met een no
 
 - [[parelspelt]] (Bron: [[Farro-salade met gegrilde perzik en pecannoten]])
 - [[parelgerst]] (Bron: [[Farro-salade met gegrilde perzik en pecannoten]])
+- quinoa (Bron: [[Linzensoep met farro voor nieuwjaarsdag]])
 
 ## Eigenschappen
 

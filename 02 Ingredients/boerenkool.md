@@ -7,6 +7,8 @@ season: [januari, februari, maart, oktober, november, december]
 smoke_point: 
 origin: 
 foodex2: A00GM
+aliases:
+  - kale
 ---
 
 ## Beschrijving

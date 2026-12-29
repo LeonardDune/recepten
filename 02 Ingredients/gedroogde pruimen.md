@@ -10,6 +10,7 @@ aliases:
   - pruimedanten
   - prunes
   - dried prunes
+  - pruneaux
 foodex2: A01MB
 ---
 
