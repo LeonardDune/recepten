@@ -86,7 +86,7 @@ Ingrediënten worden als `[[wikilinks]]` geschreven zodat ze linken naar notes i
 
 Notities in `05 Kookbasis/` leggen een techniek uit, in eigen woorden en met een regel `**Bron:**`. Ze staan niet tussen de recepten. De weekmenu-app toont ze in het tabblad Recepten, onder de knop "Basis".
 
-- Frontmatter: `title`, `onderwerp` (de groep in de app, zoals `brood`), `volgorde` (nummer binnen de groep), `kort` (één regel voor in de lijst) en `bij` (tags van recepten waar de uitleg onder staat, zoals `course/brood`).
+- Frontmatter: `title`, `onderwerp` (de groep in de app, zoals `brood`), `volgorde` (nummer binnen de groep), `kort` (één regel voor in de lijst) en `bij`: bij welke recepten de uitleg staat. Mogelijk zijn `course/brood`, `method/wokken`, `main/kip` en `ingredient/santen` (de hoofdnaam uit `02 Ingredients/`). Met ` + ` moeten ze allebei kloppen: `method/stoven + main/rund`. De app toont hoogstens vier stukken op deze manier; een `[[verwijzing]]` in het recept zelf komt altijd mee.
 - Opmaak: kopjes met `##`, gewone alinea's en lijstjes met `-`. Verwijs met `[[naam]]` naar een recept of een andere uitleg. Geen tabellen of afbeeldingen, die toont de app niet.
 - Een basisrecept (deeg, room, cake) is geen uitleg maar een gewoon recept, met `course: deeg en basis`, `brood` of `cake en gebak`.
 - Verwijst een recept naar een basisrecept (een portie vlaaideeg), neem de ingrediënten daarvan dan over onder een eigen kopje, zodat de boodschappenlijst klopt. Zet in de bereiding een link naar het basisrecept.
