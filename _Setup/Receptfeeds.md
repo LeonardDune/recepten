@@ -40,7 +40,7 @@ De routine "Recept Monitor" leest dit bestand elke avond. Een site erbij of eraf
 
 ## Archieven
 
-Sites waarvan elke avond een paar oudere recepten meekomen, bovenop de nieuwe recepten en de klassiekers. In de json-bestanden is `soort` dan `archief`. De publicatiedatum telt niet mee. Verwerk ze zoals een gewoon recept: de link komt in `source` te staan, of bij Overgeslagen links, en wordt daarna niet meer opgehaald. Is het archief op, dan komt er vanzelf niets meer. `per dag` is het aantal; `{n}` in het overzicht is het bladzijdenummer; `pad` is het begin van de receptlinks.
+Sites waarvan elke avond een paar oudere recepten meekomen, bovenop de nieuwe recepten en de klassiekers. In de json-bestanden is `soort` dan `archief`. De publicatiedatum telt niet mee. Verwerk ze zoals een gewoon recept: de link komt in `source` te staan, of bij Overgeslagen links, en wordt daarna niet meer opgehaald. Is het archief op, dan komt er vanzelf niets meer. `per dag` is het aantal; `{n}` in het overzicht is het bladzijdenummer, vanaf 1; `pad` is het begin van de receptlinks.
 
 | site | overzicht | pad | per dag | aan | opmerking |
 |---|---|---|---|---|---|

@@ -17,6 +17,7 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -189,20 +190,25 @@ def zoek_link(gerecht, pagina):
 
 
 def archief_links(overzicht, pad):
-    """Receptlinks uit een archief, bladzijde voor bladzijde. {n} is het nummer van de bladzijde."""
+    """Receptlinks uit een archief, bladzijde voor bladzijde. {n} is het nummer van de bladzijde, vanaf 1."""
     gehad = set()
-    for n in range(MAX_BLADEN):
-        if n:
+    for n in range(1, MAX_BLADEN + 1):
+        if n > 1:
             time.sleep(2)
         adres = overzicht.replace("{n}", str(n))
-        _, links, eind = lees_pagina(adres)
+        try:
+            _, links, eind = lees_pagina(adres)
+        except urllib.error.HTTPError as e:
+            if n > 1 and e.code == 404:  # voorbij de laatste bladzijde
+                return
+            raise
         vers = []
         for h in links:
             u = urljoin(eind, h).split("#")[0].split("?")[0]
             if urlsplit(u).hostname == urlsplit(adres).hostname and urlsplit(u).path.startswith(pad) and sleutel(u) not in gehad:
                 gehad.add(sleutel(u))
                 vers.append(u)
-        if not vers and n == 0:
+        if not vers and n == 1:
             raise ValueError("geen recepten op de overzichtspagina")
         if not vers:
             return
