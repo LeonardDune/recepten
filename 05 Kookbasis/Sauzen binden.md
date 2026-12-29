@@ -40,6 +40,10 @@ Kneed even zwaar zachte boter en bloem door elkaar. Klop er kleine stukjes van d
 
 Voor romige sauzen. Haal de pan van het vuur. Roer beetje bij beetje hete saus door de dooier en giet dat terug. Laat daarna niet meer koken, want dan stolt het ei.
 
+## Misgegaan?
+
+Zie [[Geschifte saus en klontjes redden]].
+
 ## Ontbijtkoek
 
 Twee plakken in een pan stoofvlees. Bindt en maakt de saus een beetje zoet.

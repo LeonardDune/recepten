@@ -4,7 +4,6 @@ onderwerp: sauzen
 volgorde: 2
 kort: "Hollandaise, mayonaise en andere ongelukken"
 bij:
-  - ingredient/mayonaise
 date_added: 2026-12-29
 tags:
   - kookbasis
@@ -34,3 +33,5 @@ Zeef de saus of zet er een staafmixer in. Bij een roux helpt het om hete roux me
 - Te zout: maak meer saus met water, room of ongezouten bouillon.
 - Te zuur: een snufje suiker of een klontje boter.
 - Te scherp: kokosmelk, room of yoghurt erdoor.
+
+Is je saus wel glad maar te dun, zie dan [[Sauzen binden]].
