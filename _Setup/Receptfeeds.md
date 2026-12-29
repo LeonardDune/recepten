@@ -23,6 +23,8 @@ De routine "Recept Monitor" leest dit bestand elke avond. Een site erbij of eraf
 | Laylita's Recipes | https://www.laylita.com/recipes/feed/ | ja | Ecuadoriaans en Zuid-Amerikaans; algemene gerechten overslaan |
 | My Colombian Recipes | https://www.mycolombianrecipes.com/feed/ | ja | Colombiaans; feed op 27-12-2026 nog niet getest |
 | Pilar's Chilean Food & Garden | https://www.chileanfoodandgarden.com/feed/ | ja | Chileens; feed op 27-12-2026 nog niet getest |
+| Rutger Bakt | https://rutgerbakt.nl/sitemap-recepten.xml#brood,taart,gebak,cake,koek,friandise,bladerdeeg,basisrecepten,sinterklaas,kerst,oud-en-nieuw,paas | ja | Nederlands; geen feed, daarom de paginalijst met achter # de rubrieken; hartige kerst- en feestgerechten overslaan |
+| Weekend Bakery | https://www.weekendbakery.com/feed/ | ja | brood; staat een recept er in het Nederlands en in het Engels, neem dan alleen het Nederlandse; artikelen overslaan |
 | Culy | https://www.culy.nl/recepten/feed/ | nee | geblokkeerd voor Claude; zelf clippen |
 | BBC Good Food | https://www.bbcgoodfood.com/recipes/feed/atom | nee | geblokkeerd voor Claude; zelf clippen |
 
@@ -52,6 +54,27 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | Meloui | marokkaans | https://tasteofmaroc.com/moroccan-meloui-recipe/ | open |
 | Ewedu | nigeriaans | https://www.myactivekitchen.com/ewedu-soup/ | open |
 | Briouats met amandel | marokkaans | https://tasteofmaroc.com/almond-briouat-recipe/ | open |
+| Wit brood | nederlands | https://rutgerbakt.nl/brood-recepten/basisrecept-voor-wit-brooddeeg/ | open |
+| Volkorenbrood | nederlands | https://rutgerbakt.nl/brood-recepten/volkoren-brood-recept/ | open |
+| Zuurdesemstarter | nederlands | https://rutgerbakt.nl/brood-recepten/how-to-zuurdesemstarter-maken/ | open |
+| Zuurdesembrood | nederlands | https://rutgerbakt.nl/brood-recepten/zuurdesembrood-maken/ | open |
+| Brioche | frans | https://rutgerbakt.nl/brood-recepten/brioche-brood-recept/ | open |
+| Banketbakkersroom | frans | https://rutgerbakt.nl/basisrecepten/how-to-banketbakkersroom/ | open |
+| Soezendeeg | frans | https://rutgerbakt.nl/basisrecepten/how-to-soezendeeg/ | open |
+| Cake, basisrecept | nederlands | https://rutgerbakt.nl/basisrecepten/cake-basisrecept/ | open |
+| Appeltaart | nederlands | https://rutgerbakt.nl/taart-recepten/appeltaart/recept-de-lekkerste-appeltaart/ | open |
+| Slagroomtaart | nederlands | https://rutgerbakt.nl/taart-recepten/slagroomtaart/klassieke-slagroomtaart-recept/ | open |
+| Kruimelvlaai | nederlands | https://rutgerbakt.nl/taart-recepten/vlaai-recepten/kruimelvlaai-recept/ | open |
+| Boterkoek | nederlands | https://rutgerbakt.nl/koek-recepten/recept-de-perfecte-boterkoek/ | open |
+| Zandkoekjes | nederlands | https://rutgerbakt.nl/koek-recepten/zandkoekjes-bakken-recept/ | open |
+| Jan Hagel | nederlands | https://rutgerbakt.nl/koek-recepten/jan-hagel-recept-rutgerbakt-nl/ | open |
+| Sandwichbrood | nederlands | https://www.weekendbakery.com/posts/ons-favoriete-sandwichbrood/ | open |
+| Zuurdesembrood met volkoren | nederlands | https://www.weekendbakery.com/posts/ons-favoriete-tarwe-volkoren-zuurdesembrood/ | open |
+| Krentenbollen | nederlands | https://www.weekendbakery.com/posts/echt-lekkere-krentenbollen-bak-je-zelf/ | open |
+| Croissants | frans | https://www.weekendbakery.com/posts/het-recept-voor-klassieke-franse-croissants/ | open |
+| Snel bladerdeeg | frans | https://www.weekendbakery.com/posts/heb-je-even-zelf-snel-bladerdeeg-maken-doe-je-zo/ | open |
+| Amandelspijs | nederlands | https://www.weekendbakery.com/posts/zelf-amandelspijs-maken-2/ | open |
+| Roze koeken | nederlands | https://www.weekendbakery.com/posts/roze-koeken/ | open |
 
 ## Overgeslagen links
 

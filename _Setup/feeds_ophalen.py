@@ -3,10 +3,13 @@
 Leest _Setup/Receptfeeds.md, bekijkt per site alleen de feed en opent daarna
 alleen receptpagina's die nieuw zijn: niet ouder dan 10 dagen, nog geen bron van
 een recept en niet overgeslagen. Daarnaast de eerste twee open klassiekers.
+Een site zonder feed kan ook: zet dan de paginalijst (sitemap) in de tabel, met
+achter # de rubrieken die meedoen. De publicatiedatum komt dan van de pagina zelf.
 Resultaat: _Setup/Binnengekomen/<naam>.json en overzicht.json.
 """
 import html
 import json
+import os
 import re
 import time
 import urllib.request
@@ -19,7 +22,8 @@ from urllib.parse import urljoin, urlsplit
 ROOT = Path(__file__).resolve().parent.parent
 FEEDS = ROOT / "_Setup" / "Receptfeeds.md"
 UIT = ROOT / "_Setup" / "Binnengekomen"
-DAGEN, MAX_NIEUW, MAX_KLASSIEK = 10, 10, 2
+GEZIEN = ROOT / "_Setup" / "feeds_gezien.json"
+DAGEN, MAX_NIEUW, MAX_KLASSIEK = 10, 10, int(os.environ.get("MAX_KLASSIEK") or 2)
 MAX_BYTES, MAX_TEKST = 8_000_000, 40_000
 AGENT = "ReceptMonitor/1.0 (persoonlijk gebruik)"
 
@@ -73,6 +77,28 @@ def feed_items(xml):
         link = veld(blok, "link").split("?")[0]
         if link.startswith("http"):
             yield {"titel": veld(blok, "title"), "datum": datum, "link": link}
+
+
+def lijst_items(xml, rubrieken, grens, gezien):
+    """Kandidaten uit een sitemap. Die geeft alleen de laatste wijziging, dus elke
+    pagina wordt één keer geopend om te zien wanneer het recept verscheen."""
+    for blok in re.findall(r"<url>.*?</url>", xml, re.S):
+        loc, mod = re.search(r"<loc>\s*(.*?)\s*</loc>", blok, re.S), re.search(r"<lastmod>\s*(\d{4}-\d\d-\d\d)", blok)
+        if not loc or not mod or mod[1] < grens.date().isoformat():
+            continue
+        link = html.unescape(loc[1]).split("?")[0]
+        delen = [d for d in urlsplit(link).path.split("/") if d]
+        if len(delen) < 2 or sleutel(link) in gezien:
+            continue
+        if rubrieken and not any(delen[0].startswith(r) for r in rubrieken):
+            continue
+        yield link
+
+
+def verschenen(bron):
+    m = re.search(r'"datePublished"\s*:\s*"(\d{4}-\d\d-\d\d)', bron) or re.search(
+        r'article:published_time"\s+content="(\d{4}-\d\d-\d\d)', bron)
+    return datetime.fromisoformat(m[1]).replace(tzinfo=timezone.utc) if m else None
 
 
 class Pagina(HTMLParser):
@@ -171,11 +197,27 @@ def main():
 
     grens = datetime.now(timezone.utc) - timedelta(days=DAGEN)
     nieuw = {}
+    gezien = json.loads(GEZIEN.read_text("utf-8")) if GEZIEN.exists() else {}
     for site, feed, aan, opmerking, *_ in tabel(md, ""):
         if aan != "ja":
             continue
         try:
-            items = list(feed_items(haal(feed)[0]))
+            adres, _, rubrieken = feed.partition("#")
+            xml = haal(adres)[0]
+            if "<urlset" in xml[:2000]:
+                for link in list(lijst_items(xml, [r for r in rubrieken.split(",") if r], grens, gezien))[:20]:
+                    if sleutel(link) in klaar:
+                        continue
+                    time.sleep(2)
+                    bron = haal(link)[0]
+                    datum = verschenen(bron)
+                    gezien[sleutel(link)] = datum.date().isoformat() if datum else "onbekend"
+                    if datum and datum >= grens - timedelta(days=1):
+                        titel = re.search(r"<title[^>]*>(.*?)</title>", bron, re.S)
+                        nieuw[sleutel(link)] = {"soort": "feed", "site": site, "opmerking": opmerking,
+                                                "titel": html.unescape(titel[1]).strip() if titel else link, "datum": datum, "link": link}
+                continue
+            items = list(feed_items(xml))
             if not items:
                 raise ValueError("geen items in de feed")
         except Exception as e:
@@ -186,6 +228,9 @@ def main():
                 nieuw[sleutel(i["link"])] = {"soort": "feed", "site": site, "opmerking": opmerking, **i}
 
     werk = sorted(nieuw.values(), key=lambda i: i["datum"])[:max(0, MAX_NIEUW - wacht["feed"])]
+    for i in nieuw.values():
+        if i not in werk:  # past niet meer in deze ronde: de volgende keer opnieuw bekijken
+            gezien.pop(sleutel(i["link"]), None)
     for i in werk:
         i["datum"] = i["datum"].date().isoformat()
     ruimte = MAX_KLASSIEK - wacht["klassieker"]
@@ -213,9 +258,11 @@ def main():
         try:
             bewaar(i, lees_pagina(i["link"])[0])
         except Exception as e:
+            gezien.pop(sleutel(i["link"]), None)
             fouten.append({"site": i.get("site", i.get("gerecht")), "link": i["link"], "fout": str(e)[:200]})
         time.sleep(2)
 
+    GEZIEN.write_text(json.dumps(dict(sorted(gezien.items())), ensure_ascii=False, indent=1), "utf-8")
     overzicht = {
         "opgehaald": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         "bestanden": sorted(f.name for f in UIT.glob("*.json") if f.name != "overzicht.json"),

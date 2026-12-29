@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "17 5,11,17 * * *" # UTC; in Nederland een uur later (zomer: twee). Drie keer, want GitHub start soms uren te laat
   workflow_dispatch:
+    inputs:
+      klassiekers:
+        description: Hoeveel open klassiekers er tegelijk klaar mogen staan
+        default: "2"
   push:
     branches: [main]
     paths:
@@ -25,11 +29,13 @@ jobs:
         with:
           ref: main
       - run: python3 _Setup/feeds_ophalen.py
+        env:
+          MAX_KLASSIEK: ${{ inputs.klassiekers }}
       - name: Opslaan
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A _Setup/Binnengekomen
+          git add -A _Setup/Binnengekomen _Setup/feeds_gezien.json
           git diff --cached --quiet && exit 0
           git commit -m "receptfeeds: nieuwe recepten opgehaald"
           git pull --rebase
