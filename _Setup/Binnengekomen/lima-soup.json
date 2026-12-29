@@ -1,0 +1,97 @@
+{
+ "soort": "klassieker",
+ "gerecht": "Sopa de lima",
+ "keuken": "mexicaans",
+ "link": "https://patijinich.com/lima-soup/",
+ "recept": [
+  {
+   "name": "Lima Soup",
+   "recipeYield": [
+    "6",
+    "6 servings"
+   ],
+   "prepTime": "PT15M",
+   "cookTime": "PT70M",
+   "totalTime": "PT85M",
+   "recipeIngredient": [
+    "5 cloves garlic (unpeeled)",
+    "2  chicken breasts ((about 1 1/2 pounds))",
+    "12 cups water",
+    "1 teaspoon dried oregano",
+    "1/2 teaspoon dried thyme",
+    "3  bay leaves",
+    "3 whole cloves",
+    "2 1/2 teaspoons kosher or coarse sea salt (or more to taste)",
+    "1/4 teaspoon freshly ground black pepper",
+    "2 tablespoons vegetable oil (plus more for frying tortilla strips)",
+    "1/2  red onion (chopped (about 1 cup))",
+    "1  green or yellow bell pepper (stemmed, seeded and chopped)",
+    "1/2 pound ripe tomatoes (chopped)",
+    "1/2 teaspoon kosher or coarse sea salt",
+    "6 to 8  Corn tortillas (cut into 2\"x1/2\" strips)",
+    "1 thinly sliced lima (lemon or lime) (for garnish)",
+    "2 to 3  limas (lemon or lime) (to add right before serving)",
+    "1/2 cup fresh cilantro leaves and upper stems (chopped, for garnish)",
+    "1  habanero chile (finely chopped (optional))"
+   ],
+   "recipeInstructions": [
+    {
+     "@type": "HowToSection",
+     "name": "For the broth:",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "Place the unpeeled garlic cloves under the broiler, or on a pre-heated comal set over medium heat, and roast or char for 10 minutes, flipping a couple times in between, until completely blackened. Set aside.",
+       "name": "Place the unpeeled garlic cloves under the broiler, or on a pre-heated comal set over medium heat, and roast or char for 10 minutes, flipping a couple times in between, until completely blackened. Set aside.",
+       "url": "https://patijinich.com/lima-soup/#wprm-recipe-22666-step-0-0"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Place chicken breasts in a soup pot and cover with 12 cups water. Add the charred garlic cloves, oregano, thyme, bay leaves, whole cloves, salt and pepper, and bring to a simmer over medium heat. Partially cover with a lid and cook for 40 minutes, until the chicken is completely cooked through yet still tender. Remove from the heat. Remove the chicken breasts and once cool enough to handle, shred into fine pieces. Strain the broth into a large bowl, incorporate the shredded chicken, and reserve.",
+       "name": "Place chicken breasts in a soup pot and cover with 12 cups water. Add the charred garlic cloves, oregano, thyme, bay leaves, whole cloves, salt and pepper, and bring to a simmer over medium heat. Partially cover with a lid and cook for 40 minutes, until the chicken is completely cooked through yet still tender. Remove from the heat. Remove the chicken breasts and once cool enough to handle, shred into fine pieces. Strain the broth into a large bowl, incorporate the shredded chicken, and reserve.",
+       "url": "https://patijinich.com/lima-soup/#wprm-recipe-22666-step-0-1"
+      }
+     ]
+    },
+    {
+     "@type": "HowToSection",
+     "name": "For the sofrito:",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "Rinse and dry the soup pot. Heat the oil over medium-high heat. Once hot, add the onion, bell pepper, tomato and 1/2 teaspoon salt. Cook, stirring often, for about 10 minutes until the vegetables are completely cooked through and practically mashed and mushy.",
+       "name": "Rinse and dry the soup pot. Heat the oil over medium-high heat. Once hot, add the onion, bell pepper, tomato and 1/2 teaspoon salt. Cook, stirring often, for about 10 minutes until the vegetables are completely cooked through and practically mashed and mushy.",
+       "url": "https://patijinich.com/lima-soup/#wprm-recipe-22666-step-1-0"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Pour the reserved chicken broth and shredded chicken into the pot with the sofrito, bring back to a simmer, and cook partially covered for 8 to 10 minutes, until all the flavors have come together.",
+       "name": "Pour the reserved chicken broth and shredded chicken into the pot with the sofrito, bring back to a simmer, and cook partially covered for 8 to 10 minutes, until all the flavors have come together.",
+       "url": "https://patijinich.com/lima-soup/#wprm-recipe-22666-step-1-1"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Heat about 1/4\" of oil in a deep skillet or casserole and set over medium heat. Once hot, working in batches, flash fry the corn tortilla strips for 10 to 15 seconds until lightly golden, and remove with a slotted spoon or spider. Place on a plate covered with paper towels, drain and lightly season with salt. Alternatively, you spread the tortilla strips on a baking sheet and bake at 275 degrees Fahrenheit for 10 to 15 minutes, flipping once in between.",
+       "name": "Heat about 1/4\" of oil in a deep skillet or casserole and set over medium heat. Once hot, working in batches, flash fry the corn tortilla strips for 10 to 15 seconds until lightly golden, and remove with a slotted spoon or spider. Place on a plate covered with paper towels, drain and lightly season with salt. Alternatively, you spread the tortilla strips on a baking sheet and bake at 275 degrees Fahrenheit for 10 to 15 minutes, flipping once in between.",
+       "url": "https://patijinich.com/lima-soup/#wprm-recipe-22666-step-1-2"
+      }
+     ]
+    },
+    {
+     "@type": "HowToSection",
+     "name": "To serve:",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "Ladle the soup into bowls and add a couple very thin slices of lima. Top with tortilla strips, and give everyone a half a lima to squeeze into their soup right before they eat it. Additionally, you may set out chopped cilantro and habanero for everyone to garnish as they please.",
+       "name": "Ladle the soup into bowls and add a couple very thin slices of lima. Top with tortilla strips, and give everyone a half a lima to squeeze into their soup right before they eat it. Additionally, you may set out chopped cilantro and habanero for everyone to garnish as they please.",
+       "url": "https://patijinich.com/lima-soup/#wprm-recipe-22666-step-2-0"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tekst": "Lima Soup - Pati Jinich\nAdd flavor to your inbox.\nSkip to content\nEN • ESP\nENGLISH • ESPAÑOL\nPopular search topics:\nRecipes\nVideos\nPati's Mexican Table\nCookbooks\nPoultry\nSeafood\nEnchiladas\nSauces\nNews\nAvocados\nEvents\n#MustEat\nMeat\ntomatolimetortilla\nLima Soup\nLima Soup\nSopa de Lima\nPrint\nShare\nShare on Twitter\nShare on Facebook\nShare via text\nRecipe Yield\n6 servings\nCooking time\n1 hour 25 minutes\nRate this recipe\n4.25 from 8 votes\nIngredients\nFor the broth:\n5 cloves garlic unpeeled\n2 chicken breasts (about 1 1/2 pounds)\n12 cups water\n1 teaspoon dried oregano\n1/2 teaspoon dried thyme\n3 bay leaves\n3 whole cloves\n2 1/2 teaspoons kosher or coarse sea salt or more to taste\n1/4 teaspoon freshly ground black pepper\nFor the sofrito:\n2 tablespoons vegetable oil plus more for frying tortilla strips\n1/2 red onion chopped (about 1 cup)\n1 green or yellow bell pepper stemmed, seeded and chopped\n1/2 pound ripe tomatoes chopped\n1/2 teaspoon kosher or coarse sea salt\nTo serve:\n6 to 8 Corn tortillas cut into 2\"x1/2\" strips\n1 thinly sliced lima (lemon or lime) for garnish\n2 to 3 limas (lemon or lime) to add right before serving\n1/2 cup fresh cilantro leaves and upper stems chopped, for garnish\n1 habanero chile finely chopped (optional)\nTo Prepare\nFor the broth:\nPlace the unpeeled garlic cloves under the broiler, or on a pre-heated comal set over medium heat, and roast or char for 10 minutes, flipping a couple times in between, until completely blackened. Set aside.\nPlace chicken breasts in a soup pot and cover with 12 cups water. Add the charred garlic cloves, oregano, thyme, bay leaves, whole cloves, salt and pepper, and bring to a simmer over medium heat. Partially cover with a lid and cook for 40 minutes, until the chicken is completely cooked through yet still tender. Remove from the heat. Remove the chicken breasts and once cool enough to handle, shred into fine pieces. Strain the broth into a large bowl, incorporate the shredded chicken, and reserve.\nFor the sofrito:\nRinse and dry the soup pot. Heat the oil over medium-high heat. Once hot, add the onion, bell pepper, tomato and 1/2 teaspoon salt. Cook, stirring often, for about 10 minutes until the vegetables are completely cooked through and practically mashed and mushy.\nPour the reserved chicken broth and shredded chicken into the pot with the sofrito, bring back to a simmer, and cook partially covered for 8 to 10 minutes, until all the flavors have come together.\nHeat about 1/4\" of oil in a deep skillet or casserole and set over medium heat. Once hot, working in batches, flash fry the corn tortilla strips for 10 to 15 seconds until lightly golden, and remove with a slotted spoon or spider. Place on a plate covered with paper towels, drain and lightly season with salt. Alternatively, you spread the tortilla strips on a baking sheet and bake at 275 degrees Fahrenheit for 10 to 15 minutes, flipping once in between.\nTo serve:\nLadle the soup into bowls and add a couple very thin slices of lima. Top with tortilla strips, and give everyone a half a lima to squeeze into their soup right before they eat it. Additionally, you may set out chopped cilantro and habanero for everyone to garnish as they please.\nRecommended Products for: Lima Soup\nBaking Sheet Pan Set\nHongbake\nCast Iron 10 Inch Round Comal\nAlpine Cuisine\nHard Anodized Nonstick Cookware Set 17 Piece\nT-fal\n9-Inch Locking Cooking Tongs\nOXO\nRelated Content\nRecipes\nCeviche Tostadas Puerto Vallarta\nRecipes•\nBeachside Snapper\nBeachside Snapper Beachside Snapper recipe from Pati's Mexican Table Season 9, Episode 8 \"Super Sonoran\" 4 1/2 to 5 pounds…\nRecipes•\nDirty Rice with Clams\nDirty Rice with Clams Dirty Rice with Clams recipe from Pati's Mexican Table Season 9, Episode 8 \"Super Sonoran\" 5…\nRecipes•\nSalsa Bandera with Jicama and Pineapple\nSalsa Bandera with Jicama and Pineapple Salsa Bandera with Jicama and Pineapple recipe from Pati's Mexican Table Season 9, Episode…\nRecipes•\nMango, Tomato, Tomatillo, Basil and Jalapeño Salad\nMango, Tomato, Tomatillo, Basil and Jalapeño Salad Mango, Tomato, Tomatillo, Basil and Jalapeño Salad recipe from Pati’s Mexican Table Season…\nTrending in recipes\nTres Leches Cake\n42 minutes Cooking\nPozole: Try It Green!\n3 hours 35 minutes Cooking\nPati's Mexican Table • S2:E1\nMexican Wedding Cookies\n30 minutes Cooking\nPati's Mexican Table • S4:E5\nChicken in Green Salsa Tamales\n1 hour 20 minutes Cooking\nComments\n38comments inLima Soup\nBill in Washington (Limaless in Seattle)\nDec 07\nHola Pati\nLove your show!!\nFinding Limas has been tricky. They seem to be seasonal and only in certain regions. My friends in the San Fernando Valley just found them at Vallarta, the local grocery chain, and send me some by UPS. The produce manager said they get them this time of year.\nLooking forward to trying the recipe!!\nReply\nPati Jinich\nDec 25\nOh my God, so happy that you were able to get some, you are going to love this soup!\nReply\nSarah Arends\nJul 05\nWhat do you think about using chicken stock or chicken broth instead of water? Would that make it taste too chicken-y?\nReply\nPati Jinich\nJul 14\nNot at all, go for it!\nReply\nAnonymous\nJul 05\nPati, for the Lima soup, try chicken thighs instead of breasts. IMO they are more flavorful. They used to be cheaper too, but not so much anymore as people are onto what a good substitute they are.\nReply\nPati Jinich\nJul 14\nThanks for the tip, will try next time!\nReply\nSuzanne\nAug 05\nHi Pati, I’m very curious about the cross between a lemon and lime. What is its actual spelling or the Latin name of Lima. On your show today (NHpbs) and I did read the recipe you said either or for a “lima” . But, your show showed across that you said that it is sweeter than a lime or a lemon on your show. Please explain more on this citrus fruit and where can you buy them. Thank you\nReply\nPati Jinich\nAug 20\nHola Suzanne, Limas are a completely different citrus and you are going to love them. Check out my upcoming season from Yucatan premiering on September 15 and your will learn a lot about limas and how to cook with them 😉\nReply\nMary Kay Meintel\nAug 14\nAre limas different from limonas?\nReply\nPati Jinich\nAug 19\nYes, limones are the just limes in Spanish and limas are a sweet hybrid between limes and oranges 😉\nReply\nLaVonne\nJan 18\nI love this soup, so refreshing.\nReply\nPati Jinich\nJan 28\nYay!\nReply\nRay\nJan 14\nSuper great recipe, takes the boring out of eating\nReply\nPati Jinich\nJan 29\nGlad you like it Ray!\nReply\nAnniegirl\nFeb 03\nwow…just made this soup, was very delicious and easy to make. Thank you Patt! I’ve been a fan for years and just received your new book at Christmas\nLook forward to making more delicious food.\nReply\nPati Jinich\nFeb 07\nSo glad you got the new book Annie, yay! Un abrazo 😉\nReply\nLinda\nDec 01\nHi Pati,\nLove this soup. Was looking to do something with leftover turkey. Work out well. Keep the recipes coming. My belly is happy. Take care ❤️🙏\nReply\nPati Jinich\nDec 28\nGreat idea for leftover Turkey, yum!\nReply\nKim Thomas\nSep 06\nJust made this for me n my husband. We cook a lot, we really thought broth would be bland, but it was fabulous . Thank you so much for sharing. Make lots of your dishes . Watch all of your shows.\nJeff n Kim\nReply\nPati Jinich\nOct 03\nThanks so much Jeff and Kim, so glad you guys enjoyed the Sopa the Lima 🙂\nReply\nJeanie Langham\nMay 16\nWatched again your show on Sopa de Lima, which we enjoyed so much. I do wish you could print the names in Spanish for us as we don’t always understand how to spell. And, the Colonial Yucatan city you visited in that show we couldn’t understand so we could look it up. We always enjoy your show and the music ‘La Mer’ ~ any way you could translate for us? You do a great job! Also, I looked up Ensuputo and asked my Philapine (I always spell wrong) and she hadn’t heard of it.\nI look forward to making this soup and Lomitos.\nJeanie in the mtns of Arizona\nReply\nPati Jinich\nMay 23\nHola Jeanie, thanks so much for your suggestions, I’ll definitely pass them on to my team. The show’s musical theme is called “Dame” which translates to “Give me” and it goes:\nDame, dame,\nDame tu chocolate,\nDame, dame,\nDame tu piloncillo,\nDame, dame,\nDame cafe caliente,\nDame, dame,\nDame tu corazon…\nAnd in English:\nGive me, give me\nGive me your chocolate\nGive me, give me\nGive me your piloncillo\nGive me, give me\nGive me hot coffee\nGive me, give me\nGive me your heart…\nReply\nTheresa Rodriguez\nMar 15\nI made this soup this week! The flavors were so warm and complex. Had scoured scoured grocery stores for months looking for limas and was finally clued in that they are called “sweet limes” in the States. Found them at Central Market in Houston. The flavor (to me) was closer to a delicate, faint orange than lemon or lime. Very unique.\nReply\nPati Jinich\nMar 19\nOh I’m so glad you found some and enjoyed them…they are unique, Theresa.\nReply\nJohn and Kim Mills\nJul 17\nReally enjoyed this episode. My wife and I are excited about this adventure.\nReply\nPati\nJul 17\nOh thank you so much John and Kim! I hope you enjoy the soup 🙂\nReply\nMary Lou\nFeb 01\nWhere can I find limas in south Texas? I’m hooked and want more!\nReply\nPati\nFeb 02\nOh try your local latin or international super market…or some places sell them online like Melissa’s Produce.\nReply\nMaria L\nOct 14\nesta sopa se ve deliciosa, la hare gracias Pati.\nReply\nPati\nOct 20\nGracias Maria!\nReply\nAnonymous\nJul 14\nHow do I prepare this for a small family serving for 4 people instead of 6\nReply\nPati\nJul 14\nYou can either reduce the amount of ingredients by a third, or enjoy the leftovers tomorrow…if there are any.\nReply\nMaria del Rosario Reyna Martinson\nApr 08\nPati:\nI love your show and recipes! I researched limas and found that using key limes or better yet, (for those of us far away from Florida), half lime and half lemon juices make an amazing substitution.\nReply\nPati\nApr 10\nYes that is a great substitute too!\nReply\nCathy\nOct 10\nI have key lime and lemon juices. How much should I use?\nReply\nPati\nOct 12\nI use about half a lima per bowl.\nReply\nFran s.\nFeb 11\nWhere can I get limas?\nReply\nPati\nFeb 20\nFran, you can try online…try Melissa’s. Also ask your grocer so they may start sourcing for you! Or try international, Asian or latino stores. If you can’t find a lima, you can use lemon or lime. ​\nReply\n4.25 from 8 votes (8 ratings without comment)\nLeave a Reply Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\nRate This Recipe\nRecipe Ratings without Comment\nSomething went wrong. Please try again.",
+ "ingekort": false
+}
