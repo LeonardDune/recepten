@@ -17,7 +17,7 @@ Mexicaanse verse kaas in strengen, vergelijkbaar met mozzarella. Smelt goed.
 
 ## Vervangers
 
-- [[monterey jack-kaas]] (Bron: [[Carne Asada Vampiro Taco's]])
+- [[monterey jack]] (Bron: [[Carne Asada Vampiro Taco's]])
 
 ## Eigenschappen
 

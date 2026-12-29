@@ -69,7 +69,7 @@ tags:
 
 **Taco's**
 - 8 [[maïstortilla|maïstortilla's]]
-- 480 ml geraspte [[oaxaca-kaas|Oaxaca-]] of [[monterey jack-kaas|Monterey Jack-kaas]]
+- 480 ml geraspte [[oaxaca-kaas|Oaxaca-]] of [[monterey jack|Monterey Jack-kaas]]
 - gehakte [[koriander]], als topping
 - fijngesneden [[witte ui]], als topping
 

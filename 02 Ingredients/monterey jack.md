@@ -2,10 +2,14 @@
 title: monterey jack
 tags:
   - ingredient
-category: 
+category: zuivel
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - monterey jack-kaas
+  - monterey jack kaas
+  - monterey jack cheese
 foodex2: A02QE
 ---
 
