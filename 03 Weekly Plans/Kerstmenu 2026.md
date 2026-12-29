@@ -19,9 +19,9 @@ personen: 6
 **Bijgerecht:** [[Sperziebonen met Gele Paprika, Tomaten en Rode Peper]]
 **Bijgerecht:** [[Gebakken Jonge Erwtjes met Olijfolie en Prosciutto uit Florence]]
 
-**Beoordeling Rundvlees Gestoofd met Rode Wijn en Groente:** _/5  
-**Beoordeling Auberginesaus met Tomaten en Rode Peper:** _/5  
-**Beoordeling Sperziebonen met Gele Paprika, Tomaten en Rode Peper:** _/5  
+**Beoordeling Rundvlees Gestoofd met Rode Wijn en Groente:** 5/5  
+**Beoordeling Auberginesaus met Tomaten en Rode Peper:** 4/5  
+**Beoordeling Sperziebonen met Gele Paprika, Tomaten en Rode Peper:** 4/5  
 **Beoordeling Gebakken Jonge Erwtjes met Olijfolie en Prosciutto uit Florence:** _/5  
 
 ---

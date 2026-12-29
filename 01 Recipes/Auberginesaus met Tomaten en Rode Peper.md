@@ -11,8 +11,8 @@ time_prep: 15 min
 time_cook: 40 min
 time_total: 55 min
 time_estimated: true
-rating:
-tried: false
+rating: 4
+tried: true
 tags:
   - recipe
   - cuisine/italiaans
