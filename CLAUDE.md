@@ -121,6 +121,7 @@ Elke avond haalt de routine "Recept Monitor" nieuwe recepten op van de sites in 
 - Commitbericht bij nieuwe recepten, ook buiten de routine: `recept: ` en dan alle titels met een komma ertussen, het laatst gemaakte recept achteraan.
 - De routine opent zelf geen websites, want daar vraagt een cloudtaak toestemming voor. De GitHub Action `.github/workflows/receptfeeds.yml` draait `_Setup/feeds_ophalen.py` drie keer per dag, om 06:17, 12:17 en 18:17 (zomertijd: een uur later). Drie keer, omdat GitHub geplande runs soms uren te laat start. Die bekijkt de feeds en haalt alleen receptpagina's op die nog niet in de vault staan.
 - Een site zonder feed: zet de paginalijst (sitemap) in de tabel, met achter `#` de rubrieken die meedoen. `#eigen` achter een feed: alleen links naar die site zelf. `#slugs=/pad/` achter een overzichtspagina: de recepten uit de gegevens op die pagina. `_Setup/feeds_gezien.json` onthoudt welke pagina's al bekeken zijn.
+- Een archief dat elke dag een paar oudere recepten levert, los van de datum: tabel `## Archieven` in `_Setup/Receptfeeds.md`, met het aantal per dag.
 - Opgehaalde pagina's staan in `_Setup/Binnengekomen/`, met `overzicht.json` erbij. De routine verwijdert een bestand zodra het verwerkt of overgeslagen is.
 
 ## Laptop Sync: Obsidian Git

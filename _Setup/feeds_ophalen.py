@@ -8,6 +8,8 @@ achter # de rubrieken die meedoen. De publicatiedatum komt dan van de pagina zel
 Achter een feed betekent #eigen: alleen links naar de site zelf. Achter een
 overzichtspagina betekent #slugs=/gerechten/: haal de recepten uit de gegevens op
 die pagina en open ze onder dat pad.
+Onder "## Archieven" staan sites waarvan elke dag een paar oudere recepten meekomen,
+los van de datum, tot het archief op is.
 Resultaat: _Setup/Binnengekomen/<naam>.json en overzicht.json.
 """
 import html
@@ -27,6 +29,7 @@ FEEDS = ROOT / "_Setup" / "Receptfeeds.md"
 UIT = ROOT / "_Setup" / "Binnengekomen"
 GEZIEN = ROOT / "_Setup" / "feeds_gezien.json"
 DAGEN, MAX_NIEUW, MAX_KLASSIEK = 10, 10, int(os.environ.get("MAX_KLASSIEK") or 2)
+MAX_BLADEN = 40
 MAX_BYTES, MAX_TEKST = 8_000_000, 40_000
 AGENT = "ReceptMonitor/1.0 (persoonlijk gebruik)"
 
@@ -185,6 +188,29 @@ def zoek_link(gerecht, pagina):
     return min(raak, key=len) if woorden and raak else None
 
 
+def archief_links(overzicht, pad):
+    """Receptlinks uit een archief, bladzijde voor bladzijde. {n} is het nummer van de bladzijde."""
+    gehad = set()
+    for n in range(MAX_BLADEN):
+        if n:
+            time.sleep(2)
+        adres = overzicht.replace("{n}", str(n))
+        _, links, eind = lees_pagina(adres)
+        vers = []
+        for h in links:
+            u = urljoin(eind, h).split("#")[0].split("?")[0]
+            if urlsplit(u).hostname == urlsplit(adres).hostname and urlsplit(u).path.startswith(pad) and sleutel(u) not in gehad:
+                gehad.add(sleutel(u))
+                vers.append(u)
+        if not vers and n == 0:
+            raise ValueError("geen recepten op de overzichtspagina")
+        if not vers:
+            return
+        yield from vers
+        if "{n}" not in overzicht:
+            return
+
+
 def bewaar(item, inhoud):
     naam = re.sub(r"[^a-z0-9-]+", "-", urlsplit(item["link"]).path.rstrip("/").split("/")[-1].lower()).strip("-")
     (UIT / f"{naam or 'recept'}.json").write_text(
@@ -203,7 +229,8 @@ def main():
         if sleutel(oud["link"]) in klaar:
             f.unlink()
             continue
-        wacht[oud["soort"]] += 1
+        soort = f'archief {oud["site"]}' if oud["soort"] == "archief" else oud["soort"]
+        wacht[soort] = wacht.get(soort, 0) + 1
         klaar.add(sleutel(oud["link"]))
 
     grens = datetime.now(timezone.utc) - timedelta(days=DAGEN)
@@ -271,6 +298,22 @@ def main():
             continue
         ruimte -= 1
         werk.append({"soort": "klassieker", "gerecht": gerecht, "keuken": keuken, "link": link})
+
+    for site, overzicht, pad, per_dag, aan, opmerking, *_ in tabel(md, "## Archieven"):
+        ruimte = int(per_dag) - wacht.get(f"archief {site}", 0)
+        if aan != "ja" or ruimte <= 0:
+            continue
+        try:
+            for link in archief_links(overzicht, pad):
+                if sleutel(link) in klaar:
+                    continue
+                klaar.add(sleutel(link))
+                werk.append({"soort": "archief", "site": site, "opmerking": opmerking, "link": link})
+                ruimte -= 1
+                if ruimte <= 0:
+                    break
+        except Exception as e:
+            fouten.append({"site": site, "link": overzicht, "fout": str(e)[:200]})
 
     for i in werk:
         try:

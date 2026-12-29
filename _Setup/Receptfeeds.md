@@ -32,11 +32,19 @@ De routine "Recept Monitor" leest dit bestand elke avond. Een site erbij of eraf
 
 ## Regels
 
-- Alleen items van de laatste 10 dagen (publicatiedatum in de feed).
+- Uit de feeds alleen items van de laatste 10 dagen (publicatiedatum in de feed). Dit geldt niet voor Archieven en Klassiekers.
 - Alleen een pagina met één recept. Artikelen, lijstjes en productkeuzes: overslaan.
 - Hoogstens 10 recepten per keer, de oudste eerst. De rest komt de volgende avond.
 - Gebruik voor `cuisine` een naam die de weekmenu-app kent, zoals marokkaans, nigeriaans, ghanees, senegalees, keniaans, ethiopisch, tunesisch, zuid-afrikaans, ecuadoriaans, colombiaans, chileens, peruaans, argentijns, braziliaans, venezolaans, cubaans, puerto ricaans, spaans, turks, grieks. Past er niets, gebruik dan afrikaans, caraibisch of mediterraans.
 - Een link die hieronder staat of al `source` is van een recept, wordt niet opnieuw gelezen.
+
+## Archieven
+
+Sites waarvan elke avond een paar oudere recepten meekomen, bovenop de nieuwe recepten en de klassiekers. In de json-bestanden is `soort` dan `archief`. De publicatiedatum telt niet mee. Verwerk ze zoals een gewoon recept: de link komt in `source` te staan, of bij Overgeslagen links, en wordt daarna niet meer opgehaald. Is het archief op, dan komt er vanzelf niets meer. `per dag` is het aantal; `{n}` in het overzicht is het bladzijdenummer; `pad` is het begin van de receptlinks.
+
+| site | overzicht | pad | per dag | aan | opmerking |
+|---|---|---|---|---|---|
+| Koken met Van Boven, VPRO | https://www.vpro.nl/koken-met-van-boven/artikelen/contenttype/recept?page={n} | /koken-met-van-boven/artikelen/recept- | 2 | ja | Yvette van Boven en gasten; bron noemen als Koken met Van Boven, VPRO; ontbreken tijd of personen, schat ze en zet dat in de notities |
 
 ## Klassiekers
 
