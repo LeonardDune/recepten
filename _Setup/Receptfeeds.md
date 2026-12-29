@@ -110,6 +110,9 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | Fruit-amandelclafoutis | frans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-fruit-amandelclafoutis | open |
 | Chili met chocolade | mexicaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-chili-met-chocolade | open |
 | Broodpuddingtaart | nederlands | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-broodpuddingtaart | open |
+| Achiote marinade | mexicaans | zoek op https://patijinich.com/tacos-al-pastor/ | open |
+| Birria jalisco | mexicaans | zoek op https://patijinich.com/birriadillas/ | open |
+| Creamy slaw | mexicaans | zoek op https://patijinich.com/cali-baja-fish-tacos/ | open |
 
 ## Overgeslagen links
 
