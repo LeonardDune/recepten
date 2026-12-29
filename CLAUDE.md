@@ -12,6 +12,7 @@ Obsidian vault voor een "Karpathy-style" Second Brain voor recepten en ingredië
 01 Recipes/       ← alle recepten als Markdown notes
 02 Ingredients/   ← atomische notes per ingrediënt
 04 Templates/     ← Obsidian core-template bestanden
+05 Kookbasis/     ← uitleg over technieken, zoals brood bakken
 _Setup/           ← importbestanden (Web Clipper JSON) en Receptfeeds.md
 00 Dashboard.md   ← Dataview overzicht
 ```
@@ -81,6 +82,15 @@ Ingrediënten worden als `[[wikilinks]]` geschreven zodat ze linken naar notes i
 
 **Engelstalige recepten:** vertaal alles naar het Nederlands: titel, ingrediënten, bereiding en notities. Bewaar de Engelse naam van een ingrediënt als synoniem in de ingrediëntnotitie, als hij daar nog niet staat. Zet de oorspronkelijke titel van het recept altijd letterlijk in `aliases` van het recept; de weekmenu-app zoekt daar ook op. Reken maten om met `_Setup/Maten omrekenen.md` en kijk eerst of het recept Amerikaans of Brits is.
 
+## Kookbasis
+
+Notities in `05 Kookbasis/` leggen een techniek uit, in eigen woorden en met een regel `**Bron:**`. Ze staan niet tussen de recepten. De weekmenu-app toont ze in het tabblad Recepten, onder de knop "Basis".
+
+- Frontmatter: `title`, `onderwerp` (de groep in de app, zoals `brood`), `volgorde` (nummer binnen de groep), `kort` (één regel voor in de lijst) en `bij` (tags van recepten waar de uitleg onder staat, zoals `course/brood`).
+- Opmaak: kopjes met `##`, gewone alinea's en lijstjes met `-`. Verwijs met `[[naam]]` naar een recept of een andere uitleg. Geen tabellen of afbeeldingen, die toont de app niet.
+- Een basisrecept (deeg, room, cake) is geen uitleg maar een gewoon recept, met `course: deeg en basis`, `brood` of `cake en gebak`.
+- Verwijst een recept naar een basisrecept (een portie vlaaideeg), neem de ingrediënten daarvan dan over onder een eigen kopje, zodat de boodschappenlijst klopt. Zet in de bereiding een link naar het basisrecept.
+
 ## Dataview Queries
 
 Het `00 Dashboard.md` vereist de [Dataview](https://github.com/blacksmithgu/obsidian-dataview) community plugin. Ingrediënt-notes gebruiken ook Dataview voor backlink-overzichten.
@@ -110,6 +120,7 @@ Elke avond haalt de routine "Recept Monitor" nieuwe recepten op van de sites in 
 - Overgeslagen links staan onderaan datzelfde bestand.
 - Commitbericht bij nieuwe recepten, ook buiten de routine: `recept: ` en dan alle titels met een komma ertussen, het laatst gemaakte recept achteraan.
 - De routine opent zelf geen websites, want daar vraagt een cloudtaak toestemming voor. De GitHub Action `.github/workflows/receptfeeds.yml` draait `_Setup/feeds_ophalen.py` drie keer per dag, om 06:17, 12:17 en 18:17 (zomertijd: een uur later). Drie keer, omdat GitHub geplande runs soms uren te laat start. Die bekijkt de feeds en haalt alleen receptpagina's op die nog niet in de vault staan.
+- Een site zonder feed: zet de paginalijst (sitemap) in de tabel, met achter `#` de rubrieken die meedoen. `_Setup/feeds_gezien.json` onthoudt welke pagina's al bekeken zijn.
 - Opgehaalde pagina's staan in `_Setup/Binnengekomen/`, met `overzicht.json` erbij. De routine verwijdert een bestand zodra het verwerkt of overgeslagen is.
 
 ## Laptop Sync: Obsidian Git

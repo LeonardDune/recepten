@@ -54,30 +54,30 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | Meloui | marokkaans | https://tasteofmaroc.com/moroccan-meloui-recipe/ | open |
 | Ewedu | nigeriaans | https://www.myactivekitchen.com/ewedu-soup/ | open |
 | Briouats met amandel | marokkaans | https://tasteofmaroc.com/almond-briouat-recipe/ | open |
-| Wit brood | nederlands | https://rutgerbakt.nl/brood-recepten/basisrecept-voor-wit-brooddeeg/ | open |
-| Volkorenbrood | nederlands | https://rutgerbakt.nl/brood-recepten/volkoren-brood-recept/ | open |
-| Zuurdesemstarter | nederlands | https://rutgerbakt.nl/brood-recepten/how-to-zuurdesemstarter-maken/ | open |
-| Zuurdesembrood | nederlands | https://rutgerbakt.nl/brood-recepten/zuurdesembrood-maken/ | open |
-| Brioche | frans | https://rutgerbakt.nl/brood-recepten/brioche-brood-recept/ | open |
-| Banketbakkersroom | frans | https://rutgerbakt.nl/basisrecepten/how-to-banketbakkersroom/ | open |
-| Soezendeeg | frans | https://rutgerbakt.nl/basisrecepten/how-to-soezendeeg/ | open |
-| Cake, basisrecept | nederlands | https://rutgerbakt.nl/basisrecepten/cake-basisrecept/ | open |
-| Appeltaart | nederlands | https://rutgerbakt.nl/taart-recepten/appeltaart/recept-de-lekkerste-appeltaart/ | open |
-| Biscuit | nederlands | zoek op https://rutgerbakt.nl/taart-recepten/slagroomtaart/klassieke-slagroomtaart-recept/ | open |
-| Trempeersiroop | nederlands | zoek op https://rutgerbakt.nl/taart-recepten/slagroomtaart/klassieke-slagroomtaart-recept/ | open |
-| Vlaaideeg | nederlands | zoek op https://rutgerbakt.nl/taart-recepten/vlaai-recepten/kruimelvlaai-recept/ | open |
-| Slagroomtaart | nederlands | https://rutgerbakt.nl/taart-recepten/slagroomtaart/klassieke-slagroomtaart-recept/ | open |
-| Kruimelvlaai | nederlands | https://rutgerbakt.nl/taart-recepten/vlaai-recepten/kruimelvlaai-recept/ | open |
-| Boterkoek | nederlands | https://rutgerbakt.nl/koek-recepten/recept-de-perfecte-boterkoek/ | open |
-| Zandkoekjes | nederlands | https://rutgerbakt.nl/koek-recepten/zandkoekjes-bakken-recept/ | open |
-| Jan Hagel | nederlands | https://rutgerbakt.nl/koek-recepten/jan-hagel-recept-rutgerbakt-nl/ | open |
-| Sandwichbrood | nederlands | https://www.weekendbakery.com/posts/ons-favoriete-sandwichbrood/ | open |
-| Zuurdesembrood met volkoren | nederlands | https://www.weekendbakery.com/posts/ons-favoriete-tarwe-volkoren-zuurdesembrood/ | open |
-| Krentenbollen | nederlands | https://www.weekendbakery.com/posts/echt-lekkere-krentenbollen-bak-je-zelf/ | open |
-| Croissants | frans | https://www.weekendbakery.com/posts/het-recept-voor-klassieke-franse-croissants/ | open |
-| Snel bladerdeeg | frans | https://www.weekendbakery.com/posts/heb-je-even-zelf-snel-bladerdeeg-maken-doe-je-zo/ | open |
-| Amandelspijs | nederlands | https://www.weekendbakery.com/posts/zelf-amandelspijs-maken-2/ | open |
-| Roze koeken | nederlands | https://www.weekendbakery.com/posts/roze-koeken/ | open |
+| Wit brood | nederlands | https://rutgerbakt.nl/brood-recepten/basisrecept-voor-wit-brooddeeg/ | Wit brood, basisrecept |
+| Volkorenbrood | nederlands | https://rutgerbakt.nl/brood-recepten/volkoren-brood-recept/ | Volkorenbrood, basisrecept |
+| Zuurdesemstarter | nederlands | https://rutgerbakt.nl/brood-recepten/how-to-zuurdesemstarter-maken/ | Zuurdesemstarter maken |
+| Zuurdesembrood | nederlands | https://rutgerbakt.nl/brood-recepten/zuurdesembrood-maken/ | Zuurdesembrood, basisrecept |
+| Brioche | frans | https://rutgerbakt.nl/brood-recepten/brioche-brood-recept/ | Brioche, basisrecept |
+| Banketbakkersroom | frans | https://rutgerbakt.nl/basisrecepten/how-to-banketbakkersroom/ | Banketbakkersroom, basisrecept |
+| Soezendeeg | frans | https://rutgerbakt.nl/basisrecepten/how-to-soezendeeg/ | Soezendeeg, basisrecept |
+| Cake, basisrecept | nederlands | https://rutgerbakt.nl/basisrecepten/cake-basisrecept/ | Cake, basisrecept |
+| Appeltaart | nederlands | https://rutgerbakt.nl/taart-recepten/appeltaart/recept-de-lekkerste-appeltaart/ | Appeltaart met amandelspijs |
+| Biscuit | nederlands | zoek op https://rutgerbakt.nl/taart-recepten/slagroomtaart/klassieke-slagroomtaart-recept/ | Biscuit, basisrecept |
+| Trempeersiroop | nederlands | zoek op https://rutgerbakt.nl/taart-recepten/slagroomtaart/klassieke-slagroomtaart-recept/ | Trempeersiroop, basisrecept |
+| Vlaaideeg | nederlands | zoek op https://rutgerbakt.nl/taart-recepten/vlaai-recepten/kruimelvlaai-recept/ | Vlaaideeg, basisrecept |
+| Slagroomtaart | nederlands | https://rutgerbakt.nl/taart-recepten/slagroomtaart/klassieke-slagroomtaart-recept/ | Klassieke slagroomtaart |
+| Kruimelvlaai | nederlands | https://rutgerbakt.nl/taart-recepten/vlaai-recepten/kruimelvlaai-recept/ | Kruimelvlaai |
+| Boterkoek | nederlands | https://rutgerbakt.nl/koek-recepten/recept-de-perfecte-boterkoek/ | Boterkoek |
+| Zandkoekjes | nederlands | https://rutgerbakt.nl/koek-recepten/zandkoekjes-bakken-recept/ | Zandkoekjes |
+| Jan Hagel | nederlands | https://rutgerbakt.nl/koek-recepten/jan-hagel-recept-rutgerbakt-nl/ | Jan Hagel |
+| Sandwichbrood | nederlands | https://www.weekendbakery.com/posts/ons-favoriete-sandwichbrood/ | Sandwichbrood |
+| Zuurdesembrood met volkoren | nederlands | https://www.weekendbakery.com/posts/ons-favoriete-tarwe-volkoren-zuurdesembrood/ | Volkoren zuurdesembrood met voordeeg |
+| Krentenbollen | nederlands | https://www.weekendbakery.com/posts/echt-lekkere-krentenbollen-bak-je-zelf/ | Krentenbollen |
+| Croissants | frans | https://www.weekendbakery.com/posts/het-recept-voor-klassieke-franse-croissants/ | Croissants |
+| Snel bladerdeeg | frans | https://www.weekendbakery.com/posts/heb-je-even-zelf-snel-bladerdeeg-maken-doe-je-zo/ | Snel bladerdeeg |
+| Amandelspijs | nederlands | https://www.weekendbakery.com/posts/zelf-amandelspijs-maken-2/ | Amandelspijs maken |
+| Roze koeken | nederlands | https://www.weekendbakery.com/posts/roze-koeken/ | Roze koeken |
 
 ## Overgeslagen links
 

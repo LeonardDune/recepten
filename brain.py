@@ -165,7 +165,7 @@ def cmd_tijd() -> int:
             naam = Path(f).stem
             erbij.setdefault(nfc(naam), (moment, _plek(naam, nfc(re.sub(r"^recept: *", "", bericht)))))
     # Een hernoemd recept is niet nieuw.
-    namen_in_git = {nfc(Path(x).stem) for x in subprocess.run(["git", "-c", "core.quotepath=off", "ls-files", "--", "01 Recipes"], cwd=VAULT, capture_output=True, text=True, encoding="utf-8", check=True).stdout.split("\n") if x}
+    namen_in_git = {nfc(Path(x).stem) for x in subprocess.run(["git", "-c", "core.quotepath=off", "ls-tree", "-r", "--name-only", "HEAD", "--", "01 Recipes"], cwd=VAULT, capture_output=True, text=True, encoding="utf-8", check=True).stdout.split("\n") if x}
     nu, bezet, doen = datetime.now(nl).strftime(vorm), set(), []
     for p in sorted(map_.glob("*.md")):
         t = p.read_bytes().decode("utf-8")
@@ -255,7 +255,7 @@ def call_claude(prompt: str) -> str:
 def cmd_gaps(create: bool) -> None:
     """Ingrediënten die in recepten worden gebruikt maar geen eigen note hebben."""
     recipes   = load_recipes()
-    existing  = set(read_aliases()[0]) | {nfc(n[:-3]) for n in recipes}
+    existing  = set(read_aliases()[0]) | {nfc(n[:-3]) for n in recipes} | {nfc(f.stem) for f in (VAULT / "05 Kookbasis").glob("*.md")}
 
     # Tel hoe vaak elk ingredient voorkomt (over alle recepten)
     counts: Counter = Counter()
@@ -284,7 +284,7 @@ def cmd_gaps(create: bool) -> None:
         print(f"{ing:<30} {cnt:>12}  {recepten}{meer}")
 
     if create:
-        titels = {nfc(n[:-3]) for n in recipes}
+        titels = {nfc(n[:-3]) for n in recipes} | {nfc(f.stem) for f in (VAULT / "05 Kookbasis").glob("*.md")}
         besmet = {n for n, t in recipes.items() if foute_links(t)}
         print(f"\n→ Stubs aanmaken voor {len(gaps)} ingrediënten...")
         for ing in gaps:
