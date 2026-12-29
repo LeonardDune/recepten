@@ -33,7 +33,7 @@ tags:
 - ½ [[witte ui]]
 - 360 ml [[water]]
 - 6 teentjes [[knoflook]]
-- 1 tl [[majoraan]]
+- 1 tl [[marjolein]]
 - 1 tl gedroogde [[tijm]]
 - 1 tl [[peper|zwarte peper]]
 - snufje [[djinten|gemalen komijn]]
@@ -51,7 +51,7 @@ tags:
 
 ## Bereiding
 
-1. Pureer de ui, het water, de knoflook, de majoraan, de tijm, de peper, de komijn, de kruidnagels en 1 el zout.
+1. Pureer de ui, het water, de knoflook, de marjolein, de tijm, de peper, de komijn, de kruidnagels en 1 el zout.
 2. Verhit de reuzel in een zware pan. Bak het vlees met een beetje zout in ongeveer 10 minuten rondom bruin.
 3. Giet het uienmengsel erbij en laat 5 tot 6 minuten koken. Voeg het sinaasappelsap, de gecondenseerde melk en de laurier toe.
 4. Laat met deksel op laag vuur ongeveer 1,5 uur garen, tot het vlees makkelijk uit elkaar valt. Schraap de bodem 2 tot 3 keer los.

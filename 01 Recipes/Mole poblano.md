@@ -53,7 +53,7 @@ tags:
 - ½ [[kaneelstokje]]
 - snufje gemalen [[piment]]
 - snufje gedroogde [[tijm]]
-- snufje [[majoraan]]
+- snufje [[marjolein]]
 - 115 g [[tomaat|tomaten]], geroosterd
 - 75 g [[tomatillo|tomatillo's]], geroosterd
 - 1 [[maïstortilla]]
