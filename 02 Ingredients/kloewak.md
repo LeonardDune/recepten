@@ -16,6 +16,10 @@ aliases:
 
 Zwarte, gefermenteerde pit van de kepayangboom, voor rawon. Rauw giftig; alleen bewerkte pitten gebruiken.
 
+## Vervangers
+
+- [[petehbonen]]: 2 el in plaats van 6 kloewaknoten. (Bron: [[Tollo Pamarasan (Toradja)]])
+
 ## Eigenschappen
 
 ## Gebruik in recepten

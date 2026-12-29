@@ -17,6 +17,10 @@ Aan de lucht gedroogde vis, meestal kabeljauw, zonder zout. Lang weken voor gebr
 
 **Bron:** [FoodEx2 A02JR, Stockfish](http://data.food.gov.uk/codes/foodtype/id/A02JR)
 
+## Vervangers
+
+- gerookte vis (Bron: [[Banga soup, Nigeriaanse palmvruchtensoep met meerval]])
+
 ## Eigenschappen
 
 ## Gebruik in recepten

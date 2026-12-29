@@ -18,6 +18,10 @@ Nigeriaans kruidenmengsel voor banga soup, onder meer van gemalen ataiko en irug
 
 **Bron:** [FoodEx2 A042Y, Seasoning mixes](http://data.food.gov.uk/codes/foodtype/id/A042Y) (bredere groep)
 
+## Vervangers
+
+- [[pepper soup-kruiden]] (Bron: [[Banga soup, Nigeriaanse palmvruchtensoep met meerval]])
+
 ## Eigenschappen
 
 ## Gebruik in recepten

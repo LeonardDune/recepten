@@ -14,9 +14,14 @@ foodex2: A04MA
 
 ## Beschrijving
 
-Blad dat in de Nigerdelta als kruid in banga soup gaat. Gedroogde basilicum of bitterblad kan het vervangen.
+Blad dat in de Nigerdelta als kruid in banga soup gaat.
 
 **Bron:** [FoodEx2 A04MA, Aromatic herbs](http://data.food.gov.uk/codes/foodtype/id/A04MA) (bredere groep)
+
+## Vervangers
+
+- [[basilicum]]: gedroogde basilicum. (Bron: [[Banga soup, Nigeriaanse palmvruchtensoep met meerval]])
+- bitterblad (Bron: [[Banga soup, Nigeriaanse palmvruchtensoep met meerval]])
 
 ## Eigenschappen
 

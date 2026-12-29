@@ -29,6 +29,10 @@ Vette, romige noten uit de Indonesische keuken die een boemboe binden. Rauw lich
 
 **Bron:** [FoodEx2 A019N, Candlenut seeds](http://data.food.gov.uk/codes/foodtype/id/A019N)
 
+## Vervangers
+
+- [[kemirinotenpasta]]: 1/2 tl per noot. (Bron: [[Sambal Badjak]])
+
 ## Eigenschappen
 
 ## Gebruik in recepten

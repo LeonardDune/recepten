@@ -15,6 +15,10 @@ Mexicaanse verse kaas in strengen, vergelijkbaar met mozzarella. Smelt goed.
 
 **Bron:** [FoodEx2 A02QE, Cheese](http://data.food.gov.uk/codes/foodtype/id/A02QE) (bredere groep)
 
+## Vervangers
+
+- [[monterey jack-kaas]] (Bron: [[Carne Asada Vampiro Taco's]])
+
 ## Eigenschappen
 
 ## Gebruik in recepten

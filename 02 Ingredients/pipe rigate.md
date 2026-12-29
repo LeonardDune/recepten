@@ -15,6 +15,10 @@ Geribbelde pasta in de vorm van een slakkenhuis.
 
 **Bron:** [FoodEx2 A007P, Dried durum pasta](http://data.food.gov.uk/codes/foodtype/id/A007P) (bredere groep)
 
+## Vervangers
+
+- [[penne]]: of een andere korte, holle pasta. (Bron: [[Pipe Rigate met Pompoencrème, Salie en Pancetta]])
+
 ## Eigenschappen
 
 ## Gebruik in recepten

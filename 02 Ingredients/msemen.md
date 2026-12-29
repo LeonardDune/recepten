@@ -18,6 +18,12 @@ Marokkaans plat brood van gevouwen deeg met boter en olie, in de pan gebakken. B
 
 **Bron:** [FoodEx2 A04KZ, Unleavened or flat bread and similar](http://data.food.gov.uk/codes/foodtype/id/A04KZ) (bredere groep)
 
+## Vervangers
+
+- trid (Bron: [[Kip rfissa, Marokkaanse kip met linzen en msemen]])
+- paratha (Bron: [[Kip rfissa, Marokkaanse kip met linzen en msemen]])
+- [[brood]]: van een dag oud. (Bron: [[Kip rfissa, Marokkaanse kip met linzen en msemen]])
+
 ## Eigenschappen
 
 ## Gebruik in recepten

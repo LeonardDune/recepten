@@ -23,6 +23,10 @@ Geconcentreerde kokos in een blok of als dikke kokosmelk. Oplossen in heet vocht
 
 Kokosnootmelk of blok geconcentreerde kokoscrème. Basis voor veel Indonesische gerechten.
 
+## Vervangers
+
+- [[kokosmelk]]: 400 ml in plaats van 60 g santen. (Bron: [[Bubur Ketan Hitam (Black Rice Porridge)]])
+
 ## Gebruik in recepten
 
 ```dataview

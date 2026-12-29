@@ -21,6 +21,10 @@ Indonesische pasta van gefermenteerde garnalen. Sterk van geur; roosteren of mee
 
 Garnalenpasta (trassi), een gefermenteerd en gedroogd product. Essentieel in sambals.
 
+## Vervangers
+
+- [[taotjo]]: voor een vegetarische versie. (Bron: [[Vegetarische Sambals]])
+
 ## Gebruik in recepten
 
 ```dataview

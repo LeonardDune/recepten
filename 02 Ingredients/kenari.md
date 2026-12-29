@@ -17,6 +17,12 @@ Zachte, vette noot van de kenariboom uit de Molukken. Lijkt op amandel.
 
 **Bron:** [FoodEx2 A014C, Tree nuts](http://data.food.gov.uk/codes/foodtype/id/A014C) (bredere groep)
 
+## Vervangers
+
+- [[amandel]] (Bron: [[Oelang-Oelang (Ambon)]])
+- [[pompoenpitten]]: geroosterd. (Bron: [[Oelang-Oelang (Ambon)]])
+- [[zonnebloempitten]]: geroosterd. (Bron: [[Oelang-Oelang (Ambon)]])
+
 ## Eigenschappen
 
 ## Gebruik in recepten

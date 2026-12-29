@@ -15,6 +15,10 @@ Grote, zetmeelrijke tropische knol. Drogig en neutraal; altijd garen. Iets ander
 
 **Bron:** [FoodEx2 A010D, Yams](http://data.food.gov.uk/codes/foodtype/id/A010D)
 
+## Vervangers
+
+- [[aardappel]]: in pepper soup. (Bron: [[Catfish pepper soup, Nigeriaanse pepersoep met meerval]])
+
 ## Eigenschappen
 
 ## Gebruik in recepten

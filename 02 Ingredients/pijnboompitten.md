@@ -18,6 +18,10 @@ Zachte, vette zaadjes van de pijnboom. Kort roosteren; ze verbranden snel.
 
 **Bron:** [FoodEx2 A01BV, Pine nut kernels](http://data.food.gov.uk/codes/foodtype/id/A01BV)
 
+## Vervangers
+
+- [[amandelschaafsel]]: 20 g in plaats van 35 g pijnboompitten. (Bron: [[Pestobonen]])
+
 ## Eigenschappen
 
 ## Gebruik in recepten

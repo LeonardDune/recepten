@@ -15,6 +15,10 @@ Gezouten en gekruide varkenswang uit Italië, gedroogd en niet gerookt. Klassiek
 
 **Bron:** [FoodEx2 A022S, Cured seasoned pork meat](http://data.food.gov.uk/codes/foodtype/id/A022S) (bredere groep)
 
+## Vervangers
+
+- [[pancetta]] (Bron: [[Pasta Carbonara met Nduja]])
+
 ## Eigenschappen
 
 ## Gebruik in recepten

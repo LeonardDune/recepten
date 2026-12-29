@@ -15,6 +15,10 @@ Milde, halfharde Amerikaanse kaas die goed smelt.
 
 **Bron:** [FoodEx2 A02QE, Cheese](http://data.food.gov.uk/codes/foodtype/id/A02QE) (bredere groep)
 
+## Vervangers
+
+- [[cheddar]]: oude cheddar. (Bron: [[Mexicaanse kip ovenschotel]])
+
 ## Eigenschappen
 
 ## Gebruik in recepten

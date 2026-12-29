@@ -15,6 +15,11 @@ Italiaanse naam voor oude tarwesoorten, meestal emmer. Stevige korrel met een no
 
 **Bron:** [FoodEx2 A001Q, Emmer wheat grain](http://data.food.gov.uk/codes/foodtype/id/A001Q)
 
+## Vervangers
+
+- [[parelspelt]] (Bron: [[Farro-salade met gegrilde perzik en pecannoten]])
+- [[parelgerst]] (Bron: [[Farro-salade met gegrilde perzik en pecannoten]])
+
 ## Eigenschappen
 
 ## Gebruik in recepten

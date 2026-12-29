@@ -14,9 +14,13 @@ foodex2: A03NC
 
 ## Beschrijving
 
-Chinese gerijpte rijstwijn, amberkleurig en nootachtig. Droge sherry is een gangbare vervanger.
+Chinese gerijpte rijstwijn, amberkleurig en nootachtig.
 
 **Bron:** [FoodEx2 A03NC, Wine-like drinks](http://data.food.gov.uk/codes/foodtype/id/A03NC) (bredere groep)
+
+## Vervangers
+
+- [[sherry]]: droge sherry. (Bron: [[Wontons met Kool en Gehakt in Chili-olie (Hong You Chao Shou)]])
 
 ## Eigenschappen
 

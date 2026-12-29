@@ -19,6 +19,10 @@ Zoute, kruimelige Mexicaanse koemelkkaas die niet smelt.
 
 **Bron:** [FoodEx2 A02QE, Cheese](http://data.food.gov.uk/codes/foodtype/id/A02QE) (bredere groep)
 
+## Vervangers
+
+- [[feta]] (Bron: [[Mexicaanse Straatmaïssalade]])
+
 ## Eigenschappen
 
 ## Gebruik in recepten

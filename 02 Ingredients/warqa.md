@@ -20,9 +20,13 @@ foodex2: A0EZV
 
 ## Beschrijving
 
-Flinterdunne, voorgegaarde Marokkaanse deegvellen, knapperig na het bakken. Drogen snel uit, dus afgedekt houden. Filodeeg kan ook, met twee vellen per vel warqa.
+Flinterdunne, voorgegaarde Marokkaanse deegvellen, knapperig na het bakken. Drogen snel uit, dus afgedekt houden.
 
 **Bron:** [FoodEx2 A0EZV, Cereal dough-based products](http://data.food.gov.uk/codes/foodtype/id/A0EZV) (bredere groep)
+
+## Vervangers
+
+- [[filodeeg]]: twee vellen per vel warqa, met boter op elke laag. (Bron: [[Bastilla met zeevruchten, Marokkaanse hartige taart]])
 
 ## Eigenschappen
 

@@ -15,6 +15,10 @@ Spaanse azijn van sherry, gerijpt op houten vaten. Vol en nootachtig.
 
 **Bron:** [FoodEx2 A044M, Vinegar, wine](http://data.food.gov.uk/codes/foodtype/id/A044M) (bredere groep)
 
+## Vervangers
+
+- [[rode wijnazijn]] (Bron: [[Stoofpot van Varkensvlees en Olijven]])
+
 ## Eigenschappen
 
 ## Gebruik in recepten
