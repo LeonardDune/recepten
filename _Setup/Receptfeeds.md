@@ -121,6 +121,21 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | Achiote marinade | mexicaans | zoek op https://patijinich.com/tacos-al-pastor/ | Achiote-adobomarinade |
 | Birria jalisco | mexicaans | zoek op https://patijinich.com/birriadillas/ | Birria uit Jalisco |
 | Creamy slaw | mexicaans | zoek op https://patijinich.com/cali-baja-fish-tacos/ | Vistaco's uit Baja met romige koolsla |
+| Zuurdesembrood met 90% rogge | duits | https://www.theperfectloaf.com/sourdough-90-rye-bread-recipe/ | open |
+| Spelt zuurdesembrood | amerikaans | https://www.theperfectloaf.com/spelt-sourdough/ | open |
+| Zuurdesembrood met walnoot en cranberry | amerikaans | https://www.theperfectloaf.com/walnut-cranberry-sourdough/ | open |
+| Zuurdesembrood met olijven en kruiden | mediterraans | https://www.theperfectloaf.com/green-olive-and-herb-sourdough-bread/ | open |
+| Zuurdesembrood met zaden | amerikaans | https://www.theperfectloaf.com/seeded-sourdough/ | open |
+| Desembaguettes | frans | https://www.theperfectloaf.com/sourdough-baguettes/ | open |
+| Desemciabatta | italiaans | https://www.theperfectloaf.com/ciabatta-bread-recipe/ | open |
+| Desemfocaccia | italiaans | https://www.theperfectloaf.com/a-simple-focaccia/ | open |
+| Zuurkool uit de Elzas | frans | https://revolutionfermentation.com/en/blogs/fermented-vegetables/traditional-alsatian-sauerkraut-raw/ | open |
+| Snelle kimchi | koreaans | https://revolutionfermentation.com/en/blogs/fermented-vegetables/quick-easy-kimchi-recipe/ | open |
+| Gefermenteerde bieten | europees | https://revolutionfermentation.com/en/blogs/fermented-vegetables/fermented-beetroot-recipe/ | open |
+| Gefermenteerde knoflook | europees | https://revolutionfermentation.com/en/blogs/fermented-vegetables/fermented-garlic-recipe/ | open |
+| Zure augurken | europees | https://revolutionfermentation.com/en/blogs/fermented-vegetables/how-to-make-crunchy-pickles/ | open |
+| Ingelegde citroenen | marokkaans | https://revolutionfermentation.com/en/blogs/fermented-vegetables/preserved-lemons-recipe/ | open |
+| Gemberkombucha | europees | https://revolutionfermentation.com/en/blogs/kombucha/ginger-kombucha-recipe/ | open |
 
 ## Overgeslagen links
 
