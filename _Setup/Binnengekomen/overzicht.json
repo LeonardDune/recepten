@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-29T16:31+00:00",
+ "opgehaald": "2026-12-29T18:32+00:00",
  "bestanden": [
   "alfajores-dulce-de-leche-sandwich-cookies.json",
   "almond-briouat-recipe.json",
@@ -16,5 +16,11 @@
   "taco-pasta.json",
   "the-best-ever-garlic-mushrooms-spanish-style-with-jamon-iberico.json"
  ],
- "niet_bereikbaar": []
+ "niet_bereikbaar": [
+  {
+   "site": "Koken met Van Boven, VPRO",
+   "link": "https://www.vpro.nl/koken-met-van-boven/artikelen/contenttype/recept?page={n}",
+   "fout": "HTTP Error 404: Not Found"
+  }
+ ]
 }
