@@ -1,0 +1,159 @@
+{
+ "soort": "feed",
+ "site": "Rutger Bakt",
+ "opmerking": "Nederlands; geen feed, daarom de paginalijst met achter # de rubrieken; hartige kerst- en feestgerechten overslaan",
+ "titel": "Speculoosbabka maken: stap voor stap recept | Rutger bakt",
+ "datum": "2026-12-22",
+ "link": "https://rutgerbakt.nl/brood-recepten/speculoos-babka-maken/",
+ "recept": [
+  {
+   "name": "Kleine speculoosbabka’s maken (recept)",
+   "prepTime": "PT14H",
+   "cookTime": "PT18M",
+   "totalTime": "PT14H18M",
+   "recipeIngredient": [
+    "130 ml melk, koud",
+    "15 gr verse gist (verkruimeld) of 5 gr instantgist",
+    "300 gr bloem",
+    "6 gr zout",
+    "30 gr suiker",
+    "1 ei (50 gr), koud",
+    "100 gr boter, koud en in blokjes",
+    "240 gr speculoospasta",
+    "50 gr suiker",
+    "40 ml water",
+    "bloem, voor het werkblad",
+    "75 gr speculoospasta",
+    "3-4 speculoosjes, verkruimeld"
+   ],
+   "recipeInstructions": [
+    {
+     "@type": "HowToSection",
+     "name": "Deeg maken",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "Start een dag van tevoren met het deeg. Het deeg is het makkelijkst te kneden met een standmixer met een deeghaak, maar het kan ook met de hand. Na het toevoegen van de boter is het deeg iets plakkerig en zacht, schrik daar niet van en voeg geen extra bloem toe."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Meng in een kom de melk met de gist."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Voeg alle andere ingrediënten voor het deeg, behalve de boter, toe en kneed alles 6-8 minuten met de deeghaak tot een soepel deeg."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Voeg de helft van de blokjes koude boter toe en kneed tot alle boter in het deeg is opgenomen."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Voeg vervolgens de resterende boter toe en kneed het deeg nog zo’n 5 minuten, tot de boter goed in het deeg is opgenomen."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Doe het deeg in een kom, dek de kom af met plasticfolie en laat het deeg 1 uur rijzen op kamertemperatuur."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Haal het deeg uit de kom, druk de lucht voorzichtig uit het deeg en vorm het tot een bol."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Doe het deeg in de kom (gebruik eventueel een deegkrabber), dek af met plasticfolie en zet een nacht in de koelkast."
+      }
+     ]
+    },
+    {
+     "@type": "HowToSection",
+     "name": "Speculoosbabka maken",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "Verwarm voor de vulling de speculoospasta kort in de magnetron of au bain-marie, zodat deze zacht genoeg is om over het deeg te strijken. Let op dat je de pasta niet te warm maakt."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Verdeel het deeg in zes gelijke porties van zo’n 100 gram."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Rol elk deegstuk op een licht bebloemd werkblad uit tot een rechthoek van 15 x 20 centimeter."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Bestrijk het deeg gelijkmatig met 40 gram van de speculoospasta."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Rol het deeg vanaf de lange kant op tot een rolletje. Herhaal dit met de rest van het deeg en leg de gevulde rolletjes ½ uur in de koelkast."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Bekleed een bakplaat met bakpapier."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Haal de rolletjes uit de koelkast."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Snijd het rolletje met een scherp mes in de lengte door, maar laat het deeg aan één kant nog net aan elkaar vast zitten."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Draai de twee helften van het deeg om elkaar heen."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Vorm een kransje van het gedraaide deeg en druk de uiteinden van het deeg eronder."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Leg de mini-babka op de bakplaat en herhaal met de rest van de rolletjes."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Laat de broodjes afgedekt met plasticfolie 1 uur rijzen op een warme en tochtvrije plaats."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Verwarm de oven voor op 200 °C onder- en bovenwarmte."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Bak de broodjes in 15-20 minuten goudbruin en gaar."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Breng intussen de suiker met het water in een steelpannetje al roerend aan de kook, tot de suiker is opgelost."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Haal de suikersiroop van het vuur en laat afkoelen."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Leg de babka’s na het bakken op een rooster en bestrijk ze direct met de suikersiroop."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Laat ze afkoelen."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Verwarm de extra speculoospasta kort in de magnetron of au bain-marie en doe deze in een spuitzak met een glad spuitmondje van 4-5 millimeter of in een cornetje."
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Sprenkel de speculoospasta over de mini-babka’s en garneer ze tot slot met de speculooskruimels."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tekst": "Speculoosbabka maken: stap voor stap recept | Rutger bakt\nTijdelijk korting op mijn populairste boeken!Bestel nu!\nWat wil je bakken?Zoeken\nBrood recepten\nKleine speculoosbabka’s maken (recept)\n22 december 2026 · door Rutger van den Broek\n5,01 beoordelingen\nVoorbereiding14 uur\nOventijd18 min\nNiveauGemiddeld\nPrintDelenBakstandi↓ Naar het recept\nMet dit recept maak je een van mijn favoriete broodjes, namelijk speculoosbabka’s! Deze zoete, gevlochten broodjes met speculoosvulling zijn zo ontzettend lekker en heerlijk als ontbijt, brunch of gewoon als tussendoortje. Ze zien er ook nog eens feestelijk uit, waardoor ze ook ideaal zijn als je wat te vieren hebt.\nBabka is een zoet, gevlochten brood dat oorspronkelijk uit Oost-Europa komt en daar is ontstaan in de Joodse gemeenschap. Dit heerlijke gevulde en rijke brood heeft wel wat weg van briochebrood en is ondertussen wereldwijd bekend en geliefd. Babka is te vormen als één groot brood, maar je kunt het deeg ook verwerken tot kleine babka’s, zoals ik in dit recept heb gedaan.\nIn dit artikel laat ik je zien hoe je zelf mini-babka’s maakt met mijn favoriete vulling: speculoos (of lotus of biscoff, hoe je deze lekkernij ook noemt)! En extra handig, door de foto’s bij het stap-voor-stap recept zie je heel makkelijk hoe je deze lekkernij zelf maakt!\nMet dit recept kun je 6 mini-babka’s bakken. Wil je er meer maken? Dat doe je eenvoudig door het babka recept te verdubbelen.\nLet op\nJe moet een dag van tevoren beginnen met het deeg voor deze speculoosbroodjes.\nDit recept komt uit Patisseriebijbel. In patisseriebijbel vind je ook recepten voor deze mini babka’s met andere smaken; met chocolade & hazelnoot en met kaneel & pecannoten.\nZo maak je de lekkerste speculoosbabka’s\nDeze speculoos- of lotusbroodjes worden het mooist als je een bloem gebruikt met minimaal 12% eiwitten, bijvoorbeeld deze Franse T-55 bloem of Amerikaanse patentbloem.\nIn dit recept laat ik zien hoe je speculoosbabka’s maakt, maar je kunt allerlei kanten op met de vulling. Populaire varianten zijn de chocoladebabka of de kaneelbabka, maar je kunt ook kiezen voor een vulling van fruit en/of noten. Of ga voor een hartige babka met bijvoorbeeld kaas of pesto.\nMeer inspiratie\nBen je zo’n fan van speculoos, lotus of biscoff en wil je er nog meer lekkers maken? Bekijk dan ook mijn speculoos recept, om deze koekjes zelf te maken. En ga daarnaast ook vooral aan de bak met mijn speculoos cheesecake recept of mijn recept voor speculoos macarons.\nMeer brood recepten\nKerststol maken – Recept\nZelf worsten­broodjes maken - Recept\nCinnamon rolls - Recept\nZuurdesem­brood maken\nStokbrood maken\nBasisrecept\nWit brood bakken - Recept\nPanettone - Recept\nZelf brood bakken - Recept & tips\nIngrediëntenlijst\nVoor het deeg\n130 ml melk, koud\n15 gr verse gist (verkruimeld) of 5 gr instantgist\n300 gr bloem\n6 gr zout\n30 gr suiker\n1 ei (50 gr), koud\n100 gr boter, koud en in blokjes\nVoor de vulling\n240 gr speculoospasta\nVoor de suikersiroop\n50 gr suiker\n40 ml water\nVerder nodig\nbloem, voor het werkblad\n75 gr speculoospasta\n3-4 speculoosjes, verkruimeld\nBekijk ingrediëntenlijst ↓\nSpeculoosbabka’s maken: stap-voor-stap recept (met foto’s)\nDeeg maken\nStart een dag van tevoren met het deeg. Het deeg is het makkelijkst te kneden met een standmixer met een deeghaak, maar het kan ook met de hand. Na het toevoegen van de boter is het deeg iets plakkerig en zacht, schrik daar niet van en voeg geen extra bloem toe.\nMeng in een kom de melk met de gist. Voeg alle andere ingrediënten voor het deeg, behalve de boter, toe en kneed alles 6-8 minuten met de deeghaak tot een soepel deeg. Voeg de helft van de blokjes koude boter toe en kneed tot alle boter in het deeg is opgenomen. Voeg vervolgens de resterende boter toe en kneed het deeg nog zo’n 5 minuten, tot de boter goed in het deeg is opgenomen.\nDoe het deeg in een kom, dek de kom af met plasticfolie en laat het deeg 1 uur rijzen op kamertemperatuur. Haal het deeg uit de kom, druk de lucht voorzichtig uit het deeg en vorm het tot een bol. Doe het deeg in de kom (gebruik eventueel een deegkrabber), dek af met plasticfolie en zet een nacht in de koelkast.\nSpeculoosbabka maken\nVerwarm voor de vulling de speculoospasta kort in de magnetron of au bain-marie, zodat deze zacht genoeg is om over het deeg te strijken. Let op dat je de pasta niet te warm maakt.\nVerdeel het deeg in zes gelijke porties van zo’n 100 gram. Rol elk deegstuk op een licht bebloemd werkblad uit tot een rechthoek van 15 x 20 centimeter. Bestrijk het deeg gelijkmatig met 40 gram van de speculoospasta. Rol het deeg vanaf de lange kant op tot een rolletje. Herhaal dit met de rest van het deeg en leg de gevulde rolletjes ½ uur in de koelkast. Bekleed een bakplaat met bakpapier.\nHaal de rolletjes uit de koelkast. Snijd het rolletje met een scherp mes in de lengte door, maar laat het deeg aan één kant nog net aan elkaar vast zitten.\nDraai de twee helften van het deeg om elkaar heen.\nVorm een kransje van het gedraaide deeg en druk de uiteinden van het deeg eronder. Leg de mini-babka op de bakplaat en herhaal met de rest van de rolletjes. Laat de broodjes afgedekt met plasticfolie 1 uur rijzen op een warme en tochtvrije plaats.\nVerwarm de oven voor op 200 °C onder- en bovenwarmte. Bak de broodjes in 15-20 minuten goudbruin en gaar. Breng intussen de suiker met het water in een steelpannetje al roerend aan de kook, tot de suiker is opgelost. Haal de suikersiroop van het vuur en laat afkoelen.\nLeg de babka’s na het bakken op een rooster en bestrijk ze direct met de suikersiroop. Laat ze afkoelen.\nVerwarm de extra speculoospasta kort in de magnetron of au bain-marie en doe deze in een spuitzak met een glad spuitmondje van 4-5 millimeter of in een cornetje. Sprenkel de speculoospasta over de mini-babka’s en garneer ze tot slot met de speculooskruimels.\nVeelgestelde vragen\nWat is een babka?\nBabka is zoet gevlochten brood, afkomstig uit Oost-Europa, waar het vooral populair is binnen de Joodse gemeenschap. Een babka heeft wel wat weg van een briochebrood en wordt ook gemaakt van een gistdeeg. Het deeg wordt doorgaans gevuld met iets zoets, zoals chocolade of kaneel, en daarna gevlochten en gebakken. Maar het is ook mogelijk om hartige babka’s te maken, bijvoorbeeld met een vulling van kaas of pesto. In dit recept heb ik gekozen voor een speculoosvulling, waardoor je smakelijke gevlochten speculoosbroodjes krijgt.\nWaar komt babka oorspronkelijk vandaan?\nBabka komt oorspronkelijk uit Oost-Europa, waar het ontstond in de Joodse gemeenschap. Het verhaal gaat dat het zoete vlechtbrood aan het begin van de 19e eeuw bedacht werd, bedoeld om verspilling tegen te gaan van overgebleven stukjes gistdeeg.\nIn Slavische talen betekent babka letterlijk oma of grootmoeder. Dat dit gevlochten brood dezelfde naam draagt, kan verschillende verklaringen hebben. Er wordt gezegd dat babka brood lijkt op een geplooide rok die Oost-Europese grootmoeders vroeger droegen. Een andere verklaring is dat de babka werd gemaakt door grootmoeders, om restjes deeg op te maken.\nHoe kan ik babka’s bewaren?\nBabka’s zijn versgebakken het allerlekkerst. Het liefste serveer je ze dus op de dag dat je ze bakt. Je kunt ze 2-3 dagen luchtdicht verpakt bewaren, maar de babka’s kunnen dan wel iets droger worden. Je kunt de speculoosbroodjes ook tot 3 maanden invriezen.\nFoto's: Saskia Lelieveld\nVerder bladeren:Brood receptenBrunch receptenLunch receptenOntbijt receptenKerst receptenRutgers favorieten\ni\nDit artikel kan affiliatielinks bevatten. Dit betekent dat ik een kleine commissie ontvang als jij via deze links iets koopt, zonder extra kosten voor jou.\nGeef jouw beoordeling!\n1 ster2 sterren3 sterren4 sterren5 sterren\nGemiddeld 5,0 uit 1 beoordelingen\nReacties",
+ "ingekort": false
+}
