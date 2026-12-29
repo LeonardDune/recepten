@@ -1,0 +1,108 @@
+{
+ "soort": "klassieker",
+ "gerecht": "Ewedu",
+ "keuken": "nigeriaans",
+ "link": "https://www.myactivekitchen.com/ewedu-soup/",
+ "recept": [
+  {
+   "name": "Ewedu Soup",
+   "recipeYield": [
+    "2",
+    "2 cups"
+   ],
+   "prepTime": "PT5M",
+   "cookTime": "PT5M",
+   "totalTime": "PT10M",
+   "recipeIngredient": [
+    "400 g frozen ewedu (the one I am using is already blended but they sometimes comes unblended)",
+    "½ tbsp ground crayfish",
+    "2 tbsp egusi (ground melon seed this is optional)",
+    "2 tbsp Iru (locust beans)",
+    "½ tsp salt",
+    "1 tsp bouillon powder"
+   ],
+   "recipeInstructions": [
+    {
+     "@type": "HowToSection",
+     "name": "Prep",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "rinse the locust beans, that is if you are using iru woro.",
+       "name": "rinse the locust beans, that is if you are using iru woro.",
+       "url": "https://www.myactivekitchen.com/ewedu-soup/#wprm-recipe-11612-step-0-0"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Mix 1 tablespoon of water to the ground melon to a form a paste. Then set aside",
+       "name": "Mix 1 tablespoon of water to the ground melon to a form a paste. Then set aside",
+       "url": "https://www.myactivekitchen.com/ewedu-soup/#wprm-recipe-11612-step-0-1"
+      }
+     ]
+    },
+    {
+     "@type": "HowToSection",
+     "name": "How to cook fresh ewedu soup",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "Fresh jute leaves: Pluck the jute leaves from the stem if using fresh leaves. Rinse and make sure it is sand free and transfer to a blender. Add little water to aid blending and blend until coarse or puree if that is the texture you prefer. (Tip add about 1 cup of water to blend 4 to 5 cups of tightly packed ewedu, too much water would hinder the vegetable from drawing)",
+       "name": "Fresh jute leaves: Pluck the jute leaves from the stem if using fresh leaves. Rinse and make sure it is sand free and transfer to a blender. Add little water to aid blending and blend until coarse or puree if that is the texture you prefer. (Tip add about 1 cup of water to blend 4 to 5 cups of tightly packed ewedu, too much water would hinder the vegetable from drawing)",
+       "url": "https://www.myactivekitchen.com/ewedu-soup/#wprm-recipe-11612-step-1-0"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Transfer the blended vegetable to a saucepan and place on low medium heat. Add melon paste in bits, iru and cook for about 2 minutes. stir the soup and break the lumps of melon into the soup with the back of the spoon. Add ground crayfish, salt and bouillon powder and stir to combine.",
+       "name": "Transfer the blended vegetable to a saucepan and place on low medium heat. Add melon paste in bits, iru and cook for about 2 minutes. stir the soup and break the lumps of melon into the soup with the back of the spoon. Add ground crayfish, salt and bouillon powder and stir to combine.",
+       "url": "https://www.myactivekitchen.com/ewedu-soup/#wprm-recipe-11612-step-1-1"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Continue to cook for another 3 minutes, taste and adjust seasoning accordingly.",
+       "name": "Continue to cook for another 3 minutes, taste and adjust seasoning accordingly.",
+       "url": "https://www.myactivekitchen.com/ewedu-soup/#wprm-recipe-11612-step-1-2"
+      }
+     ]
+    },
+    {
+     "@type": "HowToSection",
+     "name": "How to cook frozen ewedu soup",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "Defrost the frozen molokhia: you can use the defrost function of your microwave to achieve this or soak the frozen vegetable while still in the bag in warm water. Another way to defrost frozen jute leaves if by leaving it in the fridge overnight.",
+       "name": "Defrost the frozen molokhia: you can use the defrost function of your microwave to achieve this or soak the frozen vegetable while still in the bag in warm water. Another way to defrost frozen jute leaves if by leaving it in the fridge overnight.",
+       "url": "https://www.myactivekitchen.com/ewedu-soup/#wprm-recipe-11612-step-2-0"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Cook: Place a pan on low-medium heat, add ¾ cup of water and bring to a gentle boil for about a minute (this is assuming you will be cooking 400g of frozen jute leaves) then add melon paste to the boiling water in bits followed by the washed locust beans.",
+       "name": "Cook: Place a pan on low-medium heat, add ¾ cup of water and bring to a gentle boil for about a minute (this is assuming you will be cooking 400g of frozen jute leaves) then add melon paste to the boiling water in bits followed by the washed locust beans.",
+       "url": "https://www.myactivekitchen.com/ewedu-soup/#wprm-recipe-11612-step-2-1"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Do not stir as you want the melon to solidify a bit. cook on medium heat for 2 minutes or so the stir to combine, break the lumps of egusi with the back of the spoon.",
+       "name": "Do not stir as you want the melon to solidify a bit. cook on medium heat for 2 minutes or so the stir to combine, break the lumps of egusi with the back of the spoon.",
+       "url": "https://www.myactivekitchen.com/ewedu-soup/#wprm-recipe-11612-step-2-2"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Pour the thawed ewedu to the pot and stir to combine. Add ground crayfish, salt and bouillon powder, stir and bring to a gentle boil for another 3 minutes. taste and adjust the seasoning to suit your preference.",
+       "name": "Pour the thawed ewedu to the pot and stir to combine. Add ground crayfish, salt and bouillon powder, stir and bring to a gentle boil for another 3 minutes. taste and adjust the seasoning to suit your preference.",
+       "url": "https://www.myactivekitchen.com/ewedu-soup/#wprm-recipe-11612-step-2-3"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Take if off the heat immediately and serve with your Nigerian soup of choice.",
+       "name": "Take if off the heat immediately and serve with your Nigerian soup of choice.",
+       "url": "https://www.myactivekitchen.com/ewedu-soup/#wprm-recipe-11612-step-2-4"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tekst": "Ewedu Soup - My Active Kitchen\nSkip to main content\nSkip to primary sidebar\nMy Active Kitchen\nPublished: May 30, 2021 by Ajoke\nEwedu Soup\nJump to Recipe - Print Recipe\nEwedu also known as molokhia or jute leaves is another popular Nigerian soup popularly eaten with Nigerian stew such as buka stew or gbegiri. The soup is commonly served with fufu, garri or amala. Ewedu soup is similar to okra soup because of its viscosity but mainly eaten by the Yoruba tribe of Nigeria.\nLearn how to make this yoruba classic soup with this recipe using fresh or frozen jute leaves and how to store it.\nEwedu recipe\nToday I am sharing with you how to cook frozen ewedu as this is what is mostly available to me here in the UK. I have used and cooked the fresh leaves in the past but it is scarce or I would have to wait for a certain number of days for the shop to stock it.\nFrozen molokhia is equally good, if not better than the fresh ones we get here. More importantly, readily available and super affordable. It draws well (great viscosity) without the need to add potash also know as kaun in yoruba.\nThe cooking process for the fresh and frozen vegetable is similar and I will walk you through it. You will be happy to know you do not need ijabe which is the small kitchen cooking-broom used in whisking to break it down. The blender is equal to the task, let’s get down with it.\nWhat is ewedu and why you will love it\nEwedu also known as jute leaves in English, is a type of leafy vegetable (Corchorus olitorius) that is found in the tropic and subtropical region of the world like Africa.\nIt is quick and easy to make and requires no expertise.\nIt is a savory dish, delicious, and if done right would have some sort of viscosity to it just like okra.\nJute leaf is highly nutritious with many health benefits.\nQuick overview of this highly nutritious green leaves.\nIngredients\nFrozen ewedu: the one I am using is already blended but they sometimes come unblended\nGround crayfish\nEgusi (ground melon seed) this is optional\nIru (locust beans) if you are reading this from Nigeria then you may have access to iru Pete which is traditionally added to the soup. For us in diaspora, we mostly have iru woro and it works the same as well.\nSalt\nBouillon powder\nEquipment needed\nA medium size saucepan\nHand held whisk or ladle\nSmall mixing bowl\nPrep\nrinse the locust beans, that is if you are using iru woro.\nMix 1 tablespoon of water to the ground melon to a form a paste. Then set aside\nHow to cook fresh ewedu soup\nFresh jute leaves: Pluck the jute leaves from the stem if using fresh leaves. Rinse and make sure it is sand-free and transfer to a blender.\nAdd little water to aid blending and blend until coarse or puree if that is the texture you prefer. Tip: add about 1 cup of water to blend 4 to 5 cups of tightly packed ewedu, too much water would hinder the vegetable from drawing.\nTransfer the blended vegetable to a saucepan and place on low medium heat. Add the melon paste in bits, iru, and cook for about 2 minutes.\nStir the soup and break the lumps of melon into the soup with the back of the spoon. Add ground crayfish, salt, and bouillon powder and stir to combine.\nContinue to cook for another 3 minutes, taste and adjust seasoning accordingly.\nHow to cook frozen ewedu soup\nDefrost the frozen molokhia: you can use the defrost function of your microwave to achieve this or soak the frozen vegetable while still in the bag in warm water. Another way to defrost frozen jute leaves is by leaving it in the fridge overnight.\nCook: Place a pan on low-medium heat, add ¾ cup of water and bring to a gentle boil for about a minute (this is assuming you will be cooking 400g of frozen jute leaves) then add the melon paste to the boiling water in bits followed by the washed locust beans.\nDo not stir as you want the melon to solidify a bit. cook on medium heat for 2 minutes or so the stir to combine, break the lumps of egusi with the back of the spoon.\nPour the thawed ewedu into the pot and stir to combine. Add ground crayfish, salt, and bouillon powder, stir and bring to a gentle boil for another 3 minutes. Taste and adjust the seasoning to suit your preference.\nTake if off the heat immediately and serve with your Nigerian soup of choice.\nHow to serve\nEwedu is traditionally served with soups such as beef stew, chicken stew, fish stew, or buka stew and then accompanied with a swallow of choice. The popular swallow you can serve it with includes fufu, eba, or amala.\nYou can also serve this green soup with gbegiri for some abula experience.\nStoring instructions\nIn the fridge: ewedu would last for up to 3 days in the fridge if stored at the right temperature. Make sure it cools completely and store it in an airtight container. I prefer to store it at the back of the fridge.\nFreezer: let it cool and transfer into a Ziploc bag or an airtight container and store in the freezer for up to 3 days\nTo reheat: simply warm in the microwave for about 30 seconds to 1 minute depending on the quantity. Frozen cooked ewedu can be warmed in the microwave from frozen. Alternatively leave to thaw in the fridge overnight and warm in the microwave as at when needed.\nFAQS\nWhere can I buy jute leaves? Ewedu can be found in many Nigerian markets. If you are in the diaspora, then you should check your local African or Asian stores. Depending on where you live, the fresh leaves might not be readily available but most would stock frozen ones usually labeled molokhia.\nCan I make this ahead\nYes, you can. Cooked ewedu can be stored in the fridge for up to 3 days.\nMore Nigerian soup recipes\nEfo riro\nEgusi soup\nEfo elegusi\nOgbono soup (obe apon)\nAfang soup\nOfe onugbu\nIf you made this recipe, don’t forget to leave me feedback. Tag me @myactivekitchen on Instagram and save away to your Pinterest\nPrint Recipe\n5 from 3 votes\nEwedu Soup\nEwedu also known as molokhia or jute leaves is another popular Nigerian soup popularly eaten with Nigerian stew such as buka stew or gbegiri. The soup is commonly served with fufu, garri or amala.\nLearn how to make this yoruba classic soup with this recipe using fresh or frozen jute leaves and how to store it.\nPrep Time5 minutes mins\nCook Time5 minutes mins\nTotal Time10 minutes mins\nCourse: Side Dish, Soup\nCuisine: African, Nigerian\nKeyword: ewedu soup, jutes, molokhia\nServings: 2 cups\nAuthor: Ajoke\nIngredients\n400 g frozen ewedu the one I am using is already blended but they sometimes comes unblended\n½ tbsp ground crayfish\n2 tbsp egusi ground melon seed this is optional\n2 tbsp Iru locust beans\n½ tsp salt\n1 tsp bouillon powder\nInstructions\nPrep\nrinse the locust beans, that is if you are using iru woro.\nMix 1 tablespoon of water to the ground melon to a form a paste. Then set aside\nHow to cook fresh ewedu soup\nFresh jute leaves: Pluck the jute leaves from the stem if using fresh leaves. Rinse and make sure it is sand free and transfer to a blender. Add little water to aid blending and blend until coarse or puree if that is the texture you prefer. (Tip add about 1 cup of water to blend 4 to 5 cups of tightly packed ewedu, too much water would hinder the vegetable from drawing)\nTransfer the blended vegetable to a saucepan and place on low medium heat. Add melon paste in bits, iru and cook for about 2 minutes. stir the soup and break the lumps of melon into the soup with the back of the spoon. Add ground crayfish, salt and bouillon powder and stir to combine.\nContinue to cook for another 3 minutes, taste and adjust seasoning accordingly.\nHow to cook frozen ewedu soup\nDefrost the frozen molokhia: you can use the defrost function of your microwave to achieve this or soak the frozen vegetable while still in the bag in warm water. Another way to defrost frozen jute leaves if by leaving it in the fridge overnight.\nCook: Place a pan on low-medium heat, add ¾ cup of water and bring to a gentle boil for about a minute (this is assuming you will be cooking 400g of frozen jute leaves) then add melon paste to the boiling water in bits followed by the washed locust beans.\nDo not stir as you want the melon to solidify a bit. cook on medium heat for 2 minutes or so the stir to combine, break the lumps of egusi with the back of the spoon.\nPour the thawed ewedu to the pot and stir to combine. Add ground crayfish, salt and bouillon powder, stir and bring to a gentle boil for another 3 minutes. taste and adjust the seasoning to suit your preference.\nTake if off the heat immediately and serve with your Nigerian soup of choice.\nNotes\nStoring instructions\nIn the fridge: ewedu would last for up to 3 days in the fridge if stored at the right temperature. Make sure it cools completely and store it in an airtight container. I prefer to store it at the back of the fridge.\nFreezer: let it cool and transfer into a Ziploc bag or an airtight container and store in the freezer for up to 3 days\nTo reheat: simply warm in the microwave for about 30 seconds to 1 minute depending on the quantity. Frozen cooked ewedu can be warmed in the microwave from frozen. Alternatively leave to thaw in the fridge overnight and warm in the microwave as at when needed.\n« Easy Hot Cross Bun Recipe\n9 Ways to Reduce Food Waste »\nReader Interactions\nComments\nMargaret says\nFebruary 03, 2025 at 6:28 pm\nTried this for the first time and I’m impressed! I used the frozen packet and it came out perfect and delicious💞 No more spending money for tiny portions. Thank you\nReply\nAjoke says\nMarch 18, 2025 at 10:03 pm\nMy pleasure Margaret, I am glad you loved it.\nReply\nMr A says\nApril 13, 2023 at 1:09 am\nHello Ajoke, i hope my message finds you well ?\nI accidentally found your platform today and i was just laughing!\nI have tried cooking Ewedu but most of the times it just doesn't draw and ogbono that one is a different palava. I just can't cook ogbono at all!.\nWhat's more Fufu is a no go area for me. I suspect you're already dying with laughter.\nAnyway, you've got a lovely set-up here and i wish you more grace.\nReply\nFlora says\nMarch 08, 2022 at 2:14 am\nThank you.\nReply\n5 from 3 votes (1 rating without comment)\nLeave a Reply Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\nPrimary Sidebar\nHello, my name is Ajoke, and welcome to my food world, I love to cook in my lively little kitchen. Join me in the adventure of cooking what we all call warm, hearty, and quick meals...\nMore about me →\nHello, my name is Ajoke, and welcome to my food world, I love to cook in my lively little kitchen. Join me in the adventure of cooking what we all call warm, hearty, and quick meals...\nMore about me →\nRate This Recipe\nRecipe Ratings without Comment\nSomething went wrong. Please try again.",
+ "ingekort": false
+}
