@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - majoraan
+  - marjoram
+  - gedroogde majoraan
 foodex2: A00XX
 ---
 
