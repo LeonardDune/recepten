@@ -5,6 +5,9 @@ alleen receptpagina's die nieuw zijn: niet ouder dan 10 dagen, nog geen bron van
 een recept en niet overgeslagen. Daarnaast de eerste twee open klassiekers.
 Een site zonder feed kan ook: zet dan de paginalijst (sitemap) in de tabel, met
 achter # de rubrieken die meedoen. De publicatiedatum komt dan van de pagina zelf.
+Achter een feed betekent #eigen: alleen links naar de site zelf. Achter een
+overzichtspagina betekent #slugs=/gerechten/: haal de recepten uit de gegevens op
+die pagina en open ze onder dat pad.
 Resultaat: _Setup/Binnengekomen/<naam>.json en overzicht.json.
 """
 import html
@@ -93,6 +96,14 @@ def lijst_items(xml, rubrieken, grens, gezien):
         if rubrieken and not any(delen[0].startswith(r) for r in rubrieken):
             continue
         yield link
+
+
+def overzicht_items(pagina, adres, pad):
+    """Recepten uit de gegevens die in een overzichtspagina zitten, met aanmaakdatum."""
+    kaal = pagina.replace('\\"', '"')
+    for ms, slug, titel in re.findall(
+            r'"creationDate":(\d{13}),(?:(?!"creationDate").){0,400}?"slug":"([a-z0-9-]+)"(?:(?!"creationDate").){0,300}?"authorId":(?:(?!"creationDate").){0,120}?"title":"([^"]*)"', kaal):
+        yield {"titel": titel, "datum": datetime.fromtimestamp(int(ms) / 1000, timezone.utc), "link": urljoin(adres, pad + slug)}
 
 
 def verschenen(bron):
@@ -217,7 +228,14 @@ def main():
                         nieuw[sleutel(link)] = {"soort": "feed", "site": site, "opmerking": opmerking,
                                                 "titel": html.unescape(titel[1]).strip() if titel else link, "datum": datum, "link": link}
                 continue
-            items = list(feed_items(xml))
+            if rubrieken.startswith("slugs="):
+                items = list(overzicht_items(xml, adres, rubrieken.removeprefix("slugs=")))
+            else:
+                items = list(feed_items(xml))
+                if items and rubrieken == "eigen":
+                    items = [i for i in items if urlsplit(i["link"]).hostname == urlsplit(adres).hostname]
+                    if not items:
+                        continue
             if not items:
                 raise ValueError("geen items in de feed")
         except Exception as e:

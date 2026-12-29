@@ -25,6 +25,8 @@ De routine "Recept Monitor" leest dit bestand elke avond. Een site erbij of eraf
 | Pilar's Chilean Food & Garden | https://www.chileanfoodandgarden.com/feed/ | ja | Chileens; feed op 27-12-2026 nog niet getest |
 | Rutger Bakt | https://rutgerbakt.nl/sitemap-recepten.xml#brood,taart,gebak,cake,koek,friandise,bladerdeeg,basisrecepten,sinterklaas,kerst,oud-en-nieuw,paas | ja | Nederlands; geen feed, daarom de paginalijst met achter # de rubrieken; hartige kerst- en feestgerechten overslaan |
 | Weekend Bakery | https://www.weekendbakery.com/feed/ | ja | brood; staat een recept er in het Nederlands en in het Engels, neem dan alleen het Nederlandse; artikelen overslaan |
+| Pati Jinich | https://patijinich.com/feed/#eigen | ja | Mexicaans; ook nieuws en persberichten, die overslaan; #eigen: alleen links naar haar eigen site |
+| Dagelijkse Kost | https://dagelijksekost.vrt.be/gerechten#slugs=/gerechten/ | ja | Vlaams, van Jeroen Meus; geen feed, daarom het overzicht van de week; bron noemen als Dagelijkse Kost |
 | Culy | https://www.culy.nl/recepten/feed/ | nee | geblokkeerd voor Claude; zelf clippen |
 | BBC Good Food | https://www.bbcgoodfood.com/recipes/feed/atom | nee | geblokkeerd voor Claude; zelf clippen |
 
@@ -78,6 +80,36 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | Snel bladerdeeg | frans | https://www.weekendbakery.com/posts/heb-je-even-zelf-snel-bladerdeeg-maken-doe-je-zo/ | Snel bladerdeeg |
 | Amandelspijs | nederlands | https://www.weekendbakery.com/posts/zelf-amandelspijs-maken-2/ | Amandelspijs maken |
 | Roze koeken | nederlands | https://www.weekendbakery.com/posts/roze-koeken/ | Roze koeken |
+| Mole poblano | mexicaans | https://patijinich.com/mole_poblano_de_los_angeles/ | open |
+| Tacos al pastor | mexicaans | https://patijinich.com/tacos-al-pastor/ | open |
+| Carnitas | mexicaans | https://patijinich.com/carnitas/ | open |
+| Rode pozole | mexicaans | https://patijinich.com/red-pozole-with-traditional-garnishes/ | open |
+| Tortillasoep | mexicaans | https://patijinich.com/tortilla-soup/ | open |
+| Sopa de lima | mexicaans | https://patijinich.com/lima-soup/ | open |
+| Huevos motuleños | mexicaans | https://patijinich.com/motuleno-eggs/ | open |
+| Birriadillas | mexicaans | https://patijinich.com/birriadillas/ | open |
+| Tacos gobernador | mexicaans | https://patijinich.com/governor-shrimp-tacos/ | open |
+| Vistaco's uit Baja | mexicaans | https://patijinich.com/cali-baja-fish-tacos/ | open |
+| Witloof met hesp en kaas | belgisch | https://dagelijksekost.vrt.be/gerechten/witloof-met-hesp-en-kaas | open |
+| Stoofvlees met friet | belgisch | https://dagelijksekost.vrt.be/gerechten/stoofvlees-met-friet | open |
+| Vol-au-vent | belgisch | https://dagelijksekost.vrt.be/gerechten/vol-au-vent | open |
+| Garnaalkroketten | belgisch | https://dagelijksekost.vrt.be/gerechten/garnaalkroketten | open |
+| Konijn met pruimen | belgisch | https://dagelijksekost.vrt.be/gerechten/konijn-met-pruimen | open |
+| Balletjes in tomatensaus | belgisch | https://dagelijksekost.vrt.be/gerechten/balletjes-in-tomatensaus | open |
+| Mosselen met friet | belgisch | https://dagelijksekost.vrt.be/gerechten/mosselen-friet | open |
+| Asperges op Vlaamse wijze | belgisch | https://dagelijksekost.vrt.be/gerechten/asperges-op-vlaamse-wijze | open |
+| Tomaat-garnaal | belgisch | https://dagelijksekost.vrt.be/gerechten/tomaat-garnaal | open |
+| Scampi diabolique | belgisch | https://dagelijksekost.vrt.be/gerechten/gegratineerde-scampi-diabolique | open |
+| Vispotje met venkel | nederlands | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-vispotje | open |
+| Farinata | italiaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-farinata | open |
+| Irish stew met Guinness | iers | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-irish-stew-met-guinness-en-pastinaak-gnocchi | open |
+| Pastinaak-appelsoep | nederlands | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-pastinaak-appelsoep | open |
+| Farrotto | italiaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-farrotto-met-shiitake-en-asperges | open |
+| Escabeche van panharing | spaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-escabeche-van-panharing | open |
+| Orecchiette cime di rapa | italiaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-orecchiette-cime-di-rapa-en-pangrattato-volgens-river-cafe | open |
+| Fruit-amandelclafoutis | frans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-fruit-amandelclafoutis | open |
+| Chili met chocolade | mexicaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-chili-met-chocolade | open |
+| Broodpuddingtaart | nederlands | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-broodpuddingtaart | open |
 
 ## Overgeslagen links
 
