@@ -63,6 +63,9 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | Soezendeeg | frans | https://rutgerbakt.nl/basisrecepten/how-to-soezendeeg/ | open |
 | Cake, basisrecept | nederlands | https://rutgerbakt.nl/basisrecepten/cake-basisrecept/ | open |
 | Appeltaart | nederlands | https://rutgerbakt.nl/taart-recepten/appeltaart/recept-de-lekkerste-appeltaart/ | open |
+| Biscuit | nederlands | zoek op https://rutgerbakt.nl/taart-recepten/slagroomtaart/klassieke-slagroomtaart-recept/ | open |
+| Trempeersiroop | nederlands | zoek op https://rutgerbakt.nl/taart-recepten/slagroomtaart/klassieke-slagroomtaart-recept/ | open |
+| Vlaaideeg | nederlands | zoek op https://rutgerbakt.nl/taart-recepten/vlaai-recepten/kruimelvlaai-recept/ | open |
 | Slagroomtaart | nederlands | https://rutgerbakt.nl/taart-recepten/slagroomtaart/klassieke-slagroomtaart-recept/ | open |
 | Kruimelvlaai | nederlands | https://rutgerbakt.nl/taart-recepten/vlaai-recepten/kruimelvlaai-recept/ | open |
 | Boterkoek | nederlands | https://rutgerbakt.nl/koek-recepten/recept-de-perfecte-boterkoek/ | open |
