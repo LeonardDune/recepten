@@ -65,6 +65,7 @@ Ingrediënten worden als `[[wikilinks]]` geschreven zodat ze linken naar notes i
 - Elke notitie in `02 Ingredients/` is één ingrediënt. De bestandsnaam is de hoofdnaam. Andere namen, ook Engelse en andere spellingen, staan in `aliases`.
 - Zoek vóór het schrijven van een recept elk ingrediënt op in `02 Ingredients/`: eerst als bestandsnaam, dan in de `aliases` (`grep -ril "cilantro" "02 Ingredients"`). Gevonden: gebruik `[[hoofdnaam]]` of `[[hoofdnaam|andere tekst]]`. Link nooit naar een synoniem.
 - Maak alleen een nieuwe notitie als er echt niets past. Naam: Nederlands, enkelvoud als dat gewoon is, kleine letters, zonder bereiding ("ui", niet "gesnipperde ui"). Zet de Engelse naam meteen in `aliases`.
+- **Gangbare vervanger:** noemt de bron een gangbare vervanger voor een lastig verkrijgbaar ingrediënt, geef die dan een eigen notitie als hij er nog niet is, en link hem in de ingrediëntenlijst achter het origineel: `450 g [[warqa]] of [[filodeeg]]`. Het origineel staat vooraan. Wijkt de hoeveelheid of de werkwijze af, zet dat in de notities van het recept. Verzin zelf geen vervangers.
 - Houd uit elkaar: chilipoeder en chilipeper, koriander (vers) en ketoembar (gemalen), gember en gemberpoeder. Lombok is iets anders dan rode peper. Rode peper is Spaanse peper. Ketjap zonder toevoeging is ketjap manis. Kokosmeel in een Indonesisch recept is kokosrasp. Garnalen, rauwe garnalen en grote garnalen zijn verschillende producten; garnalen zonder toevoeging zijn Hollandse garnalen. Gamba's (king prawns), langoustines, scampi, rivierkreeft en kreeft zijn elk een eigen ingrediënt, nooit een synoniem van garnalen of van elkaar. Worden garnalen in het gerecht zelf gaar, gebruik dan rauwe garnalen. Crayfish in een West-Afrikaans recept is ebi.
 - `winkelnaam`: waar de app op zoekt bij de winkel, als dat anders is dan de hoofdnaam (sereh: citroengras).
 - `koop_als` en `koop_per`: wat er gekocht wordt als het uit iets anders komt (limoensap: `koop_als: limoen`, `koop_per: 2 el`). Leegmaken zet het uit.
@@ -104,7 +105,7 @@ Elke avond haalt de routine "Recept Monitor" nieuwe recepten op van de sites in 
 - Site erbij of eraf: tabel in `_Setup/Receptfeeds.md`.
 - Overgeslagen links staan onderaan datzelfde bestand.
 - Commitbericht bij nieuwe recepten, ook buiten de routine: `recept: ` en dan alle titels met een komma ertussen, het laatst gemaakte recept achteraan.
-- De routine opent zelf geen websites, want daar vraagt een cloudtaak toestemming voor. De GitHub Action `.github/workflows/receptfeeds.yml` draait `_Setup/feeds_ophalen.py` rond 18:17 of 19:17. Die bekijkt de feeds en haalt alleen receptpagina's op die nog niet in de vault staan.
+- De routine opent zelf geen websites, want daar vraagt een cloudtaak toestemming voor. De GitHub Action `.github/workflows/receptfeeds.yml` draait `_Setup/feeds_ophalen.py` drie keer per dag, om 06:17, 12:17 en 18:17 (zomertijd: een uur later). Drie keer, omdat GitHub geplande runs soms uren te laat start. Die bekijkt de feeds en haalt alleen receptpagina's op die nog niet in de vault staan.
 - Opgehaalde pagina's staan in `_Setup/Binnengekomen/`, met `overzicht.json` erbij. De routine verwijdert een bestand zodra het verwerkt of overgeslagen is.
 
 ## Laptop Sync: Obsidian Git
