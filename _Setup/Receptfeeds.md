@@ -14,13 +14,13 @@ De routine "Recept Monitor" leest dit bestand elke avond. Een site erbij of eraf
 | Muy Bueno | https://muybuenoblog.com/feed/ | ja | Mexicaans |
 | Spain on a Fork | https://spainonafork.com/feed/ | ja | Spaans; maten deels metrisch |
 | Chef Lola's Kitchen | https://cheflolaskitchen.com/feed/ | ja | Nigeriaans; ook lijstjes |
-| Immaculate Bites | https://www.africanbites.com/feed/ | ja | alleen Afrikaanse en Caribische gerechten; algemene Amerikaanse gerechten overslaan |
+| Immaculate Bites | https://www.africanbites.com/feed/ | ja | vooral Afrikaans, Caribisch en Amerikaans; alle keukens doen mee |
 | Eat with Afia | https://eatwithafia.com/feed/ | ja | Ghanees en Nigeriaans |
 | The Mediterranean Dish | https://www.themediterraneandish.com/feed/ | ja | mediterraan; lange feed, zo nodig verder lezen met offset |
 | Ozlem's Turkish Table | https://ozlemsturkishtable.com/feed/ | ja | Turks |
 | Mia Kouppa | https://www.miakouppa.com/feed/ | ja | Grieks; lange feed |
 | Salima's Kitchen | https://salimaskitchen.com/feed/ | ja | Cubaans, Puerto Ricaans en Marokkaans |
-| Laylita's Recipes | https://www.laylita.com/recipes/feed/ | ja | Ecuadoriaans en Zuid-Amerikaans; algemene gerechten overslaan |
+| Laylita's Recipes | https://www.laylita.com/recipes/feed/ | ja | vooral Ecuadoriaans en Zuid-Amerikaans; alle keukens doen mee |
 | My Colombian Recipes | https://www.mycolombianrecipes.com/feed/ | ja | Colombiaans; feed op 27-12-2026 nog niet getest |
 | Pilar's Chilean Food & Garden | https://www.chileanfoodandgarden.com/feed/ | ja | Chileens; feed op 27-12-2026 nog niet getest |
 | Rutger Bakt | https://rutgerbakt.nl/sitemap-recepten.xml#brood,taart,gebak,cake,koek,friandise,bladerdeeg,basisrecepten,sinterklaas,kerst,oud-en-nieuw,paas | ja | Nederlands; geen feed, daarom de paginalijst met achter # de rubrieken; hartige kerst- en feestgerechten overslaan |
@@ -34,8 +34,9 @@ De routine "Recept Monitor" leest dit bestand elke avond. Een site erbij of eraf
 
 - Uit de feeds alleen items van de laatste 10 dagen (publicatiedatum in de feed). Dit geldt niet voor Archieven en Klassiekers.
 - Alleen een pagina met één recept. Artikelen, lijstjes en productkeuzes: overslaan.
+- Alle keukens zijn welkom, ook nieuwe. Sla een recept nooit over om de keuken.
 - Hoogstens 10 recepten per keer, de oudste eerst. De rest komt de volgende avond.
-- Gebruik voor `cuisine` een naam die de weekmenu-app kent, zoals marokkaans, nigeriaans, ghanees, senegalees, keniaans, ethiopisch, tunesisch, zuid-afrikaans, ecuadoriaans, colombiaans, chileens, peruaans, argentijns, braziliaans, venezolaans, cubaans, puerto ricaans, spaans, turks, grieks. Past er niets, gebruik dan afrikaans, caraibisch of mediterraans.
+- Gebruik voor `cuisine` een naam die de weekmenu-app kent, zoals marokkaans, nigeriaans, ghanees, senegalees, keniaans, ethiopisch, tunesisch, zuid-afrikaans, ecuadoriaans, colombiaans, chileens, peruaans, argentijns, braziliaans, venezolaans, cubaans, puerto ricaans, spaans, turks, grieks. Past er niets, gebruik dan afrikaans, caraibisch, mediterraans of amerikaans, of de naam van de nieuwe keuken in kleine letters.
 - Een link die hieronder staat of al `source` is van een recept, wordt niet opnieuw gelezen.
 
 ## Archieven
@@ -144,9 +145,6 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | 2026-12-27 | https://cheflolaskitchen.com/10-christmas-chicken-recipes-for-a-festive-holiday-dinner/ | verzamelartikel |
 | 2026-12-27 | https://italianfoodforever.com/2026/12/an-italian-christmas/ | artikel zonder recept |
 | 2026-12-27 | https://italianfoodforever.com/2026/12/feast-of-the-seven-fishes/ | verzamelartikel |
-| 2026-12-27 | https://www.africanbites.com/lamb-loin-chops/ | algemeen gerecht, niet Afrikaans of Caribisch |
-| 2026-12-27 | https://www.africanbites.com/egg-fried-rice/ | algemeen gerecht, niet Afrikaans of Caribisch |
-| 2026-12-27 | https://www.africanbites.com/spiced-nuts/ | algemeen gerecht, niet Afrikaans of Caribisch |
 | 2026-12-27 | https://cheflolaskitchen.com/christmas-salad-recipes/ | verzamelartikel |
 | 2026-12-27 | https://www.saveur.com/recipes/most-popular-recipes-2026/ | verzamelartikel |
 | 2026-12-27 | https://www.saveur.com/culture/amused-bouche-tom-colicchio/ | artikel zonder recept |
@@ -154,6 +152,4 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | 2026-12-27 | https://www.mycolombianrecipes.com/weekly-dinner-ideas-9/ | verzamelartikel |
 | 2026-12-27 | https://www.themediterraneandish.com/healthy-air-fryer-recipes/ | verzamelartikel |
 | 2026-12-29 | https://www.weekendbakery.com/posts/sugar-plum-sourdough/ | dubbel van Zuurdesembrood met pruimen, kersen en kaneel (Engelse versie) |
-| 2026-12-29 | https://www.africanbites.com/taco-pasta/ | algemeen gerecht, niet Afrikaans of Caribisch |
-| 2026-12-29 | https://www.africanbites.com/roast-cornish-hens/ | algemeen gerecht, niet Afrikaans of Caribisch |
 | 2026-12-29 | https://www.saveur.com/travel/best-hotels-2026/ | artikel zonder recept |
