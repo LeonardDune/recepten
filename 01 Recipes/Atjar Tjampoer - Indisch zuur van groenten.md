@@ -43,6 +43,9 @@ tags:
 - 1/2 [[komkommer]] (van zaad ontdaan en in stukjes gesneden)
 - 4 [[groene lombok|groene lomboks]]
 - 8 eetlepels [[azijn]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 [[rode lombok]] (ontpit en in repen gesneden)

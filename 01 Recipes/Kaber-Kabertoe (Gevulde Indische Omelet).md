@@ -41,6 +41,9 @@ status: processed
 - 100 gram [[gehakt]], fijngesneden kippevlees, fijngesneden vis of garnalen
 - 2 eetlepels olie
 - 1/8 blokje santen
+
+### Kruiden
+
 - 2 eetlepels gesnipperde uien
 - 1/2 theelepel ketoembar
 - 1/4 theelepel djinten

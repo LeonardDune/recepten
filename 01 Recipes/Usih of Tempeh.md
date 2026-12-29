@@ -38,6 +38,9 @@ status: processed
 - 1/4 blok [[santen]] (kokosroom)
 - 1/4 liter [[water]] (1 kop)
 - [[olie]]
+
+### Kruiden
+
 - 5 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
 - 1/2 theelepel [[kurkuma]]

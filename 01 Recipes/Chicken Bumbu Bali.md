@@ -34,6 +34,9 @@ tags:
 - 1 [[kip]] van ongeveer 1000 tot 1200 gram
 - 6 eetlepels [[olie]]
 - 1/2 blik [[tomatenpuree]]
+
+### Kruiden
+
 - 1/4 liter [[water]]
 - 3 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]

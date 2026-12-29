@@ -38,6 +38,9 @@ status: processed
 - 100 gram [[gehakt]]
 - 100 gram fijngehakte [[rauwe garnalen|garnalen]]
 - 1 eetlepel [[olie]]
+
+### Kruiden
+
 - 4 fijngehakte teentjes [[knoflook]]
 - 1 eetlepel [[oestersaus]]
 - 1 eetlepel [[ketjap asin|zoute sojasaus]] (Kikkoman) of [[ketjap manis|zoete sojasaus]] (kecap manis)

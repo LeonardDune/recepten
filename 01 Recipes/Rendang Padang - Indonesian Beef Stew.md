@@ -38,6 +38,9 @@ status: processed
 - 1/2 kg lever of hart ([[kippenlever]] aanbevolen)
 - 1 blok [[santen]] (kokosroom)
 - 1 liter [[water]]
+
+### Kruiden
+
 - 5 eetlepels gehakte uien
 - 5 gehakte teentjes [[knoflook]]
 - 10 [[rode peper|rode chilipepers]]

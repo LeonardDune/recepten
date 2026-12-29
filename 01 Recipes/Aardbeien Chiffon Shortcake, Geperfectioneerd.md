@@ -37,6 +37,9 @@ tags:
 > Een vereenvoudigde en verbeterde versie van de klassieke aardbeien chiffon shortcake: luchtig licht, gevuld met verse aardbeien en gestabiliseerde slagroom. Gemaakt met gewone bloem en kristalsuiker, zonder wijnsteen of zeven. De cakelagen blijven tot 5 à 6 dagen goed op kamertemperatuur, en de volledig opgebouwde taart houdt het meerdere dagen in de koelkast.
 
 ## Ingrediënten
+
+### Cakelagen
+
 - 5 grote [[ei|eieren]], gesplitst
 - Fijn geraspte schil van een halve citroen
 - 250 gram [[suiker|kristalsuiker]], verdeeld
@@ -47,6 +50,9 @@ tags:
 - 1,5 theelepel [[bakpoeder]]
 - 0,75 theelepel koosjer [[zout]]
 - 1,5 theelepel vers [[citroensap]]
+
+### Opbouw
+
 - 550 ml [[slagroom]] of volle room
 - 30 gram [[poedersuiker]]
 - 15 ml [[vanille-extract]]

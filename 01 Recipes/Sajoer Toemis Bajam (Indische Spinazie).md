@@ -41,6 +41,9 @@ tags:
 
 ## Ingrediënten
 - 3/4 kg [[spinazie]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde ui
 - 1 gesnipperd teentje [[knoflook]]
 - 1/2 theelepel [[sambal terasi]]

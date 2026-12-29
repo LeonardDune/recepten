@@ -36,6 +36,9 @@ tags:
 - 6 eetlepels [[rijstmeel]]
 - 6 eetlepels [[water]]
 - 2 dl [[frituurolie]]
+
+### Kruiden
+
 - 3 gehakte teentjes [[knoflook]]
 - 5 geroosterde [[kemirinoten]]
 - 1 theelepel [[ketoembar]] (gemalen koriander)

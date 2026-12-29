@@ -46,6 +46,9 @@ status: processed
 - 5 middelgrote [[tomaat|tomaten]]
 - 1 eetlepel [[olie]]
 - sap van 1 [[citroen]]
+
+### Kruiden
+
 - 5 [[sjalot|sjalotten]] (niet te vervangen door grote uien)
 - 2 gesnipperde teentjes [[knoflook]]
 - 2 theelepels [[kurkuma|koenjit]]

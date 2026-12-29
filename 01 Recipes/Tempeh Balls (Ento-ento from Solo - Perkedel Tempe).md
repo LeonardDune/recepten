@@ -37,6 +37,9 @@ status: processed
 - 500 gram [[tempeh]] (2 plakken van 250 gram)
 - [[olie]] om in te frituren
 - 1 ei (medium)
+
+### Kruiden
+
 - 3 eetlepels gesnipperde ui
 - 2 teentjes [[knoflook]], geraspt
 - 1 theelepel [[sambal oelek]]
@@ -44,6 +47,9 @@ status: processed
 - 1/2 theelepel [[djinten]] (komijn poeder)
 - 1 theelepel [[javaanse suiker]]
 - 1 theelepel [[zout]]
+
+### Voor het serveren
+
 - [[koriander|verse koriander]], fijngehakt (optioneel, ter garnering)
 - [[serundeng]] (geroosterde kokosrasp, optioneel, ter garnering)
 - [[ketjap manis]] (zoete sojasaus, als condiment)

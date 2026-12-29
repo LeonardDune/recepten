@@ -36,6 +36,9 @@ tags:
 - 2 [[ei|eieren]]
 - 2 eetlepels [[ebi|gedroogde garnalen]] of 50 gram verse [[rauwe garnalen|garnalen]]
 - 6 eetlepels [[olie]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 3 gesnipperde teentjes [[knoflook]]
 - 1 grote, gesneden [[prei]]

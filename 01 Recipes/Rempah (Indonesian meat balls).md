@@ -38,6 +38,9 @@ status: processed
 - 1 klein ei
 - extra kokosrasp om te paneren
 - olie om in te bakken
+
+### Kruiden
+
 - 2 eetlepels gehakte ui
 - 1 gehakt teentje knoflook
 - 2 theelepels koriander

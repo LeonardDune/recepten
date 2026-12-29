@@ -40,6 +40,9 @@ status: processed
 - 1/2 kg [[rundvlees]] of schapenvlees
 - 2 eetlepels olie
 - 3 kopjes water
+
+### Kruiden
+
 - 3 eetlepels gehakte uien
 - 1 theelepel sambal terasi
 - 2 gehakte en ontpitte chilipepers

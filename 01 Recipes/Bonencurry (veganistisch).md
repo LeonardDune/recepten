@@ -35,6 +35,9 @@ tags:
 > Een veganistische bonencurry met zelfgemaakte currypasta van verse kruiden en specerijen. Het gerecht combineert drie soorten bonen met prei, rode ui en kokoscrème voor een smaakvol en vullend gerecht. De resterende currypasta is minstens een week houdbaar in de koelkast en veel langer in de vriezer.
 
 ## Ingrediënten
+
+### Currypasta
+
 - 6 [[lente-ui|lenteuitjes]] (voor currypasta)
 - 4 tenen fijngesneden [[knoflook]] (voor currypasta)
 - 1 eetlepel verse [[gember]] in stukjes
@@ -49,6 +52,9 @@ tags:
 - 1 eetlepel [[honing]] of suiker
 - 1 theelepel [[zout]]
 - sap van 1 [[limoen]]
+
+### Bonencurry
+
 - 3 soorten bonen zoals [[kidneybonen]], [[zwarte bonen]] en [[kikkererwten]] (blik = 400 gram per blik)
 - halve [[prei]]
 - 1 [[rode ui]]

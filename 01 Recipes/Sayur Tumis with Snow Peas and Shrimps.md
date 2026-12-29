@@ -42,6 +42,9 @@ tags:
 - 100 gram gekookte [[garnalen]]/prawns
 - 1/2 liter [[kippenbouillon]] (van bouillonblokjes of restjes [[kippenbouillon]])
 - 2 eetlepels [[olie]]
+
+### Kruiden
+
 - 3 eetlepels gehakte uien
 - 1 gehakt teentje [[knoflook]]
 - 1 theelepel [[laos|galangapoeder]] (laos)

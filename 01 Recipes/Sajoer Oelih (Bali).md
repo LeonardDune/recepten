@@ -39,6 +39,9 @@ status: processed
 - 450 gram [[sperziebonen|prinsesseboontjes]] (sperziebonen)
 - 200 gram [[taugé]]
 - 1/6 blok [[santen]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 1 gesnipperd teentje [[knoflook]]
 - 1 theelepel [[sambal terasi]]

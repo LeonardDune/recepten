@@ -45,6 +45,9 @@ tags:
 - 1/2 blok [[tofu]]
 - 1/2 kg harde, bij voorkeur half-rijpe [[tomaat|tomaten]]
 - 100 gr gekookte [[garnalen]]
+
+### Kruiden
+
 - 3 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
 - 1 theelepel [[sambal terasi]]

@@ -36,6 +36,9 @@ tags:
 - 1 [[ei]]
 - [[paneermeel]]
 - [[olie]]
+
+### Kruiden
+
 - 3 eetlepels gehakte [[ui|uien]]
 - 1 gehakt teentje [[knoflook]]
 - 1 eetlepel gehakte [[selderij]]

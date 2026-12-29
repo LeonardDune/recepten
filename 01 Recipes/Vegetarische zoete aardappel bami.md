@@ -39,12 +39,18 @@ status: processed
 - [[spinazie]] (ongeveer 400 gram)
 - 1 [[courgette]]
 - 2 [[ei|eieren]]
+
+### Kruiden
+
 - 3 eetlepels zoute (Kikkoman) [[ketjap manis|ketjap]]
 - 2 theelepels [[gochujang]] (Koreaans)
 - 3 theelepels [[sesamolie]]
 - 1 ui
 - 2 tenen [[knoflook]]
 - [[sesamzaad|sesamzaadjes]]
+
+### Verder nodig
+
 - [[olie]] (om in te bakken)
 - [[zout]] en peper
 - Hoisinsaus (om te serveren)

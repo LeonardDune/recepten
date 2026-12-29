@@ -35,6 +35,9 @@ status: processed
 ## Ingrediënten
 - 1/2 kg [[kabeljauw]]- of schelvisfilets
 - 5 eetlepels olie
+
+### Kruiden
+
 - 2 eetlepels gesnipperde uien
 - 1 gesnipperd teentje knoflook
 - 2 theelepels sambal oelek

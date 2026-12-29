@@ -37,6 +37,9 @@ tags:
 - 1/2 kg [[rundvlees]]
 - 1/4 blok [[santen]] (kokosroom)
 - 3 dl [[water]]
+
+### Kruiden
+
 - 3 eetlepels gehakte [[ui|uien]]
 - 1 gehakt teentje [[knoflook]]
 - 1 theelepel [[laos]] (galangal)

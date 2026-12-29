@@ -33,6 +33,9 @@ status: processed
 ## Ingrediënten
 - 1/4 pond gehakt [[varkensvlees]]
 - 1 eetlepel [[olie]]
+
+### Kruiden
+
 - 1 eetlepel gehakte ui
 - sap van 2 teentjes [[knoflook]]
 - 1 theelepel [[suiker]]

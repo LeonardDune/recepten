@@ -35,6 +35,9 @@ status: processed
 - 1/2 kg minced beef
 - 5 tablespoons [[kokosrasp|coconut flour]] (grated coconut)
 - 4 tablespoons oil
+
+### Kruiden
+
 - 3 tablespoons chopped onions
 - 3 chopped garlic cloves
 - 2 teaspoons [[sambal oelek]]

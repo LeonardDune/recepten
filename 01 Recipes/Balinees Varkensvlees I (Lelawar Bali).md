@@ -36,6 +36,9 @@ tags:
 - 1/2 kg varkenlapjes (met een randje vet) of half-om-half [[gehakt]]
 - 6 eetlepels [[kokosrasp|kokosmeel]] ([[kokosrasp|geraspte kokos]])
 - [[olie]]
+
+### Kruiden
+
 - 5 eetlepels gesnipperde [[ui|uien]]
 - 5 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal terasi]]

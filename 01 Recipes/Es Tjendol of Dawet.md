@@ -43,17 +43,26 @@ status: processed
 > Tjendol Dawet is een populair Indonesisch/Aziatisch toetje of drankje bestaande uit groene rijstsliertjes (tjendol) gemaakt van mungboon- en/of rijstmeel, geserveerd met kokosmelk en Javaanse suikerstroop (gula jawa) over ijs. Er zijn drie varianten: met alleen mungboonmeel, met mungboon- en rijstmeel, of met mungboon-, rijst- en tapiocameel. Het recept is glutenvrij en kan worden aangevuld met bonen, jackfruit, lychees of jonge kokosnoot.
 
 ## Ingrediënten
+
+### Tjendol, variant 1: hun kwee
+
 - 75 gram [[hun kwee meel]] (mungboonmeel) - variant 1
 - 225 ml water - variant 1
 - pandanextract - variant 1
 - 1/2 eetlepel suiker - variant 1
 - 1/2 theelepel zout - variant 1
+
+### Tjendol, variant 2: hun kwee en rijstmeel
+
 - 25 gram Hun Kwee meel - variant 2
 - 50 gram rijstmeel - variant 2
 - 225 ml water - variant 2
 - pandanextract - variant 2
 - 1/2 eetlepel suiker - variant 2
 - 1/2 theelepel zout - variant 2
+
+### Tjendol, variant 3: hun kwee, tapioca en rijstmeel
+
 - 35 gram Hun Kwee meel - variant 3
 - 5 gram tapiocameel (1 eetlepel) - variant 3
 - 30 gram rijstmeel - variant 3
@@ -61,6 +70,9 @@ status: processed
 - pandanextract - variant 3
 - 1/2 theelepel zout - variant 3
 - 1/2 eetlepel suiker - variant 3
+
+### Voor in het glas
+
 - kokosmelk
 - 2/3 schijfjes gula jawa (Javaanse suiker)
 - pandanbladeren (optioneel)

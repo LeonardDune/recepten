@@ -34,6 +34,9 @@ tags:
 - 1/2 kg [[rundvlees]]
 - 4 eetlepels [[olie]]
 - 2 koppen [[water]]
+
+### Kruiden
+
 - 3 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]] (chilisalsa)

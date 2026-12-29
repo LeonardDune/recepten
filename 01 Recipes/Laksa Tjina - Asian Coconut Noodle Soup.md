@@ -47,6 +47,9 @@ status: processed
 - 4 hardgekookte [[ei|eieren]]
 - 3 eetlepels gesneden [[prei]]
 - sap van 1 [[citroen]]
+
+### Kruiden
+
 - 3 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
 - 2 [[salamblad|salambladen]] (Aziatisch laurierblad)

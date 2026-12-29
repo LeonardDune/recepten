@@ -40,12 +40,18 @@ status: processed
 - 8 [[ansjovis]]
 - 1 eetlepel [[ansjovisolie]] (uit het potje)
 - 5 [[kerstomaatjes]]
+
+### Kruiden
+
 - 1 teen [[knoflook]]
 - 1 kleine ui
 - 1/2 [[chilipeper]]
 - 1 theelepel [[laos]]
 - 1 blad [[salamblad]]
 - halve [[sereh|citroengras]]
+
+### Verder nodig
+
 - 2 espressokopjes [[water]]
 
 ## Bereiding

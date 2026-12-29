@@ -39,6 +39,9 @@ tags:
 - 1/10 blok [[santen]] (kokosroom)
 - 1 eetlepel [[olie]]
 - 2 koppen [[water]]
+
+### Kruiden
+
 - 3 eetlepels gehakte [[ui|uien]]
 - 3 gehakte teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]] (chilisaus met garnalenpasta)

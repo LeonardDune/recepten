@@ -44,6 +44,9 @@ status: processed
 - 1/2 pot [[pindakaas]]
 - 1 à 2 dl [[water]]
 - 2 eetlepels [[olie]]
+
+### Kruiden
+
 - 5 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]]

@@ -38,6 +38,9 @@ status: processed
 ## Ingrediënten
 - 1 kg [[varkensvlees]]
 - 1/2 eetlepel [[olie]]
+
+### Kruiden
+
 - 2 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
 - 4 schijfjes [[gember|gemberwortel]]

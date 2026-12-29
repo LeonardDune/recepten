@@ -42,11 +42,17 @@ status: processed
 - 675 g verse [[asperge|asperges]], bijgesneden en diagonaal in stukken van 5 cm gesneden
 - 475 g rijpe [[kerstomaatjes|cherrytomaatjes]], gehalveerd
 - 1 kleine [[rode ui]], in dunne reepjes gesneden
+
+### Dressing
+
 - 3 el [[rode wijnazijn]]
 - 1 el [[honing]]
 - [[zout]] en peper naar smaak
 - 1 tl gedroogde [[oregano]]
 - 80 ml extra vergine [[olijfolie]]
+
+### Topping
+
 - 80 g [[gorgonzola]], verkruimeld
 - 80 g licht geroosterd [[amandelschaafsel]]
 

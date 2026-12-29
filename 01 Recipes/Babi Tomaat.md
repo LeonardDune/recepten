@@ -38,6 +38,9 @@ tags:
 - 2 eetlepels [[water]]
 - 3-4 [[tomaat|tomaten]]
 - 1 eetlepel [[tomatenpuree]]
+
+### Kruiden
+
 - 10 eetlepels gesnipperde [[ui|uien]]
 - 4 gesnipperde teentjes [[knoflook]]
 - 1/2 theelepel [[peper]]

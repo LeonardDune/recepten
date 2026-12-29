@@ -39,6 +39,9 @@ status: processed
 > Spekkoek bolletjes zijn Noorse zoete kaneelbroodjes (kanelknuter) op z'n Indisch, gemaakt met spekkoekkruiden zoals kaneel, anijs, nootmuskaat, kardemon en kruidnagelgruis. Door de combinatie van volkoren meel en bloem zijn ze luchtig maar stevig, en de rijke spekkoekkruidenvulling maakt ze bijzonder van smaak. Na een dag zijn de kruiden er nog dieper ingetrokken en smaken ze nog lekkerder.
 
 ## Ingrediënten
+
+### Deeg
+
 - 300 gram [[volkorenmeel]]
 - 700 gram [[bloem]]
 - 125 gram [[boter]] (voor deeg)
@@ -47,6 +50,9 @@ status: processed
 - 150 gram witte [[suiker]]
 - 2 zakjes [[instantgist]] (7 gram per stuk)
 - 1 theelepel [[zout]]
+
+### Vulling
+
 - 2 eetlepels [[kaneel]] (voor vulling)
 - 1 theelepel [[anijs]] (voor vulling)
 - 1 theelepel [[nootmuskaat]] (voor vulling)

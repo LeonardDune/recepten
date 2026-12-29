@@ -39,6 +39,9 @@ tags:
 
 ## Ingrediënten
 - 3/4 kg [[raapstelen]] (turnip greens/tops)
+
+### Kruiden
+
 - 3 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
 - 1/2 theelepel [[sambal terasi]] (chili met garnalenpasta)

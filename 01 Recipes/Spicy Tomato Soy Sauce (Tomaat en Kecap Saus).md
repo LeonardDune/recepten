@@ -38,6 +38,9 @@ status: processed
 - 2 grote tomaten
 - 2 eetlepels [[azijn]]
 - 1 eetlepel [[olie]]
+
+### Kruiden
+
 - 3 eetlepels gehakte ui
 - 2 gehakte [[knoflook|knoflookteentjes]]
 - 1 eetlepel [[sambal oelek]]

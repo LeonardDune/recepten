@@ -36,6 +36,9 @@ status: processed
 - 200 gram [[kokosrasp|kokosmeel]] (geraspte kokos)
 - 2 medium eieren
 - 1 lepel [[maizena]]
+
+### Kruiden
+
 - 5 eetlepels gesnipperde uien
 - 3 gesnipperde teentjes [[knoflook]]
 - 1 gesneden [[lombok]] (ontpit)
@@ -43,6 +46,9 @@ status: processed
 - 1/2 theelepel [[djinten]] (komijnpoeder)
 - 1 theelepel [[suiker]]
 - 1/2 theelepel [[zout]]
+
+### Verder nodig
+
 - [[olie]] om in te bakken
 
 ## Bereiding

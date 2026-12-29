@@ -42,6 +42,9 @@ status: processed
 - 2 eetlepels [[ebi]] (gedroogde garnalen)
 - 1 [[bouillonblokje]]
 - 1/2 liter [[water]]
+
+### Kruiden
+
 - 3 eetlepels gehakte uien
 - 2 gehakte [[knoflook|knoflookteentjes]]
 - 1 theelepel [[sambal terasi]]

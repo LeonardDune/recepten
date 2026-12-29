@@ -39,6 +39,9 @@ status: processed
 ## Ingrediënten
 - 4 [[lekkerbekjes]] of overgebleven moten gebakken vis
 - 2 eetlepels [[olie]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[gemberpoeder]]

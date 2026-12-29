@@ -38,6 +38,9 @@ status: processed
 > Lemper is een klassieke Indonesische kleefrijstsnack gevuld met zoete, kruidige kipflos. De kokoszachte ketanrijst wordt gestoomd met pandanblad, salam en jeruk purut, en gevuld met een aromatische bumbu van kip met kunjit, komijn, koriander en tamarinde. Een arbeidsintensieve maar heerlijke snack die ook goed in te vriezen is.
 
 ## Ingrediënten
+
+### Ketanrijst
+
 - 500 gram [[kleefrijst|ketanrijst]] (sticky rice)
 - 550 ml [[kokosmelk]]
 - 2 [[pandanblad|pandanbladeren]]
@@ -45,6 +48,9 @@ status: processed
 - 4 [[salamblad]] blaadjes
 - 1 [[sereh|citroengras]] beurs geslagen
 - 1/2 theelepel [[zout]]
+
+### Kipvulling
+
 - 250 gram [[kipfilet]]
 - 4 eetlepels [[rode ui]]
 - 3 tenen [[knoflook]]

@@ -35,6 +35,9 @@ status: processed
 - 2 eggs
 - 4 potatoes, grated
 - oil or butter
+
+### Kruiden
+
 - 1 tablespoon chopped onion
 - 1/2 teaspoon sambal ulek
 - juice of 1 clove of garlic

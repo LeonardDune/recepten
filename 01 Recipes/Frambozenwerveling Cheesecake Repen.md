@@ -39,12 +39,21 @@ tags:
 > Romige, licht citroensmaakige cheesecake repen met een boterkoekbodem en een prachtige frambozenwerveling. Eenvoudig te maken maar indrukwekkend van uiterlijk, perfect voor picknicks, potlucks en feestjes.
 
 ## Ingrediënten
+
+### Bodem
+
 - 110 g graham cracker- of digestive koekkruimels (ca. 7 vellen graham crackers)
 - 2 el (25 g) [[suiker|kristalsuiker]] (voor de bodem)
 - snufje [[zout]]
 - 3 el (45 g) ongezouten [[boter]], gesmolten
+
+### Frambozenwerveling
+
 - 170 g verse of ontdooide diepvries [[framboos|frambozen]]
 - 2 el (25 g) [[suiker|kristalsuiker]] (voor de werveling)
+
+### Cheesecake
+
 - 130 g [[suiker|kristalsuiker]] (voor de cheesecake)
 - 450 g [[roomkaas]] (2 pakjes van 225 g), op kamertemperatuur
 - 3 grote [[ei|eieren]]

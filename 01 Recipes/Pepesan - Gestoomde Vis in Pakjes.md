@@ -38,6 +38,9 @@ status: processed
 ## Ingrediënten
 - 1/4 kg [[kabeljauw|kabeljauwfilets]]
 - 4 stukken [[aluminiumfolie]] van +/- 12x15 cm
+
+### Kruiden
+
 - 3 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]

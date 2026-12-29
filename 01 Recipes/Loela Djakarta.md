@@ -40,6 +40,9 @@ status: processed
 - 1 eetlepel [[boter]]
 - 2 eetlepels [[kokosrasp|kokosmeel]]
 - 1/4 l [[water]]
+
+### Kruiden
+
 - 1 eetlepel gesnipperde [[ui|uien]]
 - 1 theelepel [[ketoembar]]
 - 1/2 theelepel [[djinten]]

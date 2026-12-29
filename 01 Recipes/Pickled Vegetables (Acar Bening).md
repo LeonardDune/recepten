@@ -43,6 +43,9 @@ status: processed
 - 100 gram [[kool]] (witte, groene of [[groene kool|savooiekool]])
 - 100 gram [[sjalot|sjalotten]] of kleine uien
 - 4-6 eetlepels [[azijn]]
+
+### Kruiden
+
 - 1 theelepel [[suiker]]
 - 8 gekneusd [[peperkorrels]]
 - [[zout]]

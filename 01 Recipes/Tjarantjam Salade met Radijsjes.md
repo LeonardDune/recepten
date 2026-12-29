@@ -46,6 +46,9 @@ status: processed
 - 1/2 bosje radijsjes
 - 100 gram [[kokosrasp|kokosmeel]]
 - 2 eetlepels gesnipperde santen (kokoscrème)
+
+### Kruiden
+
 - 2 eetlepels gesnipperde uien
 - 1 gesnipperd teentje knoflook
 - 1 theelepel sambal oelek (of 1/2 chili peper fijngehakt met 1/2 theelepel zout)

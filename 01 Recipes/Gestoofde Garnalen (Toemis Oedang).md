@@ -37,6 +37,9 @@ status: processed
 - 1 kleine [[tomaat]]
 - 1 dl [[water]]
 - 2 eetlepels [[olie]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 1 theelepel [[sambal terasi]]
 - 1 eetlepel verse of 1 theelepel gedroogde [[basilicum]]

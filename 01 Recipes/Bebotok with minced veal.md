@@ -37,6 +37,9 @@ tags:
 - 1 groene, witte of [[groene kool|savooiekool]]
 - 1/6 blok [[santen]] (kokosroom)
 - 2 eetlepels [[olie]]
+
+### Kruiden
+
 - 3 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
 - 4 theelepels [[ketoembar]] (koriander)

@@ -38,6 +38,9 @@ status: processed
 - 50 grams smoked bacon
 - 2 tablespoons fried onions
 - 2 tablespoons of oil
+
+### Kruiden
+
 - 3 tablespoons chopped onions
 - 5 chopped cloves of garlic
 - 5 tablespoons chopped chives

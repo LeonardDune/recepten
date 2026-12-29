@@ -41,6 +41,9 @@ status: processed
 - 2 eetlepels [[olie]]
 - 1 theelepel [[boter]]
 - 3 eetlepels [[paneermeel]]
+
+### Kruiden
+
 - [[knoflook|knoflooksap]] van 2 teentjes
 - 1 eetlepel fijn gehakte platte [[peterselie]]
 - 1 theelepel [[peper]]

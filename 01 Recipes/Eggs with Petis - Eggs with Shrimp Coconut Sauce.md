@@ -40,6 +40,9 @@ tags:
 - 1/4 liters of [[water]]
 - 1/8 block [[santen]] (coconut cream)
 - 2 tablespoons of oil
+
+### Kruiden
+
 - 2 tablespoons of chopped onions
 - 2 chopped cloves of garlic
 - 1 teaspoon of [[sambal terasi]]

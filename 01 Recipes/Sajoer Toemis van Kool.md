@@ -39,6 +39,9 @@ status: processed
 
 ## Ingrediënten
 - 1/4 kg [[kool]] (groene, savooye- of [[witte kool]])
+
+### Kruiden
+
 - 3 eetlepels gesnipperde ui
 - 1 gesnipperd teentje [[knoflook]]
 - 1/2 theelepel [[sambal terasi]]

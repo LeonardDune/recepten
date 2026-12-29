@@ -36,6 +36,9 @@ status: processed
 > Nai Wong Bao zijn zachte gestoomde broodjes gevuld met zelfgemaakte pandancustard. Het deeg is luchtig en licht door de combinatie van gist, bakpoeder en kokosmelk. De pandancustard geeft een heerlijk groene kleur en een aromatische smaak. Perfect als snack of dessert na een dim sum maaltijd.
 
 ## Ingrediënten
+
+### Pandanvulling
+
 - 80 gram geraspte [[santen]] (kokosroom)
 - 50 gram [[suiker]]
 - 5 verse [[pandanblad|pandanbladeren]]
@@ -44,6 +47,9 @@ status: processed
 - 2 eetlepels [[maizena]]
 - 1/2 theelepel [[pandanextract]]
 - 100 milliliter [[water]]
+
+### Deeg
+
 - 200 gram gewone [[bloem]]
 - 7 gram [[gist]]
 - 1 theelepel [[bakpoeder]]

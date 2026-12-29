@@ -51,6 +51,9 @@ status: processed
 - [[peper]]
 - [[zout]]
 - [[ketjap asin|zoute ketjap]]
+
+### Pittige rode saus
+
 - 2 [[chilipeper|chili pepers]]
 - 1 uitgeperste teen [[knoflook]]
 - 1 eetlepel rode geroosterde [[paprikapoeder]]

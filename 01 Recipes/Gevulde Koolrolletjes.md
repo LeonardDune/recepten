@@ -40,6 +40,9 @@ status: processed
 - 2 eetlepels snippers van een blok [[santen]]
 - 2 eetlepels [[kokosrasp|kokosmeel]]
 - 2 dl [[bouillon]]
+
+### Kruiden
+
 - 1 eetlepel [[ketjap manis|ketjap]]
 - [[zout]]
 - 1 theelepel [[nootmuskaat]]
@@ -47,6 +50,9 @@ status: processed
 - 2 theelepels [[ketoembar]]
 - 1 teen [[knoflook]]
 - 2 eetlepels gesnipperde [[ui|uien]]
+
+### Verder nodig
+
 - 1 grote [[aardappel]]
 - 1 ei
 - klontjes [[boter]]

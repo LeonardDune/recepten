@@ -39,6 +39,9 @@ status: processed
 - 1 grote [[komkommer]]
 - 1 dl [[water]]
 - 6 eetlepels [[azijn]]
+
+### Kruiden
+
 - 10 [[sjalot|sjalotten]]
 - 3 gehakte [[knoflook|knoflookteentjes]]
 - 10 [[lombok|lomboks]] (chilipepers)

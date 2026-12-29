@@ -37,6 +37,9 @@ status: processed
 - 2 grote [[tomaat|tomaten]]
 - 2 eetlepels [[olie]]
 - 2 dl [[water]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]]

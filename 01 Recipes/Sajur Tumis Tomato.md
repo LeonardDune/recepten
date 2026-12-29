@@ -38,6 +38,9 @@ tags:
 
 ## Ingrediënten
 - 1/2 kg [[tomaat|tomaten]]
+
+### Kruiden
+
 - 3 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
 - 1/2 theelepel [[sambal terasi]] (garnalenpasta chilisaus)

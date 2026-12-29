@@ -42,6 +42,9 @@ status: processed
 - 200 gram [[wortel|wortelen]]
 - 1 grote [[aardappel]]
 - 1 eetlepel gehakte [[laksa]] (noedels)
+
+### Kruiden
+
 - 3 eetlepels gehakte uien
 - 2 gehakte teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]

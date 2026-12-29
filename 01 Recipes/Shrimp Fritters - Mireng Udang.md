@@ -35,6 +35,9 @@ status: processed
 ## Ingrediënten
 - 100 gram [[rauwe garnalen|garnalen]] (vers/rauw)
 - 50 gram [[rijstmeel]]
+
+### Kruiden
+
 - 1 dl [[water]]
 - 2 eetlepels gehakte ui
 - 1 theelepel [[ketoembar|korianderpoeder]] (ketumbar)

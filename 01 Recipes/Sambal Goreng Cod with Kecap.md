@@ -34,6 +34,9 @@ status: processed
 ## Ingrediënten
 - 500 g [[kabeljauw]] of schelvisfilets
 - 5 eetlepels [[olie]]
+
+### Kruiden
+
 - 2 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
 - 2 theelepels [[sambal oelek]]

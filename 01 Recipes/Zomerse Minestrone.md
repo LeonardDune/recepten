@@ -45,6 +45,9 @@ tags:
 - 240 ml gehakte verse kruiden ([[basilicum]], [[peterselie]], [[tijm]] en [[oregano]])
 - 1 blik (425 g) [[witte bonen]], uitgelekt (of 240 ml [[rijst]] of 360 ml [[ditalini]])
 - [[zout]] en [[peper]] naar smaak
+
+### Voor het serveren
+
 - [[basilicumpesto]], extra vergine [[olijfolie]] of geraspte [[pecorino|pecorino romano]], ter garnering
 
 ## Bereiding

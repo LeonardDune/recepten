@@ -36,12 +36,18 @@ status: processed
 
 ## Ingrediënten
 - 500 gram [[kipgehakt]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde uien
 - 1 gesnipperd teentje [[knoflook]]
 - 1 eetlepel gehakte [[selderij]]
 - 1/2 theelepel [[zout]]
 - 1 theelepel [[peper]]
 - 2 theelepels [[nootmuskaat]]
+
+### Verder nodig
+
 - 3 eetlepels [[bouillon]] (van een [[runderbouillonblokje]])
 - gekookte [[aardappel|aardappelen]] (restjes, naar wens)
 - 1 ei

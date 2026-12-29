@@ -35,6 +35,9 @@ tags:
 - 2 grote [[tomaat|tomaten]]
 - 3 eetlepels [[olie]]
 - een paar druppels [[citroensap]]
+
+### Kruiden
+
 - 1 eetlepel gehakte [[ui|uien]]
 - 1 theelepel [[sambal oelek]]
 - 1 theelepel [[javaanse suiker|gula jawa]] (Javaanse suiker)

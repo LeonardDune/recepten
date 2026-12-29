@@ -47,6 +47,9 @@ status: processed
 - 150 gram [[sperziebonen|boontjes]] (of peultjes)
 - 100 gram [[taugé]]
 - 1 gekookte [[aardappel]]
+
+### Kruiden
+
 - 5 eetlepels [[pindakaas]]
 - 2 theelepels [[sambal oelek]]
 - 1/2 theelepel [[kentjoer]]

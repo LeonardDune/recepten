@@ -39,6 +39,9 @@ status: processed
 - 1/2 kg rund- of schapevlees (of [[lamsvlees]])
 - 2 eetlepels [[olie]]
 - 1/4 liter [[water]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde uien
 - 1 gesnipperd teentje [[knoflook]]
 - 1 theelepel [[sambal terasi]]

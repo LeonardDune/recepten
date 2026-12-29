@@ -35,6 +35,9 @@ status: processed
 
 ## Ingrediënten
 - 400 gram [[taugé]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde ui
 - 1 gesnipperd teentje [[knoflook]]
 - 1/2 theelepel [[sambal terasi]]

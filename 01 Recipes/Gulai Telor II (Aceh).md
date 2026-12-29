@@ -35,6 +35,9 @@ status: processed
 - 4 [[ei|eieren]]
 - 2 kopjes [[water]] of bouillon
 - olie
+
+### Kruiden
+
 - 2 eetlepels gehakte ui
 - 1 gehakt teentje knoflook
 - 1 theelepel sambal oelek

@@ -35,6 +35,9 @@ status: processed
 - 1 chicken of 1000 to 1200 grams, cut into pieces
 - 1/4 block of [[santen]] (coconut cream)
 - 1/4 L of [[water]]
+
+### Kruiden
+
 - 3 tablespoons of chopped onions
 - 2 chopped cloves of garlic
 - 2 teaspoons [[sambal oelek]]

@@ -38,6 +38,9 @@ status: processed
 - 1 kg [[makreel]] of poon
 - 5 eetlepels [[olie]]
 - 2 eetlepels [[azijn]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
 - 2 theelepels [[sambal oelek]]

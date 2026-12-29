@@ -37,6 +37,9 @@ status: processed
 - 1 can of soup or leftover asparagus with asparagus broth
 - 1 tablespoon of cornstarch
 - 2 tablespoons of oil
+
+### Kruiden
+
 - 2 slices of ginger root
 - 1 tablespoon of soy sauce
 - 2 tablespoons of [[sherry]]

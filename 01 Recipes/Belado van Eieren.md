@@ -35,6 +35,9 @@ tags:
 ## Ingrediënten
 - 5 eende- of kippeneieren
 - 2 eetlepels [[olie]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]

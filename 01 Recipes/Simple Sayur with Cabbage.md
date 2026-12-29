@@ -40,6 +40,9 @@ tags:
 
 ## Ingrediënten
 - 1/4 kg fijngehakte [[kool]] (groene-, savooie- of [[witte kool]])
+
+### Kruiden
+
 - 3 eetlepels gehakte uien
 - 1 gehakt teentje [[knoflook]]
 - 1/2 theelepel [[sambal oelek]]

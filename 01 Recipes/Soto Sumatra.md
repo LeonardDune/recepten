@@ -42,6 +42,9 @@ status: processed
 - 250 gram [[taugé]]
 - 1 grote [[citroen]] in partjes gesneden
 - 1 blik [[kokosmelk]] of een half blok santen
+
+### Kruiden
+
 - 10 eetlepels gehakte uien
 - 3 gehakte teentjes knoflook
 - een stuk gemberwortel van 100 gram

@@ -44,6 +44,9 @@ status: processed
 - 100 grams of bean sprouts
 - 100 grams of cabbage
 - 0.5 dl [[water]]
+
+### Kruiden
+
 - 2 tablespoons of chopped onions
 - 1 chopped clove of garlic
 - 1 teaspoon of [[sambal terasi]]

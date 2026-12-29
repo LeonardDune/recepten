@@ -34,6 +34,9 @@ status: processed
 - 1/2 kg [[lamslappen]]
 - 1 eetlepel [[boter]]
 - 1/4 L [[water]]
+
+### Kruiden
+
 - 5 eetlepels gesnipperde [[ui|uien]]
 - 3 gesnipperde teentjes [[knoflook]]
 - 2 eetlepels [[ketjap manis|ketjap]]

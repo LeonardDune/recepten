@@ -37,6 +37,9 @@ status: processed
 - 1/6 blok [[santen]]
 - 4 eetlepels [[kokosrasp|kokosmeel]] (kokosschaafsel)
 - 250 ml [[water]]
+
+### Kruiden
+
 - 5 eetlepels gesnipperde uien
 - 1 gesnipperd teentje [[knoflook]]
 - 2 theelepels [[laos]]

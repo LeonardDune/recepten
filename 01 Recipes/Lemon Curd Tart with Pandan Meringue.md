@@ -35,13 +35,22 @@ status: processed
 > Een zelfgemaakte citroentaart met een knapperige zanddeegbodem, zelfgemaakte lemon curd en een luchtige gemarmerde pandanmeringue. De combinatie van zuur, zoet en de subtiele smaak van pandan maakt dit een bijzonder en feestelijk dessert.
 
 ## Ingrediënten
+
+### Lemon curd
+
 - 8 [[eidooier|eidooiers]]
 - 140 gram ongezouten [[boter|roomboter]] (voor lemon curd)
 - 150 ml [[citroensap]]
 - 135 gram [[suiker]] (voor lemon curd)
+
+### Bodem
+
 - 200 gram [[bloem]]
 - 100 gram ongezouten roomboter (voor deeg)
 - 1/2 theelepel zout
+
+### Bovenlaag
+
 - 2-3 eiwitten
 - 100 gram suiker (voor meringue)
 - 3 druppels pandanextract

@@ -39,17 +39,29 @@ tags:
 > Een kleurrijke en smaakvolle orzo salade met gegrilde maïs en courgette, verse kruiden en een frisse limoendressing, afgemaakt met romige geitenkaaskruimels. Perfect als bijgerecht bij de barbecue of voor een picknick.
 
 ## Ingrediënten
+
+### Gegrilde groenten
+
 - 3 [[maïskolf|maïskolven]]
 - 450 g middelgrote [[courgette|courgettes]]
 - 60 ml [[olijfolie]]
 - [[zout]] en [[peper]]
+
+### Salade
+
 - 225 g [[orzo]] pasta
 - 15 g gehakte verse [[peterselie]]
 - 4 eetlepels gehakte verse [[munt]]
 - 4 eetlepels gehakte verse [[basilicum]]
+
+### Dressing
+
 - 4 eetlepels [[limoensap]]
 - 80 ml [[olijfolie|extra vierge olijfolie]]
 - [[zout]] en [[peper]] naar smaak
+
+### Voor het serveren
+
 - 180 ml [[geitenkaas|geitenkaaskruimels]]
 
 ## Bereiding

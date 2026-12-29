@@ -40,6 +40,9 @@ status: processed
 - 1/10 blok [[santen]]
 - 1 dl [[water]]
 - 1 eetlepel [[olie]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 1 theelepel [[sambal oelek]]
 - 2 theelepels [[ketoembar]]

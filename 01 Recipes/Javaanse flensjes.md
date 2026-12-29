@@ -37,11 +37,17 @@ status: processed
 > Javaanse pannenkoekjes gemaakt met kokosmelk in plaats van gewone melk en zelfrijzend bakmeel, waardoor ze iets dikker worden. Geserveerd met geraspte Javaanse suiker (gula jawa) of gevuld met een mengsel van kokosmeel en suiker. Een eenvoudig en smeuïg Indisch recept uit Beb Vuyk's Groot Indonesisch kookboek.
 
 ## Ingrediënten
+
+### Beslag
+
 - 75 gram [[zelfrijzend bakmeel]]
 - 2,5 dl dikke santen ([[kokosmelk]])
 - 1 ei
 - [[kaneel]]
 - [[zout]]
+
+### Verder nodig
+
 - [[javaanse suiker]] (gula jawa)
 - [[kokosrasp|kokosmeel]]
 - [[suiker]]

@@ -40,6 +40,9 @@ status: processed
 - 1/6 blok [[santen]]
 - 2 eetlepels [[olie]]
 - 1/4 liter [[water]]
+
+### Kruiden
+
 - 5 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]]

@@ -39,6 +39,9 @@ status: processed
 - 1 [[kip]] van 1000 á 1200 gram
 - 1/6 blok [[santen]]
 - 1/2 liter [[water]]
+
+### Kruiden
+
 - 5 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
 - 2 theelepels [[laos]]

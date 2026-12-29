@@ -38,6 +38,9 @@ status: processed
 - 4 [[ei|eieren]]
 - 1/8 blok [[santen]]
 - 2 dl [[water]] of bouillon
+
+### Kruiden
+
 - 3 eetlepels gesnipperde uien
 - 2 fijngesneden groene lomboks
 - 1/2 theelepel koenjit

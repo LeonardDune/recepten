@@ -35,6 +35,9 @@ tags:
 - 2 à 3 eetlepels [[bloem]]
 - 1 [[ei]]
 - 1 lepel [[water]]
+
+### Kruiden
+
 - 2 eetlepels gesnipperde [[ui|uien]]
 - 1 gesnipperd teentje [[knoflook]]
 - 1 [[kemirinoten|kemirinoot]] (gepoft)
@@ -42,6 +45,9 @@ tags:
 - [[peper]]
 - [[zout]]
 - [[nootmuskaat]]
+
+### Verder nodig
+
 - [[olie]] (om in te bakken)
 
 ## Bereiding

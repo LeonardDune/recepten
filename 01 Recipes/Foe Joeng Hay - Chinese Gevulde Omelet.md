@@ -36,11 +36,17 @@ status: processed
 > Foe Joeng Hay (Fu Yong Hai) is een klassiek Chinees-Indonesisch omeletgerecht uit de Kantonese keuken. Een grote gevulde omelet met garnalen, spek, prei en doperwten, overgoten met een aromatische gembersaus. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten
+
+### Omelet
+
 - 5 [[ei|eieren]]
 - sap van 1 teentje [[knoflook]]
 - 2 eetlepels [[olie]]
 - [[peper]]
 - [[zout]]
+
+### Vulling
+
 - 200 gram [[rauwe garnalen|garnalen]]
 - 2 à 3 plakjes [[rookspek]]
 - 2 teentjes knoflook
@@ -48,6 +54,9 @@ status: processed
 - 4 à 5 kleine gekookte worteltjes (of [[zoete aardappel]])
 - 3 à 4 eetlepels [[doperwt|doperwten]]
 - 2 eetlepels [[tomatenketchup]]
+
+### Gembersaus
+
 - 3 schijfjes [[gember|gemberwortel]]
 - 2 eetlepels [[azijn]]
 - 2 theelepels [[suiker]]

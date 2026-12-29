@@ -37,6 +37,9 @@ tags:
 - 1/2 blok [[tofu]]
 - 1/2 blok [[tempeh]]
 - [[olie]] (om in te frituren)
+
+### Kruiden
+
 - 5 eetlepels gehakte [[ui|uien]]
 - 4 teentjes [[knoflook]], gehakt
 - 4 [[lombok|lomboks]] (chilipepers), in ringen gesneden (zonder zaadjes)

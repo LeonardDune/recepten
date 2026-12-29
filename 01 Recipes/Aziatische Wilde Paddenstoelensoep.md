@@ -42,6 +42,9 @@ tags:
 - 3 tenen [[knoflook]]
 - 1 theelepel [[citroensap]]
 - 1,5 liter [[water]]
+
+### Kruiden
+
 - 8 cm verse [[gember]] (Chinese)
 - 8 cm verse [[laos]]
 - 3 cm verse [[kentjoer]]
@@ -50,6 +53,9 @@ tags:
 - 2 [[paddenstoelenbouillonblokje|paddenstoelenbouillonblokjes]]
 - 1 theelepel [[zout]]
 - 1 eetlepel [[olie]]
+
+### Bijgerechten
+
 - 1 struik [[paksoi]]
 - 2 tenen [[knoflook]] (voor paksoi)
 - [[zout]] (voor paksoi)

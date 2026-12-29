@@ -38,6 +38,9 @@ status: processed
 - 20 gram laksa (noedels)
 - 1 eetlepel olie
 - 1/6 blok santen (kokosroom)
+
+### Kruiden
+
 - 5 eetlepels gehakte uien
 - 2 gehakte teentjes knoflook
 - 5 geroosterde kemiries (kaarsnoten)

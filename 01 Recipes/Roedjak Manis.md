@@ -43,6 +43,9 @@ status: processed
 - 2 bijna rijpe [[appel|appelen]]
 - 1/2 [[ananas]]
 - 100 gram [[kruisbessen]] (niet te rijp) of 100 gram afgeritste aalbessen
+
+### Saus
+
 - 2 theelepels [[sambal oelek]] of sambal terasi
 - 2 à 3 eetlepels geraspte [[javaanse suiker]]
 - 1 à 2 eetlepels zoete [[ketjap manis|ketjap]]

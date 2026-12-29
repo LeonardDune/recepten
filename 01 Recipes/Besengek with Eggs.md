@@ -35,6 +35,9 @@ tags:
 - 4 [[ei|eieren]]
 - 2 eetlepels [[olie]]
 - 1/8 blok [[santen]]
+
+### Kruiden
+
 - 2 kopjes [[water]] of bouillon
 - 3 eetlepels gehakte [[ui|uien]]
 - 1 gehakt teentje [[knoflook]]

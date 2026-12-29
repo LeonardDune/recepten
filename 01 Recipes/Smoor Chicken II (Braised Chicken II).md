@@ -35,6 +35,9 @@ status: processed
 ## Ingrediënten
 - 1 kleine [[kip]] van +/- 800 gram
 - 3 eetlepels [[boter]]
+
+### Kruiden
+
 - 3 eetlepels gehakte uien
 - 2 gehakte teentjes [[knoflook]]
 - 1 ontzaaid en dun gesneden [[chilipeper]]

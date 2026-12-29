@@ -38,6 +38,9 @@ status: processed
 - 1 [[kip]] van 1000 á 1200 gram
 - 1 eetlepel [[olie]]
 - 1 1/4 liter [[water]]
+
+### Kruiden
+
 - 5 eetlepels gesnipperde uien
 - 5 [[groene lombok|groene lomboks]] (fijn gesneden en zonder zaad)
 - 5 gepofte [[kemirinoten|kemiries]]

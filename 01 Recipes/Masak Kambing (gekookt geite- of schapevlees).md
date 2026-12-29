@@ -40,6 +40,9 @@ status: processed
 - 1/2 kg geite- of schapevlees
 - 2 eetlepels olie
 - 2 dl water
+
+### Kruiden
+
 - 5 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes knoflook
 - 2 theelepels ketoembar (korianderpoeder)

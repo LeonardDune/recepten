@@ -42,6 +42,9 @@ status: processed
 - 100 grams of [[rauwe garnalen|shrimp]]
 - 2 eggs
 - 2 tablespoons of oil
+
+### Kruiden
+
 - 2 tablespoons of chopped onions
 - 1 chopped garlic clove
 - 2 chopped unseeded chilies

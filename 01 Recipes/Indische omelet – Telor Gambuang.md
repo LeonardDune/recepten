@@ -38,6 +38,9 @@ status: processed
 - 4 [[ei|eieren]]
 - 4 eetlepels [[water]]
 - 2 eetlepels [[olie]] of boter
+
+### Kruiden
+
 - 1 eetlepel gesnipperde ui
 - 1 theelepel sambal oelek
 - 1 eetlepel gesnipperde bieslook

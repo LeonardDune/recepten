@@ -38,6 +38,9 @@ status: processed
 - 2 eetlepels [[olie]]
 - 1 dl [[water]]
 - 6 eetlepels [[azijn]]
+
+### Kruiden
+
 - 2 eetlepels [[javaanse suiker|palmsuiker]]
 - 3 eetlepels gehakte uien
 - 3 [[lombok|lomboks]] (chilipepers), zonder zaadjes verwijderd

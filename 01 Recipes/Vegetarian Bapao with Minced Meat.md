@@ -33,6 +33,9 @@ status: processed
 > Een eenvoudig recept voor mini bapao (Aziatische gestoomde broodjes) gevuld met vegetarisch gehakt, ui, knoflook, zoete sojasaus en verse kruiden. Zonder vlees, vol van smaak en perfect te invriezen.
 
 ## Ingrediënten
+
+### Bapaodeeg
+
 - 400 gram [[bloem]]
 - 210 ml lauwwarm [[water]]
 - 50 gram [[margarine]]
@@ -40,6 +43,9 @@ status: processed
 - 13 gram [[instantgist|instant gist]]
 - 8 gram [[bakpoeder]]
 - snufje [[zout]]
+
+### Vulling
+
 - 250 gram [[vegetarisch gehakt]] (bijv. van De Vegetarische Slager)
 - 120 gram ui (ongeveer 2 middelgrote uien)
 - 3 grote teentjes [[knoflook]]

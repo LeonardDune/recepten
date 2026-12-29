@@ -39,9 +39,15 @@ tags:
 > Een traditioneel rustiek en stevig Umbrisch pastagerecht gemaakt met linzen, worst en uien, gecombineerd met de iconische strangozzi pasta van bloem en water uit de regio. Een heerlijk voorbeeld van de eenvoudige boerenkeukens van Umbrië, vol smaak en voeding.
 
 ## Ingrediënten
+
+### Strangozzi
+
 - 300 g Italiaans '00' zachte [[bloem|tarwebloem]] (of gewone bloem)
 - 120-150 ml [[water]]
 - 1 snufje [[zout]]
+
+### Ragù van linzen en worst
+
 - 100 g kleine groene/bruine [[linzen]]
 - 2-3 Italiaanse [[varkensworst|varkensworsten]]
 - 1 zoete [[rode ui]]

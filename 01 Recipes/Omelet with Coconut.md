@@ -35,6 +35,9 @@ status: processed
 - 2 eggs
 - 4 tablespoons of grated coconut
 - oil or butter
+
+### Kruiden
+
 - 1 tablespoon of chopped onions
 - juice of 1 clove of garlic
 - 1 teaspoon of [[sambal oelek]]

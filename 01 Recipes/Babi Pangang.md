@@ -34,6 +34,9 @@ tags:
 
 ## Ingrediënten
 - 600-700 gram [[schouderkarbonade|schouderkarbonades]] (ongeveer 4 stuks)
+
+### Marinade
+
 - 3 eetlepels [[ketjap asin|zoute ketjap]] (kikkoman)
 - 4 eetlepels [[ketjap manis|zoete ketjap]] (abc)
 - 2 eetlepels [[gekonfijte gember]]
@@ -42,6 +45,9 @@ tags:
 - 2 tenen [[knoflook]]
 - 2 theelepels [[5-kruidenpoeder|5-spices mix]]
 - 1/2 [[citroen]]
+
+### Saus
+
 - 200 gram [[basterdsuiker]]
 - 1 dl [[wijnazijn]]
 - 1 cm [[gember]]
@@ -51,6 +57,9 @@ tags:
 - 1 [[chilipeper]]
 - 1/2 theelepel [[zout]]
 - 1/2 theelepel [[peper]]
+
+### Verder nodig
+
 - beetje [[boter]]
 
 ## Bereiding

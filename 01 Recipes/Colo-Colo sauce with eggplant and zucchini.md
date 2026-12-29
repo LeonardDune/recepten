@@ -37,10 +37,16 @@ tags:
 - 1 theelepel [[olie]]
 - [[zout]]
 - sap van 1 [[citroen]] (of limoen)
+
+### Kruiden voor de saus
+
 - 3 [[sjalot|sjalotten]] of andere kleine uien, gehakt
 - 1 gehakt teentje [[knoflook]]
 - 1 theelepel [[sambal oelek]]
 - 1 theelepel [[ketjap manis|kecap manis]] (zoete sojasaus)
+
+### Verder nodig
+
 - 1 kleine [[courgette]] (optioneel)
 
 ## Bereiding

@@ -35,6 +35,9 @@ status: processed
 - 100 gram [[gehakt]]
 - 2 [[ei|eieren]]
 - 2 eetlepels [[olie]]
+
+### Kruiden
+
 - 3 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
 - [[peper]]

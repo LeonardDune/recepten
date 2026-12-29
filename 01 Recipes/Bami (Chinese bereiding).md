@@ -42,10 +42,16 @@ tags:
 - 250 gram mager [[varkensvlees]] (bami-/nasivlees), in plakjes
 - 1 dl [[bouillon]]
 - 2 eetlepels [[olie]] (of vet van uitgebakken pancetta)
+
+### Kruiden
+
 - 2 dikke [[prei|preien]], in stukken van 2 cm en in de lengte in sliertjes
 - 1 eetlepel gedroogde Chinese champignons ([[shiitake]]), 1 uur geweekt en in grove stukken geknipt
 - 4 dikke stengels [[bleekselderij]], in stukjes
 - 2 eetlepels [[ketjap asin|zoute ketjap]] (soya)
+
+### Verder nodig
+
 - fijn gehakte [[peterselie]], voor garnering
 - 2 [[ei|eieren]], geklopt (voor roerei)
 

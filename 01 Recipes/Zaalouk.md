@@ -38,6 +38,9 @@ tags:
 - 2 tl [[paprikapoeder]]
 - 2 tl [[djinten|gemalen komijn]]
 - 4 el [[olijfolie]]
+
+### Naar keuze
+
 - 1 snuf [[cayennepeper]] (naar keuze)
 - 1 el [[citroensap]] (naar keuze)
 

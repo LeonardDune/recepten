@@ -38,6 +38,9 @@ status: processed
 - 1/6 block santen (coconut cream)
 - 3 cups of [[water]]
 - 2 tablespoons of oil
+
+### Kruiden
+
 - 3 cloves of chopped garlic
 - 1 teaspoon of coriander (ketoembar)
 - 1/2 teaspoon cumin (djinten)

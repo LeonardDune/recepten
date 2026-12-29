@@ -37,6 +37,9 @@ tags:
 - 1 [[ei]]
 - [[olie]]
 - [[paneermeel]]
+
+### Kruiden
+
 - sap van 1 teentje [[knoflook]]
 - [[peper]]
 - [[zout]]

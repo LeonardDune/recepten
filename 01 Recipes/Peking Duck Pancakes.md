@@ -34,12 +34,21 @@ status: processed
 > Dunne gestoomde pannenkoekjes voor Peking eend, gevuld met knapperige groenten zoals komkommer en lente-uitjes, geserveerd met hoisin saus en pruimensaus. Eenvoudig te maken maar vergt wat tijd, in totaal ongeveer 45 minuten voor circa 20 pannenkoekjes.
 
 ## Ingrediënten
+
+### Pannenkoekjes
+
 - 250 gram [[bloem]]
 - 140 milliliter heet [[water]]
 - Snufje [[zout]]
+
+### Vulling
+
 - [[komkommer]]
 - [[lente-ui|lente-uitjes]]
 - [[chilipeper]]
+
+### Sauzen
+
 - [[hoisinsaus]]
 - [[pruimensaus]]
 

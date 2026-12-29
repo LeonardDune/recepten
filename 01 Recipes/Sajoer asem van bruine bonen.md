@@ -39,6 +39,9 @@ status: processed
 - 1 blik [[bruine bonen]] (pot van ruim 700 gram)
 - 100 gram fijngesneden [[soepvlees]] of restjes tong of staartvlees
 - 4 dl sterke [[bouillon]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal terasi]]

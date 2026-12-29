@@ -37,6 +37,9 @@ status: processed
 - 1/4 blok [[santen]]
 - [[olie]]
 - 1/4 L [[water]]
+
+### Kruiden
+
 - 5 eetlepels gesnipperde uien
 - 3 gesnipperde teentjes [[knoflook]]
 - 5 gepofte [[kemirinoten|kemiries]]

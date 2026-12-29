@@ -36,6 +36,9 @@ tags:
 - 1 [[ei]]
 - 1 lepel [[bloem]]
 - 1 à 2 lepels [[water]]
+
+### Kruiden
+
 - [[olie]] of [[boter]]
 - [[peper]]
 - [[zout]]

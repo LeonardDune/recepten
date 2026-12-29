@@ -37,6 +37,9 @@ status: processed
 - 1 chicken of 1000 to 1200 grams
 - 1/6 block of [[santen]] (coconut cream)
 - 1/2 liter of [[water]]
+
+### Kruiden
+
 - 5 tablespoons of chopped onions
 - 2 chopped garlic cloves
 - 1 teaspoon of [[sambal terasi]] (trassi - fermented shrimp paste)

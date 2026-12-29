@@ -35,6 +35,9 @@ tags:
 - 4 [[ei|eieren]]
 - 1 dl [[water]]
 - 2 eetlepels [[olie]]
+
+### Kruiden
+
 - 3 eetlepels gehakte [[ui|uien]]
 - 1 gehakt teentje [[knoflook]]
 - 1 theelepel [[sambal terasi]] (chilisalsa met garnalenpasta)

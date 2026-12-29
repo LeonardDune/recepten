@@ -38,6 +38,9 @@ status: processed
 - 500 gram middelgrote [[tomaat|tomaten]] (stevig)
 - 1 eetlepel gehakte [[bieslook]]
 - sap van 1 [[citroen]]
+
+### Kruiden
+
 - 1 eetlepel gehakte ui
 - 1 gehakt teentje [[knoflook]]
 - 1/2 theelepel [[sambal oelek]]

@@ -35,6 +35,9 @@ status: processed
 - 1/2 kg gehakt [[varkensvlees]]
 - 2 eetlepels [[olie]]
 - 2 kopjes [[water]]
+
+### Kruiden
+
 - 3 eetlepels gehakte uien
 - 2 gehakte teentjes [[knoflook]]
 - 1 theelepel [[sambal terasi]]

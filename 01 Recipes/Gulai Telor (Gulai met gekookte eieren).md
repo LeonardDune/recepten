@@ -39,6 +39,9 @@ status: processed
 - 4 [[ei|eieren]]
 - 1/8 blok [[santen]] (kokosroom)
 - 3 dl water of [[bouillon]]
+
+### Kruiden
+
 - 3 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]

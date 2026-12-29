@@ -47,6 +47,9 @@ status: processed
 - 1 kleine [[aubergine]]
 - 100 à 200 gram [[vlees]]
 - 1/2 liter sterke [[bouillon]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde ui
 - 1 gesnipperd teentje [[knoflook]]
 - 1 theelepel [[sambal terasi]]

@@ -32,12 +32,18 @@ tags:
 ## Ingrediënten
 - 1/2 kg [[varkenskarbonade|varkenskoteletten]]
 - 3 eetlepels [[olie]]
+
+### Kruiden
+
 - 3 plakjes verse [[gember]]
 - 6 gehakte [[sjalot|sjalotten]]
 - 4 gehakte teentjes [[knoflook]]
 - [[peper]]
 - [[zout]]
 - 1 eetlepel [[ketjap manis|kecap manis]] (zoete sojasaus)
+
+### Verder nodig
+
 - 1 dl [[water]]
 
 ## Bereiding

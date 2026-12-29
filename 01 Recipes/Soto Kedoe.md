@@ -41,6 +41,9 @@ status: processed
 - 1/4 kg [[taugé]]
 - 1/4 plak [[tempeh]], in kleine dobbelsteentjes gesneden
 - 1 grote [[tomaat]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
 - 1/2 theelepel [[ketoembar]]

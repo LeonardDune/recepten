@@ -44,6 +44,9 @@ tags:
 - 4 kleine [[ei|eieren]]
 - 1/2 liter [[vleesbouillon]] of bouillonblokje
 - 1/6 blok [[santen]] (kokosroom)
+
+### Kruiden
+
 - 3 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
 - 2 theelepels [[sambal oelek]]

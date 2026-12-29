@@ -46,6 +46,9 @@ tags:
 - 1 grote [[aardappel]]
 - 1/4 blok [[santen]] (kokosroom)
 - 2 eetlepels [[olie]]
+
+### Kruiden
+
 - 5 eetlepels gehakte uien
 - 3 gehakte teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]]

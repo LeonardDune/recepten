@@ -34,6 +34,9 @@ tags:
 - 1/2 kg [[biefstuk]]
 - 4 eetlepels [[olie]]
 - 2 dl [[water]]
+
+### Kruiden
+
 - 3 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
 - 1 [[chilipeper]] (of meer)

@@ -34,6 +34,9 @@ status: processed
 ## Ingrediënten
 - 1 kleine [[kip]] +/- 800 gram
 - 2 eetlepels [[boter]]
+
+### Kruiden
+
 - 3 eetlepels fijngehakte ui
 - 1 gehakt teentje [[knoflook]]
 - een stuk [[tamarinde|asem]] ter grootte van een walnoot
@@ -41,6 +44,9 @@ status: processed
 - [[peper]]
 - [[zout]]
 - [[citroensap]]
+
+### Verder nodig
+
 - 1 tot 2 eetlepels water (voor de marinade)
 - een beetje water (voor de saus)
 

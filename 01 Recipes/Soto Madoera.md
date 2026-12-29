@@ -43,6 +43,9 @@ status: processed
 - 100 gram [[laksa]]
 - 1/10 blok [[santen]]
 - 1 grote [[citroen]] in partjes gesneden
+
+### Kruiden
+
 - 10 eetlepels gesnipperde [[ui|uien]]
 - 3 gesnipperde teentjes [[knoflook]]
 - 3 gepofte [[kemirinoten|kemiries]]

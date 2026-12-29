@@ -37,6 +37,9 @@ status: processed
 - 1/2 kg rund- of schapevlees (met vet randje)
 - 2 eetlepels [[olie]]
 - 1/2 L [[water]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[terasi]] (geen rauwe)

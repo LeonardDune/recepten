@@ -37,6 +37,9 @@ status: processed
 ## Ingrediënten
 - 1 blok [[tofu|tahoe]]
 - 6 eetlepels olie ([[zonnebloemolie]])
+
+### Kruiden
+
 - 5 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
 - 2 theelepels [[sambal oelek]]

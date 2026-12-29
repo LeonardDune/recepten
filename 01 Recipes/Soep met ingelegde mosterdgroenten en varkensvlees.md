@@ -38,6 +38,9 @@ tags:
 > Een hartige Chinese soep op basis van ingelegde mosterdgroenten (suan cai) met zijdezachte varkensplakjes. De plakjes worden bedekt met een zetmeelbeslag en gepocheerd, waardoor ze een fluweelzachte textuur krijgen. De zure, aromatische soepbasis past ook uitstekend bij tofu, paddenstoelen, garnalenballen of rundvlees.
 
 ## Ingrediënten
+
+### Soep
+
 - 150 g [[ingelegde mosterdgroente|ingelegde mosterdgroenten]]
 - 100 g [[taugé]]
 - 8 teentjes [[knoflook]]
@@ -47,6 +50,9 @@ tags:
 - 1500 ml heet [[water]]
 - 3 eetlepels [[olie|hete olie]]
 - 2 [[lente-ui|lente-uitjes]], fijngehakt
+
+### Varkensvlees en marinade
+
 - 150 g [[varkensschouder]] of varkenshaas
 - ½ theelepel [[zout]]
 - 1 eetlepel [[oestersaus]]

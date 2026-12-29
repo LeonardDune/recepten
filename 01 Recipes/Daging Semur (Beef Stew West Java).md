@@ -36,6 +36,9 @@ tags:
 - 400-500 gram [[rundvlees]] (met wat vet)
 - 4 eetlepels [[boter]]
 - 2 tot 3 dl heet [[water]]
+
+### Kruiden
+
 - 2 eetlepels gehakte [[ui|uien]]
 - 3 eetlepels [[ketjap manis|kecap manis]] (zoete sojasaus)
 - 1 theelepel [[tamarinde|tamarindepasta]] (asem)

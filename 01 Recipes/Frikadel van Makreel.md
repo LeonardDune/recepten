@@ -38,6 +38,9 @@ status: processed
 - 1 ei
 - 1 eetlepel [[boter]]
 - [[paneermeel]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 1 gesnipperd teentje [[knoflook]]
 - [[peper]]

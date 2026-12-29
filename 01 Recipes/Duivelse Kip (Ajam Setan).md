@@ -36,6 +36,9 @@ tags:
 ## Ingrediënten
 - 1 kleine [[kip]] van 800 gram
 - [[olie]]
+
+### Kruiden
+
 - 3 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
 - 1 eetlepel [[mosterd]]

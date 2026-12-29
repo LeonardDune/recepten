@@ -36,6 +36,9 @@ status: processed
 ## Ingrediënten
 - 1 kg [[schelvis]], kabeljauw, makreel of harder
 - 2 kopjes water
+
+### Kruiden
+
 - 3 eetlepels gehakte uien
 - 2 gehakte teentjes knoflook
 - 1 theelepel sambal ulek

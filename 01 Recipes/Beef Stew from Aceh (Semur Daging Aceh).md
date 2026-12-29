@@ -35,6 +35,9 @@ tags:
 - 1/2 kg [[rundvlees]]
 - 1/6 blok [[santen]] (kokosroom) of 2 dl [[kokosmelk]]
 - 3 kopjes [[water]] (of 1 kopje water bij gebruik van [[kokosmelk]])
+
+### Kruiden
+
 - 3 eetlepels gehakte [[ui|uien]]
 - 1 gehakt teentje [[knoflook]]
 - 3 theelepels [[sambal oelek]]

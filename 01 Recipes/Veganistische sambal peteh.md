@@ -40,12 +40,18 @@ status: processed
 - 10 grote [[rode peper|spaanse pepers]]
 - 3 tenen [[knoflook]]
 - 3 [[rode ui|rode uien]]
+
+### Kruiden en specerijen
+
 - 1 spriet [[sereh]] (citroengras)
 - 2 theelepels [[javaanse suiker|gula jawa]]
 - 4 [[jeruk purut]] blaadjes
 - 3 theelepels [[tamarinde|asem]] (tamarinde)
 - 3 theelepels [[laos]]
 - 3 theelepels [[miso]]
+
+### Verder nodig
+
 - 1 eetlepel [[olie]]
 
 ## Bereiding

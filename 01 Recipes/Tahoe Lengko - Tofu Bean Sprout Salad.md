@@ -40,6 +40,9 @@ status: processed
 - +/- 100 gram [[taugé]] (taugé)
 - 8 eetlepels [[olie]]
 - 2 eetlepels [[azijn]]
+
+### Kruiden
+
 - 5 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
 - 1 eetlepel [[sambal oelek]]

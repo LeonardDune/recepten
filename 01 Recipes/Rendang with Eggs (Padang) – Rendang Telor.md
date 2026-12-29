@@ -36,6 +36,9 @@ status: processed
 - 6 [[eendenei|eendeieren]] of 10 kippenieren, hardgekookt
 - 1/4 blok [[santen]] (kokosroom) met 2 dl water
 - 1/2 liter [[water]] of bouillon
+
+### Kruiden
+
 - 2 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
 - 2 theelepels [[sambal oelek]]

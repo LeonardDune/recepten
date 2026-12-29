@@ -37,6 +37,9 @@ tags:
 ## Ingrediënten
 - 1/2 kg [[biet|bieten]]
 - 4 dl [[azijn]]
+
+### Kruiden
+
 - 3 à 4 schijfjes [[gember|gemberwortel]]
 - 2 à 3 [[kruidnagel|kruidnagelen]]
 - 4 [[peperkorrels]]

@@ -39,6 +39,9 @@ tags:
 - 150 gram [[taugé]]
 - 8 eetlepels [[olie]]
 - sap van 1 [[citroen]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 3 gesnipperde teentjes [[knoflook]]
 - 2 eetlepels [[ketjap manis|ketjap]] (kecap manis)

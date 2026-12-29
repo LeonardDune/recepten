@@ -39,6 +39,9 @@ status: processed
 - 2 middelgrote [[aardappel|aardappelen]]
 - 10 gram [[laksa]] (noodles)
 - 1 eetlepel [[boter]]
+
+### Kruiden
+
 - 5 eetlepels gehakte uien
 - 1 gehakt teentje [[knoflook]]
 - 3 tot 4 [[kruidnagel|kruidnagels]]

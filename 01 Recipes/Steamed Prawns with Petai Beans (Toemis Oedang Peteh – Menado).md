@@ -38,6 +38,9 @@ status: processed
 - 5 tot 6 peteh of [[petehbonen]] (vers, gezouten of gedroogd)
 - 1 kop [[water]]
 - 2 eetlepels [[olie]]
+
+### Kruiden
+
 - 3 eetlepels gehakte uien
 - 2 gehakte teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]

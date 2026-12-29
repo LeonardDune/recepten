@@ -36,6 +36,9 @@ status: processed
 ## Ingrediënten
 - [[tempeh]]
 - [[zonnebloemolie]]
+
+### Kruiden
+
 - asem ([[tamarinde]]) ter grootte van een walnoot
 - [[zout]]
 - [[water]]

@@ -45,6 +45,9 @@ status: processed
 - [[loempiavellen]] uit de vriezer
 - schoteltje [[melk]]
 - 1 eetlepel [[olie]]
+
+### Kruiden
+
 - 15 gram verse [[gember]]
 - 1 theelepel [[ketoembar]] (korianderzaad)
 - 1/2 theelepel [[kurkuma|koenjit]] (geelwortel)

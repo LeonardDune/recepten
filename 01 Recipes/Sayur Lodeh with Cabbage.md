@@ -43,6 +43,9 @@ tags:
 - 1/4 blok [[santen]] (kokosroom)
 - asem ([[tamarinde]]) water gemaakt van asem ter grootte van een walnoot met 3 eetlepels water
 - 2 eetlepels [[olie]]
+
+### Kruiden
+
 - 5 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]] (garnalenpasta chilisaus)

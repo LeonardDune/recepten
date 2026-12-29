@@ -39,9 +39,15 @@ status: processed
 - 250 gram katjang hidjau ([[mungbonen]])
 - 1 liter [[bouillon]]
 - 100 gram [[prei]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde uien
 - 3 eetlepels gehakte [[selderij]] (of platte peterselie)
 - 4 eetlepels olie
+
+### Naar keuze
+
 - optioneel: een paar plakjes spek of rundergehaktballetjes
 - optioneel: gebakken uitjes ter garnering
 - optioneel: sambal badjak

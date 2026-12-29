@@ -35,6 +35,9 @@ status: processed
 ## Ingrediënten
 - 500 gram [[varkensvlees]] (met een vetrandje)
 - 250 ml [[water]]
+
+### Kruiden
+
 - 4 eetlepels grof gesneden uien
 - 1 theelepel [[peper]]
 - 1 theelepel [[nootmuskaat]]

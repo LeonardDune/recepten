@@ -38,6 +38,9 @@ status: processed
 - 1 kg [[kabeljauw]], makreel of harder
 - 1/4 blok [[santen]] (kokosroom)
 - 3 dl [[water]]
+
+### Kruiden
+
 - 5 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
 - 3 [[chilipeper|chilipepers]], zonder zaadjes en in vieren gesneden

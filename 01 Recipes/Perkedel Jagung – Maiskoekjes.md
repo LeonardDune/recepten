@@ -44,12 +44,18 @@ status: processed
 - 1/2 eetlepel verse [[koriander]]
 - 20 gram [[rijstmeel]]
 - 1 [[chilipeper]] of rawit (optioneel)
+
+### Kruiden
+
 - 1 tl [[laos]]
 - 1 tl [[ketoembar]]
 - 1 tl [[djinten]]
 - 1 tl [[zout]]
 - mespuntje [[kentjoer]]
 - partje [[limoen]]
+
+### Verder nodig
+
 - [[olie]] om in te frituren
 - [[chilisaus]] of zoete ketjap om te serveren (optioneel)
 

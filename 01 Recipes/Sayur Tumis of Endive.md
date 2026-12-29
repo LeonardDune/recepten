@@ -39,6 +39,9 @@ tags:
 
 ## Ingrediënten
 - 1/2 kg [[andijvie]]
+
+### Kruiden
+
 - 3 eetlepels gehakte uien
 - 1 gehakt teentje [[knoflook]]
 - 1/2 theelepel [[sambal terasi]]

@@ -32,12 +32,18 @@ tags:
 > Black Lemper with Tuna is een Indonesische kleefrijst-snack gevuld met een zoete en goed gekruide tonijnvulling. De rijst is gemaakt van een mix van zwarte en witte kleefrijst, wat een prachtige paarse kleur geeft. De rijst wordt op smaak gebracht met kokosmelk en Indonesische kruiden, terwijl de tonijnvulling wordt gekruid met citroengras, kurkuma, koriander en komijn. De lempers worden ingepakt in bananenbladeren voor een authentieke presentatie.
 
 ## Ingrediënten
+
+### Rijst
+
 - 500 gram [[kleefrijst]] (zwarte of witte glutinous rice / ketan)
 - 550 ml [[kokosmelk]]
 - 8 [[jeruk purut]] (kaffir limoen)
 - 4 [[salamblad]]
 - 1 stengel [[sereh|citroengras]]
 - 1/2 theelepel [[zout]]
+
+### Tonijnvulling
+
 - 250 gram [[tonijn]] uit blik (uitgelekt)
 - 4 eetlepels [[ui|uien]]
 - 3 teentjes [[knoflook]]
@@ -54,6 +60,9 @@ tags:
 - 2,5 eetlepels [[suiker]]
 - 2 eetlepels [[olie]]
 - 100 ml [[kokosmelk]] of een stukje [[santen]] (kokosroom)
+
+### Verder nodig
+
 - [[bananenblad|bananenbladeren]]
 - bakpapier
 

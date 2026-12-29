@@ -36,6 +36,9 @@ status: processed
 - 2 eetlepels ingeblikte [[krab]] (of Hollandse garnalen)
 - 4 eetlepels water
 - 2 eetlepels olie
+
+### Kruiden
+
 - 1/2 theelepel gemberpoeder
 - 1 eetlepel gehakte selderij, bieslook of een mengsel van beide
 - peper

@@ -46,6 +46,9 @@ status: processed
 - 100 gram [[sperziebonen|boontjes]] (snijbonen)
 - 100 gram [[kool]] ([[spitskool]] of [[witte kool]])
 - 1 kleine [[aubergine]]
+
+### Kruiden
+
 - 5 eetlepels [[pindakaas]] (100%)
 - 2 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]

@@ -36,10 +36,16 @@ status: processed
 > Tahoe Isi is een klassiek Indonesisch gerecht van gevulde en gefrituurde tahoe (tofu). De tahoe wordt uitgehold, gevuld met een gekruide groentevulling van wortel, kool en selderie, en vervolgens gedompeld in een knapperig rijstmeelbeslag met knoflook en kemirinoten. Geserveerd met zoete ketjap is dit een heerlijk vegan bijgerecht.
 
 ## Ingrediënten
+
+### Marinade
+
 - 1 blok [[tofu|tahoe]] (500 gram)
 - 1 eetlepel [[zout]] (voor marinade)
 - 2 [[knoflook|knoflooktenen]] uitgeperst (voor marinade)
 - lauwwarm [[water]] (voor marinade)
+
+### Vulling
+
 - 1 [[ui|uitje]] (voor vulling)
 - 1 teen knoflook (voor vulling)
 - 1 winterpeen (voor vulling)
@@ -47,6 +53,9 @@ status: processed
 - handje selderie (voor vulling)
 - 1/2 theelepel zout (voor vulling)
 - 1/2 theelepel sambal (voor vulling)
+
+### Beslag
+
 - 1 knoflookteen uitgeperst (voor beslag)
 - 5 kemirinoten, geroosterd en fijngemaakt (voor beslag)
 - 1 theelepel ketoembar (voor beslag)
@@ -54,6 +63,9 @@ status: processed
 - 1 theelepel zout (voor beslag)
 - 200 gram rijstmeel (voor beslag)
 - 200 milliliter water (voor beslag)
+
+### Bakken
+
 - zonnebloemolie (voor bakken)
 
 ## Bereiding

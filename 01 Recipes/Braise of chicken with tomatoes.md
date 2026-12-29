@@ -33,6 +33,9 @@ tags:
 ## Ingrediënten
 - 1 [[kip]] van ongeveer 1000 tot 1200 gram
 - 4 eetlepels [[boter]]
+
+### Kruiden
+
 - 5 eetlepels gehakte [[ui|uien]]
 - 3 gehakte teentjes [[knoflook]]
 - 2 middelgrote [[tomaat|tomaten]]

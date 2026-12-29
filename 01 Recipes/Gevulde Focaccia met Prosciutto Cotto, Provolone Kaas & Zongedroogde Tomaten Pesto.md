@@ -38,6 +38,9 @@ tags:
 > Een gevulde focaccia met gekookte ham, provolone kaas en een levendige zongedroogde tomatenpesto. Perfect voor de lunch, een picknick of als snack. De focaccia kan ook worden ingevroren en later opgewarmd worden in de oven.
 
 ## Ingrediënten
+
+### Focaccia
+
 - 1200 ml (5 cups) ongebleekt [[bloem|tarwebloem]] voor alle doeleinden
 - 2 theelepels instant actieve [[instantgist|droge gist]]
 - 2 à 3 eetlepels [[olijfolie|extra vergine olijfolie]] (plus 2 extra eetlepels om de kom in te vetten)
@@ -45,11 +48,17 @@ tags:
 - 480 ml+ warm [[water]]
 - 12 dunne plakjes [[ham|gekookte ham]] (prosciutto cotto)
 - 12 plakjes [[provolone]]
+
+### Pesto van zongedroogde tomaten
+
 - 240 ml [[zongedroogde tomaten]] op olijfolie
 - 1 teentje [[knoflook]]
 - 2 eetlepels verse [[peterselie|peterselieblaadjes]]
 - zout en [[peper]] naar smaak
 - 80 ml [[olijfolie]] (voor de pesto)
+
+### Afwerking
+
 - extra vergine olijfolie (om af te werken)
 - grof zeezout (om af te werken)
 - 1 theelepel gedroogde oregano (om af te werken)

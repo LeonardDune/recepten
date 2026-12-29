@@ -40,6 +40,9 @@ tags:
 
 ## Ingrediënten
 - 400 gram [[sperziebonen|prinsessebonen]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde uien
 - 1 gesnipperd teentje [[knoflook]]
 - 1/2 theelepel [[sambal oelek]]

@@ -38,6 +38,9 @@ status: processed
 - 1/2 kg of beef
 - 2 tablespoons of oil
 - 1/4 l of [[water]]
+
+### Kruiden
+
 - 3 tablespoons finely chopped onions
 - 2 finely chopped cloves of garlic
 - 2 teaspoons of [[sambal terasi]]

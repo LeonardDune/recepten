@@ -40,6 +40,9 @@ status: processed
 - 2 hardgekookte [[ei|eieren]]
 - 8 eetlepels [[olie]]
 - 2 eetlepels [[azijn]]
+
+### Kruiden
+
 - 3 teentjes [[knoflook]], geraspt
 - 1 theelepel [[sambal oelek]]
 - 3 eetlepels [[ketjap manis|zoete sojasaus]]

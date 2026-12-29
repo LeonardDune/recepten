@@ -38,11 +38,17 @@ status: processed
 - een handvol [[waterkers]] of veldsla
 - 100 gram taugé
 - 1/3 van een kokosnoot
+
+### Kruiden
+
 - 2 eetlepels gehakte uien
 - 1 theelepel sambal terasi
 - 1/2 theelepel Kaempferia galanga (kencur)
 - 2 eetlepels keuken tamarinde (zoete asem)
 - zout
+
+### Verder nodig
+
 - santen (kokosroom)
 - 1 theelepel suiker (optioneel)
 

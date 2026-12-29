@@ -44,6 +44,9 @@ status: processed
 - 100 gram [[taugé]]
 - 100 gram [[kool]] (witte, groene of [[groene kool|savooyekool]])
 - 4 eetlepels [[azijn]]
+
+### Kruiden
+
 - 8 [[sjalot|sjalotten]] (gehalveerd)
 - sap van 3 teentjes [[knoflook]]
 - 2 [[lombok|lomboks]]

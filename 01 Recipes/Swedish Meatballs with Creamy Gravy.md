@@ -33,6 +33,9 @@ status: processed
 > Zweedse gehaktballen gemaakt van kalkoengehakt, zacht gemaakt met in melk geweekt witbrood en gekruid met nootmuskaat en komijn. Geserveerd in een romige saus met Dijon mosterd en verse dille, over eiernoodles met lingonberry- of cranberrysaus.
 
 ## Ingrediënten
+
+### Gehaktballetjes
+
 - 1 lb. gemalen [[kalkoengehakt]]
 - 2 sneetjes [[witbrood]], geweekt in melk
 - 1/4 tsp. nootmuskaat, gemalen
@@ -41,12 +44,18 @@ status: processed
 - zout en peper
 - 1 ei
 - 2 Tbsp. olijfolie
+
+### Jus
+
 - 3 Tbsp. boter
 - 3 Tbsp. bloem
 - 2 cups water of bouillon
 - 1/2 cup slagroom
 - 1 tsp. Dijon mosterd
 - 1/4 cup verse dille
+
+### Voor het serveren
+
 - eiernoodles (om te serveren)
 - lingonberry of cranberrysaus (om te serveren)
 

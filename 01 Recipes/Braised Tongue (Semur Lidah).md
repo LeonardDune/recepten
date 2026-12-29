@@ -35,6 +35,9 @@ tags:
 - 1 [[rundertong]] of 3 à 4 kalfs- of lamstongues
 - 4 eetlepels [[boter]]
 - 1/4 liter [[water]]
+
+### Kruiden
+
 - 5 eetlepels gehakte [[ui|uien]]
 - 3 gehakte teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]

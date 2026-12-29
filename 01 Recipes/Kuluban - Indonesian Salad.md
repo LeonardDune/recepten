@@ -43,6 +43,9 @@ status: processed
 - 100 gram [[taugé]]
 - 1/2 kokosnoot of 200 gram [[kokosrasp]]
 - 1 eetlepel [[olie]]
+
+### Kruiden
+
 - 2 gehakte teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]] (chilisalsa met garnalenpasta)
 - 1/2 theelepel Kaempferia galanga ([[kentjoer]])

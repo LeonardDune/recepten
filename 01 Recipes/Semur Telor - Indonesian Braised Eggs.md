@@ -37,6 +37,9 @@ status: processed
 - 1 grote [[tomaat]] of 2 theelepels tomatenpuree
 - 2 eetlepels boter
 - 1 dl bouillon
+
+### Kruiden
+
 - 1 eetlepel gehakte ui
 - 1 gehakt teentje knoflook
 - 1 eetlepel zoete sojasaus (kecap manis)

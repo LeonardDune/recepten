@@ -38,6 +38,9 @@ status: processed
 ## Ingrediënten
 - 1 liter [[rijst]]
 - 1 1/2 liter [[water]]
+
+### Kruiden
+
 - 1/4 blok [[santen]]
 - 5 eetlepels gesnipperde [[ui|uien]]
 - 2 salamblaadjes

@@ -37,6 +37,9 @@ status: processed
 - 1 eetlepel [[boter]]
 - 1 kop [[bouillon]]
 - 1 ei
+
+### Kruiden
+
 - 1 eetlepel [[ketjap manis|kecap]] (zoete sojasaus)
 - sap van 1 teentje [[knoflook]]
 - [[peper]]

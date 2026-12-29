@@ -38,6 +38,9 @@ status: processed
 - 1 kop [[bouillon]] of jus
 - [[citroensap]]
 - 2 eetlepels [[olie]]
+
+### Kruiden
+
 - 1 eetlepel gehakte ui
 - 1 theelepel [[sambal oelek]]
 - [[ketjap manis|zoete sojasaus]] (kecap manis)

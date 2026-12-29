@@ -41,6 +41,9 @@ status: processed
 - 3/4 liter [[kippenbouillon]] van bouillonblokjes
 - 1/6 blokje [[santen]]
 - 1 eetlepel in lauw water geweekte, daarna in stukjes van 2 cm lengte geknipte [[laksa]]
+
+### Kruiden
+
 - 3 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]

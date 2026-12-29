@@ -39,6 +39,9 @@ tags:
 - 2 eetlepels [[olie]]
 - 1/6 blok [[santen]]
 - aluminiumfolie
+
+### Kruiden
+
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal terasi]]

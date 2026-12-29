@@ -39,6 +39,9 @@ status: processed
 - 4 [[ei|kippeneieren]]
 - 4 eetlepels koud [[water]]
 - 2 eetlepels [[olie]]
+
+### Kruiden
+
 - 2 eetlepels gehakte ui
 - sap van 1 teentje [[knoflook]]
 - 1 eetlepel [[sambal terasi]]

@@ -35,6 +35,9 @@ status: processed
 - 1/2 kg [[chinese kool]]
 - 3 tablespoons of oil
 - 1/2 liter of stock made from 1 stock cube
+
+### Kruiden
+
 - 3 tablespoons chopped onion
 - 1 chopped clove of garlic
 - 1 teaspoon [[sambal terasi]]

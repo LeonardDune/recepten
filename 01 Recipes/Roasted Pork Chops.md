@@ -37,12 +37,18 @@ status: processed
 ## Ingrediënten
 - 4 pork chops of about 150 grams
 - oil
+
+### Marinade
+
 - 2 tablespoons of chopped onions
 - 2 chopped cloves of garlic
 - 4 slices of ginger
 - 4 tablespoons of soy sauce
 - 2 tablespoons of [[sherry]]
 - 1 tablespoon of sugar
+
+### Verder nodig
+
 - 1 teaspoon of sugar (for final coating)
 
 ## Bereiding

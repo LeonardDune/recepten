@@ -38,6 +38,9 @@ tags:
 - 200 gram [[wortel|wortelen]]
 - 1 dl [[water]]
 - 4 eetlepels [[azijn]]
+
+### Kruiden
+
 - 3 eetlepels gehakte uien
 - 3 geraspte teentjes [[knoflook]]
 - 3 [[lombok|lomboks]] (chilipepers)

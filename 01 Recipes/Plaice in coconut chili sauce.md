@@ -38,6 +38,9 @@ status: processed
 - 1/10 block santen (coconut cream or 2 cups concentrated coconut milk)
 - oil
 - 1 cup of [[water]]
+
+### Kruiden
+
 - 1 tablespoon [[sambal badjak]] (chili sauce)
 - 2 tablespoons asem water, made with a piece of tamarind the size of a walnut
 - juice of 1 lemon

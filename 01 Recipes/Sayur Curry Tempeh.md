@@ -41,6 +41,9 @@ status: processed
 - 1/2 blik [[bruine bonen]]
 - 1/4 blok [[tempeh]]
 - 1/4 blok [[santen]] (kokosroom)
+
+### Kruiden
+
 - 5 eetlepels gehakte uien
 - 3 gehakte teentjes [[knoflook]]
 - 1,5 theelepel [[sambal oelek]]

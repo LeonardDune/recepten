@@ -45,6 +45,9 @@ status: processed
 - halve [[limoen]]
 - handje verse [[koriander]]
 - handje [[bieslook]]
+
+### Dressing
+
 - 1 theelepel [[sesamolie]]
 - 1 theelepel [[vissaus]]
 - 1 eetlepel [[rijstazijn]]

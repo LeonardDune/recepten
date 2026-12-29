@@ -40,12 +40,21 @@ tags:
 
 ## Ingrediënten
 - 200 g verse [[varkenslever|varkenslevertjes]]
+
+### Schoonmaken
+
 - 3 eetlepels [[maizena]] (voor het reinigen)
 - snufje [[zout]] (voor het reinigen)
 - 120 ml [[bier]] (voor het weken)
+
+### Marinade
+
 - 1/4 snufje zout (voor de marinade)
 - snufje witte peper (voor de marinade)
 - 2 eetlepels maizena (voor de marinade)
+
+### Saus
+
 - 2 eetlepels oestersaus
 - 2 eetlepels lichte sojasaus
 - 2 eetlepels fijngehakte lente-ui

@@ -34,9 +34,15 @@ tags:
 > Chochoyotes zijn zachte, luchtige Mexicaanse maïsmeel dumplings die worden gekookt in een smaakvolle groentesoep. Makkelijk te maken en in ongeveer 40 minuten klaar. Ze zijn een traditioneel gerecht uit het zuiden van Mexico, met name uit Oaxaca en Veracruz, en hebben een warme, nootachtige maïssmaak.
 
 ## Ingrediënten
+
+### Chochoyotes
+
 - 240 ml [[masa harina]]
 - 1 tl fijn zout
 - 240 ml warm water
+
+### Soep
+
 - 4 [[roma-tomaat|roma tomaten]]
 - ½ middelgrote [[witte ui]]
 - 2 teentjes [[knoflook]]
@@ -52,6 +58,9 @@ tags:
 - 1½ tl grof zout, plus extra naar smaak
 - ½ tl versgemalen zwarte peper
 - 5 takjes [[koriander]]
+
+### Voor het serveren
+
 - [[queso fresco]], voor het serveren
 - vers [[limoensap]], voor het serveren
 - [[avocado]], in plakjes of blokjes, voor het serveren

@@ -38,6 +38,9 @@ status: processed
 - 1/2 kg [[sjalot|sjalotten]] of andere kleine uien
 - 1 eetlepel [[olie]]
 - 1/2 fles [[azijn]]
+
+### Kruiden
+
 - 2 eetlepels gehakte uien
 - 3 gehakte [[knoflook|knoflookteentjes]]
 - 3 geroosterde [[kemirinoten|kemiries]] (kaarsnoten)

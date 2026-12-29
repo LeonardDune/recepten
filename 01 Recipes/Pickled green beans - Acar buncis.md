@@ -37,6 +37,9 @@ status: processed
 - 1 dl broth
 - 2 tablespoons of oil
 - 4 tablespoons of vinegar
+
+### Kruiden
+
 - 3 tablespoons chopped onions
 - 5 roasted kemiries (candle nuts)
 - 1 teaspoon of turmeric

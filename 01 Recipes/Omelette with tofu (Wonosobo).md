@@ -40,6 +40,9 @@ status: processed
 - 4 tablespoons of oil
 - 1 leek (or spring onions)
 - juice of 1 lemon
+
+### Kruiden
+
 - juice of 2 cloves of garlic
 - 1 tablespoon of [[sambal oelek]]
 - 3 tablespoons of sweet soy sauce (kecap manis)

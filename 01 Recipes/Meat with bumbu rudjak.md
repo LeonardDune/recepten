@@ -39,6 +39,9 @@ status: processed
 - 1/4 block of santen (coconut cream)
 - 2 tablespoons of oil
 - 1/4 l water
+
+### Kruiden
+
 - 2 tablespoons chopped onions
 - 2 chopped cloves of garlic
 - 1 teaspoon sambal terasi

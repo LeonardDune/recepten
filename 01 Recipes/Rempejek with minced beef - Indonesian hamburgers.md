@@ -36,6 +36,9 @@ status: processed
 - 1/4 kg gehakt [[rundvlees]]
 - 1 ei
 - [[olie]]
+
+### Kruiden
+
 - 2 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
 - 2 theelepels [[koriander]] (ketumbar)

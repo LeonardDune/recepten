@@ -37,6 +37,9 @@ status: processed
 
 ## Ingrediënten
 - 1/2 kg halfvet [[varkensvlees]] (schouderkarbonades)
+
+### Kruiden
+
 - sap van 3 teentjes [[knoflook]]
 - [[ketjap manis]] (bij voorkeur ABC [[ketjap manis]])
 - [[citroensap]]

@@ -43,6 +43,9 @@ status: processed
 - 50 gram geraspte kokos ([[kokosrasp]])
 - 1 eetlepel geraspte [[santen]]
 - [[citroensap]]
+
+### Kruiden
+
 - 1 eetlepel fijngehakte [[prei]]
 - sap van 1 teentje [[knoflook]]
 - 1 theelepel [[sambal manis]]

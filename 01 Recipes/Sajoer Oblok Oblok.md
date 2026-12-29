@@ -45,6 +45,9 @@ tags:
 - 5 [[petehbonen]] (gezouten of verse)
 - 2 eetlepels [[ebi]] (gedroogde garnalen)
 - 1/4 blok [[santen]]
+
+### Kruiden
+
 - 3/4 liter [[vleesbouillon]]
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]

@@ -35,6 +35,9 @@ tags:
 - 100 gram gekookte [[garnalen]]
 - 100 gram [[kokosrasp|kokosmeel]]
 - 3 eetlepels [[olie]]
+
+### Kruiden
+
 - 5 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 eetlepel [[tamarinde|asemwater]], gemaakt met een stukje [[tamarinde|asem]] ter grootte van een halve walnoot

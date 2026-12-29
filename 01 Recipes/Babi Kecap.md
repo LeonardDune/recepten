@@ -33,6 +33,9 @@ tags:
 - 1/2 kg [[varkenskarbonade|varkenskoteletten]] (met been), in stukken gehakt
 - 4 eetlepels [[olie]]
 - 2 eetlepels [[water]]
+
+### Kruiden
+
 - 10 eetlepels fijngehakte [[ui|uien]]
 - 4 gehakte [[knoflook|knoflookteentjes]]
 - 1/2 theelepel [[peper]]

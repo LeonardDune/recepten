@@ -36,6 +36,9 @@ status: processed
 ## Ingrediënten
 - 1/2 kg pork chops
 - 4 tablespoons oil
+
+### Kruiden
+
 - 3 tablespoons of chopped onions
 - 1 tablespoon of ground ginger
 - 1 teaspoon of pepper

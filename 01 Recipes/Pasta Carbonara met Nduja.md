@@ -44,6 +44,9 @@ tags:
 - 1 tl gebarsten zwarte [[peper]]
 - 80 ml fijngehakte verse [[peterselie]]
 - 450 gr [[spaghetti]] of [[bucatini]]
+
+### Voor het serveren
+
 - extra geraspte [[pecorino|pecorino romano]], om te serveren
 
 ## Bereiding

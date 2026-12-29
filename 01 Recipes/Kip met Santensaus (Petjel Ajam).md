@@ -41,6 +41,9 @@ status: processed
 - 1/4 blok [[santen]]
 - 1/4 liter [[melk]]
 - 6 eetlepels [[olie]]
+
+### Kruiden
+
 - 5 eetlepels gesnipperde uien
 - 2 gesneden, ontpitte [[lombok|lomboks]] (of rode pepers)
 - [[zout]]

@@ -38,6 +38,9 @@ status: processed
 - 1 blik [[ananas]]
 - 1/4 blok [[santen]] (kokosroom)
 - 4 eetlepels [[olie]]
+
+### Kruiden
+
 - 5 eetlepels gehakte uien
 - 4 gehakte teentjes [[knoflook]]
 - 1 theelepel [[koriander]] (ketumbar)

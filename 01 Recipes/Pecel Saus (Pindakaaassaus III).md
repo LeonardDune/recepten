@@ -42,6 +42,9 @@ status: processed
 - 2 eetlepels [[olie]]
 - [[water]]
 - 1 eetlepel [[azijn]]
+
+### Kruiden
+
 - 3 eetlepels gehakte uien
 - 2 gehakte teentjes [[knoflook]]
 - 2 theelepels [[sambal terasi]] (garnalenpasta met chilisaus)

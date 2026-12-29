@@ -49,10 +49,16 @@ status: processed
 - [[taugé]]
 - [[koriander]]
 - [[munt]]
+
+### Variaties
+
 - [[avocado]]
 - [[grote garnalen]]
 - [[rundvlees|rundvleesreepjes]] (rosbief)
 - [[rode peper]]
+
+### Verder nodig
+
 - [[olie]]
 - peper en [[zout]]
 

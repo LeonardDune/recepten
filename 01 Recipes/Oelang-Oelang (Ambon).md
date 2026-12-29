@@ -45,6 +45,9 @@ status: processed
 - 100 gram [[kool]] (bijv. [[chinese kool|Chinese kool]], [[witte kool]] of [[groene kool|savooiekool]])
 - 100 gram [[kenari]] (te vervangen door amandelen of geroosterde zaden zoals pompoenpitjes, havermout en zonnebloempitten)
 - 2 eetlepels azijn
+
+### Kruiden
+
 - 2 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes knoflook
 - 2 theelepels sambal terasi

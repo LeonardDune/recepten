@@ -37,6 +37,9 @@ status: processed
 
 ## Ingrediënten
 - 1 [[kip]] van 1000 à 1200 gram
+
+### Kruiden
+
 - 2 theelepels [[sambal terasi]]
 - 1,5 theelepel [[laos]]
 - 1 theelepel [[gemberpoeder]]

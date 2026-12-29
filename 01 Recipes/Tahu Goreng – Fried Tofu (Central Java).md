@@ -38,6 +38,9 @@ status: processed
 - 6 tablespoons of rice flour
 - 6 tablespoons of [[water]]
 - 2 deciliter oil (sunflower deep-frying oil)
+
+### Kruiden
+
 - 3 cloves of garlic, shredded
 - 5 candlenuts, roasted
 - 1 teaspoon [[ketoembar]] (coriander powder)

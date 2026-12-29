@@ -45,6 +45,9 @@ tags:
 - 200 gram [[zalm]]- en scholfilets
 - 1 eetlepel maizena
 - 100 gram mie (bamie)
+
+### Kruiden
+
 - sap van 3 teentjes knoflook
 - 1/2 theelepel suiker
 - 2 eetlepels fijngehakte selderie

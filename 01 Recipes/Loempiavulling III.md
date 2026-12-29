@@ -41,6 +41,9 @@ status: processed
 - 2 eetlepels [[taugé]]
 - [[sojaolie]]
 - [[zout]]
+
+### Voor het bakken
+
 - 1 losgeklopt ei (voor het bakken)
 - [[olie]] (voor het bakken)
 

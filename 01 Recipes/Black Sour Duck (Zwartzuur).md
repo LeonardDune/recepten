@@ -34,6 +34,9 @@ tags:
 ## Ingrediënten
 - 1 [[eend]] (1000 tot 1200 gram)
 - 8 eetlepels [[olie]]
+
+### Kruiden
+
 - 3 eetlepels gehakte [[ui|uien]]
 - 6 [[kruidnagel|kruidnagels]]
 - 1 klein [[kaneelstokje]] (± 3 cm)

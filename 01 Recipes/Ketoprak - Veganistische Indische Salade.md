@@ -42,6 +42,9 @@ status: processed
 - 1 eetlepel [[pindakaas]]
 - [[olie]]
 - [[azijn]] (ca. 2 eetlepels)
+
+### Kruiden
+
 - 5 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]

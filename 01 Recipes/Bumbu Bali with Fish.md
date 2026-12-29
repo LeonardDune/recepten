@@ -38,6 +38,9 @@ tags:
 - 1 kg [[kabeljauw]] of schelvisfilets
 - 6 eetlepels [[olie]]
 - 3 koppen [[water]]
+
+### Kruiden
+
 - 5 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
 - 1 theelepel [[sambal terasi]] (chilisaus met garnalenpasta)

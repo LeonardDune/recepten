@@ -37,6 +37,9 @@ status: processed
 - 1 klein ei
 - [[olie]] (om in te bakken)
 - [[paneermeel]]
+
+### Kruiden
+
 - 2 eetlepels gesnipperde ui
 - 1 gesnipperd teentje [[knoflook]]
 - [[peper]]

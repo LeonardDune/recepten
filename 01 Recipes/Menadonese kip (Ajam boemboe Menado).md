@@ -39,6 +39,9 @@ status: processed
 - 1 [[kip]] van 1000 á 1200 gram
 - 1 ei
 - 1/2 liter [[water]]
+
+### Kruiden
+
 - 5 eetlepels gesnipperde uien
 - 2 [[rode lombok|rode lomboks]]
 - 5 [[groene lombok|groene lomboks]]

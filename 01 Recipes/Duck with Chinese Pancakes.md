@@ -37,12 +37,21 @@ tags:
 - 4 cm [[gember]] ongepeld, in twee stukken gesneden
 - 2-3 theelepels [[5-kruidenpoeder|5-spices mix]]
 - 1 theelepel [[zout]]
+
+### Pannenkoekjes
+
 - 250 gram [[bloem]] (voor pannenkoekjes)
 - 140 milliliter heet [[water]] (voor pannenkoekjes)
 - snufje [[zout]] (voor pannenkoekjes)
+
+### Vulling
+
 - [[komkommer]] (vulling)
 - [[lente-ui|lente-uitjes]] (vulling)
 - [[chilipeper]] (vulling)
+
+### Sauzen
+
 - [[hoisinsaus]]
 - [[pruimensaus]]
 

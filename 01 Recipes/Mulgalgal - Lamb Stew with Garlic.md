@@ -34,6 +34,9 @@ status: processed
 - 1/2 kg [[lamsvlees]] of kalfsvlees
 - 2 eetlepels [[boter]]
 - 1/4 liter [[water]]
+
+### Kruiden
+
 - 5 teentjes gehakte [[knoflook]]
 - 2 theelepels [[peper]]
 - sap van 1/2 citroen (of limoen)

@@ -38,6 +38,9 @@ status: processed
 - 1/2 kg pork (semi fat)
 - 3 large tomatoes
 - 2 dl [[water]]
+
+### Kruiden
+
 - 3 tablespoons chopped onions
 - 1 chopped garlic clove
 - 1 teaspoon [[sambal oelek]] (chili salsa)

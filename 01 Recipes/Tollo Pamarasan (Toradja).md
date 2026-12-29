@@ -37,6 +37,9 @@ status: processed
 
 ## Ingrediënten
 - 1/2 kg half vet [[varkensvlees]] (of hamlappen of schouderkarbonades)
+
+### Kruiden
+
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal oelek]]

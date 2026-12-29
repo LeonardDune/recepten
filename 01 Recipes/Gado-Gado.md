@@ -52,6 +52,9 @@ status: processed
 - 2 eetlepels [[olie]]
 - 2 kopjes [[water]]
 - 1 eetlepel [[azijn]]
+
+### Kruiden
+
 - 3 eetlepels gehakte uien
 - 2 gehakte [[knoflook|knoflookteentjes]]
 - 2 theelepels [[sambal terasi]]

@@ -41,6 +41,9 @@ status: processed
 - 1/4 blok [[santen]] (ca. 50 gram)
 - 2 eetlepels [[olie]]
 - 3 dl [[water]]
+
+### Kruiden
+
 - 3 eetlepels gehakte uien
 - 2 gehakte [[knoflook|knoflookteentjes]]
 - 1 theelepel [[sambal oelek]]

@@ -49,6 +49,9 @@ tags:
 - 180 ml gehakte verse [[munt|muntblaadjes]]
 - 80 ml gehakte verse [[basilicum]]
 - 240 ml licht geroosterde [[walnoten]], grof gehakt
+
+### Dressing
+
 - 2 teentjes [[knoflook]], fijngehakt
 - 120 ml [[olijfolie]]
 - 4 eetlepels [[appelciderazijn]]

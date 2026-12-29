@@ -39,6 +39,9 @@ status: processed
 - 500 gram [[kippendij|kippendijen]]
 - 1 [[entrecote]]
 - 5 stuks dunne [[speklap|speklapjes]]
+
+### Marinade
+
 - 1 [[peer]]
 - 1 [[citroen]]
 - 5 cm [[gember]]
@@ -48,6 +51,9 @@ status: processed
 - 5 eetlepels [[ketjap asin|zoute ketjap]] (bijv. Kikkoman minder zoute versie)
 - 5 theelepels [[sesamolie]]
 - 1 eetlepel [[suiker]]
+
+### Om het vlees in te rollen
+
 - 1 grote krop [[botersla]]
 - [[hoisinsaus]]
 - [[sushirijst]] (voor 4-5 personen)

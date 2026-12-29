@@ -42,6 +42,9 @@ status: processed
 - 1 ei
 - [[olie]] of boter
 - 2 geroosterde [[witbrood|boterhammen]] of 2 eetlepels paneermeel
+
+### Kruiden
+
 - 4 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes knoflook
 - 1 theelepel peper

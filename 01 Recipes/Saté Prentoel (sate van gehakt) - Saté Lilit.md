@@ -40,6 +40,9 @@ status: processed
 ## Ingrediënten
 - 1/2 kg [[rundergehakt]]
 - 1/10 blok [[santen]]
+
+### Kruiden
+
 - 1 eetlepel gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
 - 1 theelepel [[sambal terasi]]
