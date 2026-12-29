@@ -10,8 +10,8 @@ servings: 4-6
 time_prep: 50 min
 time_cook: 1 uur 45 min
 time_total: 2 uur 35 min
-rating:
-tried: false
+rating: 4
+tried: true
 tags:
   - recipe
   - cuisine/internationaal

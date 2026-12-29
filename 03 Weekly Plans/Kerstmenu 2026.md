@@ -22,7 +22,7 @@ personen: 6
 **Beoordeling Rundvlees Gestoofd met Rode Wijn en Groente:** 5/5  
 **Beoordeling Auberginesaus met Tomaten en Rode Peper:** 4/5  
 **Beoordeling Sperziebonen met Gele Paprika, Tomaten en Rode Peper:** 4/5  
-**Beoordeling Gebakken Jonge Erwtjes met Olijfolie en Prosciutto uit Florence:** _/5  
+**Beoordeling Gebakken Jonge Erwtjes met Olijfolie en Prosciutto uit Florence:** 4/5  
 
 ---
 

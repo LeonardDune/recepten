@@ -11,7 +11,7 @@ time_prep: 10 min
 time_cook: 20 min
 time_total: 30 min
 time_estimated: true
-rating: 5
+rating: 4
 tried: true
 tags:
   - recipe

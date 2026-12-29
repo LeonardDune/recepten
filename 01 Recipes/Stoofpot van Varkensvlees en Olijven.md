@@ -10,8 +10,8 @@ servings: 4
 time_prep: 30 min
 time_cook: 1 uur 30 min
 time_total: 2 uur
-rating:
-tried: false
+rating: 3
+tried: true
 tags:
   - recipe
   - cuisine/spaans

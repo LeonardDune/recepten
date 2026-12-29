@@ -10,8 +10,8 @@ servings: 4
 time_prep: 35 min (+ 30 min intrekken)
 time_cook: 40 min
 time_total: 1 uur 45 min
-rating:
-tried: false
+rating: 3
+tried: true
 tags:
   - recipe
   - cuisine/brits

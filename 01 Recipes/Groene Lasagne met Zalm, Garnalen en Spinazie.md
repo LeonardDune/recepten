@@ -10,8 +10,8 @@ servings: 4
 time_prep: 1 uur 15 min
 time_cook: 25 min
 time_total: 1 uur 40 min
-rating:
-tried: false
+rating: 4
+tried: true
 tags:
   - recipe
   - cuisine/italiaans
