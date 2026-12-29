@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-29T18:32+00:00",
+ "opgehaald": "2026-12-29T18:34+00:00",
  "bestanden": [
   "alfajores-dulce-de-leche-sandwich-cookies.json",
   "almond-briouat-recipe.json",
@@ -9,6 +9,8 @@
   "melomakarona-crumb-bars.json",
   "moroccan-meloui-recipe.json",
   "new-years-day-lentil-farro-soup.json",
+  "recept-salade-van-radijs-en-skyr-met-komkommer-haring-aardappelkoekjes.json",
+  "recept-theegelei.json",
   "roast-cornish-hens.json",
   "speculoos-babka-maken.json",
   "sugar-plum-sourdough.json",
@@ -16,11 +18,5 @@
   "taco-pasta.json",
   "the-best-ever-garlic-mushrooms-spanish-style-with-jamon-iberico.json"
  ],
- "niet_bereikbaar": [
-  {
-   "site": "Koken met Van Boven, VPRO",
-   "link": "https://www.vpro.nl/koken-met-van-boven/artikelen/contenttype/recept?page={n}",
-   "fout": "HTTP Error 404: Not Found"
-  }
- ]
+ "niet_bereikbaar": []
 }
