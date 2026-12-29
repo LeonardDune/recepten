@@ -3,7 +3,7 @@ title: rucola
 tags:
   - ingredient
 category: 
-season: 
+season: [juni, juli, augustus, oktober]
 smoke_point: 
 origin: 
 foodex2: A00LN

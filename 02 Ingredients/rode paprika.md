@@ -3,7 +3,7 @@ title: rode paprika
 tags:
   - ingredient
 category: 
-season: 
+season: [juli, augustus, september, oktober]
 smoke_point: 
 origin: 
 aliases:

@@ -3,7 +3,7 @@ title: artisjok
 tags:
   - ingredient
 category: 
-season: 
+season: [juni, juli, augustus, september]
 smoke_point: 
 origin: 
 aliases:

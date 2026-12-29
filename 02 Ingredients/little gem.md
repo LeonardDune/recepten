@@ -3,7 +3,7 @@ title: little gem
 tags:
   - ingredient
 category: 
-season: 
+season: [mei, juni, juli, augustus, september, oktober]
 smoke_point: 
 origin: 
 aliases:

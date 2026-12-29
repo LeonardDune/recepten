@@ -3,7 +3,7 @@ title: witte asperge
 tags:
   - ingredient
 category: 
-season: 
+season: [april, mei, juni]
 smoke_point: 
 origin: 
 foodex2: A00RT

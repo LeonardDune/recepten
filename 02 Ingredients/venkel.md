@@ -3,7 +3,7 @@ title: venkel
 tags:
   - ingredient
 category: 
-season: 
+season: [juni, juli, augustus, september, oktober, november]
 smoke_point: 
 origin: 
 foodex2: A00SA

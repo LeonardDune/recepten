@@ -3,7 +3,7 @@ title: spinazie
 tags:
   - ingredient
 category: 
-season: 
+season: [maart, april, mei, juni, juli, augustus, september, oktober]
 smoke_point: 
 origin: 
 aliases:

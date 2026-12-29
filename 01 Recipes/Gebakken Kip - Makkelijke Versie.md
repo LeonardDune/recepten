@@ -42,7 +42,7 @@ tags:
 - 1 duim [[gember]], in plakjes
 - 1 eetlepel [[shaoxing rijstwijn]]
 - 5 teentjes [[knoflook]], in plakjes
-- 3 [[gedroogde chilipepers]], in kleine stukjes gesneden
+- 3 [[gedroogde chilipeper|gedroogde chilipepers]], in kleine stukjes gesneden
 - 1 eetlepel [[sichuan peperkorrels]]
 - 1 theelepel [[zout]]
 - ½ theelepel [[suiker]]
@@ -58,7 +58,7 @@ tags:
 4. Voeg de [[gember|gemberplakjes]] toe om eventuele onaangename smaak te neutraliseren.
 5. Bak verder gedurende ongeveer 10 minuten op middelhoog vuur.
 6. Als er veel olie in de pan zit, giet deze dan volledig af. Deze olie kun je bewaren voor noodles of salades.
-7. Zet het vuur lager en voeg de kruiden toe: [[gedroogde chilipepers]], [[sichuan peperkorrels]], [[knoflook|knoflookplakjes]], [[zout]], [[lichte sojasaus]] en [[suiker]].
+7. Zet het vuur lager en voeg de kruiden toe: [[gedroogde chilipeper|gedroogde chilipepers]], [[sichuan peperkorrels]], [[knoflook|knoflookplakjes]], [[zout]], [[lichte sojasaus]] en [[suiker]].
 8. Blijf bakken en draai de stukken regelmatig om totdat de kippenhuid lichtgoudbruin en knapperig is.
 9. Bestrooi optioneel met geroosterde witte [[sesamzaad|sesamzaadjes]] en besprenkel met [[sesamolie|geroosterde sesamolie]] voor het serveren.
 

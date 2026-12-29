@@ -3,7 +3,7 @@ title: raapstelen
 tags:
   - ingredient
 category: 
-season: 
+season: [maart, april, mei, juni]
 smoke_point: 
 origin: 
 foodex2: A00LY

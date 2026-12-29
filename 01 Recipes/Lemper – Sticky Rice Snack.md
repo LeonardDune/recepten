@@ -73,7 +73,7 @@ status: processed
 9. Breng water aan de kook voor de kip en voeg 1 theelepel [[zout]], 3 [[jeruk purut|jeruk purut bladeren]] en 2/3 van het [[sereh|citroengras]] toe.
 10. Pocheer de [[kipfilet|kipfilets]] een paar minuten tot ze gaar zijn. Haal ze direct uit het vocht en laat afkoelen op een rooster.
 11. Pluk de kip met de handen in draadjes wanneer het niet meer te heet is om vast te houden.
-12. Blend de gesneden uien, [[knoflook]], fijngehakt [[sereh|citroengras]], [[kemiri notenpasta]], [[kurkuma]], [[koriander]], [[djinten|komijn]], fijngehakte [[jeruk purut|jeruk purut bladeren]], [[zout]] en [[suiker]] tot een fijne pasta met een staafmixer.
+12. Blend de gesneden uien, [[knoflook]], fijngehakt [[sereh|citroengras]], [[kemirinotenpasta|kemiri notenpasta]], [[kurkuma]], [[koriander]], [[djinten|komijn]], fijngehakte [[jeruk purut|jeruk purut bladeren]], [[zout]] en [[suiker]] tot een fijne pasta met een staafmixer.
 13. Verhit 2 eetlepels [[olie]] in een grote pan of wok en bak de bumbu (kruidenpasta) een paar minuten.
 14. Voeg de kipdraden toe en meng goed met de bumbu.
 15. Voeg de verdunde [[tamarinde]], [[kokosmelk]] en alle bladeren toe. Roer op laag vuur totdat al het vocht verdampt is. Zorg dat de kip niet aanbrandt.

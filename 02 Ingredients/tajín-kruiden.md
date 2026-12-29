@@ -6,6 +6,9 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - tajín kruiden
+  - tajin
 foodex2: A042Y
 ---
 

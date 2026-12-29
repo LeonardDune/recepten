@@ -3,7 +3,7 @@ title: witte kool
 tags:
   - ingredient
 category: 
-season: 
+season: [januari, februari, april, juli, augustus, september, oktober, november, december]
 smoke_point: 
 origin: 
 aliases:

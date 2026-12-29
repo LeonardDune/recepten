@@ -3,7 +3,7 @@ title: roma-tomaat
 tags:
   - ingredient
 category: groente
-season: 
+season: [juni, juli, augustus, september, oktober]
 smoke_point: 
 origin: 
 aliases:

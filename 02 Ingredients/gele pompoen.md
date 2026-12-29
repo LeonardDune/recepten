@@ -3,7 +3,7 @@ title: gele pompoen
 tags:
   - ingredient
 category: groente
-season: 
+season: [januari, februari, maart, september, oktober, november, december]
 smoke_point: 
 origin: 
 foodex2: A00KH

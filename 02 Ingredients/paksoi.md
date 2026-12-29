@@ -3,7 +3,7 @@ title: paksoi
 tags:
   - ingredient
 category: 
-season: 
+season: [april, mei, juni, juli, augustus, september, oktober]
 smoke_point: 
 origin: 
 aliases:

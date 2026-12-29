@@ -7,6 +7,7 @@ season:
 smoke_point: 
 origin: 
 aliases:
+  - kemiri notenpasta
   - kemiripasta
 foodex2: A019N
 ---

@@ -3,7 +3,7 @@ title: raap
 tags:
   - ingredient
 category: 
-season: 
+season: [januari, februari, maart, april, mei, juni]
 smoke_point: 
 origin: 
 aliases:

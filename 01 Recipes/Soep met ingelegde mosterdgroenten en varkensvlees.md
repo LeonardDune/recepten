@@ -41,7 +41,7 @@ tags:
 - 150 g [[ingelegde mosterdgroente|ingelegde mosterdgroenten]]
 - 100 g [[taugé]]
 - 8 teentjes [[knoflook]]
-- 3 [[gedroogde chilipepers]]
+- 3 [[gedroogde chilipeper|gedroogde chilipepers]]
 - 3 eetlepels [[olie|bakolie]]
 - 1 eetlepel [[lichte sojasaus]]
 - 1500 ml heet [[water]]
@@ -60,7 +60,7 @@ tags:
 2. Marineer de plakjes met een scheutje Shaoxing-rijstwijn, [[zout]], [[witte peper]] en [[lichte sojasaus]]. Meng alles goed door elkaar.
 3. Meng 3 eetlepels [[water]] met 3 eetlepels [[maizena]] tot een vloeibaar zetmeelmengsel.
 4. Giet het zetmeelmengsel bij het gemarineerde varkensvlees en meng goed zodat elk plakje bedekt is.
-5. Verhit [[olie|bakolie]] in een wok en bak de [[knoflook]] en [[gedroogde chilipepers]] tot ze geurig zijn.
+5. Verhit [[olie|bakolie]] in een wok en bak de [[knoflook]] en [[gedroogde chilipeper|gedroogde chilipepers]] tot ze geurig zijn.
 6. Knijp de [[ingelegde mosterdgroente|ingelegde mosterdgroenten]] licht uit en voeg ze toe. Bak tot het vocht verdampt is en de geur van de ingelegde groenten goed vrijkomt. Dit is een belangrijke stap voor de smaak.
 7. Voeg het hete [[water]] toe, breng aan de kook, voeg de [[lichte sojasaus]] en [[oestersaus]] toe en laat circa 10 minuten sudderen.
 8. Voeg de [[taugé]] toe (en eventueel andere groenten zoals tofu of gouden naaldpaddenstoelen).

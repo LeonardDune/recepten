@@ -3,7 +3,7 @@ title: zomerpompoen
 tags:
   - ingredient
 category: 
-season: 
+season: [juli, augustus, september, oktober]
 smoke_point: 
 origin: 
 foodex2: A00JS

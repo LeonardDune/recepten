@@ -3,7 +3,7 @@ title: oranje paprika
 tags:
   - ingredient
 category: groente
-season: 
+season: [juli, augustus, september, oktober]
 smoke_point: 
 origin: 
 foodex2: A00JA

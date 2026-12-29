@@ -3,7 +3,7 @@ title: waterkers
 tags:
   - ingredient
 category: 
-season: 
+season: [januari, april, mei, juni, juli, augustus, september, oktober, november, december]
 smoke_point: 
 origin: 
 foodex2: A00ND

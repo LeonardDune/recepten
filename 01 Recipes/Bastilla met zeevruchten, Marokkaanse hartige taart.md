@@ -52,7 +52,7 @@ tags:
 ### Vulling
 
 - 170 tot 200 g [[glasmie]] of [[rijstvermicelli]]
-- 1 grote hand gedroogde [[boomoorpaddenstoelen]]
+- 1 grote hand gedroogde [[boomoorpaddenstoel|boomoorpaddenstoelen]]
 - 1 el [[hete saus]], of naar smaak
 - 1 el [[sojasaus]], of naar smaak
 

@@ -38,7 +38,7 @@ status: processed
 ## Ingrediënten
 - 300 gram Japanse zachte [[tofu]]
 - 100 gram [[prei]] (of 100 gram lente-uitjes)
-- 100 gram gedroogde [[boomoorpaddenstoelen|zwarte fungus paddenstoelen]]
+- 100 gram gedroogde [[boomoorpaddenstoel|zwarte fungus paddenstoelen]]
 - 3 cm [[gember]]
 - 2 teentjes [[knoflook]]
 - 2 eetlepels [[peterselie|bladpeterselie]]

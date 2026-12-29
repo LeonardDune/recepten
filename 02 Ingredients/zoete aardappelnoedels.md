@@ -7,6 +7,7 @@ season:
 smoke_point: 
 origin: 
 aliases:
+  - zoete aardappelnoodles
   - zoete aardappel mie
   - sweet potato noodles
 foodex2: A008E

@@ -1,0 +1,4177 @@
+code,ouder,naam
+A000A,A000Y,Teff grain
+A000B,A000Y,Finger millet grain
+A000D,A000Y,Foxtail millet grain
+A000E,A000Y,Little millet grain
+A000F,A000L,Oat and similar-
+A000G,A000F,Oat grain
+A000H,A000F,"Oat grain, red"
+A000J,,Grains and grain-based products
+A000L,A0EZF,Cereal grains (and cereal-like grains)
+A000M,A04KH,Amaranth grains
+A000N,A04KH,Buckwheat
+A000P,A0D9Y,Barley grains
+A000Q,A04KH,Kaniwa grain
+A000R,A04KH,Quinoa grain
+A000S,A000L,Maize and similar-
+A000T,A000S,Maize grain
+A000V,A000S,Popcorn kernels
+A000X,A000S,Teosinte grain
+A000Y,A000L,Common millet and similar-
+A000Z,A000Y,Barnyard millet
+A001A,A000Y,Pearl millet grain
+A001B,A000Y,Common millet grain
+A001C,A000L,Rice and similar-
+A001D,A001C,Rice grain
+A001E,A001D,"Rice grain, brown"
+A001F,A001D,"Rice grain, long-grain"
+A001G,A001D,"Rice grain, mixed"
+A001H,A001D,"Rice grain, red"
+A001J,A001C,Indian rice grain
+A001K,A0D9R,Rye grain
+A001L,A0D9Q,Sorghum grain
+A001M,A000L,Wheat and similar-
+A001N,A001M,Common wheat grain
+A001P,A001M,Durum wheat grain
+A001Q,A001M,Emmer wheat grain
+A001R,A001M,Spelt grain
+A001S,A001M,Einkorn wheat grain
+A001T,A001M,Khorasan wheat grain
+A001V,A001M,Triticale grain
+A001X,A000L,Mixture of grains
+A001Y,A000L,Other cereals
+A001Z,A000Y,White fonio grain
+A002A,A000Y,Job's tears grain
+A002C,A0ETP,Cereal bran
+A002E,A04KS,Amaranth flour
+A002G,A04KS,Buckwheat flour
+A002H,A0BY1,Buckwheat groats
+A002K,A000P,"Barley grain, pearled"
+A002L,A04KS,Barley flour
+A002N,A0ETL,Maize semolina
+A002P,A0C0Z,Maize meal
+A002Q,A0C0Z,Maize flour
+A002R,A0ETM,Maize starch
+A002T,A04KS,Millet flour
+A002V,A0BY1,Millet groats
+A002Y,A04KS,Oat flour
+A002Z,A0BY1,Oat groats
+A003A,A0ETM,Oat starch
+A003B,A002C,Oat bran
+A003D,A001D,"Rice grain, polished"
+A003E,A001D,"Rice grain, parboiled"
+A003F,A04KS,Rice flour
+A003G,A0ETM,Rice starch
+A003J,A04KS,Rye flour
+A003K,A003J,"Rye flour, refined"
+A003L,A003J,"Rye flour, medium"
+A003M,A003J,"Rye flour, wholemeal"
+A003N,A003J,"Rye flour, gluten free"
+A003P,A0BY1,Rye groats
+A003Q,A002C,Rye bran
+A003R,A0ETM,Rye starch
+A003T,A04KS,Sorghum flour
+A003X,A04KS,Wheat flour
+A003Y,A003X,Wheat flour white
+A003Z,A003X,Graham flour
+A004A,A003X,"Wheat flour, brown"
+A004B,A003X,Wheat wholemeal flour
+A004C,A003X,"Wheat flour, durum"
+A004D,A003X,Chapatti flour
+A004E,A0BY1,Wheat groats
+A004F,A0ETL,Wheat semolina
+A004G,A0BY1,Bulgur
+A004H,A04KS,Spelt flour
+A004J,A004H,"Spelt flour, refined"
+A004K,A004H,"Spelt flour, medium"
+A004L,A004H,"Spelt flour, wholemeal"
+A004M,A0ETM,Wheat starch
+A004N,A004M,"Wheat starch, gluten free"
+A004P,A002C,Wheat bran
+A004Q,A0ETN,Wheat germ
+A004S,A04KS,Flour mix (like wheat/rye/barley/oats and other)
+A004V,A0BX1,Bread and similar products
+A004X,A0BY0,Wheat bread and rolls
+A004Y,A004X,"Wheat bread and rolls, white (refined flour)"
+A004Z,A004Y,"Wheat bread and rolls, white with maize"
+A005A,A004Y,"Wheat bread and rolls, white with potato"
+A005B,A004Y,"Wheat bread and rolls, white with rice"
+A005C,A004Y,"Wheat bread and rolls, white with soya"
+A005D,A004X,"Wheat bread and rolls, semi-brown"
+A005E,A004X,"Wheat bread and rolls, brown or wholemeal"
+A005F,A0BY0,Rye only bread and rolls
+A005G,A005F,"Rye bread and rolls, refined flour"
+A005H,A005F,"Rye bread and rolls, wholemeal"
+A005J,A005F,Pumpernickel
+A005K,A0BY0,Bread and rolls with special ingredients added
+A005L,A0BY0,Multigrain bread and rolls
+A005M,A005L,Mixed wheat and rye bread and rolls
+A005N,A005M,"Rye-wheat bread and rolls, refined flour"
+A005P,A005M,"Rye-wheat bread and rolls, wholemeal"
+A005Q,A005L,Multigrain (not only rye-wheat) bread and rolls
+A005R,A0ERB,Gluten free bread
+A005S,A005R,"Gluten free bread, white"
+A005T,A005R,"Gluten free bread, brown"
+A005V,A0BY0,Pretzels
+A005Y,A004V,Crackers and breadsticks
+A005Z,A004V,"Extruded, pressed or puffed bread"
+A006A,A0CHT,Rye crisp bread
+A006B,A006A,"Crisp bread, rye wholemeal"
+A006C,A006A,"Crisp bread, rye, refined flour"
+A006D,A0CHT,Wheat crisp bread
+A006E,A006D,"Crisp bread, wheat, wholemeal"
+A006F,A006D,"Crisp bread, wheat, refined flour"
+A006G,A005Z,Extruded rice bread
+A006H,A005Z,Puffed cereals textured bread
+A006J,A006H,Puffed wheat textured bread
+A006K,A006H,Puffed rice textured bread
+A006L,A006H,Puffed corn textured bread
+A006M,A004V,Rusk
+A006N,A006M,"Rusk, refined flour"
+A006P,A006M,"Rusk, wholemeal"
+A006Q,A04KZ,"Pizza base, cooked"
+A006R,A04KZ,Traditional unleavened breads
+A006S,A006R,Pita bread
+A006T,A006R,Matzo
+A006V,A006R,Tortilla
+A006X,A006R,Roti
+A006Y,A006R,Chapati
+A006Z,A004V,Additional bread products
+A007A,A006Z,Breadcrumbs
+A007B,A006Z,Croutons
+A007C,A006Z,Bread stuffing
+A007D,A0EZV,Pasta and similar products
+A007E,A007D,"Pasta, plain (not stuffed)"
+A007F,A007E,Fresh pasta
+A007G,A007F,Fresh egg pasta
+A007J,A007F,Fresh durum pasta
+A007L,A007E,Dried pasta
+A007M,A007L,Dried egg pasta
+A007P,A007L,Dried durum pasta
+A007R,A04LF,Asian-style noodles other than glass noodles
+A007S,A040M,"Pasta based dishes, uncooked"
+A007T,A0ERE,Fresh stuffed pasta
+A007V,A007T,Fresh stuffed egg pasta
+A007X,A007T,Fresh stuffed durum pasta
+A007Y,A0ERE,Dried stuffed pasta
+A007Z,A007Y,Dried stuffed egg pasta
+A008A,A007Y,Dried stuffed durum pasta
+A008B,A04LF,"Pasta, gluten free"
+A008C,A04LF,Couscous
+A008D,A04LF,Gnocchi
+A008E,A04LF,Glass noodle
+A008F,A04LF,"Noodle, rice"
+A008G,A0EZV,Raw doughs and pre-mixes
+A008H,A008G,Yeast leavened bread doughs
+A008J,A008H,Yeast bread – pizza dough
+A008K,A008H,Naturally leavened bread dough
+A008L,A008G,Yeast leavened sweet doughs
+A008M,A008L,Fine yeast sweet dough (brioche)
+A008N,A008L,Ingredient-rich yeast dough
+A008P,A008G,Chemically leavened doughs
+A008Q,A008P,Quick bread dough
+A008R,A008P,Ingredient rich fine dough without yeast
+A008S,A009J,Mixture/mass for baumkuchen
+A008T,A008G,Unleavened doughs
+A008V,A008P,Waffle dough/mixture
+A008X,A008G,Short pastry dough and similar
+A008Y,A008X,Short pastry dough (pate brisee)
+A008Z,A008X,Fine dough without yeast
+A009A,A008X,French pie pastry dough
+A009B,A008G,"Short sweet pastry doughs (pate sucree, sablee)"
+A009C,A009B,Short sweet pastry dough (pate sucree)
+A009D,A009B,Shortbread pastry
+A009E,A009B,Piped shortbread pastry
+A009F,A009B,Sweet almond pastry mass
+A009G,A008G,Choux pastry dough and similar
+A009H,A009G,Choux pastry dough
+A009J,A008G,Cake pre-mixes/batter
+A009K,A009J,Sponge cake dough (génoise)
+A009L,A008G,Laminated doughs
+A009M,A009L,Common laminated dough
+A009N,A009L,Strudel dough
+A009P,A008G,Miscellaneous doughs
+A009Q,A009P,Gingerbread dough
+A009R,A009P,Quark oil dough
+A009S,A009P,Suet pastry (pâte a grasse de boeuf) dough
+A009T,A0BX1,Fine bakery wares
+A009V,A009T,Biscuits
+A009X,A009V,"Biscuits, sweet, plain"
+A009Y,A009X,Butter biscuits
+A009Z,A009X,"Biscuits, chocolate"
+A00AA,A009X,"Biscuits, sweet, wheat wholemeal"
+A00AB,A009X,"Biscuits, oat meal"
+A00AC,A009X,"Biscuits, spelt meal"
+A00AD,A009X,Speculaas
+A00AE,A009V,"Biscuit with inclusions, filling or coating"
+A00AG,A009T,Choux pastry
+A00AH,A00AG,Éclair
+A00AJ,A00AG,Beignets
+A00AK,A00AG,Profiterole
+A00AL,A00AG,Croquembouche
+A00AM,A00AG,Gougere
+A00AN,A009T,Cakes
+A00AP,A00AN,Plain cakes
+A00AQ,A00AP,Sponge cake
+A00AR,A00AP,Cheese cake
+A00AS,A00AR,Cream cheese cake
+A00AT,A00AS,Cheese cream sponge cake
+A00AV,A00AP,Cream cake
+A00AX,A00AV,Cream custard cake
+A00AY,A00AX,Cream custard sponge cake
+A00AZ,A00AV,Nut cream cake
+A00BA,A00AP,Fruit cake
+A00BB,A00AQ,Sponge cake roll
+A00BC,A00AP,Muffins
+A00BD,A00AP,Meringue tart
+A00BE,A0C6L,Pyramid cake
+A00BF,A00AN,Chocolate-based cakes
+A00BG,A00BF,Chocolate cake
+A00BH,A00BG,Chocolate cake with fruits
+A00BJ,A00BF,"Cake marbled, with chocolate"
+A00BK,A009T,Yeast leavened pastry
+A00BL,A00BK,Buns
+A00BM,A00BK,Croissant
+A00BN,A00BM,"Croissant, filled with chocolate"
+A00BP,A00BM,"Croissant, filled with cream"
+A00BQ,A00BM,"Croissant, filled with jam"
+A00BR,A00BK,Doughnuts-berliner
+A00BS,A00BK,Kringles
+A00BT,A00BK,Brioche type products
+A00BV,A009T,Shortcrust (pies -tarts)
+A00BX,A00BV,Flan tart
+A00BY,A00BX,Rhubarb flan
+A00BZ,A00BV,Fruit pie-tarts
+A00CA,A0CEN,Cheese savoury pie
+A00CB,A00BV,Marzipan pie
+A00CC,A009T,Pastry based on laminated dough
+A00CD,A00CC,Croissant from puff pastry
+A00CE,A00CD,"Puff-pastry croissant, filled with chocolate"
+A00CF,A00CC,Apple strudel
+A00CG,A00CC,Cream-cheese strudel
+A00CH,A00CC,Baklava
+A00CJ,A009T,Various pastry
+A00CK,A00CJ,"Dumpling, sweet"
+A00CL,A00CJ,Pancakes
+A00CM,A00CJ,Scones and similar
+A00CN,A00CJ,Macaroons
+A00CP,A00CJ,Meringue
+A00CQ,A00CJ,Waffles
+A00CR,A00CJ,Spice cakes
+A00CS,A00CR,Lebkuchen
+A00CT,A00CR,Gingerbread
+A00CY,A04LJ,Barley rolled grains
+A00CZ,A04LL,Barley popped
+A00DA,A04QY,Processed barley-based flakes
+A00DC,A04LL,"Popcorn (maize, popped)"
+A00DD,A04QY,Processed maize-based flakes
+A00DF,A04LJ,Millet rolled grains
+A00DH,A04LJ,Oat rolled grains
+A00DJ,A00DH,"Rolled oats, instant"
+A00DK,A00DN,Oat high-bran flakes
+A00DL,A00DH,"Oat rolled grains, wholemeal"
+A00DM,A04LL,Oat popped
+A00DN,A04QY,Processed oat-based flakes
+A00DQ,A04LJ,Rice rolled grains
+A00DR,A04LL,"Rice, popped"
+A00DS,A04QY,Processed rice-based flakes
+A00DV,A04LJ,Rye rolled grains
+A00DX,A04LL,Rye popped
+A00DY,A04QY,Processed rye-based flakes
+A00EA,A04LJ,Spelt rolled grains
+A00EB,A04LJ,Wheat rolled grains
+A00EC,A00EF,Wheat germs rolled flakes
+A00ED,A00EF,Wheat bran rolled flakes
+A00EE,A04LL,"Wheat, popped"
+A00EF,A04QY,Processed wheat-based flakes
+A00EH,A04LJ,Mixed cereal rolled grains
+A00EJ,A0EZF,Muesli and similar mixed breakfast cereals
+A00EK,A00EJ,Muesli plain
+A00EL,A00EJ,Mixed breakfast cereals
+A00EM,A04QY,Processed mixed cereal-based flakes
+A00EN,A0EZF,"Porridge (in dry form, to be diluted)"
+A00EP,A041L,Corn semolina based thick soup
+A00EQ,A00EN,Oat porridge
+A00ER,A00EN,Rice porridge
+A00ES,A00EN,Rye porridge
+A00ET,A00EN,Cornmeal porridge
+A00EV,A00EN,Wheat semolina porridge
+A00EX,A00EN,Barley porridge
+A00EY,A0EZF,Cereal bars
+A00EZ,A00EY,Cereal bars plain
+A00FA,A00EY,Cereal bars mixed
+A00FC,A0EQX,Corn chips
+A00FD,A0EQX,Tortilla chips
+A00FE,A0EQV,Corn curls
+A00FF,A0EQX,Rice chips
+A00FG,A005Y,"Sticks, salty"
+A00FH,A06HL,Mixed cereal-based snacks
+A00FL,A07XJ,Flowering brassica
+A00FM,A00FL,Broccoli and similar-
+A00FN,A00FM,Broccoli
+A00FP,A00FM,Rapini
+A00FQ,A00FM,Chinese broccoli
+A00FR,A0DLL,Cauliflowers
+A00FS,A00FL,Other flowering brassica (p)
+A00FT,A00KR,Head brassica
+A00FV,A0DLG,Brussels sprouts
+A00FX,A00FT,Head cabbages and similar-
+A00FY,A00FX,Head cabbages
+A00FZ,A00FX,Pointed head cabbages
+A00GA,A00FX,Red cabbages
+A00GB,A00FX,Savoy cabbages
+A00GC,A00FX,White cabbage
+A00GD,A00FT,Other head brassica (p)
+A00GE,A00KR,Leafy brassica
+A00GF,A00GE,Chinese cabbages and similar-
+A00GG,A00GF,Chinese cabbages
+A00GH,A00GF,Indian mustards
+A00GJ,A00GF,Pak-choi
+A00GK,A00FM,Choi sum
+A00GL,A00GE,Kales and similar-
+A00GM,A00GL,Curly kales
+A00GN,A00GL,Collards
+A00GP,A00GL,Kohlrabi leaves
+A00GQ,A00GL,Portuguese kales
+A00GR,A00GL,Stem kale
+A00GS,A00GE,Other leafy brassica (c)
+A00GT,A00GS,Sea kale
+A00GV,A04RA,Kohlrabies
+A00GX,A07XJ,Bulb vegetables
+A00GY,A00GX,Garlic and similar-
+A00GZ,A00GY,Garlic
+A00HA,A00HB,Pearl onion
+A00HB,A00GX,Onions and similar-
+A00HC,A00HB,Onions
+A00HD,A00HB,Silverskin onions
+A00HE,A00HB,Rakkyo
+A00HF,A0DNB,Shallots
+A00HG,A00GX,Spring onions and similar-
+A00HH,A00HG,Spring onions
+A00HJ,A00HH,Welsh onions
+A00HK,A00GX,Other Bulb vegetables
+A00HL,A00HG,Tree onions
+A00HM,A0DEH,Kurrat
+A00HN,A07XJ,Fruiting vegetables
+A00HP,A00HN,Solanacea
+A00HQ,A00HP,Tomatoes and similar-
+A00HR,A0DMX,Globe tomato
+A00HS,A0DMX,Beefsteak tomato
+A00HT,A0DMX,Plum tomato
+A00HV,A0DMX,Oxheart tomato
+A00HX,A0DMX,Pear-shaped tomatoes
+A00HY,A0DMX,Cherry tomatoes
+A00HZ,A00HP,Peppers and similar-
+A00JA,A00HZ,Sweet peppers
+A00JB,A00HZ,Chili peppers
+A00JC,A00HP,Aubergines and similar-
+A00JD,A00JC,Aubergines
+A00JE,A00JC,Pepinos
+A00JF,A0DMC,Okra
+A00JG,A00HQ,Ground cherries (physalis etc.)
+A00JH,A00HQ,Gojiberry
+A00JJ,A00HP,Other solanacea
+A00JL,A00HN,Cucurbits with edible peel
+A00JM,A0DMB,Cucumbers
+A00JN,A00JL,Gherkins and similar-
+A00JP,A00JN,Gherkins
+A00JQ,A00JL,Courgettes and similar-
+A00JR,A00JQ,Courgettes
+A00JS,A00JQ,Summer squashes
+A00JT,A00JS,Patisson
+A00JV,A00JL,Other cucurbits with edible peel
+A00JX,A00JV,Balsam apple
+A00JY,A00JQ,Sopropos
+A00JZ,A00JQ,Chayote fruits
+A00KA,A00JN,Bur gherkins
+A00KB,A00JQ,Angled luffas
+A00KC,A00JV,"Loofah, smooth"
+A00KD,A00HN,Cucurbits with inedible peel
+A00KE,A00KD,Melons and similar-
+A00KF,A00KE,Melons
+A00KG,A00KE,Kiwanos
+A00KH,A0DLV,Pumpkins
+A00KJ,A0DLQ,Watermelons
+A00KK,A00KD,Other cucurbits with inedible peel
+A00KL,A00JQ,Bottle gourds
+A00KM,A00JQ,Snake gourds
+A00KN,A0DLV,Winter melon
+A00KP,A0DLP,Sweet corn
+A00KQ,A00HN,Other fruiting vegetables
+A00KR,A07XJ,Leafy vegetables
+A00KT,A0DLC,Lamb's lettuces
+A00KV,A0DLC,Italian corn salads
+A00KX,A0DLB,Lettuces (generic)
+A00KY,A0DLB,Head lettuces
+A00KZ,A0DLB,Crisp lettuces
+A00LA,A0DLB,Cutting lettuces
+A00LB,A00LA,Lollo rosso
+A00LC,A0DLB,Romaines
+A00LD,A00KR,Escaroles and similar-
+A00LE,A00LD,Escaroles
+A00LF,A00LD,Curly endives
+A00LG,A00LD,Radicchio
+A00LH,A00LD,Wild chicories
+A00LJ,A00LD,Sugar loaf chicories
+A00LK,A00SF,Cresses
+A00LL,A0DKQ,Land cresses
+A00LM,A00KR,Roman rocket and similar-
+A00LN,A00LM,Roman rocket
+A00LP,A00LM,Wall rocket
+A00LQ,A0DKP,Red mustard leaves
+A00LR,A0DKJ,Baby leaf brassica crops
+A00LS,A00GF,Mizuna
+A00LT,A00GF,Komatsuna
+A00LV,A00LR,Rape greens
+A00LX,A00LR,Rutabaga greens
+A00LY,A00GF,Turnip tops
+A00LZ,A00MA,Baby leaf indian mustard leaves
+A00MA,A00KR,Baby leaf crops (including brassica species) and similar-
+A00MB,A00GL,Large radish leaves
+A00MC,A00NF,Mallow leaves
+A00MD,A00LD,Dandelions
+A00ME,A00NF,Marsh marigold leaves
+A00MF,A00MY,Roselle leaves
+A00MG,A00KR,Spinach-type leaves
+A00MH,A00MG,Spinaches and similar-
+A00MJ,A00MH,Spinaches
+A00MK,A00MH,New Zealand spinaches
+A00ML,A00MH,Amaranth leaves
+A00MM,A0DJQ,Malabar nightshades
+A00MN,A00MG,Purslanes and similar-
+A00MP,A00MN,Purslanes
+A00MQ,A00MN,Winter purslanes
+A00MR,A00MN,Agretti
+A00MS,A00MN,Glassworts
+A00MT,A00YL,Garden sorrel
+A00MV,A00MH,Oraches leaves
+A00MX,A0DJT,Chards
+A00MY,A00MG,Other spinaches and similar leaves
+A00MZ,A00MY,Goosefoot
+A00NA,A00NC,Morning glory
+A00NB,A0DJQ,Grape leaves
+A00NC,A00KR,Watercresses and similar-
+A00ND,A00NC,Watercresses
+A00NE,A0DJL,Witloofs
+A00NF,A00KR,Other lettuces and salad plants
+A00NG,A00NF,Balsam pear leaves
+A00NH,A00NF,Box thorn
+A00NJ,A00MH,Cassava leaves
+A00NK,A00NF,Papaya leaves
+A00NL,A00NF,"Nightshade, black"
+A00NM,A00NF,Pepper leaves
+A00NN,A00NF,Plantain leaves
+A00NP,A00NF,Pokeweed
+A00NQ,A00NF,Salsify leaves
+A00NR,A00NF,Senna leaves
+A00NS,A00NF,Sowthistle leaves
+A00NT,A00MH,Tannia leaves
+A00NV,A00NF,Taro leaves
+A00NX,A00MH,Sweet potato leaves
+A00NY,A00NF,Blackjack leaves
+A00NZ,A00NF,Scurvy-grass
+A00PA,A04KF,Common nettle
+A00PB,A07XJ,Legumes with pod
+A00PC,A00PB,Beans (with pods) and similar-
+A00PD,A00PE,Runner beans (with pods)
+A00PE,A00PC,Slicing bean (young pods)
+A00PF,A00PC,Yardlong beans (with pods)
+A00PG,A00PE,French beans (with pods)
+A00PH,A00PC,Broad beans (with pods)
+A00PJ,A00PE,Lima beans (with pods)
+A00PK,A00PC,Goa bean (young pods)
+A00PL,A00PC,Lablab beans (with pods)
+A00PM,A00PC,Jack beans (with pods)
+A00PN,A00PC,Mat bean (young pods)
+A00PP,A00PC,Black gram (young pods)
+A00PQ,A00PC,Guar beans (with pods)
+A00PR,A00PC,Mung beans (with pods)
+A00PS,A00PC,Sword bean (young pods)
+A00PT,A00PC,Rice beans (with pods)
+A00PV,A00PC,Black eyed peas (with pods)
+A00PX,A00PB,Peas (with pods) and similar-
+A00PY,A00PX,Garden peas (with pods)
+A00PZ,A00PX,Chickpeas (with pods)
+A00QA,A00PY,Podded pea (young pods)
+A00QB,A00PX,Winged pea (young pods)
+A00QC,A00PX,Pigeon peas (with pods)
+A00QD,A0DFB,"Lentils, fresh"
+A00QE,A00QD,Lentil (young pods)
+A00QF,A07XJ,Root and tuber vegetables (excluding starchy- and sugar-)
+A00QG,A0DPC,Beetroots
+A00QH,A0DPB,Carrots
+A00QJ,A0DNY,Celeriacs
+A00QK,A04JZ,Horseradish roots
+A00QL,A0CGY,Horseradish roots spice
+A00QM,A0DNR,Angelica roots
+A00QN,A0DNR,Lovage roots
+A00QP,A04JZ,Gentiana roots
+A00QQ,A0DNV,Jerusalem artichokes
+A00QR,A0DNS,Parsnip roots
+A00QS,A0DNR,Parsley roots
+A00QT,A00QF,Radishes and similar-
+A00QV,A00QT,Radishes
+A00QX,A00QT,Black radishes
+A00QY,A00QT,Daikon
+A00QZ,A00QT,Tigernuts
+A00RA,A04KA,Salsifies
+A00RB,A04KA,Spanish salsifies
+A00RC,A04KA,Scorzonera
+A00RD,A0DNH,Swedes
+A00RE,A0DNG,Turnips
+A00RF,A00QF,Additional not listed root and tuber vegetables (excluding starchy- and sugar-)
+A00RG,A00RF,Ullucu
+A00RH,A0DNV,Oca
+A00RJ,A00RF,Arracacha
+A00RK,A00RF,Arrowhead
+A00RL,A04KA,"Burdock, greater or edible"
+A00RM,A0DNR,Turnip-rooted chervil
+A00RN,A0DNV,Crosnes
+A00RP,A04KA,Rampion roots
+A00RQ,A04KA,Skirrets
+A00RR,A07XJ,Stems/stalks eaten as vegetables
+A00RS,A0DEN,Globe artichokes
+A00RT,A0DEV,Asparagus
+A00RV,A0DEF,Bamboo shoots
+A00RX,A0DES,Cardoons
+A00RY,A0DEQ,Celeries
+A00RZ,A00SE,Celtuce
+A00SA,A0DEP,Florence fennels
+A00SB,A0DEH,Leeks
+A00SC,A0DEC,Palm hearts
+A00SD,A0DEG,Rhubarbs
+A00SE,A00RR,Other Stem vegetables
+A00SF,A07XJ,"Sprouts, shoots and similar"
+A00SG,A00TB,Adzuki bean sprouts
+A00SH,A00SF,Alfalfa sprouts
+A00SJ,A00TB,Barley sprouts
+A00SK,A00TB,Common bean sprouts
+A00SL,A00TB,Chickpea sprouts
+A00SM,A00LK,Garden cress sprouts
+A00SN,A00TB,Fenugreek sprouts
+A00SP,A00TB,Lentil sprouts
+A00SQ,A00TB,Millet sprouts
+A00SR,A00SF,Mung bean sprouts
+A00SS,A00TB,Mustard sprouts
+A00ST,A00SF,Peas shoots and sprouts
+A00SV,A00TB,Radish sprouts
+A00SX,A00TB,Rice sprouts
+A00SY,A00SF,Soyabeans sprouts
+A00SZ,A00SF,Sunflower shoots and sprouts
+A00TA,A00SF,Wheatgrass
+A00TB,A00SF,Other species used for the production of sprouts or shoots
+A00TD,A0ETG,Wild fungi and similar-
+A00TE,A00TD,Chanterelles
+A00TF,A0DCY,Field mushroom
+A00TG,A00TD,Ceps
+A00TH,A00TD,Saffron milk cap
+A00TJ,A00TD,Truffles
+A00TK,A00TD,Morels
+A00TL,A00TD,Honey mushroom
+A00TM,A00TD,Gypsy mushroom
+A00TP,A0ETG,Cultivated fungi and similar-
+A00TQ,A00TP,Common mushrooms
+A00TR,A0DDN,Pearl oyster mushrooms
+A00TS,A00TP,Shiitake
+A00TT,A00TP,Paddy straw mushroom
+A00TY,A00ZQ,Dried mushrooms
+A00TZ,A0ETQ,Canned mushrooms
+A00VA,A0ETF,Algae and prokaryotes organisms
+A00VB,A00VA,Green algae
+A00VC,A00VK,Wakame
+A00VD,A00VB,Sea lettuce
+A00VE,A00VA,Red algae
+A00VF,A00VE,Eucheuma
+A00VG,A00VE,Carrageen mosses
+A00VH,A00VE,Laver
+A00VJ,A00VE,Dulse
+A00VK,A00VA,Brown algae
+A00VL,A00VK,Hijiki
+A00VM,A00VK,Kombu
+A00VN,A00VK,Sea spaghetti
+A00VP,A04LX,Spirulina
+A00VR,A04KB,Angelica (leaves and stems)
+A00VS,A04MA,Aniseed myrtle
+A00VT,A0ESV,Lemon balm
+A00VV,A0ESV,Basil
+A00VX,A0DGE,Laurel
+A00VY,A0DHX,Borage
+A00VZ,A04KB,Burnet
+A00XA,A04KB,Celery leaves
+A00XB,A0DJJ,Chervil
+A00XC,A04MA,Chives and similar-
+A00XD,A00XC,Chives
+A00XE,A00XC,Chinese chives
+A00XF,A04KB,Coriander leaves
+A00XG,A0DGE,Curry leaves
+A00XH,A04KB,Dill leaves
+A00XJ,A04KF,Epazote
+A00XK,A04MA,Evening primrose leaves
+A00XL,A04KB,Fennel leaves
+A00XM,A04KF,Hyssop
+A00XN,A0DGE,Kaffir lime leaves
+A00XP,A0D9A,Lavender infusion flowers
+A00XQ,A04MA,Lemon myrtle (fresh herb)
+A00XR,A04KF,Lemongrass
+A00XS,A04KB,Lovage leaves
+A00XT,A04LZ,Marigold flowers
+A00XV,A04KD,Oregano
+A00XX,A04KD,Marjoram
+A00XY,A0D7B,Yellow sweet clover infusion leaves
+A00XZ,A0ESV,Mints
+A00YA,A00XZ,Pennyroyal
+A00YB,A00XZ,Peppermint
+A00YC,A00XZ,Spearmint
+A00YD,A04LZ,Nasturtium flowers and leaves
+A00YE,A0DHZ,Parsley
+A00YF,A0DHQ,Rosemary
+A00YG,A04KB,Herb of grace
+A00YH,A0DHX,Sage
+A00YJ,A04MA,Sassafras leaves
+A00YK,A04KD,Winter savory
+A00YL,A04KB,Sorrel
+A00YM,A04KB,Sweet cicely
+A00YN,A0D7B,Tansy infusion leaves
+A00YP,A04KF,Tarragon
+A00YQ,A04KD,Thyme
+A00YR,A0ESV,Vietnamese mint
+A00YS,A04MA,White ginger
+A00YT,A0DKQ,Winter cress
+A00YV,A04MA,Wintergreen leaves
+A00YX,A0D7B,Sweet woodruff infusion leaves
+A00YY,A0D7B,Wormwoods infusion leaves
+A00YZ,A0F0H,Hops
+A00ZA,A07XJ,Processed or preserved vegetables and similar
+A00ZB,A04MB,Preserved tomatoes not concentrated
+A00ZC,A00ZB,"Preserved tomato, whole or pieces"
+A00ZD,A00ZB,Tomato puree
+A00ZE,A04MB,Preserved concentrated tomatoes
+A00ZF,A00ZE,Tomato paste
+A00ZG,A04MB,Sun-dried tomatoes
+A00ZH,A00ZA,Fermented or pickled vegetables
+A00ZJ,A00ZH,Pickled / marinated vegetables
+A00ZK,A0ETT,Sauerkraut
+A00ZM,A0F3F,Garlic puree
+A00ZN,A0F3F,Mashed vegetable puree
+A00ZP,A0ETQ,Sweet corn canned
+A00ZQ,A00ZA,Dried vegetables
+A00ZS,A16RE,Starchy roots and tubers
+A00ZT,A0DPP,Potatoes
+A00ZV,A00ZT,New potatoes
+A00ZX,A00ZT,Main-crop potatoes
+A00ZY,A00ZS,Tropical root and tuber vegetables
+A00ZZ,A04JX,Cassava roots
+A010A,A04JX,Tannias
+A010B,A04JX,Taros
+A010C,A0DPH,Sweet potatoes
+A010D,A04JY,Yams
+A010E,A04JY,Mexican yam beans
+A010F,A04JY,Andean yam beans
+A010G,A0DPE,Arrowroots
+A010H,A00ZY,Other tropical root and tuber vegetables
+A010J,A010H,Topee tambu
+A010K,A04JX,Canna
+A010L,A0CGX,Greater galangal roots
+A010M,A0CGX,Lesser galangal roots
+A010N,A04JX,Chayote roots
+A010P,A010H,Goa bean root
+A010Q,A010H,Alocasia
+A010R,,Sugar plants
+A010T,A0CXQ,Sugar beet roots
+A010V,A0CXP,Sugar canes
+A010Y,A0CXP,Sweet sorghum canes
+A010Z,A0CXM,Chicory roots
+A011B,A16RE,Starchy root and tuber products
+A011C,A16RD,Dried potato products
+A011D,A011C,Potato flakes
+A011E,A011C,Mashed potato powder
+A011F,A0ETM,Potato starch
+A011G,A011C,Potato flour
+A011J,A0ETM,Tapioca starch
+A011L,A0EQX,Potato crisps or sticks
+A011M,A03VD,Roesti
+A011N,A03VD,Fries (finger chips)
+A011P,A00ZT,Potato boiled
+A011Q,A03VD,Pan-fried potato
+A011R,A00ZT,Potato baked
+A011S,A03VD,Potato croquettes
+A011T,A06HL,Potato starch-based snacks
+A011V,A06HL,Tapioca starch-based snacks
+A011Y,A0EZG,"Legumes fresh seeds (beans, peas etc.)"
+A011Z,A011Y,Beans (fresh seeds without pods) and similar-
+A012A,A011Z,Broad beans (without pods)
+A012B,A011Z,Borlotti or other common beans (without pods)
+A012C,A011Z,Jack beans (without pods)
+A012D,A011Z,Lima beans (without pods)
+A012E,A011Z,Black eyed peas (without pods)
+A012F,A011Z,Soyabeans (without pods)
+A012G,A011Y,Peas (without pods) and similar-
+A012J,A012G,Garden peas (without pods)
+A012K,A012G,Pigeon peas (without pods)
+A012L,A011Y,Lentils (without pods)
+A012N,A011Y,Lupins (without pods)
+A012P,A04HC,Peanuts (fresh seeds)
+A012Q,A04HC,Bambara groundnut (fresh seeds)
+A012R,A0EZG,Pulses (dried legume seeds)
+A012S,A012R,Beans (dry) and similar-
+A012T,A012S,Borlotti or other common beans (dry)
+A012V,A012T,Kidney bean (dry seeds)
+A012X,A012T,Navy beans (dry seeds)
+A012Y,A012T,Field beans (dry seeds)
+A012Z,A012T,Flageolets (dry seeds)
+A013A,A012S,Lima beans (dry)
+A013B,A012S,Rice beans (dry)
+A013C,A04HD,Black gram (dry seeds)
+A013D,A012S,Mung beans (dry)
+A013E,A012S,Azuki beans (dry)
+A013F,A04HD,Tepary bean (dry seeds)
+A013G,A04HD,Mat bean (dry seeds)
+A013H,A012S,Broad beans (dry)
+A013J,A0DCD,Garden peas (dry)
+A013K,A013J,Marrowfat pea (dry seeds)
+A013L,A013J,Field (maple) pea (dry seeds)
+A013M,A0DCD,Chickpeas (dry)
+A013N,A012S,Black eyed peas (dry)
+A013P,A0DCD,Pigeon peas (dry)
+A013Q,A0DCE,Lentils (dry)
+A013R,A04HD,Bambara groundnut (dry seeds)
+A013S,A0DCA,Lupins (dry)
+A013V,A0DCD,Chickling vetches (dry)
+A013X,A012S,Vetches (dry)
+A013Y,A012S,Jack beans (dry)
+A013Z,A012S,Lablab beans (dry)
+A014A,A04HD,Horse gram (dry seeds)
+A014B,A04HD,Kersting's groundnut (dry seeds)
+A014C,A0EZH,Tree nuts
+A014D,A0DYP,Almonds
+A014E,A014D,Bitter almonds
+A014F,A014D,Almonds sweet
+A014G,A0DYL,Brazil nuts
+A014H,A0DYK,Cashew nuts
+A014J,A0DYJ,Chestnuts
+A014K,A0DYD,Coconuts
+A014L,A0CFF,Hazelnuts
+A014M,A0DYA,Macadamias
+A014N,A0DXX,Pecans
+A014P,A014C,Pine nut kernels and similar-
+A014Q,A0DXK,Pistachios
+A014R,A0DXJ,Walnuts
+A014S,A014C,Other Tree nuts
+A014T,A014S,Beech nuts
+A014V,A014S,Paradise nut
+A014X,A014S,Butter nut
+A014Y,A0DXX,Hickory nuts
+A014Z,A014S,Japanese horse-chestnut
+A015A,A0DYN,Canarium nuts (indicum)
+A015B,A014S,Pachira nut
+A015C,A0DYP,Pili nuts
+A015D,A014S,Tropical almond
+A015E,,Oilseeds and oilfruits
+A015F,A015E,Oilseeds
+A015G,A0DBT,Linseeds
+A015H,A0DBS,Peanuts
+A015J,A0DBR,Poppy seeds
+A015K,A0DBQ,Sesame seeds
+A015L,A0DBP,Sunflower seeds
+A015M,A04KG,Rapeseeds
+A015N,A04KG,Turnip rape seeds
+A015P,A0DBM,Soyabeans (oilseed)
+A015Q,A015F,Mustard seeds and similar-
+A015R,A015S,Brown mustard seeds
+A015S,A015Q,Mustard seeds
+A015T,A015N,"Mustard seed, field"
+A015V,A0DBJ,Cotton seeds
+A015X,A0CGF,Pumpkin seeds
+A015Y,A0DBD,Safflower seeds
+A015Z,A0CGG,Borage seeds
+A016A,A0DAV,Gold of pleasure seeds
+A016B,A0DAS,Hemp seeds
+A016C,A0DAP,Castor beans
+A016D,A015F,Other seeds (including elsewhere non-listed oilseeds and other seeds)
+A016E,A0DBM,Moringa
+A016F,A0DBD,Niger seeds
+A016G,A016D,Tucum seeds
+A016H,A0DAL,Shea nuts
+A016J,A0DAP,Grape seeds
+A016K,A0ETN,Maize germ
+A016L,A015E,Oil fruits
+A016M,A0DAM,Olives for oil production
+A016N,A0DAL,Oil palms kernels
+A016P,A0DAD,Oil palms fruits
+A016Q,A0D9Z,Kapok
+A016R,A016L,Other oil fruits
+A016T,A0EZJ,Dried herbs
+A016V,A016T,"Angelica, dry"
+A016X,A016T,"Balm leaves, dry"
+A016Y,A016T,"Basil, dry"
+A016Z,A016T,"Bay leaves, dry"
+A017A,A016T,"Borage, dry"
+A017B,A016T,"Celery leaves, dry"
+A017C,A016T,"Fennel, dry"
+A017D,A016T,"Hyssop, dry"
+A017E,A016T,"Lavender, dry"
+A017F,A016T,"Lovage, dry"
+A017G,A016T,"Marjoram, dry"
+A017H,A016T,"Mints, dry"
+A017J,A016T,"Rosemary, dry"
+A017K,A016T,"Rue, dry"
+A017L,A016T,"Sage, dry"
+A017M,A016T,"Savory, dry"
+A017N,A016T,"Sweet cicely, dry"
+A017P,A016T,"Tansy and related species, dry"
+A017Q,A016T,"Thyme, dry"
+A017R,A016T,"Wintergreen leaves, dry"
+A017S,A016T,"Woodruff, dry"
+A017T,A016T,"Wormwoods, dry"
+A017X,A0EZM,Seed spices
+A017Y,A0CZF,Anise seed
+A017Z,A0CZE,Nigella seed
+A018A,A04KN,Celery seed
+A018B,A04KN,Angelica seed
+A018C,A04KN,Lovage seed
+A018D,A0CGQ,Coriander seed
+A018E,A0CZA,Cumin seed
+A018F,A0CYZ,Dill seed
+A018G,A0CYY,Fennel seed
+A018H,A0CYT,Fenugreek seed
+A018J,A0CYS,Nutmeg seed
+A018K,A017X,Other spices seeds (p)
+A018L,A0CGS,Ajowan fruit
+A018M,A0CYS,Annatto seed
+A018N,A018Y,Brazilian pepper fruit
+A018P,A0CYS,Wattleseeds
+A018Q,A0EZM,Fruit spices
+A018R,A0CYP,Allspice fruit
+A018S,A0CGR,Sichuan pepper fruit
+A018T,A0CGS,Caraway fruit
+A018V,A0CGT,Cardamom fruit
+A018X,A0CYL,Juniper berry
+A018Y,A018Q,"Peppercorn (black, green and white) and similar-"
+A018Z,A018Y,"Peppercorn (black, green and white)"
+A019A,A018Z,Green pepper
+A019B,A018Z,White pepper
+A019C,A018Z,Black pepper
+A019D,A018Y,Pink pepper fruit
+A019E,A018Y,Long pepper fruit
+A019F,A018Y,West African pepper fruit
+A019G,A018Y,Cubeb fruit
+A019H,A0CGV,Vanilla
+A019J,A0CYJ,Tamarind
+A019K,A019M,"Peppers, dried"
+A019L,A019K,Paprika powder
+A019M,A018Q,Other fruit spices
+A019N,A0CYS,Candlenut seeds
+A019P,A018Y,Grain of paradise fruit
+A019Q,A0CHA,Nasturtium pods
+A019R,A0CGT,Star anise fruit
+A019S,A0EZM,Bark spices
+A019T,A019S,Cinnamon bark and similar-
+A019V,A019T,Cinnamon bark
+A019X,A019T,Cassia bark (generic)
+A019Y,A019S,Other Bark spices
+A019Z,A0EZM,Root and rhizome spices
+A01AA,A0CYE,Liquorice roots
+A01AB,A0CGX,Ginger roots
+A01AC,A0CGZ,Turmeric roots
+A01AD,A019Z,Other Root and rhizome spices
+A01AE,A0D1X,"Angelica root, dry"
+A01AF,A0CGZ,Asafetida roots
+A01AG,A0D1X,Calamus infusion roots
+A01AH,A0D1X,Elecampane infusion roots
+A01AJ,A0CGX,Galangal roots
+A01AK,A0EZM,Bud spices
+A01AL,A0CYA,Cloves buds
+A01AM,A0CHA,Capers buds
+A01AN,A01AK,Other Bud spices
+A01AP,A0CYA,Cassia buds
+A01AQ,A0F0H,Flower pistil spices
+A01AR,A0CXS,Saffron
+A01AS,A01AQ,Other Flower pistil spices
+A01AT,A0EZM,Aril spices
+A01AV,A0CXR,Mace aril
+A01AX,A01AT,Other Aril spices
+A01AZ,A0BY9,Canned or jarred legumes
+A01BA,A03VM,Mushy peas
+A01BB,A01AZ,Canned or jarred common beans
+A01BC,A01AZ,Canned or jarred peas
+A01BD,A01AZ,Canned or jarred lentils
+A01BE,A01AZ,Canned or jarred chickpea
+A01BG,A0EVD,Soya proteins
+A01BH,A185Q,Chickpea flour
+A01BJ,A0EZH,Primary derivatives from nuts and similar seeds
+A01BK,A0EVA,Coconut milk (cocos nucifera) liquid
+A01BL,A0F0M,Chestnut puree (castanea vulgaris)
+A01BM,A0F0M,Sesame paste (tahini) (sesamus indicum)
+A01BN,A0F0M,Peanut butter
+A01BP,A01HH,Table olives
+A01BQ,A01BR,Table olives ready for consumption
+A01BR,A01QN,"Olives, processed"
+A01BT,A04RK,Citrus fruits
+A01BV,A014P,Pine nut kernels
+A01BX,A01BT,Lemons and similar-
+A01BY,A01BX,Lemons
+A01BZ,A01BX,Citrons
+A01CA,A0DYX,Limes
+A01CB,A01BT,Mandarins and similar-
+A01CC,A01CB,Calamondins
+A01CD,A01CB,Mandarins
+A01CE,A01CB,Clementines
+A01CF,A01CD,King mandarins
+A01CG,A01CB,Cleopatra mandarins
+A01CH,A01CB,Tangerines
+A01CJ,A01CB,Mediterranean mandarins
+A01CK,A01CB,Satsumas
+A01CL,A01CB,Minneolas
+A01CM,A01CB,Tangors
+A01CN,A01CB,Tankan mandarin
+A01CP,A01BT,Oranges and similar-
+A01CQ,A01CP,Chironjas
+A01CR,A0DZB,"Oranges, sweet"
+A01CS,A0DZB,Blood oranges
+A01CT,A01CP,Bitter oranges
+A01CV,A01CP,Chinottos
+A01CX,A01BT,Grapefruits and similar-
+A01CY,A01CX,Grapefruits
+A01CZ,A01CX,Shaddocks
+A01DA,A01CX,Natsudaidais
+A01DB,A01CZ,Pomelos
+A01DC,A01CX,Tangelos (except minneolas)
+A01DD,A01CX,Tangelolos
+A01DE,A01DC,Ugli fruits
+A01DF,A01BT,Other Citrus fruits
+A01DG,A04RK,Pome fruits
+A01DH,A01DG,Apples and similar-
+A01DJ,A01DH,Apples
+A01DK,A01DH,Crab apples
+A01DL,A0DVY,Loquats
+A01DM,A0DVZ,Medlars
+A01DN,A01DG,Pears and similar-
+A01DP,A01DN,Pears
+A01DQ,A01DN,Nashi pears
+A01DR,A0DXC,Quinces
+A01DS,A01DG,Other Pome fruits
+A01DT,A04RK,Berries and small fruits
+A01DV,A01DT,Grapes and similar fruits
+A01DX,A0DVE,Table grapes
+A01DY,A0DVC,Wine grapes
+A01DZ,A01DT,Strawberries and similar-
+A01EA,A01DZ,Strawberries
+A01EB,A01DZ,Wild strawberries
+A01EC,A01DZ,Musky strawberries
+A01ED,A01DT,Cane fruits
+A01EE,A0DTY,Blackberries
+A01EF,A01ED,Dewberries and similar-
+A01EG,A01EF,Dewberries
+A01EH,A01EF,Boysenberries
+A01EJ,A01EF,Loganberries
+A01EK,A01EF,Olallieberries
+A01EL,A01EF,Youngberries
+A01EM,A04JK,Cloudberries
+A01EN,A01ED,Raspberries and similar-
+A01EP,A01EN,Raspberries (red and yellow)
+A01EQ,A01EN,Black raspberries
+A01ER,A01EN,Wineberries
+A01ES,A01ED,Other cane fruits
+A01ET,A01EF,Salmonberries
+A01EV,A01EF,Thimbleberries
+A01EX,A01DT,Other small fruits and berries
+A01EY,A04JJ,Blueberries
+A01EZ,A01EY,Northern highbush blueberry
+A01FA,A01EY,Lowbush Blueberry
+A01FB,A01EY,Rabbiteye blueberry
+A01FC,A04JJ,Huckleberries
+A01FD,A04JJ,Bearberries
+A01FE,A04JJ,Bilberries (generic)
+A01FF,A01FE,Bilberries (European blueberries)
+A01FG,A01FE,Bog bilberries
+A01FH,A04JK,Cranberries
+A01FJ,A04JJ,Lingonberries and similar
+A01FK,A01FJ,Cowberries
+A01FL,A01FJ,Lingonberries
+A01FM,A0DSV,"Currants (black, red and white)"
+A01FN,A01FM,Blackcurrants
+A01FP,A01FM,Redcurrants
+A01FQ,A01EX,Gooseberries and similar-
+A01FR,A01EX,Rose hips and similar-
+A01FS,A04JL,Mulberries (black and white)
+A01FT,A04JN,Arbutus berries
+A01FV,A0CFC,Azaroles
+A01FX,A04JM,Elderberries
+A01FY,A04JJ,Juneberries
+A01FZ,A04JJ,Sea buckthorns
+A01GA,A04JM,Hawberries
+A01GB,A01EX,Other not listed other small fruits and berries
+A01GC,A04JK,Crowberries
+A01GD,A04JM,Sorb fruits
+A01GE,A04RK,Stone fruits
+A01GF,A0DVX,Apricots
+A01GG,A01GE,Cherries and similar-
+A01GH,A01GG,Sour cherries
+A01GJ,A01GH,Sour cherries dark red
+A01GK,A01GG,Cherries (sweet)
+A01GL,A01GE,Peaches and similar-
+A01GM,A01GL,Common peaches
+A01GN,A01GL,Nectarines
+A01GP,A01GE,Plums and similar-
+A01GQ,A01GP,Plums
+A01GR,A01GP,Damsons
+A01GS,A01GP,Mirabelles
+A01GT,A01GP,Cherry plums
+A01GV,A01GP,Chickasaw plums
+A01GX,A01GP,Gages
+A01GY,A01GP,Japanese plums
+A01GZ,A01GP,Sloes
+A01HA,A01GP,American plums
+A01HB,A01GE,Other Stone fruits
+A01HC,A01GG,Chokecherries
+A01HD,A04RK,Miscellaneous fruits (generic)
+A01HE,A01HD,Miscellaneous fruits with edible peel
+A01HF,A0DSB,Dates
+A01HG,A0DRY,Figs
+A01HH,A01HE,Table olives and similar-
+A01HJ,A01HE,Kumquats and similar-
+A01HK,A0DRT,Marumi kumquats
+A01HL,A01HE,Carambolas and similar-
+A01HM,A01HL,Carambolas
+A01HN,A01HL,Bilimbis
+A01HP,A01HE,Kaki and similar-
+A01HQ,A01HP,Kaki
+A01HR,A01HP,Chinese persimmons
+A01HS,A04JN,Grumichamas
+A01HT,A01HL,Malay pommarosas
+A01HV,A01HL,Pommarosas
+A01HX,A04JN,Surinam cherries
+A01HY,A0CZJ,Carobs
+A01HZ,A0DQE,Tamarillos
+A01JA,A01HE,Other Miscellaneous fruits with edible peel
+A01JB,A01HL,Ambarellas
+A01JC,A04JN,Acerolas
+A01JD,A04JN,Carandas
+A01JE,A01HL,Cashew apples
+A01JF,A01HH,"Chinese olives, black, white"
+A01JG,A04JN,Coco plums
+A01JH,A01HH,Desert dates
+A01JJ,A04JN,Hog plums
+A01JK,A01HL,Jaboticabas
+A01JL,A01HL,Indian jujubes
+A01JM,A01GP,Chinese jujubes
+A01JN,A01HL,Natal plums
+A01JP,A04JN,Otaheite gooseberries
+A01JQ,A01HL,Aonlas
+A01JR,A04JN,Sea grapes
+A01JS,A01HD,"Miscellaneous fruits with inedible peel, small"
+A01JT,A0DRG,"Kiwi fruits (green, red, yellow)"
+A01JV,A04JP,Litchis
+A01JX,A0DQE,Mangosteens
+A01JY,A04JT,Pulasans
+A01JZ,A04JN,Jambuls
+A01KA,A04JT,Rambutans
+A01KB,A04JN,Java apples
+A01KC,A0DRB,Passionfruits
+A01KD,A0DQT,Prickly pears
+A01KE,A0DQQ,Star apples
+A01KF,A04JQ,American persimmons
+A01KG,A01JS,"Other Miscellaneous fruits with inedible peel, small"
+A01KH,A04JQ,Yellow sapotes
+A01KJ,A04JQ,Black sapotes
+A01KK,A04JQ,Green sapotes
+A01KL,A04JT,Mammey sapotes
+A01KM,A04JQ,White sapotes
+A01KN,A0DQE,Akee apples
+A01KP,A0DSB,Doum palm fruits
+A01KQ,A04JP,Longans
+A01KR,A04JT,Marmaladedos
+A01KS,A0DQE,Naranjillas
+A01KT,A04JT,Sapodillas
+A01KV,A01HL,Santols
+A01KX,A04JP,Spanish limes
+A01KY,A0CGV,Tonka bean
+A01KZ,A04JT,Elephant apples
+A01LA,A01HD,"Miscellaneous fruits with inedible peel, large"
+A01LB,A0DQP,Avocados
+A01LC,A04JS,Common banana
+A01LD,A04JS,Dwarf bananas
+A01LE,A04JS,Plantains
+A01LF,A0DQF,Mangoes
+A01LG,A0DQE,Papayas
+A01LH,A0DQC,Granate apples
+A01LJ,A04JT,Cherimoyas
+A01LK,A04JT,Wild sweetsops
+A01LL,A04JT,Sweetsops
+A01LM,A04JT,Ilamas
+A01LN,A01LA,Guavas and similar-
+A01LP,A0DPV,Pineapples
+A01LQ,A04JV,Breadfruits
+A01LR,A04JV,Jackfruits
+A01LS,A0DPR,Durians
+A01LT,A0DPQ,Soursops
+A01LV,A01LA,"Other Miscellaneous fruits with inedible peel, large"
+A01LX,A01HL,Babacos
+A01LY,A0DQE,Feijoas
+A01LZ,A01LV,Mammey apple
+A01MA,A0BY3,Dried fruit
+A01MB,A01MA,Dried prunes
+A01MC,A01MA,Dried apples
+A01MD,A01MA,Dried apricots
+A01ME,A01MA,Dried vine fruits (raisins etc.)
+A01MF,A01MA,Dried dates
+A01MG,A01MA,Dried figs
+A01MH,A01MA,Dried pears
+A01MJ,A01MA,Dried bananas
+A01MK,A01MA,Dried mangoes
+A01MM,A04MN,Jam of fruit / vegetables
+A01MN,A01MM,"Jam, strawberries"
+A01MP,A01MM,"Jam, raspberries"
+A01MQ,A01MM,"Jam, blackberries"
+A01MR,A01MM,"Jam, currants (red)"
+A01MS,A01MM,"Jam, currants (black)"
+A01MT,A01MM,"Jam, lingonberry"
+A01MV,A01MM,"Jam, gooseberries"
+A01MX,A01MM,"Jam, cranberries"
+A01MY,A01MM,"Jam, blueberries"
+A01MZ,A01MM,"Jam, rose hips"
+A01NA,A01MM,"Jam, apricots"
+A01NB,A01MM,"Jam, plums"
+A01NC,A01MM,"Jam, peaches"
+A01ND,A01MM,"Jam, sweet cherry"
+A01NE,A01MM,"Jam, sour cherry"
+A01NF,A01MM,"Jam, oranges"
+A01NG,A01MM,"Jam, mandarins"
+A01NH,A01MM,"Jam, mixed fruit"
+A01NJ,A04MN,Marmalade
+A01NK,A01NJ,"Marmalade, oranges"
+A01NL,A01NJ,"Marmalade, mandarins"
+A01NM,A01NJ,"Marmalade, mixed citrus fruit"
+A01NN,A0BY3,Canned or jarred fruit
+A01NP,A01NN,Canned or jarred mandarin
+A01NQ,A01NN,Canned or jarred apple
+A01NR,A01NN,Canned or jarred pear
+A01NS,A01NN,Canned or jarred apricot
+A01NT,A01NN,Canned or jarred plum
+A01NV,A01NN,Canned or jarred sweet cherry
+A01NX,A01NN,Canned or jarred sour cherry
+A01NY,A01NN,Canned or jarred peach
+A01NZ,A01NN,Canned or jarred table grape
+A01PA,A01NN,Canned or jarred cranberry
+A01PB,A01NN,Canned or jarred pineapple
+A01PC,A01NN,Canned or jarred mixed fruit
+A01PD,A04MN,Compote of fruit / vegetables
+A01PE,A01PD,"Fruit compote, mandarin"
+A01PF,A01PD,"Fruit compote, apple"
+A01PG,A01PD,"Fruit compote, pear"
+A01PH,A01PD,"Fruit compote, apricot"
+A01PJ,A01PD,"Fruit compote, plum"
+A01PK,A01PD,"Fruit compote, sweet cherry"
+A01PL,A01PD,"Fruit compote, sour cherry"
+A01PM,A01PD,"Fruit compote, peach"
+A01PN,A01PD,"Fruit compote, table grape"
+A01PP,A01PD,"Fruit compote, cranberry"
+A01PQ,A01PD,"Fruit compote, pineapple"
+A01PR,A01PD,"Fruit compote, mixed fruit"
+A01PS,A0BY3,Candied fruits
+A01PT,A01PS,"Candied fruit, cherry"
+A01PV,A01PS,"Candied fruit, bananas"
+A01PX,A01PS,"Candied fruit, pineapple"
+A01PY,A01PS,"Candied fruit, grape"
+A01PZ,A01PS,"Candied fruit, pear"
+A01QA,A01PS,"Candied fruit, apple"
+A01QB,A01PS,"Candied fruit, mixed fruit"
+A01QC,A01PS,"Candied fruit, orange peel"
+A01QE,A0EZN,Citrus fruit peel
+A01QF,A01MA,Mixed dried fruits
+A01QG,A042B,Fruit salad
+A01QH,A01MA,Fruit chips
+A01QJ,A04MN,Fruit or fruit-vegetable puree
+A01QK,A01PC,Canned fruit cocktail
+A01QM,A0BY3,Fruit in vinegar or brine
+A01QN,A0BY3,Fermented fruit products
+A01QP,A04MN,Fruit preparations for fillings and/or flavouring
+A01QQ,A01MA,Chocolate coated dried fruit
+A01QV,A0EYF,Bovine fresh meat
+A01QX,A01QV,"Cow, ox or bull fresh meat"
+A01QY,A01QV,Calf fresh meat
+A01QZ,A01QV,Buffalo fresh meat
+A01RA,A01QV,"Buffalo, african fresh meat"
+A01RB,A01RA,"Buffalo, cape fresh meat"
+A01RC,A01QV,"Buffalo, american fresh meat"
+A01RD,A01QZ,"Buffalo, water fresh meat"
+A01RE,A01QV,Yak fresh meat
+A01RF,A01QV,Zebu fresh meat
+A01RG,A0EYF,Pig fresh meat
+A01RH,A0EYF,Sheep fresh meat
+A01RJ,A01RH,Sheep (adult) fresh meat
+A01RK,A01RH,Lamb fresh meat
+A01RL,A0EYF,Goat fresh meat
+A01RM,A0EYF,Equine fresh meat
+A01RN,A01RM,Horse fresh meat
+A01RP,A01RM,Asses-mules-hinnies fresh meat
+A01RQ,A0EYF,Rabbit fresh meat
+A01RS,A0EYF,Kangaroo fresh meat
+A01RT,A0EYF,Camel fresh meat
+A01RV,A01RT,"Camel, bactrian fresh meat"
+A01RX,A01RT,Dromedary fresh meat
+A01RY,A0EYF,Llama or lama fresh meat
+A01SA,A0EYF,Deer fresh meat
+A01SB,A01SA,"Deer, fallow fresh meat"
+A01SC,A01SA,"Deer, red fresh meat"
+A01SD,A01SA,Wapiti elk meat
+A01SE,A01SA,European moose meat
+A01SF,A01SA,Reindeer meat
+A01SG,A01SA,Roe deer meat
+A01SH,A0EYF,Wild boar fresh meat
+A01SJ,A0EYF,Hare fresh meat
+A01SL,A0EYF,Moufflon fresh meat
+A01SM,A0EYF,Chamois fresh meat
+A01SN,A0EYG,Poultry fresh meat (muscle meat)
+A01SP,A01SN,Chicken fresh meat
+A01SQ,A01SN,Turkey fresh meat
+A01SR,A01SN,Duck fresh meat
+A01SS,A01SN,Goose fresh meat
+A01ST,A01SN,Ratites fresh meat
+A01SX,A01SN,Guinea-fowl fresh meat
+A01SY,A01SN,Partridge fresh meat
+A01SZ,A01SN,Pheasant fresh meat
+A01TA,A01SN,Pigeon fresh meat
+A01TB,A01SN,Quail fresh meat
+A01TE,A0EYG,Game birds fresh meat
+A01TF,A01TE,Wild goose fresh meat
+A01TG,A01TE,Mallard fresh meat
+A01TH,A01TE,Snipe fresh meat
+A01TJ,A01TE,Grouse fresh meat
+A01TK,A01TE,Ptarmigan fresh meat
+A01TN,A0EYF,Bovine and pig fresh meat
+A01TP,A0EYF,Mixed pork and mutton/lamb fresh meat
+A01TQ,A0EYF,Mixed beef and mutton/lamb fresh meat
+A01TR,A01SN,Undefined mixed poultry fresh meat
+A01TT,A0EZS,Animal fresh fat tissues
+A01TX,A0F3G,Bovine fat tissue
+A01TY,A01TX,Cattle fresh fat tissue
+A01TZ,A01TX,Buffalo fresh fat tissue
+A01VA,A0F3G,Pig fat tissue
+A01VB,A0F3G,Sheep fat tissue
+A01VC,A0F3G,Goat fat tissue
+A01VD,A0F3G,Equine fat tissue
+A01VE,A01VD,"Horse, fresh fat tissue"
+A01VF,A01VD,"Asses-mules-hinnies, fresh fat tissue"
+A01VG,A0F3G,"Rabbit, fresh fat tissue"
+A01VJ,A0F3G,Camel fat tissue
+A01VL,A0F3G,"Deer, fresh fat tissue"
+A01VM,A0F3G,"Wild boar, fresh fat tissue"
+A01VN,A0F3G,Hare fresh fat tissue
+A01VQ,A0F1E,Poultry fat tissue
+A01VR,A01VQ,"Chicken, fresh fat tissue"
+A01VS,A01VQ,"Turkey, fresh fat tissue"
+A01VT,A01VQ,"Duck, fresh fat tissue"
+A01VV,A01VQ,"Goose, fresh fat tissue"
+A01VX,A01VQ,Ratites fresh fat tissue
+A01XA,A01TT,Mixed fresh fat tissue
+A01XB,A0F3G,"Bovine and pig, fresh fat tissue"
+A01XD,A04MQ,Animal liver
+A01XF,A0F3J,Bovine liver
+A01XG,A01XF,Beef liver
+A01XH,A01XF,Veal liver
+A01XJ,A0F3J,Pig liver
+A01XK,A0F3J,Sheep liver
+A01XL,A0F3J,Goat liver
+A01XM,A0F3J,Equine liver
+A01XN,A01XM,Horse liver
+A01XP,A01XM,Asses-mules-hinnies liver
+A01XQ,A0F3J,Rabbit liver
+A01XT,A0F3J,Deer liver
+A01XV,A0F3J,Wild boar liver
+A01XY,A01XD,Poultry liver
+A01XZ,A01XY,Chicken liver
+A01YA,A01XY,Turkey liver
+A01YB,A01XY,Duck liver
+A01YC,A01XY,Goose liver
+A01YD,A01XY,Ratites liver
+A01YG,A04MQ,Animal kidney
+A01YJ,A0F3K,Bovine kidney
+A01YK,A01YJ,Beef kidney
+A01YL,A01YJ,Veal kidney
+A01YM,A0F3K,Pig kidney
+A01YN,A0F3K,Sheep kidney
+A01YP,A0F3K,Goat kidney
+A01YQ,A0F3K,Equine kidney
+A01YR,A01YQ,Horse kidney
+A01YS,A01YQ,Asses-mules-hinnies kidney
+A01YT,A0F3K,Rabbit kidney
+A01YY,A0F3K,Deer kidney
+A01YZ,A0F3K,Wild boar kidney
+A01ZB,A01YG,Poultry kidney
+A01ZC,A01ZB,Chicken kidney
+A01ZD,A01ZB,Turkey kidney
+A01ZE,A01ZB,Duck kidney
+A01ZF,A01ZB,Goose kidney
+A01ZG,A01ZB,Ratites kidney
+A01ZK,A04MQ,"Animal edible offal, non-muscle, other than liver and kidney"
+A01ZM,A0F3L,"Bovine edible offal, non-muscle, other than liver and kidney"
+A01ZN,A01ZM,"Buffalo edible offal, non-muscle, other than liver and kidney"
+A01ZP,A0F3L,"Pig edible offal, non-muscle, other than liver and kidney"
+A01ZQ,A0F3L,"Sheep edible offal, non-muscle, other than liver and kidney"
+A01ZR,A0F3L,"Goat edible offal, non-muscle, other than liver and kidney"
+A01ZS,A0F3L,"Equine edible offal, non-muscle, other than liver and kidney"
+A01ZT,A01ZS,"Horse edible offal, non-muscle, other than liver and kidney"
+A01ZV,A01ZS,"Asses-mules-hinnies edible offal, non-muscle, other than liver and kidney"
+A01ZX,A0F3L,"Rabbit edible offal, non-muscle, other than liver and kidney"
+A01ZZ,A0F3L,"Camel edible offal, non-muscle, other than liver and kidney"
+A020B,A0F3L,"Deer edible offal, non-muscle, other than liver and kidney"
+A020C,A0F3L,"Wild boar edible offal, non-muscle, other than liver and kidney"
+A020E,A01ZK,"Poultry edible offal, non-muscle, other than liver and kidney"
+A020F,A020E,"Chicken edible offal, non-muscle, other than liver and kidney"
+A020G,A020E,"Turkey edible offal, non-muscle, other than liver and kidney"
+A020H,A020E,"Duck edible offal, non-muscle, other than liver and kidney"
+A020J,A020E,"Goose edible offal, non-muscle, other than liver and kidney"
+A020K,A020E,"Ratites edible offal, non-muscle, other than liver and kidney"
+A020P,A04MQ,Animal other slaughtering products
+A020R,A0F3M,Bovine other slaughtering products
+A020S,A020R,Bovine tongue
+A020T,A020R,Bovine heart
+A020V,A020R,Bovine stomach
+A020X,A020R,Bovine marrowbone
+A020Y,A020R,Bovine tail
+A020Z,A020R,Bovine trotters and feet
+A021A,A0F3M,Pig other slaughtering products
+A021B,A021A,Pig tongue
+A021C,A021A,Pig heart
+A021D,A021A,Pig stomach
+A021E,A021A,Pig marrowbone
+A021F,A021A,Pig tail
+A021G,A021A,Pig trotters and feet
+A021H,A0F3M,Sheep other slaughtering products
+A021J,A0F3M,Goat other slaughtering products
+A021K,A0F3M,Equine other slaughtering products (generic)
+A021L,A021K,"Horse, other slaughtering products"
+A021M,A021L,Horse tongue
+A021N,A021L,Horse heart
+A021P,A021L,Horse marrowbone
+A021Q,A021K,"Asses-mules-hinnies, other slaughtering products"
+A021R,A0F3M,"Rabbit, other slaughtering products"
+A021V,A0F3M,"Deer, other slaughtering products"
+A021X,A0F3M,"Wild boar, other slaughtering products"
+A021Z,A020P,Poultry other slaughtering products
+A022A,A021Z,Poultry skin
+A022B,A021Z,"Chicken, other slaughtering products"
+A022C,A022B,Chicken feet
+A022D,A021Z,"Turkey, other slaughtering products"
+A022E,A021Z,"Duck, other slaughtering products"
+A022F,A021Z,"Goose, other slaughtering products"
+A022L,A0EYM,Animal meat dried
+A022M,A04MP,"Bovine meat, dried"
+A022N,A04MP,"Horse meat, dried"
+A022P,A04MP,"Pig meat, dried"
+A022Q,A04MP,"Turkey meat, dried"
+A022R,A04ND,Raw cured (or seasoned) meat
+A022S,A022R,Cured seasoned pork meat
+A022T,A022S,"Ham, pork"
+A022V,A022S,Tiroler speck
+A022X,A022S,Bacon
+A022Y,A022S,Pancetta
+A022Z,A022S,"Corned pork, uncooked"
+A023A,A0EYN,Cured pork fat
+A023B,A022R,Cured seasoned bovine meat
+A023C,A023B,"Ham, beef"
+A023D,A023B,"Corned beef, uncooked"
+A023E,A022R,Cured seasoned poultry meat
+A023F,A023E,"Corned turkey, uncooked"
+A023G,A04ND,Cooked cured (or seasoned) meat
+A023H,A023G,Cooked cured (or seasoned) pork meat
+A023J,A023H,Spalla cotta
+A023K,A023H,Cooked pork ham
+A023L,A023H,Cooked pork tongue
+A023M,A023H,"Corned pork meat, cooked"
+A023N,A023H,"Pastrami, pork"
+A023P,A023G,Cooked cured (or seasoned) bovine meat
+A023Q,A023P,"Pastrami, beef"
+A023R,A023P,Cooked bovine tongue
+A023S,A023G,Cooked cured (or seasoned) poultry meat
+A023T,A023S,Cooked turkey meat
+A023V,A023S,Corned turkey
+A023X,A023S,Cooked other poultry meat
+A023Z,A023G,Cooked cured (or seasoned) ovine meat
+A024A,A023Z,"Pastrami, lamb"
+A024B,A0BXT,Canned-tinned meat
+A024C,A024B,Canned meat
+A024D,A024B,Luncheon spiced ham-type tinned meat
+A024E,A024B,Tinned bulk sausages
+A024F,A0EYM,Sausages
+A024G,A024F,Fresh raw sausages
+A024H,A024G,Italian-style sausage
+A024J,A024G,Fresh spiced sausages in casing
+A024K,A024G,Fresh bulk sausages
+A024L,A024G,Breakfast-type sausage
+A024M,A024G,Chipolata-type sausage
+A024N,A024G,Fresh bratwurst
+A024P,A026A,Thuringian sausage
+A024Q,A0EYP,Cured unripened raw sausages
+A024R,A024Q,Mettwurst-type sausage
+A024S,A024Q,Teewurst-type sausage
+A024T,A024Q,Fresh kolbasz
+A024V,A0EYP,Cured ripened raw sausages
+A024X,A024V,Salami-type sausage
+A024Y,A024X,Italian-type salami
+A024Z,A024X,Hungarian-type salami
+A025A,A024X,German salami
+A025B,A024V,Pepperoni/paprika-type sausage
+A025C,A025B,Chorizo and similar
+A025D,A025B,"Linguica, sausage"
+A025E,A025B,Snack sausages (like Cabanos and landjäger)
+A025F,A025B,Ripened kolbasz
+A025G,A026A,Knackwurst-type sausage
+A025H,A024V,Matured charcuterie products for cooking
+A025J,A0EYP,Cooked sausages (generic)
+A025K,A025J,Spreadable cooked sausages
+A025L,A025K,Liver-type sausage
+A025M,A025L,Braunschweiger
+A025N,A025J,Sliceable or firm cooked sausages
+A025P,A025N,Polish-type cooked sausage
+A025Q,A025N,Mortadella-type sausage
+A025R,A025N,Bologna-type sausage
+A025S,A025N,Blood-type sausage
+A025T,A025N,Miscellaneous cooked sausages
+A025V,A025T,Cooked salami
+A025X,A026A,Weisswurst
+A025Y,A025T,Blood and tongue sausage
+A025Z,A025T,Head cheese
+A026A,A0EYP,Pre-cooked sausages to be cooked before consumption
+A026B,A026A,Frankfurt-type sausage
+A026C,A026B,Frankfurter sausage
+A026D,A026B,Wiener sausage
+A026E,A026A,Cooked bratwurst-type sausage
+A026F,A026E,Beerwurst
+A026G,A026E,Bockwurst
+A026H,A026E,Cervelat (swiss type)
+A026J,A0EYM,Meat specialties
+A026K,A026J,Meat based spreadable-textured specialities
+A026L,A026K,Meat spread
+A026M,A026J,Liver based spreadable-textured specialities
+A026N,A01YC,Foie gras
+A026P,A026M,"Pate, goose liver"
+A026Q,A026M,"Pate, chicken liver"
+A026R,A026M,"Pate, pork liver"
+A026S,A026M,Liver cheese
+A026V,A0EZR,Fish (meat)
+A026X,A026V,Freshwater fish
+A026Y,A0F1C,Barbs
+A026Z,A04RN,Largemouth black bass
+A027A,A04RN,"Bluegill sunfish, or bluegill bream"
+A027B,A0F1C,Freshwater bream - Europe
+A027C,A0F1C,Carps
+A027D,A027C,"Carp, common"
+A027E,A027C,"Carp, grass"
+A027F,A027C,Mud carp
+A027G,A027C,"Carp, indian (generic)"
+A027H,A027C,Labeo carps (generic)
+A027J,A04RN,Catfishes (freshwater)
+A027K,A027J,Channel catfish
+A027L,A0F1C,"Gobies, freshwater"
+A027M,A04RN,Gourami (asia)
+A027N,A04RN,Perch
+A027P,A027N,"Perch, american yellow"
+A027Q,A027N,"Perch, european"
+A027R,A04RP,"Perch, white"
+A027S,A04RN,White crappie
+A027T,A04RN,Pike
+A027V,A027T,Amur pike
+A027X,A027T,Northern pike
+A027Y,A04RN,Pike-perch
+A027Z,A0F1C,Roaches
+A028A,A0F8K,Tilapias and similar
+A028B,A028A,Mozambique tilapia
+A028C,A04RN,"Cod, murray"
+A028D,A04RN,"Perch, golden"
+A028E,A026V,Diadromous fish
+A028F,A04RP,Barramundi
+A028G,A028E,River eels
+A028H,A028G,"Eel, american"
+A028J,A028G,"Eel, australian"
+A028K,A028G,"Eel, european"
+A028L,A028G,"Eel, japanese"
+A028M,A04RP,Milkfish
+A028N,A04RN,Nile perch
+A028P,A0C75,Atlantic salmon
+A028Q,A0C75,Pacific salmon (generic)
+A028R,A028Q,Cherry salmon
+A028S,A028Q,Chinook salmon
+A028T,A028Q,Chum salmon
+A028V,A028Q,Coho salmon
+A028X,A028Q,Pink salmon
+A028Y,A028Q,Sockeye salmon
+A028Z,A0C76,"Salmon, threadfin"
+A029A,A028E,Shads
+A029B,A0F2H,Smelt
+A029C,A029B,"Smelt, european"
+A029D,A029B,"Smelt, rainbow"
+A029E,A0F9T,Sturgeon
+A029F,A0F2H,Trouts
+A029G,A029M,Arctic char
+A029H,A029M,Brook trout
+A029J,A029F,Brown trout
+A029K,A029F,Cutthroat trout
+A029L,A029M,Lake trout
+A029M,A0F2H,Char
+A029N,A029F,Rainbow trout
+A029P,A0F9T,Paddle fish
+A029Q,A0F2H,Whitefishes or coregonus
+A029R,A026V,Marine fish
+A029S,A029R,Miscellaneous coastal marine fishes
+A029T,A029S,Sea bass
+A029V,A029S,Sea bream
+A029X,A029S,Bogue
+A029Y,A029S,Salema
+A029Z,A02BL,Wolffish
+A02AB,A029S,Drums
+A02AC,A0F9V,Menhaden
+A02AD,A029S,Mullets
+A02AE,A029S,Surgeonfish
+A02AF,A029S,Lesser sand eel
+A02AG,A029R,Miscellaneous demersal marine fishes
+A02AH,A029S,"Bream, silver"
+A02AJ,A02BM,Butterfish
+A02AK,A02AG,Conger
+A02AL,A02AK,"Conger, european"
+A02AM,A02AG,Ocean perch
+A02AN,A02AM,Scorpion fishes
+A02AP,A02BM,"Pomfret, atlantic"
+A02AQ,A02BM,Bluefish
+A02AR,A029R,"Flounders, halibuts, soles"
+A02AS,A02AR,Dab or common dab
+A02AT,A02AR,Flounders
+A02AV,A02AT,Witch flounder
+A02AX,A02AT,Yellowtail flounder
+A02AY,A02AR,Halibut
+A02AZ,A02AY,"Halibut, atlantic"
+A02BA,A02AY,"Halibut, greenland"
+A02BB,A02AY,"Halibut, pacific"
+A02BC,A02AR,Plaice
+A02BD,A02BC,"Plaice, alaska"
+A02BE,A02BC,"Plaice, european"
+A02BF,A02AR,Sole
+A02BG,A02AR,Turbot
+A02BH,A02AR,Brill
+A02BJ,A02AG,"Anglerfish, monkfish and stargazers"
+A02BK,A02AG,Dories
+A02BL,A02AG,Wolffishes
+A02BM,A029R,Miscellaneous pelagic marine fishes
+A02BN,A02BM,Barracudas
+A02BP,A02BM,Capelin
+A02BQ,A02BM,Dolphinfishes
+A02BR,A02BM,Horse jack
+A02BS,A02BM,Garfish
+A02BT,A029R,"Cods, hakes, haddocks"
+A02BV,A02BT,Cod
+A02BX,A02BV,"Cod, atlantic"
+A02BY,A02BV,"Cod, greenland"
+A02BZ,A02BV,"Cod, pacific"
+A02CA,A02BT,Haddock
+A02CB,A02BT,Hakes
+A02CC,A02BT,Ling
+A02CD,A02BT,Tusk
+A02CE,A02BT,"Pollack, pollock"
+A02CF,A02CE,Coalfish
+A02CG,A02BT,Whiting
+A02CH,A02BT,Grenadiers
+A02CJ,A02BT,Norway pout
+A02CL,A02BM,"Mackerels, jack and horse mackerel, scads"
+A02CM,A02CL,Jack mackerel
+A02CN,A02CM,Horse mackerels
+A02CP,A02CL,Scad
+A02CQ,A02CS,King mackerel
+A02CR,A02CS,Spanish mackerel
+A02CS,A0F9X,Seerfish
+A02CT,A02CL,Mackerel
+A02CV,A02CT,"Mackerel, atlantic"
+A02CX,A02CT,"Mackerel, chub"
+A02CY,A02CT,"Mackerel, indian"
+A02CZ,A02CT,"Mackerel, short"
+A02DA,A0F9V,Sardines and sardine-type fishes
+A02DB,A02DA,European sardine
+A02DC,A02DA,Sardinella
+A02DD,A0F9V,Anchovies
+A02DE,A0F9V,Herrings
+A02DF,A02DE,"Herring, atlantic"
+A02DG,A02DE,"Herring, pacific"
+A02DH,A0F9V,Sprat
+A02DJ,A0F9Y,Sharks
+A02DK,A02DJ,Liveroil shark
+A02DL,A02DJ,Porbeagle
+A02DM,A02DJ,Requiem shark
+A02DN,A02DJ,Smooth hounds
+A02DP,A02DJ,Spiny dogfish
+A02DQ,A0F9Y,Rays
+A02DR,A0F9X,Tuna and bonito (generic)
+A02DS,A02DR,Bonito
+A02DT,A02DS,"Bonito, atlantic"
+A02DV,A02DS,"Bonito, eastern pacific"
+A02DX,A02DR,Tuna
+A02DY,A02DX,Albacore
+A02DZ,A02DX,"Tuna, bigeye"
+A02EA,A02DX,"Tuna, blackfin"
+A02EB,A02DX,"Tuna, bluefin (generic)"
+A02EC,A02EB,Southern bluefin tuna
+A02ED,A02EB,Northern bluefin tuna
+A02EE,A02DX,"Tuna, longtail"
+A02EF,A02DX,"Tuna, skipjack"
+A02EG,A02DX,"Tuna, yellowfin"
+A02EH,A0EZR,Fish offal
+A02EJ,A02EH,Fish liver
+A02EK,A02EJ,Shark liver
+A02EL,A02EJ,Cod liver
+A02EM,A02EH,Fish roe
+A02EN,A02EM,Bluefish roe
+A02EP,A02EM,Cod roe
+A02EQ,A02EM,Dolphinfish roe
+A02ER,A02EM,Flounder roe
+A02ES,A02EM,Herring roe
+A02ET,A02EM,Mackerel roe
+A02EV,A02EM,Mullet roe
+A02EX,A02EM,"Salmon roe, pacific"
+A02EY,A02EM,"Salmon roe, atlantic"
+A02EZ,A02EM,Shad roe
+A02FA,A02EM,Sturgeon roe
+A02FB,A02EH,Other fish offal
+A02FD,A0EZQ,Crustaceans
+A02FE,A02FD,Freshwater crustaceans
+A02FF,A02FE,Freshwater crabs
+A02FG,A02FE,Freshwater crayfishes
+A02FH,A02FE,Freshwater shrimps or prawns
+A02FJ,A02FD,Miscellaneous marine crustaceans
+A02FK,A02FJ,Barnacle
+A02FL,A02FD,"Crabs, sea-spiders"
+A02FM,A02FD,"Krill, planktonic crustaceans"
+A02FN,A0FAA,Squat lobsters
+A02FP,A0F9Z,Lobsters
+A02FQ,A02FP,"Lobster, american"
+A02FR,A02FP,"Lobster, european"
+A02FS,A02FP,"Lobster, norway"
+A02FT,A0F9Z,Slipper lobster
+A02FV,A0F9Z,Spiny and rock lobsters
+A02FX,A02FD,Shrimps and prawns
+A02FY,A02FX,"Prawn, giant tiger"
+A02FZ,A02FX,"Prawn, northern"
+A02GA,A02FX,White shrimp
+A02GB,A02FX,"Shrimps, common"
+A02GM,A0EZQ,Molluscs
+A02GN,A0EZQ,Sea-squirts and other tunicates
+A02GP,A0EZQ,Sea urchins and other echinoderms
+A02GQ,A02GP,Sea urchins
+A02GR,A02GP,Sea-cucumbers
+A02GS,A02GM,"Abalones, winkles, conchs"
+A02GT,A02GS,Abalone
+A02GV,A02GS,Limpet
+A02GX,A02GS,"Water snails, conches and whelks"
+A02GY,A0EZQ,Jellyfishes and similar
+A02GZ,A02GM,"Clams, cockles, arkshells"
+A02HA,A02GZ,Clams
+A02HB,A02HA,Razor clam
+A02HC,A02GZ,Cockle and arkshell
+A02HD,A02HC,Arkshell
+A02HE,A02HC,Cockles
+A02HF,A02GM,Mussels
+A02HG,A02GM,Oysters
+A02HH,A02LT,Ovine milk
+A02HJ,A02HG,"Oyster, european"
+A02HK,A02HG,"Oyster, portuguese cupped"
+A02HL,A02HG,"Oyster, sydney rock"
+A02HM,A02HG,"Oyster, pacific cupped"
+A02HN,A02GM,"Scallops, pectens"
+A02HP,A02HN,"Scallop, australian"
+A02HQ,A02HN,"Scallop, bay"
+A02HR,A02HN,"Scallop, giant pacific"
+A02HS,A02HN,"Scallop, great"
+A02HT,A02HN,"Scallop, new zealand"
+A02HV,A02HN,"Scallop, queen"
+A02HX,A02HN,"Scallop, sea"
+A02HY,A02GM,Freshwater molluscs
+A02HZ,A02GM,"Squids, cuttlefishes, octopuses"
+A02JA,A02HZ,Cuttlefishes
+A02JB,A02JA,"Cuttlefish, common"
+A02JC,A02JA,Little cuttle
+A02JD,A02HZ,Octopuses
+A02JE,A02JD,"Octopus, common"
+A02JF,A02JD,"Octopus, musky"
+A02JG,A02JD,"Octopus, curled"
+A02JH,A02HZ,Squids
+A02JJ,A02JH,"Squid, common"
+A02JK,A02JH,"Squid, european flying"
+A02JL,A02JH,"Squid, japanese flying"
+A02JM,A02JH,"Squid, short finned"
+A02JP,A02KB,Dried fish
+A02JQ,A02JP,"Marine fish, dried"
+A02JR,A02JQ,Stockfish
+A02JS,A02JR,"Cod, dried"
+A02JT,A02JR,"Hake, dried"
+A02JV,A02JR,"Ling, dried"
+A02JX,A02JQ,"Flat-fishes, dried"
+A02JY,A02JX,"Halibut, dried"
+A02JZ,A02JX,"Dab or common dab, dried"
+A02KB,A0EZR,Processed or preserved fish (including processed offal)
+A02KC,A0EYV,"Fish fingers, breaded"
+A02KD,A03XJ,Fish balls
+A02KE,A0EYV,Fish paste or surimi
+A02KF,A0EYS,Smoked salmon
+A02KG,A0EYS,Smoked herring
+A02KN,A0EYF,Marine mammals meat
+A02KQ,A0EZT,Amphibians and Reptiles
+A02KR,A18YJ,Frogs meat
+A02KS,A0CVE,Bullfrog
+A02KT,A0CVC,"Bullfrog, indian"
+A02KV,A0CVE,"Frog, agile"
+A02KX,A0CVE,"Frog, common"
+A02KY,A0CVC,"Frog, edible"
+A02KZ,A0CVC,"Frog, marsh"
+A02LA,A0CVC,"Frog, pool"
+A02LB,A0CVD,Lizards
+A02LC,A18YK,Snakes
+A02LD,A18YK,Turtles
+A02LE,A02LD,"Turtle, green"
+A02LF,A02LD,"Turtle, snapping"
+A02LG,A02LD,"Turtle, hawksbill"
+A02LH,A02LD,"Turtle, loggerhead"
+A02LJ,A18YK,Crocodiles
+A02LK,A0EZT,Snails
+A02LL,A02LK,"Snail, garden"
+A02LM,A0CTY,"Snail, giant"
+A02LN,A02LK,"Snail, roman"
+A02LQ,A0EYL,Insects
+A02LT,A0BXZ,Milk
+A02LV,A04HG,Cow milk
+A02LX,A02LV,"Cow milk, natural high fat"
+A02LY,A02LV,"Cow milk, whole"
+A02LZ,A02LV,"Cow milk, semi skimmed (half fat)"
+A02MA,A02LV,"Cow milk, skimmed (low fat)"
+A02MB,A02LT,Goat milk
+A02MC,A02HH,Sheep milk
+A02MD,A04HG,Water buffalo milk
+A02ME,A04HN,Bactrian camel milk
+A02MF,A04HK,Horse milk
+A02MG,A04HK,Ass milk
+A02MH,A04HN,Milk from other milk producer animals
+A02MJ,A04HN,Human milk
+A02MK,A0BXZ,Cream and cream products
+A02ML,A02MK,"Cream, plain"
+A02MM,A02MK,Cream with other ingredients
+A02MN,A02MK,Cream sprayable
+A02MP,A0BXZ,Flavoured milks
+A02MR,A0EZB,"Whey, sweet"
+A02MS,A0EZB,"Whey, sour"
+A02MT,A0EZB,Flavoured whey
+A02MV,A0BXZ,Buttermilk
+A02MX,A02MV,Traditional buttermilk (churning)
+A02MY,A02MV,Cultured buttermilk
+A02NA,A0BXZ,Sour cream products
+A02NB,A02NA,"Sour cream, plain"
+A02NC,A02NA,Créme fraiche and other mild variants of sour cream
+A02ND,A02NA,Flavoured sour cream
+A02NE,A0C69,Yoghurt
+A02NF,A02NE,"Yoghurt, cow milk"
+A02NG,A02NF,"Yoghurt, cow milk, plain"
+A02NH,A02NF,"Yoghurt, cow milk, flavoured"
+A02NJ,A02NE,"Yoghurt, sheep milk"
+A02NK,A02NJ,"Yoghurt, sheep milk, plain"
+A02NL,A02NJ,"Yoghurt, sheep milk, flavoured"
+A02NM,A02NE,"Yoghurt, goat milk"
+A02NN,A02NM,"Yoghurt, goat milk, plain"
+A02NP,A02NM,"Yoghurt, goat milk, flavoured"
+A02NQ,A0C69,"Yoghurt drinks, including sweetened and/or flavoured variants"
+A02NR,A0C69,Probiotic milk-like drinks
+A02NS,A02NR,Acidophilus milk
+A02NT,A0C69,Traditional sour milk products
+A02NV,A02NT,Kefir
+A02NX,A02NT,Kumis
+A02NY,A02NT,Traditional nordic fermented milks
+A02NZ,A02NY,Långfil
+A02PA,A02NY,Filmjölk
+A02PB,A02NY,Viili
+A02PC,A02NT,Flavoured traditional sour milk products
+A02PD,A0BXZ,Milk and dairy powders and concentrates
+A02PE,A02PD,Milk and dairy concentrate
+A02PF,A02PE,"Evaporated milk (liquid, unsweetened)"
+A02PG,A02PE,Condensed milk (sometimes with added sugars)
+A02PH,A02PD,Milk and dairy powders
+A02PJ,A02PH,Milk powder
+A02PK,A02PJ,"Milk powder, full fat"
+A02PL,A02PJ,"Milk powder, skimmed"
+A02PM,A02PH,Cream powder
+A02PN,A02PH,Whey powder
+A02PQ,A032S,Lactose
+A02PR,A0EVD,Milk protein
+A02PS,A0EVD,Whey protein
+A02PT,A0C68,Dairy dessert and similar
+A02PV,A02PT,Dairy desserts spoonable
+A02PX,A02PV,Custard
+A02PY,A02PV,Starchy pudding
+A02PZ,A02PT,Dairy ice creams and similar
+A02QA,A02PZ,"Ice cream, milk-based"
+A02QB,A02PZ,"Ice cream, milk-imitate based"
+A02QC,A02PZ,Frozen yoghurt
+A02QD,A02PZ,Milkshakes
+A02QE,A0BXZ,Cheese
+A02QF,A02QE,Fresh uncured cheese
+A02QG,A02QF,Cottage cheese
+A02QH,A02QF,Mascarpone
+A02QJ,A02QF,Mozzarella
+A02QK,A02QF,Quark
+A02QL,A02QF,Ricotta
+A02QM,A02QF,Skyr
+A02QN,A02QF,"Cheese, boilie"
+A02QP,A02QF,"Cheese, burrata"
+A02QQ,A02QF,"Cheese, chevre frais"
+A02QR,A02QF,Clotted cream
+A02QS,A02QF,"Cheese, crescenza"
+A02QT,A02QF,"Cheese, juustoleipa"
+A02QV,A02QF,"Cheese, mizithra"
+A02QX,A02QF,"Cheese, triple creme"
+A02QY,A02QF,"Cheese, urda"
+A02QZ,A02QF,Cream cheese
+A02RA,A02QE,Brined cheese (feta-type and similar)
+A02RB,A02RA,Soft brined cheese (feta type)
+A02RC,A02RB,"Cheese, feta"
+A02RD,A02RB,"Cheese, telemea"
+A02RE,A02RA,Firm brined cheese (ricotta salata type)
+A02RF,A02RE,"Cheese, ricotta salata"
+A02RG,A02QE,Ripened cheese
+A02RH,A02RG,Soft - ripened cheese
+A02RJ,A02RH,Soft-ripened washed-rind cheese (limburger type)
+A02RK,A02RJ,"Cheese, epoisses"
+A02RL,A02RJ,"Cheese, langres"
+A02RM,A02RJ,"Cheese, limburger"
+A02RN,A02RJ,"Cheese, munster"
+A02RP,A02RJ,"Cheese, serpa"
+A02RQ,A02RJ,"Cheese, taleggio"
+A02RR,A02RJ,"Cheese, vacherin mont d'or"
+A02RS,A02RJ,"Cheese, wynendale"
+A02RT,A02RH,"Soft-ripened cheese with bloomy rind (white mould) (brie, camembert type)"
+A02RV,A02RT,"Cheese, brie"
+A02RX,A02RT,"Cheese, camembert"
+A02RY,A02RT,"Cheese, chaource"
+A02RZ,A02RT,"Cheese, chevre mould ripened"
+A02SA,A02RT,"Cheese, coulommiers"
+A02SB,A02RT,"Cheese, dunbarra"
+A02SC,A02RT,"Cheese, garrotxa"
+A02SD,A02RT,"Cheese, pouligny-saint-pierre"
+A02SE,A02RT,"Cheese, saga"
+A02SF,A02RT,"Cheese, saint marcellin"
+A02SG,A02RH,"Soft-ripened cheese veined with blue mould (blue bavarian, blue de graven type )"
+A02SH,A02SG,"Cheese, bavarian blue"
+A02SJ,A02SG,"Cheese, blue castello"
+A02SK,A02SG,"Cheese, blue de graven"
+A02SL,A02SG,"Cheese, cashel blue"
+A02SM,A02RH,Soft-ripened cheese with white and blue mould (cambozola type)
+A02SN,A02RH,Soft-ripened cheese with natural rind and other soft-ripened cheeses
+A02SP,A02SN,"Cheese, banon"
+A02SQ,A02SN,"Cheese, fleur de maquis"
+A02SR,A02SN,"Cheese, harzer"
+A02SS,A02SN,"Cheese, robiola"
+A02ST,A02RG,Firm - ripened cheeses
+A02SV,A02ST,Firm/semi-hard cheese (gouda and edam type)
+A02SX,A02SV,"Cheese, abondance"
+A02SY,A02SV,"Cheese, appenzeller"
+A02SZ,A02SV,"Cheese, arzua ulloa"
+A02TA,A02SV,"Cheese, asiago"
+A02TB,A02SV,"Cheese, baita friuli"
+A02TC,A02SV,"Cheese, beaufort"
+A02TD,A02SV,"Cheese, bica"
+A02TE,A02SV,"Cheese, bra"
+A02TF,A02SV,"Cheese, bundnerkase"
+A02TG,A02SV,"Cheese, butterkase"
+A02TH,A02SV,"Cheese, caerphilly"
+A02TJ,A02SV,"Cheese, cantal"
+A02TK,A02SV,"Cheese, carrigaline"
+A02TL,A02SV,"Cheese, cheshire"
+A02TM,A02SV,"Cheese, chimay"
+A02TN,A02SV,"Cheese, cornish yarg"
+A02TP,A02SV,"Cheese, cream havarti"
+A02TQ,A02SV,"Cheese, danbo"
+A02TR,A02SV,"Cheese, derby"
+A02TS,A02SV,"Cheese, double gloucester"
+A02TT,A02SV,"Cheese, doux de montagne"
+A02TV,A02SV,"Cheese, edam"
+A02TX,A02SV,"Cheese, esrom"
+A02TY,A02SV,"Cheese, fontina"
+A02TZ,A02SV,"Cheese, gjetost"
+A02VA,A02SV,"Cheese, gouda"
+A02VB,A02SV,"Cheese, graddost"
+A02VC,A02SV,"Cheese, herrgardost"
+A02VD,A02SV,"Cheese, hushallsost"
+A02VE,A02SV,"Cheese, ibores"
+A02VF,A02SV,"Cheese, jarlsberg"
+A02VG,A02SV,"Cheese, kasseri"
+A02VH,A02SV,"Cheese, kurpianka smoked"
+A02VJ,A02SV,"Cheese, lancashire"
+A02VK,A02SV,"Cheese, lappi"
+A02VL,A02SV,"Cheese, leicester"
+A02VM,A02SV,"Cheese, lubelski"
+A02VN,A02SV,"Cheese, maasdam"
+A02VP,A02SV,"Cheese, marechal"
+A02VQ,A02SV,"Cheese, mimolette"
+A02VR,A02SV,"Cheese, morbier"
+A02VS,A02SV,"Cheese, morski"
+A02VT,A02SV,"Cheese, nagelkaas"
+A02VV,A02SV,"Cheese, nisa"
+A02VX,A02SV,"Cheese, nokkelost"
+A02VY,A02SV,"Cheese, oltermanni"
+A02VZ,A02SV,"Cheese, ossau-iraty"
+A02XA,A02SV,"Cheese, passendale"
+A02XB,A02SV,"Cheese, piacentinu"
+A02XC,A02SV,"Cheese, podlaski"
+A02XD,A02SV,"Cheese, prastost"
+A02XE,A02SV,"Cheese, provolone"
+A02XF,A02SV,"Cheese, raclette"
+A02XG,A02SV,"Cheese, raschera"
+A02XH,A02SV,"Cheese, saint nectaire"
+A02XJ,A02SV,"Cheese, saint paulin"
+A02XK,A02SV,"Cheese, sao jorge"
+A02XL,A02SV,"Cheese, scamorza"
+A02XM,A02SV,"Cheese, smoked gouda"
+A02XN,A02SV,"Cheese, tete de moine"
+A02XP,A02SV,"Cheese, tetilla"
+A02XQ,A02SV,"Cheese, tilsit"
+A02XR,A02SV,"Cheese, toma piemontese"
+A02XS,A02SV,"Cheese, tomme de savoie"
+A02XT,A02SV,"Cheese, torta del casar"
+A02XV,A02SV,"Cheese, trappist"
+A02XX,A02SV,"Cheese, tronchon"
+A02XY,A02SV,"Cheese, turunmaa"
+A02XZ,A02SV,"Cheese, vacherin fribourgeois"
+A02YA,A02SV,"Cheese, vasterbotten"
+A02YB,A02SV,"Cheese, vignerons"
+A02YC,A02SV,"Cheese, wensleydale"
+A02YD,A02SV,"Cheese, white stilton"
+A02YE,A02ST,"Hard cheese (cheddar, emmental type)"
+A02YF,A02YE,"Cheese, aged graviera"
+A02YG,A02YE,"Cheese, cacio di fossa"
+A02YH,A02YE,"Cheese, canestrato pugliese"
+A02YJ,A02YE,"Cheese, castelmagno"
+A02YK,A02YE,"Cheese, cheddar"
+A02YL,A02YE,"Cheese, coolea"
+A02YM,A02YE,"Cheese, emmental"
+A02YN,A02YE,"Cheese, evora"
+A02YP,A02YE,"Cheese, gruyere"
+A02YQ,A02YE,"Cheese, hoch ybrig"
+A02YR,A02YE,"Cheese, iberico"
+A02YS,A02YE,"Cheese, idiazabal"
+A02YT,A02YE,"Cheese, kefalotyri"
+A02YV,A02YE,"Cheese, leyden"
+A02YX,A02YE,"Cheese, lincolnshire poacher"
+A02YY,A02YE,"Cheese, mahon"
+A02YZ,A02YE,"Cheese, majorero"
+A02ZA,A02YE,"Cheese, montasio"
+A02ZB,A02YE,"Cheese, monte veronese"
+A02ZC,A02YE,"Cheese, murcia"
+A02ZD,A02YE,"Cheese, pecorino toscano"
+A02ZE,A02YE,"Cheese, roncal"
+A02ZF,A02YE,"Cheese, samsoe"
+A02ZG,A02YE,"Cheese, schabziger"
+A02ZH,A02ST,"Extra hard cheese (parmesan, grana type)"
+A02ZJ,A02ZH,"Cheese, afuega'l pitu"
+A02ZK,A02ZH,"Cheese, bitto della valtellina"
+A02ZL,A02ZH,"Cheese, caciocavallo"
+A02ZM,A02ZH,"Cheese, comte"
+A02ZN,A02ZH,"Cheese, fiore sardo"
+A02ZP,A02ZH,"Cheese, formai de mut"
+A02ZQ,A02ZH,"Cheese, grana padano"
+A02ZR,A02ZH,"Cheese, manchego"
+A02ZS,A02ZH,"Cheese, parmigiano reggiano"
+A02ZT,A02ZH,"Cheese, pecorino romano"
+A02ZV,A02ZH,"Cheese, ragusano"
+A02ZX,A02ZH,"Cheese, san simon"
+A02ZY,A02ZH,"Cheese, sbrinz"
+A02ZZ,A02ZH,"Cheese, ubriaco"
+A030A,A02ZH,"Cheese, zamorano"
+A030B,A02ST,Firm-ripened blue mould-veined cheese
+A030C,A030B,"Cheese, bleu d'auvergne"
+A030D,A030B,"Cheese, bleu de gex"
+A030E,A030B,"Cheese, cabrales"
+A030F,A030B,"Cheese, fourme d'ambert"
+A030G,A030B,"Cheese, gamonedo"
+A030H,A030B,"Cheese, gorgonzola"
+A030J,A030B,"Cheese, monje picon"
+A030K,A030B,"Cheese, roquefort"
+A030L,A030B,"Cheese, shropshire blue"
+A030M,A030B,"Cheese, stilton"
+A030N,A030B,"Cheese, valdeon"
+A030P,A02ST,Firm-ripened bloomy (white mould) or washed rind cheese
+A030Q,A030P,"Cheese, amarelo"
+A030R,A030P,"Cheese, ardrahan"
+A030S,A030P,"Cheese, buche de chevre"
+A030T,A030P,"Cheese, gubbeen"
+A030V,A030P,"Cheese, livarot"
+A030X,A030P,"Cheese, pont l'eveque"
+A030Y,A030P,"Cheese, reblochon"
+A030Z,A02ST,"Firm-ripened cheese with added herbs, spices or other ingredients"
+A031A,A02QE,Processed cheese and spreads
+A031B,A031A,"Processed cheese, sliceable"
+A031C,A031A,"Processed cheese, spreadable"
+A031D,A031A,Processed cheese wedges and similar
+A031E,,Eggs and egg products
+A031F,A031E,Whole eggs
+A031G,A031F,Hen eggs
+A031H,A031F,Duck eggs
+A031J,A031F,Geese eggs
+A031K,A031F,Quail eggs
+A031L,A031F,Eggs from other eggs producer birds
+A031M,A031L,Turkey eggs
+A031N,A031L,Ostrich eggs
+A031P,A031L,Seagull eggs
+A031Q,A031E,Liquid egg products
+A031R,A0F6E,Hen egg mixed whole
+A031S,A0F6F,Hen egg yolk
+A031T,A0F6G,Hen egg white
+A031V,A031E,Egg powder
+A031X,A031V,"Hen egg mixed whole, dried"
+A031Y,A031V,"Hen egg yolk, dried"
+A031Z,A031V,"Hen egg white, dried"
+A032A,A031E,Hardened egg products
+A032B,A032A,Boiled eggs
+A032C,A032A,Fried eggs
+A032D,A032A,Poached eggs
+A032E,A032A,Manufactured solid egg roll
+A032G,A0BY6,Sugars (mono- and di-saccharides)
+A032H,A032G,Sucrose (common sugar)
+A032J,A032H,White sugar
+A032K,A032J,Refined beet sugar
+A032L,A032J,Refined cane sugar
+A032M,A032H,Brown sugar
+A032N,A032M,Brown beet sugar
+A032P,A032M,Brown cane sugar
+A032Q,A032H,Flavoured sugar
+A032R,A032H,"Sugar, icing - powder"
+A032S,A032G,Mono- di-saccharides other than sucrose
+A032T,A032S,Fructose
+A032V,A032S,Glucose
+A032X,A032S,Galactose
+A032Y,A032S,Maltose
+A032Z,A0BY6,Polyols
+A033A,A032Z,Sorbitol
+A033B,A032Z,Mannitol
+A033C,A032Z,Xylitol
+A033D,A032Z,Maltitol
+A033E,A032Z,Lactitol
+A033F,A032Z,Erythritol
+A033G,A032Z,Isomalt
+A033H,A032Z,Other polyols
+A033J,A0BY6,Honey
+A033K,A033J,"Honey, monofloral"
+A033L,A033J,"Honey, polyfloral"
+A033M,A033J,"Honey, blended"
+A033N,A033J,Honeydew honey
+A033P,A033J,Comb honey
+A033Q,A033J,Minor honey types
+A033R,A0BY6,Syrups (molasses and other syrups)
+A033S,A033R,Molasses
+A033T,A033S,Citrus molasses
+A033V,A033S,Sugar beet molasses
+A033X,A033S,Sorghum molasses
+A033Y,A033S,Sugar cane molasses
+A033Z,A033R,Syrups
+A034A,A04HB,Maples (trunk sap)
+A034B,A033Z,Barley malt syrup
+A034C,A033Z,Corn syrup
+A034D,A033Z,Sugar beet syrup
+A034E,A033Z,Treacle
+A034G,A0EQD,Bitter chocolate
+A034H,A034G,Bitter-sweet chocolate
+A034J,A0EQD,Milk chocolate
+A034K,A034J,Family chocolate
+A034L,A034J,Cream chocolate
+A034M,A0EQD,Couverture chocolate
+A034N,A0EQD,Gianduja chocolate
+A034P,A0EQD,White chocolate
+A034Q,A0EQS,Filled chocolate
+A034R,A0EQS,Chocolate coated confectionery
+A034S,A0EQS,Pralines
+A034T,A04PE,Chocolate substitutes
+A034X,A0EQQ,Hard candies
+A034Y,A0EQR,Marzipan
+A034Z,A0EQR,"Caramel, hard"
+A035A,A035N,"Caramel, soft"
+A035B,A0EQR,Toffee
+A035C,A0EQR,Fudge
+A035D,A0EQR,Nougat
+A035E,A0EQR,Nuts-seeds based halva
+A035F,A034X,"Dragée, sugar coated"
+A035G,A0EQR,Sugar cotton
+A035H,A0EQP,Foamed sugar products (marshmallows)
+A035J,A0EQP,Liquorice candies
+A035K,A0EQP,Gum drops
+A035L,A0EQP,Jelly candies
+A035M,A04PE,Chewing gum
+A035N,A04PE,Basic sweet masses
+A035P,A035N,Marzipan raw mass
+A035Q,A035N,Liquorice mass
+A035R,A035N,Chocolate mass
+A035S,A035N,White nougat mass
+A035T,A035N,Nougat raw mass
+A035V,A035N,Marshmallow mass
+A035X,A035N,Fondant mass
+A035Y,A035N,Brittle mass
+A035Z,A035N,Truffle mass
+A036A,A035N,Meringue mixture
+A036B,A035N,Nut mass
+A036C,A035N,Macaroon mass
+A036D,A035N,Florentine biscuit mass
+A036E,A035N,Oil seed mass
+A036F,A04PD,Water-based desserts spoonable
+A036G,A036F,Dessert halva
+A036H,A036F,Gelatine dessert
+A036J,A04PD,Water-based ice creams
+A036K,A036J,Sorbet
+A036L,A036J,Granita
+A036M,A0BXX,Animal and vegetable fats and oils and primary derivatives thereof
+A036N,A0F3D,"Vegetable fats and oils, edible"
+A036P,A036N,Olive oils
+A036Q,A036P,"Olive oil, virgin or extra-virgin"
+A036R,A036P,"Olive oil, refined"
+A036S,A036P,Olive pomace oil
+A036T,A036N,Seed oils
+A036V,A036T,"Rape seed oil, edible"
+A036X,A036T,"Soya bean oil, refined"
+A036Y,A036T,"Maize oil, edible"
+A036Z,A036T,"Cotton seed oil, edible"
+A037A,A036T,"Peanut oil, edible"
+A037B,A036T,"Safflower seed oil, edible"
+A037C,A036T,"Sesame seed oil, edible"
+A037D,A036T,"Sunflower seed oil, edible"
+A037E,A036T,Almond oil
+A037F,A036T,Grape seed oil
+A037G,A036T,Linseed oil
+A037H,A036T,Pumpkin seed oil
+A037K,A036T,Walnut oil
+A037L,A036N,Other plant oils
+A037M,A037L,Coconut oil/fat
+A037N,A037L,Palm oil/fat
+A037P,A037L,"Palm kernel oil, edible"
+A037Q,A037L,Wheat germ oil
+A037R,A037L,Cocoa butter
+A037T,A0F3D,Animal fats and oils (processed fat from animal tissue)
+A037V,A04PJ,Pork lard
+A037X,A04PJ,Beef tallow (including processed suet)
+A037Y,A04PJ,Tallow from other animals
+A037Z,A037Y,Buffalo tallow
+A038A,A037Y,Camel tallow
+A038B,A037Y,Sheep tallow
+A038C,A037Y,Goat tallow
+A038D,A037Y,Horse tallow
+A038E,A04PJ,"Poultry fats, processed"
+A038F,A038E,"Chicken fat, processed"
+A038G,A038E,"Duck fat, processed"
+A038H,A038E,"Goose fat, processed"
+A038J,A038E,"Turkey fat, processed"
+A038K,A037T,Fats and oils from marine animals
+A038L,A038K,Processed fat (blubber) of marine mammals
+A038M,A038K,Fish oil
+A038N,A038M,Herring oil
+A038P,A038M,Sardine oil
+A038Q,A038M,Cod liver oil
+A038R,A0F3D,Dairy fats
+A038S,A04PK,Buffalo milk fat
+A038T,A04PK,Camel milk fat
+A038V,A038R,Cow milk fat (not emulsified)
+A038X,A038V,Butter oil
+A038Y,A038V,Ghee
+A038Z,A04PK,Goat milk fat
+A039A,A04PK,Sheep milk fat
+A039B,A036M,Fat emulsions and blended fats
+A039C,A039B,Butter
+A039D,A0F1G,Traditional margarine
+A039E,A0F1G,Blended margarine
+A039F,A04SD,Butter and margarine/oil blends
+A039G,A04SD,Shortening and similar baking fats
+A039H,A0F1G,Functional vegetable margarines/fats
+A039J,A04SD,Blended frying oil/fats
+A039M,A0BY4,"Juice, apple"
+A039N,A0BY4,"Juice, apricot"
+A039P,A0BY4,"Juice, black currant"
+A039Q,A039P,"Juice, cassis"
+A039R,A0BY4,"Juice, red currant"
+A039S,A0BY4,"Juice, blackberry"
+A039T,A0BY4,"Juice, cranberry"
+A039V,A0BY4,"Juice, elderberry"
+A039X,A0BY4,"Juice, guava"
+A039Y,A0BY4,"Juice, mango"
+A039Z,A0BY4,"Juice, nectarine"
+A03AA,A0BY4,"Juice, passion fruit"
+A03AB,A0BY4,"Juice, peach"
+A03AC,A0BY4,"Juice, pear"
+A03AD,A0BY4,"Juice, pomegranate"
+A03AE,A0BY4,"Juice, prune"
+A03AF,A0BY4,"Juice, pineapple"
+A03AG,A0BY4,"Juice, citrus"
+A03AH,A0BY4,"Juice, lemon"
+A03AJ,A0BY4,"Juice, lime"
+A03AK,A0BY4,"Juice, grape"
+A03AL,A0BY4,"Juice, grapefruit"
+A03AM,A0BY4,"Juice, orange"
+A03AN,A0BY4,Mixed fruit juice
+A03AP,A03AN,"Juice, mixed fruit"
+A03AQ,A03AN,"Juice, apple-grape"
+A03AR,A03AN,"Juice, apple-cherry"
+A03AS,A03AN,"Juice, orange-grapefruit"
+A03AT,A03AN,"Juice, peach-apricot"
+A03AV,A03AN,"Juice, strawberry-cherry"
+A03AX,A03AN,"Juice, mandarin-banana"
+A03AY,A03AN,"Juice, apricot-orange"
+A03AZ,A03AN,"Juice, orange-peach"
+A03BA,A03AN,"Juice, berry-grape"
+A03BB,A0BX9,Fruit nectars (min. 25-50% fruit as defined in EU legislation)
+A03BC,A03BB,"Nectar, apricot"
+A03BD,A03BB,"Nectar, apple"
+A03BE,A03BB,"Nectar, banana"
+A03BF,A03BB,"Nectar, mango"
+A03BG,A03BB,"Nectar, orange"
+A03BH,A03BB,"Nectar, peach"
+A03BJ,A03BB,"Nectar, pear"
+A03BK,A03BB,"Nectar, pineapple"
+A03BL,A03BB,Mixed fruit nectars
+A03BN,A0ETV,Fruit juice concentrates
+A03BP,A03BN,"Juice concentrate, apricots"
+A03BQ,A03BN,"Juice concentrate, blackberry"
+A03BR,A03BN,"Juice concentrate, blueberry"
+A03BS,A03BN,"Juice concentrate, black currant"
+A03BT,A03BN,"Juice concentrate, red currant"
+A03BV,A03BN,"Juice concentrate, cranberry"
+A03BX,A03BN,"Juice concentrate, gooseberry"
+A03BY,A03BN,"Juice concentrate, grape"
+A03BZ,A03BN,"Juice concentrate, mandarin"
+A03CA,A03BN,"Juice concentrate, orange"
+A03CB,A03BN,"Juice concentrate, peach"
+A03CC,A03BN,"Juice concentrate, plum"
+A03CD,A03BN,"Juice concentrate, raspberry"
+A03CE,A03BN,"Juice concentrate, strawberry"
+A03CF,A03BN,"Juice concentrate, sweet cherry"
+A03CG,A0ETX,Dehydrated/powdered fruit juice
+A03CJ,A04PQ,"Juice, tomato"
+A03CK,A04PQ,"Juice, carrot"
+A03CL,A04PQ,"Juice, celery"
+A03CM,A04PQ,"Juice, beetroot"
+A03CN,A04PQ,"Juice, white cabbage"
+A03CP,A04PQ,"Juice, potato"
+A03CQ,A04PQ,"Juice, cucumber"
+A03CR,A04PQ,"Juice, turnip"
+A03CS,A04PQ,Mixed vegetable juice
+A03CT,A03CS,"Juice, tomato-leafy vegetables"
+A03CV,A03CS,"Juice, tomato-carrot"
+A03CX,A03CS,"Juice, multi-vegetable"
+A03CZ,A0ETV,Vegetable juice concentrate
+A03DA,A0ETX,Dehydrated/powdered vegetable juice
+A03DB,A0BX9,Mixed fruit and vegetable juices
+A03DC,A03DB,"Juice, apple-carrot"
+A03DD,A03DB,"Juice, multi-fruit-carrot"
+A03DE,A0BX9,Mixed juices with added ingredients
+A03DF,A03DE,Fruit smoothies
+A03DG,A0BY8,Aloe vera juice
+A03DH,A03DE,Multivitamin juices
+A03DK,A0F0J,Drinking water
+A03DL,A04PV,Tap water
+A03DM,A03DL,Ice from tap water
+A03DN,A04PV,Filtered tap water
+A03DP,A04PV,Well water
+A03DQ,A04PX,Natural mineral water
+A03DR,A03DQ,Still natural mineral water
+A03DS,A03DQ,Carbonated natural mineral water
+A03DT,A04PX,Bottled drinking water
+A03DV,A03DT,Still bottled drinking water
+A03DX,A03DT,Carbonated bottled drinking water
+A03DY,A04PX,Flavoured bottled water
+A03EA,A0EQN,"Soft drink, with fruit juice (fruit content below the minimum for nectars)"
+A03EB,A03EA,"Fruit soft drink, currant red"
+A03EC,A03EA,"Fruit soft drink, currant white"
+A03ED,A03EA,"Fruit soft drink, gooseberry"
+A03EE,A03EA,"Fruit soft drink, grape red"
+A03EF,A03EA,"Fruit soft drink, grape white"
+A03EG,A03EA,"Fruit soft drink, grapefruit"
+A03EH,A03EA,"Fruit soft drink, mango"
+A03EJ,A03EA,"Fruit soft drink, mulberry"
+A03EK,A03EA,"Fruit soft drink, nectarine"
+A03EL,A03EA,"Fruit soft drink, orange"
+A03EM,A03EA,"Fruit soft drink, papaya"
+A03EN,A03EA,"Fruit soft drink, peach"
+A03EP,A03EA,"Fruit soft drink, pear"
+A03EQ,A03EA,"Fruit soft drink, pineapple"
+A03ER,A03EA,"Fruit soft drink, plum"
+A03ES,A03EA,"Fruit soft drink, pomegranate"
+A03ET,A03EA,"Fruit soft drink, raspberry"
+A03EV,A03EA,"Fruit soft drink, mixed fruit"
+A03EX,A0EQN,"Soft drink, flavoured, no fruit"
+A03EY,A03EX,Soft drink with bitter principle
+A03FD,A03EX,"Soft drink, flavoured with herbs"
+A03FH,A03EX,"Soft drink, mixed flavours"
+A03FP,A03FQ,"Cola beverages, decaffeinated"
+A03FQ,A0F0J,Cola-type drinks
+A03FR,A03FQ,"Cola beverages, caffeinic"
+A03FS,A03FQ,"Cola mix, flavoured cola"
+A03FV,A03EA,Diet soft drinks with fruit juice
+A03FX,A03EX,Diet soft drinks with flavours
+A03FY,A03FR,Diet soft drink with caffeine
+A03FZ,A0F0J,Functional drinks
+A03GA,A03FZ,Energy drinks
+A03GB,A03FZ,Isotonic and sport drinks
+A03GC,A04PX,Fortified bottled water
+A03GD,A0F0J,Drink mixes
+A03GE,A03GD,Liquid drink bases (including concentrates and home-made preparations)
+A03GF,A03GD,Powdered drink bases
+A03GK,A0D9J,"Coffee beans, green"
+A03GL,A0C6A,"Coffee beans, roasted"
+A03GM,A0C6A,"Coffee beans, roasted and decaffeinated"
+A03GN,A0C6A,"Coffee ground, roasted"
+A03GP,A0C6A,"Coffee ground, roasted and decaffeinated"
+A03GQ,A0C6A,Instant coffee powder
+A03GR,A0C6A,"Instant coffee powder, decaffeinated"
+A03GS,A0BYA,Coffee imitate ingredients
+A03GT,A03GS,Malt coffee ingredient
+A03GV,A03GS,Chicory coffee ingredient
+A03GX,A03GS,Minor imitate coffee ingredients
+A03GY,A03GX,Rye coffee ingredient
+A03GZ,A03GX,Wheat coffee ingredient
+A03HA,A03GX,Barley coffee ingredient
+A03HB,A03GX,Fig coffee ingredient
+A03HC,A03GX,Sugar beet coffee ingredient
+A03HD,A03GS,Mixed coffee imitates
+A03HF,A0CZM,Cocoa beans (fermented or dried)
+A03HG,A0C6B,Cocoa powder
+A03HH,A0C6D,"Cocoa beverage-preparation, powder"
+A03HJ,A0C6B,Cocoa mass
+A03HL,A0CZM,Kola nuts
+A03HM,A03JY,Guarana (infusion seeds)
+A03HP,A03JY,Cupuaçu
+A03HQ,A0BYA,Tea leaves derivatives and tea ingredients
+A03HR,A04KK,"Tea leaves and stalks, fermented"
+A03HS,A03HR,Tea leaves and stalks with fruit and flavours
+A03HT,A04KK,Non-fermented tea leaves (green or white tea)
+A03HV,A03HR,Tea leaves and stalks decaffeinated
+A03HX,A03HQ,Tea powder ingredients and extracts
+A03HY,A03HX,Tea extract (powder)
+A03HZ,A03HY,Tea extract (powder) decaffeinated
+A03JB,A0F0K,Flowers used for herbal infusions
+A03JC,A0D9E,Chamomile
+A03JD,A0D9B,Hibiscus infusion flowers
+A03JE,A0D9A,Rose infusion flowers
+A03JF,A04KL,Common jasmine infusion flowers
+A03JG,A0D9A,Elder infusion flowers
+A03JH,A0D7F,Lime infusion flowers
+A03JJ,A03JB,Other Herbal infusion materials from flowers
+A03JK,A0ESS,Herbal infusion materials from leaves and herbs
+A03JL,A0D7B,Strawberry infusion leaves
+A03JM,A0D1Y,Mate infusion material
+A03JN,A0D7B,Lemon verbena infusion leaves
+A03JP,A04KM,Rooibos
+A03JQ,A0D1Y,Gingko infusion material
+A03JR,A03JK,Other Herbal infusion materials from leaves and herbs
+A03JS,A0F0K,Roots used for herbal infusions
+A03JT,A0D1X,Valerian infusion roots
+A03JV,A0D0X,Ginseng infusion roots
+A03JX,A03JS,Other Herbal infusion materials from roots
+A03JY,A0ETK,Herbal infusion materials from any other parts of the plant
+A03JZ,,"Hot drinks and similar (coffee, cocoa, tea and herbal infusions)"
+A03KA,A03JZ,Coffee beverages
+A03KB,A03KA,Coffee espresso (beverage)
+A03KC,A03KA,Coffee (average strength) beverage
+A03KD,A03KA,Coffee (weak strength) beverage
+A03KE,A03KA,Instant coffee (beverage)
+A03KF,A03KA,Coffee beverage decaffeinated
+A03KG,A03KA,Coffee with milk or cream
+A03KH,A03KG,"Coffee drink, cappuccino"
+A03KJ,A03KG,"Coffee drink, café macchiato"
+A03KK,A03KA,Iced coffee
+A03KL,A03JZ,Coffee imitate beverages
+A03KM,A03KL,Malt coffee infusion
+A03KN,A03KL,Chicory coffee infusion
+A03KP,A03KL,Minor coffee imitates infusions
+A03KQ,A03KP,Rye coffee infusion
+A03KR,A03KP,Wheat coffee infusion
+A03KS,A03KP,Barley coffee infusion
+A03KT,A03KP,Fig coffee infusion
+A03KV,A03KP,Sugar beet coffee infusion
+A03KX,A03KP,Mixed coffee imitates infusion
+A03KY,A03JZ,Cocoa beverages
+A03KZ,A03KY,Hot chocolate
+A03LA,A03KY,Hot chocolate with added ingredients
+A03LB,A03JZ,Tea beverages
+A03LC,A03LB,Fermented tea infusion
+A03LD,A03LB,"Non-fermented tea, infusion"
+A03LE,A03LB,"Tea, decaffeinated, infusion"
+A03LF,A03LB,Tea infusion with added flavouring ingredients
+A03LG,A03JZ,Herbal and other non-tea infusions
+A03LH,A03LG,Camomile infusion
+A03LJ,A03LG,Jasmine infusion
+A03LK,A03LG,Fruit infusion
+A03LL,A03LG,Hibiscus infusion
+A03LM,A03LG,Rose infusion
+A03LN,A03LG,Elderflowers infusion
+A03LP,A03LG,Lime blossoms infusion
+A03LQ,A03LG,Strawberry leaves infusion
+A03LR,A03LG,Maté infusion
+A03LS,A03LG,Lemon verbena infusion
+A03LT,A03LG,Rooibos infusion
+A03LV,A03LG,Gingko infusion
+A03LX,A03LG,Valerian root infusion
+A03LY,A03LG,Ginseng root infusion
+A03LZ,,Alcoholic beverages
+A03MA,A03LZ,Beer and beer-like beverage
+A03MB,A03MA,Beer
+A03MC,A03MB,Lager beer
+A03MD,A03MC,"Beer, strong"
+A03ME,A03MC,"Beer, regular"
+A03MF,A03MC,"Beer, light"
+A03MG,A03MC,"Beer, alcohol-free"
+A03MH,A03MB,Ale beer
+A03MJ,A03MH,Pale ale beer
+A03MK,A03MH,Dark ale beer
+A03ML,A03MB,Stout beer
+A03MM,A03MB,Wheat beer
+A03MN,A03MA,Beer-like beverages
+A03MP,A03MN,Low-malt beers
+A03MQ,A03MN,Shandy
+A03MR,A03MN,Mixed beer drinks
+A03MS,A03LZ,Wine and wine-like drinks
+A03MT,A03MS,Wine
+A03MV,A03MT,"Wine, white"
+A03MX,A03MT,"Wine, red"
+A03MY,A03MT,"Wine, rosé"
+A03MZ,A03MT,Sparkling wine
+A03NA,A03MZ,Champagne-like wine
+A03NB,A03MZ,Red or rosé sparkling wine
+A03NC,A03MS,Wine-like drinks
+A03ND,A03NC,Cider
+A03NE,A03NC,Perry
+A03NF,A03MS,Dessert wines
+A03NG,A03NF,Fortified and liqueur wines
+A03NH,A03NG,Vermouth
+A03NJ,A03NG,Sherry
+A03NK,A03NG,Madeira
+A03NL,A03NG,Port
+A03NM,A03NG,Marsala
+A03NN,A03NF,Ice wine and raisin wine
+A03NP,A03NN,Raisin wine
+A03NQ,A03NN,Ice wine
+A03NR,A03NN,Noble rot wine
+A03NS,A03LZ,Liqueurs
+A03NT,A03NS,Fruit liqueur
+A03NV,A03NS,Herb liqueur
+A03NX,A03NS,Chocolate liqueur
+A03NY,A03NS,Coffee liqueur
+A03NZ,A03NS,Egg liqueur
+A03PA,A03NS,Cream liqueur
+A03PB,A03NS,Coconut cream liqueur
+A03PC,A03NS,Milk liqueur
+A03PD,A03LZ,Unsweetened spirits
+A03PE,A0CSB,Brandy
+A03PF,A0CSC,Whisky
+A03PG,A04QG,Gin
+A03PH,A0CSC,Vodka and vodka-like spirits
+A03PJ,A0CSC,Rum
+A03PK,A0CSA,Spirits made from stone fruits
+A03PL,A0CSC,Tequila and similar spirits
+A03PM,A03LZ,Mixed alcoholic drinks
+A03PN,A03PM,Cocktail drink
+A03PP,A03PM,Alcopop and flavoured wine
+A03PQ,A03PM,Other mixed alcoholic drinks
+A03PR,A03PQ,Mixtures of beer with other alcoholic drinks
+A03PS,A03PQ,Punch
+A03PT,A03PQ,Sangria
+A03PV,,Food products for young population
+A03PX,A03PV,Food for infants and young children
+A03PY,A03PX,Infant and follow-on formulae
+A03PZ,A0EQM,"Infant formulae, powder"
+A03QA,A03PZ,"Infant formula, milk-based, powder"
+A03QB,A03PZ,"Infant formula, soya-based, powder"
+A03QC,A03PZ,"Infant formula, milk and soya-based, powder"
+A03QD,A03PZ,"Infant formula, based on protein hydrolysates, powder"
+A03QE,A0EQM,"Infant formulae, liquid"
+A03QF,A03QE,"Infant formula, milk-based, liquid"
+A03QG,A03QE,"Infant formula, soya-based, liquid"
+A03QH,A03QE,"Infant formula, milk and soya-based, liquid"
+A03QJ,A03QE,"Infant formula, based on protein hydrolysates, liquid"
+A03QK,A0EQL,"Follow-on formulae, powder"
+A03QL,A03QK,"Follow-on formula, milk-based, powder"
+A03QM,A03QK,"Follow-on formula, soya-based, powder"
+A03QN,A03QK,"Follow-on formula, milk and soya-based, powder"
+A03QP,A03QK,"Follow-on formula, based on protein hydrolysates, powder"
+A03QQ,A0EQL,"Follow-on formulae, liquid"
+A03QR,A03QQ,"Follow-on formula, milk-based, liquid"
+A03QS,A03QQ,"Follow-on formula, soya-based, liquid"
+A03QT,A03QQ,"Follow-on formula, milk and soya-based, liquid"
+A03QV,A03QQ,"Follow-on formula, based on protein hydrolysates, liquid"
+A03QX,A03PX,Processed cereal-based food for infants and young children
+A03QY,A03QX,Simple cereals which have to be reconstituted with milk or other appropriate nutritious liquids
+A03QZ,A03QX,Cereals with an added high protein food which have to be reconstituted with water or other protein-free liquid
+A03RA,A03QX,"Biscuits, rusks and cookies for children"
+A03RB,A03QX,"Pasta for children (dry, to be cooked)"
+A03RC,A03PX,Ready-to-eat meal for infants and young children
+A03RD,A03RC,Ready-to-eat vegetable-based meal for children
+A03RE,A03RC,Ready-to-eat cereal-based meal for children
+A03RF,A03RC,Ready-to-eat meat-based meal for children
+A03RG,A03RC,Ready-to-eat fish-based meal for children
+A03RH,A03RC,Ready-to-eat dairy-based meal for children
+A03RJ,A03RC,Ready-to-eat fruit-based meal for children
+A03RK,A03RC,Ready-to-eat mixed meal for children
+A03RL,A03PV,Other food for infants and children
+A03RM,A03RL,"Herbal infusions (beverages) specific for infants and young children, liquid"
+A03RN,A03RL,Fruit and vegetable juices and nectars specific for infants and young children
+A03RP,A03RL,Special food for children's growth
+A03RR,,Food for particular diets
+A03RS,A03RR,Food for weight reduction
+A03RT,A03RS,Total daily diet replacement for weight reduction
+A03RV,A03RS,Single meal replacement for weight reduction
+A03RX,A03RR,Food for sporting people
+A03RY,A03RX,Carbohydrate-rich energy food products for sports people
+A03RZ,A03RX,Carbohydrate-electrolyte solutions for sports people
+A03SA,A03RX,Protein and protein components for sports people
+A03SB,A03RX,Micronutrients supplement for sports people
+A03SC,A03RX,Carnitine or creatine-based supplement for sports people
+A03SD,A03RR,Dietary foods for special medical purposes
+A03SE,A03SD,Nutritionally complete formulae
+A03SF,A03SD,Nutritionally incomplete formulae
+A03SG,A03SD,Formulas for metabolic disorders
+A03SH,A03SD,Oral rehydration products
+A03SJ,A03RR,Food supplements and similar preparations
+A03SK,A03SJ,Vitamin and mineral supplements
+A03SL,A03SK,Vitamin only supplements
+A03SM,A03SK,Mineral only supplements
+A03SN,A03SK,Combination of vitamin and mineral only supplements
+A03SP,A03SJ,Miscellaneous supplements or nutraceuticals
+A03SQ,A03SP,Bee-produced formulations
+A03SR,A03SP,Fiber supplements
+A03SS,A03SP,Herbal formulations and plant extracts
+A03ST,A03SP,"Algae based formulations (e.g. Spirulina, chlorella)"
+A03SV,A03SP,Other common supplements
+A03SX,A03SP,"Formulations containing special fatty acids (e.g. Omega-3, essential fatty acids)"
+A03SY,A03SP,Protein and amino acids supplements
+A03SZ,A03SP,Coenzyme q10 formulations
+A03TA,A03SP,Enzyme-based formulations
+A03TB,A03SP,Yeast based formulations
+A03TC,A03SJ,Mixed supplements/formulations
+A03TD,,Meat and dairy imitates
+A03TE,A03TD,Meat imitates
+A03TF,A03TE,Soyabean-based meat imitates
+A03TG,A03TE,Fungi-based meat imitates
+A03TH,A0BXC,Milk imitates
+A03TJ,A03TH,Soya drink
+A03TK,A03TH,Almond drink
+A03TL,A03TH,Oats drink
+A03TM,A03TH,Rice drink
+A03TN,A03TH,Rye drink
+A03TP,A03TH,Spelt drink
+A03TQ,A0BXC,Dairy imitates other than milks
+A03TR,A03TQ,Imitation cream
+A03TS,A03TQ,Non dairy coffee creamer
+A03TT,A03TQ,Tofu
+A03TV,A03TQ,Soya yoghurt
+A03TY,A03TQ,Imitation cheese
+A03TZ,A03TQ,"Imitation yoghurt, non soy"
+A03VA,,Composite dishes
+A03VB,A03VA,"Dishes, incl. Ready to eat meals (excluding soups and salads)"
+A03VC,A03VB,"Dishes excluding pasta or rice dishes, sandwiches and pizza"
+A03VD,A03VC,Potato based dishes
+A03VE,A03VD,Shepherd's pie
+A03VF,A03VD,Potato casserole
+A03VG,A03VD,Prepared potato salad
+A03VH,A03VD,Potatoes and vegetables meal
+A03VJ,A03VD,Potatoes and meat meal
+A03VK,A03VD,"Potatoes, meat, and vegetables meal"
+A03VL,A03VD,Potatoes and cheese meal
+A03VM,A03VC,Legumes based dishes
+A03VN,A03VM,Hummus
+A03VP,A03VM,Dal
+A03VQ,A03VM,Tofu salad
+A03VR,A03VM,Beans and meat meal
+A03VS,A03VM,Beans and vegetables meal
+A03VT,A03VM,"Beans, meat, and vegetables meal"
+A03VV,A03VC,Meat based dishes
+A03VX,A03VV,Goulash
+A03VY,A03VV,Meat stew
+A03VZ,A03VV,Meat in aspic
+A03XA,A03VV,Meat loaf
+A03XB,A03XA,Pork meat loaf
+A03XC,A03XA,Beef loaf
+A03XD,A03XA,"Meat loaf with cheese, vegetables or other"
+A03XE,A03VV,Moussaka
+A03XF,A03VV,Meat burger (no sandwich)
+A03XG,A03VV,Meat balls
+A03XH,A03VV,Meat terrine
+A03XJ,A03VC,Fish and seafood based dishes
+A03XK,A03XJ,Bouillabaisse
+A03XL,A03XJ,Fish gratin
+A03XM,A03XJ,Seafood-based meals
+A03XN,A03XJ,Seafood salad
+A03XP,A03XJ,Prepared fish salad
+A03XQ,A03XJ,Fish and potatoes meal
+A03XR,A03XJ,Fish and rice meal
+A03XS,A03XJ,Fish and vegetables meal
+A03XT,A03XJ,Fishcakes
+A03XV,A03XJ,Fish pâté
+A03XX,A03VC,Vegetable based dishes
+A03XY,A03XX,Creamed vegetable mix
+A03XZ,A03XX,Vegetable casserole
+A03YA,A0CEN,Veggie pot pie
+A03YB,A16GB,"Mixed vegetables, grilled"
+A03YC,A16GB,"Mixed vegetables, fried"
+A03YD,A16GB,"Mixed vegetables, braised"
+A03YE,A16GB,"Mixed vegetables, boiled"
+A03YF,A03XX,"Vegetables, gratinated"
+A03YG,A03XX,Vegetable soufflé
+A03YH,A03XX,Ratatouille
+A03YJ,A03VC,Egg based dishes
+A03YK,A03YJ,Cheese omelette
+A03YL,A03YJ,Eggs benedict
+A03YM,A0CEN,Quiche
+A03YN,A03YJ,"Omelette, plain"
+A03YP,A03YJ,Omelette with bacon
+A03YQ,A03YJ,Omelette with vegetables
+A03YR,A03YJ,Omelette with mushrooms
+A03YS,A03VC,Mushroom based dishes
+A03YT,A040C,Mushroom crostini
+A03YV,A042B,Mushroom salad
+A03YX,A0CDQ,"Pasta, cooked, with mushroom sauce"
+A03YY,A03VB,"Sandwiches, pizza and other stuffed bread-like cereal products"
+A03YZ,A03YY,Sandwich and sandwich-like dishes
+A03ZA,A03YZ,Sandwich with cheese topping/filling
+A03ZB,A03YZ,Sandwich with processed meat topping/filling
+A03ZC,A03YZ,Sandwich with fish topping/filling
+A03ZD,A03YZ,Sandwich with vegetable topping/filling
+A03ZE,A03YZ,Sandwich with cheese and vegetable topping/filling
+A03ZF,A03YZ,"Sandwich with cheese, egg and vegetable topping/filling"
+A03ZG,A03YZ,Sandwich with meat and vegetable topping/filling
+A03ZH,A03YZ,Sandwich with fish and vegetable topping/filling
+A03ZJ,A03YZ,Doner kebab
+A03ZK,A03YZ,Hot dog with bread
+A03ZL,A03YZ,Hamburger with bread
+A03ZM,A03YZ,Steak sandwich
+A03ZN,A03YY,Pizza and pizza-like dishes
+A03ZP,A03ZN,Pizza and similar with cheese topping
+A03ZQ,A03ZN,Pizza and similar with processed meat topping
+A03ZR,A03ZN,Pizza and similar with fish/seafood topping
+A03ZS,A03ZN,Pizza and similar with vegetable topping
+A03ZT,A03ZN,"Pizza and similar with cheese, and vegetables"
+A03ZV,A03ZN,"Pizza and similar with cheese, and vegetables and fruits"
+A03ZX,A03ZN,"Pizza and similar with meat, and vegetables"
+A03ZY,A03ZN,"Pizza and similar with cheese, meat, and vegetables"
+A03ZZ,A03ZN,"Pizza and similar with cheese, and mushrooms"
+A040A,A03ZN,"Pizza and similar with cheese, meat, and mushrooms"
+A040B,A03ZN,"Pizza and similar with cheese, meat, mushrooms, and vegetables"
+A040C,A03YY,Finger food
+A040D,A040C,Sausage roll
+A040E,A040C,Filled canapé
+A040F,A040C,Spring rolls
+A040G,A040C,Vol au vent
+A040H,A040C,Fish-based canapé
+A040J,A040C,Meat-based canapé
+A040K,A040C,Egg-based canapé
+A040L,A040C,Cheese-based canapé
+A040M,A03VB,Pastas and rice (or other cereal) –based dishes
+A040N,A040M,"Pasta based dishes, cooked"
+A040P,A0CDQ,Lasagna
+A040Q,A0CDQ,"Pasta, cooked, with mixed sauce"
+A040R,A0CDQ,"Pasta, cooked, with vegetables"
+A040S,A0CDQ,"Pasta, cooked, with cheese/cream"
+A040T,A0CDQ,"Pasta, cooked, with vegetables and cheese/cream"
+A040V,A0CDP,"Pasta, filled with meat mix, cooked"
+A040X,A0CDP,"Pasta, filled with vegetable mix, cooked"
+A040Y,A0CDP,"Pasta, with mixed or unspecified filling, cooked"
+A040Z,A040M,"Rice based dishes, cooked"
+A041A,A040Z,Dolma
+A041B,A040Z,Milk rice
+A041C,A040Z,Nasi goreng
+A041D,A040Z,Paella
+A041E,A040Z,Rice pudding
+A041F,A040Z,Risotto
+A041G,A040Z,Rice and vegetables meal
+A041H,A040Z,Rice and meat meal
+A041J,A040Z,"Rice, meat, and vegetables meal"
+A041K,A03VA,Soups and salads
+A041L,A041K,Soups (ready-to-eat)
+A041M,A041L,Onion soup
+A041N,A041L,Tomato soup
+A041P,A041L,Potato soup
+A041Q,A041L,Legume (beans) soup
+A041R,A041L,Mushroom soup
+A041S,A0CDN,Mixed vegetables soup
+A041T,A041L,Meat soup
+A041V,A0CDN,Meat and vegetable soup
+A041X,A041L,Fish soup
+A041Y,A041L,Cereal products and grains based soup
+A041Z,A041L,Dairy/egg soup
+A042A,A041L,Fruit soup
+A042B,A041K,Salads
+A042C,A042B,Mixed green salad
+A042D,A042B,Mixed vegetable salad
+A042E,A042B,Ceasar salad
+A042F,A042B,Greek salad
+A042G,A042B,Prepared legume (beans) salad
+A042H,A042B,Prepared pasta salad
+A042J,A042B,Prepared rice salad
+A042K,A042B,Prepared nut salad
+A042L,A042B,Prepared meat salad
+A042M,A042B,Prepared mixed egg/meat/fish/vegetable salad
+A042N,,"Seasoning, sauces and condiments"
+A042P,A042N,Salt
+A042Q,A042P,"Salt, low sodium"
+A042R,A042P,"Salt, iodised"
+A042S,A042P,"Salt, fluoridated"
+A042T,A042P,"Salt, iodised and fluoridated"
+A042V,A042P,"Salt, flavoured"
+A042X,A042P,Sea salt
+A042Y,A042N,Seasoning mixes
+A042Z,A042Y,Mixed herbs and spices
+A043A,A042Y,Curry powder
+A043B,A042Y,Bouquet garni
+A043C,A042Y,Indian spice mixes and similar (other than curry powder)
+A043D,A042Y,Pickling spice
+A043F,A0EQE,Stock cubes or granulate (bouillon base)
+A043G,A0BZ7,"Stock cubes or granulate, chicken"
+A043H,A0BZ7,"Stock cube or granulate, beef"
+A043J,A043F,"Stock cubes or granulate, vegetables"
+A043K,A0EZC,Miscellaneous savoury extracts
+A043L,A043K,Vegetable savoury extracts
+A043M,A043K,Meat extract
+A043N,A043K,Malt extract
+A043P,A043K,Yeast extract
+A043Q,A0EQE,Gravy ingredients
+A043R,A043Q,Gravy thickener
+A043S,A043Q,Gravy browning
+A043T,A043Q,Gravy instant granules
+A043V,A04QN,Savoury sauces
+A043X,A0F1N,Bechamel sauce
+A043Y,A0F1N,Cheese sauce
+A043Z,A043V,"Continental european brown cooked sauce, gravy"
+A044A,A0F1N,Cream sauce
+A044B,A0F1N,Butter sauce
+A044C,A043V,Tomato-containing cooked sauces
+A044D,A044E,Mushrooms cooked sauce
+A044E,A043V,Vegetables-based cooked sauce
+A044G,A043V,Mustard and related sauces
+A044H,A044G,"Mustard, sweet"
+A044J,A044G,"Mustard, mild"
+A044K,A044G,"Mustard, hot"
+A044L,A04QN,Vinegar
+A044M,A044L,"Vinegar, wine"
+A044N,A044L,"Vinegar, apple"
+A044P,A043V,Tomato ketchup and related sauces
+A044Q,A0ERG,Tabasco sauce
+A044R,A0EZD,Soy sauce
+A044S,A0EZD,Oyster sauce
+A044T,A0EZD,Teriyaki sauce
+A044V,A0ERG,Pesto
+A044X,A0F1M,Mayonnaise sauce
+A044Y,A044X,"Mayonnaise, low fat"
+A045A,A0ERG,Aioli or garlic sauce
+A045B,A043V,Barbecue or steak sauces
+A045C,A0EZD,British islands brown sauce
+A045D,A0ERG,Curry sauce
+A045E,A0ERG,"Herbs, vegetables and oil sauces"
+A045F,A0F1M,Hollandaise type sauce
+A045G,A0ERG,Horseradish sauce
+A045H,A0ERG,Mint sauce
+A045K,A04QN,Salad dressing
+A045L,A045K,"Salad dressing, low fat"
+A045M,A0ERG,Salsa
+A045N,A0F1M,Tartar sauce
+A045Q,A046E,Chutneys
+A045R,A045Q,Tomato chutney
+A045S,A045Q,Apple chutney
+A045T,A045Q,Cucumber chutney
+A045V,A045Q,Mango chutney
+A045X,A045Q,Mixed chutney
+A045Y,A046E,Pickles
+A045Z,A045Y,Piccalilly pickle
+A046A,A045Y,Chili pickle
+A046B,A045Y,Lime pickle
+A046C,A045Y,Mango pickle
+A046D,A045Y,Mixed pickle
+A046E,A04QN,Relishes
+A046F,A042N,Dessert sauces/toppings
+A046G,A046F,Fruit sauce
+A046H,A046F,Chocolate sauce
+A046J,A046F,Fudge sauce
+A046K,A046F,Alcoholic sweet sauce
+A046L,A0BXX,"Major isolated ingredients, additives, flavours, baking and processing aids"
+A046M,A046L,"Artificial sweeteners (e.g., aspartam, saccharine)"
+A046N,A046M,Saccharine
+A046P,A046M,Aspartame
+A046Q,A046M,Acesulfame k
+A046R,A046M,Sucralose
+A046S,A046M,Cyclamate
+A046T,A046M,Neo-hesperidine
+A046V,A046M,Thaumatine
+A046X,A046M,Neotame
+A046Y,A046M,Steviol glucoside
+A046Z,A046M,Advantame
+A047A,A046L,Food flavourings
+A047B,A047A,Flavourings
+A047C,A047A,Essences and extracts
+A047D,A047C,Almond essence
+A047E,A047C,Vanilla essence
+A047F,A047E,Vanilla pods extract
+A047G,A047C,Orange essence
+A047H,A047C,Lemon essence
+A047J,A047C,Rum essence
+A047K,A047B,Carob flavouring
+A047L,A047C,Liquorice extract
+A047N,A046L,Food colours
+A047P,A047N,Natural food colour
+A047Q,A047N,Artificial food colour
+A047R,A046L,"Food additives other than flavours, colours and artificial sweeteners"
+A047S,A047R,Preservative
+A047T,A047R,Antioxidant
+A047V,A047R,Emulsifier
+A047X,A047R,Thickener
+A047Y,A047R,Gelling agent
+A047Z,A047R,Stabiliser
+A048A,A047R,Flavour enhancer
+A048B,A047R,Acid
+A048C,A047R,Acidity regulator
+A048D,A047R,Anti-caking agent
+A048E,A047R,Modified starch
+A048F,A047R,Anti-foaming agent
+A048G,A047R,Glazing agent
+A048H,A047R,Emulsifying salts
+A048J,A047R,Flour treatment agent
+A048K,A047R,Firming agent
+A048L,A047R,Humectant
+A048M,A047R,Bulking agent
+A048N,A047R,Propellent gas
+A048Q,A04QQ,Preparations for raising and flavouring home-made bakery
+A048R,A04QQ,Preparations for gelling home-made food
+A048S,A04QQ,Preparations for pickling vegetables
+A048T,A046L,Processing aids
+A048V,A0BXY,Enzymes for food manufacture
+A048X,A0BXY,Live microorganisms for food production
+A048Y,A048X,Starter cultures
+A048Z,A048X,Yeast cultures
+A049A,A048Z,Baking yeast
+A049B,A048X,Mould or micro-fungal cultures
+A049Q,A0EYE,Bovine carcase
+A049S,A01QV,"Bovine, minced meat"
+A049T,A0F3H,Bovine msm
+A04AA,A0EYE,Pig carcase
+A04AC,A01RG,Pig minced meat
+A04AD,A0F3H,Pig msm
+A04AJ,A0EYE,Sheep carcase
+A04AL,A01RH,"Sheep, minced meat"
+A04AM,A0F3H,Sheep msm
+A04AS,A0EYE,Goat carcase
+A04AV,A01RL,"Goat, minced meat"
+A04AX,A0F3H,Goat msm
+A04BC,A0EYE,Horse carcase
+A04BE,A01RN,"Horse, minced meat"
+A04BF,A0F3H,Horse msm
+A04BL,A0EYE,Asses-mules-hinnies carcase
+A04BN,A01RP,"Asses-mules-hinnies, minced meat"
+A04BP,A0F3H,Asses-mules-hinnies msm
+A04BV,A0EYE,Rabbit carcase
+A04BY,A01RQ,"Rabbit, minced meat"
+A04BZ,A0F3H,Rabbit msm
+A04CE,A0EYE,Deer carcase
+A04CG,A01SA,"Deer, minced meat"
+A04CH,A0F3H,Deer msm
+A04CN,A0EYE,Wild boar carcase
+A04CQ,A01SH,"Wild boar, minced meat"
+A04CR,A0F3H,Wild boar msm
+A04DK,A0BY5,Generic poultry msm
+A04DQ,A0EYE,Chicken carcase
+A04DS,A01SP,"Chicken, minced meat"
+A04DT,A04DK,Chicken msm
+A04EA,A0EYE,Turkey carcase
+A04EC,A01SQ,"Turkey, minced meat"
+A04ED,A04DK,Turkey msm
+A04EJ,A0EYE,Duck carcase
+A04EL,A01SR,"Duck, minced meat"
+A04EM,A04DK,Duck msm
+A04ES,A0EYE,Goose carcase
+A04EV,A01SS,"Goose, minced meat"
+A04EX,A04DK,Goose msm
+A04FC,A0EYE,Ratites carcase
+A04FE,A01ST,"Ratites, minced meat"
+A04FF,A04DK,Ratites msm
+A04GP,A01TN,"Bovine and pig, minced meat"
+A04HB,A0ESQ,Other sugar plants
+A04HC,A011Y,Other Legume vegetables
+A04HD,A012R,Other pulses
+A04HG,A02LT,Cattle milk
+A04HK,A02LT,Equine milk
+A04HN,A02LT,Other milks
+A04JB,A0F0K,"Seeds (coffee, cocoa and similar) used for infusions or hot drinks"
+A04JG,A044L,Balsamic vinegar and similar
+A04JJ,A01EX,Blueberries and similar-
+A04JK,A01EX,Cranberries and similar-
+A04JL,A01EX,Mulberries (black and white) and similar-
+A04JM,A01EX,Elderberries and similar-
+A04JN,A01HE,Jambuls and similar-
+A04JP,A01JS,Litchis and similar-
+A04JQ,A01JS,American persimmons and similar-
+A04JS,A01LA,Bananas and similar-
+A04JT,A01LA,Cherimoyas and similar-
+A04JV,A01LA,Breadfruits and similar-
+A04JX,A00ZY,Cassava roots and similar-
+A04JY,A00ZY,Yams and similar-
+A04JZ,A00QF,Horseradishes and similar-
+A04KA,A00QF,Salsifies and similar-
+A04KB,A04MA,Celery leaves and similar-
+A04KD,A04MA,Thyme and similar-
+A04KF,A04MA,Tarragon and similar-
+A04KG,A015F,Rapeseeds and similar-
+A04KH,A000L,Buckwheat and other pseudo-cereals and similar-
+A04KK,A03HQ,"Teas leaves, dry and/or fermented, and similar"
+A04KL,A03JB,Jasmine infusion flowers and similar-
+A04KM,A03JK,Rooibos and similar-
+A04KN,A017X,Celery seed and similar-
+A04KS,A0ETP,Cereal and cereal-like flours
+A04KT,A04KS,Cereal and cereal-like flours not separately listed
+A04KZ,A0DRD,Unleavened or flat bread and similar
+A04LC,A007E,Pasta wholemeal
+A04LF,A007D,Pasta-like products
+A04LJ,A0ETP,Cereal rolled grains
+A04LL,A0ETP,Popped cereals
+A04LX,A00VA,Micro-phyte
+A04LZ,A0EZM,Aromatic flowers
+A04MA,A0EZM,Aromatic herbs
+A04MB,A00ZA,Processed tomato products
+A04MN,A0EZP,Fruit / vegetable spreads and similar
+A04MP,A022L,Mammals or birds dried meat
+A04MQ,A0EZS,Animal offal and other slaughtering products
+A04ND,A0EYM,Processed whole meat products
+A04NS,A0C68,Other desserts spoonable
+A04PD,A0C68,Water-based sweet desserts
+A04PE,,Confectionery including chocolate
+A04PJ,A037T,Fats and oils from terrestrial animals
+A04PK,A038R,Milk fat from other animals
+A04PL,A038M,Other fish oil
+A04PQ,A0BX9,Vegetable juices
+A04PV,A03DK,Unbottled water
+A04PX,A03DK,Bottled water
+A04QG,A03PD,Unsweetened flavoured spirits
+A04QN,A042N,Condiments (including table-top formats)
+A04QQ,A046L,Home-preparation aids
+A04QY,A0ETP,Cereal flakes and similar
+A04RA,A00RR,Kohlrabies and similar-
+A04RK,A0EZN,Fruit used as fruit
+A04RN,A026X,Miscellaneous freshwater fishes
+A04RP,A028E,Miscellaneous diadromous fishes
+A04RS,A029R,Marine fishes not identified
+A04SD,A039B,Blended fat and oils
+A05QH,A023H,Porchetta
+A05QQ,A048Z,Sourdough starter
+A065H,A0BXZ,Baked milk and similar
+A065N,A0BY1,Barley groats
+A065R,A02RB,Halloumi
+A065Z,A0BXZ,Dairy snacks
+A06HL,A0EZX,Snacks other than chips and similar
+A07XJ,,Garden vegetables and primary derivatives thereof
+A07Y0,A0F9X,Swordfish
+A07Y1,A02DX,Bullet tuna
+A0B9G,A023P,"Corned beef, cooked"
+A0B9H,A0EZD,Fish sauce
+A0B9J,A041K,Soups (dry mixture uncooked)
+A0B9K,A0B9J,"Fruit soup, dry"
+A0B9L,A0B9J,"Dairy/egg soup, dry"
+A0B9M,A0B9J,"Grains soup, dry"
+A0B9N,A0B9J,"Fish soup, dry"
+A0B9P,A0B9J,"Meat and vegetable soup, dry"
+A0B9Q,A0B9J,"Meat/poultry soup, dry"
+A0B9R,A0B9J,"Mixed vegetables soup, dry"
+A0B9S,A0B9J,"Mushroom soup, dry"
+A0B9T,A0B9J,"Legume (beans) soup, dry"
+A0B9V,A0B9J,"Potato soup, dry"
+A0B9X,A0B9J,"Tomato soup, dry"
+A0B9Y,A0B9J,"Onion soup, dry"
+A0BA2,A040M,"Rice based dishes dry, uncooked"
+A0BA7,A0BYQ,Food simulants
+A0BA8,A0BA7,Ethanol 10 % (v/v) (Food Simulant A)
+A0BA9,A0BA7,"Poly(2,6-diphenyl-p-phenylene oxide), particle size 60-80 mesh, pore size 200 nm (Food Simulant E)"
+A0BAA,A0BA7,Vegetable oil (Food Simulant D2)
+A0BAB,A0BA7,Ethanol 95% (v/v)
+A0BAC,A0BA7,Ethanol 50% (v/v) (Food Simulant D1)
+A0BAD,A0BA7,Ethanol 20% (v/v) (Food Simulant C)
+A0BAE,A0BA7,Distilled water or water of equivalent quality
+A0BAF,A0BA7,Acetic acid 3% (w/v) (Food Simulant B)
+A0BAH,A011Z,Azuki beans (without pods)
+A0BAJ,A012B,Field bean (fresh seeds)
+A0BAK,A012B,Navy bean (fresh seeds)
+A0BAL,A012B,Kidney bean (fresh seeds)
+A0BAM,A012B,Flageolet (fresh seeds)
+A0BAN,A011Z,Rice beans (without pods)
+A0BAP,A011Z,Black gram (fresh seeds)
+A0BAQ,A011Z,Mung beans (without pods)
+A0BAR,A012J,Marrowfat pea (fresh seeds)
+A0BAS,A011Z,Tepary bean (fresh seeds)
+A0BAT,A011Z,Mat bean (fresh seeds)
+A0BAV,A012G,Chickpeas (without pods)
+A0BAX,A012G,Chickling vetches (without pods)
+A0BAY,A011Z,Vetches (without pods)
+A0BAZ,A011Z,Lablab beans (without pods)
+A0BB0,A04HC,Horse gram (fresh seeds)
+A0BB1,A04HC,Kersting's groundnut (fresh seeds)
+A0BB2,A0BY0,Sandwich bread (hamburger roll-type)
+A0BB6,A0D7B,Aloe leaf gel (pulp)
+A0BB7,A0CXN,Blue Agave heart
+A0BB9,,Feed
+A0BJZ,A000Y,Canary grass grain
+A0BKL,A0CGG,Perilla seeds
+A0BN3,A0EZC,Hydrolysed animal proteins
+A0BSK,A0DPT,Dextrin
+A0BSL,A0DPT,Maltodextrin
+A0BSM,A0DPT,Polydextrose
+A0BX1,A0EZV,Bakery products
+A0BX9,A0EZP,Fruit / vegetable juices and nectars
+A0BXC,A03TD,Dairy imitates
+A0BXT,A0EZS,Processed or preserved meat
+A0BXX,,Isolated purified ingredients (including mineral or synthetic)
+A0BXY,A0BXX,Microbiological or enzymatic ingredients
+A0BXZ,,Milk and milk products (dairy)
+A0BY0,A0DRD,Leavened bread and similar
+A0BY1,A0ETP,Groats
+A0BY3,A0EZN,Processed or preserved fruits
+A0BY4,A0BX9,Fruit juices (100% from named source)
+A0BY5,A0EZS,Animal mechanically separated meat (MSM)
+A0BY6,A0BXX,Sugars and similar
+A0BY8,A0EZP,Liquid or gel separated from plant RPCs
+A0BY9,A0EZG,Processed or preserved legumes
+A0BYA,A0F0K,"Derivatives of coffee, cocoa, tea, herbal infusion materials and similar RPCs"
+A0BYQ,,Non-food matrices
+A0BYR,A00AE,Wafers
+A0BYS,A011L,Potato crisps from potato slices
+A0BYT,A011L,Potato crisps from dough
+A0BYV,A011N,French fries from cut potato
+A0BYX,A011N,French fries from dough
+A0BZ4,A0EZQ,Processed or preserved seafood
+A0BZ5,A0BZ4,Canned seafood
+A0BZ7,A043F,"Stock cubes or granulate, meat"
+A0BZ8,A041S,"Mixed vegetables soup, clear"
+A0BZ9,A041S,"Mixed vegetables soup, with puree or pieces"
+A0BZA,A041T,"Meat soup, with pieces"
+A0BZB,A041T,"Meat soup, clear"
+A0BZC,A041V,"Meat and vegetable soup, with puree or pieces"
+A0BZD,A041V,"Meat and vegetable soup, clear"
+A0BZE,A03QX,"Simple cereals for infants or children, reconstituted"
+A0BZF,A03QX,Cereals with an added high protein food reconstituted
+A0C0T,A0EZC,Hydrolysed vegetable proteins
+A0C0Z,A04KS,"Maize, milled"
+A0C5Y,A0BYQ,Environment
+A0C5Z,A0BYQ,Food contact materials
+A0C60,A0BYQ,Non-food animal-related matrices
+A0C68,A03VA,Spoonable desserts and ice creams (generic)
+A0C69,A0BXZ,Fermented milk products
+A0C6A,A0BYA,Coffee ingredients (RPC derivatives)
+A0C6B,A0BYA,Cocoa ingredients (RPC derivatives)
+A0C6D,A0F0K,Hot drinks and infusions composite ingredients
+A0C6H,A03VD,Potato puree
+A0C6J,A0C6H,Potato puree from flakes or powder
+A0C6K,A0C6H,Potato puree from potatoes
+A0C6L,A00AP,Rotation cooked layered cakes
+A0C6M,A0C6L,Baumkuchen and similar
+A0C6P,A0EQS,Chocolate spread
+A0C75,A0F2H,Salmons
+A0C76,A029S,Threadfins
+A0CDN,A041L,Mixed soups
+A0CDP,A040N,"Pasta, filled, cooked"
+A0CDQ,A040N,"Pasta, plain (not stuffed), cooked"
+A0CEN,A03YY,Savoury pies and tarts
+A0CEQ,A012J,Field (maple) pea (fresh seeds)
+A0CEZ,A01BX,Buddha's hands
+A0CFB,A01CX,Sweeties
+A0CFC,A01EX,Azaroles and similar-
+A0CFD,A01CP,Bergamots
+A0CFE,A0DYP,Apricot kernels
+A0CFF,A014C,Hazelnuts and similar-
+A0CFG,A0CFF,Filberts
+A0CFK,A01EF,Tayberries
+A0CFL,A01EN,Arctic brambles
+A0CFM,A01EN,Nectar raspberries
+A0CFN,A01FQ,"Gooseberries (green, red and yellow)"
+A0CFP,A04JJ,Jostaberries
+A0CFQ,A04JJ,Worcesterberries
+A0CFR,A01FR,Rose hips
+A0CFS,A04JJ,Haskaps
+A0CFT,A0DVE,Kiwiberries
+A0CFV,A01GD,Rowan berries
+A0CFX,A01GD,Sorb berries
+A0CFY,A04JJ,Serviceberries
+A0CFZ,A04JM,Saskatoons
+A0CGA,A0DRT,Nagami kumquats
+A0CGB,A0DQE,Langsats
+A0CGC,A04JP,Salaks
+A0CGD,A01LN,Guavas
+A0CGE,A0DQT,Red pitayas
+A0CGF,A015F,Pumpkin seeds and similar-
+A0CGG,A015F,Borage seeds and similar-
+A0CGH,A0CGG,Purple viper's bugloss seeds
+A0CGJ,A0CGG,Corn gromwell seeds
+A0CGK,A000Y,Black fonio grain
+A0CGL,A001C,African rice grain
+A0CGM,A001C,Hybrid Nerica®
+A0CGN,A0D1Y,Noni infusion material
+A0CGP,A0CGQ,Culantro seed
+A0CGQ,A017X,Coriander seeds and similar-
+A0CGR,A018Q,Sichuan pepper fruit and similar-
+A0CGS,A018Q,Caraway fruit and similar-
+A0CGT,A018Q,Cardamom fruit and similar-
+A0CGV,A018Q,Vanilla and similar-
+A0CGX,A019Z,Ginger roots and similar-
+A0CGY,A019Z,Horseradish roots spice and similar-
+A0CGZ,A019Z,Turmeric roots and similar-
+A0CHA,A01AK,Capers buds and similar-
+A0CHB,A0CGR,Japanese pepper fruit
+A0CHC,A0CGR,Uzazi fruit
+A0CHE,A0CGV,Tahiti vanilla
+A0CHF,A0CGV,West Indian vanilla
+A0CHG,A0CGZ,Zedoary roots
+A0CHH,A0CGX,Wasabi roots
+A0CHJ,A0CHA,Myoga
+A0CHT,A004V,Crisp bread
+A0CJA,A0BY3,Fruit in alcohol or spirits
+A0CRN,A02QF,Cheese curd
+A0CSA,A03PD,Spirits from fruit
+A0CSB,A0CSA,Spirits made from fruits other than stone fruits
+A0CSC,A03PD,Spirits not from fruit
+A0CSK,A008G,Pre-mixes (dry) for baked products
+A0CSL,A0CSK,Bread pre-mixes (dry)
+A0CSM,A0CSK,Cake pre-mixes (dry)
+A0CSN,A0CSK,Pancake pre-mixes (dry)
+A0CSR,A04KB,Culantro leaves
+A0CTY,A02LK,Other edible snails not belonging to the genus Helix
+A0CVA,A0EZT,Earthworms (including species only consumed outside EU)
+A0CVB,A041L,Gazpacho and similar
+A0CVC,A02KR,Other frog meat from frogs not belonging to the genus Rana
+A0CVD,A02KQ,Other Amphibians and Reptiles
+A0CVE,A02KR,Frog meat (Rana genus)
+A0CVF,A0EVH,Other edible apiculture products
+A0CVG,A0EVH,Royal jelly
+A0CVH,A0EVH,Pollen (residues of vegetal pollens)
+A0CVL,A031L,Eggs from other not listed eggs producer birds
+A0CVM,A031L,Nandu eggs
+A0CVN,A031L,Emu eggs
+A0CVP,A031K,Japanese quail eggs
+A0CVQ,A031K,Common quail eggs
+A0CVR,A04HN,Reindeer milk
+A0CVS,A04HN,Elk milk
+A0CVT,A04HN,Dromedary milk
+A0CVV,A02HH,Mouflon (farmed) milk
+A0CVX,A04HG,Zebu milk
+A0CVY,A04HG,Yak (domestic) milk
+A0CVZ,A04HG,Gayal milk
+A0CXA,A04HG,European buffalo milk
+A0CXB,A04HG,Banteng milk
+A0CXC,A04HG,American buffalo milk
+A0CXD,A04HB,Other not listed sugar plants
+A0CXE,A0CXG,Canary date palm (trunk sap)
+A0CXF,A0CXG,Chilean coco palm (trunk sap)
+A0CXG,A04HB,Palms (trunk sap)
+A0CXH,A04HB,Manna ashes (trunk sap)
+A0CXJ,A04HB,Birches (trunk sap)
+A0CXK,A0CXM,Yacon roots
+A0CXL,A0CXM,Common polypody roots
+A0CXM,A0ETE,Chicory roots and similar-
+A0CXN,A0CXP,Agave leaves
+A0CXP,A0ESQ,Sugar canes and similar-
+A0CXQ,A0ETE,Sugar beet roots and similar-
+A0CXR,A01AT,Mace aril and similar-
+A0CXS,A01AQ,Saffron and similar-
+A0CXT,A019Q,Dwarf nasturtium pods
+A0CXV,A019Q,Garden nasturtium pods
+A0CXX,A01AP,Saigon cinnamon buds
+A0CXY,A01AP,Chinese cassia buds
+A0CXZ,A01AP,Batavia cinnamon buds
+A0CYA,A01AK,Cloves buds and similar-
+A0CYB,A0CGZ,Temulawak roots
+A0CYC,A0CGX,East Indian galangal
+A0CYD,A0CGX,Fingerrot roots
+A0CYE,A019Z,Liquorice roots and similar-
+A0CYF,A019X,Saigon cinnamon bark
+A0CYG,A019X,Chinese cassia bark
+A0CYH,A019X,Batavia cinnamon bark
+A0CYJ,A018Q,Tamarind and similar-
+A0CYK,A018Y,Sumac fruit
+A0CYL,A018Q,Juniper berry and similar-
+A0CYM,A0CGT,Marjoram fruit
+A0CYP,A018Q,Allspice fruit and similar-
+A0CYS,A017X,Nutmeg seed and similar-
+A0CYT,A017X,Fenugreek seed and similar-
+A0CYV,A018G,Sweet fennel seed
+A0CYX,A018G,Bitter fennel seed
+A0CYY,A017X,Fennel seed and similar-
+A0CYZ,A017X,Dill seed and similar-
+A0CZA,A017X,Cumin seed and similar-
+A0CZD,A0CZE,Black caraway seed
+A0CZE,A017X,Black caraway seed and similar-
+A0CZF,A017X,Anise seed and similar-
+A0CZH,A0CZJ,Jengkols
+A0CZJ,A0ETK,Carobs and similar-
+A0CZK,A03HL,Bitter cola nuts
+A0CZL,A03HL,Abata cola nuts
+A0CZM,A04JB,Cocoa beans and similar-
+A0CZN,A03JY,Other herbal infusion materials from any other parts of the plant
+A0CZP,A03JY,Witch hazel (infusion bark)
+A0CZQ,A03JY,Wild angelica (infusion fruits)
+A0CZR,A03JY,Sour cherry (infusion stems)
+A0CZS,A03JY,Soap-bark tree (infusion bark)
+A0CZT,A03JY,"Red sandalwood (infusion bark, wood)"
+A0CZV,A03JY,"Quassia (infusion bark, wood)"
+A0CZX,A03JY,Purging cassia (infusion fruits)
+A0CZY,A03JY,Parsley (infusion fruits)
+A0CZZ,A03JY,"Lignum vitae (infusion bark, wood)"
+A0D0A,A03JY,Lapacho (infusion bark)
+A0D0B,A03JY,"Juniper (infusion bark, wood, shoots)"
+A0D0C,A03JY,"Horse-chestnut (infusion seeds, bark)"
+A0D0D,A03JY,Hibiscus (infusion seeds)
+A0D0E,A03JY,Fragrant sumac (infusion bark)
+A0D0F,A03JY,Fleawort (infusion seeds)
+A0D0G,A03JY,Fir (infusion shoots)
+A0D0H,A03JY,Dwarf mountain pine (infusion shoots)
+A0D0J,A03JY,Condurango (infusion bark)
+A0D0K,A03JY,Cocoa (infusion husks)
+A0D0L,A0D0N,Red cinchona (infusion bark)
+A0D0M,A0D0N,Chinabark (infusion bark)
+A0D0N,A03JY,China (infusion bark)
+A0D0P,A03JY,Cherries (sweet) (infusion stems)
+A0D0Q,A03JY,Chamomile (infusion seeds)
+A0D0R,A03JY,"Blond psyllium (infusion seeds, husks)"
+A0D0S,A0D0X,Siberian ginseng infusion roots
+A0D0T,A03JV,American ginseng infusion roots
+A0D0V,A03JV,Asian ginseng infusion roots
+A0D0X,A03JS,Ginseng and similar-
+A0D0Z,A0D1X,Tormentil infusion roots
+A0D1A,A0D1X,Seneca snakeroot infusion roots
+A0D1B,A0D1X,Sarsaparilla infusion roots
+A0D1C,A0D1X,Rhatany infusion roots
+A0D1D,A0D1X,Pimpernel infusion roots
+A0D1E,A0D1X,Mexican valerian infusion roots
+A0D1F,A0D1X,Marshmallow infusion roots
+A0D1G,A0D1X,Herb bennet infusion roots
+A0D1H,A0D1X,Golden root infusion roots
+A0D1J,A0D1X,Fragrant sumac infusion roots
+A0D1L,A0D1P,Purple echinacea infusion roots
+A0D1M,A0D1P,Pale echinacea infusion roots
+A0D1N,A0D1P,Narrow-leaf echinacea infusion roots
+A0D1P,A0D1X,Echinacea infusion roots
+A0D1Q,A0D1X,Cowslip infusion roots
+A0D1R,A0D1X,Couch grass infusion roots
+A0D1T,A03JY,Sweet corn (stigmas styles)
+A0D1V,A0D1X,Blue flag infusion roots
+A0D1X,A03JS,Valerian infusion roots and similar-
+A0D1Y,A03JK,Mate and similar-
+A0D1Z,A0D2D,Vlei tea
+A0D2A,A0D2D,Heidelberg tea
+A0D2B,A0D2D,Mountain tea
+A0D2C,A0D2D,Common honeybush tea
+A0D2D,A04KM,Honeybush
+A0D2F,A0D7B,Yellow bedstraw infusion leaves
+A0D2G,A0D7B,Yarrow infusion leaves
+A0D2H,A0D7B,Wood betony infusion leaves
+A0D2J,A0D7B,Witch hazel infusion leaves
+A0D2K,A0D7B,Willow herb infusion leaves
+A0D2L,A0D7B,Wild strawberry infusion leaves
+A0D2M,A0D7B,Wild angelica infusion leaves
+A0D2N,A0D7B,White deadnettle infusion leaves
+A0D2P,A0D2R,Common walnut infusion leaves
+A0D2Q,A0D2R,Eastern black walnut infusion leaves
+A0D2R,A0D7B,Walnut infusion leaves
+A0D2S,A0D7B,Toadflax infusion leaves
+A0D2T,A0D7B,Tea tree infusion leaves
+A0D2Y,A0D7B,Sweet trefoil infusion leaves
+A0D2Z,A0D7B,Sweet orange infusion leaves
+A0D3A,A0D7B,Sweet blackberry infusion leaves
+A0D3B,A0D7B,St. John´s Wort infusion leaves
+A0D3C,A00YY,Southernwood infusion leaves
+A0D3D,A0D7B,Smooth rupturewort infusion leaves
+A0D3E,A0D7B,Silverweed infusion leaves
+A0D3F,A0D7B,Shepherd’s purse infusion leaves
+A0D3G,A00YY,Roman wormwood infusion leaves
+A0D3H,A0D7B,Rock rose infusion leaves
+A0D3J,A0D7B,Ribwort plantain infusion leaves
+A0D3K,A0D7B,Red clover infusion leaves
+A0D3L,A0D7B,Raspberry (red and yellow) infusion leaves
+A0D3M,A0D7B,Plantain infusion leaves
+A0D3N,A0D7B,Passion flower infusion leaves
+A0D3P,A0D7B,Papaya infusion leaves
+A0D3Q,A0D7B,Olive infusion leaves
+A0D3R,A0D7B,Oat infusion leaves
+A0D3S,A0D7B,Norway spruce infusion leaves
+A0D3T,A0D7B,Mullein infusion leaves
+A0D3V,A0D3Y,Black mulberry infusion leaves
+A0D3X,A0D3Y,White mulberry infusion leaves
+A0D3Y,A0D7B,Mulberry (black and white) infusion leaves
+A0D3Z,A00YY,Mugwort infusion leaves
+A0D4A,A0D7B,Moldavian dragonhead infusion leaves
+A0D4B,A0D7B,Mistletoe infusion leaves
+A0D4C,A0D7B,Meadowsweet infusion leaves
+A0D4D,A0D7B,Marshmallow infusion leaves
+A0D4E,A0D7B,Mallow infusion leaves
+A0D4F,A0D4J,Silver linden infusion leaves
+A0D4G,A0D4J,Big-leaf linden infusion leaves
+A0D4H,A0D4J,Small-leaf linden infusion leaves
+A0D4J,A0D7B,Lime infusion leaves
+A0D4K,A0D7B,Lemon myrtle infusion leaves
+A0D4L,A0D7B,Ladies mantle infusion leaves
+A0D4M,A0D7B,Knotgrass infusion leaves
+A0D4N,A0D7B,Jiaogulan infusion leaves
+A0D4P,A0D7B,Ironwort infusion leaves
+A0D4Q,A0D7B,Horse-chestnut infusion leaves
+A0D4R,A0D7B,Horehound infusion leaves
+A0D4S,A0D7B,Holy thistle infusion leaves
+A0D4T,A0D7B,Herb bennet infusion leaves
+A0D4V,A0D4Y,Ruderalis hemp infusion leaves
+A0D4X,A0D4Y,Common hemp infusion leaves
+A0D4Y,A0D7B,Hemp infusion leaves
+A0D4Z,A0D7B,Heather infusion leaves
+A0D5A,A0D7B,Hearts ease infusion leaves
+A0D5B,A0D7B,Hazelnut infusion leaves
+A0D5C,A0D7B,Hawthorn infusion leaves
+A0D5D,A0D7B,Hairy rupturewort infusion leaves
+A0D5E,A0D7B,Gymnema infusion leaves
+A0D5F,A0D7B,Ground ivy infusion leaves
+A0D5G,A0D7B,Goldenrod infusion leaves
+A0D5H,A0D7B,Golden root infusion leaves
+A0D5J,A0D7B,Goat´s rue infusion leaves
+A0D5K,A0D7B,Fumitory infusion leaves
+A0D5L,A0D7B,Field horsetail infusion leaves
+A0D5M,A0D7B,Eyebright infusion leaves
+A0D5N,A0D7B,Eucalyptus infusion leaves
+A0D5P,A0D7B,Elder infusion leaves
+A0D5Q,A0D5T,Purple echinacea infusion leaves
+A0D5R,A0D5T,Pale echinacea infusion leaves
+A0D5S,A0D5T,Narrow-leaf echinacea infusion leaves
+A0D5T,A0D7B,Echinacea infusion leaves
+A0D5V,A0D7B,Downy hemp nettle infusion leaves
+A0D5X,A0D7B,Damiana infusion leaves
+A0D5Y,A0D6A,Redcurrant infusion leaves
+A0D5Z,A0D6A,Blackcurrant infusion leaves
+A0D6A,A0D7B,"Currant (black, red and white) infusion leaves"
+A0D6B,A0D7B,Cowberry infusion leaves
+A0D6C,A0D7B,Cornflower infusion leaves
+A0D6D,A0D7B,Common vervain infusion leaves
+A0D6E,A0D7B,Common speedwell infusion leaves
+A0D6F,A0D7B,Clubmoss infusion leaves
+A0D6G,A0D7B,Clary sage infusion leaves
+A0D6H,A0D7B,Chiretta infusion leaves
+A0D6J,A0D7B,Centaury infusion leaves
+A0D6K,A0D7B,Catmint infusion leaves
+A0D6L,A0D7B,Buckwheat infusion leaves
+A0D6M,A0D7B,Buchu infusion leaves
+A0D6N,A0D7B,Boldo infusion leaves
+A0D6P,A0D7B,Blackberry infusion leaves
+A0D6Q,A0D7B,Bitter orange infusion leaves
+A0D6R,A0D7B,Birch infusion leaves
+A0D6S,A0D7B,Bilberry infusion leaves
+A0D6T,A0D7B,Bearberry infusion leaves
+A0D6V,A0D7B,Alpine ladies mantle infusion leaves
+A0D6Y,A0D7B,Alfalfa infusion leaves
+A0D6Z,A0D7B,Agrimony infusion leaves
+A0D7A,A00YY,Absinth infusion leaves
+A0D7B,A03JK,Strawberry infusion leaves and similar-
+A0D7C,A03JH,Silver linden infusion flowers
+A0D7D,A03JH,Big-leaf linden infusion flowers
+A0D7E,A03JH,Small-leaf linden infusion flowers
+A0D7F,A03JB,Lime infusion flowers and similar-
+A0D7G,A04KL,Arabian jasmine infusion flowers
+A0D7J,A0D9A,Ylang-ylang infusion flowers
+A0D7K,A0D9A,Yarrow infusion flowers
+A0D7L,A0D9A,White deadnettle infusion flowers
+A0D7M,A0D9A,Sweet violet infusion flowers
+A0D7N,A0D9A,Sweet olive infusion flowers
+A0D7P,A0D9A,Sunflower infusion flowers
+A0D7Q,A0D9A,St. John's wort infusion flowers
+A0D7R,A0D9A,Sandy everlasting infusion flowers
+A0D7S,A0D9A,Safflower infusion flowers
+A0D7T,A0D9A,Sacred lotus infusion flowers
+A0D7V,A0D9A,Red clover infusion flowers
+A0D7X,A0D9A,Peony infusion flowers
+A0D7Y,A0D9A,Orange infusion flowers
+A0D7Z,A0D9A,Mullein infusion flowers
+A0D8A,A0D9A,Meadow sweet infusion flowers
+A0D8B,A0D9A,Mallow infusion flowers
+A0D8D,A0D9A,Larkspur infusion flowers
+A0D8E,A0D9A,Horse-chestnut infusion flowers
+A0D8F,A0D9A,Hollyhock infusion flowers
+A0D8G,A0D9A,Heather infusion flowers
+A0D8H,A0D9A,Hawthorn infusion flowers
+A0D8J,A0D9A,Great mullein infusion flowers
+A0D8K,A0D9A,Field poppy infusion flowers
+A0D8L,A0D9A,Dyer’s broom infusion flowers
+A0D8M,A0D9A,Daisy infusion flowers
+A0D8N,A0D9A,Cowslip infusion flowers
+A0D8P,A0D9A,Cornflower infusion flowers
+A0D8Q,A0D9A,Clary sage infusion flowers
+A0D8R,A0D9A,Cinnamon infusion flowers
+A0D8S,A0D9A,Chrysanthemum infusion flowers
+A0D8T,A0D9A,Cat’s foot infusion flowers
+A0D8V,A0D9A,Black locust infusion flowers
+A0D8X,A0D9A,Bitter orange infusion flowers
+A0D8Y,A0D9A,Bee balm infusion flowers
+A0D8Z,A0D9A,Almond infusion flowers
+A0D9A,A03JB,Rose infusion flowers and similar-
+A0D9B,A03JB,Hibiscus infusion flowers and similar-
+A0D9C,A03JC,German chamomile
+A0D9D,A03JC,Common chamomile
+A0D9E,A03JB,Chamomile and similar-
+A0D9F,A03GK,Excelsa coffee beans
+A0D9G,A03GK,Robusta coffee beans
+A0D9H,A03GK,Arabian coffee beans
+A0D9J,A04JB,Coffee beans and similar-
+A0D9K,A001M,"Other species of genus Triticum, not elsewhere mentioned"
+A0D9M,A0D9Q,"Other species of genus Sorghum, not elsewhere mentioned"
+A0D9N,A0D9Q,Sudan grass grain
+A0D9P,A001L,Durra grain
+A0D9Q,A000L,Sorghum and similar-
+A0D9R,A000L,Rye and similar-
+A0D9S,A000S,Indian corn grain
+A0D9T,A000M,Prince of Wales-feather amaranth grain
+A0D9V,A000M,Red amaranth grains
+A0D9X,A000M,Foxtail amaranth grain
+A0D9Y,A000L,Barley and similar-
+A0D9Z,A016L,Kapok and similar-
+A0DAA,A016P,American oil palm fruits
+A0DAB,A016P,African oil palm fruits
+A0DAC,A016P,Maripa palm fruits
+A0DAD,A016L,Oil palms fruits and similar-
+A0DAE,A0DAL,Jojoba nuts
+A0DAF,A0DAL,Babassu palm nuts
+A0DAG,A0DAL,Argan nuts
+A0DAH,A016N,American oil palm kernels
+A0DAJ,A016N,African oil palm kernels
+A0DAK,A016N,Maripa palm kernels
+A0DAL,A016L,Oil palms kernels and similar-
+A0DAM,A016L,Olives for oil production and similar-
+A0DAN,A0DAP,Sea buckthorn seeds
+A0DAP,A015F,Castor beans and similar-
+A0DAQ,A016B,Ruderalis hemp seeds
+A0DAR,A016B,Common hemp seeds
+A0DAS,A015F,Hemp seeds and similar-
+A0DAV,A015F,Gold of pleasure seeds and similar-
+A0DAX,A0DAZ,Perennial honesty seeds
+A0DAY,A0DAZ,Annual honesty seeds
+A0DAZ,A0CGG,Honesty seeds
+A0DBA,A0CGG,Evening primrose seeds
+A0DBC,A0DBD,Milk thistle seeds
+A0DBD,A015F,Safflower seeds and similar-
+A0DBE,A0CGF,"Other seeds of species of familia Cucurbitaceae, not elsewhere mentioned"
+A0DBF,A0CGF,Watermelon seeds
+A0DBG,A015V,Common cotton seeds
+A0DBH,A015V,Pima cotton seeds
+A0DBJ,A015F,Cotton seeds and similar-
+A0DBK,A015S,White mustard seeds
+A0DBL,A015S,Black mustard seeds
+A0DBM,A015F,Soyabeans and similar-
+A0DBN,A04KG,Radish seeds
+A0DBP,A015F,Sunflower seeds and similar-
+A0DBQ,A015F,Sesame seeds and similar-
+A0DBR,A015F,Poppy seeds and similar-
+A0DBS,A015F,Peanuts and similar-
+A0DBT,A015F,Linseeds and similar-
+A0DBV,A013S,Andean lupin (dry)
+A0DBX,A013S,Yellow lupin (dry)
+A0DBY,A013S,Blue lupin (dry)
+A0DBZ,A013S,White lupin (dry)
+A0DCA,A012R,Lupins (dry) and similar-
+A0DCB,A0DCD,Moringa (dry)
+A0DCC,A0DCD,Asparagus peas (dry)
+A0DCD,A012R,Peas (dry) and similar-
+A0DCE,A012R,Lentils (dry) and similar-
+A0DCF,A012S,Yardlong beans (dry)
+A0DCG,A012S,Stink beans (dry)
+A0DCH,A012S,Soyabeans for consumption (dry)
+A0DCJ,A012S,Runner beans (dry)
+A0DCK,A012S,Monantha vetches (dry)
+A0DCL,A012S,Guar beans (dry)
+A0DCM,A012S,Ervils (dry)
+A0DCP,A00VA,Other algae
+A0DCQ,A00VP,Spirulina (platensis)
+A0DCR,A00VP,Spirulina (maxima)
+A0DCS,A0DCV,Other mosses and lichens
+A0DCT,A0DCV,Icelandic mosses
+A0DCV,A0ETF,Mosses and lichens
+A0DCX,A00TJ,"Other species of genus Tuber, not elsewhere mentioned"
+A0DCY,A00TD,Other wild fungi
+A0DCZ,A00TJ,Summer truffles
+A0DDA,A00TD,Scotch bonnet mushrooms
+A0DDB,A00TD,Saint George's mushrooms
+A0DDC,A00TJ,Piemont white truffles
+A0DDD,A00TJ,Périgord black truffles
+A0DDE,A00TD,Horns of plenty
+A0DDF,A00TD,Hedgehog mushrooms
+A0DDG,A0DDN,"Other species of genus Pleurotus, not elsewhere mentioned"
+A0DDH,A00TP,Other cultivated fungi
+A0DDJ,A00TP,Wood blewits
+A0DDK,A00TP,Snow mushrooms
+A0DDL,A00TP,Shimeji
+A0DDM,A00TP,Pom-pom blancs
+A0DDN,A00TP,Pleurotus
+A0DDP,A00TP,Nameko
+A0DDQ,A00TP,Jew's ears
+A0DDR,A00TP,Horse mushrooms
+A0DDS,A00TP,Fusarium venenatum
+A0DDT,A00TP,Enokitake
+A0DDV,A00TP,Corn smuts
+A0DDX,A00SC,Cabbage palm heart
+A0DDY,A00SC,Assai palm hearts
+A0DDZ,A00SC,Devil rattan hearts
+A0DEA,A00SC,Coconut palm hearts
+A0DEB,A00SC,Peach palm hearts
+A0DEC,A00RR,Palm hearts and similar-
+A0DED,A00RV,Moso Bamboo
+A0DEE,A0DEF,European bamboo
+A0DEF,A00RR,Bamboo shoots and similar-
+A0DEG,A00RR,Rhubarbs and similar-
+A0DEH,A00RR,Leeks and similar-
+A0DEJ,A0DEM,Banana flowers - paradisiaca cultivars
+A0DEK,A0DEM,Banana flowers - balbisiana cultivars
+A0DEL,A0DEM,Banana flowers - acuminata cultivars
+A0DEM,A0DEN,Banana flowers
+A0DEN,A00RR,Globe artichokes and similar-
+A0DEP,A00RR,Florence fennels and similar-
+A0DEQ,A00RR,Celeries and similar-
+A0DER,A0DES,Borage stems
+A0DES,A00RR,Cardoons and similar-
+A0DET,A0DEV,Hop sprouts
+A0DEV,A00RR,Asparagus and similar-
+A0DEX,A012N,Andean lupin (without pods)
+A0DEY,A012N,Yellow lupin (without pods)
+A0DEZ,A012N,Blue lupin (without pods)
+A0DFA,A012N,White lupin (without pods)
+A0DFB,A00PB,Lentils and similar-
+A0DFC,A012G,Moringa (without pods)
+A0DFD,A012G,Asparagus peas (without pods)
+A0DFE,A00PX,Moringa (with pods)
+A0DFF,A00PX,Chickling vetches (with pods)
+A0DFG,A00PX,Asparagus peas (with pods)
+A0DFH,A011Z,Yardlong beans (without pods)
+A0DFJ,A011Z,Stink beans (without pods)
+A0DFK,A011Z,Runner beans (without pods)
+A0DFL,A011Z,Monantha vetches (without pods)
+A0DFM,A011Z,Guar beans (without pods)
+A0DFN,A011Z,Ervils (without pods)
+A0DFP,A00PC,Vetches (with pods)
+A0DFQ,A00PC,Stink beans (with pods)
+A0DFR,A00PC,Soyabeans (with pods)
+A0DFS,A00PC,Monantha vetches (with pods)
+A0DFT,A00PC,Ervils (with pods)
+A0DFV,A00PC,Azuki beans (with pods)
+A0DFX,A04KF,Stevia
+A0DFY,A04KF,Russian tarragon
+A0DFZ,A04KF,Other urtica species
+A0DGA,A04KF,Mexican oregano
+A0DGB,A04KF,Aztec sweet herb
+A0DGC,A0DGE,Wild betel leaves
+A0DGD,A0DGE,Siamese cassia
+A0DGE,A04MA,Laurel and similar-
+A0DGF,A0ESZ,Other edible flowers
+A0DGG,A0ESV,Rice paddy herb
+A0DGH,A04LZ,Pot marigold (edible flowers)
+A0DGJ,A00YD,Dwarf nasturtium
+A0DGK,A00YD,Garden nasturtium
+A0DGL,A00XT,Other marigold flowers
+A0DGM,A00XT,Signet marigold
+A0DGN,A00XT,Dwarf marigold
+A0DGP,A0ESV,Lizard tail
+A0DGQ,A0ESV,Lesser calamint
+A0DGR,A0ESZ,Courgette (edible flowers)
+A0DGS,A0ESV,Asiatic pennywort
+A0DGT,A00XZ,"Other species and hybrids of genus Mentha, not elsewhere mentioned"
+A0DGV,A00XZ,Water mint
+A0DGX,A00XZ,Gingermint
+A0DGY,A00XZ,Corsican mint
+A0DGZ,A00XZ,Bergamot mint
+A0DHA,A00XZ,Apple mint
+A0DHB,A0ESV,Thai basil
+A0DHC,A0ESV,Lemon basil
+A0DHD,A0ESV,Holy basil
+A0DHE,A0ESV,Hoary basil
+A0DHF,A0ESV,Greek bush basil
+A0DHG,A04KD,Syrian oregano
+A0DHH,A04KD,Summer savory
+A0DHJ,A04KD,Mastic thyme
+A0DHK,A04KD,Lemon thyme
+A0DHL,A04KD,Lemon savory
+A0DHM,A04KD,Cretan oregano
+A0DHN,A04KD,Creeping thyme
+A0DHP,A0DHQ,Santolina
+A0DHQ,A04MA,Rosemary and similar-
+A0DHR,A0DHX,"Other species and hybrids of genus Salvia, not elsewhere mentioned"
+A0DHS,A0DHX,Jamé's sage
+A0DHT,A0DHX,Greek sage
+A0DHV,A0DHX,Curry herb
+A0DHX,A04MA,Sage and similar-
+A0DHY,A0DHZ,Root parsley leaves
+A0DHZ,A04MA,Parsley and similar-
+A0DJA,A00YL,Bloodwort dock
+A0DJB,A00YL,Water dock
+A0DJC,A00YL,Maori dock
+A0DJD,A04KB,Salad burnet
+A0DJE,A04KB,Pimpernel
+A0DJF,A04KB,Fenugreek leaves
+A0DJG,A04KB,Caraway leaves
+A0DJH,A00XC,Ramson
+A0DJJ,A04MA,Chervil and similar-
+A0DJK,A0DJL,Dandelion leaves (forced)
+A0DJL,A00KR,Witloofs and similar-
+A0DJM,A00NC,Water mimosas
+A0DJN,A00NC,Water clovers
+A0DJP,A0DJQ,Climbing wattle
+A0DJQ,A00KR,Grape leaves and similar species
+A0DJR,A0DJT,Swiss chards
+A0DJS,A0DJT,Beetroot leaves
+A0DJT,A00MG,Chards and similar-
+A0DJV,A00MN,Sea lavanders
+A0DJX,A00MN,Sea asters
+A0DJY,A00MN,Rock samphires
+A0DJZ,A00MH,Garland chrysanthemums leaves
+A0DKA,A00MH,Black eyed peas leaves
+A0DKB,A00MH,Bitterleaves
+A0DKC,A00MH,Bitterblad leaves
+A0DKD,A00ML,Green amaranth leaves
+A0DKE,A00ML,Chinese amaranth leaves
+A0DKF,A00ML,Spleen amaranth leaves
+A0DKG,A00ML,Red amaranth leaves
+A0DKH,A00ML,Purple amaranth leaves
+A0DKJ,A00MA,Other species harvested at baby leaf stage
+A0DKK,A00MA,Baby leaf spinaches
+A0DKL,A00MA,Baby leaf escaroles
+A0DKM,A00MA,Baby leaf lettuces
+A0DKN,A00MA,Baby leaf chards
+A0DKP,A00KR,Red mustard leaves and similar-
+A0DKQ,A00KR,Land cresses and similar-
+A0DKR,A00SF,Roman rocket sprouts
+A0DKS,A00SF,Ginger shoots
+A0DKT,A00SF,Daikon sprouts
+A0DKV,A00SF,Broccoli sprouts
+A0DKX,A00SF,Chinese chives sprouts
+A0DLA,A00LD,Puntarelle
+A0DLB,A00KR,Lettuces and similar-
+A0DLC,A00KR,Lamb's lettuces and similar-
+A0DLD,A00GL,Rape kales
+A0DLE,A00GL,Jersey kales
+A0DLF,A00GF,Chinese flat cabbages
+A0DLG,A00FT,Brussels sprouts and similar-
+A0DLJ,A0C6A,Liquid coffee concentrate
+A0DLK,A00FR,Romanesco cauliflowers
+A0DLL,A00FL,Cauliflowers and similar-
+A0DLM,A00FN,Calabrese
+A0DLN,A00KP,Baby corn
+A0DLP,A00HN,Sweet corn and similar-
+A0DLQ,A00KD,Watermelons and similar-
+A0DLR,A0DLV,Winter squashes
+A0DLT,A0DLV,Butternut squashes
+A0DLV,A00KD,Pumpkins and similar-
+A0DLX,A00JQ,Pointed gourds
+A0DLY,A00JQ,Ivy gourds
+A0DLZ,A0DMB,Dosakayi
+A0DMA,A0DMB,Armenian cucumbers
+A0DMB,A00JL,Cucumbers and similar-
+A0DMC,A00HP,Okra and similar-
+A0DMD,A00JC,Turkey berries
+A0DME,A00JC,Thorn apples
+A0DMF,A00JC,Ethiopian eggplants
+A0DMG,A00JC,Antroewas
+A0DMH,A00JB,Rocoto capsicum
+A0DMJ,A00JB,Tabasco capsicum
+A0DMK,A00JB,Chinese capsicum
+A0DML,A00JB,Capsicum baccatum
+A0DMM,A00JB,Capsicum annuum hot cultivars
+A0DMN,A00JG,Tomatillos
+A0DMP,A00HQ,Litchi tomatoes
+A0DMQ,A00JH,Chinese wolfberries
+A0DMR,A00JH,Wolfberries
+A0DMS,A00JG,Dwarf Cape gooseberries
+A0DMT,A00JG,Cape gooseberries
+A0DMV,A00JG,Alkekengi
+A0DMX,A00HQ,Tomatoes
+A0DMY,A00HH,Green onions
+A0DMZ,A0DNB,Persian shallots
+A0DNA,A0DNB,French grey shallots
+A0DNB,A00GX,Shallots and similar-
+A0DND,A00HC,Onion bulbs for fresh consumption
+A0DNE,A00GY,Twistedleaf garlic
+A0DNF,A0DNG,Tuberous-rooted mustards
+A0DNG,A00QF,Turnips and similar-
+A0DNH,A00QF,Swedes and similar-
+A0DNJ,A00QT,Small radishes
+A0DNK,A00QT,Maca roots
+A0DNM,A0DNP,Other urtica roots
+A0DNN,A0DNP,Comon nettle roots
+A0DNP,A0DNR,Nettle roots
+A0DNQ,A0DNR,Burnet saxifrage roots
+A0DNR,A00QF,Parsley roots and similar-
+A0DNS,A00QF,Parsnips and similar-
+A0DNV,A00QF,Jerusalem artichokes and similar-
+A0DNX,A04JZ,Dandelion roots
+A0DNY,A00QF,Celeriacs and similar-
+A0DNZ,A0DPB,Baby carrots
+A0DPA,A0DPB,Coloured carrots varieties
+A0DPB,A00QF,Carrots and similar-
+A0DPC,A00QF,Beetroots and similar-
+A0DPD,A0DPE,Lotus roots
+A0DPE,A00ZY,Arrowroots and similar-
+A0DPF,A04JY,American groundnuts tubers
+A0DPG,A04JY,Amazonian yam beans
+A0DPH,A00ZY,Sweet potatoes and similar-
+A0DPJ,A010B,Eddoe taros
+A0DPK,A010B,Dasheen taros
+A0DPL,A04JX,Blue taros
+A0DPM,A0DPP,Andigena
+A0DPN,A04JX,Konjac roots
+A0DPP,A00ZS,Potatoes and similar-
+A0DPQ,A01LA,Soursops and similar-
+A0DPR,A01LA,Durians and similar-
+A0DPS,A04JV,"Other species of genus Artocarpus, not elsewhere mentioned"
+A0DPT,A0BY6,Maltodextrins and similars
+A0DPV,A01LA,Pineapples and similar-
+A0DPX,A01LN,Parà guavas
+A0DPY,A01LN,Guayabillos
+A0DPZ,A01LN,Costarican guavas
+A0DQA,A01LN,Cattley guavas
+A0DQB,A01LN,Brazilian guavas
+A0DQC,A01LA,Granate apples and similar-
+A0DQD,A0DQE,Paw paws
+A0DQE,A01LA,Papayas and similar-
+A0DQF,A01LA,Mangoes and similar-
+A0DQG,A01LE,Plantains - paradisiaca cultivars
+A0DQH,A01LE,Plantains - balbisiana cultivars
+A0DQJ,A01LE,Plantains - acuminata cultivars
+A0DQK,A01LC,Common banana - paradisiaca cultivars
+A0DQL,A01LC,Cavendishes - balbisiana cultivars
+A0DQM,A01LC,Common banana - acuminata cultivars
+A0DQN,A0DQP,Avocados for oil production
+A0DQP,A01LA,Avocados and similar-
+A0DQQ,A01JS,Star apples and similar-
+A0DQR,A0DQT,Saguaro fruits
+A0DQS,A0DQT,Pitayas
+A0DQT,A01JS,Prickly pears and similar-
+A0DQV,A0DRB,Wingedstem passionflower fruits
+A0DQX,A0DRB,Monstera fruits
+A0DQY,A0DRB,Granadillas
+A0DQZ,A0DRB,Giant granadillas
+A0DRA,A0DRB,Banana passionfruits
+A0DRB,A01JS,Passionfruits and similar-
+A0DRC,A04JP,Marulas
+A0DRD,A004V,Bread
+A0DRE,A01JT,Golden kiwifruit
+A0DRF,A01JT,Fuzzy kiwifruit
+A0DRG,A01JS,Kiwi fruits and similar-
+A0DRH,A04JN,Water pears
+A0DRJ,A04JN,Water berries
+A0DRK,A04JN,Water apples
+A0DRL,A04JN,Camu camus
+A0DRM,A01HL,Purple mombins
+A0DRN,A01HL,Nonis
+A0DRP,A01HL,Maprangs
+A0DRQ,A01HL,Malayan mombins
+A0DRR,A01HJ,"Other species and hybrids of genus Fortunella, not elsewhere mentioned"
+A0DRS,A01HJ,Limequats
+A0DRT,A01HJ,Kumquats
+A0DRV,A01HH,Chinese white olives
+A0DRX,A01HH,Chinese black olives
+A0DRY,A01HE,Figs and similar-
+A0DRZ,A0DSB,Awara palm fruits
+A0DSA,A0DSB,Açaí berries
+A0DSB,A01HE,Dates and similar-
+A0DSC,A04JM,Silverberries
+A0DSD,A04JM,Riberries
+A0DSE,A04JM,Phalsa fruits
+A0DSF,A04JM,Midland hawberries
+A0DSG,A04JM,Guelder rose berries
+A0DSH,A04JM,Dwarf elderberries
+A0DSJ,A04JM,Che berries
+A0DSK,A04JM,Buffalo berries
+A0DSL,A04JM,Bayberries
+A0DSM,A01FS,Black mulberries
+A0DSN,A01FS,White mulberries
+A0DSQ,A0CFR,Rugosa rose
+A0DSR,A0CFR,Cinnamon rose
+A0DSS,A0CFR,Dog rose
+A0DSV,A01EX,Currants and similar-
+A0DSX,A04JK,Small cranberries
+A0DSY,A04JK,Partridge berries
+A0DSZ,A04JK,Muntries
+A0DTA,A01GC,Red crowberries
+A0DTB,A01GC,Black crowberries (common)
+A0DTC,A01GC,Black crowberries (tetraploid)
+A0DTD,A01GC,Purple crowberries
+A0DTE,A04JJ,"Other species and hybrids of genera Ribes and Vaccinium, not elsewhere mentioned"
+A0DTF,A04JJ,Ugniberries
+A0DTG,A04JJ,Salal
+A0DTH,A04JJ,Native currant
+A0DTJ,A04JJ,Myrtle berries
+A0DTK,A04JJ,Golden currant
+A0DTL,A04JJ,European barberries
+A0DTM,A0DTQ,Aronia berries (purple)
+A0DTN,A0DTQ,Aronia berries (black)
+A0DTP,A0DTQ,Aronia berries (red)
+A0DTQ,A04JJ,Aronia berries
+A0DTR,A01EY,Southern blueberry
+A0DTS,A01EN,Korean raspberries
+A0DTT,A01EN,Korean black raspberries
+A0DTX,A01EF,"Other species and hybrids of genus Rubus, not elsewhere mentioned"
+A0DTY,A01ED,Blackberries and similar-
+A0DVA,A0DVC,Muscadine grapes
+A0DVB,A0DVC,Amur river grapes
+A0DVC,A01DV,Wine grapes and similar-
+A0DVD,A0DVE,Schisandra berries
+A0DVE,A01DV,Table grapes and similar-
+A0DVF,A01GP,Prunus Nadia®
+A0DVG,A01GP,Plumcots
+A0DVH,A01GP,Klamath plums
+A0DVJ,A01GP,Beach plums
+A0DVK,A01GL,"Other hybrids of Persica vulgaris or Prunus persica, not elsewhere mentioned"
+A0DVL,A01GL,Flat peaches
+A0DVN,A01GG,Nanking cherries
+A0DVP,A01GG,Cornelian cherries
+A0DVQ,A01GG,Capulins
+A0DVR,A01GG,Black cherries
+A0DVS,A01GH,Sour cherries light red
+A0DVT,A0DVX,Nectacots
+A0DVV,A0DVX,Japanese apricots
+A0DVX,A01GE,Apricots and similar-
+A0DVY,A01DG,Loquats and similar-
+A0DVZ,A01DG,Medlars and similar-
+A0DXA,A0DXC,Japanese quinces
+A0DXB,A0DXC,Chinese quinces
+A0DXC,A01DG,Quinces and similar-
+A0DXD,A01DN,Ya pears
+A0DXE,A01DN,Wild pears
+A0DXF,A01DH,Tejocotes
+A0DXG,A014R,Common walnut
+A0DXH,A014R,Eastern black walnuts
+A0DXJ,A014C,Walnuts and similar-
+A0DXK,A014C,Pistachios and similar-
+A0DXL,A01BV,Other pine nut kernels
+A0DXM,A01BV,Bhutan pine nut kernels
+A0DXN,A01BV,Yunnan Pine nut kernels
+A0DXP,A01BV,Siberian dwarf pine nut kernels
+A0DXQ,A01BV,Siberian pine nut kernels
+A0DXR,A01BV,Korean pine nut kernels
+A0DXS,A01BV,Chilgoza pine nut kernels
+A0DXT,A01BV,Swiss pine nut kernels
+A0DXV,A01BV,Stone pine nut kernels
+A0DXX,A014C,Pecans and similar-
+A0DXY,A014M,Macadamia tetraphylla
+A0DXZ,A014M,Macadamia integrifolia
+A0DYA,A014C,Macadamias and similar-
+A0DYB,A0CFF,Acorns
+A0DYC,A0DYD,Areca nuts
+A0DYD,A014C,Coconuts and similar-
+A0DYE,A014J,Sweet Chestnut
+A0DYF,A014J,Chinese chestnut
+A0DYG,A014J,American chestnut
+A0DYH,A014J,Japanese chestnut
+A0DYJ,A014C,Chestnuts and similar-
+A0DYK,A014C,Cashew nuts and similar-
+A0DYL,A014C,Brazil nuts and similar-
+A0DYM,A0DYN,Canarium nuts (harveyi)
+A0DYN,A0DYP,Canarium nuts
+A0DYP,A014C,Almonds and similar-
+A0DYQ,A01CB,"Other hybrids of Citrus reticulata, not elsewhere mentioned"
+A0DYR,A0DYX,Tahiti limes
+A0DYS,A0DYX,Sweet limes
+A0DYT,A0DYX,Kaffir limes
+A0DYV,A0DYX,Indian sweet limes
+A0DYX,A01BT,Limes and similar-
+A0DYY,A01CP,"Other hybrids of Citrus sinensis, not elsewhere mentioned"
+A0DYZ,A01CP,Trifoliate oranges
+A0DZA,A0DZB,Cara caras
+A0DZB,A01CP,Oranges
+A0DZC,A01CX,"Other hybrids of Citrus paradisi, not elsewhere mentioned"
+A0EQD,A04PE,Chocolate and similar
+A0EQE,A042N,Savoury extracts and sauce ingredients
+A0EQL,A03PY,Follow-on formulae
+A0EQM,A03PY,Infant formulae
+A0EQN,A0F0J,Soft drinks with minor amounts of fruits or flavours
+A0EQP,A0EQQ,Soft candies and analogues
+A0EQQ,A04PE,Candies (soft and hard)
+A0EQR,A04PE,Sweet bars and other formed sweet masses
+A0EQS,A04PE,Chocolate/cocoa-based products
+A0EQV,A0EQY,Puffs/curls-type extruded snack
+A0EQX,A0EQY,Chips/crisps
+A0EQY,A0EZX,"Chips, crisps, fries and dough-based analogues"
+A0ERB,A004V,Bread alternative
+A0ERE,A007D,Filled (stuffed) pastas
+A0ERG,A043V,Herbs/spices sauces
+A0ESL,A0ETQ,French beans canned
+A0ESM,A0F0V,Porridge water based (ready to eat)
+A0ESQ,A010R,Stalks/canes/trunk sap or similar for sugar
+A0ESS,A0F0K,Leaves used for infusions or hot drinks
+A0ESV,A04MA,Basils and mints
+A0ESZ,A07XJ,Flowers used as vegetables
+A0ETE,A010R,Roots used as sugar source
+A0ETF,A07XJ,Plants where the vegetative tissue is used as food
+A0ETG,A07XJ,Fungi
+A0ETK,A0F0K,Materials for infusions or hot drinks of miscellaneous origin
+A0ETL,A0ETP,Semolina
+A0ETM,A0BXX,Starches
+A0ETN,A0ETP,Cereal germ
+A0ETP,A0EZF,Cereal primary derivatives
+A0ETQ,A00ZA,Canned/jarred vegetables
+A0ETR,A00ZA,Salted vegetables
+A0ETS,A00ZA,Candied or sugar preserved vegetables
+A0ETT,A00ZH,Fermented vegetables
+A0ETV,A0EZP,Fruit/vegetable juice concentrate
+A0ETX,A0EZP,Fruit/vegetable juice powder
+A0ETY,A0EZP,Extracts of plant origin
+A0ETZ,A0ETY,Powdered extract of plant origin
+A0EVA,A0ETY,Liquid extract of plant origin
+A0EVD,A0BXX,Isolated proteins and other protein products
+A0EVE,A0BXX,Ingredients for food fortification/enrichment and supplements
+A0EVF,A0EVE,Chemical elements
+A0EVG,A0EVE,Vitamins
+A0EVH,A0EVE,Bee-produced fortifying agents
+A0EVJ,A0F4M,Enzymes for fortification
+A0EVK,A0EVE,Caffeine
+A0EVL,A0EVE,"Algae based fortifying agents (e.g. Spirulina, chlorella)"
+A0EVM,A0EVE,Phytochemicals
+A0EVN,A0EVM,Carotenoids
+A0EVP,A0EVM,Polyphenols
+A0EVQ,A0EVM,Phytosterols
+A0EVR,A0EVE,Dietary fibre
+A0EVS,A0EVE,Special fatty acids
+A0EVT,A0EVS,Omega-6 fatty acids
+A0EVV,A0EVS,Omega-3 fatty acids
+A0EVX,A0EVF,Bromine
+A0EVY,A0EVF,Molybdenum
+A0EVZ,A0EVF,Selenium
+A0EXA,A0EVF,Iodine
+A0EXB,A0EVF,Copper
+A0EXC,A0EVF,Manganese
+A0EXD,A0EVF,Iron
+A0EXE,A0EVF,Zinc
+A0EXF,A0EVF,Magnesium
+A0EXG,A0EVF,Phosphorus
+A0EXH,A0EVF,Calcium
+A0EXJ,A0EVF,Potassium
+A0EXK,A0EVG,"Vitamin K     (phylloquinone, menaquinones)"
+A0EXL,A0EVG,"Vitamin E      (tocopherols, tocotrienols)"
+A0EXM,A0EVG,"Vitamin D (cholecalciferol, ergocalciferol)"
+A0EXN,A0EVG,Vitamin C     (ascorbic acid)
+A0EXP,A0EVG,"Vitamin B12 (cyanocobalamin, hydroxocobalamin, methylcobalamin)"
+A0EXQ,A0EVG,"Vitamin B9   (folic acid, folinic acid)"
+A0EXR,A0EVG,Vitamin B7   (biotin)
+A0EXS,A0EVG,"Vitamin B6   (pyridoxine, pyridoxamine, pyridoxal)"
+A0EXT,A0EVG,Vitamin B5   (pantothenic acid)
+A0EXV,A0EVG,"Vitamin B3   (niacin, niacinamide)"
+A0EXX,A0EVG,Vitamin B2   (riboflavin)
+A0EXY,A0EVG,Vitamin B1   (thiamine)
+A0EXZ,A0EVG,"Vitamin A     (retinol, carotenoids)"
+A0EYE,A0EZS,Animal carcase
+A0EYF,A0EYH,Mammals meat
+A0EYG,A0EYH,Birds meat
+A0EYH,A0EZS,Mammals and birds meat
+A0EYL,A0EZT,Insects and arachnids (including species only consumed outside EU)
+A0EYM,A0BXT,Charcuterie meat products
+A0EYN,A0EYM,Preserved/processed fat tissues
+A0EYP,A024F,Preserved or partly preserved sausages
+A0EYQ,A0BXT,Marinated meat
+A0EYR,A02KB,Canned/jarred fish
+A0EYS,A02KB,Smoked fish
+A0EYT,A02KB,Salt-preserved fish
+A0EYV,A02KB,Structured/textured fish meat products or fish paste
+A0EYX,A0BZ4,Salted seafood
+A0EYY,A0BZ4,Dried seafood
+A0EYZ,A0BZ4,Smoked seafood
+A0EZA,A0BZ4,Marinated / pickled seafood
+A0EZB,A0BXZ,Whey
+A0EZC,A0EQE,Taste enhancing RPC extracts
+A0EZD,A043V,Sauces from fermented/hydrolised sources and similar
+A0EZE,A0BY6,Inulin and other polyfructoses
+A0EZF,A000J,Cereal grains and similar and primary derivatives thereof
+A0EZG,,Legume seeds and primary derivatives thereof
+A0EZH,,Nuts and primary derivatives thereof
+A0EZJ,A0EZM,"Processed or preserved herbs, spices and similar"
+A0EZM,,"Herbs, spices and similar"
+A0EZN,,Fruit and primary derivatives thereof
+A0EZP,,"Fruit/vegetables/plant drinks, spreads and related products"
+A0EZQ,,Seafood and products thereof
+A0EZR,,Fish meat and products thereof
+A0EZS,,Mammals and birds meat and products thereof
+A0EZT,,Terrestrial animals other than mammals and birds
+A0EZV,A000J,Cereal dough-based products
+A0EZX,A03VA,"Fried or extruded cereal, seed or root-based products"
+A0F0B,A021A,Pig head
+A0F0H,A0EZM,Flowers or parts of flower used as spices or similar
+A0F0J,,"Water, water-based beverages and related ingredients"
+A0F0K,,Ingredients for hot drinks and infusions
+A0F0L,A01BJ,Candied or sugar preserved nuts
+A0F0M,A01BJ,Nut/seeds paste/emulsion/mass
+A0F0N,A01BJ,Dried nuts/seeds and related flours and powders
+A0F0P,A02KB,Marinated / pickled fish
+A0F0T,A0F0V,Porridge milk based (ready to eat)
+A0F0V,A0EZF,Porridge (ready to eat)
+A0F0Z,A026Y,Silver barb
+A0F1A,A0F1C,Wuchang bream - China
+A0F1C,A026X,"Carps, barbels and other cyprinids"
+A0F1E,A01TT,Birds fat tissue
+A0F1G,A039B,Margarines and similar
+A0F1H,A02QE,Cheese rind
+A0F1J,A0EYM,Edible casings
+A0F1M,A043V,"Mayonnaise, hollandaise and related sauces"
+A0F1N,A043V,White sauces
+A0F1T,A04MQ,Animal blood
+A0F2E,A0C6D,"Coffee beverage-preparation, powder"
+A0F2H,A028E,"Salmons, trouts, smelts"
+A0F3A,A0EVF,Fluorine
+A0F3D,A036M,Animal and vegetable fats/oils
+A0F3F,A00ZA,Vegetable puree or paste
+A0F3G,A01TT,Mammals fat tissue
+A0F3H,A0BY5,Mammals msm
+A0F3J,A01XD,Mammals liver
+A0F3K,A01YG,Mammals kidney
+A0F3L,A01ZK,"Mammals edible offal, non-muscle, other than liver and kidney"
+A0F3M,A020P,Mammals other slaughtering products
+A0F3T,A04QQ,Preparations for food flavouring
+A0F3Y,A03SP,Probiotic or prebiotic formulations
+A0F4M,A0EVE,Co-factors to metabolism
+A0F4N,A0F4M,Carnitine
+A0F4P,A0F4M,Creatine-creatinine
+A0F4Q,A04QY,Extruded breakfast cereal products
+A0F4R,A0ETZ,Coconut milk powder
+A0F4S,A0BY8,Coconut water
+A0F5E,A0EVD,Gelatine
+A0F5Z,A037L,Shea butter
+A0F6A,A0EYF,Dog meat
+A0F6B,A0EYF,Rat meat
+A0F6E,A031Q,Egg mixed whole
+A0F6F,A031Q,Egg yolk
+A0F6G,A031Q,Egg white
+A0F6H,A016D,Baobab seeds
+A0F6J,A00NF,Baobab leaves
+A0F6K,A01LV,Baobab fruits
+A0F6L,A04MP,"Goat meat, dried"
+A0F6M,A001D,"Rice grain, glutinous"
+A0F6P,A002C,Rice bran
+A0F6Q,A0ETL,Rice semolina
+A0F6Y,A00KR,Fern group
+A0F6Z,A0F6Y,Cinnamon fern
+A0F7A,A0F6Y,Ostrich fern
+A0F7B,A0F6Y,Bracken
+A0F7C,A0F6Y,Vegetable fern
+A0F7E,A018K,Radhuni seed
+A0F7F,A02EM,Lumpfish roe
+A0F7G,A0C5Y,Naturally occurring freshwater
+A0F7H,A0F7G,"Stillwater (ponds, lakes, swamps etc)"
+A0F7J,A0F7G,"Running water (rivers, streams etc)"
+A0F7K,A0F7G,Groundwater
+A0F7L,A0C5Y,Freshwater for animal farming
+A0F7M,A0F7L,Acquaculture water
+A0F7N,A0F7L,Watering place for animals
+A0F7R,A0BXX,Table-top sweeteners formulations
+A0F7T,A0F7R,Table-top sweeteners in liquid form
+A0F7V,A0F7R,Table-top sweeteners in powder form
+A0F7X,A0F7R,Table-top sweeteners in tablets
+A0F8A,A027C,Silver carp
+A0F8B,A027C,Bighead carp
+A0F8C,A027C,Black carp
+A0F8D,A027H,Roho labeo
+A0F8E,A027H,Labeo calbasu
+A0F8F,A027C,Catla
+A0F8G,A027C,Crucian carp
+A0F8H,A027C,Goldfish
+A0F8J,A0F1C,Weatherfish
+A0F8K,A026X,Tilapias and other cichlids
+A0F8L,A028A,Nile tilapia
+A0F8M,A028A,Blue tilapia
+A0F8N,A027J,Pangas catfishes
+A0F8P,A0F8Q,African catfish
+A0F8Q,A027J,Clarias catfish (generic)
+A0F8R,A027J,Amur catfish
+A0F8S,A027J,Chinese longsnout catfish
+A0F8T,A027J,Yellow catfish
+A0F8V,A027J,Sorubim catfish
+A0F8X,A04RN,Mandarin fish
+A0F8Y,A04RN,Snakeheads(=Murrels)
+A0F8Z,A0F8Y,Snakehead
+A0F9A,A0F8Y,Striped snakehead
+A0F9B,A0F8Y,Indonesian snakehead
+A0F9C,A04RN,Arapaima
+A0F9D,A04RN,Asian swamp eel
+A0F9E,A04RN,Characins
+A0F9F,A0F9E,Cachama
+A0F9G,A0F9E,Pirapatinga
+A0F9H,A0F9E,Pacu
+A0F9J,A04RN,Gudgeons
+A0F9K,A0F9J,Marble goby
+A0F9L,A0F9J,Pacific fat sleeper
+A0F9M,A04RN,Climbing perch
+A0F9N,A027M,Giant gourami
+A0F9P,A027M,Snakeskin gourami
+A0F9Q,A04RN,Silver perch
+A0F9R,A04RN,Dagaas
+A0F9S,A04RN,African bonytongue
+A0F9T,A028E,"Sturgeons, paddlefishes"
+A0F9V,A029R,"Herrings, sardines, anchovies"
+A0F9X,A029R,"Tunas, bonitos, billfishes"
+A0F9Y,A029R,"Sharks, rays, chimaeras"
+A0F9Z,A02FD,"Lobsters, spiny-rock lobster"
+A0FAA,A02FD,"King crabs, squat-lobsters"
+A0FAB,A02GM,Miscellaneous marine molluscs
+A0FAF,A0F2H,Ayu sweetfish
+A0FAG,A0F2H,Pond smelt
+A0FAH,A0F2H,Clearhead icefish
+A0FAJ,A029A,Hilsa shad
+A0FAK,A02AR,Yellowfin sole
+A0FAL,A02AR,Megrims
+A0FAM,A02CE,Pollack
+A0FAN,A02BT,Blue whitings
+A0FAP,A02BT,Alaska pollock
+A0FAQ,A029S,Japanese seabass
+A0FAR,A029V,Gilthead seabream
+A0FAS,A029S,Groupers
+A0FAT,A029S,Emperors
+A0FAV,A029S,Snappers
+A0FAX,A029S,Dentex
+A0FAY,A029S,Weakfishes
+A0FAZ,A029S,Meagre
+A0FBA,A029S,Yellow croaker
+A0FBB,A029S,Large yellow croaker
+A0FBC,A029S,Red drum
+A0FBD,A029S,Sea catfishes
+A0FBE,A029S,Pacific sandlance
+A0FBF,A029S,Bombay-duck
+A0FBG,A02AG,"Hairtails, scabbardfishes (generic)"
+A0FBH,A02AG,Alfonsinos
+A0FBJ,A02AG,Cusk-eels
+A0FBK,A0F9X,Other billfishes
+A0FBL,A02BM,"Pomfret, Indo-Pacific"
+A0FBM,A02BM,Pompanos
+A0FBN,A02BM,Amberjack
+A0FBP,A02BM,Cobia
+A0FBQ,A02DJ,Blue shark
+A0FBR,A02DJ,Thresher sharks
+A0FBS,A0EYR,Canned salmon
+A0FBT,A0EYR,Canned tunas and similar
+A0FBV,A0EYR,Canned mackerel
+A0FBX,A0EYR,Canned herring
+A0FBY,A0EYR,Canned sprats
+A0FBZ,A0EYR,Canned sardines
+A0FCA,A0EYR,Canned anchovies
+A0FCB,A0EYT,Salted cod
+A0FCC,A02JR,"Pollock, dried"
+A0FCD,A02FF,Chinese mitten crab
+A0FCE,A02FG,Red swamp crawfish
+A0FCF,A02FG,Danube crayfish
+A0FCG,A02FH,Giant river prawn
+A0FCH,A02FH,Moonsoon river prawn
+A0FCJ,A02FH,Oriental river prawn
+A0FCK,A02FH,Siberian prawn
+A0FCL,A02FL,Swimming crabs
+A0FCM,A02FL,Indo-Pacific swamp crab
+A0FCN,A02FL,Blue crab
+A0FCP,A02FL,Edible crab
+A0FCQ,A02FL,Tanner crabs (generic)
+A0FCR,A0FAA,King crabs
+A0FCS,A02FX,Natantian decapods
+A0FCT,A02FX,Akiami paste shrimp
+A0FCV,A02FX,Metapenaeus shrimps
+A0FCX,A02FJ,Squillids
+A0FCY,A02HF,Blue mussel
+A0FCZ,A02HF,Chilean mussel
+A0FDA,A02HF,Green mussel
+A0FDB,A02HN,Yesso scallop
+A0FDC,A02GN,Sea squirts
+A0FDD,A0EYY,Dried shrimps and prawns
+A0FDE,A0EYY,Dried cephalopods
+A0FDF,A0ERG,Tzatziki
+A0FDG,A0EQR,Loukoumi
+A0FDH,A0EQR,Quince cheese
+A16GB,A03XX,Mixed vegetables
+A16RD,A011B,Dried starchy roots and tuber products
+A16RE,,Starchy roots and tubers and primary derivatives thereof
+A185Q,A0BY9,Pulses flour
+A18YJ,A02KQ,Amphibians
+A18YK,A02KQ,Reptiles

@@ -50,7 +50,7 @@ status: processed
 - Zout en peper
 
 ## Bereiding
-1. Breng water aan de kook en kook de [[zoete aardappelnoodles]] 5 minuten. Giet af en spoel af met koud water.
+1. Breng water aan de kook en kook de [[zoete aardappelnoedels|zoete aardappelnoodles]] 5 minuten. Giet af en spoel af met koud water.
 2. Fruit de ui en [[knoflook]] met de [[courgette]] in wat [[olie]] en voeg de chilipasta toe.
 3. Voeg de noodles toe en roerbak een minuut mee.
 4. Voeg de [[ketjap manis|ketjap]] en [[sesamolie]] toe en meng goed.

@@ -3,7 +3,7 @@ title: aardbei
 tags:
   - ingredient
 category: 
-season: 
+season: [mei, juni, juli, augustus, september]
 smoke_point: 
 origin: 
 aliases:

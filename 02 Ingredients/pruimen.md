@@ -3,7 +3,7 @@ title: pruimen
 tags:
   - ingredient
 category: 
-season: 
+season: [juli, augustus, september]
 smoke_point: 
 origin: 
 foodex2: A01GQ

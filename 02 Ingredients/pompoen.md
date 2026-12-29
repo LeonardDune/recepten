@@ -3,7 +3,7 @@ title: pompoen
 tags:
   - ingredient
 category: 
-season: 
+season: [januari, februari, maart, september, oktober, november, december]
 smoke_point: 
 origin: 
 aliases:

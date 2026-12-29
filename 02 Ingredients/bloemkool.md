@@ -3,7 +3,7 @@ title: bloemkool
 tags:
   - ingredient
 category: 
-season: 
+season: [april, mei, juni, juli, augustus, september, oktober, november]
 smoke_point: 
 origin: 
 aliases:

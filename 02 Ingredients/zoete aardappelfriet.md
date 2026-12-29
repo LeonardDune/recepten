@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - zoete aardappelfrietjes
+  - zoete-aardappelfrietjes
+  - sweet potato fries
 foodex2: A011N
 ---
 

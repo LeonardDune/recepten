@@ -3,7 +3,7 @@ title: bleekselderij
 tags:
   - ingredient
 category: 
-season: 
+season: [juli, augustus, september, oktober, november]
 smoke_point: 
 origin: 
 aliases:

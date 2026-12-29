@@ -3,7 +3,7 @@ title: tuinbonen
 tags:
   - ingredient
 category: 
-season: 
+season: [juni, juli]
 smoke_point: 
 origin: 
 aliases:

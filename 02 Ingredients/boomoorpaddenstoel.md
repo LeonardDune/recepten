@@ -6,6 +6,13 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - boomoorpaddenstoelen
+  - boomoorpaddestoelen
+  - koeping tikoes
+  - zwarte fungus paddenstoelen
+  - wood ear mushrooms
+  - black fungus
 foodex2: A0DDQ
 ---
 

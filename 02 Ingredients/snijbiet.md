@@ -3,7 +3,7 @@ title: snijbiet
 tags:
   - ingredient
 category: 
-season: 
+season: [april, augustus]
 smoke_point: 
 origin: 
 foodex2: A00MX

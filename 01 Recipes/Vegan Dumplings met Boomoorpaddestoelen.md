@@ -41,7 +41,7 @@ status: processed
 ## Ingrediënten
 - 300 gram Japanse zachte [[tofu|tahoe]] (tofu)
 - 100 gram [[prei]] (of 100 gram lente ui)
-- 100 gram [[boomoorpaddenstoelen]] (dried black fungus)
+- 100 gram [[boomoorpaddenstoel|boomoorpaddenstoelen]] (dried black fungus)
 - 3 cm [[gember]]
 - 2 tenen [[knoflook]]
 - 2 eetlepels platte [[peterselie]]
@@ -55,7 +55,7 @@ status: processed
 - chili en zoute [[ketjap asin|ketjapsaus]] (voor het serveren)
 
 ## Bereiding
-1. Leg de gedroogde [[boomoorpaddenstoelen]] een uur in water om te weken.
+1. Leg de gedroogde [[boomoorpaddenstoel|boomoorpaddenstoelen]] een uur in water om te weken.
 2. Laat de zachte Japanse [[tofu|tahoe]] minstens een half uur uitlekken in een vergiet.
 3. Hak de [[prei]], [[peterselie]], [[gember]] en [[knoflook]] zo fijn mogelijk.
 4. Droog de geweekte paddestoelen goed af en snij ze ook fijn.

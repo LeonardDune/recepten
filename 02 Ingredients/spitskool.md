@@ -3,7 +3,7 @@ title: spitskool
 tags:
   - ingredient
 category: 
-season: 
+season: [mei, juni, juli, augustus, september]
 smoke_point: 
 origin: 
 foodex2: A00FZ

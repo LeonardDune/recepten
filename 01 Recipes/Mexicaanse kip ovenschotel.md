@@ -53,7 +53,7 @@ tags:
 - gehakte [[rode ui]], ter garnering
 - gehakte [[koriander]], ter garnering
 - [[hete saus]], ter garnering
-- [[tajín kruiden]], ter garnering
+- [[tajín-kruiden|tajín kruiden]], ter garnering
 
 ## Bereiding
 
@@ -64,7 +64,7 @@ tags:
 5. Giet het mengsel in een ovenschaal van 33 × 23 cm. Strooi de helft van de kaas erover.
 6. Verkruimel de [[tortillachips]] lichtjes en strooi ze erbovenop, dek dan af met de resterende kaas.
 7. Bak 25 minuten, of totdat de schotel borrelt en goudbruin is.
-8. Serveer in kommen met [[crème fraîche]], [[avocado]], [[rode ui]], [[koriander]], [[hete saus]] en [[tajín kruiden]].
+8. Serveer in kommen met [[crème fraîche]], [[avocado]], [[rode ui]], [[koriander]], [[hete saus]] en [[tajín-kruiden|tajín kruiden]].
 
 ## Notities
 

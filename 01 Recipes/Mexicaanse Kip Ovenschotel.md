@@ -45,10 +45,10 @@ tags:
 - gehakte [[rode ui]], ter garnering
 - gehakte [[koriander]], ter garnering
 - [[hete saus]], ter garnering
-- [[tajín kruiden]], ter garnering
+- [[tajín-kruiden|tajín kruiden]], ter garnering
 
 ## Bereiding
 1. Verwarm de oven voor op 175°C. Verhit de olie in een grote koekenpan op middelhoog vuur en bak de ui en [[knoflook]] met een halve theelepel zout gedurende 4 minuten.
 2. Voeg de [[tacokruiden]], [[champignonroomsoep]], tomaten en bouillon toe en breng aan de kook. Voeg de geraspte kip, [[maïs]] en bonen toe, zet het vuur lager en laat 5 minuten sudderen.
 3. Giet het mengsel in een ovenschaal van 33 x 23 cm. Strooi de helft van de kaas erover. Verkruimel de [[tortillachips]] lichtjes en strooi ze erbovenop, dek dan af met de resterende kaas.
-4. Bak 25 minuten, of totdat de schotel borrelt en goudbruin is. Serveer in kommen met [[crème fraîche]], [[avocado]], [[rode ui]], [[koriander]], [[hete saus]] en [[tajín kruiden]].
+4. Bak 25 minuten, of totdat de schotel borrelt en goudbruin is. Serveer in kommen met [[crème fraîche]], [[avocado]], [[rode ui]], [[koriander]], [[hete saus]] en [[tajín-kruiden|tajín kruiden]].

@@ -3,7 +3,7 @@ title: peer
 tags:
   - ingredient
 category: 
-season: 
+season: [januari, februari, maart, april, mei, juli, augustus, september, oktober, november, december]
 smoke_point: 
 origin: 
 foodex2: A01DP

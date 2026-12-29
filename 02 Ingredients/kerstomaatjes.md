@@ -3,7 +3,7 @@ title: kerstomaatjes
 tags:
   - ingredient
 category: 
-season: 
+season: [juni, juli, augustus, september, oktober]
 smoke_point: 
 origin: 
 aliases:

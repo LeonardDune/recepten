@@ -3,7 +3,7 @@ title: biet
 tags:
   - ingredient
 category: 
-season: 
+season: [januari, februari, maart, april, mei, juni, juli, augustus, september, oktober, november, december]
 smoke_point: 
 origin: 
 aliases:

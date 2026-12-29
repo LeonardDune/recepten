@@ -6,6 +6,10 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - gedroogde chilipepers
+  - dried chili
+  - dried chilies
 foodex2: A019K
 ---
 

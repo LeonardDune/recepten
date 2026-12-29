@@ -38,7 +38,7 @@ status: processed
 ## Ingrediënten
 - 1/2 kg [[aardappel|aardappelen]] (voor puree)
 - 4 gebakken [[worstjes]]
-- 50 gram [[boomoorpaddenstoelen|koeping tikoes]] (Chinese paddenstoelen)
+- 50 gram [[boomoorpaddenstoel|koeping tikoes]] (Chinese paddenstoelen)
 - 50 gram [[sedep malam]]
 - 25 gram [[laksa]]
 - 1 grote [[prei]], fijngehakt
@@ -54,12 +54,12 @@ status: processed
 - paneermeel
 
 ## Bereiding
-1. Week de [[boomoorpaddenstoelen|koeping tikoes]], de [[sedep malam]] en de [[laksa]] apart enige tijd van tevoren in warm water.
+1. Week de [[boomoorpaddenstoel|koeping tikoes]], de [[sedep malam]] en de [[laksa]] apart enige tijd van tevoren in warm water.
 2. Maak de aardappelpuree op de gebruikelijke manier en meng deze met het geklutste rauwe ei. Voeg indien gewenst het sap van een teentje [[knoflook]] toe. Breng op smaak met [[peper]] en [[zout]].
 3. Bak de [[ui|uitjes]] knapperig bruin en zet apart.
 4. Verwijder de huid van de [[worstjes]] en snijd ze in plakjes. Bak ze samen met de [[prei]] en het gehakte [[knoflook]].
-5. Maak de jus af met overgebleven oude jus en het weekwater van de [[boomoorpaddenstoelen|koeping tikoes]].
-6. Snijd de [[boomoorpaddenstoelen|koeping tikoes]] en de [[sedep malam]] in stukken. Stoof ze mee met de [[worstjes]] en voeg ook de [[laksa]] toe; laat alles een tijdje stoven.
+5. Maak de jus af met overgebleven oude jus en het weekwater van de [[boomoorpaddenstoel|koeping tikoes]].
+6. Snijd de [[boomoorpaddenstoel|koeping tikoes]] en de [[sedep malam]] in stukken. Stoof ze mee met de [[worstjes]] en voeg ook de [[laksa]] toe; laat alles een tijdje stoven.
 7. Doe het mengsel in een ingevette ovenschaal. Strooi de [[selderij]] erover en bedek het geheel met de in partjes gesneden hardgekookte [[ei|eieren]] en de gebakken [[ui|uitjes]].
 8. Verdeel de aardappelpuree over het geheel, bestrooi het oppervlak met [[paneermeel]] en leg er een paar klontjes [[boter]] op.
 9. Zet de schaal in een oven op 250°C (gasstand 5-6) gedurende 30 minuten tot er een bruin korstje ontstaat.

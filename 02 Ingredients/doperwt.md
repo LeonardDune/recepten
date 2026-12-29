@@ -3,7 +3,7 @@ title: doperwt
 tags:
   - ingredient
 category: 
-season: 
+season: [mei, juni, juli]
 smoke_point: 
 origin: 
 aliases:

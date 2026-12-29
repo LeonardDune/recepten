@@ -3,7 +3,7 @@ title: botersla
 tags:
   - ingredient
 category: 
-season: 
+season: [mei, juni, juli, augustus, september, oktober]
 smoke_point: 
 origin: 
 foodex2: A00KY

@@ -3,7 +3,7 @@ title: andijvie
 tags:
   - ingredient
 category: 
-season: 
+season: [april, mei, juni, juli, augustus, september, oktober, november, december]
 smoke_point: 
 origin: 
 aliases:

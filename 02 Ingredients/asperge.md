@@ -3,7 +3,7 @@ title: asperge
 tags:
   - ingredient
 category: 
-season: 
+season: [april, mei, juni]
 smoke_point: 
 origin: 
 aliases:
