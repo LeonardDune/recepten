@@ -37,7 +37,7 @@ status: processed
 > Een hartige en zoete Aziatische pruimenchutney met uien, knoflook, verse gember, suiker, kaneel en rijstazijn. Heerlijk als dun laagje bij pekingeend pannenkoekjes of oveneend. Klaar in 30 minuten en goed te bewaren in de koelkast of vriezer.
 
 ## Ingrediënten
-- 30-40 gedroogde [[pruimen]] zonder pit
+- 30-40 [[gedroogde pruimen]] zonder pit
 - 5 eetlepels ui (bij voorkeur rode ui)
 - 2 tenen [[knoflook]]
 - 4 cm verse [[gember]]

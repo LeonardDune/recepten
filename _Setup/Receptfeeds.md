@@ -80,39 +80,39 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | Snel bladerdeeg | frans | https://www.weekendbakery.com/posts/heb-je-even-zelf-snel-bladerdeeg-maken-doe-je-zo/ | Snel bladerdeeg |
 | Amandelspijs | nederlands | https://www.weekendbakery.com/posts/zelf-amandelspijs-maken-2/ | Amandelspijs maken |
 | Roze koeken | nederlands | https://www.weekendbakery.com/posts/roze-koeken/ | Roze koeken |
-| Mole poblano | mexicaans | https://patijinich.com/mole_poblano_de_los_angeles/ | open |
-| Tacos al pastor | mexicaans | https://patijinich.com/tacos-al-pastor/ | open |
-| Carnitas | mexicaans | https://patijinich.com/carnitas/ | open |
-| Rode pozole | mexicaans | https://patijinich.com/red-pozole-with-traditional-garnishes/ | open |
-| Tortillasoep | mexicaans | https://patijinich.com/tortilla-soup/ | open |
-| Sopa de lima | mexicaans | https://patijinich.com/lima-soup/ | open |
-| Huevos motuleños | mexicaans | https://patijinich.com/motuleno-eggs/ | open |
-| Birriadillas | mexicaans | https://patijinich.com/birriadillas/ | open |
-| Tacos gobernador | mexicaans | https://patijinich.com/governor-shrimp-tacos/ | open |
-| Vistaco's uit Baja | mexicaans | https://patijinich.com/cali-baja-fish-tacos/ | open |
-| Witloof met hesp en kaas | belgisch | https://dagelijksekost.vrt.be/gerechten/witloof-met-hesp-en-kaas | open |
-| Stoofvlees met friet | belgisch | https://dagelijksekost.vrt.be/gerechten/stoofvlees-met-friet | open |
-| Vol-au-vent | belgisch | https://dagelijksekost.vrt.be/gerechten/vol-au-vent | open |
-| Garnaalkroketten | belgisch | https://dagelijksekost.vrt.be/gerechten/garnaalkroketten | open |
-| Konijn met pruimen | belgisch | https://dagelijksekost.vrt.be/gerechten/konijn-met-pruimen | open |
-| Balletjes in tomatensaus | belgisch | https://dagelijksekost.vrt.be/gerechten/balletjes-in-tomatensaus | open |
-| Mosselen met friet | belgisch | https://dagelijksekost.vrt.be/gerechten/mosselen-friet | open |
-| Asperges op Vlaamse wijze | belgisch | https://dagelijksekost.vrt.be/gerechten/asperges-op-vlaamse-wijze | open |
-| Tomaat-garnaal | belgisch | https://dagelijksekost.vrt.be/gerechten/tomaat-garnaal | open |
-| Scampi diabolique | belgisch | https://dagelijksekost.vrt.be/gerechten/gegratineerde-scampi-diabolique | open |
-| Vispotje met venkel | nederlands | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-vispotje | open |
-| Farinata | italiaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-farinata | open |
-| Irish stew met Guinness | iers | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-irish-stew-met-guinness-en-pastinaak-gnocchi | open |
-| Pastinaak-appelsoep | nederlands | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-pastinaak-appelsoep | open |
-| Farrotto | italiaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-farrotto-met-shiitake-en-asperges | open |
-| Escabeche van panharing | spaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-escabeche-van-panharing | open |
-| Orecchiette cime di rapa | italiaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-orecchiette-cime-di-rapa-en-pangrattato-volgens-river-cafe | open |
-| Fruit-amandelclafoutis | frans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-fruit-amandelclafoutis | open |
-| Chili met chocolade | mexicaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-chili-met-chocolade | open |
-| Broodpuddingtaart | nederlands | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-broodpuddingtaart | open |
-| Achiote marinade | mexicaans | zoek op https://patijinich.com/tacos-al-pastor/ | open |
-| Birria jalisco | mexicaans | zoek op https://patijinich.com/birriadillas/ | open |
-| Creamy slaw | mexicaans | zoek op https://patijinich.com/cali-baja-fish-tacos/ | open |
+| Mole poblano | mexicaans | https://patijinich.com/mole_poblano_de_los_angeles/ | Mole poblano |
+| Tacos al pastor | mexicaans | https://patijinich.com/tacos-al-pastor/ | Tacos al pastor |
+| Carnitas | mexicaans | https://patijinich.com/carnitas/ | Carnitas |
+| Rode pozole | mexicaans | https://patijinich.com/red-pozole-with-traditional-garnishes/ | Rode pozole met kip |
+| Tortillasoep | mexicaans | https://patijinich.com/tortilla-soup/ | Tortillasoep |
+| Sopa de lima | mexicaans | https://patijinich.com/lima-soup/ | Sopa de lima, kippensoep met limoen uit Yucatán |
+| Huevos motuleños | mexicaans | https://patijinich.com/motuleno-eggs/ | Huevos motuleños |
+| Birriadillas | mexicaans | https://patijinich.com/birriadillas/ | Birria uit Jalisco |
+| Tacos gobernador | mexicaans | https://patijinich.com/governor-shrimp-tacos/ | Tacos gobernador met garnalen |
+| Vistaco's uit Baja | mexicaans | https://patijinich.com/cali-baja-fish-tacos/ | Vistaco's uit Baja met romige koolsla |
+| Witloof met hesp en kaas | belgisch | https://dagelijksekost.vrt.be/gerechten/witloof-met-hesp-en-kaas | Witlof met ham en kaas uit de oven |
+| Stoofvlees met friet | belgisch | https://dagelijksekost.vrt.be/gerechten/stoofvlees-met-friet | Vlaams stoofvlees met friet |
+| Vol-au-vent | belgisch | https://dagelijksekost.vrt.be/gerechten/vol-au-vent | Vol-au-vent |
+| Garnaalkroketten | belgisch | https://dagelijksekost.vrt.be/gerechten/garnaalkroketten | Garnaalkroketten |
+| Konijn met pruimen | belgisch | https://dagelijksekost.vrt.be/gerechten/konijn-met-pruimen | Konijn met pruimen |
+| Balletjes in tomatensaus | belgisch | https://dagelijksekost.vrt.be/gerechten/balletjes-in-tomatensaus | Vlaamse balletjes in tomatensaus |
+| Mosselen met friet | belgisch | https://dagelijksekost.vrt.be/gerechten/mosselen-friet | Mosselen met friet |
+| Asperges op Vlaamse wijze | belgisch | https://dagelijksekost.vrt.be/gerechten/asperges-op-vlaamse-wijze | Asperges op Vlaamse wijze |
+| Tomaat-garnaal | belgisch | https://dagelijksekost.vrt.be/gerechten/tomaat-garnaal | Tomaat-garnaal |
+| Scampi diabolique | belgisch | https://dagelijksekost.vrt.be/gerechten/gegratineerde-scampi-diabolique | Gegratineerde scampi diabolique |
+| Vispotje met venkel | nederlands | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-vispotje | Vispotje met venkel en bladerdeeg |
+| Farinata | italiaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-farinata | Farinata met spinazie en feta |
+| Irish stew met Guinness | iers | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-irish-stew-met-guinness-en-pastinaak-gnocchi | Irish stew met Guinness en pastinaakgnocchi |
+| Pastinaak-appelsoep | nederlands | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-pastinaak-appelsoep | Pastinaak-appelsoep met selderij-walnootolie |
+| Farrotto | italiaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-farrotto-met-shiitake-en-asperges | Farrotto met shiitake, asperges en gepocheerd ei |
+| Escabeche van panharing | spaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-escabeche-van-panharing | Escabeche van panharing |
+| Orecchiette cime di rapa | italiaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-orecchiette-cime-di-rapa-en-pangrattato-volgens-river-cafe | Orecchiette met raapstelen en broodkruim |
+| Fruit-amandelclafoutis | frans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-fruit-amandelclafoutis | Fruit-amandelclafoutis |
+| Chili met chocolade | mexicaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-chili-met-chocolade | Chili met chocolade en maisbrood |
+| Broodpuddingtaart | nederlands | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-broodpuddingtaart | Broodpuddingtaart |
+| Achiote marinade | mexicaans | zoek op https://patijinich.com/tacos-al-pastor/ | Achiote-adobomarinade |
+| Birria jalisco | mexicaans | zoek op https://patijinich.com/birriadillas/ | Birria uit Jalisco |
+| Creamy slaw | mexicaans | zoek op https://patijinich.com/cali-baja-fish-tacos/ | Vistaco's uit Baja met romige koolsla |
 
 ## Overgeslagen links
 

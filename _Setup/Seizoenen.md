@@ -27,4 +27,3 @@ Uit de gids, maar nog zonder notitie in de vault:
 | snijbonen | juli t/m oktober |
 | spruiten | september t/m maart |
 | winterpostelein | november t/m maart |
-| witlof | oktober t/m maart |
