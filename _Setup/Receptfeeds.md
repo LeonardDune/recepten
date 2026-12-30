@@ -172,6 +172,48 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | Zure augurken | europees | https://revolutionfermentation.com/en/blogs/fermented-vegetables/how-to-make-crunchy-pickles/ | Knapperige zure augurken |
 | Ingelegde citroenen | marokkaans | https://revolutionfermentation.com/en/blogs/fermented-vegetables/preserved-lemons-recipe/ | Ingelegde citroenen |
 | Gemberkombucha | europees | https://revolutionfermentation.com/en/blogs/kombucha/ginger-kombucha-recipe/ | Gemberkombucha |
+| Moussaka | grieks | https://miakouppa.com/moussaka/ | open |
+| Mapo tofu | chinees | https://www.chinasichuanfood.com/mapo-tofu-recipe/ | open |
+| Lahmacun | turks | https://ozlemsturkishtable.com/2013/11/lahmacun-turkish-thin-pizza-with-ground-lamb-topping/ | open |
+| Spaghetti alla carbonara | italiaans | https://www.the-pasta-project.com/spaghetti-alla-carbonara/ | open |
+| Kip yassa | senegalees | https://www.africanbites.com/yassa-chickenpoulet-au-yassa/ | open |
+| Tortilla de patatas | spaans | https://spainonafork.com/authentic-spanish-tortilla-de-patatas-potato-omelette/ | open |
+| Pastel de choclo | chileens | https://www.chileanfoodandgarden.com/chilean-corn-pie/ | open |
+| Ropa vieja | cubaans | https://salimaskitchen.com/ropa-vieja/ | open |
+| Lomo saltado | peruaans | https://www.laylita.com/recipes/peruvian-lomo-saltado-beef-stir-fry-with-fries/ | open |
+| Doro wat | ethiopisch | https://www.africanbites.com/doro-wat-ethiopian-chicken-stew/ | open |
+| Injera | ethiopisch | https://www.africanbites.com/injera/ | open |
+| Pastitsio | grieks | https://miakouppa.com/pastitsio/ | open |
+| Kung pao kip | chinees | https://www.chinasichuanfood.com/kung-pao-chicken/ | open |
+| Turkse rodelinzensoep | turks | https://ozlemsturkishtable.com/2010/11/hearty-red-lentil-soup-kirmizi-mercimek-corbasi/ | open |
+| Risotto alla milanese | italiaans | https://italianfoodforever.com/2008/05/risotto-milanese/ | open |
+| Ossobuco alla milanese | italiaans | https://italianfoodforever.com/2012/01/osso-buco-milanese/ | open |
+| Waakye | ghanees | https://www.africanbites.com/african-rice-and-beanswaakye/ | open |
+| Kelewele | ghanees | https://www.africanbites.com/kelewele-or-alocospicy-fried-plantains/ | open |
+| Gazpacho andaluz | spaans | https://spainonafork.com/authentic-spanish-gazpacho-recipe/ | open |
+| Paella met zeevruchten | spaans | https://spainonafork.com/authentic-spanish-seafood-paella-recipe/ | open |
+| Empanadas de pino | chileens | https://www.chileanfoodandgarden.com/chilean-beef-empanadas/ | open |
+| Pebre | chileens | https://www.chileanfoodandgarden.com/chilean-pebre-sauce/ | open |
+| Mofongo | puerto ricaans | https://salimaskitchen.com/mofongo/ | open |
+| Arroz con gandules | puerto ricaans | https://salimaskitchen.com/puerto-rican-rice-and-beans/ | open |
+| Peruaanse ceviche | peruaans | https://www.laylita.com/recipes/peruvian-fish-cebiche-or-ceviche/ | open |
+| Empanadas mendocinas | argentijns | https://www.laylita.com/recipes/empanadas-mendocinas/ | open |
+| Spanakopita | grieks | https://miakouppa.com/spanakopita-%CF%83%CF%80%CE%B1%CE%BD%CE%B1%CE%BA%CF%8C%CF%80%CE%B9%CF%84%CE%B1/ | open |
+| Dan dan noedels | chinees | https://www.chinasichuanfood.com/dan-dan-noodles/ | open |
+| Imam bayildi | turks | https://ozlemsturkishtable.com/2013/07/a-turkish-classic-eggplants-stuffed-with-onion-garlic-and-tomatoes-in-olive-oil-imam-bayildi/ | open |
+| Pasta all'amatriciana | italiaans | https://www.the-pasta-project.com/amatriciana/ | open |
+| Thieboudienne | senegalees | https://www.africanbites.com/thieboudienne-ceebu-jen-poisson-au-riz/ | open |
+| Maafe | senegalees | https://www.africanbites.com/maafe-west-african-peanut-soup/ | open |
+| Patatas bravas | spaans | https://spainonafork.com/the-authentic-patatas-bravas-served-in-madrid-spain/ | open |
+| Cazuela de vacuno | chileens | https://www.chileanfoodandgarden.com/chilean-beef-cazuela/ | open |
+| Avgolemono met kip | grieks | https://miakouppa.com/avgolemono-egg-and-lemon-soup-with-chicken/ | open |
+| Kipsouvlaki | grieks | https://miakouppa.com/chicken-souvlaki/ | open |
+| Tweemaal gebakken varkensvlees | chinees | https://www.chinasichuanfood.com/twice-cooked-pork-recipe/ | open |
+| Char siu | chinees | https://www.chinasichuanfood.com/char-siu-chinese-bbq-pork/ | open |
+| Manti | turks | https://ozlemsturkishtable.com/2013/12/manti-the-tiny-treasuresturkish-dumplings-stuffed-with-ground-meat-in-garlic-yoghurt-and-spices/ | open |
+| Tiramisu | italiaans | https://italianfoodforever.com/2008/05/tiramisu/ | open |
+| Panna cotta | italiaans | https://italianfoodforever.com/2008/06/panna-cotta/ | open |
+| Locro de papa | ecuadoriaans | https://www.laylita.com/recipes/locro-de-papa-creamy-potato-soup-with-cheese/ | open |
 
 ## Overgeslagen links
 
