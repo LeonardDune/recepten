@@ -1,26 +1,16 @@
-import urllib.request, json, re, concurrent.futures as cf, gzip
-A='www.saveur.com www.the-pasta-project.com italianfoodforever.com www.chinasichuanfood.com spanishsabores.com cheflolaskitchen.com www.miakouppa.com salimaskitchen.com www.laylita.com www.mycolombianrecipes.com rutgerbakt.nl www.vpro.nl dagelijksekost.vrt.be'.split()
+import urllib.request, re
 def haal(u):
     try:
-        r=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'weekmenu/1.0 (persoonlijk gebruik)'}),timeout=25); b=r.read(9000000)
-        if b[:2]==b'\x1f\x8b': b=gzip.decompress(b)
-        return r.status,r.url,b.decode('utf-8','replace')
+        r=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'weekmenu/1.0 (persoonlijk gebruik)'}),timeout=25); return r.status,r.url,r.read(9000000).decode('utf-8','replace')
     except Exception as e: return getattr(e,'code',str(e)[:60]),u,''
-def ld(t): return bool(re.search(r'"@type"\s*:\s*\[?\s*"Recipe"',t))
-def een(s):
-    uit=['### '+s]; c,_,t=haal(f'https://{s}/robots.txt'); sm=re.findall(r'(?im)^sitemap:\s*(\S+)',t); uit.append('sitemaps '+' '.join(sm))
-    for m in sm[:1] or [f'https://{s}/sitemap_index.xml']:
-        c,_,t=haal(m); L=re.findall(r'<loc>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</loc>',t); uit.append(f'{m} {c} {len(L)} index={"<sitemapindex" in t} '+' '.join(L[:14]))
-        P=[x for x in L if re.search(r'post-sitemap|recept|recipe|artikel',x)] if '<sitemapindex' in t else []
-        n=0;H=[]
-        for x in P[:6]:
-            c,_,t=haal(x); Q=re.findall(r'<loc>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</loc>',t); n+=len(Q); H+=[q for q in Q if re.search('lemon|citroen',q)]
-        uit.append(f'posts {n} lemon {len(H)} '+' '.join(H[:3]))
-        for h in H[1:2]:
-            c,_,t=haal(h); uit.append(f'  pagina {c} ld={ld(t)} {h}')
-    return '\n'.join(uit)
-with cf.ThreadPoolExecutor(8) as p:
-    for r in p.map(een,A): print(r,flush=True)
-for u in ['https://smittenkitchen.com/2025/02/classic-lemon-curd-tart/','https://ozlemsturkishtable.com/2026/08/sekerpare-tender-semolina-cookies-in-syrup/','https://www.weekendbakery.com/posts/spelt-speculaasjes-met-amandel-en-sinaasappel/','https://pisangsusu.com/yoghurt-muffins-met-appel/','https://www.vpro.nl/koken-met-van-boven/artikelen/recept-vispotje']:
-    c,_,t=haal(u); i=t.find('ngredi'); print('@@',c,u,'ld',ld(t),'itemprop',len(re.findall('itemprop="(?:recipeI|i)ngredient',t)), 'types',set(re.findall(r'"@type"\s*:\s*"(\w+)"',t)))
-    for m in list(re.finditer(r'(?i)ingredi[eë]nt|benodigd',t))[:4]: print('   ..',re.sub(r'\s+',' ',t[max(0,m.start()-80):m.start()+260]))
+for u in ['https://www.laylita.com/recipes/post-sitemap.xml','https://www.laylita.com/recipes/sitemap_index.xml','https://www.saveur.com/post-sitemap14.xml','https://rutgerbakt.nl/sitemap-recepten.xml','https://www.vpro.nl/koken-met-van-boven/artikelen/contenttype/recept?page=2','https://miakouppa.com/post-sitemap.xml']:
+    c,e,t=haal(u); L=re.findall(r'<loc>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</loc>',t); print('@@',c,e,len(L),L[:2],L[-1:], len(set(re.findall(r'/koken-met-van-boven/artikelen/recept-[\w-]+',t))))
+for b in ['https://smittenkitchen.com','https://pisangsusu.com','https://ozlemsturkishtable.com','https://revolutionfermentation.com/en','https://www.themediterraneandish.com','https://eatwithafia.com']:
+    q='prei' if 'pisang' in b else 'leek'
+    c,e,t=haal(f'{b}/wp-json/wp/v2/search?search={q}&per_page=6&type=post&subtype=post&_fields=title,url'); print('##',c,t[:900])
+    m=re.search(r'"url":"(.*?)"',t)
+    if m:
+        c,e,t=haal(m[1].replace('\\/','/')); i=[x.start() for x in re.finditer(r'(?i)(instructions|directions|bereiding|werkwijze|jetpack-recipe-directions|itemprop="recipeInstructions)',t)]; print(c,e,len(t)); 
+        for k in i[:3]: print('   ',re.sub(r'\s+',' ',t[max(0,k-120):k+350]))
+        for p in ['prepTime','totalTime','recipeYield','og:title']: 
+            k=t.find(p); print('   ',p,re.sub(r'\s+',' ',t[max(0,k-60):k+110]) if k>0 else '-')
