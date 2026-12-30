@@ -1,0 +1,120 @@
+{
+ "soort": "klassieker",
+ "gerecht": "Mapo tofu",
+ "keuken": "chinees",
+ "link": "https://www.chinasichuanfood.com/mapo-tofu-recipe/",
+ "recept": [
+  {
+   "name": "Mapo Tofu Recipe",
+   "recipeYield": [
+    "2"
+   ],
+   "prepTime": "PT10M",
+   "cookTime": "PT10M",
+   "totalTime": "PT20M",
+   "recipeIngredient": [
+    "450 g soft tofu ( ,I am using Szechuan tender lushui tofu)",
+    "100 g minced meat-beef or pork",
+    "1/2 tbsp. sesame oil",
+    "1/2 tsp. salt",
+    "3 tbsp. cooking oil ( , divided)",
+    "1.5 tbsp. Doubanjiang ( ,roughly chopped)",
+    "1/2 tbsp. fermented black beans ( ,also known as dou-chi and fermented soya beans, roughly chopped)",
+    "1 tbsp. pepper flakes or powder ( ,optional)",
+    "water or broth for braising ( ,I use 400ml this time)",
+    "1 tbsp. light soy sauce",
+    "1 tsp. sugar ( ,optional for reducing the spiciness)",
+    "2  scallion whites ( ,finely chopped)",
+    "4  garlic greens or scallion greens ( ,finely chopped)",
+    "2  garlic cloves ( ,finely chopped)",
+    "5  ginger slices ( ,finely minced (around 1 teaspoon))",
+    "1/2 tbsp. Sichuan pepper for making fresh ground powder",
+    "2  and 1/2 tablespoon water",
+    "1 tbsp. cornstarch",
+    "steamed rice for serving"
+   ],
+   "recipeInstructions": [
+    {
+     "@type": "HowToSection",
+     "name": "Marinate the beef or pork",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "Add a small pinch of salt and ground pepper in minced beef or pork. Mix well and set aside.",
+       "name": "Add a small pinch of salt and ground pepper in minced beef or pork. Mix well and set aside.",
+       "url": "https://www.chinasichuanfood.com/mapo-tofu-recipe/#wprm-recipe-14705-step-0-0"
+      }
+     ]
+    },
+    {
+     "@type": "HowToSection",
+     "name": "Blanch tofu in water",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "Cut tofu into square cubes (around 2cms). Bring a large amount of water to a boil and then add a pinch of salt. Slide the tofu in and cook for 1 minute. Move out and drain. This helps to remove the raw soy flavor form tofu.",
+       "name": "Cut tofu into square cubes (around 2cms). Bring a large amount of water to a boil and then add a pinch of salt. Slide the tofu in and cook for 1 minute. Move out and drain. This helps to remove the raw soy flavor form tofu.",
+       "url": "https://www.chinasichuanfood.com/mapo-tofu-recipe/#wprm-recipe-14705-step-1-0"
+      }
+     ]
+    },
+    {
+     "@type": "HowToSection",
+     "name": "Get the &quot;mapo&quot; flavor",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "Get a wok and heat up around 2 tablespoons of oil, fry the minced meat until crispy. Transfer out and leave the oil in.",
+       "name": "Get a wok and heat up around 2 tablespoons of oil, fry the minced meat until crispy. Transfer out and leave the oil in.",
+       "url": "https://www.chinasichuanfood.com/mapo-tofu-recipe/#wprm-recipe-14705-step-2-0"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Add another 1 tablespoon of vegetable cooking oil and fry doubanjiang for 1 minute over slow fire until the red turns red (bring us a lovely red color dish) and add fermented black beans,  garlic, scallion white and ginger, cook for 30 seconds until aroma. Optionally mix pepper flakes in. Pepper flakes should be added at the end because it contains little water and can be burnt easily.  ",
+       "name": "Add another 1 tablespoon of vegetable cooking oil and fry doubanjiang for 1 minute over slow fire until the red turns red (bring us a lovely red color dish) and add fermented black beans,  garlic, scallion white and ginger, cook for 30 seconds until aroma. Optionally mix pepper flakes in. Pepper flakes should be added at the end because it contains little water and can be burnt easily.  ",
+       "url": "https://www.chinasichuanfood.com/mapo-tofu-recipe/#wprm-recipe-14705-step-2-1"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Pour in water or stock. Add light soy sauce, sugar and half of the cooked beef (providing more flavors to the soup) after the broth boils and let it continue simmering for 2-3 minutes. Place the tofu in, simmer for another 6-8 minutes. The longer time of simmering helps the tofu to absorb the flavors.  ",
+       "name": "Pour in water or stock. Add light soy sauce, sugar and half of the cooked beef (providing more flavors to the soup) after the broth boils and let it continue simmering for 2-3 minutes. Place the tofu in, simmer for another 6-8 minutes. The longer time of simmering helps the tofu to absorb the flavors.  ",
+       "url": "https://www.chinasichuanfood.com/mapo-tofu-recipe/#wprm-recipe-14705-step-2-2"
+      }
+     ]
+    },
+    {
+     "@type": "HowToSection",
+     "name": "Prepare the starch water and thicken the sauce",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "During the process of simmering, mix 1 tablespoon of cornstarch with 2.5 tablespoons of water in a small bowl to make water starch. Stir the water starch and then pour half of the mixture to the simmering pot. Back push  and wait for around 30 seconds and then pour the other half. You can slightly taste the tofu and add pinch of salt if not salty enough.  Add cooked beef to creates some crispy texture and then drizzle sesame oil. Mix well. ",
+       "name": "During the process of simmering, mix 1 tablespoon of cornstarch with 2.5 tablespoons of water in a small bowl to make water starch. Stir the water starch and then pour half of the mixture to the simmering pot. Back push  and wait for around 30 seconds and then pour the other half. You can slightly taste the tofu and add pinch of salt if not salty enough.  Add cooked beef to creates some crispy texture and then drizzle sesame oil. Mix well. ",
+       "url": "https://www.chinasichuanfood.com/mapo-tofu-recipe/#wprm-recipe-14705-step-3-0"
+      }
+     ]
+    },
+    {
+     "@type": "HowToSection",
+     "name": "Add a numbing feeling and serve!",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "Transfer out when almost all the seasonings stick to tofu cubes. Sprinkle Szechuan peppercorn powder (to taste)and chopped garlic greens if using.",
+       "name": "Transfer out when almost all the seasonings stick to tofu cubes. Sprinkle Szechuan peppercorn powder (to taste)and chopped garlic greens if using.",
+       "url": "https://www.chinasichuanfood.com/mapo-tofu-recipe/#wprm-recipe-14705-step-4-0"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Serve immediately with steamed rice.",
+       "name": "Serve immediately with steamed rice.",
+       "url": "https://www.chinasichuanfood.com/mapo-tofu-recipe/#wprm-recipe-14705-step-4-1"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tekst": "Mapo Tofu Recipe - Ma Po Tofu - China Sichuan Food\nSkip to content\nMapo Tofu Recipe – Ma Po Tofu\nBy Elaine | Modified on May 18, 2026\n5 from 116 votes\nJump to Recipe\nThis is the authentic Sichuan way of cooking Mapo tofu, a tofu dish characterized by the famous Sichuan flavor type – Mapo flavor. The dish combines spicy doubanjiang (broad bean sauce), fermented black beans, ginger, ground meat, and garlic in a classic mapo-style sauce. The mapo tofu is smooth and silky, with a slightly hot and numbing taste that lingers on the tongue. It’s the perfect accompaniment to steamed rice or noodles and can be enjoyed as a main course or a side dish.\nWho invented MaPo tofu？\nWhen seeing the name, you may wonder what the meaning of this dish’s name is. Mapo tofu (Ma Po tofu) is named after its creator. It is recorded that there is a couple who own a restaurant mainly selling vegetarian dishes. The wife, also the cook, gets some pocks (麻子in Chinese)on her face. Her tofu dishes are pretty popular among the guests. However, some guests told her that they want to eat some meat rather than just tofu. So she bought some beef and added them to her tofu. That tofu dish with beef becomes more popular and her guests give her the name: Mapo tofu. So Mapo means a woman with pocks on her face. Along with the popularity of this dish, “mapo” has become a kind of flavor that has also been used in other dishes now.\nWhat is mapo tofu made of?\nMapo tofu is made with tofu, ground meat (pork or beef), and a spicy base sauce made with doubanjiang (the soul chili paste from Sichuan cuisine), aromatics (garlic, ginger, and scallion), chili powder, soy sauce, scallion or garlic greens, and ground Sichuan peppercorns.\nWhy it is so popular\nIf you visit Sichuan restaurants, you will find it is on almost every menu. This dish is famous throughout China and Asia with many variations worldwide. The hot, numbing, and aromatic flavor comes along with the crispy meat and soft silken texture, which make mapo tofu the best tofu dish. The thick sauce from this dish pairs exceptionally well with steamed rice, noodles, or steamed buns.\nFor home cooking, although the ingredient list seems to be a little bit long, most of the ingredients are quite common and easy to find Sichuan seasonings.\nAdditionally, mapo tofu is a healthy dish that is rich in protein and low in calories.\nType of tofu to use\nAlthough theoretically, both soft and firm tofu can be used to make this dish.\nI believe that soft tofu is the best choice for mapo tofu. Soft tofu is tender enough but can hold its shape when gently cooked. Firm tofu is not tender enough and silken tofu will lose its shape. If you want to try to use silken tofu, I recommend this one pot tofu and egg because there is almost no moving during the cooking process and that one is really great too. But I don’t recommend using firm tofu for this dish.\nWhat to serve with Mapo tofu\nMapo tofu itself is a dish with robust flavors. When eating alone, it might be slightly salty and spicy. Mapo tofu is best served hot over a bed of white or brown rice. The savory and spicy flavor of the mapo tofu will be absorbed into the grains and give you an unforgettable eating experience. You can also serve mapo tofu with plain staple food, such as noodle soup, steamed rice, steamed buns, and all kinds of porridge.\n🧾 Ingredients Breakdown\nThere are several essential ingredients for mapo tofu that we need to know one by one before starting the cooking.\nDoubanjiang (豆瓣酱)\nDoubanjiang is named the soul of Sichuan cuisine and is also known as broad bean paste. It is the essential ingredient for real Szechuan mapo tofu. Real Szechuan doubanjiang is full of flavor after a long time of fermentation. You can search for it in Asian stores or buy it from Amazon.\nDouchi (豆豉)\nDou-chi (豆豉) is also known as fermented black beans. You can try to get some from the local Asian market or purchase some from amazon: Chinese Douchi – Fermented Black Beans – 16 Oz Bag Each. Both two ingredients should be slightly chopped before use.\nGrounded Sichuan peppercorn powder\nFreshly grounded Szechuan peppercorn powder (现磨花椒粉)is another important seasoning that highlights the dish. In almost every Szechuan-style restaurant, they sprinkle freshly grounded Szechuan peppercorn powder before serving. But it is ok to skip this if you really do not like the numbing taste. But for Szechuan peppercorn lovers, do not skip this step. It will enhance your mapo tofu to another level.\nGarlic greens\nGarlic greens (蒜苗) are the tender plant of garlic. In Sichuan province, people love to use garlic greens in Mapo tofu instead of scallion greens. It is fresh, bright, and with a hint of garlicky flavor. Real Sichuan mapo tofu uses garlic green, but it is completely alternative to scallions or green onions.\nCook’s Note\nHow to remove the raw taste\nSome people may be sensitive to the raw taste of soy products, especially tofu. If this is the case for you, rinsing or soaking the tofu cubes in boiling water with a little amount of salt can help to make the tofu tenderer and much strong. So you will not break them.\nHow to keep the shape of the tofu\nWhen you cook Mapo tofu, gently back-push the dish with a spatula or spoon to avoid breaking the tofu. And don’t move them too frequently.\nControl the salt\nSince both doubanjiang and fermented soybeans are salty, then try the dish before adding any amount of salt.\nLet the sauce combine\nDuring the braising process, use the slowest fire to cook the tofu and let it simmer for a while so the flavors can be absorbed well. This may be a bit difficult for beginners. If you think these steps are complicated, you can try this compound seasoning sauce from Amazon.\n🔪Instructions\n1. Add 1/2 teaspoon of salt and 1/4 teaspoon of ground white pepper with minced beef. Mix well and set aside.\n2. Cut tofu into square cubes (around 2cm). Bring a large amount of water to a boil and then add a pinch of salt. Slide the tofu in and cook for 1 minute. Move out and drain.\n3. Get a wok and heat up around 2 tablespoons of oil, fry the minced meat until crispy. Transfer out beef and leave the oil in.\n4. Add another 1 tablespoon of vegetable cooking oil and fry doubanjiang for 1 minute over slow fire until the red turns red (bring us a lovely red color dish).\n5. Add fermented black beans, garlic, scallion white, ginger, and fermented black beans to cook for 30 seconds until aroma. Optionally mix pepper flakes in. Pepper flakes should be added at the end because it contains little water and can be burnt easily.\n6. Then pour in water or stock. Add light soy sauce, sugar, and half of the cooked beef (providing more flavor to the soup) after the broth boils and let it continue simmering for 2-3 minutes.\n7. Place the tofu in, and simmer for another 6-8 minutes. The longer time of simmering helps the tofu to absorb the flavors.\n8. During the process of simmering, mix 1 tablespoon of cornstarch with 2.5 tablespoons of water in a small bowl to make water starch. Stir the water starch and then pour half of the mixture into the simmering pot. Back push and wait for around 30 seconds and then pour the other half. You can slightly taste the tofu and add a pinch of salt if not salty enough. Add cooked beef to create some crispy texture and then drizzle sesame oil. Mix well.\n9.Transfer out when almost all the seasonings stick to tofu cubes. Sprinkle Szechuan peppercorn powder (to taste)and chopped garlic greens if using. The best way of serving mapo tofu is simply with steamed rice or noodles. The sauce is so good.\nMapo Tofu Recipe\nFamous Mapo Tofu Recipe From Sichuan Cuisine. Recipe video below.\n5 from 116 votes\nCook ModePrevent your screen from going dark\nPrint\nPin\nRate\nCourse: Main Course\nCuisine: Sichuan\nKeyword: Mala, tofu\nPrep Time: 10 minutes minutes\nCook Time: 10 minutes minutes\nTotal Time: 20 minutes minutes\nServings: 2\nCalories: 501kcal\nAuthor: Elaine\nIngredients\n450 g soft tofu ,I am using Szechuan tender lushui tofu\n100 g minced meat-beef or pork\n1/2 tbsp. sesame oil\n1/2 tsp. salt\n3 tbsp. cooking oil , divided\n1.5 tbsp. Doubanjiang ,roughly chopped\n1/2 tbsp. fermented black beans ,also known as dou-chi and fermented soya beans, roughly chopped\n1 tbsp. pepper flakes or powder ,optional\nwater or broth for braising ,I use 400ml this time\n1 tbsp. light soy sauce\n1 tsp. sugar ,optional for reducing the spiciness\n2 scallion whites ,finely chopped\n4 garlic greens or scallion greens ,finely chopped\n2 garlic cloves ,finely chopped\n5 ginger slices ,finely minced (around 1 teaspoon)\n1/2 tbsp. Sichuan pepper for making fresh ground powder\nWater starch\n2 and 1/2 tablespoon water\n1 tbsp. cornstarch\nServing\nsteamed rice for serving\nInstructions\nMarinate the beef or pork\nAdd a small pinch of salt and ground pepper in minced beef or pork. Mix well and set aside.\nBlanch tofu in water\nCut tofu into square cubes (around 2cms). Bring a large amount of water to a boil and then add a pinch of salt. Slide the tofu in and cook for 1 minute. Move out and drain. This helps to remove the raw soy flavor form tofu.\nGet the \"mapo\" flavor\nGet a wok and heat up around 2 tablespoons of oil, fry the minced meat until crispy. Transfer out and leave the oil in.\nAdd another 1 tablespoon of vegetable cooking oil and fry doubanjiang for 1 minute over slow fire until the red turns red (bring us a lovely red color dish) and add fermented black beans, garlic, scallion white and ginger, cook for 30 seconds until aroma. Optionally mix pepper flakes in. Pepper flakes should be added at the end because it contains little water and can be burnt easily.\nPour in water or stock. Add light soy sauce, sugar and half of the cooked beef (providing more flavors to the soup) after the broth boils and let it continue simmering for 2-3 minutes. Place the tofu in, simmer for another 6-8 minutes. The longer time of simmering helps the tofu to absorb the flavors.\nPrepare the starch water and thicken the sauce\nDuring the process of simmering, mix 1 tablespoon of cornstarch with 2.5 tablespoons of water in a small bowl to make water starch. Stir the water starch and then pour half of the mixture to the simmering pot. Back push and wait for around 30 seconds and then pour the other half. You can slightly taste the tofu and add pinch of salt if not salty enough. Add cooked beef to creates some crispy texture and then drizzle sesame oil. Mix well.\nAdd a numbing feeling and serve!\nTransfer out when almost all the seasonings stick to tofu cubes. Sprinkle Szechuan peppercorn powder (to taste)and chopped garlic greens if using.\nServe immediately with steamed rice.\nVideo\nNutrition\nCalories: 501kcal | Carbohydrates: 21g | Protein: 22g | Fat: 35g | Saturated Fat: 6g | Cholesterol: 35mg | Sodium: 1072mg | Potassium: 769mg | Fiber: 3g | Sugar: 6g | Vitamin A: 2390IU | Vitamin C: 6.1mg | Calcium: 137mg | Iron: 4.7mg\nHow to turn Mapo tofu into vegan\nVegan readers, skip the minced pork or beef. And another choice is to replace the meat with mushrooms either dried or fresh to enhance the flavor. Mapo tofu with mushrooms.\nLeave a Reply Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\n273 Comments\nIdentical recipe to the one i learned in Culinary school (ICE). Fabulous final product!\nReply\nThanks Rico, It is an honor to receive the chef’s approval.\nReply\nVery good tips!!!\nI learned the real Sichuan style Mapo Tofu. Thanks a lot!!\nReply\nYou are welcome! So happy you like it!\nReply\nWelcome to my little corner with easy-to-follow Chinese recipes. Don't be limited by the site name. Know me more from About Page.\n10506shares",
+ "ingekort": false
+}

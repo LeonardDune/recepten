@@ -1,0 +1,220 @@
+{
+ "soort": "klassieker",
+ "gerecht": "Moussaka",
+ "keuken": "grieks",
+ "link": "https://miakouppa.com/moussaka/",
+ "recept": [
+  {
+   "name": "Moussaka",
+   "recipeYield": [
+    "12",
+    "12 servings"
+   ],
+   "prepTime": "PT165M",
+   "cookTime": "PT40M",
+   "totalTime": "PT210M",
+   "recipeIngredient": [
+    "1 medium yellow onion",
+    "3/4 cup olive oil",
+    "2 pounds ground meat (we use a mixture of veal and lamb-but pork can also be used)",
+    "2 cups tomato sauce (we use homemade; but you can use a good quality strained tomato sauce)",
+    "1/2 cup water",
+    "1 ½ tsp salt",
+    "1/2 tsp ground cinnamon",
+    "1/2 tsp ground pepper",
+    "12 medium size potatoes (we like to use yellow flesh potatoes)",
+    "vegetable oil for frying",
+    "7 medium sized eggplants",
+    "1 tsp salt",
+    "olive oil for brushing onto eggplant",
+    "1/2 cup olive oil",
+    "1 cup all purpose flour",
+    "2 liters milk (we use 2% lactose free milk)",
+    "7 eggs (beaten)",
+    "1 tsp salt",
+    "1/2 tsp ground nutmeg",
+    "1/4 cup plain breadcrumbs",
+    "1/4 cup mizithra cheese (or grated parmesan or romano cheese)",
+    "1/2 cup crumbled feta cheese (optional)"
+   ],
+   "recipeInstructions": [
+    {
+     "@type": "HowToSection",
+     "name": "Prepare the meat sauce",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "In a medium sized saucepan fry the finely diced onion in the 3/4 cup olive oil until the onion is soft and slightly caramelized.",
+       "name": "Saute",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-0-0"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Add your ground meat to the pot, breaking it apart so that you don’t have clumps of meat sticking together.",
+       "name": "Saute",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-0-1"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Add the tomato sauce, 1/2 cup water, 1 ½ teaspoon salt, 1/2 teaspoon cinnamon and 1/2 teaspoon pepper and cook over medium heat, covered, for one hour.",
+       "name": "Cook",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-0-2"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Check your pot frequently and stir your meat mixture. If it appears to be drying out, simply add more tomato sauce or water. When the hour is done, taste and adjust seasoning if required. Set aside.",
+       "name": "Cook",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-0-3"
+      }
+     ]
+    },
+    {
+     "@type": "HowToSection",
+     "name": "Prepare the potatoes",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "Peel and slice your potatoes into rounds, about 1/4 inch thick. If you have a mandolin, this would be a good time to use it…otherwise use a knife (and be careful!).",
+       "name": "Peel",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-1-0"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Soak your potatoes in cold water for approximately 10 minutes. Drain and salt the potatoes.",
+       "name": "Soak",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-1-1"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Place approximately 1 inch of vegetable oil into a frying pan and fry the potato rounds in batches. (You can check if your oil is ready by dropping in one sacrificial potato slice and waiting for it to start frying.)",
+       "name": "Fry potatoes",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-1-2"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Fry the potatoes until they are golden brown on both sides and then drain them on paper towels.",
+       "name": "Fry potatoes",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-1-3"
+      }
+     ]
+    },
+    {
+     "@type": "HowToSection",
+     "name": "Prepare the eggplant",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "Slice eggplants lengthwise (maybe you should get a mandolin) and soak them in cold water for approximately 10 minutes.",
+       "name": "Slice eggplant",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-2-0"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Drain eggplant slices and salt them evenly using 1 tsp salt. At this point you can choose to either broil or fry your eggplant slices; instructions for both follow:",
+       "name": "Drain eggplant",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-2-1"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Broiling:  Line your baking tray with parchment paper. Place eggplant slices on tray, being careful not to overlap the slices.  Brush top side with olive oil and broil for 5 – 10 minutes. Flip eggplant slices over, brush top side with olive oil and return to broil for another 5 – 10 minutes. You will have to repeat this step several times in order to cook all your eggplant. Set aside.",
+       "name": "Broil eggplant",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-2-2"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "OR",
+       "name": "OR",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-2-3"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Frying:  Heat the same oil that you used to fry your potatoes over medium heat. Fry the eggplant slices until golden brown on both sides.  Remove them and place on a plate lined with paper towels to drain.  You will have to do this in batches. ",
+       "name": "Fry eggplant",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-2-4"
+      }
+     ]
+    },
+    {
+     "@type": "HowToSection",
+     "name": "Béchamel sauce",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "Heat 1/2 cup olive oil in a heavy saucepan over high heat.",
+       "name": "Heat oil",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-3-0"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Add 1 cup flour and mix continuously so that flour does not burn and cook for approximately 2 to 3 minutes. You don’t want your flour to brown",
+       "name": "Make roux",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-3-1"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Slowly add 2 liters of milk and then slowly stream in 7 beaten eggs. You must stir this mixture constantly with a wooden spoon or whisk.  Season with salt.",
+       "name": "Add milk and eggs",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-3-2"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Cook béchamel sauce for about 10 minutes, until it has thickened but is still easily poured. You can tell if your sauce is ready if it coats a wooden spoon and you can draw a line across it with your finger.",
+       "name": "Cook bechamel",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-3-3"
+      }
+     ]
+    },
+    {
+     "@type": "HowToSection",
+     "name": "Assemble the moussaka and bake",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "text": "Preheat oven to 350 degrees Fahrenheit.",
+       "name": "Preheat oven",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-4-0"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Pour any juices from the meat mixture into bottom of a 11 x 14 inch pan. If there are no juices, oil the bottom of the pan slightly with some olive oil.",
+       "name": "Drain liquid",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-4-1"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Layer the fried potato slices on the bottom of pan. It is fine if they overlap.",
+       "name": "Arrange potatoes",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-4-2"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "On top of potatoes layer meat mixture using a slotted spoon to drain off any excess liquid.  Sprinkle meat with a light dusting of nutmeg.",
+       "name": "Add meat",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-4-3"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Layer the eggplant slices on top of meat.  Add crumbled feta over eggplant (optional).",
+       "name": "Arrange eggplant",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-4-4"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Pour béchamel sauce over eggplant, spreading it evenly so that all eggplant is covered.",
+       "name": "Pour bechamel",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-4-5"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Sprinkle the béchamel with 1/4 cup breadcrumbs and 1/4 cup mizithra. Bake for 40 minutes until heated through and top is golden brown. Enjoy.",
+       "name": "Bake",
+       "url": "https://miakouppa.com/moussaka/#wprm-recipe-33357-step-4-6"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tekst": "Authentic Greek Moussaka Recipe | Mia Kouppa\nSkip to content\nMia Kouppa\nTaking the guesswork out of Greek cooking…one cup at a time\nMia Kouppa\nTaking the guesswork out of Greek cooking…one cup at a time\nHome » Recipes » Main Courses » Beef, Pork and Lamb\nAuthentic Greek Moussaka Recipe\nBymiakouppa\nOctober 7, 2025August 14, 2026\nJump to Recipe\nJump to Video\nPrint Recipe\nComments\nThis authentic Greek moussaka recipe is made with layers of eggplant, potato, a rich meat sauce and creamy béchamel. It’s the traditional moussaka we grew up eating in our Greek home, and we’re sharing all of our tips to help you make it successfully at home.\nGrowing up in a Greek home, moussaka was a meal that was made pretty regularly. My parents probably made it once a month, and none of us ever tired of it! There is something so comforting and nostalgic about this iconic Greek meal. Knowing that the person who prepared it dedicated time and effort to making each layer just right is a very special feeling. As kids, I am not sure that my siblings and I thought about it that way – all we knew is that we loved it!\nMoussaka is without a doubt a classic Greek dish. It is in fine company with other classic casserole dishes, like my authentic pastitsio recipe and Greek-inspired meals like this always-popular Eggplant, potato and mozzarella baked casserole If you love traditional dishes like this one, explore our collection of easy Greek recipes to make at home.\nWhy you’ll love this authentic Greek moussaka\nWelcome to the very first Mia Kouppa post…again! It is so wonderful that you are here! This recipe will always hold a special place in my heart.\nWhen Billie and I were trying to decide which recipe to launch our website with, the decision was easy. We chose a meal which typically sends shivers of fear down the backs of Greeks and non-Greeks alike. The mighty moussaka! Often ridiculed for sounding like the excrement of wild deer, and feared for its many steps and layers, moussaka truly is a celebratory meal, and we have a lot to celebrate! We hope you do too.\nMy parents’ moussaka has its own twist, and I am SO happy to share their recipe with you all. My parents very rarely use butter. For them, olive oil is gold, and finds itself in most dishes. So, the béchamel sauce which forms the top layer of their moussaka is made with olive oil (crazy right!?).\nMy parents also use lactose free milk and at times broil the eggplants instead of frying them. Both instructions are below. This results in a light meal which does not leave you feeling heavy and bloated. Instead, you will be left feeling incredibly happy. Their moussaka is, in fact, divine. So set aside a few hours, put on some Greek music and get ready to send your taste buds to Greece (or at least, to my parents’ kitchen).\nKey ingredients\nEggplant This is an essential ingredient in moussaka. I usually use the regular purple globe eggplants – ideally ones that are either small or medium sized.\nPotato Any potato will do technically (not sweet potatoes of course) but my preference is to use yellow fleshed or Yukon Gold potatoes. They are creamy, flavourful and perfect in this recipe.\nFor the meat sauce\nGround meat I like to use a combination of ground veal and ground lamb to make moussaka. A great balance of flavour!\nOnion I use a yellow onion which caramelizes really well and has a subtle sweet flavour.\nOlive oil I sauté the onion in olive oil for the best flavour. Of course, I only use Greek olive oil.\nTomato sauce I use homemade tomato sauce whenever I can. Otherwise, a good quality passata works well too.\nCinnamon Greeks often add cinnamon to savoury meat dishes. It may sound unusual, but trust me, it is amazing!\nSalt & pepper Basic seasonings which make almost everything taste better!\nFor the béchamel sauce\nOlive oil My Greek parents taught me that the best way to make béchamel is to use olive oil – and I agree! The olive oil makes for a delicious and light béchamel. I use Greek olive oil of course!\nMilk I have made this béchamel sauce with lactose-free milk, full lactose milk, skim milk, full fat milk and everything in between. Any dairy milk will work well in this sauce.\nFlour All purpose flour, also known as plain or regular flour, is used to help thicken up the sauce.\nEggs I use large eggs in this béchamel, and they add richness to the sauce.\nNutmeg A touch of nutmeg goes a long way to adding flavour to the sauce.\nBreadcrumbs I like to add a sprinkling of plain breadcrumbs on top of my béchamel sauce before baking it. It adds a lovely texture to the moussaka.\nMizithra cheese This is a hard Greek cheese made of sheep milk or a combination of sheep and goat milk. Mizithra is salty and really quite delicious.\nFeta (optional) Sometimes I also add some crumbled feta on top of the eggplant layer. This is a nice addition, but really not necessary.\nHow to make it\nThere are many steps to making a moussaka. I have tried to describe things in a way which makes it easier to follow and easier to plan; you can do some of these steps in advance.\nInstructions – Meat layer\nStep 1\nIn a medium sized saucepan fry the finely diced onion in the 3/4 cup olive oil until the onion is soft and slightly caramelized. Add your ground meat to the pot, breaking it apart so that you don’t have clumps of meat sticking together.\nStep 2\nAdd the tomato sauce, water, salt, cinnamon and pepper and cook over medium heat, covered, for one hour.\nStep 3\nCheck your pot frequently and stir your meat mixture. If it appears to be drying out, simply add more tomato sauce or water. When the hour is done, taste and adjust seasoning if required. Set aside.\nInstructions – Potatoes\nStep 1\nPeel and slice your potatoes into rounds, about 1/4 inch thick. If you have a mandolin, this would be a good time to use it…otherwise use a knife (and be careful!).\nStep 2\nSoak your potatoes in cold water for approximately 10 minutes. Drain and salt the potatoes.\nStep 3\nPlace approximately 1 inch of vegetable oil into a frying pan and fry the potato rounds in batches. (You can check if your oil is ready by dropping in one sacrificial potato slice and waiting for it to start frying.)\nStep 4\nFry the potatoes until they are golden brown on both sides and then drain them on paper towels.\nInstructions – Eggplant\nStep 1\nSlice eggplants lengthwise (maybe you should get a mandolin) and soak them in cold water for approximately 10 minutes.\nStep 2\nDrain eggplant slices and salt them evenly using 1 tsp salt.\nStep 3\nBroiling: Turn your oven on broil. Line your baking tray with parchment paper. Place eggplant slices on tray, being careful not to overlap the slices.\nBrush top side with olive oil and broil for 5 – 10 minutes. Flip eggplant slices over, brush top side with olive oil and return to broil for another 5 – 10 minutes.You will have to repeat this step several times (broil in batches) in order to cook all your eggplant. Set aside.\nOR\nFrying: Heat your oil over medium heat; you can use the same pan you used to fry the potatoes. Fry the eggplant slices until they are golden brown on both sides. Remove and place on a plate lined with paper towels to remove excess oil. Continue until all of your eggplant is fried. You will have to do this in batches.\nInstructions – Béchamel sauce\nStep 1\nHeat 1/2 cup olive oil in a heavy saucepan over medium heat.\nStep 2\nAdd 1 cup flour and mix continuously so that flour does not burn and cook for approximately 2 to 3 minutes.\nStep 3\nSlowly add the milk and then slowly stream in the beaten eggs. You must stir this mixture constantly with a wooden spoon or whisk. Add 1 tsp salt.\nStep 4\nCook béchamel sauce for about 10 minutes, until it has thickened but pours easily. You can tell your sauce is ready if it coats a wooden spoon and you can draw a line across it with your finger.\nInstructions – Assembly\nStep 1\nPreheat oven to 350 degrees Fahrenheit.\nStep 2\nPour any juices from the meat mixture into the bottom of a 11 x 14 inch pan. If there are no juices, oil the bottom of the pan slightly with some olive oil.\nStep 3\nLayer the fried potato slices on the bottom of pan. It is fine if they overlap. On top of potatoes layer the meat mixture using a slotted spoon to drain off any excess liquid. Sprinkle meat with a light dusting of nutmeg.\nStep 4\nLayer the eggplant slices on top of meat. Add crumbled feta cheese over eggplant (optional)\nStep 5\nPour béchamel sauce over eggplant, spreading it evenly so that all eggplant is covered.\nStep 6\nSprinkle the béchamel with breadcrumbs and mizithra. Bake for 40 minutes until heated through and top is golden brown. Enjoy.\nRecipe substitutions\nI use a mixture of ground veal and lamb to make moussaka, but you can use one or the other. You can also use some ground pork.\nThis recipe calls for aged mizithra which is a hard crumbly cheese made with leftover whey from the production of other cheeses which is then combined with either sheep or goat milk. If you can’t find it, be a little bit sad, and then substitute grated parmesan or romano cheese.\nI use lactose free milk in my béchamel sauce the way my parents do. You can use any dairy milk you want to however.\nCooking tips\nAlthough it can appear intimidating, I think you will discover that making moussaka is actually quite straightforward. With some advance planning you can even whip this together during a weeknight, impressing your family (unless you house teenagers, in which case little you do will impress them) and delighting your co-workers when you pack some up for lunch the next day.\nThe various layers of moussaka (except for the béchamel ) can be made in advance and kept in the refrigerator for a day or two. This will make baking your dinner a breeze.\nYou can prepare the meat sauce ahead of time; just make sure you drain it before storing it. Keep about 3 tablespoons of the liquid to line the bottom of your pan when it’s time to assemble your moussaka. You can also prepare the potatoes and eggplant ahead of time as well.\nThis recipe was made for an 11 x 14 inch baking pan, but moussaka is actually very versatile and very forgiving. If you have a smaller pan, don’t worry. You can easily half the recipe for a pan half the size. Otherwise, keep the quantities the same and you’ll either be faced with enough ingredients to make two smaller pans of moussaka, or you can toss any leftovers in the fridge and use them in other recipes. The ground meat can be used to make makaronia me kima (Greek spaghetti with meat sauce), the eggplant can be used in sandwiches or chopped up in a salad, and the fried potatoes can be eaten with ketchup and a smile. As for the béchamel sauce, you can maybe use it to make some macaroni and cheese (this is admittedly not very Greek).\nMy parents often prepare their eggplant slices by broiling them. If you do decide to broil your eggplant, be careful and keep a close watch. Ovens vary and you don’t want to burn the eggplants. If you’re a baker, not a broiler, no worries. You can also prepare the eggplant in exactly the same way, but instead of setting your oven to broil, bake the eggplant slices in a 350 degree oven. Just note that it will take the eggplant almost twice as long to cook this way. Another option is to fry the eggplant slices.\nFrequently asked questions\nWhat are the main ingredients in a moussaka?\nAlthough there are variations, in general moussaka is made up of layers of meat, eggplant, potato and it is topped with a béchamel sauce. Some people add zucchini, but this is not typical, or mandatory. The eggplant however is a must!\nIs moussaka difficult to make?\nIt really is not! There are a lot of steps, and it can be a bit time consuming, but it is not difficult. I have also written out the recipe with a lot of detail, and have included step by step photos in this post to ensure that you can have success with this recipe.\nHow do you make a traditional moussaka?\nA traditional moussaka is going to contain eggplant or aubergine. It will also contain a tomato based meat sauce, usually made with ground beef or lamb. The béchamel layer is a must, although the actual recipes vary.\nWhat makes this an authentic Greek moussaka recipe?\nThis is the moussaka we grew up eating in our Greek home, made with layers of eggplant, potatoes, a rich meat sauce and creamy béchamel. Our family’s version includes a few personal touches, including using olive oil in the béchamel. Like many traditional Greek recipes, moussaka varies from family to family, but the combination of vegetables, seasoned meat sauce and béchamel is at the heart of this classic Greek dish.\nRecipe variations\nAs with most meals, there are several variations of moussaka out there. Some recipes include cheese in the béchamel sauce, others add zucchini to the more traditional eggplant-only layer.\nYou can also make a vegan moussaka version which is actually pretty fantastic! I like to serve it during periods of lent, and to the vegans I love.\nRelated recipes\nAuthentic Greek pastitsio recipe\nBy Billie Bitzas\nPosted in Beef, Pork and Lamb, Main Courses, Pasta, Recipes\nThis authentic Greek pastitsio recipe (also spelled pastichio) is a classic Greek pasta bake made with layers of pasta, a rich meat sauce and creamy béchamel. It is the traditional pastitsio we grew up eating in our Greek home and remains a favourite in our family. Pastitsio (also Pastichio) is one of the most beloved…\nRooster with pasta and tomato sauce (Kokora kokkinisto me makaronia)\nBy miakouppa\nPosted in Chicken & Poultry, Main Courses, Pasta, Recipes\nA traditional Greek recipe of rooster stewed in a rich and fragrant tomato sauce. This meal is typically served over thick pasta noodles that are coated generously with grated mizithra cheese. Kokora kokkinisto me makaronia as it is called in Greek, is a meal that is often served on New Year’s Day. Μακαρονάδα με κόκορα…\nSpaghetti with meat sauce (Greek Makaronia me kima)\nBy miakouppa\nPosted in Beef, Pork and Lamb, Main Courses, Pasta, Recipes\nGreek spaghetti with meat sauce is a traditional meal. Spaghetti is topped with a generous portion of a rich, flavourful meat sauce and sprinkled with grated mizithra cheese. This is perfect comfort food, delicious any time of year but especially as the weather gets cooler. Μακαρόνια με κιμά. Stop! Before you read any further, you need…\nYouvetsi with chicken (Κοτόπουλο γιουβέτσι)\nBy Helen Bitzas\nPosted in Chicken & Poultry, Main Courses, Recipes\nTender chicken and wonderful orzo baked in a rich tomato based sauce. Made with chicken thighs and drumsticks which are fried until browned and then baked along with orzo in a tomato sauce. The meal is delicately flavoured with cinnamon, which is common in savoury Greek dishes. Youvetsi with chicken is pure comfort food and…\nSubscribe to our newsletter\nSign up for FREE and receive all our latest news and updates!\nWe love hearing from you! If you have made our recipes, or if you have a question or comment, or simply want to say Hi!, please leave a comment and star rating below! Also be sure to follow along with us, on Facebook, Instagram and Pinterest. We have lots of fun over there.\nThis post may contain some affiliate links, which means that we make a small commission off items you purchase at no additional cost to you.\nMoussaka\nA Greek classic of layered eggplant, potato, meat sauce and béchamel\n5 from 8 votes\nPrint\nPin\nRate\nCourse: Main Course\nCuisine: Greek\nPrep Time: 2 hours hours 45 minutes minutes\nCook Time: 40 minutes minutes\nTotal Time: 3 hours hours 30 minutes minutes\nServings: 12 servings\nCalories: 818kcal\nAuthor: miakouppa\nEquipment\nmandolin (optional, but strongly recommended)\n11 X 14 inch baking pan\nSauce pots\nFrying pan\nIngredients\nMeat Mixture\n1 medium yellow onion\n3/4 cup olive oil\n2 pounds ground meat we use a mixture of veal and lamb-but pork can also be used\n2 cups tomato sauce we use homemade; but you can use a good quality strained tomato sauce\n1/2 cup water\n1 ½ tsp salt\n1/2 tsp ground cinnamon\n1/2 tsp ground pepper\nPotatoes\n12 medium size potatoes we like to use yellow flesh potatoes\nvegetable oil for frying\nEggplants\n7 medium sized eggplants\n1 tsp salt\nolive oil for brushing onto eggplant\nBéchamel Sauce\n1/2 cup olive oil\n1 cup all purpose flour\n2 liters milk we use 2% lactose free milk\n7 eggs beaten\n1 tsp salt\n1/2 tsp ground nutmeg\n1/4 cup plain breadcrumbs\n1/4 cup mizithra cheese or grated parmesan or romano cheese\n1/2 cup crumbled feta cheese optional\nUS Customary – Metric\nInstructions\nPrepare the meat sauce\nIn a medium sized saucepan fry the finely diced onion in the 3/4 cup olive oil until the onion is soft and slightly caramelized.\n1 medium yellow onion, 3/4 cup olive oil\nAdd your ground meat to the pot, breaking it apart so that you don’t have clumps of meat sticking together.\n2 pounds ground meat\nAdd the tomato sauce, 1/2 cup water, 1 ½ teaspoon salt, 1/2 teaspoon cinnamon and 1/2 teaspoon pepper and cook over medium heat, covered, for one hour.\n2 cups tomato sauce, 1/2 cup water, 1 ½ tsp salt, 1/2 tsp ground cinnamon, 1/2 tsp ground pepper\nCheck your pot frequently and stir your meat mixture. If it appears to be drying out, simply add more tomato sauce or water. When the hour is done, taste and adjust seasoning if required. Set aside.\nPrepare the potatoes\nPeel and slice your potatoes into rounds, about 1/4 inch thick. If you have a mandolin, this would be a good time to use it…otherwise use a knife (and be careful!).\n12 medium size potatoes\nSoak your potatoes in cold water for approximately 10 minutes. Drain and salt the potatoes.\nPlace approximately 1 inch of vegetable oil into a frying pan and fry the potato rounds in batches. (You can check if your oil is ready by dropping in one sacrificial potato slice and waiting for it to start frying.)\nvegetable oil for frying\nFry the potatoes until they are golden brown on both sides and then drain them on paper towels.\nPrepare the eggplant\nSlice eggplants lengthwise (maybe you should get a mandolin) and soak them in cold water for approximately 10 minutes.\n7 medium sized eggplants\nDrain eggplant slices and salt them evenly using 1 tsp salt. At this point you can choose to either broil or fry your eggplant slices; instructions for both follow:\n1 tsp salt\nBroiling: Line your baking tray with parchment paper. Place eggplant slices on tray, being careful not to overlap the slices. Brush top side with olive oil and broil for 5 – 10 minutes. Flip eggplant slices over, brush top side with olive oil and return to broil for another 5 – 10 minutes. You will have to repeat this step several times in order to cook all your eggplant. Set aside.\nOR\nFrying: Heat the same oil that you used to fry your potatoes over medium heat. Fry the eggplant slices until golden brown on both sides. Remove them and place on a plate lined with paper towels to drain. You will have to do this in batches.\nolive oil for brushing onto eggplant\nBéchamel sauce\nHeat 1/2 cup olive oil in a heavy saucepan over high heat.\n1/2 cup olive oil\nAdd 1 cup flour and mix continuously so that flour does not burn and cook for approximately 2 to 3 minutes. You don’t want your flour to brown\n1 cup all purpose flour\nSlowly add 2 liters of milk and then slowly stream in 7 beaten eggs. You must stir this mixture constantly with a wooden spoon or whisk. Season with salt.\n2 liters milk, 7 eggs, 1 tsp salt\nCook béchamel sauce for about 10 minutes, until it has thickened but is still easily poured. You can tell if your sauce is ready if it coats a wooden spoon and you can draw a line across it with your finger.\nAssemble the moussaka and bake\nPreheat oven to 350 degrees Fahrenheit.\nPour any juices from the meat mixture into bottom of a 11 x 14 inch pan. If there are no juices, oil the bottom of the pan slightly with some olive oil.\nLayer the fried potato slices on the bottom of pan. It is fine if they overlap.\nOn top of potatoes layer meat mixture using a slotted spoon to drain off any excess liquid. Sprinkle meat with a light dusting of nutmeg.\n1/2 tsp ground nutmeg\nLayer the eggplant slices on top of meat. Add crumbled feta over eggplant (optional).\n1/2 cup crumbled feta cheese\nPour béchamel sauce over eggplant, spreading it evenly so that all eggplant is covered.\nSprinkle the béchamel with 1/4 cup breadcrumbs and 1/4 cup mizithra. Bake for 40 minutes until heated through and top is golden brown. Enjoy.\n1/4 cup plain breadcrumbs, 1/4 cup mizithra cheese\nVideo\nNotes\nBaking eggplant slices: An alternative way to prepare the eggplant is to bake or roast the slices. Bake in the middle rack of your oven at 350 degrees F until slightly golden and soft. You will have to do this in batches.\nMake ahead tip: You can prepare the meat sauce ahead of time; just make sure you drain it before storing it. Just keep about 3 tablespoons of the liquid to line the bottom of your pan, when it’s time to assemble your moussaka.\nYou can also prepare the potatoes and eggplant ahead of time as well.\nNutrition\nCalories: 818kcal | Carbohydrates: 73g | Protein: 31g | Fat: 47g | Saturated Fat: 13g | Polyunsaturated Fat: 4g | Monounsaturated Fat: 25g | Trans Fat: 1g | Cholesterol: 170mg | Sodium: 1060mg | Potassium: 2147mg | Fiber: 15g | Sugar: 22g | Vitamin A: 661IU | Vitamin C: 51mg | Calcium: 310mg | Iron: 5mg\nThanks for sharing!\n3311\nshares\nFacebook2369\nTwitter\nPinterest942\n40 Comments\nThis is great. Important blog to keep these great recipes going for eternity.\nReply\nThank you Nick!! We think so too!\nReply\nWow! nice job! will have to get this to my Syrian wife to make\nReply\nThanks Nick… let us know if you have any questions, and feel free to put any comments in, after you’ve tried it 🙂\nReply\nI made it today. It’s super delicious. Thank you very much Helen. The way you explain the recipe was very clear and the pictures made it very easy to visualize what you were describing. Good job!!!!\nReply\nThat is wonderful to hear Nahla!! I am so glad you enjoyed it, and thank you so much for your comments 🙂\nReply\nI made this again today. 2nd time. The bechamel is delicious on it’s own with a spoon. Best I’ve ever had. I did a meatless version and 1/2’ed the recipe with 4 eggs. I love your recipes and continue to check your site regularly. Thank you for the detailed pictures (which I consult a lot) and the explanations. I took out a greek cookbook from the library – nowhere as fun as your site is. Cheers!\nReply\nOh thank you Marina for your feedback and kind words of support. We are so happy that you are enjoying Mia Kouppa and hope that we continue to provide you with inspiration and recipes you are interested in trying 🙂\nReply\nThank you for sharing this recipe. I made this today and it was delicious! The only issue I had was that they expanded to the point where one of the sides would always break. Could it be that I’m wrapping them too tight?\nThanks again!\nReply\nHi Jon!! Thanks for your comment. Is it possible you posted this question on the wrong recipe? Let us know what you were making, and we’ll try to help. Thanks!\nReply\nOh geez! I was so taken by your website I must have lost track. My comment was meant for the bougatsa. It was delicious, but most exploded out the side of the filo parcels. I believe I should have let the custard cool, as many other sites warn that the custard should cool completely or else condensation will occur within the bougatsa.\nP.s. Your website is great!\nLOL…that’s okay!! We’re happy to hear that 🙂 Thank you for your kind words about our site. As for the bougatsa, we will be sure that we edit the post to indicate that the custard should not be piping hot. It’s true that this can make a difference, as well as being sure not to overstuff each bougatsa. Thanks again for your comment and we’re so happy you enjoyed your messy bougatsa 🙂\nSO delicious and decadent! I feel as though I could fall asleep right now! Haha!\nWe filled our bellies with this along with Maroulosalata. Thank you for sharing your family’s recipes with us!\nReply\nThat makes us so happy Susan! Thank you for inviting us to your family table. We’re so happy that you loved our recipes 🙂 Thanks for letting us know!\nReply\nI’ve been reading a lot of moussaka recipes, out of curiosity for the variations.\nOne thing I’ve found after making moussaka myself a few times is that really, all the ingredients are already done when you put it in the oven, except for the browning of the béchamel sauce. My tip is to also turn on the grill of the oven – if it has one. That way, the top layer is ready after about ten minutes, depending on the distance to the grill element.\nIf you make it fresh, with still warm ingredients and put it in a preheated, hot oven and grill, this saves you half an hour of cooking time 🙂\nReply\nPre-planning is definitely helpful!! Thanks for stopping by 🙂\nReply\nKoritsia😋(Girls) YOU ARE THE BEST, not forgetting your Mom &\nDad too!!\nThank you for “breaking” down the recipes to measured ingredients!!😄 as the “word of mouth” recipes from my mother & Godmother (immigrants to the States) had to be developed myself so as to be passed on to my daughter (1) & daughters-in-law (4). Now they can carry on with your recipes. BRAVO, to your patience in creating these accurate & fantastic recipes.\nReply\nThank you SO much Bessie for your kinds words and encouragement! We are so grateful and happy to know that you are appreciating our efforts. Thank you so much for taking the time to write! It really means a lot to us 🙂 xoxo Helen & Billie\nReply\nMade my first moussaka ever, following your recipe and it was amazing! Thank you\nReply\nYay!!!! Really so happy to hear that! 🙂 Thank you for letting us know xoxo Helen & Billie\nReply\nHi Girls!\nCould you make a video of this recipe, for moussaka?\nI just made it for the first time using your recipe.\nThe béchamel sauce was a little tricky.\nI love your recipes and good humour!\nBravo for sharing Greek recipes with measurements! 👏🏽\nReply\nThank you so much Tamarra! We are thrilled that you are enjoying our website. We try to make as many videos as possible – moussaka is definitely on the list! If you have any questions about the bechamel, let us know! xoxo Helen & Billie\nReply\nThank you so much! ☺️\nFor the béchamel sauce, how do you keep it creamy?\nMy béchamel got thick.\nHi Tamarra! You are welcome. You can try adding a little more milk; the flour brand could make a bit of a difference leading to a thicker bechamel. Also, make sure not to cook it down too much. Hope that helps! xoxo Helen & Billie\nI will keep this in mind.\nThank you again. 🥰\nReply\nEnjoy 🙂 xoxo Helen & Billie\nReply\nFirst-rate eggplants were available for a reasonable price (for a change). Rather than making my usual baba ghannouj, I decided to go with your moussaka. The bottom layer of potatoes was very popular, as was the bechamel. It was a delicious, thoroughly enjoyable meal, and yet another recipe to add to the repertoire.\nReply\nOh that is wonderful Charles! Thank you for trusting our recipe with you eggplants 🙂 So glad that you enjoyed it! Thanks for being here with us, and for taking the time to comment! xoxo Helen & Billie\nReply\nBest recipe ever! Used a famous chefs recipe (AP 😉) before but this one is so tasty, never using another recipe again! 😍\nReply\nYay!!! Thank you Ellen for taking the time to comment! We really appreciate it and are thrilled that you loved our moussaka recipe! Hope you continue to find much to love here with us 🙂 xoxo Helen & Billie\nReply\nI had a leg of lamb and thought about Moussaka.. came here and found your recipe. It turned out perfect! Delicious! Thank you\nReply\nYay!!! Thank you so much for letting us know! We are thrilled that you loved it! Hope you continue to find much to love here with us 🙂 xoxo Helen & Billie\nReply\nThis is a perfect recipe. Love the step-by-step detailed instructions that are so easy to follow. The cinnamon makes it magical, love your olive oil béchamel, and your special tips for ensuring it turns out perfect. Thank you Helen and Billie.\nReply\nThank you so much Fiona for your kind words, and for taking the time to comment! We truly appreciate it! We are thrilled that you love our moussaka recipe, and that we were able to provide you with an easy to follow recipe! Hope you continue to find more to love here with us! xoxo Helen & Billie\nReply\nI love moussaka but never make it because my Lebanese husband is allergic to eggplant. (A source of much lamentation for him!). Is there a substitute for it? I thought of zucchini, but felt it would be too wet.\nReply\nHi Suzi! Many people do add zucchini to their moussaka (not to replace the eggplant, but to add to it). We don’t do that, but in theory then, you should be able to replace the eggplant with zucchini. Be sure to roast it first to remove excess liquid. Otherwise, you can simply keep your moussaka to potatoes, meat sauce and bechamel. One of us has a husband who does not like eggplant, so he usually pulls it out when eating moussaka, and loves it 🙂 Hope that helps and that you give our recipe a try! xoxo Helen & Billie\nReply\nfor the potatoes, roughly how many pounds would that be? I never know what medium potatoes are!\nReply\nHi Joanne! Typically 2 medium sized potatoes would be about a pound, so you would want a total of about 4 – 6 pounds of potatoes. Truly, it does not have to be exact. If you have a little more potato (or a little less) that is okay! The important thing is to make sure you have at least one good layer of potato, with potatoes overlapping. If you have some places where you have 2 layers of potato, that is fine. If you have too many, simply keep them to the side – they are great with a bit of salt, dipped into tzatziki (or ketchup!). Hope that helps! xoxo Helen & Billie\nReply\nTerrific instructions, easy to follow, I had never made this before, and it turned out really tasty.\nThanks so much,\nrs\nReply\nOh that is so great to hear! Thanks you so much for giving our recipe a try, and letting us know that you loved it! Hope you continue to find much more to enjoy here with us 🙂 xoxo Helen & Billie\nReply\n5 from 8 votes (2 ratings without comment)\nLeave a Reply Cancel reply\nAbout Us\nYia sas! Welcome to our family! Get ready to explore the vast, delicious, and varied world of Greek and Mediterranean cuisine. We are (from left to right) Billie, Mama Dimitra, Baba George and Helen, and here you will find all of our amazing family recipes, and more! We take pride in presenting recipes that we know will help you succeed in the kitchen, and which you will be proud to serve to your family and friends. Enjoy!\nRead more\nConnect & follow\nFacebook\nInstagram\nTwitter\nPinterest\nYouTube\nTikTok\nReader Favorites\nGreek Holiday Favourites\nMelomakarona, Greek Christmas Honey Cookies\nBaklava\nKourabiethes, Greek Almond Cookies\nMelomakarona Cheesecake\nFacebook\nSAVEUR BLOG AWARDS\n2.4K\n942\nRate This Recipe\nRecipe Ratings without Comment\nSomething went wrong. Please try again.",
+ "ingekort": false
+}
