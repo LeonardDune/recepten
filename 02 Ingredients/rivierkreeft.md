@@ -9,6 +9,7 @@ origin:
 aliases:
   - crayfish
 foodex2: A02FG
+engels: crayfish
 ---
 
 ## Beschrijving

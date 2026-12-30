@@ -12,6 +12,7 @@ aliases:
   - cloves
   - clove
 foodex2: A01AL
+engels: clove
 ---
 
 ## Beschrijving

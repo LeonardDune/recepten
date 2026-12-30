@@ -12,6 +12,7 @@ aliases:
   - plakrijstmeel
   - glutinous rice flour
 foodex2: A003F
+engels: glutinous rice flour
 ---
 
 ## Beschrijving

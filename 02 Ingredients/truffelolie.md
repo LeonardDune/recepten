@@ -9,6 +9,7 @@ origin:
 aliases:
   - truffle oil
 foodex2: A036N
+engels: truffle oil
 ---
 
 ## Beschrijving

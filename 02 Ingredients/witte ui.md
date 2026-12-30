@@ -10,6 +10,7 @@ aliases:
   - white onion
   - white onions
 foodex2: A0DND
+engels: white onion
 ---
 
 ## Beschrijving

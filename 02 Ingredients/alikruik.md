@@ -11,6 +11,7 @@ aliases:
   - periwinkle
   - periwinkles
 foodex2: A02GS
+engels: periwinkle
 ---
 
 ## Beschrijving

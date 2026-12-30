@@ -12,6 +12,7 @@ aliases:
   - habanero chile
   - red habanero
 foodex2: A00JB
+engels: habanero
 ---
 
 ## Beschrijving

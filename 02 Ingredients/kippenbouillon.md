@@ -12,6 +12,7 @@ aliases:
   - chicken stock
   - "/12 fl oz chicken broth"
 foodex2: A041T
+engels: chicken broth
 ---
 
 ## Beschrijving

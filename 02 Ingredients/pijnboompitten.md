@@ -10,6 +10,7 @@ aliases:
   - geroosterde pijnboompitten
   - pine nuts
 foodex2: A01BV
+engels: pine nut
 ---
 
 ## Beschrijving

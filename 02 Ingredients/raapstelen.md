@@ -7,6 +7,7 @@ season: [maart, april, mei, juni]
 smoke_point: 
 origin: 
 foodex2: A00LY
+engels: turnip greens
 ---
 
 ## Beschrijving

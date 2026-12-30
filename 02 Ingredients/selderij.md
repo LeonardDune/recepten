@@ -12,6 +12,7 @@ aliases:
   - selderij of lente-ui
   - celery
 foodex2: A00XA
+engels: celery
 ---
 
 ## Beschrijving

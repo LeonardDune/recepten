@@ -12,6 +12,7 @@ aliases:
   - tangerine
 winkelnaam: 
 foodex2: A01CD
+engels: mandarin
 ---
 
 ## Beschrijving

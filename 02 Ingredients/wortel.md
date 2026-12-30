@@ -16,6 +16,7 @@ aliases:
   - carrots
   - young carrots
 foodex2: A00QH
+engels: carrot
 ---
 
 ## Beschrijving

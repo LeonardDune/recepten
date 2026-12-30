@@ -10,6 +10,7 @@ aliases:
   - arachideolie
   - peanut oil
 foodex2: A037A
+engels: peanut oil
 ---
 
 ## Beschrijving

@@ -9,6 +9,7 @@ origin:
 aliases:
   - thyme
 foodex2: A00YQ
+engels: thyme
 ---
 
 ## Beschrijving

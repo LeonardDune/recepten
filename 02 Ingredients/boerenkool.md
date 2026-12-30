@@ -9,6 +9,7 @@ origin:
 foodex2: A00GM
 aliases:
   - kale
+engels: kale
 ---
 
 ## Beschrijving

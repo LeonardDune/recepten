@@ -10,6 +10,7 @@ aliases:
   - groot rond wit brood
   - white bread
 foodex2: A004Y
+engels: white bread
 ---
 
 ## Beschrijving

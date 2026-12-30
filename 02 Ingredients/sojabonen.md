@@ -10,6 +10,7 @@ aliases:
   - soybeans
   - edamame
 foodex2: A0DCH
+engels: soybean
 ---
 
 ## Beschrijving

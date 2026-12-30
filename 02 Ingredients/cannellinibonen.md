@@ -10,6 +10,7 @@ aliases:
   - cannellini bonen
   - cannellini beans
 foodex2: A012S
+engels: cannellini
 ---
 
 ## Beschrijving

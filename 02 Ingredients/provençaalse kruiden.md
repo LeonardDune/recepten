@@ -10,6 +10,7 @@ aliases:
   - herbes de provence
   - provencaalse kruiden
 foodex2: A042Z
+engels: herbes de provence
 ---
 
 ## Beschrijving

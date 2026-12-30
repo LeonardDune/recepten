@@ -12,6 +12,7 @@ aliases:
   - unsulphured molasses
   - blackstrap molasses
 foodex2: A033S
+engels: molasses
 ---
 
 ## Beschrijving

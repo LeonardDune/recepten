@@ -9,6 +9,7 @@ origin:
 aliases:
   - corn husks
   - dried corn husks
+engels: corn husk
 ---
 
 ## Beschrijving

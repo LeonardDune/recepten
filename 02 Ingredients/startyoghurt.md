@@ -10,6 +10,7 @@ aliases:
   - yogurt starter
   - yoghurt met levende culturen
 foodex2: A02NG
+engels: yogurt
 ---
 
 ## Beschrijving

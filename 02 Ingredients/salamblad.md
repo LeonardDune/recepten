@@ -15,6 +15,7 @@ aliases:
   - salam leaves
   - salam leafs
 foodex2: A016Z
+engels: bay leaf
 ---
 
 # Salamblad

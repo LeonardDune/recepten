@@ -9,6 +9,7 @@ origin:
 aliases:
   - caraway seeds
 foodex2: A018T
+engels: caraway
 ---
 
 ## Beschrijving

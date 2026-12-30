@@ -11,6 +11,7 @@ aliases:
   - powdered sugar
   - "confectioners' sugar"
 foodex2: A032R
+engels: powdered sugar
 ---
 
 ## Beschrijving

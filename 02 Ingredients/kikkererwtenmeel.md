@@ -10,6 +10,7 @@ aliases:
   - chickpea flour
   - gram flour
 foodex2: A01BH
+engels: chickpea flour
 ---
 
 ## Beschrijving

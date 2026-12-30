@@ -12,6 +12,7 @@ aliases:
   - beetroot
   - beets
 foodex2: A00QG
+engels: beet
 ---
 
 ## Beschrijving

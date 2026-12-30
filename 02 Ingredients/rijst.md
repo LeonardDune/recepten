@@ -8,6 +8,7 @@ aliases:
   - witte rijst
   - langkorrelige witte rijst
 foodex2: A001D
+engels: rice
 ---
 
 # Rijst

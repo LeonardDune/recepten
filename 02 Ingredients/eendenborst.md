@@ -9,6 +9,7 @@ origin:
 aliases:
   - duck breast
 foodex2: A01SR
+engels: duck breast
 ---
 
 ## Beschrijving

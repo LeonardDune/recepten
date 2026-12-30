@@ -10,6 +10,7 @@ aliases:
   - chili sauce
   - chilli sauce
 foodex2: A043V
+engels: chili sauce
 ---
 
 ## Beschrijving

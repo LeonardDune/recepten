@@ -10,6 +10,7 @@ aliases:
   - bouillon powder
   - bouillonpoeder
 foodex2: A0BZ7
+engels: bouillon cube
 ---
 
 # Bouillonblokje

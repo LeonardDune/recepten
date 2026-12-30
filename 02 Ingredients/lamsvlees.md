@@ -14,6 +14,7 @@ aliases:
   - mals schape-
   - mals schapen-
 foodex2: A01RK
+engels: lamb
 ---
 
 ## Beschrijving

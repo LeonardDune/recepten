@@ -10,6 +10,7 @@ aliases:
   - kokosyogurt
   - coconut yogurt
 foodex2: A03TQ
+engels: coconut yogurt
 ---
 
 ## Beschrijving

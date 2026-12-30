@@ -11,6 +11,7 @@ aliases:
   - kippengehakt
   - ground chicken
 foodex2: A04DS
+engels: ground chicken
 ---
 
 ## Beschrijving

@@ -9,6 +9,7 @@ origin:
 aliases:
   - samphire
 foodex2: A00MS
+engels: samphire
 ---
 
 ## Beschrijving

@@ -13,6 +13,7 @@ aliases:
   - dry yeast
   - gedroogde gist
 foodex2: A049A
+engels: instant yeast
 ---
 
 ## Beschrijving

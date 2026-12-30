@@ -12,6 +12,7 @@ aliases:
   - beefsteak
   - steak
 foodex2: A01QV
+engels: steak
 ---
 
 ## Beschrijving

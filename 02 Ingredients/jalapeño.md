@@ -15,6 +15,7 @@ aliases:
   - jalapenopeper
   - jalapeno pepper
 foodex2: A00JB
+engels: jalapeno
 ---
 
 ## Beschrijving

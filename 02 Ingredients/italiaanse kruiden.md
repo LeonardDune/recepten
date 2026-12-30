@@ -11,6 +11,7 @@ aliases:
   - italiaanse kruidenmix
 winkelnaam: 
 foodex2: A042Z
+engels: italian seasoning
 ---
 
 ## Beschrijving

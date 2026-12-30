@@ -9,6 +9,7 @@ origin:
 aliases:
   - pork shoulder
 foodex2: A01RG
+engels: pork shoulder
 ---
 
 ## Beschrijving

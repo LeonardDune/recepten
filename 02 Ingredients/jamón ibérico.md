@@ -13,6 +13,7 @@ aliases:
   - Spanish ham
 winkelnaam: iberico ham
 foodex2: A022S
+engels: iberico ham
 ---
 
 ## Beschrijving

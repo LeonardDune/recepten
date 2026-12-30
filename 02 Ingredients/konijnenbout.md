@@ -12,6 +12,7 @@ aliases:
   - rabbit
   - rabbit leg
 foodex2: A01RQ
+engels: rabbit
 ---
 
 ## Beschrijving

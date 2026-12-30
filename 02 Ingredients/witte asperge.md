@@ -7,6 +7,7 @@ season: [april, mei, juni]
 smoke_point: 
 origin: 
 foodex2: A00RT
+engels: white asparagus
 ---
 
 ## Beschrijving

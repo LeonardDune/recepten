@@ -11,6 +11,7 @@ aliases:
   - pittige ketjap saus
   - pittige zoete sojasaus
 foodex2: A044R
+engels: sweet soy sauce
 ---
 
 ## Beschrijving

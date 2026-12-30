@@ -13,6 +13,7 @@ aliases:
   - black-eyed beans
   - oogboon
 foodex2: A013N
+engels: black-eyed pea
 ---
 
 ## Beschrijving

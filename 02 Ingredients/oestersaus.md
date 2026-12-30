@@ -9,6 +9,7 @@ origin:
 aliases:
   - oyster sauce
 foodex2: A044S
+engels: oyster sauce
 ---
 
 ## Beschrijving

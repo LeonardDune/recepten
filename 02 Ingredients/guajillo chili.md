@@ -10,6 +10,7 @@ aliases:
   - guajillo chiles
   - guajillo chile
 foodex2: A019K
+engels: guajillo
 ---
 
 ## Beschrijving

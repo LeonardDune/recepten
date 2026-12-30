@@ -12,6 +12,7 @@ aliases:
   - hoisinsaus om te serveren
   - home-made hoisin sauce
 foodex2: A0EZD
+engels: hoisin
 ---
 
 ## Beschrijving

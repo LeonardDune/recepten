@@ -11,6 +11,7 @@ aliases:
   - creoolse kruidenmix
 winkelnaam: 
 foodex2: A042Z
+engels: creole seasoning
 ---
 
 ## Beschrijving

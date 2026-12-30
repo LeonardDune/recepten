@@ -5,6 +5,7 @@ tags:
   - cuisine/indonesisch
   - cuisine/westers
 foodex2: A026V
+engels: fish
 ---
 
 # Vis

@@ -9,6 +9,7 @@ origin:
 aliases:
   - coffee creamer
 foodex2: A02ML
+engels: creamer
 ---
 
 ## Beschrijving

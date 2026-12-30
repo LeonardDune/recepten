@@ -12,6 +12,7 @@ aliases:
   - twee zakjes vanillesuiker
   - vanilla sugar
 foodex2: A032Q
+engels: vanilla sugar
 ---
 
 ## Beschrijving

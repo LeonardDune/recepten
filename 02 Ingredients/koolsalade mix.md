@@ -13,6 +13,7 @@ aliases:
   - slaw mix
 winkelnaam: koolmix
 foodex2: A00FY
+engels: coleslaw
 ---
 
 ## Beschrijving

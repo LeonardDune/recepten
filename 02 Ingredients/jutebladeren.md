@@ -13,6 +13,7 @@ aliases:
   - jutes
 winkelnaam: molokhia
 foodex2: A00KR
+engels: jute
 ---
 
 ## Beschrijving

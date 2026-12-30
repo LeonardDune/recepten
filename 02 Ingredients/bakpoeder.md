@@ -9,6 +9,7 @@ origin:
 aliases:
   - baking powder
 foodex2: A046L
+engels: baking powder
 ---
 
 ## Beschrijving

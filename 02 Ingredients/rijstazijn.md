@@ -10,6 +10,7 @@ aliases:
   - rijst azijn
   - rice vinegar
 foodex2: A044L
+engels: rice vinegar
 ---
 
 ## Beschrijving

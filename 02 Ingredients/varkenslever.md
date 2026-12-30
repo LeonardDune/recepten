@@ -10,6 +10,7 @@ aliases:
   - varkenslevertjes
   - pork liver
 foodex2: A01XJ
+engels: liver
 ---
 
 ## Beschrijving

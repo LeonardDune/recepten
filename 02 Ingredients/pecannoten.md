@@ -9,6 +9,7 @@ origin:
 aliases:
   - pecans
 foodex2: A014N
+engels: pecan
 ---
 
 ## Beschrijving

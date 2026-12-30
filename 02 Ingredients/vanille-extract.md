@@ -10,6 +10,7 @@ aliases:
   - vanilla extract
   - vanilla
 foodex2: A019H
+engels: vanilla
 ---
 
 ## Beschrijving

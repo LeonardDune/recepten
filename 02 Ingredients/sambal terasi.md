@@ -6,6 +6,7 @@ tags:
 aliases:
   - sambal trassi
 foodex2: A043V
+engels: shrimp paste sambal
 ---
 
 # Sambal Terasi

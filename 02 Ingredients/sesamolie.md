@@ -11,6 +11,7 @@ aliases:
   - sesame oil
   - toasted sesame oil
 foodex2: A037C
+engels: sesame oil
 ---
 
 ## Beschrijving

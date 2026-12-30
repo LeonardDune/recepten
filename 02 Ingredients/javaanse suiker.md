@@ -13,6 +13,7 @@ aliases:
   - "javaanse suiker/palmsuiker"
   - gula djawa
 foodex2: A032M
+engels: palm sugar
 ---
 
 # Javaanse Suiker

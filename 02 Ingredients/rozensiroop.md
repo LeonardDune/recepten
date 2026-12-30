@@ -10,6 +10,7 @@ aliases:
   - rozenstroop
   - rose syrup
 foodex2: A033Z
+engels: rose syrup
 ---
 
 ## Beschrijving

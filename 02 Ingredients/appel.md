@@ -12,6 +12,7 @@ aliases:
   - apple
   - apples
 foodex2: A01DJ
+engels: apple
 ---
 
 ## Beschrijving

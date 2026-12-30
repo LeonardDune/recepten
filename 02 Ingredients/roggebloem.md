@@ -10,6 +10,7 @@ aliases:
   - light rye flour
   - white rye flour
 foodex2: A003K
+engels: rye flour
 ---
 
 ## Beschrijving

@@ -10,6 +10,7 @@ aliases:
   - sourdough bread
   - sourdough
 foodex2: A004V
+engels: sourdough
 ---
 
 ## Beschrijving

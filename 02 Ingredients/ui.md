@@ -18,6 +18,7 @@ aliases:
   - yellow onions
   - "ui (ui)"
 foodex2: A0DND
+engels: onion
 ---
 
 ## Beschrijving

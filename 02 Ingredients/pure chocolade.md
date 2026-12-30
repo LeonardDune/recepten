@@ -10,6 +10,7 @@ aliases:
   - chocolade met een smaakje
   - dark chocolate
 foodex2: A034G
+engels: dark chocolate
 ---
 
 ## Beschrijving

@@ -10,6 +10,7 @@ aliases:
   - drumsticks
   - chicken legs
 foodex2: A01SP
+engels: drumstick
 ---
 
 ## Beschrijving

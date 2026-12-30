@@ -9,6 +9,7 @@ origin:
 aliases:
   - spelt flour
 foodex2: A004J
+engels: spelt
 ---
 
 ## Beschrijving

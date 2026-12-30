@@ -9,6 +9,7 @@ origin:
 aliases:
   - whey
 foodex2: A0EZB
+engels: whey
 ---
 
 ## Beschrijving

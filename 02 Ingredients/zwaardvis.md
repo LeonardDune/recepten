@@ -9,6 +9,7 @@ origin:
 aliases:
   - swordfish
 foodex2: A07Y0
+engels: swordfish
 ---
 
 ## Beschrijving

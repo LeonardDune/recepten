@@ -11,6 +11,7 @@ aliases:
   - aniseed
   - anise
 foodex2: A017Y
+engels: anise
 ---
 
 ## Beschrijving

@@ -16,6 +16,7 @@ aliases:
   - cherry tomatoes
 winkelnaam: cherry tomaten
 foodex2: A00HY
+engels: cherry tomato
 ---
 
 ## Beschrijving

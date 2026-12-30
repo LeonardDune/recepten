@@ -19,6 +19,7 @@ aliases:
   - wonton wrappers
   - dumpling wrappers
 foodex2: A008T
+engels: wonton wrapper
 ---
 
 ## Beschrijving

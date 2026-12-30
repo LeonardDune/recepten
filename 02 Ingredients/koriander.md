@@ -16,6 +16,7 @@ aliases:
   - fresh coriander
   - grote handvol koriander
 foodex2: A00XF
+engels: cilantro
 ---
 
 ## Beschrijving

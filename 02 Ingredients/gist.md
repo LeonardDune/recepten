@@ -9,6 +9,7 @@ origin:
 aliases:
   - yeast
 foodex2: A049A
+engels: yeast
 ---
 
 ## Beschrijving

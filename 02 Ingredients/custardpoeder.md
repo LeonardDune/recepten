@@ -9,6 +9,7 @@ origin:
 aliases:
   - custard powder
 foodex2: A02PX
+engels: custard powder
 ---
 
 ## Beschrijving

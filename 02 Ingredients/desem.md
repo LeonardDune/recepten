@@ -13,6 +13,7 @@ aliases:
   - sourdough starter
   - levain
 foodex2: A05QQ
+engels: sourdough
 ---
 
 ## Beschrijving

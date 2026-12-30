@@ -10,6 +10,7 @@ aliases:
   - rosemary
   - rosemary leaves
 foodex2: A00YF
+engels: rosemary
 ---
 
 ## Beschrijving

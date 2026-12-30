@@ -19,6 +19,7 @@ aliases:
   - green beans
   - french beans
 foodex2: A00PG
+engels: green bean
 ---
 
 ## Beschrijving

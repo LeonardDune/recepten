@@ -10,6 +10,7 @@ aliases:
   - mossel
   - mussels
 foodex2: A02HF
+engels: mussel
 ---
 
 ## Beschrijving

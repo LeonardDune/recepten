@@ -10,6 +10,7 @@ aliases:
   - puff pastry
   - bladerdeegvellen
 foodex2: A009M
+engels: puff pastry
 ---
 
 ## Beschrijving

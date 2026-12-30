@@ -11,6 +11,7 @@ aliases:
   - anchovies
   - anchovy
 foodex2: A02DD
+engels: anchovy
 ---
 
 ## Beschrijving

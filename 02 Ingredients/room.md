@@ -9,6 +9,7 @@ origin:
 aliases:
   - cream
 foodex2: A02ML
+engels: cream
 ---
 
 ## Beschrijving

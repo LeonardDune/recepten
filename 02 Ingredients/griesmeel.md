@@ -10,6 +10,7 @@ aliases:
   - semolina
   - fine semolina
 foodex2: A004F
+engels: semolina
 ---
 
 ## Beschrijving

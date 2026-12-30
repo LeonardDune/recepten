@@ -14,6 +14,7 @@ aliases:
   - double cream
   - ongeslagen of geslagen room
 foodex2: A02ML
+engels: heavy cream
 ---
 
 ## Beschrijving

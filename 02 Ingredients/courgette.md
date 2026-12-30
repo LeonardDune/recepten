@@ -10,6 +10,7 @@ aliases:
   - courgettes
   - zucchini
 foodex2: A00JR
+engels: zucchini
 ---
 
 ## Beschrijving

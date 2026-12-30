@@ -13,6 +13,7 @@ aliases:
   - oat drink
 winkelnaam: haverdrank
 foodex2: A03TL
+engels: oat milk
 ---
 
 ## Beschrijving

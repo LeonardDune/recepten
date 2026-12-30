@@ -9,6 +9,7 @@ origin:
 aliases:
   - ketchup
 foodex2: A044P
+engels: ketchup
 ---
 
 ## Beschrijving

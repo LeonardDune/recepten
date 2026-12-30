@@ -12,6 +12,7 @@ aliases:
   - whole wheat flour
   - wholemeal flour
 foodex2: A004B
+engels: whole wheat flour
 ---
 
 ## Beschrijving

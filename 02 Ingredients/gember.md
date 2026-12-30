@@ -15,6 +15,7 @@ aliases:
   - gembersap
   - gembervocht
 foodex2: A01AB
+engels: ginger
 ---
 
 # Gember

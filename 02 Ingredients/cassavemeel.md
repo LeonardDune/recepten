@@ -9,6 +9,7 @@ origin:
 aliases:
   - cassava flour
 foodex2: A00ZZ
+engels: cassava flour
 ---
 
 ## Beschrijving

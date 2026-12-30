@@ -12,6 +12,7 @@ aliases:
   - preserved lemon
   - preserved lemons
 foodex2: A00ZJ
+engels: preserved lemon
 ---
 
 ## Beschrijving

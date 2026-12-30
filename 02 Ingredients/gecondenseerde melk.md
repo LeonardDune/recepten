@@ -11,6 +11,7 @@ aliases:
   - sweetened condensed milk
   - gezoete gecondenseerde melk
 foodex2: A02PE
+engels: condensed milk
 ---
 
 ## Beschrijving

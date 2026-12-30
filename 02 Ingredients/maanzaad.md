@@ -10,6 +10,7 @@ aliases:
   - blauwmaanzaad
   - poppy seeds
 foodex2: A015J
+engels: poppy seed
 ---
 
 ## Beschrijving

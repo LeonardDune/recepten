@@ -9,6 +9,7 @@ origin:
 aliases:
   - peanut butter
 foodex2: A01BN
+engels: peanut butter
 ---
 
 ## Beschrijving

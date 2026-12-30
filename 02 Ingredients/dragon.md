@@ -10,6 +10,7 @@ aliases:
   - tarragon
   - verse dragon
 foodex2: A00YP
+engels: tarragon
 ---
 
 ## Beschrijving

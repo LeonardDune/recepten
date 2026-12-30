@@ -9,6 +9,7 @@ origin:
 aliases:
   - raisins
 foodex2: A01ME
+engels: raisin
 ---
 
 ## Beschrijving

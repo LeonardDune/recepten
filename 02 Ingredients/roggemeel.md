@@ -10,6 +10,7 @@ aliases:
   - volkorenmeel van rogge
   - rye flour
 foodex2: A003M
+engels: rye flour
 ---
 
 ## Beschrijving

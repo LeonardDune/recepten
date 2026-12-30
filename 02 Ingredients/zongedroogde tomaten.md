@@ -10,6 +10,7 @@ aliases:
   - sun-dried tomatoes
   - sundried tomatoes
 foodex2: A00ZQ
+engels: sun-dried tomato
 ---
 
 ## Beschrijving

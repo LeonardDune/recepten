@@ -14,6 +14,7 @@ aliases:
   - poussin
 winkelnaam: 
 foodex2: A01SP
+engels: cornish hen
 ---
 
 ## Beschrijving

@@ -9,6 +9,7 @@ origin:
 aliases:
   - vinegar
 foodex2: A044L
+engels: vinegar
 ---
 
 ## Beschrijving

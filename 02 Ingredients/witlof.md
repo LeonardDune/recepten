@@ -12,6 +12,7 @@ aliases:
   - belgian endive
   - chicory
 foodex2: A00NE
+engels: belgian endive
 ---
 
 ## Beschrijving

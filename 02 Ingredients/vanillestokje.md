@@ -10,6 +10,7 @@ aliases:
   - vanilla pod
   - vanilla bean
 foodex2: A019H
+engels: vanilla bean
 ---
 
 ## Beschrijving

@@ -9,6 +9,7 @@ origin:
 aliases:
   - witte basterd suiker
 foodex2: A032J
+engels: sugar
 ---
 
 ## Beschrijving

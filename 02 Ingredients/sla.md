@@ -10,6 +10,7 @@ aliases:
   - lettuce
   - salade
 foodex2: A00KX
+engels: lettuce
 ---
 
 ## Beschrijving

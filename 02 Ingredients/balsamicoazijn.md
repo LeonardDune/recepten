@@ -9,6 +9,7 @@ origin:
 aliases:
   - balsamic vinegar
 foodex2: A04JG
+engels: balsamic
 ---
 
 ## Beschrijving

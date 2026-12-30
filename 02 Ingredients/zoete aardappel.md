@@ -12,6 +12,7 @@ aliases:
   - sweet potatoes
   - big sweet potato
 foodex2: A010C
+engels: sweet potato
 ---
 
 ## Beschrijving

@@ -9,6 +9,7 @@ origin:
 aliases:
   - coconut flour
 foodex2: A014K
+engels: coconut
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - gehakt rundvlees
   - mutton or beef
 foodex2: A01QV
+engels: beef
 ---
 
 ## Beschrijving

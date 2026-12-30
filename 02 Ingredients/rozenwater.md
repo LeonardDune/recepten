@@ -10,6 +10,7 @@ aliases:
   - rose water
   - rosewater
 foodex2: 
+engels: rose water
 ---
 
 ## Beschrijving

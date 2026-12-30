@@ -11,6 +11,7 @@ aliases:
   - eend- of kippeneieren
   - chicken or duck eggs
 foodex2: A031H
+engels: duck egg
 ---
 
 ## Beschrijving

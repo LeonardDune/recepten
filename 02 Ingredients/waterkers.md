@@ -7,6 +7,7 @@ season: [januari, april, mei, juni, juli, augustus, september, oktober, november
 smoke_point: 
 origin: 
 foodex2: A00ND
+engels: watercress
 ---
 
 ## Beschrijving

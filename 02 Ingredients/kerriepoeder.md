@@ -11,6 +11,7 @@ aliases:
   - curry powder
   - currypoeder
 foodex2: A043A
+engels: curry powder
 ---
 
 ## Beschrijving

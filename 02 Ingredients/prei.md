@@ -13,6 +13,7 @@ aliases:
   - het gele deel van 2 preien
   - het gele gedeelte van 2 preien
 foodex2: A00SB
+engels: leek
 ---
 
 ## Beschrijving

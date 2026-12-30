@@ -11,6 +11,7 @@ aliases:
   - worcestershire sauce
   - worcester sauce
 foodex2: A0EQE
+engels: worcestershire
 ---
 
 ## Beschrijving

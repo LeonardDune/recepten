@@ -11,6 +11,7 @@ aliases:
   - zonnebloempitjes
   - sunflower seeds
 foodex2: A015L
+engels: sunflower seed
 ---
 
 ## Beschrijving

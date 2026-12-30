@@ -9,6 +9,7 @@ origin:
 aliases:
   - sour cream
 foodex2: A02NB
+engels: sour cream
 ---
 
 ## Beschrijving

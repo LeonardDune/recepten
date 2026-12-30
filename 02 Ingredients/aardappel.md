@@ -12,6 +12,7 @@ aliases:
   - potato
   - potatoes
 foodex2: A00ZT
+engels: potato
 ---
 
 # Aardappel

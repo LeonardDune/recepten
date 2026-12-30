@@ -11,6 +11,7 @@ aliases:
   - belimbing
   - star fruit
 foodex2: A01HM
+engels: star fruit
 ---
 
 ## Beschrijving

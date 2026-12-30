@@ -10,6 +10,7 @@ aliases:
   - beef chuck
   - beef shoulder
 foodex2: A01RG
+engels: chuck
 ---
 
 ## Beschrijving

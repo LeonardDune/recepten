@@ -10,6 +10,7 @@ aliases:
   - stuk kaneel
   - cinnamon stick
 foodex2: A019V
+engels: cinnamon stick
 ---
 
 ## Beschrijving

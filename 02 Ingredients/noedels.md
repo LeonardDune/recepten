@@ -9,6 +9,7 @@ origin:
 aliases:
   - noodles
 foodex2: A04LF
+engels: noodle
 ---
 
 ## Beschrijving

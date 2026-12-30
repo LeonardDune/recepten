@@ -10,6 +10,7 @@ aliases:
   - amandelen
   - almonds
 foodex2: A014D
+engels: almond
 ---
 
 ## Beschrijving

@@ -12,6 +12,7 @@ aliases:
   - cremini
   - chestnut mushrooms
 foodex2: A00TQ
+engels: mushroom
 ---
 
 ## Beschrijving

@@ -13,6 +13,7 @@ aliases:
   - shallot
   - shallots
 foodex2: A00HF
+engels: shallot
 ---
 
 ## Beschrijving

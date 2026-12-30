@@ -10,6 +10,7 @@ aliases:
   - geraspte kaas
   - cheese
 foodex2: A02QE
+engels: cheese
 ---
 
 ## Beschrijving

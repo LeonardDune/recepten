@@ -10,6 +10,7 @@ aliases:
   - frambozen
   - raspberries
 foodex2: A01EP
+engels: raspberry
 ---
 
 ## Beschrijving

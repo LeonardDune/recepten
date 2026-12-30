@@ -9,6 +9,7 @@ origin:
 aliases:
   - smoked salmon
 foodex2: A02KF
+engels: smoked salmon
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - orange
   - oranges
 foodex2: A01CR
+engels: orange
 ---
 
 ## Beschrijving

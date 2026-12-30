@@ -10,6 +10,7 @@ aliases:
   - smoked turkey
   - rookkalkoen
 foodex2: A04EG
+engels: smoked turkey
 ---
 
 ## Beschrijving

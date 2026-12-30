@@ -11,6 +11,7 @@ aliases:
   - rijstmeel vellen
   - rice paper
 foodex2: A04LF
+engels: rice paper
 ---
 
 ## Beschrijving

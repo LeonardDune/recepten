@@ -10,6 +10,7 @@ aliases:
   - soba noedels
   - soba noodles
 foodex2: A04LF
+engels: soba
 ---
 
 ## Beschrijving

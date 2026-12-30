@@ -10,6 +10,7 @@ aliases:
   - frijoles refritos
   - gebakken bonenpuree
 foodex2: A03VM
+engels: refried bean
 ---
 
 ## Beschrijving

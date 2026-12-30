@@ -10,6 +10,7 @@ aliases:
   - witte-wijnazijn
   - white wine vinegar
 foodex2: A044M
+engels: white wine vinegar
 ---
 
 ## Beschrijving

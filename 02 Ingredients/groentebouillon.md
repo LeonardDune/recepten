@@ -10,6 +10,7 @@ aliases:
   - vegetable stock
   - vegetable broth
 foodex2: A0BZ8
+engels: vegetable broth
 ---
 
 ## Beschrijving

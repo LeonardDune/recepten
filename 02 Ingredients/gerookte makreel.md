@@ -9,6 +9,7 @@ origin:
 aliases:
   - smoked mackerel
 foodex2: A0EYS
+engels: smoked mackerel
 ---
 
 ## Beschrijving

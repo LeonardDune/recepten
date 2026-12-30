@@ -12,6 +12,7 @@ aliases:
   - dried prunes
   - pruneaux
 foodex2: A01MB
+engels: prune
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - blaadje gelatine
   - gelatin
 foodex2: A0F5E
+engels: gelatin
 ---
 
 ## Beschrijving

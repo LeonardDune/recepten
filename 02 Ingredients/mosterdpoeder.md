@@ -9,6 +9,7 @@ origin:
 aliases:
   - mustard powder
 foodex2: A015S
+engels: mustard powder
 ---
 
 ## Beschrijving

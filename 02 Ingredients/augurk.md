@@ -11,6 +11,7 @@ aliases:
   - gherkin
   - pickles
 foodex2: A00JP
+engels: pickle
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - ingelegde haring
 winkelnaam: 
 foodex2: A0F0P
+engels: pickled herring
 ---
 
 ## Beschrijving

@@ -9,6 +9,7 @@ origin:
 aliases:
   - mackerel
 foodex2: A02CV
+engels: mackerel
 ---
 
 ## Beschrijving

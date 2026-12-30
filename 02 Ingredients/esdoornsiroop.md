@@ -10,6 +10,7 @@ aliases:
   - maple syrup
   - ahornsiroop
 foodex2: A033Z
+engels: maple syrup
 ---
 
 ## Beschrijving

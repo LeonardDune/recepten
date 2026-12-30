@@ -10,6 +10,7 @@ aliases:
   - asperges
   - asparagus
 foodex2: A00RT
+engels: asparagus
 ---
 
 ## Beschrijving

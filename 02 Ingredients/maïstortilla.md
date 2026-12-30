@@ -11,6 +11,7 @@ aliases:
   - corn tortillas
   - corn tortilla
 foodex2: A006V
+engels: corn tortilla
 ---
 
 ## Beschrijving

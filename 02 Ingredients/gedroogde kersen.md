@@ -11,6 +11,7 @@ aliases:
   - gedroogde kers
 winkelnaam: 
 foodex2: A01MA
+engels: dried cherry
 ---
 
 ## Beschrijving

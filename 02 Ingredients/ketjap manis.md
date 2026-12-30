@@ -15,6 +15,7 @@ aliases:
   - zoete sojasaus
   - sweet soy sauce
 foodex2: A044R
+engels: sweet soy sauce
 ---
 
 ## Beschrijving

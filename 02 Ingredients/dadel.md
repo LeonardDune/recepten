@@ -10,6 +10,7 @@ aliases:
   - dadels
   - dates
 foodex2: A01HF
+engels: date
 ---
 
 ## Beschrijving

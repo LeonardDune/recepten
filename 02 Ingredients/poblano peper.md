@@ -11,6 +11,7 @@ aliases:
   - poblano pepper
   - poblano
 foodex2: A00JB
+engels: poblano
 ---
 
 ## Beschrijving

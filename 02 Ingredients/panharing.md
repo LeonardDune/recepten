@@ -10,6 +10,7 @@ aliases:
   - panharingen
   - verse haring
 foodex2: A02DE
+engels: herring
 ---
 
 ## Beschrijving

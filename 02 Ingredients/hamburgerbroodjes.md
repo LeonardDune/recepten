@@ -9,6 +9,7 @@ origin:
 aliases:
   - burger buns
 foodex2: A00BL
+engels: burger bun
 ---
 
 ## Beschrijving

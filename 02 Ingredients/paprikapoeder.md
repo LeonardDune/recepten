@@ -9,6 +9,7 @@ origin:
 aliases:
   - paprika powder
 foodex2: A019L
+engels: paprika powder
 ---
 
 ## Beschrijving

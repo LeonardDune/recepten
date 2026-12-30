@@ -11,6 +11,7 @@ aliases:
   - oats
   - rolled oats
 foodex2: A00DH
+engels: oat
 ---
 
 ## Beschrijving

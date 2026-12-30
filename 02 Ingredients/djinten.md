@@ -16,6 +16,7 @@ aliases:
   - cumin powder
 winkelnaam: gemalen komijn
 foodex2: A018E
+engels: cumin
 ---
 
 ## Beschrijving

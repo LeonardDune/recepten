@@ -21,6 +21,7 @@ aliases:
   - clove garlic
   - knoflooksap
 foodex2: A00GZ
+engels: garlic
 ---
 
 ## Beschrijving

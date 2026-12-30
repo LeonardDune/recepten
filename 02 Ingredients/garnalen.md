@@ -10,6 +10,7 @@ aliases:
   - garnaal
 winkelnaam: hollandse garnalen
 foodex2: A02GB
+engels: shrimp
 ---
 
 # Garnalen

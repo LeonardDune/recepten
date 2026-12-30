@@ -13,6 +13,7 @@ aliases:
   - turnip
   - turnips
 foodex2: A00RE
+engels: turnip
 ---
 
 ## Beschrijving

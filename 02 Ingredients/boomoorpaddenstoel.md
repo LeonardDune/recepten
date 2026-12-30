@@ -14,6 +14,7 @@ aliases:
   - wood ear mushrooms
   - black fungus
 foodex2: A0DDQ
+engels: wood ear
 ---
 
 ## Beschrijving

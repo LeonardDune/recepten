@@ -10,6 +10,7 @@ aliases:
   - olijf
   - olives
 foodex2: A01BQ
+engels: olive
 ---
 
 ## Beschrijving

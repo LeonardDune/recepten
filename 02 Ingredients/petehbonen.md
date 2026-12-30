@@ -15,6 +15,7 @@ aliases:
   - stinkboontjes
   - stinkbonen
 foodex2: A011Y
+engels: petai
 ---
 
 ## Beschrijving

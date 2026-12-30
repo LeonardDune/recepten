@@ -11,6 +11,7 @@ aliases:
   - vegetable oil
   - vegetable oil for frying
 foodex2: A036N
+engels: vegetable oil
 ---
 
 ## Beschrijving

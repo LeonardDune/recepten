@@ -10,6 +10,7 @@ aliases:
   - coconut milk
   - can coconut milk
 foodex2: A01BK
+engels: coconut milk
 ---
 
 ## Beschrijving

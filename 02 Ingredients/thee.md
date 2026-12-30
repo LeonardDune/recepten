@@ -12,6 +12,7 @@ aliases:
   - black tea
   - tea
 foodex2: A03HR
+engels: tea
 ---
 
 ## Beschrijving

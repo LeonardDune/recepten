@@ -10,6 +10,7 @@ aliases:
   - krupuk
   - prawn crackers
 foodex2: A011V
+engels: prawn cracker
 ---
 
 ## Beschrijving

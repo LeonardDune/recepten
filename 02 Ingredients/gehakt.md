@@ -15,6 +15,7 @@ aliases:
   - half to half minced meat
   - ground meat
 foodex2: A04GP
+engels: ground meat
 ---
 
 ## Beschrijving

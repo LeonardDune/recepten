@@ -10,6 +10,7 @@ aliases:
   - beef stock
   - beef broth
 foodex2: A041T
+engels: beef broth
 ---
 
 ## Beschrijving

@@ -25,6 +25,7 @@ aliases:
   - ui of lente-ui
 winkelnaam: bosui
 foodex2: A00HH
+engels: scallion
 ---
 
 ## Beschrijving

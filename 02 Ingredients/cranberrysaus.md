@@ -10,6 +10,7 @@ aliases:
   - lingonberry of cranberrysaus
   - cranberry sauce
 foodex2: A046G
+engels: cranberry sauce
 ---
 
 ## Beschrijving

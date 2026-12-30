@@ -9,6 +9,7 @@ origin:
 aliases:
   - vegetarisch gehackt
 foodex2: A03TE
+engels: vegetarian ground
 ---
 
 ## Beschrijving

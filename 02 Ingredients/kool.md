@@ -8,6 +8,7 @@ aliases:
   - koolbladeren
   - cabbage
 foodex2: A00FY
+engels: cabbage
 ---
 
 # Kool

@@ -9,6 +9,7 @@ origin:
 aliases:
   - buttermilk
 foodex2: A02MV
+engels: buttermilk
 ---
 
 ## Beschrijving

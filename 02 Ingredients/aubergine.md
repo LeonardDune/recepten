@@ -10,6 +10,7 @@ aliases:
   - aubergines
   - eggplant
 foodex2: A00JD
+engels: eggplant
 ---
 
 ## Beschrijving

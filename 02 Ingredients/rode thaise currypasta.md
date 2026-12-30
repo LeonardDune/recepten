@@ -10,6 +10,7 @@ aliases:
   - red thai curry paste
   - thai red curry paste
 foodex2: A042Y
+engels: red curry paste
 ---
 
 ## Beschrijving

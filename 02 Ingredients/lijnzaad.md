@@ -12,6 +12,7 @@ aliases:
   - linseed
   - vlaszaad
 foodex2: A015G
+engels: flaxseed
 ---
 
 ## Beschrijving

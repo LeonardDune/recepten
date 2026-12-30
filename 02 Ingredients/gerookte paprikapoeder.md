@@ -12,6 +12,7 @@ aliases:
   - smoked paprika
   - roasted paprika
 foodex2: A019L
+engels: smoked paprika
 ---
 
 ## Beschrijving

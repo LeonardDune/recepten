@@ -9,6 +9,7 @@ origin:
 aliases:
   - haddock
 foodex2: A02CA
+engels: haddock
 ---
 
 ## Beschrijving

@@ -21,6 +21,7 @@ aliases:
   - candle nuts
   - candle nut
 foodex2: A019N
+engels: candlenut
 ---
 
 ## Beschrijving

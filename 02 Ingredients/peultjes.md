@@ -13,6 +13,7 @@ aliases:
   - snow pea
   - mangetout
 foodex2: A00PY
+engels: snow pea
 ---
 
 ## Beschrijving

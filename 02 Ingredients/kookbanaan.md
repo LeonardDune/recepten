@@ -9,6 +9,7 @@ origin:
 aliases:
   - plantain
 foodex2: A01LE
+engels: plantain
 ---
 
 ## Beschrijving

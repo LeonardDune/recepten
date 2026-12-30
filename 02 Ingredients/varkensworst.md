@@ -10,6 +10,7 @@ aliases:
   - pork sausage
   - pork sausages
 foodex2: A024G
+engels: sausage
 ---
 
 ## Beschrijving

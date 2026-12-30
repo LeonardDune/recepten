@@ -11,6 +11,7 @@ aliases:
   - pork chop
   - pork chops
 foodex2: A01RG
+engels: pork chop
 ---
 
 ## Beschrijving

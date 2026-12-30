@@ -10,6 +10,7 @@ aliases:
   - fennel seeds
   - fennel seed
 foodex2: A018G
+engels: fennel seed
 ---
 
 ## Beschrijving

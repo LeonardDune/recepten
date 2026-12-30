@@ -11,6 +11,7 @@ aliases:
   - stem ginger
   - gember op siroop
 foodex2: A01AB
+engels: stem ginger
 ---
 
 ## Beschrijving

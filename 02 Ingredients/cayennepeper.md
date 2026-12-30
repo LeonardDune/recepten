@@ -10,6 +10,7 @@ aliases:
   - cayenne
   - cayenne pepper
 foodex2: A00JB
+engels: cayenne
 ---
 
 ## Beschrijving

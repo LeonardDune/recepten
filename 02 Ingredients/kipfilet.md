@@ -13,6 +13,7 @@ aliases:
   - chicken fillets
   - kippenvlees
 foodex2: A01SP
+engels: chicken breast
 ---
 
 ## Beschrijving

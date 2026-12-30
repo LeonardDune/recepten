@@ -11,6 +11,7 @@ aliases:
   - basil
   - fresh basil
 foodex2: A00VV
+engels: basil
 ---
 
 ## Beschrijving

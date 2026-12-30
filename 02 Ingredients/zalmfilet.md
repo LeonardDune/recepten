@@ -10,6 +10,7 @@ aliases:
   - salmon fillet
   - salmon fillets
 foodex2: A0C75
+engels: salmon
 ---
 
 ## Beschrijving

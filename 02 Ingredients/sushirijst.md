@@ -10,6 +10,7 @@ aliases:
   - sushi rijst
   - sushi rice
 foodex2: A001D
+engels: sushi rice
 ---
 
 ## Beschrijving

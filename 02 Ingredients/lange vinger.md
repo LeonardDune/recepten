@@ -12,6 +12,7 @@ aliases:
   - ladyfingers
   - ladyfinger
 foodex2: A009X
+engels: ladyfinger
 ---
 
 ## Beschrijving

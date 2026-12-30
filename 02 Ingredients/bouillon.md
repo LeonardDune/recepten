@@ -12,6 +12,7 @@ aliases:
   - water of bouillon
   - water of kip- of groentebouillon
 foodex2: A0B9J
+engels: broth
 ---
 
 # Bouillon

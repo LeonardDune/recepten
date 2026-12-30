@@ -7,6 +7,7 @@ tags:
 aliases:
   - pork
 foodex2: A01RG
+engels: pork
 ---
 
 # Varkensvlees

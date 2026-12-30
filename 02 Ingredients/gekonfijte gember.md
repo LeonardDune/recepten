@@ -10,6 +10,7 @@ aliases:
   - gekonfijnte gember
   - candied ginger
 foodex2: A01AB
+engels: candied ginger
 ---
 
 ## Beschrijving
