@@ -13,6 +13,7 @@ aliases:
   - geite- of schapevlees
   - rund- of schapevlees
 foodex2: A01RH
+engels: mutton
 ---
 
 ## Beschrijving

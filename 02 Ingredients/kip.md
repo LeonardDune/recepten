@@ -10,6 +10,7 @@ aliases:
   - rotisserie kip
   - store-bought rotisserie chicken
 foodex2: A01SP
+engels: chicken
 ---
 
 # Kip

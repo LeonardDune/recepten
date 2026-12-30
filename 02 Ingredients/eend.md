@@ -10,6 +10,7 @@ aliases:
   - deboned duck
   - duck
 foodex2: A01SR
+engels: duck
 ---
 
 ## Beschrijving

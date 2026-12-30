@@ -10,6 +10,7 @@ aliases:
   - goat or mutton
   - goat
 foodex2: A01RL
+engels: goat
 ---
 
 ## Beschrijving

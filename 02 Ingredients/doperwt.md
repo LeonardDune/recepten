@@ -15,6 +15,7 @@ aliases:
   - green peas
   - frozen peas
 foodex2: A012J
+engels: pea
 ---
 
 ## Beschrijving

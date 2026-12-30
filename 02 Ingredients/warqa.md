@@ -27,6 +27,7 @@ Flinterdunne, voorgegaarde Marokkaanse deegvellen, knapperig na het bakken. Drog
 ## Vervangers
 
 - [[filodeeg]]: twee vellen per vel warqa, met boter op elke laag. (Bron: [[Bastilla met zeevruchten, Marokkaanse hartige taart]])
+- [[loempiavellen]]: van tarwebloem; dikker, dus minder vaak vouwen, en dichtplakken met water. (Bron: [[Briouats met amandel, Marokkaanse honinggebakjes]])
 
 ## Eigenschappen
 

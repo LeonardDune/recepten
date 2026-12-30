@@ -9,6 +9,7 @@ origin:
 aliases:
   - coconut
 foodex2: A014K
+engels: coconut
 ---
 
 ## Beschrijving

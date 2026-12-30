@@ -10,6 +10,7 @@ aliases:
   - mung bonen
   - mung beans
 foodex2: A013D
+engels: mung bean
 ---
 
 ## Beschrijving

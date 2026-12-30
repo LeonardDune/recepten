@@ -11,6 +11,7 @@ aliases:
   - dried shrimp
   - dried shrimps
 foodex2: A0FDD
+engels: dried shrimp
 ---
 
 ## Beschrijving

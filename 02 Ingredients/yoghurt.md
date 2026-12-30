@@ -9,6 +9,7 @@ origin:
 aliases:
   - yogurt
 foodex2: A02NG
+engels: yogurt
 ---
 
 ## Beschrijving

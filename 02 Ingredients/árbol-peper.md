@@ -9,6 +9,7 @@ aliases:
   - árbol-pepers
   - chile de árbol
 foodex2: A019K
+engels: chile de arbol
 ---
 
 # árbol-peper

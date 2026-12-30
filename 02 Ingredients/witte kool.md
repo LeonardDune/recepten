@@ -9,6 +9,7 @@ origin:
 aliases:
   - white cabbage
 foodex2: A00GC
+engels: cabbage
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - radishes
   - radish
 foodex2: A00QV
+engels: radish
 ---
 
 ## Beschrijving

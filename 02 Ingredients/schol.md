@@ -10,6 +10,7 @@ aliases:
   - plaices
   - plaice
 foodex2: A02BE
+engels: plaice
 ---
 
 ## Beschrijving

@@ -12,6 +12,7 @@ aliases:
   - mushroom
   - mushrooms
 foodex2: A0ETG
+engels: mushroom
 ---
 
 ## Beschrijving

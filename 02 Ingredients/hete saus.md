@@ -9,6 +9,7 @@ origin:
 aliases:
   - hot sauce
 foodex2: A044Q
+engels: hot sauce
 ---
 
 ## Beschrijving

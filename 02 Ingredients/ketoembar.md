@@ -15,6 +15,7 @@ aliases:
   - coriander seed
   - coriander seeds
 foodex2: A018D
+engels: ground coriander
 ---
 
 ## Beschrijving

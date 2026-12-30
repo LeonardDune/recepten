@@ -10,6 +10,7 @@ aliases:
   - red bell pepper
   - red bell peppers
 foodex2: A00JA
+engels: red bell pepper
 ---
 
 ## Beschrijving

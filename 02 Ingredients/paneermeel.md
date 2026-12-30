@@ -10,6 +10,7 @@ aliases:
   - breadcrumbs
   - bread crumbs
 foodex2: A007A
+engels: breadcrumb
 ---
 
 ## Beschrijving

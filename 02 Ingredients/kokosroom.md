@@ -10,6 +10,7 @@ aliases:
   - coconut cream
   - kokoscrème
 foodex2: A01BK
+engels: coconut cream
 ---
 
 ## Beschrijving

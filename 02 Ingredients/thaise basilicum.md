@@ -10,6 +10,7 @@ aliases:
   - aziatische basilicum
   - thai basil
 foodex2: A00VV
+engels: thai basil
 ---
 
 ## Beschrijving

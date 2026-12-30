@@ -11,6 +11,7 @@ aliases:
   - tomato
   - tomatoes
 foodex2: A0DMX
+engels: tomato
 ---
 
 ## Beschrijving

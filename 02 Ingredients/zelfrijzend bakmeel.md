@@ -11,6 +11,7 @@ aliases:
   - self-raising flour
   - self-rising flour
 foodex2: A003Y
+engels: self-rising flour
 ---
 
 ## Beschrijving

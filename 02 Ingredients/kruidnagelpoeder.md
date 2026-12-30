@@ -11,6 +11,7 @@ aliases:
   - nagelgruis
   - ground cloves
 foodex2: A01AL
+engels: ground cloves
 ---
 
 ## Beschrijving

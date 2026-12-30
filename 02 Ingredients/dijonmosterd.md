@@ -10,6 +10,7 @@ aliases:
   - dijon mosterd
   - dijon mustard
 foodex2: A044G
+engels: dijon mustard
 ---
 
 ## Beschrijving

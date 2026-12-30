@@ -11,6 +11,7 @@ aliases:
   - calamari
   - squid
 foodex2: A02JH
+engels: squid
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - celery stalks
   - celery stick
 foodex2: A00RY
+engels: celery
 ---
 
 ## Beschrijving

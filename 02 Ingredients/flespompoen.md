@@ -7,6 +7,7 @@ season: [januari, februari, maart, september, oktober, november, december]
 smoke_point: 
 origin: 
 foodex2: A0DLT
+engels: butternut
 ---
 
 ## Beschrijving

@@ -10,6 +10,7 @@ aliases:
   - bananenbladeren
   - banana leaf
   - banana leaves
+engels: banana leaf
 ---
 
 ## Beschrijving

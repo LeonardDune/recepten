@@ -14,27 +14,73 @@ De routine "Recept Monitor" leest dit bestand elke avond. Een site erbij of eraf
 | Muy Bueno | https://muybuenoblog.com/feed/ | ja | Mexicaans |
 | Spain on a Fork | https://spainonafork.com/feed/ | ja | Spaans; maten deels metrisch |
 | Chef Lola's Kitchen | https://cheflolaskitchen.com/feed/ | ja | Nigeriaans; ook lijstjes |
-| Immaculate Bites | https://www.africanbites.com/feed/ | ja | alleen Afrikaanse en Caribische gerechten; algemene Amerikaanse gerechten overslaan |
+| Immaculate Bites | https://www.africanbites.com/feed/ | ja | vooral Afrikaans, Caribisch en Amerikaans; alle keukens doen mee |
 | Eat with Afia | https://eatwithafia.com/feed/ | ja | Ghanees en Nigeriaans |
 | The Mediterranean Dish | https://www.themediterraneandish.com/feed/ | ja | mediterraan; lange feed, zo nodig verder lezen met offset |
 | Ozlem's Turkish Table | https://ozlemsturkishtable.com/feed/ | ja | Turks |
 | Mia Kouppa | https://www.miakouppa.com/feed/ | ja | Grieks; lange feed |
 | Salima's Kitchen | https://salimaskitchen.com/feed/ | ja | Cubaans, Puerto Ricaans en Marokkaans |
-| Laylita's Recipes | https://www.laylita.com/recipes/feed/ | ja | Ecuadoriaans en Zuid-Amerikaans; algemene gerechten overslaan |
+| Laylita's Recipes | https://www.laylita.com/recipes/feed/ | ja | vooral Ecuadoriaans en Zuid-Amerikaans; alle keukens doen mee |
 | My Colombian Recipes | https://www.mycolombianrecipes.com/feed/ | ja | Colombiaans; feed op 27-12-2026 nog niet getest |
 | Pilar's Chilean Food & Garden | https://www.chileanfoodandgarden.com/feed/ | ja | Chileens; feed op 27-12-2026 nog niet getest |
 | Rutger Bakt | https://rutgerbakt.nl/sitemap-recepten.xml#brood,taart,gebak,cake,koek,friandise,bladerdeeg,basisrecepten,sinterklaas,kerst,oud-en-nieuw,paas | ja | Nederlands; geen feed, daarom de paginalijst met achter # de rubrieken; hartige kerst- en feestgerechten overslaan |
 | Weekend Bakery | https://www.weekendbakery.com/feed/ | ja | brood; staat een recept er in het Nederlands en in het Engels, neem dan alleen het Nederlandse; artikelen overslaan |
+| Pati Jinich | https://patijinich.com/feed/#eigen | ja | Mexicaans; ook nieuws en persberichten, die overslaan; #eigen: alleen links naar haar eigen site |
+| Dagelijkse Kost | https://dagelijksekost.vrt.be/gerechten#slugs=/gerechten/ | ja | Vlaams, van Jeroen Meus; geen feed, daarom het overzicht van de week; bron noemen als Dagelijkse Kost |
 | Culy | https://www.culy.nl/recepten/feed/ | nee | geblokkeerd voor Claude; zelf clippen |
 | BBC Good Food | https://www.bbcgoodfood.com/recipes/feed/atom | nee | geblokkeerd voor Claude; zelf clippen |
 
 ## Regels
 
-- Alleen items van de laatste 10 dagen (publicatiedatum in de feed).
+- Uit de feeds alleen items van de laatste 10 dagen (publicatiedatum in de feed). Dit geldt niet voor Archieven en Klassiekers.
 - Alleen een pagina met één recept. Artikelen, lijstjes en productkeuzes: overslaan.
+- Alle keukens zijn welkom, ook nieuwe. Sla een recept nooit over om de keuken.
 - Hoogstens 10 recepten per keer, de oudste eerst. De rest komt de volgende avond.
-- Gebruik voor `cuisine` een naam die de weekmenu-app kent, zoals marokkaans, nigeriaans, ghanees, senegalees, keniaans, ethiopisch, tunesisch, zuid-afrikaans, ecuadoriaans, colombiaans, chileens, peruaans, argentijns, braziliaans, venezolaans, cubaans, puerto ricaans, spaans, turks, grieks. Past er niets, gebruik dan afrikaans, caraibisch of mediterraans.
+- Gebruik voor `cuisine` een naam die de weekmenu-app kent, zoals marokkaans, nigeriaans, ghanees, senegalees, keniaans, ethiopisch, tunesisch, zuid-afrikaans, ecuadoriaans, colombiaans, chileens, peruaans, argentijns, braziliaans, venezolaans, cubaans, puerto ricaans, spaans, turks, grieks. Past er niets, gebruik dan afrikaans, caraibisch, mediterraans of amerikaans, of de naam van de nieuwe keuken in kleine letters.
 - Een link die hieronder staat of al `source` is van een recept, wordt niet opnieuw gelezen.
+
+## Archieven
+
+Sites waarvan elke avond een paar oudere recepten meekomen, bovenop de nieuwe recepten en de klassiekers. In de json-bestanden is `soort` dan `archief`. De publicatiedatum telt niet mee. Verwerk ze zoals een gewoon recept: de link komt in `source` te staan, of bij Overgeslagen links, en wordt daarna niet meer opgehaald. Is het archief op, dan komt er vanzelf niets meer. `per dag` is het aantal; `{n}` in het overzicht is het bladzijdenummer, vanaf 1; `pad` is het begin van de receptlinks.
+
+| site | overzicht | pad | per dag | aan | opmerking |
+|---|---|---|---|---|---|
+| Koken met Van Boven, VPRO | https://www.vpro.nl/koken-met-van-boven/artikelen/contenttype/recept?page={n} | /koken-met-van-boven/artikelen/recept- | 2 | ja | Yvette van Boven en gasten; bron noemen als Koken met Van Boven, VPRO; ontbreken tijd of personen, schat ze en zet dat in de notities |
+
+## Zoeken
+
+Sites waar de weekmenu-app zoekt als je in "In huis" op "Zoek op receptensites" tikt. `zoek`: de zoekfunctie van de site, met `{q}` als zoekwoord. `lijst`: de openbare paginalijst of een overzicht met `{n}` als bladzijde; achter `#` het begin van de receptlinks. Sites die zoeken in robots.txt verbieden, staan op `lijst`: daar telt alleen het ingrediënt in de titel. `taal` bepaalt of de app zoekt op de hoofdnaam van het ingrediënt of op `engels`. Zet `aan` op nee om een site over te slaan.
+
+Niet mogelijk: Spanish Sabores, Culy en BBC Good Food (geblokkeerd) en Weekend Bakery (geen leesbare receptgegevens).
+
+| site | manier | adres | taal | aan | opmerking |
+|---|---|---|---|---|---|
+| Smitten Kitchen | zoek | https://smittenkitchen.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja |  |
+| The Pasta Project | zoek | https://www.the-pasta-project.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja |  |
+| Isabel Eats | zoek | https://www.isabeleats.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Mexicaans |
+| Muy Bueno | zoek | https://muybuenoblog.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Mexicaans |
+| Pati Jinich | zoek | https://patijinich.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Mexicaans |
+| Spain on a Fork | zoek | https://spainonafork.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Spaans |
+| Immaculate Bites | zoek | https://www.africanbites.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Afrikaans en Caribisch |
+| Eat with Afia | zoek | https://eatwithafia.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Ghanees en Nigeriaans; laat soms alleen browsers toe |
+| My Active Kitchen | zoek | https://www.myactivekitchen.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Nigeriaans |
+| The Mediterranean Dish | zoek | https://www.themediterraneandish.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | mediterraan |
+| Ozlem's Turkish Table | zoek | https://ozlemsturkishtable.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Turks |
+| Mia Kouppa | zoek | https://miakouppa.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Grieks |
+| Taste of Maroc | zoek | https://tasteofmaroc.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Marokkaans |
+| Pilar's Chilean Food & Garden | zoek | https://www.chileanfoodandgarden.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Chileens |
+| The Perfect Loaf | zoek | https://www.theperfectloaf.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | zuurdesem |
+| Revolution Fermentation | zoek | https://revolutionfermentation.com/en/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | fermenteren; laat soms alleen browsers toe |
+| Dagelijkse Kost | lijst | https://dagelijksekost.vrt.be/api/sitemaps/recipes/0/sitemap.xml | nl | ja | Vlaams |
+| Koken met Van Boven, VPRO | lijst | https://www.vpro.nl/koken-met-van-boven/artikelen/contenttype/recept?page={n}#/koken-met-van-boven/artikelen/recept- | nl | ja |  |
+| Rutger Bakt | lijst | https://rutgerbakt.nl/sitemap-recepten.xml | nl | ja | bakken |
+| Italian Food Forever | lijst | https://italianfoodforever.com/sitemap_index.xml | en | ja | Italiaans |
+| China Sichuan Food | lijst | https://www.chinasichuanfood.com/sitemap_index.xml | en | ja | Chinees |
+| Chef Lola's Kitchen | lijst | https://cheflolaskitchen.com/sitemap_index.xml | en | ja | Nigeriaans |
+| Salima's Kitchen | lijst | https://salimaskitchen.com/sitemap_index.xml | en | ja | Cubaans, Puerto Ricaans en Marokkaans |
+| Laylita's Recipes | lijst | https://www.laylita.com/recipes/sitemap_index.xml | en | ja | Ecuadoriaans |
+| My Colombian Recipes | lijst | https://www.mycolombianrecipes.com/sitemap_index.xml | en | ja | Colombiaans |
+| Saveur | lijst | https://www.saveur.com/sitemap_index.xml | en | ja |  |
 
 ## Klassiekers
 
@@ -50,10 +96,10 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | Ají criollo | ecuadoriaans | https://www.laylita.com/recipes/aji-criollo-or-hot-sauce/ | Ají criollo, Ecuadoriaanse hete saus |
 | Bastilla met zeevruchten | marokkaans | https://tasteofmaroc.com/moroccan-seafood-bastilla-recipe/ | Bastilla met zeevruchten, Marokkaanse hartige taart |
 | Catfish pepper soup | nigeriaans | https://www.myactivekitchen.com/catfish-pepper-soup-6/ | Catfish pepper soup, Nigeriaanse pepersoep met meerval |
-| Alfajores | argentijns | https://www.laylita.com/recipes/alfajores-dulce-de-leche-sandwich-cookies/ | open |
-| Meloui | marokkaans | https://tasteofmaroc.com/moroccan-meloui-recipe/ | open |
-| Ewedu | nigeriaans | https://www.myactivekitchen.com/ewedu-soup/ | open |
-| Briouats met amandel | marokkaans | https://tasteofmaroc.com/almond-briouat-recipe/ | open |
+| Alfajores | argentijns | https://www.laylita.com/recipes/alfajores-dulce-de-leche-sandwich-cookies/ | Alfajores, koekjes met dulce de leche |
+| Meloui | marokkaans | https://tasteofmaroc.com/moroccan-meloui-recipe/ | Meloui, ronde Marokkaanse laagjespannenkoeken |
+| Ewedu | nigeriaans | https://www.myactivekitchen.com/ewedu-soup/ | Ewedu, Nigeriaanse soep van jutebladeren |
+| Briouats met amandel | marokkaans | https://tasteofmaroc.com/almond-briouat-recipe/ | Briouats met amandel, Marokkaanse honinggebakjes |
 | Wit brood | nederlands | https://rutgerbakt.nl/brood-recepten/basisrecept-voor-wit-brooddeeg/ | Wit brood, basisrecept |
 | Volkorenbrood | nederlands | https://rutgerbakt.nl/brood-recepten/volkoren-brood-recept/ | Volkorenbrood, basisrecept |
 | Zuurdesemstarter | nederlands | https://rutgerbakt.nl/brood-recepten/how-to-zuurdesemstarter-maken/ | Zuurdesemstarter maken |
@@ -78,6 +124,54 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | Snel bladerdeeg | frans | https://www.weekendbakery.com/posts/heb-je-even-zelf-snel-bladerdeeg-maken-doe-je-zo/ | Snel bladerdeeg |
 | Amandelspijs | nederlands | https://www.weekendbakery.com/posts/zelf-amandelspijs-maken-2/ | Amandelspijs maken |
 | Roze koeken | nederlands | https://www.weekendbakery.com/posts/roze-koeken/ | Roze koeken |
+| Mole poblano | mexicaans | https://patijinich.com/mole_poblano_de_los_angeles/ | Mole poblano |
+| Tacos al pastor | mexicaans | https://patijinich.com/tacos-al-pastor/ | Tacos al pastor |
+| Carnitas | mexicaans | https://patijinich.com/carnitas/ | Carnitas |
+| Rode pozole | mexicaans | https://patijinich.com/red-pozole-with-traditional-garnishes/ | Rode pozole met kip |
+| Tortillasoep | mexicaans | https://patijinich.com/tortilla-soup/ | Tortillasoep |
+| Sopa de lima | mexicaans | https://patijinich.com/lima-soup/ | Sopa de lima, kippensoep met limoen uit Yucatán |
+| Huevos motuleños | mexicaans | https://patijinich.com/motuleno-eggs/ | Huevos motuleños |
+| Birriadillas | mexicaans | https://patijinich.com/birriadillas/ | Birria uit Jalisco |
+| Tacos gobernador | mexicaans | https://patijinich.com/governor-shrimp-tacos/ | Tacos gobernador met garnalen |
+| Vistaco's uit Baja | mexicaans | https://patijinich.com/cali-baja-fish-tacos/ | Vistaco's uit Baja met romige koolsla |
+| Witloof met hesp en kaas | belgisch | https://dagelijksekost.vrt.be/gerechten/witloof-met-hesp-en-kaas | Witlof met ham en kaas uit de oven |
+| Stoofvlees met friet | belgisch | https://dagelijksekost.vrt.be/gerechten/stoofvlees-met-friet | Vlaams stoofvlees met friet |
+| Vol-au-vent | belgisch | https://dagelijksekost.vrt.be/gerechten/vol-au-vent | Vol-au-vent |
+| Garnaalkroketten | belgisch | https://dagelijksekost.vrt.be/gerechten/garnaalkroketten | Garnaalkroketten |
+| Konijn met pruimen | belgisch | https://dagelijksekost.vrt.be/gerechten/konijn-met-pruimen | Konijn met pruimen |
+| Balletjes in tomatensaus | belgisch | https://dagelijksekost.vrt.be/gerechten/balletjes-in-tomatensaus | Vlaamse balletjes in tomatensaus |
+| Mosselen met friet | belgisch | https://dagelijksekost.vrt.be/gerechten/mosselen-friet | Mosselen met friet |
+| Asperges op Vlaamse wijze | belgisch | https://dagelijksekost.vrt.be/gerechten/asperges-op-vlaamse-wijze | Asperges op Vlaamse wijze |
+| Tomaat-garnaal | belgisch | https://dagelijksekost.vrt.be/gerechten/tomaat-garnaal | Tomaat-garnaal |
+| Scampi diabolique | belgisch | https://dagelijksekost.vrt.be/gerechten/gegratineerde-scampi-diabolique | Gegratineerde scampi diabolique |
+| Vispotje met venkel | nederlands | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-vispotje | Vispotje met venkel en bladerdeeg |
+| Farinata | italiaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-farinata | Farinata met spinazie en feta |
+| Irish stew met Guinness | iers | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-irish-stew-met-guinness-en-pastinaak-gnocchi | Irish stew met Guinness en pastinaakgnocchi |
+| Pastinaak-appelsoep | nederlands | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-pastinaak-appelsoep | Pastinaak-appelsoep met selderij-walnootolie |
+| Farrotto | italiaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-farrotto-met-shiitake-en-asperges | Farrotto met shiitake, asperges en gepocheerd ei |
+| Escabeche van panharing | spaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-escabeche-van-panharing | Escabeche van panharing |
+| Orecchiette cime di rapa | italiaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-orecchiette-cime-di-rapa-en-pangrattato-volgens-river-cafe | Orecchiette met raapstelen en broodkruim |
+| Fruit-amandelclafoutis | frans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-fruit-amandelclafoutis | Fruit-amandelclafoutis |
+| Chili met chocolade | mexicaans | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-chili-met-chocolade | Chili met chocolade en maisbrood |
+| Broodpuddingtaart | nederlands | https://www.vpro.nl/koken-met-van-boven/artikelen/recept-broodpuddingtaart | Broodpuddingtaart |
+| Achiote marinade | mexicaans | zoek op https://patijinich.com/tacos-al-pastor/ | Achiote-adobomarinade |
+| Birria jalisco | mexicaans | zoek op https://patijinich.com/birriadillas/ | Birria uit Jalisco |
+| Creamy slaw | mexicaans | zoek op https://patijinich.com/cali-baja-fish-tacos/ | Vistaco's uit Baja met romige koolsla |
+| Zuurdesembrood met 90% rogge | duits | https://www.theperfectloaf.com/sourdough-90-rye-bread-recipe/ | Zuurdesembrood met 90% rogge |
+| Spelt zuurdesembrood | amerikaans | https://www.theperfectloaf.com/spelt-sourdough/ | Zuurdesembrood met spelt |
+| Zuurdesembrood met walnoot en cranberry | amerikaans | https://www.theperfectloaf.com/walnut-cranberry-sourdough/ | Zuurdesembrood met walnoot en cranberry |
+| Zuurdesembrood met olijven en kruiden | mediterraans | https://www.theperfectloaf.com/green-olive-and-herb-sourdough-bread/ | Zuurdesembrood met groene olijven en kruiden |
+| Zuurdesembrood met zaden | amerikaans | https://www.theperfectloaf.com/seeded-sourdough/ | Zuurdesembrood met zaden |
+| Desembaguettes | frans | https://www.theperfectloaf.com/sourdough-baguettes/ | Desembaguettes |
+| Desemciabatta | italiaans | https://www.theperfectloaf.com/ciabatta-bread-recipe/ | Desemciabatta |
+| Desemfocaccia | italiaans | https://www.theperfectloaf.com/a-simple-focaccia/ | Desemfocaccia |
+| Zuurkool uit de Elzas | frans | https://revolutionfermentation.com/en/blogs/fermented-vegetables/traditional-alsatian-sauerkraut-raw/ | Zuurkool maken |
+| Snelle kimchi | koreaans | https://revolutionfermentation.com/en/blogs/fermented-vegetables/quick-easy-kimchi-recipe/ | Snelle kimchi |
+| Gefermenteerde bieten | europees | https://revolutionfermentation.com/en/blogs/fermented-vegetables/fermented-beetroot-recipe/ | Gefermenteerde bieten |
+| Gefermenteerde knoflook | europees | https://revolutionfermentation.com/en/blogs/fermented-vegetables/fermented-garlic-recipe/ | Gefermenteerde knoflook |
+| Zure augurken | europees | https://revolutionfermentation.com/en/blogs/fermented-vegetables/how-to-make-crunchy-pickles/ | Knapperige zure augurken |
+| Ingelegde citroenen | marokkaans | https://revolutionfermentation.com/en/blogs/fermented-vegetables/preserved-lemons-recipe/ | Ingelegde citroenen |
+| Gemberkombucha | europees | https://revolutionfermentation.com/en/blogs/kombucha/ginger-kombucha-recipe/ | Gemberkombucha |
 
 ## Overgeslagen links
 
@@ -86,12 +180,11 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | 2026-12-27 | https://cheflolaskitchen.com/10-christmas-chicken-recipes-for-a-festive-holiday-dinner/ | verzamelartikel |
 | 2026-12-27 | https://italianfoodforever.com/2026/12/an-italian-christmas/ | artikel zonder recept |
 | 2026-12-27 | https://italianfoodforever.com/2026/12/feast-of-the-seven-fishes/ | verzamelartikel |
-| 2026-12-27 | https://www.africanbites.com/lamb-loin-chops/ | algemeen gerecht, niet Afrikaans of Caribisch |
-| 2026-12-27 | https://www.africanbites.com/egg-fried-rice/ | algemeen gerecht, niet Afrikaans of Caribisch |
-| 2026-12-27 | https://www.africanbites.com/spiced-nuts/ | algemeen gerecht, niet Afrikaans of Caribisch |
 | 2026-12-27 | https://cheflolaskitchen.com/christmas-salad-recipes/ | verzamelartikel |
 | 2026-12-27 | https://www.saveur.com/recipes/most-popular-recipes-2026/ | verzamelartikel |
 | 2026-12-27 | https://www.saveur.com/culture/amused-bouche-tom-colicchio/ | artikel zonder recept |
 | 2026-12-27 | https://www.saveur.com/culture/best-food-travel-stories-2026/ | artikel zonder recept |
 | 2026-12-27 | https://www.mycolombianrecipes.com/weekly-dinner-ideas-9/ | verzamelartikel |
 | 2026-12-27 | https://www.themediterraneandish.com/healthy-air-fryer-recipes/ | verzamelartikel |
+| 2026-12-29 | https://www.weekendbakery.com/posts/sugar-plum-sourdough/ | dubbel van Zuurdesembrood met pruimen, kersen en kaneel (Engelse versie) |
+| 2026-12-29 | https://www.saveur.com/travel/best-hotels-2026/ | artikel zonder recept |

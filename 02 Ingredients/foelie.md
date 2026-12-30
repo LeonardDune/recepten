@@ -10,6 +10,7 @@ aliases:
   - mace
   - piece of mace herb
 foodex2: A01AV
+engels: mace
 ---
 
 ## Beschrijving

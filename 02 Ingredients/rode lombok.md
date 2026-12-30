@@ -10,6 +10,7 @@ aliases:
   - rode lomboks
 winkelnaam: lombok
 foodex2: A00JB
+engels: red chili
 ---
 
 ## Beschrijving

@@ -10,6 +10,7 @@ aliases:
   - almond flour
   - almond meal
 foodex2: A014D
+engels: almond flour
 ---
 
 ## Beschrijving

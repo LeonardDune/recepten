@@ -12,6 +12,7 @@ aliases:
   - dried broad beans
   - ful
 foodex2: A013H
+engels: fava bean
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - red onion
   - red onions
 foodex2: A0DND
+engels: red onion
 ---
 
 ## Beschrijving

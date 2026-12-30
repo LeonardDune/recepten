@@ -11,6 +11,7 @@ aliases:
   - chinese paddenstoelen
   - dried chinese mushrooms
 foodex2: A00TY
+engels: dried mushroom
 ---
 
 ## Beschrijving

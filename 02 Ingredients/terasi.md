@@ -9,6 +9,7 @@ aliases:
   - shrimp paste
 winkelnaam: trassi
 foodex2: A0EZD
+engels: shrimp paste
 ---
 
 # Terasi

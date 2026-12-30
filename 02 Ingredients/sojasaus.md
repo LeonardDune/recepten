@@ -11,6 +11,7 @@ aliases:
   - salty soy sauce
   - hot soy sauce
 foodex2: A044R
+engels: soy sauce
 ---
 
 # Sojasaus

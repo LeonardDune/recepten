@@ -11,6 +11,7 @@ aliases:
   - greek yoghurt
   - greek yogurt to serve
 foodex2: A02NG
+engels: greek yogurt
 ---
 
 ## Beschrijving

@@ -12,6 +12,7 @@ aliases:
   - garlic chives
   - kucai
 foodex2: A00XE
+engels: garlic chives
 ---
 
 ## Beschrijving

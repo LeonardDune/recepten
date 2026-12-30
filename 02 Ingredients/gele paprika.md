@@ -9,6 +9,7 @@ origin:
 aliases:
   - yellow bell pepper
 foodex2: A00JA
+engels: yellow bell pepper
 ---
 
 ## Beschrijving

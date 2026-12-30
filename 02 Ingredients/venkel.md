@@ -7,6 +7,7 @@ season: [juni, juli, augustus, september, oktober, november]
 smoke_point: 
 origin: 
 foodex2: A00SA
+engels: fennel
 ---
 
 ## Beschrijving

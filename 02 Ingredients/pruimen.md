@@ -7,6 +7,7 @@ season: [juli, augustus, september]
 smoke_point: 
 origin: 
 foodex2: A01GQ
+engels: plum
 ---
 
 ## Beschrijving

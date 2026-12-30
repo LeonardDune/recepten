@@ -12,6 +12,7 @@ aliases:
   - marrow bone
   - soup bones
 foodex2: A020X
+engels: marrow
 ---
 
 ## Beschrijving

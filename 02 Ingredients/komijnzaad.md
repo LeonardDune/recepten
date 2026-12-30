@@ -10,6 +10,7 @@ aliases:
   - cumin seeds
   - cumin seed
 foodex2: A018E
+engels: cumin seed
 ---
 
 ## Beschrijving

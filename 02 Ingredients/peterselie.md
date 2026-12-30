@@ -13,6 +13,7 @@ aliases:
   - flat parsley
   - flat-leaf parsley
 foodex2: A00YE
+engels: parsley
 ---
 
 ## Beschrijving

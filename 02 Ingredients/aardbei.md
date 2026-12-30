@@ -10,6 +10,7 @@ aliases:
   - aardbeien
   - strawberries
 foodex2: A01EA
+engels: strawberry
 ---
 
 ## Beschrijving

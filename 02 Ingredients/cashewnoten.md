@@ -10,6 +10,7 @@ aliases:
   - cashews
   - cashew nuts
 foodex2: A014H
+engels: cashew
 ---
 
 ## Beschrijving

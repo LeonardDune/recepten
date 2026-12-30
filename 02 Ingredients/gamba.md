@@ -12,6 +12,7 @@ aliases:
   - king prawns
   - jumbo prawns
 foodex2: A02FX
+engels: prawn
 ---
 
 ## Beschrijving

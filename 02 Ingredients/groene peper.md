@@ -12,6 +12,7 @@ aliases:
   - groene chilipepers
   - green chili
 foodex2: A00JB
+engels: green chili
 ---
 
 ## Beschrijving

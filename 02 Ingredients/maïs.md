@@ -13,6 +13,7 @@ aliases:
   - corn
   - sweetcorn
 foodex2: A00KP
+engels: corn
 ---
 
 ## Beschrijving

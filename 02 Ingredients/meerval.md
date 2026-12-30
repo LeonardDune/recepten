@@ -10,6 +10,7 @@ aliases:
   - catfish
   - catfish steaks
 foodex2: A027J
+engels: catfish
 ---
 
 ## Beschrijving

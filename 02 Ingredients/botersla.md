@@ -7,6 +7,7 @@ season: [mei, juni, juli, augustus, september, oktober]
 smoke_point: 
 origin: 
 foodex2: A00KY
+engels: butter lettuce
 ---
 
 ## Beschrijving

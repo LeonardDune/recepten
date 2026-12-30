@@ -9,6 +9,7 @@ origin:
 aliases:
   - mustard
 foodex2: A044G
+engels: mustard
 ---
 
 ## Beschrijving

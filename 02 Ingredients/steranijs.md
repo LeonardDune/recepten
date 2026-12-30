@@ -9,6 +9,7 @@ origin:
 aliases:
   - star anise
 foodex2: A019R
+engels: star anise
 ---
 
 ## Beschrijving

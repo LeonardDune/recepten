@@ -12,6 +12,7 @@ aliases:
   - corn starch
   - cornflour
 foodex2: A002R
+engels: cornstarch
 ---
 
 ## Beschrijving

@@ -7,7 +7,10 @@ aliases:
   - bouillonblokjes
   - stock cube
   - stock cubes
+  - bouillon powder
+  - bouillonpoeder
 foodex2: A0BZ7
+engels: bouillon cube
 ---
 
 # Bouillonblokje

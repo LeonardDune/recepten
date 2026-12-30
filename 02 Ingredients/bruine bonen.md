@@ -12,6 +12,7 @@ aliases:
   - can of brown beans
   - cooked brown beans
 foodex2: A012S
+engels: brown beans
 ---
 
 ## Beschrijving

@@ -31,6 +31,7 @@ aliases:
   - citroenblaadjes
 winkelnaam: limoenblad
 foodex2: A00XN
+engels: lime leaf
 ---
 
 ## Beschrijving

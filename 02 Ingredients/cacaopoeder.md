@@ -10,6 +10,7 @@ aliases:
   - cocoa powder
   - cacao
 foodex2: A03HG
+engels: cocoa
 ---
 
 ## Beschrijving

@@ -12,6 +12,7 @@ aliases:
   - tapioca flour
   - tapioca starch
 foodex2: A011J
+engels: tapioca
 ---
 
 ## Beschrijving

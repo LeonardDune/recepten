@@ -10,6 +10,7 @@ aliases:
   - madame-jeanette
   - scotch bonnet
 foodex2: A00JB
+engels: scotch bonnet
 ---
 
 ## Beschrijving

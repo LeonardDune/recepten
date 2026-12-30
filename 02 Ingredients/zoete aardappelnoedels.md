@@ -11,6 +11,7 @@ aliases:
   - zoete aardappel mie
   - sweet potato noodles
 foodex2: A008E
+engels: sweet potato noodle
 ---
 
 ## Beschrijving

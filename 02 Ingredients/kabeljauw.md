@@ -10,6 +10,7 @@ aliases:
   - kabeljauwfilets
   - cod
 foodex2: A02BV
+engels: cod
 ---
 
 ## Beschrijving

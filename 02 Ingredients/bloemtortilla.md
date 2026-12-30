@@ -11,6 +11,7 @@ aliases:
   - flour tortillas
   - flour tortilla
 foodex2: A006V
+engels: flour tortilla
 ---
 
 ## Beschrijving

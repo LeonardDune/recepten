@@ -12,6 +12,7 @@ aliases:
   - zoute sojasaus
   - ketjapsaus
 foodex2: A044R
+engels: soy sauce
 ---
 
 ## Beschrijving

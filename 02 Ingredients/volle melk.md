@@ -9,6 +9,7 @@ origin:
 aliases:
   - whole milk
 foodex2: A02LY
+engels: whole milk
 ---
 
 ## Beschrijving

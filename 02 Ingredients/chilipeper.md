@@ -23,6 +23,7 @@ aliases:
   - peppers
 winkelnaam: rode peper
 foodex2: A00JB
+engels: chili
 ---
 
 ## Beschrijving

@@ -12,6 +12,7 @@ aliases:
   - cow skin
   - runderhuid
 foodex2: A01ZM
+engels: cow skin
 ---
 
 ## Beschrijving

@@ -13,6 +13,7 @@ aliases:
   - bean sprouts
   - beansprouts
 foodex2: A00SR
+engels: bean sprout
 ---
 
 ## Beschrijving

@@ -9,6 +9,7 @@ origin:
 aliases:
   - creme fraiche
 foodex2: A02NA
+engels: creme fraiche
 ---
 
 ## Beschrijving

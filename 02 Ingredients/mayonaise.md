@@ -9,6 +9,7 @@ origin:
 aliases:
   - mayonnaise
 foodex2: A044X
+engels: mayonnaise
 ---
 
 ## Beschrijving

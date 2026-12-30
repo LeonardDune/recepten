@@ -9,6 +9,7 @@ origin:
 aliases:
   - pomegranate
 foodex2: A01LH
+engels: pomegranate
 ---
 
 ## Beschrijving

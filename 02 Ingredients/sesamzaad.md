@@ -11,6 +11,7 @@ aliases:
   - sesame seeds
   - sesame seed
 foodex2: A015K
+engels: sesame seed
 ---
 
 ## Beschrijving

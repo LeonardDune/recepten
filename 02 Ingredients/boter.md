@@ -15,6 +15,7 @@ aliases:
   - ongezouten boter
   - knob of softened butter
 foodex2: A039C
+engels: butter
 ---
 
 ## Beschrijving

@@ -10,6 +10,7 @@ aliases:
   - chinese cabbage
   - napa cabbage
 foodex2: A00GG
+engels: napa cabbage
 ---
 
 ## Beschrijving

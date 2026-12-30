@@ -9,6 +9,7 @@ origin:
 aliases:
   - rice flour
 foodex2: A003F
+engels: rice flour
 ---
 
 ## Beschrijving

@@ -13,6 +13,7 @@ aliases:
   - pinch of lemongrass
 winkelnaam: citroengras
 foodex2: A00XR
+engels: lemongrass
 ---
 
 # Sereh

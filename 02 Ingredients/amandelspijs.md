@@ -10,6 +10,7 @@ aliases:
   - spijs
   - almond paste
 foodex2: A014D
+engels: almond paste
 ---
 
 ## Beschrijving

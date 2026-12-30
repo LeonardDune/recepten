@@ -7,6 +7,9 @@ season:
 smoke_point: 
 origin: 
 foodex2: A01NK
+aliases:
+  - orange marmalade
+engels: orange marmalade
 ---
 
 ## Beschrijving

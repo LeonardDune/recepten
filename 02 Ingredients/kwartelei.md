@@ -11,6 +11,7 @@ aliases:
   - kwarteleieren
   - quail eggs
 foodex2: A031K
+engels: quail egg
 ---
 
 ## Beschrijving

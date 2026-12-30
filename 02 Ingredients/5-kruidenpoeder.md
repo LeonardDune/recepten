@@ -16,6 +16,7 @@ aliases:
   - five-spice powder
   - chinese five spice
 foodex2: A042Z
+engels: five spice
 ---
 
 ## Beschrijving

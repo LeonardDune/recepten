@@ -10,6 +10,7 @@ aliases:
   - orange flower water
   - orange blossom water
 foodex2: 
+engels: orange blossom water
 ---
 
 ## Beschrijving

@@ -9,6 +9,7 @@ origin:
 aliases:
   - pineapple
 foodex2: A01LP
+engels: pineapple
 ---
 
 ## Beschrijving

@@ -13,6 +13,7 @@ aliases:
   - flour
   - wheat flour
 foodex2: A003Y
+engels: flour
 ---
 
 ## Beschrijving

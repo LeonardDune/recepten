@@ -10,6 +10,7 @@ aliases:
   - rodewijnazijn
   - red wine vinegar
 foodex2: A044M
+engels: red wine vinegar
 ---
 
 ## Beschrijving

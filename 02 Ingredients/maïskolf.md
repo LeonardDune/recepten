@@ -11,6 +11,7 @@ aliases:
   - maïskolven
   - corn on the cob
 foodex2: A00KP
+engels: corn on the cob
 ---
 
 ## Beschrijving

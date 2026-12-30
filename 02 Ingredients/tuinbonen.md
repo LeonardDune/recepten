@@ -10,6 +10,7 @@ aliases:
   - broad beans
   - fava beans
 foodex2: A012A
+engels: fava bean
 ---
 
 ## Beschrijving

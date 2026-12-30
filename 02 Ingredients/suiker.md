@@ -19,6 +19,7 @@ aliases:
   - kwart plak suiker
   - pinch of sugar
 foodex2: A032J
+engels: sugar
 ---
 
 ## Beschrijving

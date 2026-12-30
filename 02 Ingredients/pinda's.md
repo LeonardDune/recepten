@@ -12,6 +12,7 @@ aliases:
   - unsalted peanuts
   - peanut
 foodex2: A015H
+engels: peanut
 ---
 
 ## Beschrijving

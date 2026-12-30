@@ -7,6 +7,7 @@ season:
 smoke_point: 
 origin: 
 foodex2: A015K
+engels: sesame
 ---
 
 ## Beschrijving

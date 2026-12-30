@@ -10,6 +10,7 @@ aliases:
   - basterd suiker
   - basterd- of poedersuiker
 foodex2: A032M
+engels: sugar
 ---
 
 ## Beschrijving

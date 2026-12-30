@@ -10,6 +10,7 @@ aliases:
   - teri
   - dried anchovies
 foodex2: A02JP
+engels: anchovies
 ---
 
 ## Beschrijving

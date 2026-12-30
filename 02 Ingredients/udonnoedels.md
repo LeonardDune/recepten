@@ -9,6 +9,7 @@ origin:
 aliases:
   - udon noodles
 foodex2: A04LF
+engels: udon
 ---
 
 ## Beschrijving

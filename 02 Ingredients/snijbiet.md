@@ -7,6 +7,7 @@ season: [april, augustus]
 smoke_point: 
 origin: 
 foodex2: A00MX
+engels: swiss chard
 ---
 
 ## Beschrijving

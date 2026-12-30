@@ -14,6 +14,7 @@ aliases:
   - bruine suiker
   - brown sugar
 foodex2: A032M
+engels: brown sugar
 ---
 
 ## Beschrijving

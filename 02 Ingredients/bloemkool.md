@@ -9,6 +9,7 @@ origin:
 aliases:
   - cauliflower
 foodex2: A00FR
+engels: cauliflower
 ---
 
 ## Beschrijving

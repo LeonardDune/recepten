@@ -11,6 +11,7 @@ aliases:
   - onion granules
   - onion powder
 foodex2: A04QK
+engels: onion powder
 ---
 
 ## Beschrijving

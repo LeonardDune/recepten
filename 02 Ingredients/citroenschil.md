@@ -13,6 +13,7 @@ aliases:
 koop_als: citroen
 koop_per: 1
 foodex2: A01BY
+engels: lemon zest
 ---
 
 ## Beschrijving

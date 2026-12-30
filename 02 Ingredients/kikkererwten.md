@@ -11,6 +11,7 @@ aliases:
   - chick peas
   - garbanzo beans
 foodex2: A013M
+engels: chickpea
 ---
 
 ## Beschrijving

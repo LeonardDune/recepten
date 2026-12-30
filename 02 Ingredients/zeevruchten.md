@@ -7,6 +7,7 @@ season:
 smoke_point: 
 origin: 
 foodex2: A026T
+engels: seafood
 ---
 
 ## Beschrijving

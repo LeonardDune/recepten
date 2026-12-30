@@ -13,6 +13,7 @@ aliases:
   - phyllo
   - phyllo dough
 foodex2: A008T
+engels: phyllo
 ---
 
 ## Beschrijving

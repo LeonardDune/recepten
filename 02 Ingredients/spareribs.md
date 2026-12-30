@@ -11,6 +11,7 @@ aliases:
   - varkensribbetjes
   - pork ribs
 foodex2: A01RG
+engels: ribs
 ---
 
 ## Beschrijving

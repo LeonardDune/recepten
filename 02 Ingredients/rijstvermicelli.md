@@ -11,6 +11,7 @@ aliases:
   - bihun
   - rice vermicelli
 foodex2: A008F
+engels: rice vermicelli
 ---
 
 ## Beschrijving

@@ -10,6 +10,7 @@ aliases:
   - artisjokkharten
   - artichoke hearts
 foodex2: A00RS
+engels: artichoke heart
 ---
 
 ## Beschrijving

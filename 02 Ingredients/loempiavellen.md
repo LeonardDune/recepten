@@ -12,6 +12,7 @@ aliases:
   - spring roll skins
   - spring roll wrappers
 foodex2: A008T
+engels: spring roll
 ---
 
 ## Beschrijving

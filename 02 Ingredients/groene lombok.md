@@ -10,6 +10,7 @@ aliases:
   - groene lomboks
   - green lomboks
 foodex2: A00JB
+engels: green chili
 ---
 
 ## Beschrijving

@@ -12,6 +12,7 @@ aliases:
   - minced beef
   - ground beef
 foodex2: A049S
+engels: ground beef
 ---
 
 ## Beschrijving

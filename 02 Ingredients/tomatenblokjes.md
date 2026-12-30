@@ -12,6 +12,7 @@ aliases:
   - chopped tomatoes
   - diced tomatoes
 foodex2: A0ETQ
+engels: diced tomatoes
 ---
 
 ## Beschrijving

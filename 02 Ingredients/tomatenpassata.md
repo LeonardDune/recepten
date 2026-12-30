@@ -10,6 +10,7 @@ aliases:
   - gezeefde tomaten
   - passata
 foodex2: A00ZD
+engels: passata
 ---
 
 ## Beschrijving

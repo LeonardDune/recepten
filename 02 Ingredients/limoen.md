@@ -11,6 +11,7 @@ aliases:
   - lime
   - limes
 foodex2: A01CA
+engels: lime
 ---
 
 ## Beschrijving

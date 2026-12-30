@@ -12,6 +12,7 @@ aliases:
   - white radish
   - chinese radish
 foodex2: A00QV
+engels: daikon
 ---
 
 ## Beschrijving

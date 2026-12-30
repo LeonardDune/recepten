@@ -4,6 +4,7 @@ tags:
   - ingredient
   - cuisine/indonesisch
 foodex2: A041X
+engels: fish stock
 ---
 
 # Visbouillon

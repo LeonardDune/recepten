@@ -10,6 +10,7 @@ aliases:
   - eiernoodles
   - egg noodles
 foodex2: A04LF
+engels: egg noodle
 ---
 
 ## Beschrijving

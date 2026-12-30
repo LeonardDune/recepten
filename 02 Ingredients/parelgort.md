@@ -9,6 +9,7 @@ origin:
 aliases:
   - pearl barley
 foodex2: A002K
+engels: barley
 ---
 
 ## Beschrijving

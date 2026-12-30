@@ -9,7 +9,9 @@ origin:
 aliases:
   - cinnamon
   - gemalen kaneel
+  - Ceylonkaneel
 foodex2: A019V
+engels: cinnamon
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - banana
   - bananas
 foodex2: A01LC
+engels: banana
 ---
 
 ## Beschrijving

@@ -9,6 +9,7 @@ origin:
 aliases:
   - goat cheese
 foodex2: A02QE
+engels: goat cheese
 ---
 
 ## Beschrijving

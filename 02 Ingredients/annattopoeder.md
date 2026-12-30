@@ -14,6 +14,7 @@ aliases:
   - annatto powder
   - orleaan
 foodex2: A018M
+engels: achiote
 ---
 
 ## Beschrijving

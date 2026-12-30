@@ -9,6 +9,7 @@ origin:
 aliases:
   - lentils
 foodex2: A013Q
+engels: lentil
 ---
 
 ## Beschrijving

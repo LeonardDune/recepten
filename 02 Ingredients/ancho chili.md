@@ -10,6 +10,7 @@ aliases:
   - ancho chiles
   - ancho chile
 foodex2: A019K
+engels: ancho
 ---
 
 ## Beschrijving

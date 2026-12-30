@@ -9,6 +9,7 @@ origin:
 aliases:
   - rice noodles
 foodex2: A008F
+engels: rice noodle
 ---
 
 ## Beschrijving

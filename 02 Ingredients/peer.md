@@ -7,6 +7,7 @@ season: [januari, februari, maart, april, mei, juli, augustus, september, oktobe
 smoke_point: 
 origin: 
 foodex2: A01DP
+engels: pear
 ---
 
 ## Beschrijving

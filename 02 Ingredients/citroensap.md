@@ -12,6 +12,7 @@ aliases:
 koop_als: citroen
 koop_per: 3 el
 foodex2: A03AH
+engels: lemon juice
 ---
 
 # Citroensap

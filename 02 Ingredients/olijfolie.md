@@ -14,6 +14,7 @@ aliases:
   - extra virgin olive oil
   - olive oil or melted butter
 foodex2: A036P
+engels: olive oil
 ---
 
 ## Beschrijving

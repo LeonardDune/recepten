@@ -14,6 +14,7 @@ aliases:
   - fresh mint
   - mint leaves
 foodex2: A00XZ
+engels: mint
 ---
 
 ## Beschrijving

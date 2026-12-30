@@ -10,6 +10,7 @@ aliases:
   - chipotle pepers
   - chipotle pepper
 foodex2: A019K
+engels: chipotle
 ---
 
 ## Beschrijving

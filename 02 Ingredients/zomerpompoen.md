@@ -7,6 +7,7 @@ season: [juli, augustus, september, oktober]
 smoke_point: 
 origin: 
 foodex2: A00JS
+engels: summer squash
 ---
 
 ## Beschrijving

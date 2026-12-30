@@ -9,7 +9,9 @@ origin:
 aliases:
   - champignons
   - button mushrooms
+  - white mushrooms
 foodex2: A00TQ
+engels: mushroom
 ---
 
 ## Beschrijving

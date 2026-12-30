@@ -10,6 +10,7 @@ aliases:
   - tortillas
   - tortilla
 foodex2: A006V
+engels: tortilla
 ---
 
 ## Beschrijving

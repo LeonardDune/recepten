@@ -10,6 +10,7 @@ aliases:
   - snufjes witte peper
   - white pepper
 foodex2: A019B
+engels: white pepper
 ---
 
 ## Beschrijving

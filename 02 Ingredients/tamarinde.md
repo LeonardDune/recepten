@@ -17,6 +17,7 @@ aliases:
   - kitchen tamarind
   - "asem (tamarinde)"
 foodex2: A019J
+engels: tamarind
 ---
 
 # Tamarinde

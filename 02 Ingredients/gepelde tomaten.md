@@ -13,6 +13,7 @@ aliases:
   - peeled tomatoes
   - canned tomatoes
 foodex2: A0ETQ
+engels: canned tomatoes
 ---
 
 ## Beschrijving

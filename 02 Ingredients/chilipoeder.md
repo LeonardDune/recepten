@@ -11,6 +11,7 @@ aliases:
   - chili powder
   - chilli powder
 foodex2: A00JB
+engels: chili powder
 ---
 
 ## Beschrijving

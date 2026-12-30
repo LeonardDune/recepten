@@ -15,6 +15,7 @@ aliases:
   - geelwortel
   - turmeric
 foodex2: A01AC
+engels: turmeric
 ---
 
 ## Beschrijving

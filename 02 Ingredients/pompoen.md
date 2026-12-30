@@ -9,6 +9,7 @@ origin:
 aliases:
   - pumpkin
 foodex2: A00KH
+engels: pumpkin
 ---
 
 ## Beschrijving

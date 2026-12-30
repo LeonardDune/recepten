@@ -9,6 +9,7 @@ origin:
 aliases:
   - dried cod
 foodex2: A02JR
+engels: stockfish
 ---
 
 ## Beschrijving

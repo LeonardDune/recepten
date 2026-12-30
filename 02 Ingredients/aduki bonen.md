@@ -11,6 +11,7 @@ aliases:
   - adzukibonen
   - aduki beans
 foodex2: A013E
+engels: adzuki
 ---
 
 ## Beschrijving

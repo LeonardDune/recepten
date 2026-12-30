@@ -13,6 +13,7 @@ aliases:
   - chicken thigh
   - bone-in
 foodex2: A01SP
+engels: chicken thigh
 ---
 
 ## Beschrijving

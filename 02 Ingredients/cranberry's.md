@@ -9,6 +9,7 @@ origin:
 aliases:
   - cranberries
 foodex2: A01FH
+engels: cranberry
 ---
 
 ## Beschrijving

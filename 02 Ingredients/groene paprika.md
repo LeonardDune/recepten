@@ -11,6 +11,7 @@ aliases:
   - green bell peppers
   - green pepper
 foodex2: A00JA
+engels: green bell pepper
 ---
 
 ## Beschrijving

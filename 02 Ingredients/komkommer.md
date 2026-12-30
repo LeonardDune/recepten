@@ -10,6 +10,7 @@ aliases:
   - komkommers
   - cucumber
 foodex2: A00JM
+engels: cucumber
 ---
 
 ## Beschrijving

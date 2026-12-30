@@ -12,6 +12,7 @@ aliases:
   - dash of milk
   - schaaltje melk
 foodex2: A02LV
+engels: milk
 ---
 
 ## Beschrijving

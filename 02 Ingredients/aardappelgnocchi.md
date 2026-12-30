@@ -9,6 +9,7 @@ origin:
 aliases:
   - gnocchi
 foodex2: A008D
+engels: gnocchi
 ---
 
 ## Beschrijving

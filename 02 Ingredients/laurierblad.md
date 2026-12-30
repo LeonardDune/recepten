@@ -12,6 +12,7 @@ aliases:
   - bay leaf
   - bay leaves
 foodex2: A016Z
+engels: bay leaf
 ---
 
 ## Beschrijving

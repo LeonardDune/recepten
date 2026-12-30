@@ -12,6 +12,7 @@ aliases:
   - fried onion
   - bawang goreng
 foodex2: A00ZA
+engels: fried onion
 ---
 
 ## Beschrijving

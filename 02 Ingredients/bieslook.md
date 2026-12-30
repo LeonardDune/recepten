@@ -8,6 +8,7 @@ aliases:
   - chives
   - bieslook of selderij
 foodex2: A00XD
+engels: chive
 ---
 
 # Bieslook

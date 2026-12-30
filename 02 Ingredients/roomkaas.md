@@ -9,6 +9,7 @@ origin:
 aliases:
   - cream cheese
 foodex2: A02QZ
+engels: cream cheese
 ---
 
 ## Beschrijving

@@ -12,6 +12,7 @@ aliases:
   - galangal
   - galangapoeder
 foodex2: A010L
+engels: galangal
 ---
 
 # Laos

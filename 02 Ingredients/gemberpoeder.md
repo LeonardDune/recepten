@@ -13,6 +13,7 @@ aliases:
   - djahé
 winkelnaam: gemalen gember
 foodex2: A01AB
+engels: ground ginger
 ---
 
 ## Beschrijving

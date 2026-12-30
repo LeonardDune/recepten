@@ -12,6 +12,7 @@ aliases:
   - pandan leaf
   - pandan leaves
 foodex2: A00VQ
+engels: pandan
 ---
 
 ## Beschrijving

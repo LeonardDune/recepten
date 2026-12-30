@@ -11,6 +11,7 @@ aliases:
   - fenugreek seed
   - fenegriekzaden
 foodex2: A018H
+engels: fenugreek
 ---
 
 ## Beschrijving

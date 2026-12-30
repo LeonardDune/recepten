@@ -10,6 +10,7 @@ aliases:
   - pimento
   - allspice
 foodex2: A018R
+engels: allspice
 ---
 
 ## Beschrijving

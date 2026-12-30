@@ -10,6 +10,7 @@ aliases:
   - apple cider vinegar
   - cider vinegar
 foodex2: A044N
+engels: apple cider vinegar
 ---
 
 ## Beschrijving

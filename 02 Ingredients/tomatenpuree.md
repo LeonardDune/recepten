@@ -10,6 +10,7 @@ aliases:
   - tomato paste
   - tomato puree
 foodex2: A00ZF
+engels: tomato paste
 ---
 
 ## Beschrijving

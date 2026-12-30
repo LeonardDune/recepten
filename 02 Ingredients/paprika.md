@@ -11,6 +11,7 @@ aliases:
   - bell peppers
   - red and yellow peppers
 foodex2: A00JA
+engels: bell pepper
 ---
 
 ## Beschrijving

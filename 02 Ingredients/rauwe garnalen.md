@@ -11,6 +11,7 @@ aliases:
   - raw shrimps
   - raw prawns
 foodex2: A02FX
+engels: shrimp
 ---
 
 ## Beschrijving

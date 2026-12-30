@@ -13,6 +13,7 @@ aliases:
   - sticky rice
   - glutinous rice
 foodex2: A0F6M
+engels: sticky rice
 ---
 
 ## Beschrijving

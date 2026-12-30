@@ -12,6 +12,7 @@ aliases:
   - roma tomatoes
   - roma tomato
 foodex2: A0DMX
+engels: roma tomato
 ---
 
 ## Beschrijving
