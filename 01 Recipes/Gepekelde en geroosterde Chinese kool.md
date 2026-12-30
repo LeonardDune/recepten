@@ -5,47 +5,53 @@ aliases:
 source: https://www.vpro.nl/koken-met-van-boven/artikelen/recept-gepekelde-en-geroosterde-chinese-kool
 date_added: 2026-12-30
 added_at: 2026-12-30T18:00:22
-cuisine:
-course: hoofdgerecht
-main_ingredient:
-method:
-servings:
-time_prep:
-time_cook:
-time_total:
+status: processed
+cuisine: nederlands
+course: bijgerecht
+main_ingredient: groente
+method: oven
+servings: 4
+time_prep: 10 min
+time_cook: 40 min
+time_total: 170 min
+time_estimated: true
 rating:
 tried: false
-voorlopig: true
 tags:
   - recipe
+  - cuisine/nederlands
+  - course/bijgerecht
 ---
+
+# Gepekelde en geroosterde Chinese kool
 
 **Bron:** [Koken met Van Boven, VPRO](https://www.vpro.nl/koken-met-van-boven/artikelen/recept-gepekelde-en-geroosterde-chinese-kool)
 
+> Halve Chinese kolen in een pekel van azijn, gembersiroop en kurkuma, daarna geroosterd in de oven. Vlezig en sappig.
+
 ## Ingrediënten
 
-- 1 hele Chinese kool, overlangs gehalveerd
-- 80 ml appelazijn
-- 3-4 eetl. gembersiroop (naar smaak)
-- 2 eetl. selderijzout
-- vers gemalen zwarte peper
-- 1 theel. kurkuma
-- 4 eetl. olijfolie
+- 1 hele [[chinese kool]], in de lengte gehalveerd
+- 80 ml [[appelciderazijn|appelazijn]]
+- 3 tot 4 el [[gembersiroop]], naar smaak
+- 2 el [[selderijzout]]
+- versgemalen [[peper|zwarte peper]]
+- 1 tl [[kurkuma]]
+- 4 el [[olijfolie]]
 
 ## Bereiding
 
-1. Klop de azijn met de siroop, zout, peper en de kurkuma tot het zout is opgelost. Klop er 3 eetlepels olijfolie in een dunne straal doorheen. Vet een bakplaat met 1 eetlepel olijfolie in en leg de helften kool, met de gesneden kant naar boven, erop.
-2. Besmeer ze met de kurkuma-pekel en laat ze 2 uur op kamertemperatuur staan. (Een uurtje kan ook, twee uur is lekkerder)
-3. Verwarm de oven voor op 200 graden.
-4. Bak de koolhelften 35-40 minuten in de oven. De baktijd is een beetje afhankelijk van de grootte van de kool. Prik even met een scherp mesje door het hart van de krop, als hij er zonder moeite doorheen glijdt is hij gaar. Maakt u zich niet druk om een verbrand blaadje: dat kan eraf voor hij op tafel komt.
-5. Chinese kool
-6. Appelazijn
-7. Gembersiroop
-8. Selderijzout
-9. Zwarte peper
-10. Kurkuma
-11. Olijfolie
+1. Klop de azijn, gembersiroop, het selderijzout, peper en de kurkuma door elkaar tot het zout is opgelost. Giet er al kloppend in een dun straaltje 3 el olijfolie bij.
+2. Vet een bakplaat in met de rest van de olie. Leg de koolhelften erop met de snijkant naar boven.
+3. Bestrijk ze met de pekel en laat 2 uur op kamertemperatuur staan. Een uur kan ook, maar twee uur is lekkerder.
+4. Verwarm de oven voor op 200 °C.
+5. Rooster de kool 35 tot 40 minuten, afhankelijk van de grootte. Hij is gaar als een scherp mesje zonder moeite door het hart gaat. Haal verbrande blaadjes eraf voor je serveert.
 
 ## Notities
 
-- Voorlopige versie, rechtstreeks van de site. De avondroutine kijkt het na en vertaalt het zo nodig.
+- Een kwart kool per persoon is een bijgerecht. Als hoofdgerecht voor 2 personen: een halve kool per persoon, met zachte aardappelpuree en groene groente.
+- Ook lekker bij lam of vis.
+- Spitskool kan in plaats van Chinese kool.
+- De bron noemt geen totale tijd. De schatting is inclusief 2 uur pekelen.
+
+<!-- verwerkt -->

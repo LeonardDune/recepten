@@ -1,69 +1,91 @@
 ---
-title: "Korean Beef Tacos and Quick Kimchi"
+title: "Koreaanse rundvleestaco's met snelle kimchi"
 aliases:
   - "Korean Beef Tacos and Quick Kimchi"
 source: https://www.africanbites.com/korean-tacos-quick-kimchi/
 date_added: 2026-12-30
 added_at: 2026-12-30T18:00:24
-cuisine:
+status: processed
+cuisine: koreaans
 course: hoofdgerecht
-main_ingredient:
-method:
+main_ingredient: rund
+method: bakken
 servings: 10
 time_prep: 45 min
 time_cook: 10 min
-time_total: 55 min
+time_total: 115 min
+time_estimated: true
 rating:
 tried: false
-voorlopig: true
 tags:
   - recipe
+  - cuisine/koreaans
+  - course/hoofdgerecht
 ---
+
+# Koreaanse rundvleestaco's met snelle kimchi
 
 **Bron:** [Immaculate Bites](https://www.africanbites.com/korean-tacos-quick-kimchi/)
 
+> Maïstortilla's met gemarineerd rundvlees (bulgogi), milde kimchi, avocado en zure room.
+
 ## Ingrediënten
 
-- 1 large head napa cabbage, (sliced into ¼ inch strips)
-- water (to cover)
-- ¼ cup (60g) kosher salt
-- ⅛ cup (12g) red pepper flakes
-- 1 tablespoon (4g) sugar
-- ¼ cup (76g) fish sauce
-- ½ head garlic, (peeled and minced (6-7 cloves))
-- 1 tablespoon (15g) minced ginger
-- 3 scallions, (sliced)
-- 2 carrots, (peeled and sliced thinly)
-- 2 pounds (950g) sirloin, (sliced about ⅛-inch thick across the grain on a diagonal bias (I used flap beef))
-- 3 cloves garlic, (minced)
-- ½ yellow onion, (diced)
-- 3 scallions, (sliced)
-- ⅓ cup (80ml) low-sodium soy sauce
-- 2 tablespoons (30ml) sesame oil
-- 3 tablespoons (12g) brown sugar
-- ½ teaspoon (2-3g) black pepper
-- 1½ tablespoons (30g) gochujang (fermented Korean red pepper paste)
-- 24 6-inch corn tortillas
-- 8 ounces (230g) sour cream
-- sriracha (for drizzling)
-- 4 tablespoons (36g) toasted sesame seeds
-- 4 tablespoons (4g) cilantro, (finely chopped)
-- 1-2 avocados, (peeled, seeded, and diced)
-- 2 limes, (cut into wedges)
+### Snelle kimchi
+
+- 1 grote [[chinese kool]], in repen van ruim 0,5 cm
+- [[water]], tot de kool onder staat
+- 60 g grof [[zout]] zonder jodium
+- 12 g [[chilivlokken]]
+- 1 el [[suiker]]
+- 76 g (60 ml) [[vissaus]]
+- ½ bol [[knoflook]] (6 tot 7 teentjes), fijngehakt
+- 1 el (15 g) fijngehakte [[gember]]
+- 3 [[lente-ui|lente-uien]], in ringen
+- 2 [[wortel|wortels]], geschild en in dunne reepjes
+
+### Bulgogi
+
+- 950 g [[biefstuk]], schuin tegen de draad in plakken van 3 mm
+- 3 teentjes [[knoflook]], fijngehakt
+- ½ gele [[ui]], gesnipperd
+- 3 [[lente-ui|lente-uien]], in ringen
+- 80 ml [[sojasaus]] met minder zout
+- 2 el (30 ml) [[sesamolie]]
+- 3 el [[bruine basterdsuiker]]
+- ½ tl [[peper|zwarte peper]]
+- 1½ el (30 g) [[gochujang]]
+
+### Taco's
+
+- 24 [[maïstortilla|maïstortilla's]] van 15 cm
+- 230 g [[zure room]]
+- [[sriracha]], om te besprenkelen
+- 4 el (36 g) geroosterd [[sesamzaad]]
+- 4 el (4 g) fijngehakte [[koriander]]
+- 1 tot 2 [[avocado|avocado's]], in blokjes
+- 2 [[limoen|limoenen]], in partjes
 
 ## Bereiding
 
-1. In a large bowl, add sliced napa cabbage with enough water to cover the cabbage. Add salt, mix well, and set aside for about 10 minutes.
-2. Combine the red pepper flakes, sugar, fish sauce, garlic, ginger, scallions, and shredded carrots into a paste. Set aside.
-3. Drain the napa cabbage, rinse thoroughly, and pat dry. Add the paste to the sliced cabbage and thoroughly mix with your hands.
-4. Pack the kimchi mixture in a jar or plastic container. Press the contents down to protect the kimchi from being exposed to air. Use it right away or keep it at room temperature to ferment for a few days (make sure it's submerged under brine if fermenting). The flavor will intensify if allowed to ferment.
-5. In a large bowl, combine garlic, onion, scallions, soy sauce, sesame oil, brown sugar, black pepper, and gochujang.
-6. Add beef to the marinade and mix well, thoroughly coating the meat. Cover and refrigerate for at least 1 hour.
-7. Heat a large skillet or fry pan over medium-high heat until hot. Then add the beef and cook to desired preference, 3 minutes or more per side. (Or grill it.)
-8. Remove from heat, chop into bite-sized pieces, and set aside.
-9. Heat the tortillas in a skillet, flipping each tortilla until hot and pliable. Or heat them in the microwave for a few seconds.
-10. Serve using two corn tortillas per taco or one flour taco. Add the bulgogi, kimchi, sour cream, sriracha, toasted sesame seeds, cilantro, avocado, and a squeeze of lime. Serve hot.
+1. Kimchi: doe de kool in een grote kom, zet hem onder water en meng het zout erdoor. Laat 10 minuten staan.
+2. Meng de chilivlokken, suiker, vissaus, knoflook, gember, lente-ui en wortel.
+3. Giet de kool af, spoel hem goed en dep hem droog. Kneed het kruidenmengsel er met je handen door.
+4. Druk de kimchi stevig aan in een pot of bakje. Je kunt hem meteen eten.
+5. Bulgogi: meng de knoflook, ui, lente-ui, sojasaus, sesamolie, suiker, peper en gochujang in een grote kom. Schep het vlees erdoor tot alles bedekt is en marineer minstens 1 uur in de koelkast.
+6. Laat het vlees uitlekken. Bak het in een grote, hete pan op middelhoog tot hoog vuur, ongeveer 3 minuten per kant of tot het naar smaak gaar is. Grillen kan ook.
+7. Snijd het vlees in hapklare stukjes.
+8. Verwarm de tortilla's om en om in een droge pan tot ze soepel zijn.
+9. Leg per taco twee tortilla's op elkaar. Vul met vlees, kimchi, zure room, sriracha, sesamzaad, koriander en avocado en knijp er limoen over. Serveer warm.
 
 ## Notities
 
-- Voorlopige versie, rechtstreeks van de site. De avondroutine kijkt het na en vertaalt het zo nodig.
+- Kimchi laten fermenteren: laat hem een paar dagen op kamertemperatuur staan, met de groente steeds onder het vocht. De bron neemt dan 20 tot 30 g zout per kilo kool, laat dat 3 uur intrekken en laat de kimchi ongeveer 3 dagen staan. Zie ook [[Snelle kimchi]].
+- Marinade waar rauw vlees in lag, kun je als saus serveren als je hem eerst een paar minuten goed doorkookt.
+- Ribeye zonder bot is malser, flank steak is goedkoper maar taaier.
+- Eén bloemtortilla per taco kan ook, in plaats van twee maïstortilla's.
+- De bron geeft bij de suiker 4 g voor 1 el en 12 g voor 3 el. Dat is te weinig voor die lepelmaten; hierboven staan de lepels.
+- De bron rekent 2 taco's per persoon voor 10 personen. Met twee tortilla's per taco komen er uit 24 tortilla's maar 12 taco's.
+- De totale tijd is inclusief 1 uur marineren; de bron noemt 55 minuten zonder marineren.
+
+<!-- verwerkt -->

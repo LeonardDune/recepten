@@ -9,6 +9,7 @@ origin:
 aliases:
   - apple cider vinegar
   - cider vinegar
+  - appelazijn
 foodex2: A044N
 engels: apple cider vinegar
 ---
