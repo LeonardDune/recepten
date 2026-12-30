@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-30T12:54+00:00",
+ "opgehaald": "2026-12-30T16:11+00:00",
  "bestanden": [
   "baked-feta-with-cranberries.json",
   "broodje-pulled-pork-zuurkool-slaw.json",
@@ -9,8 +9,20 @@
   "pizza-bianca-champignons-gandaham.json",
   "recept-basisrecept-raapstelenstamppot.json",
   "recept-ravioli-van-raapstelenstamppot-met-boter-en-daslooksaus.json",
+  "smoked-rack-of-lamb.json",
   "spiced-nuts.json",
   "vegetarian-moussaka-recipe.json"
  ],
- "niet_bereikbaar": []
+ "niet_bereikbaar": [
+  {
+   "site": "Eat with Afia",
+   "link": "https://eatwithafia.com/feed/",
+   "fout": "geen items in de feed"
+  },
+  {
+   "site": "My Colombian Recipes",
+   "link": "https://www.mycolombianrecipes.com/rice-with-coconut-and-lentils-arroz-con-coco-y-lentejas/",
+   "fout": "HTTP Error 403: Forbidden"
+  }
+ ]
 }
