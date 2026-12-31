@@ -231,6 +231,11 @@ Per week worden twee notes aangemaakt in `03 Weekly Plans/`:
 - Niet meer dan 2× dezelfde keuken per week
 - Week-specifieke voorkeuren staan als `## YYYY-Www`-sectie in `_Voorkeuren.md`
 
+## Bestanden van de weekmenu-app
+
+- `_Setup/Weekmenu-instellingen.json` is een reservekopie uit de app. Niet met de hand wijzigen, de app overschrijft hem.
+- `**Restje:** rendang (2 porties)` onder een dag in een weekplan is een restje. Er horen geen boodschappen bij.
+
 ## Vereiste Community Plugins
 
 | Plugin | Doel |
