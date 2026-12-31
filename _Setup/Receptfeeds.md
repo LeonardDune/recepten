@@ -49,38 +49,38 @@ Sites waarvan elke avond een paar oudere recepten meekomen, bovenop de nieuwe re
 
 ## Zoeken
 
-Sites waar de weekmenu-app zoekt als je in "In huis" op "Zoek op receptensites" tikt. `zoek`: de zoekfunctie van de site, met `{q}` als zoekwoord. `lijst`: de openbare paginalijst of een overzicht met `{n}` als bladzijde; achter `#` het begin van de receptlinks. Sites die zoeken in robots.txt verbieden, staan op `lijst`: daar telt alleen het ingrediënt in de titel. `taal` bepaalt of de app zoekt op de hoofdnaam van het ingrediënt of op `engels`. Zet `aan` op nee om een site over te slaan.
+Sites waar de weekmenu-app zoekt als je in "In huis" of bij het kiezen van een gerecht op "Zoek op receptensites" tikt. `zoek`: de zoekfunctie van de site, met `{q}` als zoekwoord. `lijst`: de openbare paginalijst of een overzicht met `{n}` als bladzijde; achter `#` het begin van de receptlinks. Sites die zoeken in robots.txt verbieden, staan op `lijst`: daar telt alleen het ingrediënt in de titel. `taal` bepaalt of de app zoekt op de hoofdnaam van het ingrediënt of op `engels`. Zet `aan` op nee om een site over te slaan. `keuken`: de keukens waar de site zich op richt, met komma's; zoek je bij een hoofdgerecht uit een andere keuken, dan doet de site niet mee. Leeg betekent van alles.
 
 Niet mogelijk: Spanish Sabores, Culy en BBC Good Food (geblokkeerd) en Weekend Bakery (geen leesbare receptgegevens).
 
-| site | manier | adres | taal | aan | opmerking |
-|---|---|---|---|---|---|
-| Smitten Kitchen | zoek | https://smittenkitchen.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja |  |
-| The Pasta Project | zoek | https://www.the-pasta-project.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja |  |
-| Isabel Eats | zoek | https://www.isabeleats.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Mexicaans |
-| Muy Bueno | zoek | https://muybuenoblog.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Mexicaans |
-| Pati Jinich | zoek | https://patijinich.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Mexicaans |
-| Spain on a Fork | zoek | https://spainonafork.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Spaans |
-| Immaculate Bites | zoek | https://www.africanbites.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Afrikaans en Caribisch |
-| Eat with Afia | zoek | https://eatwithafia.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Ghanees en Nigeriaans; laat soms alleen browsers toe |
-| My Active Kitchen | zoek | https://www.myactivekitchen.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Nigeriaans |
-| The Mediterranean Dish | zoek | https://www.themediterraneandish.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | mediterraan |
-| Ozlem's Turkish Table | zoek | https://ozlemsturkishtable.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Turks |
-| Mia Kouppa | zoek | https://miakouppa.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Grieks |
-| Taste of Maroc | zoek | https://tasteofmaroc.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Marokkaans |
-| Pilar's Chilean Food & Garden | zoek | https://www.chileanfoodandgarden.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Chileens |
-| The Perfect Loaf | zoek | https://www.theperfectloaf.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | zuurdesem |
-| Revolution Fermentation | zoek | https://revolutionfermentation.com/en/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | fermenteren; laat soms alleen browsers toe |
-| Dagelijkse Kost | lijst | https://dagelijksekost.vrt.be/api/sitemaps/recipes/0/sitemap.xml | nl | ja | Vlaams |
-| Koken met Van Boven, VPRO | lijst | https://www.vpro.nl/koken-met-van-boven/artikelen/contenttype/recept?page={n}#/koken-met-van-boven/artikelen/recept- | nl | ja |  |
-| Rutger Bakt | lijst | https://rutgerbakt.nl/sitemap-recepten.xml | nl | ja | bakken |
-| Italian Food Forever | lijst | https://italianfoodforever.com/sitemap_index.xml | en | ja | Italiaans |
-| China Sichuan Food | lijst | https://www.chinasichuanfood.com/sitemap_index.xml | en | ja | Chinees |
-| Chef Lola's Kitchen | lijst | https://cheflolaskitchen.com/sitemap_index.xml | en | ja | Nigeriaans |
-| Salima's Kitchen | lijst | https://salimaskitchen.com/sitemap_index.xml | en | ja | Cubaans, Puerto Ricaans en Marokkaans |
-| Laylita's Recipes | lijst | https://www.laylita.com/recipes/sitemap_index.xml | en | ja | Ecuadoriaans |
-| My Colombian Recipes | lijst | https://www.mycolombianrecipes.com/sitemap_index.xml | en | ja | Colombiaans |
-| Saveur | lijst | https://www.saveur.com/sitemap_index.xml | en | ja |  |
+| site | manier | adres | taal | aan | opmerking | keuken |
+|---|---|---|---|---|---|---|
+| Smitten Kitchen | zoek | https://smittenkitchen.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja |  |  |
+| The Pasta Project | zoek | https://www.the-pasta-project.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja |  | Italiaans |
+| Isabel Eats | zoek | https://www.isabeleats.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Mexicaans | Mexicaans |
+| Muy Bueno | zoek | https://muybuenoblog.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Mexicaans | Mexicaans |
+| Pati Jinich | zoek | https://patijinich.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Mexicaans | Mexicaans |
+| Spain on a Fork | zoek | https://spainonafork.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Spaans | Spaans |
+| Immaculate Bites | zoek | https://www.africanbites.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Afrikaans en Caribisch | Afrikaans, Nigeriaans, Caraibisch, Jamaicaans, Amerikaans |
+| Eat with Afia | zoek | https://eatwithafia.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Ghanees en Nigeriaans; laat soms alleen browsers toe | Ghanees, Nigeriaans |
+| My Active Kitchen | zoek | https://www.myactivekitchen.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Nigeriaans | Nigeriaans |
+| The Mediterranean Dish | zoek | https://www.themediterraneandish.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | mediterraan | Mediterraans, Grieks, Italiaans, Spaans, Marokkaans, Libanees, Turks, Midden-Oosters |
+| Ozlem's Turkish Table | zoek | https://ozlemsturkishtable.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Turks | Turks |
+| Mia Kouppa | zoek | https://miakouppa.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Grieks | Grieks |
+| Taste of Maroc | zoek | https://tasteofmaroc.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Marokkaans | Marokkaans |
+| Pilar's Chilean Food & Garden | zoek | https://www.chileanfoodandgarden.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | Chileens | Chileens |
+| The Perfect Loaf | zoek | https://www.theperfectloaf.com/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | zuurdesem |  |
+| Revolution Fermentation | zoek | https://revolutionfermentation.com/en/wp-json/wp/v2/search?search={q}&per_page=8&subtype=any&_fields=title,url | en | ja | fermenteren; laat soms alleen browsers toe |  |
+| Dagelijkse Kost | lijst | https://dagelijksekost.vrt.be/api/sitemaps/recipes/0/sitemap.xml | nl | ja | Vlaams |  |
+| Koken met Van Boven, VPRO | lijst | https://www.vpro.nl/koken-met-van-boven/artikelen/contenttype/recept?page={n}#/koken-met-van-boven/artikelen/recept- | nl | ja |  |  |
+| Rutger Bakt | lijst | https://rutgerbakt.nl/sitemap-recepten.xml | nl | ja | bakken |  |
+| Italian Food Forever | lijst | https://italianfoodforever.com/sitemap_index.xml | en | ja | Italiaans | Italiaans |
+| China Sichuan Food | lijst | https://www.chinasichuanfood.com/sitemap_index.xml | en | ja | Chinees | Chinees |
+| Chef Lola's Kitchen | lijst | https://cheflolaskitchen.com/sitemap_index.xml | en | ja | Nigeriaans | Nigeriaans |
+| Salima's Kitchen | lijst | https://salimaskitchen.com/sitemap_index.xml | en | ja | Cubaans, Puerto Ricaans en Marokkaans | Cubaans, Puerto Ricaans, Marokkaans |
+| Laylita's Recipes | lijst | https://www.laylita.com/recipes/sitemap_index.xml | en | ja | Ecuadoriaans | Ecuadoriaans, Peruaans, Colombiaans, Argentijns, Mexicaans |
+| My Colombian Recipes | lijst | https://www.mycolombianrecipes.com/sitemap_index.xml | en | ja | Colombiaans | Colombiaans |
+| Saveur | lijst | https://www.saveur.com/sitemap_index.xml | en | ja |  |  |
 
 ## Klassiekers
 
