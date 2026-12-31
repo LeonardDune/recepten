@@ -1,0 +1,47 @@
+{
+ "eigen:huis": [
+  {
+   "n": "chinese kool",
+   "op": true
+  }
+ ],
+ "shop:eigenblifalee": {
+  "naam": "Plus Moerkapelle",
+  "soort": "lijst",
+  "url": "",
+  "mail": "",
+  "tel": "",
+  "oud": []
+ },
+ "soort:kruiden": "farmshop",
+ "winkel:*": "picnic",
+ "winkel:ancho chilipoeder": "niet",
+ "winkel:azijn": "niet",
+ "winkel:bouillon": "niet",
+ "winkel:cheddar": "picnic",
+ "winkel:chilipeper": "niet",
+ "winkel:chilipoeder": "niet",
+ "winkel:chinese kool": "picnic",
+ "winkel:djinten": "tjin",
+ "winkel:gepelde tomaten": "picnic",
+ "winkel:gerookte paprikapoeder": "tjin",
+ "winkel:groentebouillon": "niet",
+ "winkel:habaneropeper": "picnic",
+ "winkel:javaanse suiker": "niet",
+ "winkel:kalfsvlees": "niet",
+ "winkel:kokosmelk": "picnic",
+ "winkel:kokosrasp": "picnic",
+ "winkel:laksa": "niet",
+ "winkel:laos": "niet",
+ "winkel:parboiled rijst": "niet",
+ "winkel:parmezaanse kaas": "picnic",
+ "winkel:roggebloem": "niet",
+ "winkel:santen": "picnic",
+ "winkel:sereh": "picnic",
+ "winkel:speltmeel": "niet",
+ "winkel:tamarinde": "niet",
+ "winkel:tomatenpuree": "picnic",
+ "winkel:ui": "niet",
+ "winkel:vanillevla": "farmshop",
+ "winkel:árbol-peper": "tjin"
+}
