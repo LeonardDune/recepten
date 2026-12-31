@@ -24,6 +24,7 @@ aliases:
 winkelnaam: rode peper
 foodex2: A00JB
 engels: chili
+allergenen: []
 ---
 
 ## Beschrijving

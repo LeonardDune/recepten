@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A01BS
 engels: fruit
+allergenen: []
 ---
 
 ## Beschrijving

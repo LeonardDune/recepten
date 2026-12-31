@@ -14,6 +14,7 @@ aliases:
   - kippenvlees
 foodex2: A01SP
 engels: chicken breast
+allergenen: []
 ---
 
 ## Beschrijving

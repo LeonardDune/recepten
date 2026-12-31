@@ -11,6 +11,7 @@ aliases:
   - pork liver
 foodex2: A01XJ
 engels: liver
+allergenen: []
 ---
 
 ## Beschrijving

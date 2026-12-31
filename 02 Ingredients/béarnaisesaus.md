@@ -7,6 +7,8 @@ season:
 smoke_point: 
 origin: 
 foodex2: A045F
+allergenen: [ei, melk]
+allergenen_etiket: [mosterd, sulfiet]
 ---
 
 ## Beschrijving

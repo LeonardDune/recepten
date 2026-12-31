@@ -10,6 +10,7 @@ aliases:
   - tempura batter mix
   - obento tempura batter mix
 foodex2: A0CSK
+allergenen: [gluten]
 ---
 
 ## Beschrijving

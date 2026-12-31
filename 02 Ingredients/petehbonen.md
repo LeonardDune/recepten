@@ -16,6 +16,7 @@ aliases:
   - stinkbonen
 foodex2: A011Y
 engels: petai
+allergenen: []
 ---
 
 ## Beschrijving

@@ -7,6 +7,8 @@ season:
 smoke_point: 
 origin: 
 foodex2: A043V
+allergenen: []
+allergenen_etiket: [vis]
 ---
 
 ## Beschrijving

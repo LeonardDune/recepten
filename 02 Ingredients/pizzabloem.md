@@ -13,6 +13,7 @@ aliases:
 winkelnaam: 
 foodex2: A003Y
 engels: pizza flour
+allergenen: [gluten]
 ---
 
 ## Beschrijving

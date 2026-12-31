@@ -9,6 +9,8 @@ origin:
 aliases:
   - vegetable stock cube
 foodex2: A04QK
+allergenen: []
+allergenen_etiket: [gluten, soja, melk, selderij]
 ---
 
 ## Beschrijving

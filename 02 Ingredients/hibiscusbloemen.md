@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A03JD
 engels: hibiscus
+allergenen: []
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - peanut oil
 foodex2: A037A
 engels: peanut oil
+allergenen: [pinda]
 ---
 
 ## Beschrijving

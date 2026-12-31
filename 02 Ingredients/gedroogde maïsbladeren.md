@@ -10,6 +10,7 @@ aliases:
   - corn husks
   - dried corn husks
 engels: corn husk
+allergenen: []
 ---
 
 ## Beschrijving

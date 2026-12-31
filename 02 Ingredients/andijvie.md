@@ -10,6 +10,7 @@ aliases:
   - endive
 foodex2: A00LE
 engels: endive
+allergenen: []
 ---
 
 ## Beschrijving

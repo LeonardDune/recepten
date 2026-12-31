@@ -6,6 +6,7 @@ category:
 season: 
 smoke_point: 
 origin: 
+allergenen: []
 ---
 
 ## Beschrijving

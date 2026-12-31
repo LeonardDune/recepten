@@ -11,6 +11,8 @@ aliases:
   - thai red curry paste
 foodex2: A042Y
 engels: red curry paste
+allergenen: []
+allergenen_etiket: [schaaldieren, vis]
 ---
 
 ## Beschrijving

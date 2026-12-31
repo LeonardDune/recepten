@@ -11,6 +11,7 @@ aliases:
   - green cabbage
 foodex2: A00GB
 engels: savoy cabbage
+allergenen: []
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - block of santen
   - shredded santen
 foodex2: A01BK
+allergenen: []
 ---
 
 # Santen

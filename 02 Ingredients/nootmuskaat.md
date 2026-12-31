@@ -10,6 +10,7 @@ aliases:
   - nutmeg
 foodex2: A018J
 engels: nutmeg
+allergenen: []
 ---
 
 ## Beschrijving

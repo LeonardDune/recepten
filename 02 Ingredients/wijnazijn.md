@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A044M
 engels: wine vinegar
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

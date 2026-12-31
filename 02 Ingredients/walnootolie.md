@@ -10,6 +10,7 @@ aliases:
   - walnut oil
 foodex2: A037K
 engels: walnut oil
+allergenen: [noten]
 ---
 
 ## Beschrijving

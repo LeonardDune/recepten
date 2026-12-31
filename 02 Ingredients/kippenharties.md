@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A020F
 engels: chicken heart
+allergenen: []
 ---
 
 ## Beschrijving

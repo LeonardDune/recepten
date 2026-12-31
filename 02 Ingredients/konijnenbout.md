@@ -13,6 +13,7 @@ aliases:
   - rabbit leg
 foodex2: A01RQ
 engels: rabbit
+allergenen: []
 ---
 
 ## Beschrijving

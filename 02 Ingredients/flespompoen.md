@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A0DLT
 engels: butternut
+allergenen: []
 ---
 
 ## Beschrijving

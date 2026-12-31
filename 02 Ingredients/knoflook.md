@@ -22,6 +22,7 @@ aliases:
   - knoflooksap
 foodex2: A00GZ
 engels: garlic
+allergenen: []
 ---
 
 ## Beschrijving

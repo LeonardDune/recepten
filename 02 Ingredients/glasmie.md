@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A008E
 engels: glass noodle
+allergenen: []
 ---
 
 ## Beschrijving

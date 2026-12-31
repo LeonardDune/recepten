@@ -10,6 +10,8 @@ aliases:
   - zoete of milde salami
   - salami napoli
 foodex2: A024X
+allergenen: []
+allergenen_etiket: [melk]
 ---
 
 ## Beschrijving

@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A015X
 engels: pumpkin seed
+allergenen: []
 ---
 
 ## Beschrijving

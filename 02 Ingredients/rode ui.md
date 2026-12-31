@@ -12,6 +12,7 @@ aliases:
   - red onions
 foodex2: A0DND
 engels: red onion
+allergenen: []
 ---
 
 ## Beschrijving

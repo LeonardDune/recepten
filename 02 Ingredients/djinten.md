@@ -17,6 +17,7 @@ aliases:
 winkelnaam: gemalen komijn
 foodex2: A018E
 engels: cumin
+allergenen: []
 ---
 
 ## Beschrijving

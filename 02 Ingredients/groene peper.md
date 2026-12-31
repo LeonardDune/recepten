@@ -13,6 +13,7 @@ aliases:
   - green chili
 foodex2: A00JB
 engels: green chili
+allergenen: []
 ---
 
 ## Beschrijving

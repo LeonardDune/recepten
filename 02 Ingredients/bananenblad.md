@@ -11,6 +11,7 @@ aliases:
   - banana leaf
   - banana leaves
 engels: banana leaf
+allergenen: []
 ---
 
 ## Beschrijving

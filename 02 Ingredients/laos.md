@@ -13,6 +13,7 @@ aliases:
   - galangapoeder
 foodex2: A010L
 engels: galangal
+allergenen: []
 ---
 
 # Laos

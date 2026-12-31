@@ -13,6 +13,7 @@ aliases:
   - blackstrap molasses
 foodex2: A033S
 engels: molasses
+allergenen: []
 ---
 
 ## Beschrijving

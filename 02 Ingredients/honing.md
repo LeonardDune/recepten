@@ -10,6 +10,7 @@ aliases:
   - honey
 foodex2: A033J
 engels: honey
+allergenen: []
 ---
 
 ## Beschrijving

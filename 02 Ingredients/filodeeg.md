@@ -14,6 +14,7 @@ aliases:
   - phyllo dough
 foodex2: A008T
 engels: phyllo
+allergenen: [gluten]
 ---
 
 ## Beschrijving

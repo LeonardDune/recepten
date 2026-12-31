@@ -10,6 +10,7 @@ aliases:
   - sea bass
 foodex2: A029T
 engels: sea bass
+allergenen: [vis]
 ---
 
 ## Beschrijving

@@ -10,6 +10,8 @@ aliases:
   - mayonnaise
 foodex2: A044X
 engels: mayonnaise
+allergenen: [ei]
+allergenen_etiket: [mosterd]
 ---
 
 ## Beschrijving

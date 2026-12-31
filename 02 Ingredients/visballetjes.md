@@ -7,6 +7,8 @@ season:
 smoke_point: 
 origin: 
 foodex2: A02KD
+allergenen: [vis]
+allergenen_etiket: [gluten, schaaldieren, ei, soja, melk, weekdieren]
 ---
 
 ## Beschrijving

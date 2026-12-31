@@ -14,6 +14,7 @@ aliases:
 winkelnaam: 
 foodex2: A01RK
 engels: rack of lamb
+allergenen: []
 ---
 
 ## Beschrijving

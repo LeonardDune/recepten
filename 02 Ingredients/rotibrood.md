@@ -10,6 +10,7 @@ aliases:
   - roti brood
 foodex2: A04KZ
 engels: roti
+allergenen: [gluten]
 ---
 
 ## Beschrijving

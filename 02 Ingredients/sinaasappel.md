@@ -12,6 +12,7 @@ aliases:
   - oranges
 foodex2: A01CR
 engels: orange
+allergenen: []
 ---
 
 ## Beschrijving

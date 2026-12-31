@@ -12,6 +12,7 @@ aliases:
   - tomatoes
 foodex2: A0DMX
 engels: tomato
+allergenen: []
 ---
 
 ## Beschrijving

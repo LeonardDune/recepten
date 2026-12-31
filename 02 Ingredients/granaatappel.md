@@ -10,6 +10,7 @@ aliases:
   - pomegranate
 foodex2: A01LH
 engels: pomegranate
+allergenen: []
 ---
 
 ## Beschrijving

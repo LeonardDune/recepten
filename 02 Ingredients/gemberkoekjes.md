@@ -9,6 +9,8 @@ origin:
 aliases:
   - ginger biscuits
 foodex2: A00CT
+allergenen: [gluten]
+allergenen_etiket: [ei, melk]
 ---
 
 ## Beschrijving

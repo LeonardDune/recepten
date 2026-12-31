@@ -10,6 +10,7 @@ aliases:
   - yogurt
 foodex2: A02NG
 engels: yogurt
+allergenen: [melk]
 ---
 
 ## Beschrijving

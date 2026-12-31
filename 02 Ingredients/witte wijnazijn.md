@@ -11,6 +11,8 @@ aliases:
   - white wine vinegar
 foodex2: A044M
 engels: white wine vinegar
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

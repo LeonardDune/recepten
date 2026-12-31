@@ -11,6 +11,7 @@ aliases:
   - fine semolina
 foodex2: A004F
 engels: semolina
+allergenen: [gluten]
 ---
 
 ## Beschrijving

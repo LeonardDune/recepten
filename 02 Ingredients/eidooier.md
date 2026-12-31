@@ -17,6 +17,7 @@ koop_als: ei
 koop_per: 1
 foodex2: A031S
 engels: egg yolk
+allergenen: [ei]
 ---
 
 ## Beschrijving

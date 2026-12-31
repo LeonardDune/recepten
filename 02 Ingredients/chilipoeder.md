@@ -12,6 +12,7 @@ aliases:
   - chilli powder
 foodex2: A00JB
 engels: chili powder
+allergenen: []
 ---
 
 ## Beschrijving

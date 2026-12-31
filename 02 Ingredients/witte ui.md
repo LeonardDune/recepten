@@ -11,6 +11,7 @@ aliases:
   - white onions
 foodex2: A0DND
 engels: white onion
+allergenen: []
 ---
 
 ## Beschrijving

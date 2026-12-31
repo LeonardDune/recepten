@@ -14,6 +14,7 @@ aliases:
   - rund- of schapevlees
 foodex2: A01RH
 engels: mutton
+allergenen: []
 ---
 
 ## Beschrijving

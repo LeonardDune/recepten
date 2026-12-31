@@ -7,6 +7,8 @@ season:
 smoke_point: 
 origin: 
 foodex2: A015F
+allergenen: []
+allergenen_etiket: [pinda, sesam]
 ---
 
 ## Beschrijving

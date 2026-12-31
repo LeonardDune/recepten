@@ -11,6 +11,8 @@ aliases:
   - bladerdeegvellen
 foodex2: A009M
 engels: puff pastry
+allergenen: [gluten]
+allergenen_etiket: [melk]
 ---
 
 ## Beschrijving

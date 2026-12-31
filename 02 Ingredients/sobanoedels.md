@@ -11,6 +11,8 @@ aliases:
   - soba noodles
 foodex2: A04LF
 engels: soba
+allergenen: []
+allergenen_etiket: [gluten]
 ---
 
 ## Beschrijving

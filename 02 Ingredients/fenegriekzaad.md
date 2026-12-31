@@ -12,6 +12,7 @@ aliases:
   - fenegriekzaden
 foodex2: A018H
 engels: fenugreek
+allergenen: []
 ---
 
 ## Beschrijving

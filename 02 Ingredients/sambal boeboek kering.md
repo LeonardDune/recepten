@@ -9,6 +9,8 @@ origin:
 aliases:
   - sambal bubuk kering
 foodex2: A043V
+allergenen: []
+allergenen_etiket: [schaaldieren]
 ---
 
 ## Beschrijving

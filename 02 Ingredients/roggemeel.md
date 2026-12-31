@@ -11,6 +11,7 @@ aliases:
   - rye flour
 foodex2: A003M
 engels: rye flour
+allergenen: [gluten]
 ---
 
 ## Beschrijving

@@ -12,6 +12,7 @@ aliases:
   - gelling sugar
 winkelnaam: 
 foodex2: A048R
+allergenen: []
 ---
 
 ## Beschrijving

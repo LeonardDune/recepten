@@ -11,6 +11,8 @@ aliases:
   - dijon mustard
 foodex2: A044G
 engels: dijon mustard
+allergenen: [mosterd]
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

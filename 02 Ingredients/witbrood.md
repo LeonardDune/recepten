@@ -11,6 +11,8 @@ aliases:
   - white bread
 foodex2: A004Y
 engels: white bread
+allergenen: [gluten]
+allergenen_etiket: [ei, soja, melk, sesam]
 ---
 
 ## Beschrijving

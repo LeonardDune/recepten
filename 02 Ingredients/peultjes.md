@@ -14,6 +14,7 @@ aliases:
   - mangetout
 foodex2: A00PY
 engels: snow pea
+allergenen: []
 ---
 
 ## Beschrijving

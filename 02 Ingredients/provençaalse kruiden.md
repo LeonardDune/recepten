@@ -11,6 +11,7 @@ aliases:
   - provencaalse kruiden
 foodex2: A042Z
 engels: herbes de provence
+allergenen: []
 ---
 
 ## Beschrijving

@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A036N
 engels: chili oil
+allergenen: []
+allergenen_etiket: [pinda, soja, sesam]
 ---
 
 ## Beschrijving

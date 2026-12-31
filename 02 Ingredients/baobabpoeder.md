@@ -9,6 +9,7 @@ origin:
 aliases:
   - baobab powder
 foodex2: A0F6K
+allergenen: []
 ---
 
 ## Beschrijving

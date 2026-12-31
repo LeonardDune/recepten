@@ -7,6 +7,8 @@ season:
 smoke_point: 
 origin: 
 foodex2: A039J
+allergenen: []
+allergenen_etiket: [soja]
 ---
 
 ## Beschrijving

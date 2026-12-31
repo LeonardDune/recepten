@@ -12,6 +12,7 @@ aliases:
   - gezoete gecondenseerde melk
 foodex2: A02PE
 engels: condensed milk
+allergenen: [melk]
 ---
 
 ## Beschrijving

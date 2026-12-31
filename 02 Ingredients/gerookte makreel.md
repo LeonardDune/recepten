@@ -10,6 +10,7 @@ aliases:
   - smoked mackerel
 foodex2: A0EYS
 engels: smoked mackerel
+allergenen: [vis]
 ---
 
 ## Beschrijving

@@ -13,6 +13,7 @@ aliases:
   - bicarbonate of soda
   - zuiveringszout
 foodex2: A046L
+allergenen: []
 ---
 
 ## Beschrijving

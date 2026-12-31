@@ -10,6 +10,8 @@ aliases:
   - raisins
 foodex2: A01ME
 engels: raisin
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

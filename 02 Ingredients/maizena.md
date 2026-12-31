@@ -13,6 +13,7 @@ aliases:
   - cornflour
 foodex2: A002R
 engels: cornstarch
+allergenen: []
 ---
 
 ## Beschrijving

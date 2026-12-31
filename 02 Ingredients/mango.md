@@ -9,6 +9,7 @@ origin:
 aliases:
   - "mango's"
 foodex2: A01LF
+allergenen: []
 ---
 
 ## Beschrijving

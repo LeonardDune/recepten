@@ -10,6 +10,7 @@ aliases:
   - red wine
 foodex2: A03MX
 engels: red wine
+allergenen: [sulfiet]
 ---
 
 ## Beschrijving

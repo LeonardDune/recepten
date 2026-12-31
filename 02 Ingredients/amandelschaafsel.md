@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A014D
 engels: sliced almonds
+allergenen: [noten]
 ---
 
 ## Beschrijving

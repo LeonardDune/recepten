@@ -10,6 +10,7 @@ aliases:
   - manitoba bloem
   - manitoba flour
 foodex2: A003Y
+allergenen: [gluten]
 ---
 
 ## Beschrijving

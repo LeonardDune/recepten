@@ -9,6 +9,7 @@ origin:
 aliases:
   - emping belindjoe
 foodex2: A06HL
+allergenen: []
 ---
 
 ## Beschrijving

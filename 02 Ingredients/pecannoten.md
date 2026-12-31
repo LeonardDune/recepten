@@ -10,6 +10,7 @@ aliases:
   - pecans
 foodex2: A014N
 engels: pecan
+allergenen: [noten]
 ---
 
 ## Beschrijving

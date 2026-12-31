@@ -11,6 +11,7 @@ aliases:
   - speklappen
 foodex2: A01RG
 engels: pork belly
+allergenen: []
 ---
 
 ## Beschrijving

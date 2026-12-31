@@ -9,6 +9,7 @@ aliases:
   - langkorrelige witte rijst
 foodex2: A001D
 engels: rice
+allergenen: []
 ---
 
 # Rijst

@@ -14,6 +14,7 @@ aliases:
   - levain
 foodex2: A05QQ
 engels: sourdough
+allergenen: [gluten]
 ---
 
 ## Beschrijving

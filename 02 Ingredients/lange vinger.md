@@ -13,6 +13,7 @@ aliases:
   - ladyfinger
 foodex2: A009X
 engels: ladyfinger
+allergenen: [gluten, ei]
 ---
 
 ## Beschrijving

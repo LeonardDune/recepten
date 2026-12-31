@@ -12,6 +12,7 @@ aliases:
   - onion powder
 foodex2: A04QK
 engels: onion powder
+allergenen: []
 ---
 
 ## Beschrijving

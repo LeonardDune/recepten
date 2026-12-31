@@ -18,6 +18,7 @@ aliases:
   - red pepper
 foodex2: A00JB
 engels: red chili
+allergenen: []
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - orange blossom water
 foodex2: 
 engels: orange blossom water
+allergenen: []
 ---
 
 ## Beschrijving

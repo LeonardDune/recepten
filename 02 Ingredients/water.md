@@ -27,6 +27,7 @@ aliases:
   - cold water
   - eetlepel water
 foodex2: A03DK
+allergenen: []
 ---
 
 ## Beschrijving

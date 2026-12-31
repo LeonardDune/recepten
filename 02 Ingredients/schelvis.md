@@ -10,6 +10,7 @@ aliases:
   - haddock
 foodex2: A02CA
 engels: haddock
+allergenen: [vis]
 ---
 
 ## Beschrijving

@@ -13,6 +13,7 @@ aliases:
   - celery
 foodex2: A00XA
 engels: celery
+allergenen: [selderij]
 ---
 
 ## Beschrijving

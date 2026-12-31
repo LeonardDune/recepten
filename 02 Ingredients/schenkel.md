@@ -10,6 +10,7 @@ aliases:
   - runderschenkel
 foodex2: A01QV
 engels: beef shank
+allergenen: []
 ---
 
 ## Beschrijving

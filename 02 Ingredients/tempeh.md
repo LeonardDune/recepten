@@ -10,6 +10,7 @@ aliases:
   - tempe
   - tempé
 foodex2: A01AY
+allergenen: [soja]
 ---
 
 ## Beschrijving

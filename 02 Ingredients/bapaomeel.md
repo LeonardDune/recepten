@@ -10,6 +10,7 @@ aliases:
   - ba pao meel
   - bao flour
 foodex2: A003Y
+allergenen: [gluten]
 ---
 
 ## Beschrijving

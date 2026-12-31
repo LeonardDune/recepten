@@ -12,6 +12,7 @@ aliases:
   - garbanzo beans
 foodex2: A013M
 engels: chickpea
+allergenen: []
 ---
 
 ## Beschrijving

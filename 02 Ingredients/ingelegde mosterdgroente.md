@@ -9,6 +9,8 @@ origin:
 aliases:
   - ingelegde mosterdgroenten
 foodex2: A0ETT
+allergenen: [mosterd]
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

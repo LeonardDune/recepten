@@ -12,6 +12,7 @@ aliases:
   - self-rising flour
 foodex2: A003Y
 engels: self-rising flour
+allergenen: [gluten]
 ---
 
 ## Beschrijving

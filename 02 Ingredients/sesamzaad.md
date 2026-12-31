@@ -12,6 +12,7 @@ aliases:
   - sesame seed
 foodex2: A015K
 engels: sesame seed
+allergenen: [sesam]
 ---
 
 ## Beschrijving

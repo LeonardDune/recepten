@@ -12,6 +12,7 @@ aliases:
   - pepper soup spice mix
   - Nigerian pepper soup mix
 foodex2: A042Y
+allergenen: []
 ---
 
 ## Beschrijving

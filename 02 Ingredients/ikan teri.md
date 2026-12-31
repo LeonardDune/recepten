@@ -11,6 +11,7 @@ aliases:
   - dried anchovies
 foodex2: A02JP
 engels: anchovies
+allergenen: [vis]
 ---
 
 ## Beschrijving

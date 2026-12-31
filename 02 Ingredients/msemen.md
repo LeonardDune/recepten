@@ -10,6 +10,7 @@ aliases:
   - msemmen
   - rghaif
 foodex2: A04KZ
+allergenen: [gluten]
 ---
 
 ## Beschrijving

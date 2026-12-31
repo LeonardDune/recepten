@@ -13,6 +13,7 @@ aliases:
 winkelnaam: maïstortillawraps
 foodex2: A006V
 engels: corn tortilla
+allergenen: []
 ---
 
 ## Beschrijving

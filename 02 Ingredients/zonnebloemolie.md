@@ -10,6 +10,7 @@ aliases:
   - sunflower oil
 foodex2: A037D
 engels: sunflower oil
+allergenen: []
 ---
 
 ## Beschrijving

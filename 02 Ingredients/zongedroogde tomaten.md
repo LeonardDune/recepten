@@ -11,6 +11,8 @@ aliases:
   - sundried tomatoes
 foodex2: A00ZQ
 engels: sun-dried tomato
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

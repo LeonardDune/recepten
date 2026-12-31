@@ -11,6 +11,7 @@ aliases:
   - mussels
 foodex2: A02HF
 engels: mussel
+allergenen: [weekdieren]
 ---
 
 ## Beschrijving

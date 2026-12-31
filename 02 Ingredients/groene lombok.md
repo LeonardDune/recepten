@@ -11,6 +11,7 @@ aliases:
   - green lomboks
 foodex2: A00JB
 engels: green chili
+allergenen: []
 ---
 
 ## Beschrijving

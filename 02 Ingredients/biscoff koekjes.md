@@ -10,6 +10,7 @@ foodex2: A009V
 aliases:
   - speculoosjes
   - speculoos
+allergenen: [gluten, soja]
 ---
 
 ## Beschrijving

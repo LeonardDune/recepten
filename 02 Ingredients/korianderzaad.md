@@ -10,6 +10,7 @@ aliases:
   - hele korianderzaden
 foodex2: A018D
 engels: coriander seed
+allergenen: []
 ---
 
 ## Beschrijving

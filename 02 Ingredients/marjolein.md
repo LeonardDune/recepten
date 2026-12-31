@@ -12,6 +12,7 @@ aliases:
   - gedroogde majoraan
 foodex2: A00XX
 engels: marjoram
+allergenen: []
 ---
 
 ## Beschrijving

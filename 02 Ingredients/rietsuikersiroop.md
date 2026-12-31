@@ -9,6 +9,7 @@ origin:
 aliases:
   - suikerrietstroop
 foodex2: A033R
+allergenen: []
 ---
 
 ## Beschrijving

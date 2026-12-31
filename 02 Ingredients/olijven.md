@@ -11,6 +11,7 @@ aliases:
   - olives
 foodex2: A01BQ
 engels: olive
+allergenen: []
 ---
 
 ## Beschrijving

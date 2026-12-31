@@ -11,6 +11,8 @@ aliases:
   - vegetable broth
 foodex2: A0BZ8
 engels: vegetable broth
+allergenen: []
+allergenen_etiket: [gluten, selderij]
 ---
 
 ## Beschrijving

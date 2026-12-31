@@ -7,6 +7,8 @@ season:
 smoke_point: 
 origin: 
 foodex2: A0B9J
+allergenen: [vis]
+allergenen_etiket: [gluten]
 ---
 
 ## Beschrijving

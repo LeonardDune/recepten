@@ -12,6 +12,7 @@ aliases:
   - appelazijn
 foodex2: A044N
 engels: apple cider vinegar
+allergenen: []
 ---
 
 ## Beschrijving

@@ -12,6 +12,7 @@ aliases:
   - corn on the cob
 foodex2: A00KP
 engels: corn on the cob
+allergenen: []
 ---
 
 ## Beschrijving

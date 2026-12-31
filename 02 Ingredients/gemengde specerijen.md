@@ -10,6 +10,8 @@ aliases:
   - gemengde spezerijen
   - mixed spices
 foodex2: A042Z
+allergenen: []
+allergenen_etiket: [gluten, selderij, mosterd]
 ---
 
 ## Beschrijving

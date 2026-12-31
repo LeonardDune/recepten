@@ -17,6 +17,7 @@ aliases:
   - chinese five spice
 foodex2: A042Z
 engels: five spice
+allergenen: []
 ---
 
 ## Beschrijving

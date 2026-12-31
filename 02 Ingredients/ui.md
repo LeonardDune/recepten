@@ -19,6 +19,7 @@ aliases:
   - "ui (ui)"
 foodex2: A0DND
 engels: onion
+allergenen: []
 ---
 
 ## Beschrijving

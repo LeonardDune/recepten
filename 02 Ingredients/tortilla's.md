@@ -11,6 +11,8 @@ aliases:
   - tortilla
 foodex2: A006V
 engels: tortilla
+allergenen: []
+allergenen_etiket: [gluten]
 ---
 
 ## Beschrijving

@@ -12,6 +12,8 @@ aliases:
 winkelnaam: 
 foodex2: A0F0P
 engels: pickled herring
+allergenen: [vis]
+allergenen_etiket: [mosterd]
 ---
 
 ## Beschrijving

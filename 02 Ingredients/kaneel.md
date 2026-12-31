@@ -12,6 +12,7 @@ aliases:
   - Ceylonkaneel
 foodex2: A019V
 engels: cinnamon
+allergenen: []
 ---
 
 ## Beschrijving

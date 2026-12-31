@@ -15,6 +15,7 @@ aliases:
   - mals schapen-
 foodex2: A01RK
 engels: lamb
+allergenen: []
 ---
 
 ## Beschrijving

@@ -12,6 +12,8 @@ aliases:
 winkelnaam: 
 foodex2: A00ZK
 engels: sauerkraut
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

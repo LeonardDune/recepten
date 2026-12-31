@@ -12,6 +12,8 @@ aliases:
 winkelnaam: 
 foodex2: A022T
 engels: 
+allergenen: []
+allergenen_etiket: [melk]
 ---
 
 ## Beschrijving

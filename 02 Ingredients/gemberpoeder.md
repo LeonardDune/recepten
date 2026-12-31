@@ -14,6 +14,7 @@ aliases:
 winkelnaam: gemalen gember
 foodex2: A01AB
 engels: ground ginger
+allergenen: []
 ---
 
 ## Beschrijving

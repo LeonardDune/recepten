@@ -13,6 +13,7 @@ aliases:
   - cooked brown beans
 foodex2: A012S
 engels: brown beans
+allergenen: []
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - cotija-kaas
   - cotija cheese
 foodex2: A02QE
+allergenen: [melk]
 ---
 
 ## Beschrijving

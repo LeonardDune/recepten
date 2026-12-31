@@ -12,6 +12,7 @@ aliases:
   - rolled oats
 foodex2: A00DH
 engels: oat
+allergenen: [gluten]
 ---
 
 ## Beschrijving

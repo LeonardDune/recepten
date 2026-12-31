@@ -11,6 +11,7 @@ aliases:
   - cascabel chile
   - cascabelpeper
 foodex2: A019K
+allergenen: []
 ---
 
 ## Beschrijving

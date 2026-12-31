@@ -10,6 +10,8 @@ aliases:
   - browning sauce
   - browning saus
 foodex2: 
+allergenen: []
+allergenen_etiket: [gluten, soja]
 ---
 
 ## Beschrijving

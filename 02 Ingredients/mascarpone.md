@@ -9,6 +9,7 @@ origin:
 aliases:
   - mascarpone cheese
 foodex2: A02QH
+allergenen: [melk]
 ---
 
 ## Beschrijving

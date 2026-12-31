@@ -10,6 +10,8 @@ aliases:
   - cocktailkersen
   - maraschino cherries
 foodex2: A01PT
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

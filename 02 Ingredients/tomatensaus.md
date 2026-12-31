@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A044C
 engels: tomato sauce
+allergenen: []
+allergenen_etiket: [selderij]
 ---
 
 ## Beschrijving

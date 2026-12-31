@@ -14,6 +14,7 @@ aliases:
 engels: aleppo pepper
 winkelnaam: 
 foodex2: A019K
+allergenen: []
 ---
 
 ## Beschrijving

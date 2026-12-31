@@ -11,6 +11,7 @@ aliases:
   - ahornsiroop
 foodex2: A033Z
 engels: maple syrup
+allergenen: []
 ---
 
 ## Beschrijving

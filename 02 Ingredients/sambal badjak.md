@@ -9,6 +9,8 @@ origin:
 aliases:
   - "optioneel: sambal badjak"
 foodex2: A043V
+allergenen: []
+allergenen_etiket: [schaaldieren]
 ---
 
 ## Beschrijving

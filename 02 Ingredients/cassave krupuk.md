@@ -7,6 +7,8 @@ season:
 smoke_point: 
 origin: 
 foodex2: A011V
+allergenen: []
+allergenen_etiket: [schaaldieren]
 ---
 
 ## Beschrijving

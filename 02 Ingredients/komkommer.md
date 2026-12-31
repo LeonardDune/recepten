@@ -11,6 +11,7 @@ aliases:
   - cucumber
 foodex2: A00JM
 engels: cucumber
+allergenen: []
 ---
 
 ## Beschrijving

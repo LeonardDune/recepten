@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A039C
 engels: salted butter
+allergenen: [melk]
 ---
 
 ## Beschrijving

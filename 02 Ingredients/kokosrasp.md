@@ -16,6 +16,8 @@ aliases:
   - desiccated coconut
 foodex2: A014K
 engels: coconut
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

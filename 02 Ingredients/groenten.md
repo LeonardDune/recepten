@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A00FJ
 engels: vegetable
+allergenen: []
+allergenen_etiket: [selderij]
 ---
 
 ## Beschrijving

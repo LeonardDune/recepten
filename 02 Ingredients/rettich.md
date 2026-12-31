@@ -13,6 +13,7 @@ aliases:
   - chinese radish
 foodex2: A00QV
 engels: daikon
+allergenen: []
 ---
 
 ## Beschrijving

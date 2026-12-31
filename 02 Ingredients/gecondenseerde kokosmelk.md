@@ -10,6 +10,7 @@ aliases:
   - coconut condensed milk
   - condensed coconut milk
 foodex2: A01BK
+allergenen: []
 ---
 
 ## Beschrijving

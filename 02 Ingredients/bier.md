@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A03MB
 engels: beer
+allergenen: [gluten]
 ---
 
 ## Beschrijving

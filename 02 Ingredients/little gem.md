@@ -9,6 +9,7 @@ origin:
 aliases:
   - little gem lettuce
 foodex2: A00LC
+allergenen: []
 ---
 
 ## Beschrijving

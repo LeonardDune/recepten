@@ -9,6 +9,7 @@ origin:
 aliases:
   - cheddar cheese
 foodex2: A02YK
+allergenen: [melk]
 ---
 
 ## Beschrijving

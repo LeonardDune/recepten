@@ -12,6 +12,7 @@ aliases:
   - limes
 foodex2: A01CA
 engels: lime
+allergenen: []
 ---
 
 ## Beschrijving

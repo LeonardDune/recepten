@@ -10,6 +10,8 @@ aliases:
   - cranberries
 foodex2: A01FH
 engels: cranberry
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

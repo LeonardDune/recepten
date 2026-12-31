@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A020S
 engels: tongue
+allergenen: []
 ---
 
 ## Beschrijving

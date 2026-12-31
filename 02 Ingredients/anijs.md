@@ -12,6 +12,7 @@ aliases:
   - anise
 foodex2: A017Y
 engels: anise
+allergenen: []
 ---
 
 ## Beschrijving

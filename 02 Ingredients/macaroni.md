@@ -9,6 +9,8 @@ origin:
 aliases:
   - maccheroni
 foodex2: A007P
+allergenen: [gluten]
+allergenen_etiket: [ei]
 ---
 
 ## Beschrijving

@@ -8,6 +8,7 @@ aliases:
   - pork
 foodex2: A01RG
 engels: pork
+allergenen: []
 ---
 
 # Varkensvlees

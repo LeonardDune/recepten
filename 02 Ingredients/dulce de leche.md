@@ -13,6 +13,7 @@ aliases:
   - melkkaramel
 winkelnaam: 
 foodex2: A02PG
+allergenen: [melk]
 ---
 
 ## Beschrijving

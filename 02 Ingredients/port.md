@@ -10,6 +10,7 @@ aliases:
   - port wine
   - rode port
 foodex2: A03NL
+allergenen: [sulfiet]
 ---
 
 ## Beschrijving

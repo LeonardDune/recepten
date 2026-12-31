@@ -11,6 +11,7 @@ aliases:
   - cinnamon stick
 foodex2: A019V
 engels: cinnamon stick
+allergenen: []
 ---
 
 ## Beschrijving

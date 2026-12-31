@@ -7,6 +7,8 @@ season:
 smoke_point: 
 origin: 
 foodex2: A043H
+allergenen: []
+allergenen_etiket: [gluten, soja, melk, selderij]
 ---
 
 ## Beschrijving

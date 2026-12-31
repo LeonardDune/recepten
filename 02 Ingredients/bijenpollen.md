@@ -10,6 +10,7 @@ aliases:
   - stuifmeel
   - bee pollen
 foodex2: 
+allergenen: []
 ---
 
 ## Beschrijving

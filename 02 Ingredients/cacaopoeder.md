@@ -11,6 +11,7 @@ aliases:
   - cacao
 foodex2: A03HG
 engels: cocoa
+allergenen: []
 ---
 
 ## Beschrijving

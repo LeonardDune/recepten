@@ -10,6 +10,7 @@ aliases:
   - veal
 foodex2: A01QY
 engels: veal
+allergenen: []
 ---
 
 ## Beschrijving

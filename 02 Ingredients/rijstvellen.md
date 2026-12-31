@@ -12,6 +12,7 @@ aliases:
   - rice paper
 foodex2: A04LF
 engels: rice paper
+allergenen: []
 ---
 
 ## Beschrijving

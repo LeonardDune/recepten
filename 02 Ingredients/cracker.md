@@ -11,6 +11,8 @@ aliases:
 winkelnaam: 
 foodex2: A005Y
 engels: 
+allergenen: [gluten]
+allergenen_etiket: [soja, melk, sesam]
 ---
 
 ## Beschrijving

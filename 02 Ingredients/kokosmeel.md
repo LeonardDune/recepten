@@ -10,6 +10,7 @@ aliases:
   - coconut flour
 foodex2: A014K
 engels: coconut
+allergenen: []
 ---
 
 ## Beschrijving

@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A0EQD
 engels: chocolate
+allergenen: []
+allergenen_etiket: [soja, melk, noten]
 ---
 
 ## Beschrijving

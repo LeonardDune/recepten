@@ -11,6 +11,8 @@ aliases:
   - zoete-aardappelfrietjes
   - sweet potato fries
 foodex2: A011N
+allergenen: []
+allergenen_etiket: [gluten]
 ---
 
 ## Beschrijving

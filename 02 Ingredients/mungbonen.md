@@ -11,6 +11,7 @@ aliases:
   - mung beans
 foodex2: A013D
 engels: mung bean
+allergenen: []
 ---
 
 ## Beschrijving

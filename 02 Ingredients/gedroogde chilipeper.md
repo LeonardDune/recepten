@@ -12,6 +12,7 @@ aliases:
   - dried chilies
 foodex2: A019K
 engels: dried chili
+allergenen: []
 ---
 
 ## Beschrijving

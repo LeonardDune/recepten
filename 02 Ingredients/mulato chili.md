@@ -12,6 +12,7 @@ aliases:
   - mulatopeper
   - mulatopepers
 foodex2: A019K
+allergenen: []
 ---
 
 ## Beschrijving

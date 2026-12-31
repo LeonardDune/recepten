@@ -11,6 +11,7 @@ aliases:
   - asparagus
 foodex2: A00RT
 engels: asparagus
+allergenen: []
 ---
 
 ## Beschrijving

@@ -7,6 +7,8 @@ season:
 smoke_point: 
 origin: 
 foodex2: A001X
+allergenen: []
+allergenen_etiket: [gluten]
 ---
 
 ## Beschrijving

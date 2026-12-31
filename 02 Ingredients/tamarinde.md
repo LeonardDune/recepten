@@ -18,6 +18,7 @@ aliases:
   - "asem (tamarinde)"
 foodex2: A019J
 engels: tamarind
+allergenen: []
 ---
 
 # Tamarinde

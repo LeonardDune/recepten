@@ -11,6 +11,8 @@ aliases:
   - almond essence
   - amandelaroma
 foodex2: A047D
+allergenen: []
+allergenen_etiket: [noten]
 ---
 
 ## Beschrijving

@@ -10,6 +10,7 @@ aliases:
   - herbs
 foodex2: A00VQ
 engels: herb
+allergenen: []
 ---
 
 ## Beschrijving

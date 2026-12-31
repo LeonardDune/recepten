@@ -14,6 +14,7 @@ aliases:
 winkelnaam: iberico ham
 foodex2: A022S
 engels: iberico ham
+allergenen: []
 ---
 
 ## Beschrijving

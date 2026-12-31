@@ -12,6 +12,7 @@ aliases:
   - kaempferia galanga
   - mespuntje kentjoer
 foodex2: A010M
+allergenen: []
 ---
 
 ## Beschrijving

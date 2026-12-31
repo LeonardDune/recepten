@@ -10,6 +10,7 @@ aliases:
   - sour cream
 foodex2: A02NB
 engels: sour cream
+allergenen: [melk]
 ---
 
 ## Beschrijving

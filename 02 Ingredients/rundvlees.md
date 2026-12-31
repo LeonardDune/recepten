@@ -12,6 +12,7 @@ aliases:
   - mutton or beef
 foodex2: A01QV
 engels: beef
+allergenen: []
 ---
 
 ## Beschrijving

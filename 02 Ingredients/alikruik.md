@@ -12,6 +12,7 @@ aliases:
   - periwinkles
 foodex2: A02GS
 engels: periwinkle
+allergenen: [weekdieren]
 ---
 
 ## Beschrijving

@@ -13,6 +13,7 @@ aliases:
 winkelnaam: 
 foodex2: A00TP
 engels: "lion's mane"
+allergenen: []
 ---
 
 ## Beschrijving

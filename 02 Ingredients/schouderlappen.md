@@ -11,6 +11,7 @@ aliases:
   - beef shoulder
 foodex2: A01RG
 engels: chuck
+allergenen: []
 ---
 
 ## Beschrijving

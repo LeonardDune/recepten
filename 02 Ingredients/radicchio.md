@@ -9,6 +9,7 @@ origin:
 aliases:
   - roodlof
 foodex2: A00LG
+allergenen: []
 ---
 
 ## Beschrijving

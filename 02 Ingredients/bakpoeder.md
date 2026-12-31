@@ -10,6 +10,8 @@ aliases:
   - baking powder
 foodex2: A046L
 engels: baking powder
+allergenen: []
+allergenen_etiket: [gluten]
 ---
 
 ## Beschrijving

@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A022X
 engels: bacon
+allergenen: []
 ---
 
 ## Beschrijving

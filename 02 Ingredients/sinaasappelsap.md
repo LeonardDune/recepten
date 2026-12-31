@@ -10,6 +10,7 @@ aliases:
   - orange juice
 foodex2: A03AM
 engels: orange juice
+allergenen: []
 ---
 
 ## Beschrijving

@@ -12,6 +12,8 @@ aliases:
   - currypoeder
 foodex2: A043A
 engels: curry powder
+allergenen: []
+allergenen_etiket: [gluten, selderij, mosterd]
 ---
 
 ## Beschrijving

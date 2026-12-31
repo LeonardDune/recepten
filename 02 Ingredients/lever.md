@@ -10,6 +10,7 @@ aliases:
   - liver
 foodex2: A0F3J
 engels: liver
+allergenen: []
 ---
 
 ## Beschrijving

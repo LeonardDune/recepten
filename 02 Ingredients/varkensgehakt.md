@@ -11,6 +11,7 @@ aliases:
   - minced pork
 foodex2: A04AC
 engels: ground pork
+allergenen: []
 ---
 
 ## Beschrijving

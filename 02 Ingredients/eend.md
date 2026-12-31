@@ -11,6 +11,7 @@ aliases:
   - duck
 foodex2: A01SR
 engels: duck
+allergenen: []
 ---
 
 ## Beschrijving

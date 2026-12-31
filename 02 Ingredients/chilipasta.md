@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A00JB
 engels: chili paste
+allergenen: []
+allergenen_etiket: [schaaldieren]
 ---
 
 ## Beschrijving

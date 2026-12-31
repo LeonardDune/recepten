@@ -16,6 +16,7 @@ aliases:
   - salam leafs
 foodex2: A016Z
 engels: bay leaf
+allergenen: []
 ---
 
 # Salamblad

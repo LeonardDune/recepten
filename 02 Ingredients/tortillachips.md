@@ -11,6 +11,7 @@ aliases:
   - nachochips
 foodex2: A00FD
 engels: tortilla chips
+allergenen: []
 ---
 
 ## Beschrijving

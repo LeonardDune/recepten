@@ -10,6 +10,7 @@ aliases:
   - tahini
 foodex2: A01BM
 engels: tahini
+allergenen: [sesam]
 ---
 
 ## Beschrijving

@@ -12,6 +12,7 @@ aliases:
   - pork ribs
 foodex2: A01RG
 engels: ribs
+allergenen: []
 ---
 
 ## Beschrijving

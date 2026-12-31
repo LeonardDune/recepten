@@ -10,6 +10,7 @@ aliases:
   - ancho chilipoeier
   - ancho chili powder
 foodex2: A019K
+allergenen: []
 ---
 
 ## Beschrijving

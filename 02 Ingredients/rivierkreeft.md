@@ -10,6 +10,8 @@ aliases:
   - crayfish
 foodex2: A02FG
 engels: crayfish
+allergenen: [schaaldieren]
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

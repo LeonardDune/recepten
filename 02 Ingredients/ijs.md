@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A02QA
 engels: ice cream
+allergenen: [melk]
+allergenen_etiket: [gluten, ei, pinda, noten]
 ---
 
 ## Beschrijving

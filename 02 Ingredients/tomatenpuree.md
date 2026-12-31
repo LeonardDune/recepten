@@ -11,6 +11,7 @@ aliases:
   - tomato puree
 foodex2: A00ZF
 engels: tomato paste
+allergenen: []
 ---
 
 ## Beschrijving

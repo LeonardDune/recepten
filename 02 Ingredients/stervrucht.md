@@ -12,6 +12,7 @@ aliases:
   - star fruit
 foodex2: A01HM
 engels: star fruit
+allergenen: []
 ---
 
 ## Beschrijving

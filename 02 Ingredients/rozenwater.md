@@ -11,6 +11,7 @@ aliases:
   - rosewater
 foodex2: 
 engels: rose water
+allergenen: []
 ---
 
 ## Beschrijving

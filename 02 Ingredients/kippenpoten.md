@@ -11,6 +11,7 @@ aliases:
   - chicken legs
 foodex2: A01SP
 engels: drumstick
+allergenen: []
 ---
 
 ## Beschrijving

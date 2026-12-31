@@ -10,6 +10,7 @@ aliases:
   - sirop de liège
   - appel-perenstroop
 foodex2: A033R
+allergenen: []
 ---
 
 ## Beschrijving

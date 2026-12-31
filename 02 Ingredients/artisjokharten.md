@@ -11,6 +11,7 @@ aliases:
   - artichoke hearts
 foodex2: A00RS
 engels: artichoke heart
+allergenen: []
 ---
 
 ## Beschrijving

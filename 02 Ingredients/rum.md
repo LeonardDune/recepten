@@ -11,6 +11,7 @@ aliases:
   - donkere rum
   - white rum
 foodex2: A03PJ
+allergenen: []
 ---
 
 ## Beschrijving

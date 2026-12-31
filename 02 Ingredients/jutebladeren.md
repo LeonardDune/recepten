@@ -14,6 +14,7 @@ aliases:
 winkelnaam: molokhia
 foodex2: A00KR
 engels: jute
+allergenen: []
 ---
 
 ## Beschrijving

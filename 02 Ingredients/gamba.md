@@ -13,6 +13,8 @@ aliases:
   - jumbo prawns
 foodex2: A02FX
 engels: prawn
+allergenen: [schaaldieren]
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

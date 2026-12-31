@@ -7,6 +7,8 @@ season:
 smoke_point: 
 origin: 
 foodex2: A044V
+allergenen: [melk, noten]
+allergenen_etiket: [pinda]
 ---
 
 ## Beschrijving

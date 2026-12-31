@@ -11,6 +11,7 @@ aliases:
   - chilli sauce
 foodex2: A043V
 engels: chili sauce
+allergenen: []
 ---
 
 ## Beschrijving

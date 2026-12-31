@@ -6,6 +6,7 @@ tags:
   - cuisine/westers
 foodex2: A026V
 engels: fish
+allergenen: [vis]
 ---
 
 # Vis

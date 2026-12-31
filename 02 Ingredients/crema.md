@@ -10,6 +10,7 @@ aliases:
   - mexicaanse crema
   - mexican crema
 foodex2: A02NB
+allergenen: [melk]
 ---
 
 ## Beschrijving

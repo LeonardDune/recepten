@@ -16,6 +16,7 @@ aliases:
   - ground pepper
 winkelnaam: zwarte peper
 foodex2: A019C
+allergenen: []
 ---
 
 ## Beschrijving

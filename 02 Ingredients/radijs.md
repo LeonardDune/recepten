@@ -12,6 +12,7 @@ aliases:
   - radish
 foodex2: A00QV
 engels: radish
+allergenen: []
 ---
 
 ## Beschrijving

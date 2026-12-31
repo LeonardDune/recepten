@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A02JP
 engels: dried fish
+allergenen: [vis]
 ---
 
 ## Beschrijving

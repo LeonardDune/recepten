@@ -10,6 +10,7 @@ aliases:
   - ice cubes
   - ice
 foodex2: A03DM
+allergenen: []
 ---
 
 ## Beschrijving

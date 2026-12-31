@@ -10,6 +10,7 @@ aliases:
   - beletete leaves
   - beleteteblad
 foodex2: A04MA
+allergenen: []
 ---
 
 ## Beschrijving

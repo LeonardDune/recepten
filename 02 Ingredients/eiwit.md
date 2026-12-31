@@ -14,6 +14,7 @@ koop_als: ei
 koop_per: 1
 foodex2: A031T
 engels: egg white
+allergenen: [ei]
 ---
 
 ## Beschrijving

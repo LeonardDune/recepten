@@ -11,6 +11,7 @@ aliases:
   - cashew nuts
 foodex2: A014H
 engels: cashew
+allergenen: [noten]
 ---
 
 ## Beschrijving

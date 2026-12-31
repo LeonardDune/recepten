@@ -16,6 +16,7 @@ aliases:
   - gembervocht
 foodex2: A01AB
 engels: ginger
+allergenen: []
 ---
 
 # Gember

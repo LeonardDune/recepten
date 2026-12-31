@@ -22,6 +22,7 @@ aliases:
   - candle nut
 foodex2: A019N
 engels: candlenut
+allergenen: [noten]
 ---
 
 ## Beschrijving

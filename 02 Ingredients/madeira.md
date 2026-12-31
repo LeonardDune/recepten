@@ -9,6 +9,7 @@ origin:
 aliases:
   - madeirawijn
 foodex2: A03NK
+allergenen: [sulfiet]
 ---
 
 ## Beschrijving

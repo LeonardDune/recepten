@@ -10,6 +10,8 @@ aliases:
 winkelnaam: trassi
 foodex2: A0EZD
 engels: shrimp paste
+allergenen: [schaaldieren]
+allergenen_etiket: [vis]
 ---
 
 # Terasi

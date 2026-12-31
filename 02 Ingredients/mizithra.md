@@ -13,6 +13,7 @@ aliases:
 engels: mizithra
 winkelnaam: 
 foodex2: A02QV
+allergenen: [melk]
 ---
 
 ## Beschrijving

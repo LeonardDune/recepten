@@ -10,6 +10,7 @@ aliases:
   - dried cod
 foodex2: A02JR
 engels: stockfish
+allergenen: [vis]
 ---
 
 ## Beschrijving

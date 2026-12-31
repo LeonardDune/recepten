@@ -12,6 +12,7 @@ aliases:
 winkelnaam: 
 foodex2: A042Z
 engels: italian seasoning
+allergenen: []
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - egg noodles
 foodex2: A04LF
 engels: egg noodle
+allergenen: [gluten, ei]
 ---
 
 ## Beschrijving

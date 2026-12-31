@@ -9,6 +9,8 @@ origin:
 aliases:
   - petis udang
 foodex2: A0EZD
+allergenen: [schaaldieren]
+allergenen_etiket: [vis]
 ---
 
 ## Beschrijving

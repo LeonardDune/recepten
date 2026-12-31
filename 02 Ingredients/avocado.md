@@ -10,6 +10,7 @@ aliases:
   - "avocado's"
   - avocados
 foodex2: A01LB
+allergenen: []
 ---
 
 ## Beschrijving

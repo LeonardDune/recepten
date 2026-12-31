@@ -10,6 +10,8 @@ aliases:
   - custard powder
 foodex2: A02PX
 engels: custard powder
+allergenen: []
+allergenen_etiket: [melk]
 ---
 
 ## Beschrijving

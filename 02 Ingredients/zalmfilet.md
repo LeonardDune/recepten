@@ -11,6 +11,7 @@ aliases:
   - salmon fillets
 foodex2: A0C75
 engels: salmon
+allergenen: [vis]
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - strawberries
 foodex2: A01EA
 engels: strawberry
+allergenen: []
 ---
 
 ## Beschrijving

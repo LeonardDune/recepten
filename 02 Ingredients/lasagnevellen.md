@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A007L
 engels: lasagna
+allergenen: [gluten]
+allergenen_etiket: [ei]
 ---
 
 ## Beschrijving

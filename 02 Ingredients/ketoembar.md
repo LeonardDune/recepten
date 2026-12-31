@@ -16,6 +16,7 @@ aliases:
   - coriander seeds
 foodex2: A018D
 engels: ground coriander
+allergenen: []
 ---
 
 ## Beschrijving

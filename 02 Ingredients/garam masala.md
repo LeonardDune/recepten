@@ -9,6 +9,8 @@ origin:
 aliases:
   - garam massala
 foodex2: A043C
+allergenen: []
+allergenen_etiket: [mosterd]
 ---
 
 ## Beschrijving

@@ -11,6 +11,8 @@ aliases:
   - red wine vinegar
 foodex2: A044M
 engels: red wine vinegar
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - gebakken bonenpuree
 foodex2: A03VM
 engels: refried bean
+allergenen: []
 ---
 
 ## Beschrijving

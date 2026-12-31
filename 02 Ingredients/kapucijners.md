@@ -9,6 +9,7 @@ origin:
 aliases:
   - field peas
 foodex2: A013J
+allergenen: []
 ---
 
 ## Beschrijving

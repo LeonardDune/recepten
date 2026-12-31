@@ -12,6 +12,8 @@ aliases:
 winkelnaam: 
 foodex2: A033Z
 engels: ginger syrup
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

@@ -18,6 +18,7 @@ aliases:
   - kosher salt
   - sea salt
 foodex2: A042P
+allergenen: []
 ---
 
 ## Beschrijving

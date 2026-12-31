@@ -11,6 +11,7 @@ aliases:
   - edamame
 foodex2: A0DCH
 engels: soybean
+allergenen: [soja]
 ---
 
 ## Beschrijving

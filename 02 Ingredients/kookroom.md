@@ -11,6 +11,7 @@ aliases:
   - light cream
 foodex2: A02ML
 engels: cream
+allergenen: [melk]
 ---
 
 ## Beschrijving

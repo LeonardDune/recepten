@@ -10,6 +10,7 @@ aliases:
   - pinto beans
 foodex2: A012S
 engels: pinto bean
+allergenen: []
 ---
 
 ## Beschrijving

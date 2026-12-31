@@ -10,6 +10,7 @@ aliases:
   - pork belly
 foodex2: A01RG
 engels: pork belly
+allergenen: []
 ---
 
 ## Beschrijving

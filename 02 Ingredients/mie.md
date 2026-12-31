@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A04LF
 engels: egg noodle
+allergenen: [gluten]
+allergenen_etiket: [ei]
 ---
 
 ## Beschrijving

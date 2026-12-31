@@ -11,6 +11,7 @@ aliases:
   - marsalawijn
   - marsala wine
 foodex2: A03NG
+allergenen: [sulfiet]
 ---
 
 ## Beschrijving

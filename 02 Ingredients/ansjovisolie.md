@@ -9,6 +9,7 @@ origin:
 aliases:
   - ansjovis olie
 foodex2: A038M
+allergenen: [vis]
 ---
 
 ## Beschrijving

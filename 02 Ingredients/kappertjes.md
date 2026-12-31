@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A01AM
 engels: caper
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

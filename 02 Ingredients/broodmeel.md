@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A003X
 engels: bread flour
+allergenen: [gluten]
 ---
 
 ## Beschrijving

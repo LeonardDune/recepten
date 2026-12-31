@@ -10,6 +10,7 @@ aliases:
   - cream cheese
 foodex2: A02QZ
 engels: cream cheese
+allergenen: [melk]
 ---
 
 ## Beschrijving

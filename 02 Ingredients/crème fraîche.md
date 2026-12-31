@@ -10,6 +10,7 @@ aliases:
   - creme fraiche
 foodex2: A02NA
 engels: creme fraiche
+allergenen: [melk]
 ---
 
 ## Beschrijving

@@ -11,6 +11,8 @@ aliases:
   - rookkalkoen
 foodex2: A04EG
 engels: smoked turkey
+allergenen: []
+allergenen_etiket: [soja, melk]
 ---
 
 ## Beschrijving

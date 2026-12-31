@@ -10,6 +10,7 @@ aliases:
   - walnuts
 foodex2: A014R
 engels: walnut
+allergenen: [noten]
 ---
 
 ## Beschrijving

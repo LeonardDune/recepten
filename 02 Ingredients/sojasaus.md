@@ -12,6 +12,7 @@ aliases:
   - hot soy sauce
 foodex2: A044R
 engels: soy sauce
+allergenen: [gluten, soja]
 ---
 
 # Sojasaus

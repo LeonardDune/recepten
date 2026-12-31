@@ -10,6 +10,7 @@ aliases:
   - kidney beans
 foodex2: A012V
 engels: kidney bean
+allergenen: []
 ---
 
 ## Beschrijving

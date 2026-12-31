@@ -12,6 +12,7 @@ aliases:
   - ground cloves
 foodex2: A01AL
 engels: ground cloves
+allergenen: []
 ---
 
 ## Beschrijving

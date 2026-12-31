@@ -9,6 +9,7 @@ origin:
 aliases:
   - koeskoes
 foodex2: A008C
+allergenen: [gluten]
 ---
 
 ## Beschrijving

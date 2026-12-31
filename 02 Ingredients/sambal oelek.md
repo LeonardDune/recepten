@@ -6,6 +6,7 @@ tags:
 aliases:
   - sambal ulek
 foodex2: A043V
+allergenen: []
 ---
 
 # Sambal Oelek

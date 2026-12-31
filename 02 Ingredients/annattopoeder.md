@@ -15,6 +15,7 @@ aliases:
   - orleaan
 foodex2: A018M
 engels: achiote
+allergenen: []
 ---
 
 ## Beschrijving

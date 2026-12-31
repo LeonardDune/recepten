@@ -12,6 +12,8 @@ aliases:
   - large prawns
 foodex2: A02FX
 engels: shrimp
+allergenen: [schaaldieren]
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

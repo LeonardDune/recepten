@@ -10,6 +10,7 @@ foodex2: A01NK
 aliases:
   - orange marmalade
 engels: orange marmalade
+allergenen: []
 ---
 
 ## Beschrijving

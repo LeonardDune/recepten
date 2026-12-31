@@ -5,6 +5,8 @@ tags:
   - cuisine/indonesisch
 foodex2: A041X
 engels: fish stock
+allergenen: [vis]
+allergenen_etiket: [gluten, schaaldieren, selderij, weekdieren]
 ---
 
 # Visbouillon

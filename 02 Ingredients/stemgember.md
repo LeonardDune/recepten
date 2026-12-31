@@ -12,6 +12,8 @@ aliases:
   - gember op siroop
 foodex2: A01AB
 engels: stem ginger
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

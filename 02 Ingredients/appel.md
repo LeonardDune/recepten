@@ -13,6 +13,7 @@ aliases:
   - apples
 foodex2: A01DJ
 engels: apple
+allergenen: []
 ---
 
 ## Beschrijving

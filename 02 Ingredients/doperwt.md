@@ -16,6 +16,7 @@ aliases:
   - frozen peas
 foodex2: A012J
 engels: pea
+allergenen: []
 ---
 
 ## Beschrijving

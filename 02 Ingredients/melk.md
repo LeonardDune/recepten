@@ -13,6 +13,7 @@ aliases:
   - schaaltje melk
 foodex2: A02LV
 engels: milk
+allergenen: [melk]
 ---
 
 ## Beschrijving

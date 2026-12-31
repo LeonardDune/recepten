@@ -13,6 +13,7 @@ aliases:
   - romano kaas
   - romano cheese
 foodex2: A02ZT
+allergenen: [melk]
 ---
 
 ## Beschrijving

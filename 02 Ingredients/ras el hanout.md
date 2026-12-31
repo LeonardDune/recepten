@@ -10,6 +10,8 @@ aliases:
   - raz el hanout
   - ras-el-hanout
 foodex2: A042Y
+allergenen: []
+allergenen_etiket: [mosterd]
 ---
 
 ## Beschrijving

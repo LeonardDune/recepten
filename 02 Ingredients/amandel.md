@@ -11,6 +11,7 @@ aliases:
   - almonds
 foodex2: A014D
 engels: almond
+allergenen: [noten]
 ---
 
 ## Beschrijving

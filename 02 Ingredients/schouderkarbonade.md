@@ -10,6 +10,7 @@ aliases:
   - schouderkarbonades
 foodex2: A01RG
 engels: pork chop
+allergenen: []
 ---
 
 ## Beschrijving

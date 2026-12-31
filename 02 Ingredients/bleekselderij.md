@@ -12,6 +12,7 @@ aliases:
   - celery stick
 foodex2: A00RY
 engels: celery
+allergenen: [selderij]
 ---
 
 ## Beschrijving

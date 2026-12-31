@@ -10,6 +10,8 @@ aliases:
   - brioche hot dog buns
   - hot dog buns
 foodex2: A00BL
+allergenen: [gluten]
+allergenen_etiket: [ei, soja, melk, sesam]
 ---
 
 ## Beschrijving

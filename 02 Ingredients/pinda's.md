@@ -13,6 +13,7 @@ aliases:
   - peanut
 foodex2: A015H
 engels: peanut
+allergenen: [pinda]
 ---
 
 ## Beschrijving

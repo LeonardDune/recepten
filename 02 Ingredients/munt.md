@@ -15,6 +15,7 @@ aliases:
   - mint leaves
 foodex2: A00XZ
 engels: mint
+allergenen: []
 ---
 
 ## Beschrijving

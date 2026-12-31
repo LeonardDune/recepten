@@ -13,6 +13,7 @@ aliases:
   - clove
 foodex2: A01AL
 engels: clove
+allergenen: []
 ---
 
 ## Beschrijving

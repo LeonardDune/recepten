@@ -12,6 +12,7 @@ aliases:
   - squid
 foodex2: A02JH
 engels: squid
+allergenen: [weekdieren]
 ---
 
 ## Beschrijving

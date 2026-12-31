@@ -14,6 +14,7 @@ aliases:
   - flat-leaf parsley
 foodex2: A00YE
 engels: parsley
+allergenen: []
 ---
 
 ## Beschrijving

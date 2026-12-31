@@ -10,6 +10,7 @@ aliases:
   - IJslandse yoghurt
 winkelnaam: 
 foodex2: A02QM
+allergenen: [melk]
 ---
 
 ## Beschrijving

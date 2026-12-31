@@ -9,6 +9,8 @@ origin:
 aliases:
   - cream stabilizer
   - whipped cream stabilizer
+allergenen: []
+allergenen_etiket: [soja, melk]
 ---
 
 ## Beschrijving

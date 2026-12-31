@@ -11,6 +11,7 @@ aliases:
   - ve-tsin
   - msg
 foodex2: A048A
+allergenen: []
 ---
 
 ## Beschrijving

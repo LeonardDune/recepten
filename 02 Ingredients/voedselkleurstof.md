@@ -14,6 +14,7 @@ aliases:
   - food coloring
   - food colouring
 foodex2: A047N
+allergenen: []
 ---
 
 ## Beschrijving

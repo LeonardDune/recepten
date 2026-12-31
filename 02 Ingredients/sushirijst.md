@@ -11,6 +11,7 @@ aliases:
   - sushi rice
 foodex2: A001D
 engels: sushi rice
+allergenen: []
 ---
 
 ## Beschrijving

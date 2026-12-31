@@ -15,6 +15,7 @@ aliases:
   - olie om in te bakken
   - olie om de vorm mee in te smeren
 foodex2: A036N
+allergenen: []
 ---
 
 # Olie

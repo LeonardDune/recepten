@@ -14,6 +14,7 @@ aliases:
 winkelnaam: haverdrank
 foodex2: A03TL
 engels: oat milk
+allergenen: [gluten]
 ---
 
 ## Beschrijving

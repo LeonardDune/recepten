@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A00KY
 engels: butter lettuce
+allergenen: []
 ---
 
 ## Beschrijving

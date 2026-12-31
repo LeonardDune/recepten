@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A01MA
 engels: dried fruit
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

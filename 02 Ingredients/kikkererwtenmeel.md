@@ -11,6 +11,7 @@ aliases:
   - gram flour
 foodex2: A01BH
 engels: chickpea flour
+allergenen: []
 ---
 
 ## Beschrijving

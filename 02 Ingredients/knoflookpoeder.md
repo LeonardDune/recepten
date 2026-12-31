@@ -12,6 +12,7 @@ aliases:
   - garlic granules
 foodex2: A00GZ
 engels: garlic powder
+allergenen: []
 ---
 
 ## Beschrijving

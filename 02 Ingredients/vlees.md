@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A0EYH
 engels: meat
+allergenen: []
 ---
 
 ## Beschrijving

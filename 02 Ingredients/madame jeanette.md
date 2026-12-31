@@ -11,6 +11,7 @@ aliases:
   - scotch bonnet
 foodex2: A00JB
 engels: scotch bonnet
+allergenen: []
 ---
 
 ## Beschrijving

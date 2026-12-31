@@ -13,6 +13,8 @@ aliases:
 winkelnaam: 
 foodex2: A042Z
 engels: cajun seasoning
+allergenen: []
+allergenen_etiket: [selderij]
 ---
 
 ## Beschrijving

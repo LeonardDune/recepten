@@ -11,6 +11,7 @@ aliases:
   - panko breadcrumbs
   - japanese panko breadcrumbs
 foodex2: A007A
+allergenen: [gluten]
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - vanilla
 foodex2: A019H
 engels: vanilla
+allergenen: []
 ---
 
 ## Beschrijving

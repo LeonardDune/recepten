@@ -14,6 +14,7 @@ aliases:
   - gula djawa
 foodex2: A032M
 engels: palm sugar
+allergenen: []
 ---
 
 # Javaanse Suiker

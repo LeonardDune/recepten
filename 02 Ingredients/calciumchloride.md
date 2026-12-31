@@ -12,6 +12,7 @@ aliases:
 engels: calcium chloride
 winkelnaam: 
 foodex2: A048K
+allergenen: []
 ---
 
 ## Beschrijving

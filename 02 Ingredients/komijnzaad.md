@@ -11,6 +11,7 @@ aliases:
   - cumin seed
 foodex2: A018E
 engels: cumin seed
+allergenen: []
 ---
 
 ## Beschrijving

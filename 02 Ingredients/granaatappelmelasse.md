@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A033R
 engels: pomegranate molasses
+allergenen: []
 ---
 
 ## Beschrijving

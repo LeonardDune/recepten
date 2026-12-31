@@ -12,6 +12,7 @@ aliases:
   - recado rojo
 foodex2: A042Y
 engels: achiote
+allergenen: []
 ---
 
 ## Beschrijving

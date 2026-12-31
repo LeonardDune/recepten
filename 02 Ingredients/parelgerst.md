@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A002K
 engels: barley
+allergenen: [gluten]
 ---
 
 ## Beschrijving

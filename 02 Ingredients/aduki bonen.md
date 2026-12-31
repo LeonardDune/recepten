@@ -12,6 +12,7 @@ aliases:
   - aduki beans
 foodex2: A013E
 engels: adzuki
+allergenen: []
 ---
 
 ## Beschrijving

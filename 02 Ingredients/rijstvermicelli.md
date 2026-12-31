@@ -12,6 +12,7 @@ aliases:
   - rice vermicelli
 foodex2: A008F
 engels: rice vermicelli
+allergenen: []
 ---
 
 ## Beschrijving

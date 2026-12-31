@@ -13,6 +13,8 @@ aliases:
   - ketjapsaus
 foodex2: A044R
 engels: soy sauce
+allergenen: [soja]
+allergenen_etiket: [gluten]
 ---
 
 ## Beschrijving

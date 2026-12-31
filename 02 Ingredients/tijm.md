@@ -10,6 +10,7 @@ aliases:
   - thyme
 foodex2: A00YQ
 engels: thyme
+allergenen: []
 ---
 
 ## Beschrijving

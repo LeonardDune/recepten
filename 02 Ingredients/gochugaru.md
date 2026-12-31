@@ -12,6 +12,7 @@ aliases:
   - korean chili flakes
   - korean chili powder
 foodex2: A019K
+allergenen: []
 ---
 
 ## Beschrijving

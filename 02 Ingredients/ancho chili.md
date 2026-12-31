@@ -11,6 +11,7 @@ aliases:
   - ancho chile
 foodex2: A019K
 engels: ancho
+allergenen: []
 ---
 
 ## Beschrijving

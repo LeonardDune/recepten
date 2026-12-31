@@ -10,6 +10,7 @@ aliases:
   - yam flour
 foodex2: A010D
 engels: yam flour
+allergenen: []
 ---
 
 ## Beschrijving

@@ -13,6 +13,7 @@ aliases:
   - mushrooms
 foodex2: A0ETG
 engels: mushroom
+allergenen: []
 ---
 
 ## Beschrijving

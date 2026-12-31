@@ -11,6 +11,8 @@ aliases:
   - candied ginger
 foodex2: A01AB
 engels: candied ginger
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

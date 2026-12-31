@@ -11,6 +11,7 @@ aliases:
   - eggplant
 foodex2: A00JD
 engels: eggplant
+allergenen: []
 ---
 
 ## Beschrijving

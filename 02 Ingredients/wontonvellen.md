@@ -20,6 +20,8 @@ aliases:
   - dumpling wrappers
 foodex2: A008T
 engels: wonton wrapper
+allergenen: [gluten]
+allergenen_etiket: [ei]
 ---
 
 ## Beschrijving

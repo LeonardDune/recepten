@@ -14,6 +14,7 @@ aliases:
   - canned tomatoes
 foodex2: A0ETQ
 engels: canned tomatoes
+allergenen: []
 ---
 
 ## Beschrijving

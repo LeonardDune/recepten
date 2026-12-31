@@ -9,6 +9,7 @@ origin:
 aliases:
   - harissa paste
 foodex2: A043V
+allergenen: []
 ---
 
 ## Beschrijving

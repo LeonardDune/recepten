@@ -10,6 +10,7 @@ aliases:
   - cardemonextract
   - kardemom extract
 foodex2: A018V
+allergenen: []
 ---
 
 ## Beschrijving

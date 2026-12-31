@@ -9,6 +9,8 @@ origin:
 aliases:
   - pasta naar keuze
 foodex2: A007L
+allergenen: [gluten]
+allergenen_etiket: [ei]
 ---
 
 ## Beschrijving

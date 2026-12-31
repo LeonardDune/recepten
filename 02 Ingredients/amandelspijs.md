@@ -11,6 +11,7 @@ aliases:
   - almond paste
 foodex2: A014D
 engels: almond paste
+allergenen: [noten]
 ---
 
 ## Beschrijving

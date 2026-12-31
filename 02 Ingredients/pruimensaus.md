@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A046G
 engels: plum sauce
+allergenen: []
 ---
 
 ## Beschrijving

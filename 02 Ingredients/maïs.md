@@ -14,6 +14,7 @@ aliases:
   - sweetcorn
 foodex2: A00KP
 engels: corn
+allergenen: []
 ---
 
 ## Beschrijving

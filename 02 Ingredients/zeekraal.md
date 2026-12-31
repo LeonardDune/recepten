@@ -10,6 +10,7 @@ aliases:
   - samphire
 foodex2: A00MS
 engels: samphire
+allergenen: []
 ---
 
 ## Beschrijving

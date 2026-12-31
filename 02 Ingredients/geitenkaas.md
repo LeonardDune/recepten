@@ -10,6 +10,7 @@ aliases:
   - goat cheese
 foodex2: A02QE
 engels: goat cheese
+allergenen: [melk]
 ---
 
 ## Beschrijving

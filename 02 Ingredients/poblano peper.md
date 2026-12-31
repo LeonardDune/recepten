@@ -12,6 +12,7 @@ aliases:
   - poblano
 foodex2: A00JB
 engels: poblano
+allergenen: []
 ---
 
 ## Beschrijving

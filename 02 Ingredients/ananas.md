@@ -10,6 +10,7 @@ aliases:
   - pineapple
 foodex2: A01LP
 engels: pineapple
+allergenen: []
 ---
 
 ## Beschrijving

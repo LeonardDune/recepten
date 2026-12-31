@@ -11,6 +11,7 @@ aliases:
   - parboiled rice
   - parboiled long-grain rice
 foodex2: A003E
+allergenen: []
 ---
 
 ## Beschrijving

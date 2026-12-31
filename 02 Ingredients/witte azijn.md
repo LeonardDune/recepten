@@ -10,6 +10,7 @@ aliases:
   - white vinegar
 foodex2: A044L
 engels: white vinegar
+allergenen: []
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - passata
 foodex2: A00ZD
 engels: passata
+allergenen: []
 ---
 
 ## Beschrijving

@@ -15,6 +15,7 @@ aliases:
   - olive oil or melted butter
 foodex2: A036P
 engels: olive oil
+allergenen: []
 ---
 
 ## Beschrijving

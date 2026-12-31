@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A014C
 engels: nut
+allergenen: [noten]
+allergenen_etiket: [pinda]
 ---
 
 ## Beschrijving

@@ -9,6 +9,7 @@ aliases:
   - bieslook of selderij
 foodex2: A00XD
 engels: chive
+allergenen: []
 ---
 
 # Bieslook

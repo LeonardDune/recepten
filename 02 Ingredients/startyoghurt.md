@@ -11,6 +11,7 @@ aliases:
   - yoghurt met levende culturen
 foodex2: A02NG
 engels: yogurt
+allergenen: [melk]
 ---
 
 ## Beschrijving

@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A00ZA
 engels: roasted red pepper
+allergenen: []
 ---
 
 ## Beschrijving

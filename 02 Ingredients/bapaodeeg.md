@@ -9,6 +9,7 @@ origin:
 aliases:
   - bapao deeg
 foodex2: A008G
+allergenen: [gluten]
 ---
 
 ## Beschrijving

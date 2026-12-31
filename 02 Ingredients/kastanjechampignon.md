@@ -13,6 +13,7 @@ aliases:
   - chestnut mushrooms
 foodex2: A00TQ
 engels: mushroom
+allergenen: []
 ---
 
 ## Beschrijving

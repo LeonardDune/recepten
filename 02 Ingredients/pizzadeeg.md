@@ -10,6 +10,7 @@ aliases:
   - pizza dough
 foodex2: A008J
 engels: pizza dough
+allergenen: [gluten]
 ---
 
 ## Beschrijving

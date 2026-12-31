@@ -14,6 +14,7 @@ aliases:
   - shallots
 foodex2: A00HF
 engels: shallot
+allergenen: []
 ---
 
 ## Beschrijving

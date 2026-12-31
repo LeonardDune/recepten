@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A03XG
 engels: meatball
+allergenen: []
+allergenen_etiket: [gluten, ei, soja, melk, selderij]
 ---
 
 ## Beschrijving

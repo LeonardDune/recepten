@@ -13,6 +13,7 @@ aliases:
   - big sweet potato
 foodex2: A010C
 engels: sweet potato
+allergenen: []
 ---
 
 ## Beschrijving

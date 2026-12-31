@@ -12,6 +12,7 @@ aliases:
   - flour tortilla
 foodex2: A006V
 engels: flour tortilla
+allergenen: [gluten]
 ---
 
 ## Beschrijving

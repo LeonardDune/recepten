@@ -13,6 +13,7 @@ aliases:
   - citroen of limoen
 foodex2: A01BY
 engels: lemon
+allergenen: []
 ---
 
 ## Beschrijving

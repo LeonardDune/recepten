@@ -13,6 +13,7 @@ aliases:
   - pandan aroma
   - pandan of andere kleurstof
 foodex2: A00VQ
+allergenen: []
 ---
 
 ## Beschrijving

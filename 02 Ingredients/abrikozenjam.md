@@ -10,6 +10,7 @@ aliases:
   - apricot jam
 foodex2: A01NA
 engels: apricot jam
+allergenen: []
 ---
 
 ## Beschrijving

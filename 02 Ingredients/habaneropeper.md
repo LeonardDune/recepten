@@ -13,6 +13,7 @@ aliases:
   - red habanero
 foodex2: A00JB
 engels: habanero
+allergenen: []
 ---
 
 ## Beschrijving

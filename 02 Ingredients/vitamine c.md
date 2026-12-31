@@ -13,6 +13,7 @@ aliases:
 engels: ascorbic acid
 winkelnaam: 
 foodex2: A0EXN
+allergenen: []
 ---
 
 ## Beschrijving

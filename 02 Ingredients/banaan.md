@@ -12,6 +12,7 @@ aliases:
   - bananas
 foodex2: A01LC
 engels: banana
+allergenen: []
 ---
 
 ## Beschrijving

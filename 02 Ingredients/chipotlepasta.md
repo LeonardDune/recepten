@@ -10,6 +10,7 @@ aliases:
   - chipotle chilipasta
   - chipotle paste
 foodex2: A019K
+allergenen: []
 ---
 
 ## Beschrijving

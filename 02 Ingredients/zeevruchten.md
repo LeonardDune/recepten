@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A026T
 engels: seafood
+allergenen: [schaaldieren, weekdieren]
+allergenen_etiket: [vis]
 ---
 
 ## Beschrijving

@@ -9,6 +9,8 @@ origin:
 aliases:
   - flatbreads
 foodex2: A04KZ
+allergenen: [gluten]
+allergenen_etiket: [melk, sesam]
 ---
 
 ## Beschrijving

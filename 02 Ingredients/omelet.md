@@ -9,6 +9,7 @@ origin:
 aliases:
   - dun gesneden omelet
 foodex2: A03YN
+allergenen: [ei]
 ---
 
 ## Beschrijving

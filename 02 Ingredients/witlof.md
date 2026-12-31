@@ -13,6 +13,7 @@ aliases:
   - chicory
 foodex2: A00NE
 engels: belgian endive
+allergenen: []
 ---
 
 ## Beschrijving

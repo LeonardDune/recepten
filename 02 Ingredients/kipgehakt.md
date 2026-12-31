@@ -12,6 +12,7 @@ aliases:
   - ground chicken
 foodex2: A04DS
 engels: ground chicken
+allergenen: []
 ---
 
 ## Beschrijving

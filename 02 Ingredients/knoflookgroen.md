@@ -13,6 +13,7 @@ aliases:
 engels: garlic greens
 winkelnaam: 
 foodex2: A00GY
+allergenen: []
 ---
 
 ## Beschrijving

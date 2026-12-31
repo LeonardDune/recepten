@@ -13,6 +13,7 @@ aliases:
 engels: kalamata olive
 winkelnaam: 
 foodex2: A01BQ
+allergenen: []
 ---
 
 ## Beschrijving

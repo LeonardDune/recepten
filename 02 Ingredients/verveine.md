@@ -13,6 +13,7 @@ aliases:
 engels: lemon verbena
 winkelnaam: 
 foodex2: A03JN
+allergenen: []
 ---
 
 ## Beschrijving

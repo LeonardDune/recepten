@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A026V
 engels: gurnard
+allergenen: [vis]
 ---
 
 ## Beschrijving

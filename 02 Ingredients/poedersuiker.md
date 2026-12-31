@@ -12,6 +12,7 @@ aliases:
   - "confectioners' sugar"
 foodex2: A032R
 engels: powdered sugar
+allergenen: []
 ---
 
 ## Beschrijving

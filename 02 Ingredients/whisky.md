@@ -11,6 +11,7 @@ aliases:
 winkelnaam: 
 foodex2: A03PF
 engels: 
+allergenen: []
 ---
 
 ## Beschrijving

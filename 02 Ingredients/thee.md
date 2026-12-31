@@ -13,6 +13,7 @@ aliases:
   - tea
 foodex2: A03HR
 engels: tea
+allergenen: []
 ---
 
 ## Beschrijving

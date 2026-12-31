@@ -15,6 +15,7 @@ aliases:
   - brown sugar
 foodex2: A032M
 engels: brown sugar
+allergenen: []
 ---
 
 ## Beschrijving

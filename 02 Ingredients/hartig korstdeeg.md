@@ -9,6 +9,8 @@ origin:
 aliases: 
 foodex2: A008Y
 engels: pie crust
+allergenen: [gluten]
+allergenen_etiket: [melk]
 ---
 
 ## Beschrijving

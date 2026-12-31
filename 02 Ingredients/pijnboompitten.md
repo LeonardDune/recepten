@@ -11,6 +11,8 @@ aliases:
   - pine nuts
 foodex2: A01BV
 engels: pine nut
+allergenen: []
+allergenen_etiket: [noten]
 ---
 
 ## Beschrijving

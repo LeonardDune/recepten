@@ -11,6 +11,7 @@ aliases:
   - salade
 foodex2: A00KX
 engels: lettuce
+allergenen: []
 ---
 
 ## Beschrijving

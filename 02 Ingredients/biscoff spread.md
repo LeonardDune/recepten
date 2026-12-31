@@ -10,6 +10,7 @@ aliases:
   - lotus biscoff gladde spread
   - speculoospasta
 foodex2: A04PE
+allergenen: [gluten, soja]
 ---
 
 ## Beschrijving

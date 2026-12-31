@@ -15,6 +15,7 @@ aliases:
   - cardamom pods
 foodex2: A018V
 engels: cardamom
+allergenen: []
 ---
 
 ## Beschrijving

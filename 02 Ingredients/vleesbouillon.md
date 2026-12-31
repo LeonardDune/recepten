@@ -10,6 +10,8 @@ aliases:
   - vleesboullion
   - vleesbrouillon
 foodex2: A041T
+allergenen: []
+allergenen_etiket: [gluten, selderij]
 ---
 
 ## Beschrijving

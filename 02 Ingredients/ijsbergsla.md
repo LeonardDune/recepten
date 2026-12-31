@@ -12,6 +12,7 @@ aliases:
 winkelnaam: 
 foodex2: A00KZ
 engels: iceberg lettuce
+allergenen: []
 ---
 
 ## Beschrijving

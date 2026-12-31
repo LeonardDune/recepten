@@ -12,6 +12,8 @@ aliases:
   - vegetable oil for frying
 foodex2: A036N
 engels: vegetable oil
+allergenen: []
+allergenen_etiket: [soja]
 ---
 
 ## Beschrijving

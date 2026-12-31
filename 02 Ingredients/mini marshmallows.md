@@ -7,6 +7,8 @@ season:
 smoke_point: 
 origin: 
 foodex2: A035H
+allergenen: []
+allergenen_etiket: [ei]
 ---
 
 ## Beschrijving

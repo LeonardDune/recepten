@@ -9,6 +9,8 @@ origin:
 aliases:
   - sweet and sour ginger sauce
 foodex2: A043V
+allergenen: []
+allergenen_etiket: [gluten]
 ---
 
 ## Beschrijving

@@ -16,6 +16,7 @@ aliases:
   - knob of softened butter
 foodex2: A039C
 engels: butter
+allergenen: [melk]
 ---
 
 ## Beschrijving

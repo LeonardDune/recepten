@@ -12,6 +12,8 @@ aliases:
   - worcester sauce
 foodex2: A0EQE
 engels: worcestershire
+allergenen: [vis]
+allergenen_etiket: [gluten, soja, selderij]
 ---
 
 ## Beschrijving

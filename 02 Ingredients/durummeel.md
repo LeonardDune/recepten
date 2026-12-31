@@ -13,6 +13,7 @@ aliases:
   - semola
 winkelnaam: semola
 foodex2: A004C
+allergenen: [gluten]
 ---
 
 ## Beschrijving

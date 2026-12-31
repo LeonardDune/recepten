@@ -12,6 +12,7 @@ aliases:
 winkelnaam: 
 foodex2: A042V
 engels: celery salt
+allergenen: [selderij]
 ---
 
 ## Beschrijving

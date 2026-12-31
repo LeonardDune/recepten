@@ -9,6 +9,7 @@ origin:
 aliases:
   - chinese sherry
 foodex2: A03NJ
+allergenen: [sulfiet]
 ---
 
 ## Beschrijving

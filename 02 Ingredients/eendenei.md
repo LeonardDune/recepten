@@ -12,6 +12,7 @@ aliases:
   - chicken or duck eggs
 foodex2: A031H
 engels: duck egg
+allergenen: [ei]
 ---
 
 ## Beschrijving

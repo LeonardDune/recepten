@@ -11,6 +11,7 @@ aliases:
   - red bell peppers
 foodex2: A00JA
 engels: red bell pepper
+allergenen: []
 ---
 
 ## Beschrijving

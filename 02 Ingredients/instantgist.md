@@ -14,6 +14,7 @@ aliases:
   - gedroogde gist
 foodex2: A049A
 engels: instant yeast
+allergenen: []
 ---
 
 ## Beschrijving

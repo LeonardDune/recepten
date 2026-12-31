@@ -10,6 +10,8 @@ aliases:
   - taoco
   - tauco
 foodex2: A0EZD
+allergenen: [soja]
+allergenen_etiket: [gluten]
 ---
 
 ## Beschrijving

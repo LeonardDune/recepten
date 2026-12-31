@@ -16,6 +16,7 @@ aliases:
   - jalapeno pepper
 foodex2: A00JB
 engels: jalapeno
+allergenen: []
 ---
 
 ## Beschrijving

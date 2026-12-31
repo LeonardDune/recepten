@@ -14,6 +14,7 @@ aliases:
   - beansprouts
 foodex2: A00SR
 engels: bean sprout
+allergenen: []
 ---
 
 ## Beschrijving

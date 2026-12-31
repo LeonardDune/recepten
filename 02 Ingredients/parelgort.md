@@ -10,6 +10,7 @@ aliases:
   - pearl barley
 foodex2: A002K
 engels: barley
+allergenen: [gluten]
 ---
 
 ## Beschrijving

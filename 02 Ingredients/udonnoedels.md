@@ -11,6 +11,7 @@ aliases:
 winkelnaam: udon noedels
 foodex2: A04LF
 engels: udon
+allergenen: [gluten]
 ---
 
 ## Beschrijving

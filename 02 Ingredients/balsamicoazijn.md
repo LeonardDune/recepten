@@ -10,6 +10,8 @@ aliases:
   - balsamic vinegar
 foodex2: A04JG
 engels: balsamic
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

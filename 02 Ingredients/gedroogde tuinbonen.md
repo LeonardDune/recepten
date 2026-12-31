@@ -13,6 +13,7 @@ aliases:
   - ful
 foodex2: A013H
 engels: fava bean
+allergenen: []
 ---
 
 ## Beschrijving

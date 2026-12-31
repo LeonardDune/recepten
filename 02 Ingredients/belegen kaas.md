@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A02VA
 engels: cheese
+allergenen: [melk]
 ---
 
 ## Beschrijving

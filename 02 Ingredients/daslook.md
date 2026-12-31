@@ -14,6 +14,7 @@ aliases:
 winkelnaam: 
 foodex2: A0DJH
 engels: wild garlic
+allergenen: []
 ---
 
 ## Beschrijving

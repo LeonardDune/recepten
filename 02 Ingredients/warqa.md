@@ -16,6 +16,7 @@ aliases:
   - warqa pastry
 winkelnaam: filodeeg
 foodex2: A0EZV
+allergenen: [gluten]
 ---
 
 ## Beschrijving

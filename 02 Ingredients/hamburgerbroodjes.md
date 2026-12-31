@@ -10,6 +10,8 @@ aliases:
   - burger buns
 foodex2: A00BL
 engels: burger bun
+allergenen: [gluten]
+allergenen_etiket: [ei, soja, melk, sesam]
 ---
 
 ## Beschrijving

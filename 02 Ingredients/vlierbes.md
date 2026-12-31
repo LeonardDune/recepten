@@ -12,6 +12,7 @@ aliases:
 engels: elderberry
 winkelnaam: 
 foodex2: A01FX
+allergenen: []
 ---
 
 ## Beschrijving

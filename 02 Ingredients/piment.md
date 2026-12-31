@@ -11,6 +11,7 @@ aliases:
   - allspice
 foodex2: A018R
 engels: allspice
+allergenen: []
 ---
 
 ## Beschrijving

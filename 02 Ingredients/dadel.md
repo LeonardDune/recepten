@@ -11,6 +11,8 @@ aliases:
   - dates
 foodex2: A01HF
 engels: date
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

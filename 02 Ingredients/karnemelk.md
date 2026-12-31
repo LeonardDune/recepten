@@ -10,6 +10,7 @@ aliases:
   - buttermilk
 foodex2: A02MV
 engels: buttermilk
+allergenen: [melk]
 ---
 
 ## Beschrijving

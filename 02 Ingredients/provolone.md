@@ -10,6 +10,7 @@ aliases:
   - provolone kaas
   - provolone cheese
 foodex2: A02XE
+allergenen: [melk]
 ---
 
 ## Beschrijving

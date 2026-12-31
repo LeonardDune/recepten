@@ -13,6 +13,8 @@ aliases:
   - preserved lemons
 foodex2: A00ZJ
 engels: preserved lemon
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

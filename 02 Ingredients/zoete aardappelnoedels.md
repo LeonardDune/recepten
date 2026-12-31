@@ -12,6 +12,7 @@ aliases:
   - sweet potato noodles
 foodex2: A008E
 engels: sweet potato noodle
+allergenen: []
 ---
 
 ## Beschrijving

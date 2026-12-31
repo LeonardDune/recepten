@@ -10,6 +10,8 @@ aliases:
   - ketchup
 foodex2: A044P
 engels: ketchup
+allergenen: []
+allergenen_etiket: [selderij]
 ---
 
 ## Beschrijving

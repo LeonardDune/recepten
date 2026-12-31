@@ -7,6 +7,8 @@ season:
 smoke_point: 
 origin: 
 foodex2: A008Y
+allergenen: [gluten]
+allergenen_etiket: [melk]
 ---
 
 ## Beschrijving

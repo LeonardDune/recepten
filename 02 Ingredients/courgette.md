@@ -11,6 +11,7 @@ aliases:
   - zucchini
 foodex2: A00JR
 engels: zucchini
+allergenen: []
 ---
 
 ## Beschrijving

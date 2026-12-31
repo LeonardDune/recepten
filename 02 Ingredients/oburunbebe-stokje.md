@@ -9,6 +9,7 @@ origin:
 aliases:
   - oburunbebe stick
 foodex2: 
+allergenen: []
 ---
 
 ## Beschrijving

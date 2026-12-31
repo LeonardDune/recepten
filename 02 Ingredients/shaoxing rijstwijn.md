@@ -10,6 +10,8 @@ aliases:
   - shaoxing wine
   - chinese rice wine
 foodex2: A03NC
+allergenen: []
+allergenen_etiket: [gluten, sulfiet]
 ---
 
 ## Beschrijving

@@ -12,6 +12,7 @@ aliases:
   - iru pete
   - dawadawa
 foodex2: 
+allergenen: []
 ---
 
 ## Beschrijving

@@ -10,6 +10,7 @@ aliases:
   - tuna
 foodex2: A02DX
 engels: tuna
+allergenen: [vis]
 ---
 
 ## Beschrijving

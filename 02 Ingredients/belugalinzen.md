@@ -14,6 +14,7 @@ aliases:
 winkelnaam: 
 foodex2: A013Q
 engels: beluga lentils
+allergenen: []
 ---
 
 ## Beschrijving

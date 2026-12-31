@@ -13,6 +13,7 @@ aliases:
   - mastiekhars
 winkelnaam: 
 foodex2: A0EZM
+allergenen: []
 ---
 
 ## Beschrijving

@@ -10,6 +10,7 @@ aliases:
   - pearl sugar
   - greinsuiker
 foodex2: A032J
+allergenen: []
 ---
 
 ## Beschrijving

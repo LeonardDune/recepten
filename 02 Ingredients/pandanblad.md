@@ -13,6 +13,7 @@ aliases:
   - pandan leaves
 foodex2: A00VQ
 engels: pandan
+allergenen: []
 ---
 
 ## Beschrijving

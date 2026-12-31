@@ -9,6 +9,8 @@ origin:
 aliases:
   - paddenstoelenbouillonblokjes
 foodex2: A04QK
+allergenen: []
+allergenen_etiket: [gluten, soja, melk, selderij]
 ---
 
 ## Beschrijving

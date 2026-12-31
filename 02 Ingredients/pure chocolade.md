@@ -11,6 +11,8 @@ aliases:
   - dark chocolate
 foodex2: A034G
 engels: dark chocolate
+allergenen: []
+allergenen_etiket: [soja, melk, noten]
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - almond meal
 foodex2: A014D
 engels: almond flour
+allergenen: [noten]
 ---
 
 ## Beschrijving

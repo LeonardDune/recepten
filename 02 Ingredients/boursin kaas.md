@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A02QZ
 engels: boursin
+allergenen: [melk]
 ---
 
 ## Beschrijving

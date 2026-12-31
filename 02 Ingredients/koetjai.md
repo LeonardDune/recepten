@@ -13,6 +13,7 @@ aliases:
   - kucai
 foodex2: A00XE
 engels: garlic chives
+allergenen: []
 ---
 
 ## Beschrijving

@@ -16,6 +16,7 @@ aliases:
   - ground meat
 foodex2: A04GP
 engels: ground meat
+allergenen: []
 ---
 
 ## Beschrijving

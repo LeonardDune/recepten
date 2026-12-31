@@ -7,6 +7,8 @@ aliases:
   - sambal trassi
 foodex2: A043V
 engels: shrimp paste sambal
+allergenen: [schaaldieren]
+allergenen_etiket: [vis]
 ---
 
 # Sambal Terasi

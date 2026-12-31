@@ -10,6 +10,8 @@ aliases:
   - oyster sauce
 foodex2: A044S
 engels: oyster sauce
+allergenen: [weekdieren]
+allergenen_etiket: [gluten, soja]
 ---
 
 ## Beschrijving

@@ -17,6 +17,7 @@ aliases:
 winkelnaam: cherry tomaten
 foodex2: A00HY
 engels: cherry tomato
+allergenen: []
 ---
 
 ## Beschrijving

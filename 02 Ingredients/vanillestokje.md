@@ -11,6 +11,7 @@ aliases:
   - vanilla bean
 foodex2: A019H
 engels: vanilla bean
+allergenen: []
 ---
 
 ## Beschrijving

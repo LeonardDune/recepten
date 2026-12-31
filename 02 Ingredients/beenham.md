@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A023K
 engels: ham
+allergenen: []
+allergenen_etiket: [soja, melk]
 ---
 
 ## Beschrijving

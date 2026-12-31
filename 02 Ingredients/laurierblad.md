@@ -13,6 +13,7 @@ aliases:
   - bay leaves
 foodex2: A016Z
 engels: bay leaf
+allergenen: []
 ---
 
 ## Beschrijving

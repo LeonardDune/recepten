@@ -11,6 +11,7 @@ aliases:
   - rice vinegar
 foodex2: A044L
 engels: rice vinegar
+allergenen: []
 ---
 
 ## Beschrijving

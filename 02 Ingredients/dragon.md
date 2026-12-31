@@ -11,6 +11,7 @@ aliases:
   - verse dragon
 foodex2: A00YP
 engels: tarragon
+allergenen: []
 ---
 
 ## Beschrijving

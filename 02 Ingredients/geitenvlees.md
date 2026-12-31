@@ -11,6 +11,7 @@ aliases:
   - goat
 foodex2: A01RL
 engels: goat
+allergenen: []
 ---
 
 ## Beschrijving

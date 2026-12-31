@@ -10,6 +10,7 @@ aliases:
   - kemiri notenpasta
   - kemiripasta
 foodex2: A019N
+allergenen: [noten]
 ---
 
 ## Beschrijving

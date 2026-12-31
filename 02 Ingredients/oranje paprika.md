@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A00JA
 engels: orange bell pepper
+allergenen: []
 ---
 
 ## Beschrijving

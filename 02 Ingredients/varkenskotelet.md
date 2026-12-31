@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A01RG
 engels: pork chop
+allergenen: []
 ---
 
 ## Beschrijving

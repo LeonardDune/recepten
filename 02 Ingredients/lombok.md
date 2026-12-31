@@ -6,6 +6,7 @@ tags:
 aliases:
   - lomboks
 foodex2: A00JB
+allergenen: []
 ---
 
 # Lombok

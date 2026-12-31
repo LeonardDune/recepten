@@ -12,6 +12,7 @@ aliases:
   - black peppercorns
 foodex2: A019C
 engels: peppercorn
+allergenen: []
 ---
 
 ## Beschrijving

@@ -13,6 +13,7 @@ aliases:
 winkelnaam: 
 foodex2: A01CD
 engels: mandarin
+allergenen: []
 ---
 
 ## Beschrijving

@@ -9,6 +9,7 @@ origin:
 aliases:
   - pernod
 foodex2: A03NV
+allergenen: []
 ---
 
 ## Beschrijving

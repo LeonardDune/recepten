@@ -9,6 +9,8 @@ origin:
 aliases:
   - white balsamic vinegar
 foodex2: A04JG
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

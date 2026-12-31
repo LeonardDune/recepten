@@ -17,6 +17,7 @@ aliases:
   - grote handvol koriander
 foodex2: A00XF
 engels: cilantro
+allergenen: []
 ---
 
 ## Beschrijving

@@ -12,6 +12,7 @@ aliases:
   - anchovy
 foodex2: A02DD
 engels: anchovy
+allergenen: [vis]
 ---
 
 ## Beschrijving

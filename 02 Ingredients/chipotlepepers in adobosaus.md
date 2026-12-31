@@ -12,6 +12,7 @@ aliases:
   - chipotles in adobo
 foodex2: A019K
 engels: chipotle
+allergenen: []
 ---
 
 ## Beschrijving

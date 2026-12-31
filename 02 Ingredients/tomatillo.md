@@ -10,6 +10,7 @@ aliases:
   - "tomatillo's"
   - tomatillos
 foodex2: A0DMN
+allergenen: []
 ---
 
 ## Beschrijving

@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A02QK
 engels: quark
+allergenen: [melk]
 ---
 
 ## Beschrijving

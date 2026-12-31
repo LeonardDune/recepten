@@ -15,6 +15,7 @@ aliases:
   - italian hard cheese
 foodex2: A02ZS
 engels: parmesan
+allergenen: [melk]
 ---
 
 ## Beschrijving

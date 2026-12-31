@@ -9,6 +9,7 @@ origin:
 aliases:
   - keukensiroop
 foodex2: A033R
+allergenen: []
 ---
 
 ## Beschrijving

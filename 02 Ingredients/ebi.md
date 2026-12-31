@@ -12,6 +12,8 @@ aliases:
   - dried shrimps
 foodex2: A0FDD
 engels: dried shrimp
+allergenen: [schaaldieren]
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

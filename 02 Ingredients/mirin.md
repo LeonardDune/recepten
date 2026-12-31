@@ -7,6 +7,8 @@ season:
 smoke_point: 
 origin: 
 foodex2: A03NC
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

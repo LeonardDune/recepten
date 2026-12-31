@@ -9,6 +9,8 @@ origin:
 aliases:
   - Italiaanse gekookte ham
 foodex2: A023K
+allergenen: []
+allergenen_etiket: [melk]
 ---
 
 ## Beschrijving

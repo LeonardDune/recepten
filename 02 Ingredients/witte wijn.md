@@ -10,6 +10,7 @@ aliases:
   - white wine
 foodex2: A03MV
 engels: white wine
+allergenen: [sulfiet]
 ---
 
 ## Beschrijving

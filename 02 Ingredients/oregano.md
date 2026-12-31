@@ -10,6 +10,7 @@ aliases:
   - gedroogde oregano
   - dried oregano
 foodex2: A00XV
+allergenen: []
 ---
 
 ## Beschrijving

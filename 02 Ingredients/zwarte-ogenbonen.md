@@ -14,6 +14,7 @@ aliases:
   - oogboon
 foodex2: A013N
 engels: black-eyed pea
+allergenen: []
 ---
 
 ## Beschrijving

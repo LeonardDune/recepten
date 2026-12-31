@@ -10,6 +10,7 @@ aliases:
   - coffee creamer
 foodex2: A02ML
 engels: creamer
+allergenen: [melk]
 ---
 
 ## Beschrijving

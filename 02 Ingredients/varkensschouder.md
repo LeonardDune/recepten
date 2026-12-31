@@ -10,6 +10,7 @@ aliases:
   - pork shoulder
 foodex2: A01RG
 engels: pork shoulder
+allergenen: []
 ---
 
 ## Beschrijving

@@ -9,6 +9,7 @@ origin:
 aliases:
   - smen beldi
 foodex2: 
+allergenen: [melk]
 ---
 
 ## Beschrijving

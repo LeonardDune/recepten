@@ -10,6 +10,7 @@ aliases:
   - tajín kruiden
   - tajin
 foodex2: A042Y
+allergenen: []
 ---
 
 ## Beschrijving

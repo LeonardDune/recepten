@@ -10,6 +10,7 @@ aliases:
   - duck breast
 foodex2: A01SR
 engels: duck breast
+allergenen: []
 ---
 
 ## Beschrijving

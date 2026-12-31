@@ -11,6 +11,7 @@ aliases:
   - feta kaas
   - feta cheese
 foodex2: A02RC
+allergenen: [melk]
 ---
 
 ## Beschrijving

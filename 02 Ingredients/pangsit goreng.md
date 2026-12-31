@@ -6,6 +6,8 @@ category:
 season: 
 smoke_point: 
 origin: 
+allergenen: [gluten]
+allergenen_etiket: [schaaldieren, ei, melk]
 ---
 
 ## Beschrijving

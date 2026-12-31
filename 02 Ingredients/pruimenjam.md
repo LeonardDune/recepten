@@ -10,6 +10,7 @@ aliases:
   - plum jam
 foodex2: A01NB
 engels: plum jam
+allergenen: []
 ---
 
 ## Beschrijving

@@ -9,6 +9,7 @@ origin:
 aliases:
   - hun kwee flour
 foodex2: A0EZG
+allergenen: []
 ---
 
 ## Beschrijving

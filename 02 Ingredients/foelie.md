@@ -11,6 +11,7 @@ aliases:
   - piece of mace herb
 foodex2: A01AV
 engels: mace
+allergenen: []
 ---
 
 ## Beschrijving

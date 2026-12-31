@@ -14,6 +14,7 @@ aliases:
 winkelnaam: koolmix
 foodex2: A00FY
 engels: coleslaw
+allergenen: []
 ---
 
 ## Beschrijving

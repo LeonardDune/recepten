@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A034J
 engels: milk chocolate
+allergenen: [melk]
+allergenen_etiket: [gluten, pinda, soja, noten]
 ---
 
 ## Beschrijving

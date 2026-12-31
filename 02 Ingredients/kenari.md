@@ -9,6 +9,7 @@ origin:
 aliases:
   - kenari noten
 foodex2: A014C
+allergenen: [noten]
 ---
 
 ## Beschrijving

@@ -12,6 +12,7 @@ koop_als: limoen
 koop_per: 2 el
 foodex2: A03AJ
 engels: lime juice
+allergenen: []
 ---
 
 ## Beschrijving

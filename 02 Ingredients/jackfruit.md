@@ -9,6 +9,7 @@ origin:
 aliases:
   - nangka
 foodex2: A01LR
+allergenen: []
 ---
 
 ## Beschrijving

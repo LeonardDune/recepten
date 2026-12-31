@@ -12,6 +12,7 @@ aliases:
   - artichokes
 foodex2: A00RS
 engels: artichoke
+allergenen: []
 ---
 
 ## Beschrijving

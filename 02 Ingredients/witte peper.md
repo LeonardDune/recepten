@@ -11,6 +11,7 @@ aliases:
   - white pepper
 foodex2: A019B
 engels: white pepper
+allergenen: []
 ---
 
 ## Beschrijving

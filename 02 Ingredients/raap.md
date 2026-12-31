@@ -14,6 +14,7 @@ aliases:
   - turnips
 foodex2: A00RE
 engels: turnip
+allergenen: []
 ---
 
 ## Beschrijving

@@ -9,6 +9,7 @@ origin:
 aliases:
   - alkermes
 foodex2: A03NV
+allergenen: []
 ---
 
 ## Beschrijving

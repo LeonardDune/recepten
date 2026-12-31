@@ -201,15 +201,18 @@ def zonder_beschrijving() -> list[str]:
     for p in sorted((VAULT / "02 Ingredients").glob("*.md")):
         t = p.read_text(encoding="utf-8").replace("\r\n", "\n")
         m = re.search(r"^## Beschrijving[ \t]*\n(.*?)(?=^#|\Z)", t, re.M | re.S)
-        if not m or not m.group(1).split("**Bron:**")[0].strip():
-            leeg.append(p.stem)
+        geen = [] if m and m.group(1).split("**Bron:**")[0].strip() else ["beschrijving"]
+        if not re.search(r"^allergenen: *\[.*\]", t, re.M) and "geen_ingredient: true" not in t:
+            geen.append("allergenen")
+        if geen:
+            leeg.append(f"{p.stem}: geen {' en '.join(geen)}")
     return leeg
 
 
 def ingredient_stub(naam: str) -> str:
     return (
         f"---\ntitle: {naam}\ntags:\n  - ingredient\n"
-        "category: \nseason: \nsmoke_point: \norigin: \naliases:\nfoodex2: \n---\n\n"
+        "category: \nseason: \nsmoke_point: \norigin: \naliases:\nfoodex2: \nallergenen: \nallergenen_etiket: \n---\n\n"
         "## Beschrijving\n\n"
         "## Eigenschappen\n\n"
         "## Gebruik in recepten\n\n"
@@ -492,7 +495,7 @@ def main() -> None:
     elif args.tijd:
         sys.exit(cmd_tijd())
     elif args.beschrijving:
-        print("\n".join(zonder_beschrijving()) or "Alle ingrediënten hebben een beschrijving.")
+        print("\n".join(zonder_beschrijving()) or "Alle ingrediënten hebben een beschrijving en allergenen.")
     elif args.gaps:
         cmd_gaps(create=args.create)
     elif args.stats:

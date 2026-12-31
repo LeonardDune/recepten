@@ -11,6 +11,7 @@ aliases:
   - pasilla peppers
 foodex2: A019K
 engels: pasilla
+allergenen: []
 ---
 
 ## Beschrijving

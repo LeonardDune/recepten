@@ -10,6 +10,7 @@ aliases:
   - baby carrots
 foodex2: A00QH
 engels: carrot
+allergenen: []
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - basterd- of poedersuiker
 foodex2: A032M
 engels: sugar
+allergenen: []
 ---
 
 ## Beschrijving

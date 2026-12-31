@@ -11,6 +11,7 @@ aliases:
   - palm nut concentrate
   - palmnut cream
 foodex2: A016P
+allergenen: []
 ---
 
 ## Beschrijving

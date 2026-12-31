@@ -13,6 +13,7 @@ aliases:
   - vanilla sugar
 foodex2: A032Q
 engels: vanilla sugar
+allergenen: []
 ---
 
 ## Beschrijving

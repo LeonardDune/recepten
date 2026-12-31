@@ -9,6 +9,7 @@ aliases:
   - cabbage
 foodex2: A00FY
 engels: cabbage
+allergenen: []
 ---
 
 # Kool

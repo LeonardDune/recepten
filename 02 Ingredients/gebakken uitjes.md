@@ -13,6 +13,7 @@ aliases:
   - bawang goreng
 foodex2: A00ZA
 engels: fried onion
+allergenen: [gluten]
 ---
 
 ## Beschrijving

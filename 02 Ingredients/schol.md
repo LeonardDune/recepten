@@ -11,6 +11,7 @@ aliases:
   - plaice
 foodex2: A02BE
 engels: plaice
+allergenen: [vis]
 ---
 
 ## Beschrijving

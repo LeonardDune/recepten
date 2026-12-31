@@ -10,6 +10,8 @@ aliases:
   - smoked bacon
   - bacon slices
 foodex2: A022X
+allergenen: []
+allergenen_etiket: [melk]
 ---
 
 ## Beschrijving

@@ -10,6 +10,7 @@ aliases:
   - spinach
 foodex2: A00MJ
 engels: spinach
+allergenen: []
 ---
 
 ## Beschrijving

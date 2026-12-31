@@ -11,6 +11,8 @@ aliases:
   - bread crumbs
 foodex2: A007A
 engels: breadcrumb
+allergenen: [gluten]
+allergenen_etiket: [melk]
 ---
 
 ## Beschrijving

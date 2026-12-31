@@ -11,6 +11,7 @@ aliases:
   - kokoscrème
 foodex2: A01BK
 engels: coconut cream
+allergenen: []
 ---
 
 ## Beschrijving

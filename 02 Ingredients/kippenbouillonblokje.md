@@ -9,6 +9,8 @@ origin:
 aliases:
   - kippenbouillonblokjes
 foodex2: A043G
+allergenen: []
+allergenen_etiket: [gluten, soja, melk, selderij]
 ---
 
 ## Beschrijving

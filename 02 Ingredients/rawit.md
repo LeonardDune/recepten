@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A00JB
 engels: bird's eye chili
+allergenen: []
 ---
 
 ## Beschrijving

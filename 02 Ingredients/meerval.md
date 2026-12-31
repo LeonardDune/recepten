@@ -11,6 +11,7 @@ aliases:
   - catfish steaks
 foodex2: A027J
 engels: catfish
+allergenen: [vis]
 ---
 
 ## Beschrijving

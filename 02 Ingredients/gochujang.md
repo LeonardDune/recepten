@@ -9,6 +9,8 @@ origin:
 aliases:
   - gochujang chilipasta
 foodex2: A0EZD
+allergenen: [soja]
+allergenen_etiket: [gluten, sesam]
 ---
 
 ## Beschrijving

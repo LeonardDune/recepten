@@ -12,6 +12,7 @@ aliases:
   - can of black beans
 foodex2: A012S
 engels: black bean
+allergenen: []
 ---
 
 ## Beschrijving

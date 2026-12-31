@@ -10,6 +10,8 @@ aliases:
   - shrimp stock
   - prawn stock
 foodex2: A041X
+allergenen: [schaaldieren]
+allergenen_etiket: [gluten, vis, selderij]
 ---
 
 ## Beschrijving

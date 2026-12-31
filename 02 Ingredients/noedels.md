@@ -10,6 +10,8 @@ aliases:
   - noodles
 foodex2: A04LF
 engels: noodle
+allergenen: []
+allergenen_etiket: [gluten, ei]
 ---
 
 ## Beschrijving

@@ -10,6 +10,7 @@ aliases:
   - fish sauce
 foodex2: A0B9H
 engels: fish sauce
+allergenen: [vis]
 ---
 
 ## Beschrijving

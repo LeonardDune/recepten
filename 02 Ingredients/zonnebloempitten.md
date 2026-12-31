@@ -12,6 +12,7 @@ aliases:
   - sunflower seeds
 foodex2: A015L
 engels: sunflower seed
+allergenen: []
 ---
 
 ## Beschrijving

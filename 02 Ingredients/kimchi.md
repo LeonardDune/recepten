@@ -9,6 +9,8 @@ origin:
 aliases:
   - eventueel kimchi
 foodex2: A0ETT
+allergenen: []
+allergenen_etiket: [schaaldieren, vis, soja]
 ---
 
 ## Beschrijving

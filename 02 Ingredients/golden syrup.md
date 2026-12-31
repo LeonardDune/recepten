@@ -11,6 +11,7 @@ aliases:
 engels: golden syrup
 winkelnaam: 
 foodex2: A033Z
+allergenen: []
 ---
 
 ## Beschrijving

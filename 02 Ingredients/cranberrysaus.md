@@ -11,6 +11,7 @@ aliases:
   - cranberry sauce
 foodex2: A046G
 engels: cranberry sauce
+allergenen: []
 ---
 
 ## Beschrijving

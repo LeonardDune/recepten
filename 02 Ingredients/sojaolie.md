@@ -10,6 +10,7 @@ aliases:
   - soya olie
   - soybean oil
 foodex2: A036X
+allergenen: [soja]
 ---
 
 ## Beschrijving

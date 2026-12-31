@@ -12,6 +12,8 @@ aliases:
   - pickles
 foodex2: A00JP
 engels: pickle
+allergenen: []
+allergenen_etiket: [mosterd, sulfiet]
 ---
 
 ## Beschrijving

@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A004V
 engels: bread
+allergenen: [gluten]
+allergenen_etiket: [ei, soja, melk, sesam]
 ---
 
 ## Beschrijving

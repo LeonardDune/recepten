@@ -10,6 +10,7 @@ aliases:
   - banga spice
   - banga spice mix
 foodex2: A042Y
+allergenen: []
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - sourdough
 foodex2: A004V
 engels: sourdough
+allergenen: [gluten]
 ---
 
 ## Beschrijving

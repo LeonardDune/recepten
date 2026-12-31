@@ -13,6 +13,8 @@ aliases:
   - "/12 fl oz chicken broth"
 foodex2: A041T
 engels: chicken broth
+allergenen: []
+allergenen_etiket: [gluten, selderij]
 ---
 
 ## Beschrijving

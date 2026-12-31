@@ -13,6 +13,8 @@ aliases:
   - home-made hoisin sauce
 foodex2: A0EZD
 engels: hoisin
+allergenen: [soja, sesam]
+allergenen_etiket: [gluten]
 ---
 
 ## Beschrijving

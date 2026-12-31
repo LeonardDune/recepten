@@ -11,6 +11,7 @@ aliases:
   - cod
 foodex2: A02BV
 engels: cod
+allergenen: [vis]
 ---
 
 ## Beschrijving

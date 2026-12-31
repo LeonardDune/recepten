@@ -26,6 +26,7 @@ aliases:
 winkelnaam: bosui
 foodex2: A00HH
 engels: scallion
+allergenen: []
 ---
 
 ## Beschrijving

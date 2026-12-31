@@ -26,6 +26,7 @@ aliases:
 winkelnaam: eieren
 foodex2: A031G
 engels: egg
+allergenen: [ei]
 ---
 
 ## Beschrijving

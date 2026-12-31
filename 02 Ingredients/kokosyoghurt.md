@@ -11,6 +11,8 @@ aliases:
   - coconut yogurt
 foodex2: A03TQ
 engels: coconut yogurt
+allergenen: []
+allergenen_etiket: [soja, noten]
 ---
 
 ## Beschrijving

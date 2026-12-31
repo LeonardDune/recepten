@@ -11,6 +11,7 @@ aliases:
   - fennel seed
 foodex2: A018G
 engels: fennel seed
+allergenen: []
 ---
 
 ## Beschrijving

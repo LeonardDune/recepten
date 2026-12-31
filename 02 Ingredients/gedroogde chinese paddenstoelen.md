@@ -12,6 +12,7 @@ aliases:
   - dried chinese mushrooms
 foodex2: A00TY
 engels: dried mushroom
+allergenen: []
 ---
 
 ## Beschrijving

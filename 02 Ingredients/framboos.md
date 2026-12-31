@@ -11,6 +11,7 @@ aliases:
   - raspberries
 foodex2: A01EP
 engels: raspberry
+allergenen: []
 ---
 
 ## Beschrijving

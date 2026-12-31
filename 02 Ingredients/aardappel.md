@@ -13,6 +13,7 @@ aliases:
   - potatoes
 foodex2: A00ZT
 engels: potato
+allergenen: []
 ---
 
 # Aardappel

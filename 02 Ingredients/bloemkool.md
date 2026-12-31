@@ -10,6 +10,7 @@ aliases:
   - cauliflower
 foodex2: A00FR
 engels: cauliflower
+allergenen: []
 ---
 
 ## Beschrijving

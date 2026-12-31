@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A01AZ
 engels: mixed beans
+allergenen: []
 ---
 
 ## Beschrijving

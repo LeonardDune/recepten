@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A024H
 engels: italian sausage
+allergenen: []
+allergenen_etiket: [gluten, soja, melk, selderij, mosterd, sulfiet]
 ---
 
 ## Beschrijving

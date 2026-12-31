@@ -10,6 +10,7 @@ aliases:
   - ground turkey
 foodex2: A04DJ
 engels: ground turkey
+allergenen: []
 ---
 
 ## Beschrijving

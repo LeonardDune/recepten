@@ -13,6 +13,7 @@ Obsidian vault voor een "Karpathy-style" Second Brain voor recepten en ingredië
 02 Ingredients/   ← atomische notes per ingrediënt
 04 Templates/     ← Obsidian core-template bestanden
 05 Kookbasis/     ← uitleg over technieken, zoals brood bakken
+06 Fotos/         ← eigen foto's bij recepten, geplaatst door de weekmenu-app
 _Setup/           ← importbestanden (Web Clipper JSON) en Receptfeeds.md
 00 Dashboard.md   ← Dataview overzicht
 ```
@@ -40,6 +41,9 @@ Elk recept in `01 Recipes/` heeft:
 | `time_total` | text | 35 min |
 | `time_estimated` | checkbox | true (alleen als `time_total` geschat is) |
 | `rating` | number | 5 |
+| `difficulty` | number | 1 makkelijk, 2 gemiddeld, 3 lastig. Leeg: de app schat het |
+| `drink` | text | "Koud pils". Leeg: de app stelt iets voor |
+| `image` | text | "06 Fotos/Naam 20261231.jpg" (eigen foto) of het adres van een foto |
 | `tried` | checkbox | false |
 | `tags` | multitext | recipe, cuisine/italiaans, course/hoofdgerecht |
 
@@ -77,7 +81,8 @@ Ingrediënten worden als `[[wikilinks]]` geschreven zodat ze linken naar notes i
 - `koop_als` en `koop_per`: wat er gekocht wordt als het uit iets anders komt (limoensap: `koop_als: limoen`, `koop_per: 2 el`). Leegmaken zet het uit.
 - **Beschrijving en bron:** elke notitie heeft bovenaan `## Beschrijving`, ook een nieuwe. Een of twee zinnen in eigen woorden: wat het is, waar het naar smaakt en waar je op let. Geen reclame, geen gezondheidsclaims, niets wat je niet zeker weet. Daaronder de regel `**Bron:** [FoodEx2 <code>, <officiële naam>](http://data.food.gov.uk/codes/foodtype/id/<code>)` en in de frontmatter `foodex2: <code>`. De weekmenu-app toont beide als je op het ingrediënt tikt.
 - FoodEx2 is de officiële voedselindeling van de EU (EFSA). Zoek de code op de Engelse naam: `grep -i "lemongrass" "_Setup/FoodEx2-codes.csv"`. Staat het ingrediënt er zelf niet in, neem dan de groep waar het onder valt en zet ` (bredere groep)` achter de link. Past er niets, laat de bronregel dan weg. Verzin nooit een code. Codes die niet in de lijst staan, hebben vaak geen pagina.
-- `python brain.py --beschrijving` laat zien welke notities nog geen beschrijving hebben.
+- **Allergenen**, ook bij elke nieuwe notitie: `allergenen: [soja]` zit er altijd in, `allergenen_etiket: [gluten]` kan erin zitten en hangt van het merk af. Geen allergenen: `allergenen: []`. Alleen deze veertien: gluten, schaaldieren, ei, vis, pinda, soja, melk, noten, selderij, mosterd, sesam, sulfiet, lupine, weekdieren. Bij twijfel in `allergenen_etiket`, nooit weglaten. Weet je het niet, laat `allergenen` dan leeg: de app meldt dan dat het niet is nagekeken. Pijnboompitten staan niet in de wettelijke notenlijst en staan daarom bij het etiket; kemirinoten en kenari tellen uit voorzorg als noten.
+- `python brain.py --beschrijving` laat zien welke notities nog geen beschrijving of allergenen hebben.
 - `geen_ingredient: true`: bakpapier en dergelijke. Komt niet op de boodschappenlijst.
 - `python brain.py --namen` laat nieuwe en dubbele namen zien, `--koppel` zet synoniemen om naar de hoofdnaam.
 
@@ -233,6 +238,8 @@ Per week worden twee notes aangemaakt in `03 Weekly Plans/`:
 
 ## Bestanden van de weekmenu-app
 
+- `difficulty`, `drink` en `image` zijn keuzes van Renzo in de app. Vul ze bij nieuwe recepten niet in en wijzig ze niet.
+- Een notitie die begint met `Gemaakt op 30 december 2026:` is zijn opmerking na het koken. Laat die letterlijk staan; de app zoekt op dat begin.
 - `_Setup/Weekmenu-instellingen.json` is een reservekopie uit de app. Niet met de hand wijzigen, de app overschrijft hem.
 - `**Restje:** rendang (2 porties)` onder een dag in een weekplan is een restje. Er horen geen boodschappen bij.
 

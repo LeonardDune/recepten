@@ -11,6 +11,7 @@ aliases:
   - pak choi
 foodex2: A00GJ
 engels: bok choy
+allergenen: []
 ---
 
 ## Beschrijving

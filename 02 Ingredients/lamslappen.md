@@ -10,6 +10,7 @@ aliases:
   - schape- of lamslappen
 foodex2: A01RH
 engels: lamb
+allergenen: []
 ---
 
 ## Beschrijving

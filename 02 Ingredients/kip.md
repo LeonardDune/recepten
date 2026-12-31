@@ -11,6 +11,7 @@ aliases:
   - store-bought rotisserie chicken
 foodex2: A01SP
 engels: chicken
+allergenen: []
 ---
 
 # Kip

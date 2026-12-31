@@ -14,6 +14,7 @@ aliases:
   - bone-in
 foodex2: A01SP
 engels: chicken thigh
+allergenen: []
 ---
 
 ## Beschrijving

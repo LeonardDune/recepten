@@ -10,6 +10,7 @@ aliases:
   - tahoe
   - tahu
 foodex2: A03TT
+allergenen: [soja]
 ---
 
 ## Beschrijving

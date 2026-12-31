@@ -12,6 +12,7 @@ aliases:
   - green pepper
 foodex2: A00JA
 engels: green bell pepper
+allergenen: []
 ---
 
 ## Beschrijving

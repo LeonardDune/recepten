@@ -13,6 +13,7 @@ aliases:
   - beets
 foodex2: A00QG
 engels: beet
+allergenen: []
 ---
 
 ## Beschrijving

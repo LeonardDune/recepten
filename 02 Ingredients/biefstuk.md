@@ -13,6 +13,7 @@ aliases:
   - steak
 foodex2: A01QV
 engels: steak
+allergenen: []
 ---
 
 ## Beschrijving

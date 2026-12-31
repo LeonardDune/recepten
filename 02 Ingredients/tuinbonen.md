@@ -11,6 +11,7 @@ aliases:
   - fava beans
 foodex2: A012A
 engels: fava bean
+allergenen: []
 ---
 
 ## Beschrijving

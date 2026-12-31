@@ -10,6 +10,8 @@ aliases:
   - gnocchi
 foodex2: A008D
 engels: gnocchi
+allergenen: [gluten]
+allergenen_etiket: [ei, melk]
 ---
 
 ## Beschrijving

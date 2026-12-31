@@ -10,6 +10,8 @@ aliases:
   - mustard
 foodex2: A044G
 engels: mustard
+allergenen: [mosterd]
+allergenen_etiket: [gluten, sulfiet]
 ---
 
 ## Beschrijving

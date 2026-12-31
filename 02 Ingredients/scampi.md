@@ -9,6 +9,8 @@ origin:
 aliases:
   - scampi's
 foodex2: A02FX
+allergenen: [schaaldieren]
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

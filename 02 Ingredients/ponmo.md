@@ -13,6 +13,7 @@ aliases:
   - runderhuid
 foodex2: A01ZM
 engels: cow skin
+allergenen: []
 ---
 
 ## Beschrijving

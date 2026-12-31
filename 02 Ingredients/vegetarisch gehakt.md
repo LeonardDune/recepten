@@ -10,6 +10,8 @@ aliases:
   - vegetarisch gehackt
 foodex2: A03TE
 engels: vegetarian ground
+allergenen: [soja]
+allergenen_etiket: [gluten, ei, melk, selderij, mosterd]
 ---
 
 ## Beschrijving

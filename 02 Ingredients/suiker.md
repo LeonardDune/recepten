@@ -20,6 +20,7 @@ aliases:
   - pinch of sugar
 foodex2: A032J
 engels: sugar
+allergenen: []
 ---
 
 ## Beschrijving

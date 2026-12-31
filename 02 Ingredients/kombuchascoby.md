@@ -10,6 +10,7 @@ aliases:
   - scoby
   - kombuchazwam
   - kombuchacultuur
+allergenen: []
 ---
 
 ## Beschrijving

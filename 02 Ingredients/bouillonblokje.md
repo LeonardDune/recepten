@@ -11,6 +11,8 @@ aliases:
   - bouillonpoeder
 foodex2: A0BZ7
 engels: bouillon cube
+allergenen: []
+allergenen_etiket: [gluten, soja, melk, selderij]
 ---
 
 # Bouillonblokje

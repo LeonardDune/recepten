@@ -12,6 +12,7 @@ aliases:
   - quail eggs
 foodex2: A031K
 engels: quail egg
+allergenen: [ei]
 ---
 
 ## Beschrijving

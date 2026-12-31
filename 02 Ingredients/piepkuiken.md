@@ -15,6 +15,7 @@ aliases:
 winkelnaam: 
 foodex2: A01SP
 engels: cornish hen
+allergenen: []
 ---
 
 ## Beschrijving

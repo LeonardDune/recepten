@@ -13,6 +13,7 @@ aliases:
   - tapioca starch
 foodex2: A011J
 engels: tapioca
+allergenen: []
 ---
 
 ## Beschrijving

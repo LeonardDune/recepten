@@ -11,6 +11,7 @@ aliases:
   - can coconut milk
 foodex2: A01BK
 engels: coconut milk
+allergenen: []
 ---
 
 ## Beschrijving

@@ -11,6 +11,7 @@ aliases:
   - chipotle pepper
 foodex2: A019K
 engels: chipotle
+allergenen: []
 ---
 
 ## Beschrijving

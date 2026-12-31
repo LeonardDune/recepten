@@ -10,6 +10,7 @@ aliases:
   - white cabbage
 foodex2: A00GC
 engels: cabbage
+allergenen: []
 ---
 
 ## Beschrijving

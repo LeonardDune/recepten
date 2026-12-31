@@ -11,6 +11,7 @@ aliases:
   - rosemary leaves
 foodex2: A00YF
 engels: rosemary
+allergenen: []
 ---
 
 ## Beschrijving

@@ -10,6 +10,7 @@ aliases:
   - kloewaknoten
   - keluak noten
   - keluak
+allergenen: []
 ---
 
 ## Beschrijving

@@ -10,6 +10,7 @@ aliases:
   - mexican oregano
 foodex2: A00XV
 engels: mexican oregano
+allergenen: []
 ---
 
 ## Beschrijving

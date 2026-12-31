@@ -10,6 +10,7 @@ aliases:
   - cassava flour
 foodex2: A00ZZ
 engels: cassava flour
+allergenen: []
 ---
 
 ## Beschrijving

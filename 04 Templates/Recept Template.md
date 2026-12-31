@@ -13,6 +13,8 @@ time_prep:
 time_cook: 
 time_total: 
 rating: 
+difficulty: 
+drink: 
 tried: false
 tags:
   - recipe

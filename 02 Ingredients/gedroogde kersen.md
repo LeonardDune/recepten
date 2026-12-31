@@ -12,6 +12,8 @@ aliases:
 winkelnaam: 
 foodex2: A01MA
 engels: dried cherry
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

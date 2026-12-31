@@ -13,6 +13,8 @@ aliases:
   - pruneaux
 foodex2: A01MB
 engels: prune
+allergenen: []
+allergenen_etiket: [sulfiet]
 ---
 
 ## Beschrijving

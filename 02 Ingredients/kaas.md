@@ -11,6 +11,7 @@ aliases:
   - cheese
 foodex2: A02QE
 engels: cheese
+allergenen: [melk]
 ---
 
 ## Beschrijving

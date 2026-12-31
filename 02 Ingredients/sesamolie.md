@@ -12,6 +12,7 @@ aliases:
   - toasted sesame oil
 foodex2: A037C
 engels: sesame oil
+allergenen: [sesam]
 ---
 
 ## Beschrijving

@@ -9,6 +9,8 @@ origin:
 aliases:
   - japanse noodles
 foodex2: A04LF
+allergenen: [gluten]
+allergenen_etiket: [ei]
 ---
 
 ## Beschrijving

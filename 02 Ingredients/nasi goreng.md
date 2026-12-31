@@ -7,6 +7,8 @@ season:
 smoke_point: 
 origin: 
 foodex2: A040Z
+allergenen: []
+allergenen_etiket: [gluten, schaaldieren, ei, soja]
 ---
 
 ## Beschrijving

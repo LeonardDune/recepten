@@ -9,6 +9,8 @@ origin:
 aliases:
   - gekookte ham
 foodex2: A022T
+allergenen: []
+allergenen_etiket: [soja, melk]
 ---
 
 ## Beschrijving

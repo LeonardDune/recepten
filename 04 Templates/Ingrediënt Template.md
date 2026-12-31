@@ -10,6 +10,8 @@ aliases:
 engels: 
 winkelnaam: 
 foodex2: 
+allergenen: 
+allergenen_etiket: 
 ---
 
 ## Beschrijving

@@ -13,6 +13,7 @@ aliases:
   - wholemeal flour
 foodex2: A004B
 engels: whole wheat flour
+allergenen: [gluten]
 ---
 
 ## Beschrijving

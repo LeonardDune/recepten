@@ -7,6 +7,8 @@ season:
 smoke_point: 
 origin: 
 foodex2: A025C
+allergenen: []
+allergenen_etiket: [melk]
 ---
 
 ## Beschrijving

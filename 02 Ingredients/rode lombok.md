@@ -11,6 +11,7 @@ aliases:
 winkelnaam: lombok
 foodex2: A00JB
 engels: red chili
+allergenen: []
 ---
 
 ## Beschrijving

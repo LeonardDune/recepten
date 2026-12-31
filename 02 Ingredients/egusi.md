@@ -11,6 +11,7 @@ aliases:
   - melon seed
   - gemalen meloenzaad
 foodex2: A0DBF
+allergenen: []
 ---
 
 ## Beschrijving

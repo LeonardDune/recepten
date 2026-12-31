@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 foodex2: A012S
 engels: white bean
+allergenen: []
 ---
 
 ## Beschrijving

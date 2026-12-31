@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A042Y
 engels: taco seasoning
+allergenen: []
+allergenen_etiket: [gluten, selderij]
 ---
 
 ## Beschrijving

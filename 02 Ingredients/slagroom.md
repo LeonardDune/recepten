@@ -15,6 +15,7 @@ aliases:
   - ongeslagen of geslagen room
 foodex2: A02ML
 engels: heavy cream
+allergenen: [melk]
 ---
 
 ## Beschrijving

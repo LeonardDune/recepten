@@ -15,6 +15,7 @@ aliases:
   - black fungus
 foodex2: A0DDQ
 engels: wood ear
+allergenen: []
 ---
 
 ## Beschrijving

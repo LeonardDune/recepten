@@ -12,6 +12,8 @@ aliases:
   - pittige zoete sojasaus
 foodex2: A044R
 engels: sweet soy sauce
+allergenen: [soja]
+allergenen_etiket: [gluten]
 ---
 
 ## Beschrijving

@@ -13,6 +13,8 @@ aliases:
   - spring roll wrappers
 foodex2: A008T
 engels: spring roll
+allergenen: [gluten]
+allergenen_etiket: [ei]
 ---
 
 ## Beschrijving

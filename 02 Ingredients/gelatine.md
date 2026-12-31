@@ -12,6 +12,8 @@ aliases:
   - gelatin
 foodex2: A0F5E
 engels: gelatin
+allergenen: []
+allergenen_etiket: [vis]
 ---
 
 ## Beschrijving

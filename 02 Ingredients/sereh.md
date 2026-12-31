@@ -14,6 +14,7 @@ aliases:
 winkelnaam: citroengras
 foodex2: A00XR
 engels: lemongrass
+allergenen: []
 ---
 
 # Sereh

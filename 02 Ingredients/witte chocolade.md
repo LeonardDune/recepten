@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A034P
 engels: white chocolate
+allergenen: [melk]
+allergenen_etiket: [pinda, soja, noten]
 ---
 
 ## Beschrijving
