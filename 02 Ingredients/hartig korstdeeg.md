@@ -6,8 +6,7 @@ category:
 season: 
 smoke_point: 
 origin: 
-aliases:
-  - korstdeeg (hartig)
+aliases: 
 foodex2: A008Y
 engels: pie crust
 ---

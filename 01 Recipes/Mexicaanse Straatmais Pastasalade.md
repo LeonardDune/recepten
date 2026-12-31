@@ -40,7 +40,7 @@ status: processed
 > Deze Mexicaanse straatmais pastasalade is romig en fris-zuur, met alle smaken van Mexicaanse elote, maar dan in een snelle en makkelijke pastasalade. Geroosterde maïs, mayonaise, crema, limoensap, cotija kaas en pasta komen samen in slechts 30 minuten.
 
 ## Ingrediënten
-- 450 g [[ditalini pasta]] (of een andere vorm, zoals schelpjes, elleboogmacaroni of vlinderdas)
+- 450 g [[ditalini|ditalini pasta]] (of een andere vorm, zoals schelpjes, elleboogmacaroni of vlinderdas)
 - 2 eetlepels ongezouten [[boter]]
 - 400 g [[maïs]], vers (ongeveer 4 middelgrote kolven), uit blik of diepvries
 - 4 eetlepels [[limoensap]] (ongeveer 2 limoenen)
