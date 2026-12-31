@@ -10,6 +10,7 @@ aliases:
   - "maïstortilla's"
   - corn tortillas
   - corn tortilla
+winkelnaam: maïstortillawraps
 foodex2: A006V
 engels: corn tortilla
 ---

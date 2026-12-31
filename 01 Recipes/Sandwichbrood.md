@@ -37,7 +37,7 @@ tags:
 - 7,5 g [[zout]]
 - 8 g [[instantgist]]
 - 30 g [[olijfolie]]
-- snufje fijngemalen vitamine C, naar keuze
+- snufje fijngemalen [[vitamine c|vitamine C]], naar keuze
 
 ## Bereiding
 

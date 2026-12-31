@@ -8,6 +8,7 @@ smoke_point:
 origin: 
 aliases:
   - udon noodles
+winkelnaam: udon noedels
 foodex2: A04LF
 engels: udon
 ---

@@ -34,7 +34,7 @@ tags:
 - 3 teentjes [[knoflook]]
 - 25 g [[zout]] zonder toevoegingen, 1½ el
 - 1 tl gedroogde [[dille]] of augurkenkruiden
-- ¼ tl calciumchloride, naar keuze
+- ¼ tl [[calciumchloride]], naar keuze
 - [[water]], tot de augurken onderstaan
 
 ## Bereiding
