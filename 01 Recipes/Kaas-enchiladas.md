@@ -59,5 +59,6 @@ tags:
 
 - Gebruik pure gemalen chili. In gewoon chilipoeder uit de supermarkt zitten vaak ook andere specerijen en zout. Mild, middelheet of heet mag allemaal, maar chipotle kan bitter worden.
 - Vegetarisch: neem groentebouillon in plaats van runderbouillon.
+- Beetje simpel. Mag wat meer aangekleed voor een volwaardige maaltijd.
 
 <!-- verwerkt -->
