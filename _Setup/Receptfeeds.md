@@ -172,8 +172,8 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | Zure augurken | europees | https://revolutionfermentation.com/en/blogs/fermented-vegetables/how-to-make-crunchy-pickles/ | Knapperige zure augurken |
 | Ingelegde citroenen | marokkaans | https://revolutionfermentation.com/en/blogs/fermented-vegetables/preserved-lemons-recipe/ | Ingelegde citroenen |
 | Gemberkombucha | europees | https://revolutionfermentation.com/en/blogs/kombucha/ginger-kombucha-recipe/ | Gemberkombucha |
-| Moussaka | grieks | https://miakouppa.com/moussaka/ | open |
-| Mapo tofu | chinees | https://www.chinasichuanfood.com/mapo-tofu-recipe/ | open |
+| Moussaka | grieks | https://miakouppa.com/moussaka/ | Moussaka |
+| Mapo tofu | chinees | https://www.chinasichuanfood.com/mapo-tofu-recipe/ | Mapo tofu |
 | Lahmacun | turks | https://ozlemsturkishtable.com/2013/11/lahmacun-turkish-thin-pizza-with-ground-lamb-topping/ | open |
 | Spaghetti alla carbonara | italiaans | https://www.the-pasta-project.com/spaghetti-alla-carbonara/ | open |
 | Kip yassa | senegalees | https://www.africanbites.com/yassa-chickenpoulet-au-yassa/ | open |
@@ -230,3 +230,5 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | 2026-12-27 | https://www.themediterraneandish.com/healthy-air-fryer-recipes/ | verzamelartikel |
 | 2026-12-29 | https://www.weekendbakery.com/posts/sugar-plum-sourdough/ | dubbel van Zuurdesembrood met pruimen, kersen en kaneel (Engelse versie) |
 | 2026-12-29 | https://www.saveur.com/travel/best-hotels-2026/ | artikel zonder recept |
+| 2026-12-31 | https://italianfoodforever.com/2026/12/light-healthy-italian/ | artikel zonder recept |
+| 2026-12-31 | https://www.saveur.com/events/twelve-american-cocktails-book-party-recap/ | artikel zonder recept |

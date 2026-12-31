@@ -6,6 +6,9 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - nacho's
+  - nachochips
 foodex2: A00FD
 engels: tortilla chips
 ---
