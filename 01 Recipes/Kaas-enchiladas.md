@@ -13,8 +13,8 @@ servings: 4
 time_prep: 
 time_cook: 
 time_total: 60 min
-rating: 
-tried: false
+rating: 3
+tried: true
 tags:
   - recipe
   - cuisine/mexicaans
