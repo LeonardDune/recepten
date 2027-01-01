@@ -250,6 +250,7 @@ Per week worden twee notes aangemaakt in `03 Weekly Plans/`:
 
 - `difficulty`, `drink` en `image` zijn keuzes van Renzo in de app. Vul ze bij nieuwe recepten niet in en wijzig ze niet.
 - Een notitie die begint met `Gemaakt op 30 december 2026:` is zijn opmerking na het koken. Laat die letterlijk staan; de app zoekt op dat begin.
+- De cijfers per keuken in `03 Weekly Plans/_Voorkeuren.md` zijn ook in de app te wijzigen (Voorkeuren, Altijd). De app past alleen het cijfer aan of zet er een keuken bij.
 - In de boodschappenlijst staat achter een regel onder "Nog in huis?" soms `, moet op` of `, gekocht in week 53`. Dat schrijft de app; laat het staan.
 - `_Setup/Weekmenu-instellingen.json` is een reservekopie uit de app. Niet met de hand wijzigen, de app overschrijft hem.
 - `**Restje:** rendang (2 porties)` onder een dag in een weekplan is een restje. Er horen geen boodschappen bij.
