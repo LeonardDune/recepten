@@ -13,6 +13,10 @@ app: weekmenu
 
 ---
 
+**Zelf toegevoegd**
+
+- [ ] brinta
+
 **Groente, fruit en kruiden**
 
 - [ ] [[avocado]] (½)
