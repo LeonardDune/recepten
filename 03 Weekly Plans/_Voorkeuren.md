@@ -19,9 +19,10 @@ Geef per keuken aan hoe vaak je die per maand wilt eten (0 = nooit, 1 = zelden, 
 | mediterraan     | 3              |                                 |
 | internationaal  | 2              |                                 |
 | amerikaans      | 2              |                                 |
-| spaans          | 2              |                                 |
+| spaans          | 4              |                                 |
 | indiaas         | 2              |                                 |
-| mexicaans       | 2              |                                 |
+| mexicaans       | 4              |                                 |
+| marokkaans      | 4              |                                 |
 | overig          | 1              |                                 |
 
 ### Afwisseling
