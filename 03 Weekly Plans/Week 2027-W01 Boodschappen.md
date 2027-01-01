@@ -16,6 +16,7 @@ app: weekmenu
 **Zelf toegevoegd**
 
 - [ ] brinta
+- [ ] curry ketchup
 - [ ] earl grey
 - [ ] theezakjes gemengd
 
@@ -83,11 +84,13 @@ app: weekmenu
 - [ ] [[groentebouillon]] (360 ml)
 - [ ] [[hoisinsaus]] (3 el)
 - [ ] [[kippenbouillon]] (115 ml)
+- [ ] [[mayonaise]]
 - [ ] [[mirin]] (3 tl)
 - [ ] [[pico de gallo]]
 - [ ] [[sesamolie]] (1½ tl + ½ el)
 - [ ] [[sriracha]]
 - [ ] [[tomatenblokjes]] (1½ blikken)
+- [ ] [[tomatenketchup]]
 - [ ] [[vissaus]] (3 tl + 25 g)
 - [ ] [[zwarte bonen]] (200 g)
 
