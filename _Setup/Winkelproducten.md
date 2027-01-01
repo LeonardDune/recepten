@@ -52,6 +52,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | maanzaad | Picnic | Maanzaad | 54 gram | s1002216 | voorgesteld |
 | maïstortilla | Picnic | Maïstortillawraps medium | 8 stuks | s1066419 | zelf gekozen |
 | marsala | Picnic | Kipfilet halal | 100 gram | s1184140 | voorgesteld |
+| mayonaise | Picnic | Zaanse mayonaise | 750 ml | s1008236 | zelf gekozen |
 | mexicaanse oregano | Picnic | Oregano | 11 gram | s1006698 | voorgesteld |
 | mirin | Picnic | Mirin rijstwijn | 150 ml | s1123032 | voorgesteld |
 | mozzarella | Picnic | Mozzarella di bufala | 150 gram | s1014623 | zelf gekozen |
