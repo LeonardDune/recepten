@@ -1,4 +1,9 @@
 {
+ "eigen:altijd": {
+  "pers": 3,
+  "verras": "elke",
+  "dagen": {}
+ },
  "eigen:dagen": {
   "0": "keuken:chinese",
   "2": "vis",
