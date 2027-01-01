@@ -3,7 +3,8 @@
 Leest de tabel "## Basisrecepten gezocht" in _Setup/Receptfeeds.md:
   onderdeel | zoekwoorden, met ; ertussen | sites op volgorde, of een link | status
 Alleen rijen met status "open" doen mee. Per rij gaat het de sites in de gegeven volgorde af en
-stopt bij de eerste site met een passend recept. De sites komen uit de tabel "## Zoeken".
+stopt bij de eerste site met een passend recept. De sites komen uit de tabel "## Zoeken". Een domein
+(pisangsusu.com) mag ook: dan zoekt het via de zoekfunctie van WordPress, als robots.txt dat toelaat.
 Resultaat: _Setup/Binnengekomen/basis-<onderdeel>.json met hoogstens twee pagina's. Zonder treffer
 staat er `gevonden: []` in, met per site wat er gebeurde.
 """
@@ -12,8 +13,9 @@ import re
 import time
 import unicodedata
 from urllib.parse import quote, urlsplit
+from urllib.robotparser import RobotFileParser
 
-from feeds_ophalen import FEEDS, UIT, bekend, haal, lees_pagina, sleutel, tabel
+from feeds_ophalen import AGENT, FEEDS, UIT, bekend, haal, lees_pagina, sleutel, tabel
 
 MAX_PAGINAS, MAX_LIJSTEN = 2, 12
 lijsten = {}
@@ -56,6 +58,17 @@ def zoek(site, vraag):
     return sorted(raak, key=lambda x: len(woorden(re.sub(r"<[^>]*>|&#?\w+;", " ", x[0]))))
 
 
+def domein(naam):
+    adres = f"https://{naam}/wp-json/wp/v2/search?search={{q}}&per_page=10&subtype=any&_fields=title,url"
+    if naam not in lijsten:
+        r = RobotFileParser()
+        r.parse(haal(f"https://{naam}/robots.txt")[0].splitlines())
+        lijsten[naam] = r.can_fetch(AGENT, adres.replace("{q}", "x"))
+    if not lijsten[naam]:
+        raise ValueError("robots.txt staat zoeken niet toe")
+    return [naam, "zoek", adres]
+
+
 def main():
     UIT.mkdir(exist_ok=True)
     md = FEEDS.read_text("utf-8")
@@ -73,13 +86,13 @@ def main():
             try:
                 if naam.startswith("http"):
                     links = [("", naam)]
-                elif naam not in sites:
+                elif naam not in sites and "." not in naam:
                     verslag.append(f"{naam}: staat niet in de tabel Zoeken")
                     continue
                 else:
                     links = []
                     for v in vragen.split(";"):
-                        links += [x for x in zoek(sites[naam], v.strip()) if x not in links]
+                        links += [x for x in zoek(sites.get(naam) or domein(naam), v.strip()) if x not in links]
                         time.sleep(1)
                         if links:
                             break

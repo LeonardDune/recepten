@@ -97,50 +97,51 @@ Onderdelen waarvoor nog een eigen recept nodig is. `_Setup/basis_ophalen.py` zoe
 | crema | mexican crema;crema | Isabel Eats, Muy Bueno, Pati Jinich | open |
 | chipotlepepers in adobosaus | chipotles in adobo;chipotle adobo;adobo sauce | Isabel Eats, Pati Jinich, Muy Bueno | open |
 | tacokruiden | taco seasoning | Immaculate Bites, Isabel Eats | open |
-| cajunkruiden | cajun seasoning | Immaculate Bites | open |
+| cajunkruiden | cajun spice;cajun | Immaculate Bites, www.chilipeppermadness.com | open |
 | creoolse kruiden | creole seasoning | Immaculate Bites | open |
 | italiaanse kruiden | italian seasoning | Immaculate Bites, The Mediterranean Dish | open |
-| banga-kruiden | banga spice;banga | My Active Kitchen, Chef Lola's Kitchen | open |
-| pepper soup-kruiden | pepper soup spice | My Active Kitchen, Chef Lola's Kitchen, Immaculate Bites | open |
-| garam masala | garam masala | Immaculate Bites, The Mediterranean Dish | open |
+| banga-kruiden | banga spice;banga | sisijemimah.com, www.allnigerianrecipes.com | open |
+| pepper soup-kruiden | pepper soup spice;pepper soup | www.myactivekitchen.com, sisijemimah.com, www.allnigerianrecipes.com | open |
+| garam masala | garam masala | pisangsusu.com, www.indianhealthyrecipes.com | open |
 | ras el hanout | ras el hanout | Taste of Maroc | open |
-| 5-kruidenpoeder | five spice powder;five spice | China Sichuan Food | open |
+| 5-kruidenpoeder | kruidenpoeder;five spice;5-spices | pisangsusu.com, China Sichuan Food | open |
 | chili-limoen kruidenmix | chili lime seasoning;tajin | Isabel Eats, Muy Bueno | open |
-| pesto | basil pesto;pesto | Italian Food Forever, The Pasta Project | open |
+| pesto | pesto genovese;basil pesto;pesto | Italian Food Forever, The Pasta Project, The Mediterranean Dish | open |
 | mayonaise | mayonaise | Dagelijkse Kost, Spain on a Fork | open |
 | harissa | harissa | Taste of Maroc, The Mediterranean Dish | open |
 | chili-olie | chili oil | China Sichuan Food | open |
-| rode thaise currypasta | red curry paste | Smitten Kitchen, Immaculate Bites | open |
+| rode thaise currypasta | red curry paste | hot-thai-kitchen.com, www.recipetineats.com | open |
 | dulce de leche | dulce de leche | Laylita's Recipes | open |
 | kippenbouillon | kippenbouillon;chicken stock;chicken broth | Dagelijkse Kost, Smitten Kitchen, Immaculate Bites | open |
 | groentebouillon | groentebouillon;vegetable broth;vegetable stock | Dagelijkse Kost, The Mediterranean Dish, Smitten Kitchen | open |
 | runderbouillon | beef broth;beef stock;runderbouillon | My Active Kitchen, Immaculate Bites, Dagelijkse Kost | open |
 | visbouillon | visbouillon;visfumet;fish stock | Dagelijkse Kost, The Mediterranean Dish, Immaculate Bites | open |
 | garnalenbouillon | shrimp stock | Saveur, Immaculate Bites | open |
-| smen | smen | Taste of Maroc | open |
+| smen | preserved butter;fermented butter;butter | Taste of Maroc | open |
 | ghee | ghee | The Mediterranean Dish, Immaculate Bites | open |
 | gezouten eidooiers | salted duck egg;salted egg | China Sichuan Food | open |
-| warqa | warqa | Taste of Maroc | open |
+| warqa | warka;brick pastry;pastry | Taste of Maroc | open |
 | msemen | msemen | Taste of Maroc | open |
-| rotibrood | roti | Immaculate Bites | open |
-| naan | naan | The Mediterranean Dish, Immaculate Bites | open |
+| rotibrood | roti | pisangsusu.com, Immaculate Bites | open |
+| naan | naan | www.indianhealthyrecipes.com, www.recipetineats.com | open |
 | flatbread | flatbread | The Mediterranean Dish, Ozlem's Turkish Table | open |
 | hamburgerbroodjes | hamburgerbroodjes;hamburger buns;burger buns | Rutger Bakt, Dagelijkse Kost, Immaculate Bites | open |
 | hotdogbroodjes | hotdogbroodjes;hot dog buns | Rutger Bakt, Immaculate Bites | open |
-| melomakarona | melomakarona | Mia Kouppa | open |
+| melomakarona | melomakarona | https://miakouppa.com/melomakarona-%ce%bc%ce%b5%ce%bb%ce%bf%ce%bc%ce%b1%ce%ba%ce%ac%cf%81%ce%bf%ce%bd%ce%b1/ | open |
 | ingelegde rode uien | pickled red onions | Isabel Eats, Muy Bueno | open |
 | ingelegde mosterdgroente | pickled mustard | China Sichuan Food | open |
 | knoflookboter | garlic butter | Immaculate Bites | open |
-| hot honey | hot honey | Smitten Kitchen, Immaculate Bites, The Mediterranean Dish | open |
-| lasagnevellen | fresh egg pasta;egg pasta dough;homemade pasta | The Pasta Project, The Mediterranean Dish | open |
-| achiotepasta | achiote paste | Pati Jinich, Muy Bueno | open |
+| hot honey | hot honey | www.chilipeppermadness.com, www.loveandlemons.com | open |
+| lasagnevellen | fresh egg pasta | https://www.the-pasta-project.com/homemade-tagliatelle-pasta-recipe/ | open |
+| achiotepasta | achiote paste;recado rojo | www.mexicoinmykitchen.com, www.chilipeppermadness.com | open |
 | cranberrysaus | cranberry sauce | Immaculate Bites, Smitten Kitchen | open |
 | aardappelkroketten | aardappelkroketten;kroketten | Dagelijkse Kost | open |
 | zoete aardappelfriet | sweet potato fries | Immaculate Bites, The Mediterranean Dish | open |
-| dashi | dashi | Smitten Kitchen, Saveur | open |
+| dashi | dashi | pisangsusu.com, www.justonecookbook.com | open |
 | lange vinger | lange vingers;savoiardi;ladyfingers | Rutger Bakt, Italian Food Forever | open |
 | ricotta | homemade ricotta;ricotta | Italian Food Forever, The Mediterranean Dish | open |
 | balsamico crème | balsamic glaze;balsamic reduction | The Mediterranean Dish, Italian Food Forever | open |
+| gebakken uitjes | bawang goreng;gebakken uitjes;fried shallots | pisangsusu.com, hot-thai-kitchen.com | open |
 
 ## Klassiekers
 
