@@ -17,6 +17,7 @@ app: weekmenu
 
 - [ ] brinta
 - [ ] earl grey
+- [ ] theezakjes gemengd
 
 **Groente, fruit en kruiden**
 
