@@ -88,6 +88,7 @@ app: weekmenu
 **Dranken**
 
 - [ ] [[marsala]] (150 ml)
+- [ ] spa rood (3 flessen)
 
 **Specerijen**
 
