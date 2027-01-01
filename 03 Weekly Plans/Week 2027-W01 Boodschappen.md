@@ -7,7 +7,7 @@ app: weekmenu
 # Boodschappen Week 1 (4 jan t/m 10 jan)
 
 *Weekplan: [[Week 2027-W01]]*  
-*Recepten: [[Sambal Goreng Kool]], [[Orak Arik – Vegetables with minced Meat]], [[Cha Soba Noodles with Shrimps]], [[Buffelmelk Mozzarella & Burrata Pizza]], [[Kip Marsala]], [[Korean Beef Tacos and Quick Kimchi]], [[Enchilada Ovenschotel]]*
+*Recepten: [[Sambal Goreng Kool]], [[Orak Arik – Vegetables with minced Meat]], [[Cha Soba Noodles with Shrimps]], [[Buffelmelk Mozzarella & Burrata Pizza]], [[Kip Marsala]], [[Korean Beef Tacos and Quick Kimchi]], [[Enchilada Ovenschotel]], [[Bananenbrood recept]]*
 
 *Hoeveelheden voor 3 personen; maandag 3.*
 
@@ -16,6 +16,7 @@ app: weekmenu
 **Groente, fruit en kruiden**
 
 - [ ] [[avocado]] (½)
+- [ ] [[banaan]] (4)
 - [ ] [[basilicum]] (4½ el)
 - [ ] [[champignon]] (375 g)
 - [ ] [[chilipeper]]
@@ -49,19 +50,22 @@ app: weekmenu
 - [ ] [[boter]] (18¾ g)
 - [ ] [[burrata]] (1½)
 - [ ] [[cheddar]] (360 ml)
-- [ ] [[ei]] (1½)
+- [ ] [[ei]] (4½)
 - [ ] [[mozzarella]] (720 ml)
 - [ ] [[slagroom]] (115 ml)
 - [ ] [[zure room]] (70 g)
 
 **Pasta, granen, bakken**
 
+- [ ] [[amandelmeel]] (80 g)
 - [ ] [[bloem]] (3¾ el)
 - [ ] [[bruine basterdsuiker]] (1 el)
+- [ ] [[dadel]] (3)
 - [ ] [[javaanse suiker]] (¾ tl)
 - [ ] [[maïstortilla]] (13¼)
 - [ ] [[pizzadeeg]] (3)
 - [ ] [[sobanoedels]] (¾ pak)
+- [ ] [[speltbloem]] (160 g)
 
 **Blik, pot, fles**
 
@@ -90,9 +94,11 @@ app: weekmenu
 
 **Specerijen**
 
+- [ ] [[bakpoeder]] (½ zakje)
 - [ ] [[chilipoeder]] (1½ el)
 - [ ] [[chilivlokken]] (3½ g)
 - [ ] [[djinten]] (½ tl)
+- [ ] [[kaneel]]
 - [ ] [[knoflookpoeder]] (½ tl)
 - [ ] [[laos]] (¾ tl)
 - [ ] [[oregano]] (¾ tl)
