@@ -11,8 +11,8 @@ servings: 1
 time_prep: 150 min
 time_cook: 38 min
 time_total: 190 min
-rating: 
-tried: false
+rating: 3
+tried: true
 tags:
   - recipe
   - cuisine/nederlands
