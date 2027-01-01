@@ -1,0 +1,343 @@
+{
+ "soort": "basis",
+ "onderdeel": "lasagnevellen",
+ "link": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/",
+ "gevonden": [
+  {
+   "site": "The Pasta Project",
+   "titel": "Homemade Fagottini Pasta Recipe",
+   "link": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/",
+   "recept": [
+    {
+     "name": "Homemade Fagottini Pasta 2 Ways.",
+     "recipeYield": [
+      "6"
+     ],
+     "prepTime": "PT60M",
+     "cookTime": "PT10M",
+     "totalTime": "PT100M",
+     "recipeIngredient": [
+      "7 oz Italian &#39;00&#39; soft wheat flour (200g) (or all purpose flour)",
+      "3.5 oz durum wheat semolina flour (100g) (or just soft wheat flour)",
+      "3 large eggs",
+      "1 pinch salt",
+      "tepid water (if required)",
+      "7oz fresh ricotta (200g) (well drained)",
+      "1.5oz gorgonzola dolce (sweet) (40g)",
+      "1.5oz Parmigiano Reggiano or grana (40g) (freshly grated.)",
+      "1.5oz Pecorino Romano (40g) (freshly grated)",
+      "1 large egg",
+      "salt and pepper (to season)",
+      "7oz cooked fresh or frozen spinach (200g) (well drained and squeezed to remove liquid.)",
+      "7oz ground pork leg (200g)",
+      "7oz ground veal shoulder (200g)",
+      "1 onion (peeled and finely chopped)",
+      "1-2 carrots (finely chopped)",
+      "1-2 celery stalks (finely chopped)",
+      "1 sprig fresh rosemary (chopped)",
+      "1 bay leaf",
+      "2.5 floz white wine (half a standard serving)",
+      "1 large egg",
+      "1.8oz Parmigiano Reggiano or grana (50g) (grated)",
+      "salt and pepper (to taste)",
+      "1 pinch nutmeg (freshly grated)",
+      "2-4oz unsalted butter",
+      "6-8 fresh sage leaves",
+      "6 cups beef or chicken broth (1.5lts) (homemade or store bought. )"
+     ],
+     "recipeInstructions": [
+      {
+       "@type": "HowToSection",
+       "name": "Make the pasta dough.",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Sift the two flours into a bowl, add salt and mix together. Create a well in the centre. Crack the eggs into the well and beat them lightly with a fork. Gradually incorporate the flour into the eggs until a rough dough forms.",
+         "name": "Sift the two flours into a bowl, add salt and mix together. Create a well in the centre. Crack the eggs into the well and beat them lightly with a fork. Gradually incorporate the flour into the eggs until a rough dough forms.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-0-0"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "If the dough seems too dry, add a little water, one tablespoon at a time, until it comes together. Transfer the dough to a floured surface and knead it for about 5-10 minutes until it becomes smooth and elastic.",
+         "name": "If the dough seems too dry, add a little water, one tablespoon at a time, until it comes together. Transfer the dough to a floured surface and knead it for about 5-10 minutes until it becomes smooth and elastic.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-0-1"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Roll the dough into a ball and wrap it in plastic wrap (clingfilm) and let it rest for at least 30 minutes.",
+         "name": "Roll the dough into a ball and wrap it in plastic wrap (clingfilm) and let it rest for at least 30 minutes.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-0-2"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "Make the four cheese filling.",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Put the filling ingredients into a bowl and mash and mix until you have a thick creamy consistency.",
+         "name": "Put the filling ingredients into a bowl and mash and mix until you have a thick creamy consistency.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-1-0"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "or make the meat and spinach filling.",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Wash and finely chop the carrot and celery. Peel and finely chop the onion. Wash the spinach. Chop the rosemary.",
+         "name": "Wash and finely chop the carrot and celery. Peel and finely chop the onion. Wash the spinach. Chop the rosemary.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-2-0"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Sauté the onion, carrot and celery in olive oil until soft. Add the ground meat and let it brown.",
+         "name": "Sauté the onion, carrot and celery in olive oil until soft. Add the ground meat and let it brown.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-2-1"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Add the rosemary and bay leaf to the meat with the wine. Simmer until the liquid has almost evaporated.",
+         "name": "Add the rosemary and bay leaf to the meat with the wine. Simmer until the liquid has almost evaporated.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-2-2"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "While the meat is cooking, wilt the wet spinach in a pan. Drain really well. I like to squeeze it in a tea towel to remove all the water. Then chop roughly.",
+         "name": "While the meat is cooking, wilt the wet spinach in a pan. Drain really well. I like to squeeze it in a tea towel to remove all the water. Then chop roughly.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-2-3"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Allow the meat and spinach to cool. Then put them in a large bowl. Add nutmeg and an egg. Purée using an immersion blender.",
+         "name": "Allow the meat and spinach to cool. Then put them in a large bowl. Add nutmeg and an egg. Purée using an immersion blender.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-2-4"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Add grated Parmigiano to the filling and mix in well.",
+         "name": "Add grated Parmigiano to the filling and mix in well.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-2-5"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "Roll out the dough",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Cut about ¼ off the dough ball and rewrap the rest to stop it drying out. Press the dough piece flat using your hand or a rolling pin. Roll it out into a thin sheet using either a pasta machine or continue with the rolling pin.",
+         "name": "Cut about ¼ off the dough ball and rewrap the rest to stop it drying out. Press the dough piece flat using your hand or a rolling pin. Roll it out into a thin sheet using either a pasta machine or continue with the rolling pin.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-3-0"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "If using a machine, make sure that you pass it through on the widest setting 2-3 times (folding it into thirds between passes) before passing it though the narrower settings.The pasta needs to be thin enough that you can just about see your fingers through it.",
+         "name": "If using a machine, make sure that you pass it through on the widest setting 2-3 times (folding it into thirds between passes) before passing it though the narrower settings.The pasta needs to be thin enough that you can just about see your fingers through it.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-3-1"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "Make your fagottini pasta.",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Using a straight-edged pasta cutting wheel or square cookie/ravioli cutter, cut each dough sheet into squares of approximately 4-5cm (1.5-2”).",
+         "name": "Using a straight-edged pasta cutting wheel or square cookie/ravioli cutter, cut each dough sheet into squares of approximately 4-5cm (1.5-2”).",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-4-0"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "To fill, use either a piping bag with medium round tip, or teaspoon. Add a small grapesized amount of filling into the centre of every square.",
+         "name": "To fill, use either a piping bag with medium round tip, or teaspoon. Add a small grapesized amount of filling into the centre of every square.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-4-1"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "For each pasta square, bring opposite corners together in the centre, above the filling. First two corners and then the other two and then press and seal the edges together where they meet.",
+         "name": "For each pasta square, bring opposite corners together in the centre, above the filling. First two corners and then the other two and then press and seal the edges together where they meet.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-4-2"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Transfer the ready fagottini  to a baking paper lined tray dusted with semolina flour. Repeat with the rest of the dough.",
+         "name": "Transfer the ready fagottini  to a baking paper lined tray dusted with semolina flour. Repeat with the rest of the dough.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-4-3"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "Cook and serve your homemade fagottini.",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "You can serve both types of fagottini with melted butter and sage or in broth. The broth can be homemade,or store bought. I like to use a homemade beef broth with the meat filled fagottini and a chicken or vegetable broth with the four cheese fagottini.",
+         "name": "You can serve both types of fagottini with melted butter and sage or in broth. The broth can be homemade,or store bought. I like to use a homemade beef broth with the meat filled fagottini and a chicken or vegetable broth with the four cheese fagottini.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-5-0"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Boil the pasta in boling salted water until they rise to the surface. After 1-2 minutes remove from the water using a slotted spoon and add to a pan with melted butter and crispy sage or add to simmering broth.",
+         "name": "Boil the pasta in boling salted water until they rise to the surface. After 1-2 minutes remove from the water using a slotted spoon and add to a pan with melted butter and crispy sage or add to simmering broth.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-5-1"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "You may need to cook the pasta in batches depending on how many you made or need. Crowding too many fagottini in the pot will delay cooking and make the pasta more likely to get damaged. You can also cook fagottini in the broth.",
+         "name": "You may need to cook the pasta in batches depending on how many you made or need. Crowding too many fagottini in the pot will delay cooking and make the pasta more likely to get damaged. You can also cook fagottini in the broth.",
+         "url": "https://www.the-pasta-project.com/homemade-fagottini-pasta-recipe/#wprm-recipe-18195-step-5-2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tekst": "Homemade Fagottini Pasta Recipe (Stuffed Pasta Bundles)\nSkip to primary navigation\nSkip to main content\nSkip to primary sidebar\nPublished: Jun 5, 2023 by Jacqui\nHomemade Fagottini Pasta Recipe\nFollowShare ♥\nJump to Recipe\nPrint Recipe\nFagottini pasta, sometimes called sacchetti or saccottini, is a stunning type of Italian tortellini that adds a touch of elegance to any meal. This fresh egg pasta can be made with lots of delicious fillings and served in all kinds of ways. Here, you’ll find two traditional methods to fill and serve your own homemade fagottini, with four cheeses or with meat and spinach!\nWhat is fagottini pasta?\nFagottini pasta is a type of Italian filled egg pasta that is characterized by its small, purse-like shape. The word ‘fagottini’ translates to ‘little bundles’ or ‘little packages’ in Italian. It comes from the old French ‘fagot’ and Italian ‘fagotto’ both originally used to mean a bundle of sticks, not anything derogatory!\nThe pasta dough is usually made with durum wheat flour and soft wheat flour, eggs, and water. Once ready, it is rolled out into thin sheets. The sheets are then cut into small squares or circles, which are used to enclose a filling by folding and sealing them to create a pouch like shape.\nSome Italians also refer to fagottini as saccottini. However, in general, the latter are made with pasta circles and look more like sacks as the name suggests. In the same vein, saccottini are also sometimes called fagottini.\nIn addition, fagottini is also the Italian name for small sweet and savoury hand pies of shortcrust or puff pastry.\nThe filling for these pasta bundles.\nFagottini pasta filling can vary but often includes ingredients like cheese, vegetables, meat, or a combination of these. Some popular fillings include ricotta cheese, spinach, mushrooms, prosciutto, or a mix of different cheeses.\nIngredients for fagottini with a four cheese filling.\nI made my fagottini with two different fillings and served it two different ways. Actually, I should say 'we' because my Sicilian husband helped a lot!\nThe first filling was with meat and spinach. I used the same filling for my homemade agnolotti recipe. We served this fagottini in broth. The second filling was with four cheeses, and we ate this pasta with melted butter and crispy sage. Both types of fagottini were outstandingly delicious.\nHow to make fagottini pasta.\nMaking this pasta involves a few steps, including preparing the pasta dough, creating the filling, assembling the fagottini, preparing the sauce (if needed) and cooking the pasta.\nMeat and spinach filling for fagottini\nSome fillings require a bit of time to make, like the meat and spinach one I used for some of my fagottini. This type of filling is best prepared first, before making the pasta dough. You can see step by step photos of making this filling in my agnolotti recipe.\nOther fillings, like the four cheese one I used in the rest of my fagottini, don’t take long and you can make it whilst the pasta dough rests.\nHow to make the pasta dough.\nIn a mixing bowl, combine the two flours and salt. Create a well in the centre. Crack the eggs into the well and beat them lightly with a fork. Gradually incorporate the flour into the eggs until a dough forms.\nIf the dough seems too dry, add a little water, one tablespoon at a time, until it comes together. Transfer the dough to a floured surface and knead it for about 5-10 minutes until it becomes smooth and elastic.\nRoll the dough into a ball and wrap it in plastic wrap (clingfilm) and let it rest for at least 30 minutes.\nHow to roll out the dough\nDivide the rested dough into quarters. Take one quarter and flatten it with your hands. Roll the dough out into thin sheets. Aim for a thickness of about 1/16 inch (1.5 mm).\nI used my pasta machine to roll the dough out. But, you can also use a rolling pin.\nAssemble your homemade fagottini.\nCut the rolled dough into small squares, roughly 1.5-2 inches in size (4-5cm). You can also use a square ravioli cutter to do this. Place a small amount of your chosen filling (about a teaspoon) in the centre of each square. You can use a teaspoon or a piping bag.\nFold the dough over the filling to create a triangle by joining two opposite corners of the pasta square and then press the top of the triangle to seal it.\nNext, take the remaining two opposite corners of the pasta and bring them together, pressing to seal them to the top of the triangle.\nThen press the edges together where they meet firmly to seal the fagottini, to form a little bundle shape, ensuring there are no air pockets.\nCook the fagottini.\nLike most types of ravioli, homemade fagottini is typically boiled in salted water until al dente. This means the pasta has a firm and slightly chewy texture.\nYou can also cook these pasta bundles in broth and then serve them with the broth as I did with my meat and spinach filled fagottini. Or, once boiled in salted water, you can add the pasta to the sauce in a pan to coat it, or plate it and pour the sauce over it.\nFour cheese fagottini in pan with melted butter and sage.\nWhat to do with leftovers.\nLike most homemade filled pasta, cooked fagottini can be kept in the fridge in a sealed container for 2-3 days. Uncooked filled pasta tends to get soggy in the fridge if left more than a day, so I usually freeze it and cook from frozen.\nTo freeze for later, place the fagottini on a baking sheet lined with parchment paper and freeze until solid. Once frozen, transfer the pasta to a freezer-safe container or bag.\nWhen you're ready to enjoy them, cook the frozen filled pasta in boiling water according to the original instructions, adding a few extra minutes to the cooking time.\nPin for later.\nWays to use leftover filled pasta.\n1 To change things up a bit, you can serve your leftover fagottini with a different sauce.\n2 Add the leftover pasta bundles to a pot of simmering soup broth. You can use a vegetable, chicken, or tomato-based broth depending on your preference.\nLet the pasta cook in the soup until it becomes tender (if frozen it will take longer). This is a quick and comforting way to enjoy your leftover fagottini.\n3 Bake the leftover pasta. Layer the leftover cooked fagotttini pasta in a baking dish with tomato sauce, grated or shredded cheese, and any additional toppings you desire. Bake in the oven at 375°F (190°C) until the cheese is melted and bubbly. This creates a flavourful and comforting casserole dish.\nLet me know what you think.\nWhether you make your homemade fagottini with the four-cheese filling or the meat and spinach filling, I’m sure you’ll love this elegant and delicate pasta. This is a beautiful pasta that will really impress family, friends or other guests.\nIf you make this recipe I’d love to hear how it turns out and if you liked it. Please leave a comment here on the blog or on The Pasta Project Facebook page. Looking forward to hearing from you.\nBuon appetito!\nHomemade Fagottini Pasta 2 Ways.\nJacqui\nFagottini pasta, sometimes called sacchetti or saccottini, is a stunning type of Italian tortellini that adds a touch of elegance to any meal. Here you’ll learn how to make homemade fagottini and two traditional methods to fill and serve it, with four cheeses in butter and sage or with meat and spinach in broth!\n5 from 48 votes\nPrint Recipe\nSave Recipe Saved!\nPin Recipe\nPrep Time 1 hour hr\nCook Time 10 minutes mins\nResting time for dough. 30 minutes mins\nTotal Time 1 hour hr 40 minutes mins\nCourse Homemade Pasta, Main Course, Soup\nCuisine Italian, Mediterranean, Northern Italy\nServings 6\nCalories 433 kcal\nEquipment\n1 Pasta machine (optional)\n1 Rolling pin\n1 Large pot to cook pasta\n2 Large bowls to make dough and filling.\nRavioli stamp\nFood processor\nWant perfect ravioli every time? See it →\nRoll pasta like an Italian nonna? See it →\n🎄 More Italian Christmas pasta →\nIngredients\n1x2x3x\nTo make the pasta dough\n7 oz Italian '00' soft wheat flour (200g) or all purpose flour\n3.5 oz durum wheat semolina flour (100g) or just soft wheat flour\n3 large eggs\n1 pinch salt\ntepid water if required\nFor the four cheese filling\n7oz fresh ricotta (200g) well drained\n1.5oz gorgonzola dolce (sweet) (40g)\n1.5oz Parmigiano Reggiano or grana (40g) freshly grated.\n1.5oz Pecorino Romano (40g) freshly grated\n1 large egg\nsalt and pepper to season\nFor the meat and spinach filling.\n7oz cooked fresh or frozen spinach (200g) well drained and squeezed to remove liquid.\n7oz ground pork leg (200g)\n7oz ground veal shoulder (200g)\n1 onion peeled and finely chopped\n1-2 carrots finely chopped\n1-2 celery stalks finely chopped\n1 sprig fresh rosemary chopped\n1 bay leaf\n2.5 floz white wine (half a standard serving)\n1 large egg\n1.8oz Parmigiano Reggiano or grana (50g) grated\nsalt and pepper to taste\n1 pinch nutmeg freshly grated\nTo serve the fagottini pasta with butter and sage\n2-4oz unsalted butter\n6-8 fresh sage leaves\nTo serve in broth\n6 cups beef or chicken broth (1.5lts) homemade or store bought.\nInstructions\nMake the pasta dough.\nSift the two flours into a bowl, add salt and mix together. Create a well in the centre. Crack the eggs into the well and beat them lightly with a fork. Gradually incorporate the flour into the eggs until a rough dough forms.\nIf the dough seems too dry, add a little water, one tablespoon at a time, until it comes together. Transfer the dough to a floured surface and knead it for about 5-10 minutes until it becomes smooth and elastic.\nRoll the dough into a ball and wrap it in plastic wrap (clingfilm) and let it rest for at least 30 minutes.\nMake the four cheese filling.\nPut the filling ingredients into a bowl and mash and mix until you have a thick creamy consistency.\nor make the meat and spinach filling.\nWash and finely chop the carrot and celery. Peel and finely chop the onion. Wash the spinach. Chop the rosemary.\nSauté the onion, carrot and celery in olive oil until soft. Add the ground meat and let it brown.\nAdd the rosemary and bay leaf to the meat with the wine. Simmer until the liquid has almost evaporated.\nWhile the meat is cooking, wilt the wet spinach in a pan. Drain really well. I like to squeeze it in a tea towel to remove all the water. Then chop roughly.\nAllow the meat and spinach to cool. Then put them in a large bowl. Add nutmeg and an egg. Purée using an immersion blender.\nAdd grated Parmigiano to the filling and mix in well.\nRoll out the dough\nCut about ¼ off the dough ball and rewrap the rest to stop it drying out. Press the dough piece flat using your hand or a rolling pin. Roll it out into a thin sheet using either a pasta machine or continue with the rolling pin.\nIf using a machine, make sure that you pass it through on the widest setting 2-3 times (folding it into thirds between passes) before passing it though the narrower settings.The pasta needs to be thin enough that you can just about see your fingers through it.\nMake your fagottini pasta.\nUsing a straight-edged pasta cutting wheel or square cookie/ravioli cutter, cut each dough sheet into squares of approximately 4-5cm (1.5-2”).\nTo fill, use either a piping bag with medium round tip, or teaspoon. Add a small grapesized amount of filling into the centre of every square.\nFor each pasta square, bring opposite corners together in the centre, above the filling. First two corners and then the other two and then press and seal the edges together where they meet.\nTransfer the ready fagottini to a baking paper lined tray dusted with semolina flour. Repeat with the rest of the dough.\nCook and serve your homemade fagottini.\nYou can serve both types of fagottini with melted butter and sage or in broth. The broth can be homemade,or store bought. I like to use a homemade beef broth with the meat filled fagottini and a chicken or vegetable broth with the four cheese fagottini.\nBoil the pasta in boling salted water until they rise to the surface. After 1-2 minutes remove from the water using a slotted spoon and add to a pan with melted butter and crispy sage or add to simmering broth.\nYou may need to cook the pasta in batches depending on how many you made or need. Crowding too many fagottini in the pot will delay cooking and make the pasta more likely to get damaged. You can also cook fagottini in the broth.\nCook ModePrevent your screen from going dark\nNotes\nCooked fagottini can be kept in the fridge in a sealed container for 2-3 days. Uncooked filled pasta tends to get soggy in the fridge if left more than a day, so I usually freeze it and cook from frozen.\nTo freeze for later, place the fagottini on a baking sheet lined with parchment paper and freeze until solid. Once frozen, transfer to a freezer-safe container or bag. When you're ready to enjoy them, cook the frozen pasta in boiling water according to the original instructions, adding a few extra minutes to the cooking time.\nFor ideas on how to use leftovers see the main text.\nNutrition\nServing: 1 serving of four cheese fagottini with sage butterCalories: 433kcalCarbohydrates: 39gProtein: 20gFat: 21gSaturated Fat: 12gPolyunsaturated Fat: 1gMonounsaturated Fat: 6gTrans Fat: 0.3gCholesterol: 179mgSodium: 364mgPotassium: 180mgFiber: 2gSugar: 0.5gVitamin A: 702IUCalcium: 294mgIron: 3mg\nKeyword fagottini, filled pasta, ravioli, saccottini, sachetti\nTried this recipe?Let us know how it was!\nLoved this recipe? Follow for more, or share it with a friend.\nFollowShare ♥\nMake It Tonight · Jacqui’s PicksMake Fresh Pasta At HomeItalian Pasta Board & Rolling Pin · Ships Worldwide From Bologna★ 4.8 Excellent on Trustpilot · 880+ reviewsOrder Now\nAffiliate Links\nMore homemade filled pasta to enjoy!\nHomemade cannelloni (manicotti) from Abruzzo.\nTortellini with ham and peas.\nPansotti with walnut sauce.\nSardinian ricotta ravioli with lemon and saffron.\nHomemade agnolotti del plin.\nFagottini Pasta with Eggplant and Mozzarella in a Cherry Tomato Sauce.\nTortellini alla Panna.\nIf you are interested in learning how to make homemade pasta and different types of gnocchi, check out my shop page for some great video online courses from my friends in Rome! Nothing beats learning to make pasta from Italians! Plus while you’re there why not order a copy of my autumn/winter pasta recipes cookbook!?\nMore recipes you'll love\nOrecchiette Pasta with Nduja and Eggplant (easy & spicy)\nLasagna bianca with mushrooms and burrata\nMaking Sardinian culurgiones: potato and mint ravioli\nBaked semolina gnocchi with ham and bechamel sauce recipe\nReader Interactions\nComments\n5 from 48 votes (35 ratings without comment)\nTell us what you think Cancel reply\nswathi iyer says\nFebruary 04, 2024 at 1:32 am\n★★★★★\nHomemade fagottini pasta looks delicious meal. I am going to try this.\nReply\nDawn Abalos says\nFebruary 01, 2024 at 9:25 am\n★★★★★\nThe unique filling added a burst of deliciousness to every bite, making it a perfect choice for a special meal or pasta enthusiast. I highly recommend trying this recipe for a memorable pasta-making journey!\nReply\nAndréa says\nJanuary 31, 2024 at 7:41 pm\n★★★★★\nThese homemade fagottini pasta was so delicious. The rich filling was spot on. The pot was empty after dinner and the whole family loved it.\nReply\nGloria says\nJanuary 31, 2024 at 5:40 pm\n★★★★★\nI love the shape of this pasta. Homemade is always so delicious. I know this will impress the family for dinner.\nReply\nHayley Dhanecha says\nJune 12, 2023 at 8:58 am\n★★★★★\nAlways love pasta for my lunch, made over the weekend with the help from my family, loved it.\nReply\nErin says\nJune 12, 2023 at 5:43 am\n★★★★★\nI made this for a special occasion and we all loved it! I used the 4-cheese filling. Will definitely make again soon!\nReply\nVeronika says\nJune 12, 2023 at 3:51 am\n★★★★★\nThese are so cute! They really do look like little packages or envelopes! This is my first time hearing about Fagottini pasta but I love any pasta you can stuff so I can't wait to give them a try.\nReply\nLoreto and Nicoletta says\nJune 12, 2023 at 3:39 am\n★★★★★\nThese fagottini look absolutely divine. Love that you did them two fillings and broth and brown butter sage!. making me so hungry. To tell you the truth, We love them in the broth, so so good. This is the perfect Sunday lunch dish!\nReply\nClaire says\nJune 11, 2023 at 7:50 pm\n★★★★★\nThis fagottini pasta sounds so delicious and I love that you made it two ways. We'll definitely be giving this a try this week!\nReply\nValentina Ottah says\nJune 10, 2023 at 4:32 pm\n★★★★★\nI’m such a huge fan of pasta and will def be trying out this recipe. Thanks for sharing!\nReply\nJenny says\nJune 10, 2023 at 9:44 am\n★★★★★\nThis Fagottini pasta recipe is beautiful and versatile. It’s lovely flavors are matched by its visual appeal. Can’t wait to make it!\nReply\nTammy says\nJune 07, 2023 at 9:41 pm\nHow delicious! Homemade pasta is such a fun and comforting project. I love the varieties of fillings both sound so wonderful!\nReply\nBernice says\nJune 06, 2023 at 12:15 am\n★★★★★\nWhat a fun project for the two to cook together. I took a page from your book and asked my husband to choose a filling. We made this together on the weekend and thought the four cheese filling was super delicious!\nReply\nMarta says\nJune 05, 2023 at 11:43 pm\n★★★★★\nI made the meat and spinach-filled fagottini pasta and got the kids in the kitchen to help. It was so much fun and a huge hit with the entire family!\nReply\nPrimary Sidebar\nBuon giorno and welcome to my pasta project! My name is Jacqui. I’m originally a Londoner but in 2003 life’s journey brought me to the beautiful Veneto region of Italy where…\nMore about me →\nFEATURED IN\nFOLLOW ME\nFacebook\nInstagram\nPinterest\nVISIT MY SHOP\nIn my weekly newsletters, I write about my life in Italy, Italian places, traditions and culture, as well as other foods not just pasta! As a Pasta Project subscriber you'll also get a FREE recipe e-book series! Plus links to the latest recipes and posts.\nSo, sign up now and get the first recipe e-books to download!\n\\n\\n\nRate This Recipe\nRecipe Ratings without Comment\nSomething went wrong. Please try again.",
+   "ingekort": false
+  },
+  {
+   "site": "The Pasta Project",
+   "titel": "Homemade Maltagliati Sausage Pasta Recipe.",
+   "link": "https://www.the-pasta-project.com/homemade-maltagliati-sausage-pasta-recipe/",
+   "recept": [
+    {
+     "name": "Homemade Maltagliati Sausage Pasta Recipe",
+     "recipeYield": [
+      "6"
+     ],
+     "prepTime": "PT45M",
+     "cookTime": "PT60M",
+     "totalTime": "PT135M",
+     "recipeIngredient": [
+      "200 g Italian &#39;00&#39; soft wheat flour (7oz) (or all purpose flour)",
+      "100 g fine corn flour (3.5oz)",
+      "warm water (as required)",
+      "1 pinch salt",
+      "4 Italian pork sausages (remove casing from 2 Chop other 2 into chunks.)",
+      "3-5 pork short ribs (cut into small pieces)",
+      "250 g cooked or canned borlotti beans (or pinto beans)",
+      "1 onion",
+      "2 carrots",
+      "2 celery stalks",
+      "1/2 glass white wine",
+      "400 g tomato passata (purée) or pulp (14oz)",
+      "120 ml meat broth (0.5 cup) (chicken or beef)",
+      "salt (for pasta and to taste)",
+      "freshly ground black pepper. (to taste)",
+      "fresh parsley (optional)",
+      "grated pecorino or Parmigiano (optional)",
+      "3 tbsp extra virgin olive oil. (plus to serve)"
+     ],
+     "recipeInstructions": [
+      {
+       "@type": "HowToSection",
+       "name": "Make the maltagliati pasta",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "In a bowl, mix the two types of flour and then create a well in the middle and add warm water a little at a time whilst mixing the flour and water together with your hands until you have the start of a dough which comes away from the sides of the bowl.",
+         "name": "In a bowl, mix the two types of flour and then create a well in the middle and add warm water a little at a time whilst mixing the flour and water together with your hands until you have the start of a dough which comes away from the sides of the bowl.",
+         "url": "https://www.the-pasta-project.com/homemade-maltagliati-sausage-pasta-recipe/#wprm-recipe-13279-step-0-0"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Turn the dough out onto a dusted pastry board and knead until it’s quite soft and pliable, but not sticky. If it’s too wet, add more flour. Roll the dough into a ball and wrap it in cling film (plastic wrap) and let it rest for at least 30 minutes.",
+         "name": "Turn the dough out onto a dusted pastry board and knead until it’s quite soft and pliable, but not sticky. If it’s too wet, add more flour. Roll the dough into a ball and wrap it in cling film (plastic wrap) and let it rest for at least 30 minutes.",
+         "url": "https://www.the-pasta-project.com/homemade-maltagliati-sausage-pasta-recipe/#wprm-recipe-13279-step-0-1"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Cut ¼ of the dough off (reseal the rest in cling film), press the dough piece down on the pastry board and then roll it out until it’s about as thick as a euro coin (2-3mm). You don’t need to be exact. It’s just important that your maltagliati pasta pieces are more or less the same thickness.",
+         "name": "Cut ¼ of the dough off (reseal the rest in cling film), press the dough piece down on the pastry board and then roll it out until it’s about as thick as a euro coin (2-3mm). You don’t need to be exact. It’s just important that your maltagliati pasta pieces are more or less the same thickness.",
+         "url": "https://www.the-pasta-project.com/homemade-maltagliati-sausage-pasta-recipe/#wprm-recipe-13279-step-0-2"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Cut the dough sheet diagonally into strips of about 2/3 cm wide and then into rhombuses (diamonds). Place the ready maltagliati on a well floured tea towel or piece of baking paper until ready to cook. Repeat with the rest of the dough.",
+         "name": "Cut the dough sheet diagonally into strips of about 2/3 cm wide and then into rhombuses (diamonds). Place the ready maltagliati on a well floured tea towel or piece of baking paper until ready to cook. Repeat with the rest of the dough.",
+         "url": "https://www.the-pasta-project.com/homemade-maltagliati-sausage-pasta-recipe/#wprm-recipe-13279-step-0-3"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "Make the sausage and bean sauce. Prepare the ingredients",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "If you are using dried beans, these need to be soaked in salted water overnight and then boiled in fresh water for about 45 minutes.",
+         "name": "If you are using dried beans, these need to be soaked in salted water overnight and then boiled in fresh water for about 45 minutes.",
+         "url": "https://www.the-pasta-project.com/homemade-maltagliati-sausage-pasta-recipe/#wprm-recipe-13279-step-1-0"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Wash the celery and carrots and chop them finely. Peel the onion and chop finely too. Remove the casing from 2 sausages and cut or break the sausage meat into small pieces. Cut the short ribs into smaller pieces.",
+         "name": "Wash the celery and carrots and chop them finely. Peel the onion and chop finely too. Remove the casing from 2 sausages and cut or break the sausage meat into small pieces. Cut the short ribs into smaller pieces.",
+         "url": "https://www.the-pasta-project.com/homemade-maltagliati-sausage-pasta-recipe/#wprm-recipe-13279-step-1-1"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "Cook the meat sauce",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Sautée the onion, carrot and celery in olive oil over a medium heat until they start to soften. Add the sausage meat and brown it slightly. Then add the short ribs and sausage chunks and brown those as well.",
+         "name": "Sautée the onion, carrot and celery in olive oil over a medium heat until they start to soften. Add the sausage meat and brown it slightly. Then add the short ribs and sausage chunks and brown those as well.",
+         "url": "https://www.the-pasta-project.com/homemade-maltagliati-sausage-pasta-recipe/#wprm-recipe-13279-step-2-0"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Add the white wine and allow the alcohol to evaporate. Pour in the passata and broth. Mix everything together well and simmer over a low heat partially covered for about 30 minutes.",
+         "name": "Add the white wine and allow the alcohol to evaporate. Pour in the passata and broth. Mix everything together well and simmer over a low heat partially covered for about 30 minutes.",
+         "url": "https://www.the-pasta-project.com/homemade-maltagliati-sausage-pasta-recipe/#wprm-recipe-13279-step-2-1"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Add the cooked or canned beans to the meat sauce. Stir them in and continue to simmer the sauce for another 15 minutes. Season with salt and black better according to taste.",
+         "name": "Add the cooked or canned beans to the meat sauce. Stir them in and continue to simmer the sauce for another 15 minutes. Season with salt and black better according to taste.",
+         "url": "https://www.the-pasta-project.com/homemade-maltagliati-sausage-pasta-recipe/#wprm-recipe-13279-step-2-2"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "Cook the pasta and serve",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Bring a pot of salted water to a boil and then add a dash of olive oil to prevent the pasta sticking together. Cook the maltagliati in the boiling water until they rise to the surface (3-4 mins). Wait for about half a minute and then remove them with a slotted spoon and add to the sauce. You may need to cook the pasta in batches. Test taste before straining all the pasta.",
+         "name": "Bring a pot of salted water to a boil and then add a dash of olive oil to prevent the pasta sticking together. Cook the maltagliati in the boiling water until they rise to the surface (3-4 mins). Wait for about half a minute and then remove them with a slotted spoon and add to the sauce. You may need to cook the pasta in batches. Test taste before straining all the pasta.",
+         "url": "https://www.the-pasta-project.com/homemade-maltagliati-sausage-pasta-recipe/#wprm-recipe-13279-step-3-0"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Mix the pasta and sauce gently together and serve with a sprinkling of olive oil and some chopped parsley and grated pecorino or parmigiano if required.",
+         "name": "Mix the pasta and sauce gently together and serve with a sprinkling of olive oil and some chopped parsley and grated pecorino or parmigiano if required.",
+         "url": "https://www.the-pasta-project.com/homemade-maltagliati-sausage-pasta-recipe/#wprm-recipe-13279-step-3-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tekst": "Homemade Maltagliati Sausage Pasta Recipe (Easy & Rustic)\nSkip to primary navigation\nSkip to main content\nSkip to primary sidebar\nPublished: Aug 21, 2022 by Jacqui\nHomemade Maltagliati Sausage Pasta Recipe.\nFollowShare ♥\nJump to Recipe\nPrint Recipe\nThis hearty homemade maltagliati recipe comes from the Central Italian region of Marche. There, the rhomboid shaped maltagliati in this traditional dish are known as cresc'tajat in the local dialect. This corn and wheat flour pasta is very easy to make, and the rustic sauce has sausages, pork ribs, beans, and tomatoes. A filling one plate sausage pasta meal typical of the Italian cucina povera, meaning peasant kitchen.\nWhat is maltagliati pasta?\nThe word ‘maltagliati’ means badly cut. Nowadays, it’s used as an umbrella term for differently shaped short flat noodles. Originally, these flat pasta pieces started as a way to use up leftover dough after making other types of pasta.These leftover dough cuts were mostly used in soups and broths. In English speaking countries, homemade maltagliati are similar to what they call ‘pasta rags’.\nIn some Italian regions, the local name for flat pasta pieces made from leftover dough is simply maltagliati. In Emilia-Romagna, this pasta is considered a traditional agrifood product (P.A.T.). There, they traditionally use soft wheat egg pasta dough remains after making tagliatelle or ravioli.\nIn other regions, they use different names for pasta made with leftover dough. They cut it into various shapes and the dough can also be semolina flour and water or have other types of flour in it. For example, in the Valtellina, in Lombardy, they make small homemade maltagliati from leftover buckwheat flour pizzoccheri dough. They call it ‘pizzoccherini’. You can read more about ‘badly cut’ pasta in my maltagliati post.\nMaking the pasta Step 1 Sift the wheat and cornflour into a bowl\nWhat is cresc’tajat?\nAlso called crestaiate or cristaiate, cresc 'tajat is a traditional peasant pasta from Marche, particularly the province of Pesaro Urbino. Originally, made with polenta, this type of freshly made pasta was invented as a way to use up leftover cooked polenta.\nMaking the pasta Step 2 Mix the flours together with some warm water using your hands until you have the start of a dough.\nIn the past, they mixed cold polenta with soft wheat flour and water or eggs and then rolled it out into a circular dough sheet similar to a local flatbread called ‘la crescia’, hence the name cresc’ tajat. The word tajat comes from the Italian tagliate, meaning cut.\nMaking the pasta Step 3 Turn the dough out onto a pastry board and knead until soft and pliable. Roll into a ball and allow to rest.\nNowadays, most recipes I’ve found for homemade cresc’tajat call for corn flour rather than leftover cooked polenta. However, there are also some cooks who cook the polenta specifically to make pasta with it. I used corn flour this time. But, I’d like to try this type of maltagliati in the original way too.\nMaking the pasta step 4. Roll out ¼ of the dough into a sheet. Then cut it diagonally into strips.\nYou can check out the video from Pasta Grannies below to see how to make cresc’tajat with polenta. The sauce in the video is similar to the recipe below but includes pork fat and pig skin. I used pork ribs and more sausage instead.\nMaking the pasta Step 5 Cut the strips into diamonds (rhombuses)\nLa cucina povera.\nAs I mentioned above, this recipe is typical of what Italians call la cucina povera or peasant kitchen. These are dishes which originated in the homes of Italy’s peasant and rural populations of the past. The 2 main characteristics of these recipes is that firstly, home cooks mostly made them from their own produce and livestock or ingredients that they foraged or could barter for or buy locally when in season.\nMaking the pasta Step 6 Place your ready maltagliati on a floured tray or baking paper while you make the sauce.\nSecondly, the Italian peasant kitchen is based on the principle of not wasting anything. This concept, born out of poverty, ensured that nothing was thrown away. The use of leftover cooked polenta in the original recipe for this maltagliati pasta is a great example of how necessity really was the mother of invention in the kitchens of the poor.\nMaking the sausage and bean sauce. Step 1 Gather your ingredients.\n‘Del maiale non si butta via niente.’\nThe inclusion of pork fat and pig skin in the preparation of the sausage and bean sauce on the Pasta Grannies video is another example of not throwing anything away. In fact, there’s an Italian proverb ‘del maiale non si butta via niente’, meaning nothing is thrown away from the pig.\nFamilies who were fortunate enough to have a pig or pigs usually slaughtered them in the autumn and then used every part of the pig to make lard, salami, sausages, ham etc to see them through the winter.\nStep 2 Prepare the sausage and bean sauce ingredients\nI imagine that the abundance of wonderful Italian salumi originated from this tradition. However, nowadays it’s not so common to use some pork cuts or pieces, especially fat. That’s probably why most recipes I found for this homemade maltagliati sausage pasta don’t call for pig skin or lard.\nHow to make cresc’ tajat (homemade maltagliati from Marche).\nLike all types of maltagliati, cresc’tajat is easy to make. Of course, you can make the dough in a stand mixer and roll the sheets out using a pasta machine, but neither are really necessary.\nStep 3 Sauté the onions, carrots and celery in olive oil until soft.\nI like to mix the flours and water together in a bowl and once I have the start of a dough, I turn it out onto a floured pastry board and knead until it’s quite smooth and elastic. I use this method for many types of pasta. Then after allowing the dough to ‘rest’, you can roll it out a piece at a time just using a rolling pin. Maltalgliati dough doesn’t need to be super thin.\nStep 4 Add the sausage meat to the veggies and cook until slightly browned.\nFinally, I use a pastry cutter to cut the dough into strips and then diamonds (rhombi). You can leave the ready maltagliati pasta on a dusted tea towel or piece of baking paper while you cook the sausage and bean sauce. You can also freeze it or let it dry on a pasta drying tray. I often use the trays from my food dehydrator, which I use to dry tomatoes from our garden!\nStep 5 Add the sausage pieces and short ribs. Brown them slightly too. Then add white wine.\nMaking the sausage and bean sauce.\nThis is a hearty rustic sauce that together with pasta is filling enough to serve as a one plate meal. You first need to finely chop the onion, celery and carrots for your soffritto (mirepoix). Then remove the sausage meat from the casing of 2 sausages and cut or break it into small pieces. Cut the other 2 sausages into chunks.\nI used short baby back ribs but cut the longer ones in half. You can also make this sauce without pork ribs and use pancetta instead.\nStep 6 When the alcohol has evaporated, pour in the tomato passata (purée) and meat broth. Mix and simmer for 30 minutes.\nThe beans.\nThe traditional beans for this maltagliati recipe are dried borlotti beans (cranberry beans). These need to be soaked overnight and then drained and cooked in boiling water for about 45 minutes. Of course, it’s possible to use canned beans. If you can’t find borlotti beans, substitute with pinto beans or red kidney beans.\nStep 7 Finally add the cooked or canned beans and cook the sauce for another 15 minutes.\nMake the sauce.\nOnce the ingredients are ready, sauté the onions, carrots and celery in olive oil until they start to soften. Then add the sausage meat (without casing) and brown it. Next add the ribs and sausage pieces and brown them too. When the meat has taken on some colour add the white wine and let the alcohol evaporate.\nStep 8 Finish by adding salt and pepper to taste.\nThe next step is to pour in your tomato passata and a little meat broth. Mix everything together and simmer for about 30 minutes. Season with salt and pepper, then add the cooked or canned beans. If you have cooked the beans yourself, you can add some of the cooking liquid. Canned beans are best drained and rinsed in a colander first.\nStep 9 Cook the maltagliati according to the instructions in the recipe card below. Drain the pasta, mix it carefully with the sausage and bean sauce and serve immediately.\nFinally, let the beans and sauce simmer for another 15 minutes. While the sauce is simmering you can put the water on to boil for the pasta. Of course, you can make the sauce in advance and then just heat it through when ready to serve.\nFinish and serve.\nHomemade maltagliati doesn’t take long to cook but cooking times will depend on the thickness of your pasta. Add the pasta pieces to a pot of boiling salted water and once they rise to the surface, wait for half a minute then drain and add the pasta to the sauce.\nMix everything together carefully and serve immediately with a sprinkling of extra virgin olive oil, chopped fresh parsley and, if required some grated pecorino or Parmigiano. You can keep leftovers sealed in the fridge for a day or two and reheat in the microwave. The pasta will be softer as it absorbs the sauce, but still really delicious.\nIf you make this recipe I’d love to hear how it turns out and if you liked it. Please leave a comment here on the blog or on The Pasta Project Facebook page. Looking forward to hearing from you.\nBuon appetito!\nHomemade Maltagliati Sausage Pasta Recipe\nJacqui\nThis corn and wheat flour maltagliati pasta from Marche in Central Italy is very easy to make, and the rustic sauce has sausages, pork ribs, beans, and tomatoes. Together they make a filling and hearty dish that's a perfect one plate family meal.\n5 from 49 votes\nPrint Recipe\nSave Recipe Saved!\nPin Recipe\nPrep Time 45 minutes mins\nCook Time 1 hour hr\nResting time for pasta dough 30 minutes mins\nTotal Time 2 hours hrs 15 minutes mins\nCourse Homemade Pasta, Main Course\nCuisine Central Italy, Italian, Le Marche, Marche, Mediterranean\nServings 6\nCalories 692 kcal\nEquipment\nWooden pasta board\nExtra large pot\nCheese grater\nWooden rolling pin (mattarello)\nRoll pasta like an Italian nonna? See it →\nWant dough that won’t slip? See it →\nIngredients\n1x2x3x\nFor maltagliati (cresc'tajat)\n200 g Italian '00' soft wheat flour (7oz) or all purpose flour\n100 g fine corn flour (3.5oz)\nwarm water as required\n1 pinch salt\nFor sausage and bean ragu\n4 Italian pork sausages remove casing from 2 Chop other 2 into chunks.\n3-5 pork short ribs cut into small pieces\n250 g cooked or canned borlotti beans or pinto beans\n1 onion\n2 carrots\n2 celery stalks\n½ glass white wine\n400 g tomato passata (purée) or pulp (14oz)\n120 ml meat broth (0.5 cup) chicken or beef\nsalt for pasta and to taste\nfreshly ground black pepper. to taste\nfresh parsley optional\ngrated pecorino or Parmigiano optional\n3 tablespoon extra virgin olive oil. plus to serve\nInstructions\nMake the maltagliati pasta\nIn a bowl, mix the two types of flour and then create a well in the middle and add warm water a little at a time whilst mixing the flour and water together with your hands until you have the start of a dough which comes away from the sides of the bowl.\nTurn the dough out onto a dusted pastry board and knead until it’s quite soft and pliable, but not sticky. If it’s too wet, add more flour. Roll the dough into a ball and wrap it in cling film (plastic wrap) and let it rest for at least 30 minutes.\nCut ¼ of the dough off (reseal the rest in cling film), press the dough piece down on the pastry board and then roll it out until it’s about as thick as a euro coin (2-3mm). You don’t need to be exact. It’s just important that your maltagliati pasta pieces are more or less the same thickness.\nCut the dough sheet diagonally into strips of about ⅔ cm wide and then into rhombuses (diamonds). Place the ready maltagliati on a well floured tea towel or piece of baking paper until ready to cook. Repeat with the rest of the dough.\nMake the sausage and bean sauce. Prepare the ingredients\nIf you are using dried beans, these need to be soaked in salted water overnight and then boiled in fresh water for about 45 minutes.\nWash the celery and carrots and chop them finely. Peel the onion and chop finely too. Remove the casing from 2 sausages and cut or break the sausage meat into small pieces. Cut the short ribs into smaller pieces.\nCook the meat sauce\nSautée the onion, carrot and celery in olive oil over a medium heat until they start to soften. Add the sausage meat and brown it slightly. Then add the short ribs and sausage chunks and brown those as well.\nAdd the white wine and allow the alcohol to evaporate. Pour in the passata and broth. Mix everything together well and simmer over a low heat partially covered for about 30 minutes.\nAdd the cooked or canned beans to the meat sauce. Stir them in and continue to simmer the sauce for another 15 minutes. Season with salt and black better according to taste.\nCook the pasta and serve\nBring a pot of salted water to a boil and then add a dash of olive oil to prevent the pasta sticking together. Cook the maltagliati in the boiling water until they rise to the surface (3-4 mins). Wait for about half a minute and then remove them with a slotted spoon and add to the sauce. You may need to cook the pasta in batches. Test taste before straining all the pasta.\nMix the pasta and sauce gently together and serve with a sprinkling of olive oil and some chopped parsley and grated pecorino or parmigiano if required.\nCook ModePrevent your screen from going dark\nNotes\nI used short baby back ribs but cut the longer ones in half. You can also make this sauce without pork ribs and use pancetta instead.\nIf you can’t find borlotti beans, substitute with pinto beans or red kidney beans.\nYou can keep leftovers sealed in the fridge for a day or two and reheat in the microwave. The pasta will be softer as it absorbs the sauce, but still really delicious.\nThis sausage and bean ragu is delicious with other types of pasta too and the maltagliati (cresc'tajat) can be served with other sauces.\nNutritional info is for 6 medium size servings of the pasta and sauce together.\nNutrition\nCalories: 692kcalCarbohydrates: 55gProtein: 26gFat: 41gSaturated Fat: 13gPolyunsaturated Fat: 6gMonounsaturated Fat: 19gTrans Fat: 0.1gCholesterol: 88mgSodium: 840mgPotassium: 868mgFiber: 7gSugar: 6gVitamin A: 3786IUVitamin C: 12mgCalcium: 86mgIron: 5mg\nKeyword corn flour pasta, homemade pasta, maltagliati, sausage pasta\nTried this recipe?Let us know how it was!\nLoved this recipe? Follow for more, or share it with a friend.\nFollowShare ♥\nMake It Tonight · Jacqui’s PicksMake Your Own TagliatelleTagliatelle & Pappardelle Cutters · Ships Worldwide From Bologna★ 4.8 Excellent on Trustpilot · 880+ reviewsOrder Now\nAffiliate Links\nOther ways to serve homemade Maltagliati from Marche.\nThis type of maltagliati is also traditionally served with what Italians call ‘sugo finto’, meaning fake sauce. This is basically a meatless tomato sauce that uses pork back fat (lardo in Italian) or guanciale to give it a meaty taste! You can also serve it with a simple tomato sauce or a tomato and pancetta sauce like in this very similar recipe for triangular maltagliati from Abruzzo called patellette.\nOther maltagliati recipes on The Pasta Project.\nPasta with braised veal and onions from Sicily.\nChicken liver pasta with porcini\nMore delicious sausage pasta recipes to try.\nPasta alla Norcina from Umbria\nSausage rigatoni alla Zozzona from Rome.\nSausage and saffron pasta alla Monzese from Lombardy.\nGramigna with sausage and peas from Emilia Romagna.\nSausage and cabbage pasta\nTajarin pasta with beef sauasge\nIf you are interested in learning how to make other homemade pasta and different types of gnocchi, check out my shop page for some great video online courses from my friends in Rome! Nothing beats learning to make pasta from Italians! Plus while you’re there why not order a copy of my autumn/winter pasta recipes cookbook!?\nMore recipes you'll love\nOrecchiette Pasta with Nduja and Eggplant (easy & spicy)\nBaked semolina gnocchi with ham and bechamel sauce recipe\nPasta alla Pecorara Romana recipe from Rome.\nGramigna Pasta with Italian Sausage, Peas and Cream.\nReader Interactions\nComments\n5 from 49 votes (31 ratings without comment)\nTell us what you think Cancel reply\nDeborah says\nSeptember 13, 2024 at 5:39 pm\n★★★★★\nI'm doing 5 stars just for the maltagliati, but hope to try the rest soon! I appreciated your directions and especially the pictures of cutting. I had a fresh tomato sauce and my own meatballs recipe I served with the pasta. Thank you!\nReply\nIrena says\nOctober 01, 2022 at 12:31 pm\n★★★★★\nThat sausage ragu sauce is very yummy! I improvised with the pasta by cutting up lasagna pasta sheets and it worked quite well.\nReply\nStephanie says\nSeptember 12, 2022 at 9:41 pm\n★★★★★\nI've always wanted to make my own pasta but was afraid it was too difficult. Your instructions make it easy! And your pasta doesn't look \"badly cut\" at all 🙂 Can't wait to make it again next week! So tasty!\nReply\nLauren Michael Harris says\nAugust 29, 2022 at 3:10 am\n★★★★★\nI'm pretty sure this is my husbands new favorite pasta dish. It's super flavorful and was very filling!\nReply\nVeronika says\nAugust 29, 2022 at 1:38 am\n★★★★★\nAlways love to learn about pasta! I like this one because the irregular shape makes it feel extra homemade. I've never had pasta like this anywhere else!\nReply\nVeronika says\nAugust 28, 2022 at 10:49 pm\n★★★★★\nMade this pasta recipe yesterday and my whole family loved it! Was very easy to follow the instructions and has great flavor!\nReply\nLori | The Kitchen Whisperer says\nAugust 28, 2022 at 6:00 pm\n★★★★★\nAnother stellar recipe! So simple yet so full of incredible depth of flavor! We absolutely loved it!\nReply\nLeslie says\nAugust 27, 2022 at 3:16 pm\n★★★★★\nYou have the best pasta recipes and I'm always so intrigued by your pasta combinations! I love the beans in this recipe!\nReply\nSean says\nAugust 25, 2022 at 2:10 am\n★★★★★\nThis took me right back to my last trip to Italy. The recipe is delightful!\nReply\nPete says\nAugust 24, 2022 at 3:20 pm\n★★★★★\nSuch an authentic and rustic pasta dish! Reminds me when I was on vacation in Italy last summer! The homemade pasta was amazing.\nReply\nAnn says\nDecember 16, 2023 at 6:48 am\n★★★★★\nI made this dish first from the Pasta Grannies version that uses leftover polenta, which I found to be a bit more complicated than it should have been. Using 00 flour and corn flour together was so much easier and straightforward. Both recipes tasted wonderful, though, but I’ll stick with this updated and streamlined version. Thank you so much for posting.\nReply\nHeather says\nAugust 23, 2022 at 6:40 pm\n★★★★★\nI did cheat and use some fresh pasta but otherwise so good! Loved the addition of pinto beans in the dish!\nReply\nAmanda says\nAugust 23, 2022 at 5:47 pm\n★★★★★\nWhat a great dish! I just loved the flavor the pork ribs added. It was so hearty, and everyone really enjoyed it.\nReply\nBernice says\nAugust 23, 2022 at 1:51 am\nI'm drooling! I find that la cucina povera contains some of the most heart warming, comforting dishes. I think I can handle making this easy maltagliati too...no pressure to make fancy pasta shapes here.\nReply\nBeth says\nAugust 22, 2022 at 7:37 pm\n★★★★★\nWow! I loved learning the history of this tasty Italian dish. Great directions to make it easy to give it a try!\nReply\nDana says\nAugust 22, 2022 at 7:23 pm\n★★★★★\nAbsolutely love this pasta recipe! It's so flavorful and hearty. Love the dose of nutrition from the beans, too.\nReply\nTayler says\nAugust 22, 2022 at 7:06 pm\n★★★★★\nI see a pasta night in my near future! This sausage pasta looks incredible and I can't wait to make it for dinner this week!\nReply\nAndrea says\nAugust 22, 2022 at 7:04 pm\n★★★★★\nThis sausage and bean ragu was perfect! This was my first successful time making homemade pasta! Thanks for the recipe.\nReply\nMichele says\nAugust 22, 2022 at 6:57 pm\n★★★★★\nI have to admit that I was a little intimidated at first about making Maltagliati from scratch, but your instructions were so easy to follow and the pasta and the whole dish tasted incredible. I will be making this again and again!\nReply\nPrimary Sidebar\nBuon giorno and welcome to my pasta project! My name is Jacqui. I’m originally a Londoner but in 2003 life’s journey brought me to the beautiful Veneto region of Italy where…\nMore about me →\nFEATURED IN\nFOLLOW ME\nFacebook\nInstagram\nPinterest\nVISIT MY SHOP\nIn my weekly newsletters, I write about my life in Italy, Italian places, traditions and culture, as well as other foods not just pasta! As a Pasta Project subscriber you'll also get a FREE recipe e-book series! Plus links to the latest recipes and posts.\nSo, sign up now and get the first recipe e-books to download!\n\\n\\n\nRate This Recipe\nRecipe Ratings without Comment\nSomething went wrong. Please try again.",
+   "ingekort": false
+  }
+ ],
+ "verslag": [
+  "The Pasta Project: 8 gevonden, al in de vault: https://www.the-pasta-project.com/how-to-make-homemade-strangozzi-pasta-from-umbria/",
+  "ook: https://www.the-pasta-project.com/homemade-tagliatelle-pasta-recipe/",
+  "ook: https://www.the-pasta-project.com/homemade-garganelli-pasta-recipe/",
+  "ook: https://www.the-pasta-project.com/homemade-chestnut-pasta-with-pork-and-cabbage/",
+  "ook: https://www.the-pasta-project.com/how-to-make-homemade-strangozzi-pasta-from-umbria/"
+ ]
+}
