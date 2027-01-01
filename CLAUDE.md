@@ -94,6 +94,7 @@ Notities in `05 Kookbasis/` leggen een techniek uit, in eigen woorden en met een
 
 - Frontmatter: `title`, `onderwerp` (de groep in de app, zoals `brood`), `volgorde` (nummer binnen de groep), `kort` (één regel voor in de lijst) en `bij`: bij welke recepten de uitleg staat. Mogelijk zijn `course/brood`, `method/wokken`, `main/kip` en `ingredient/santen` (de hoofdnaam uit `02 Ingredients/`). Met ` + ` moeten ze allebei kloppen: `method/stoven + main/rund`. De app toont hoogstens vier stukken op deze manier; een `[[verwijzing]]` in het recept zelf komt altijd mee.
 - Opmaak: kopjes met `##`, gewone alinea's en lijstjes met `-`. Verwijs met `[[naam]]` naar een recept of een andere uitleg. Geen tabellen of afbeeldingen, die toont de app niet.
+- De app verwijst op naam naar stukken uit `05 Kookbasis/`, vooral uit de groep `waarom het werkt`. Hernoem of verwijder ze dus niet; de tekst aanpassen mag wel.
 - Een basisrecept (deeg, room, cake) is geen uitleg maar een gewoon recept, met `course: deeg en basis`, `brood` of `cake en gebak`.
 - **Onderdelen die zelf een recept zijn** (pizzadeeg, pico de gallo, bouillon, een kruidenmengsel), bij elk nieuw recept:
   1. Kijk in de notitie van het ingrediënt of `zelf_maken` is gevuld. Zo ja: klaar, dan doet stap 5 de rest. Maak nooit een tweede basisrecept.
@@ -249,6 +250,7 @@ Per week worden twee notes aangemaakt in `03 Weekly Plans/`:
 
 - `difficulty`, `drink` en `image` zijn keuzes van Renzo in de app. Vul ze bij nieuwe recepten niet in en wijzig ze niet.
 - Een notitie die begint met `Gemaakt op 30 december 2026:` is zijn opmerking na het koken. Laat die letterlijk staan; de app zoekt op dat begin.
+- In de boodschappenlijst staat achter een regel onder "Nog in huis?" soms `, moet op` of `, gekocht in week 53`. Dat schrijft de app; laat het staan.
 - `_Setup/Weekmenu-instellingen.json` is een reservekopie uit de app. Niet met de hand wijzigen, de app overschrijft hem.
 - `**Restje:** rendang (2 porties)` onder een dag in een weekplan is een restje. Er horen geen boodschappen bij.
 
