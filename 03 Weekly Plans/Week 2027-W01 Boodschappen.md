@@ -15,15 +15,15 @@ app: weekmenu
 
 **Zelf toegevoegd**
 
-- [ ] brinta
-- [ ] curry ketchup
+- [x] brinta
+- [x] curry ketchup
 - [ ] earl grey
-- [ ] ontbijtkoek
-- [ ] theezakjes gemengd
+- [x] ontbijtkoek
+- [x] theezakjes gemengd
 
 **Groente, fruit en kruiden**
 
-- [ ] [[avocado]] (½)
+- [x] [[avocado]] (½)
 - [ ] [[banaan]] (4)
 - [ ] [[basilicum]] (4½ el)
 - [ ] [[champignon]] (375 g)
@@ -39,7 +39,7 @@ app: weekmenu
 - [ ] [[limoen]] (½)
 - [ ] [[mandarijn]]
 - [ ] [[peterselie]]
-- [ ] [[sereh]] (¾)
+- [x] [[sereh]] (¾)
 - [ ] [[sjalot]] (1½)
 - [ ] [[sla]]
 - [ ] [[ui]] (4½ el + ¾)
@@ -48,62 +48,62 @@ app: weekmenu
 **Vlees en vis**
 
 - [ ] [[biefstuk]] (285 g)
-- [ ] [[garnalen]] (150 g)
+- [x] [[garnalen]] (150 g)
 - [ ] [[gehakt]] (75 g)
 - [ ] [[kipfilet]] (3)
 - [ ] [[rundergehakt]] (225 g)
 
 **Zuivel en eieren**
 
-- [ ] [[burrata]] (1½)
-- [ ] [[cheddar]] (360 ml)
+- [x] [[burrata]] (1½)
+- [x] [[cheddar]] (360 ml)
 - [ ] [[ei]] (5½)
 - [ ] [[melk]] (130 ml)
-- [ ] [[mozzarella]] (720 ml)
-- [ ] [[slagroom]] (115 ml)
-- [ ] [[zure room]] (70 g)
+- [x] [[mozzarella]] (720 ml)
+- [x] [[slagroom]] (115 ml)
+- [x] [[zure room]] (70 g)
 
 **Pasta, granen, bakken**
 
 - [ ] [[amandelmeel]] (80 g)
-- [ ] [[biscoff koekjes]] (4)
-- [ ] [[bruine basterdsuiker]] (1 el)
-- [ ] [[dadel]] (3)
-- [ ] [[gist]] (15 g)
-- [ ] [[maïstortilla]] (13¼)
-- [ ] [[pizzadeeg]] (3)
-- [ ] [[rietsuiker]]
+- [x] [[biscoff koekjes]] (4)
+- [x] [[bruine basterdsuiker]] (1 el)
+- [x] [[dadel]] (3)
+- [x] [[gist]] (15 g)
+- [x] [[maïstortilla]] (13¼)
+- [x] [[pizzadeeg]] (3)
+- [x] [[rietsuiker]]
 - [ ] [[sobanoedels]] (¾ pak)
 - [ ] [[speltbloem]] (160 g)
 
 **Blik, pot, fles**
 
-- [ ] [[appelciderazijn]] (1½ el)
-- [ ] [[biscoff spread]] (315 g)
-- [ ] [[chipotlepepers in adobosaus]] (1 el)
-- [ ] [[gochujang]] (½ el)
+- [x] [[appelciderazijn]] (1½ el)
+- [x] [[biscoff spread]] (315 g)
+- [x] [[chipotlepepers in adobosaus]] (1 el)
+- [x] [[gochujang]] (½ el)
 - [ ] [[groentebouillon]] (360 ml)
-- [ ] [[hoisinsaus]] (3 el)
-- [ ] [[kippenbouillon]] (115 ml)
-- [ ] [[mayonaise]]
-- [ ] [[mirin]] (3 tl)
+- [x] [[hoisinsaus]] (3 el)
+- [x] [[kippenbouillon]] (115 ml)
+- [x] [[mayonaise]]
+- [x] [[mirin]] (3 tl)
 - [ ] [[pico de gallo]]
-- [ ] [[sesamolie]] (1½ tl + ½ el)
+- [x] [[sesamolie]] (1½ tl + ½ el)
 - [ ] [[sriracha]]
 - [ ] [[tomatenblokjes]] (1½ blikken)
-- [ ] [[tomatenketchup]]
+- [x] [[tomatenketchup]]
 - [ ] [[vissaus]] (3 tl + 25 g)
-- [ ] [[zwarte bonen]] (200 g)
+- [x] [[zwarte bonen]] (200 g)
 
 **Dranken**
 
 - [ ] [[marsala]] (150 ml)
-- [ ] spa rood (3 flessen)
+- [x] spa rood (3 flessen)
 
 **Specerijen**
 
-- [ ] [[bakpoeder]] (½ zakje)
-- [ ] [[chilipoeder]] (1½ el)
+- [x] [[bakpoeder]] (½ zakje)
+- [x] [[chilipoeder]] (1½ el)
 - [ ] [[chilivlokken]] (3½ g)
 - [ ] [[kaneel]]
 - [ ] [[knoflookpoeder]] (½ tl)
@@ -111,7 +111,7 @@ app: weekmenu
 
 **Huishouden en verzorging**
 
-- [ ] vershoudfolie
+- [x] vershoudfolie
 
 **Nog in huis?**
 

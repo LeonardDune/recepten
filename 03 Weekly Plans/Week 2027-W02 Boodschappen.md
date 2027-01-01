@@ -19,7 +19,7 @@ app: weekmenu
 - [ ] [[aardbei]] (225 g)
 - [ ] [[asperge]] (¾ bosje)
 - [ ] [[aubergine]] (½)
-- [ ] [[avocado]]
+- [x] [[avocado]]
 - [ ] [[basilicum]]
 - [ ] [[citroen]] (2)
 - [ ] [[courgette]] (½)
@@ -37,12 +37,12 @@ app: weekmenu
 - [ ] [[maïs]] (120 g)
 - [ ] [[munt]]
 - [ ] [[peterselie]] (¾)
-- [ ] [[pruikzwam]] (300 g)
+- [x] [[pruikzwam]] (300 g)
 - [ ] [[rode peper]] (1½)
 - [ ] [[rode ui]] (¾)
 - [ ] [[rucola]] (75 g)
 - [ ] [[salie]] (1½ el)
-- [ ] [[shiitake]] (375 g)
+- [x] [[shiitake]] (375 g)
 - [ ] [[tomaat]] (3)
 - [ ] [[ui]] (2½)
 
@@ -54,35 +54,34 @@ app: weekmenu
 **Zuivel en eieren**
 
 - [ ] [[ei]] (4¾)
-- [ ] [[feta]] (150 g)
-- [ ] [[griekse yoghurt]] (1½ el)
-- [ ] [[gruyère]] (55 g)
+- [x] [[feta]] (150 g)
+- [x] [[griekse yoghurt]] (1½ el)
+- [x] [[gruyère]] (55 g)
 - [ ] [[halfvolle melk]] (240 ml)
-- [ ] [[mexicaanse kaas]] (190 g)
-- [ ] [[room]] (190 ml)
-- [ ] [[slagroom]] (140 ml)
+- [x] [[mexicaanse kaas]] (190 g)
+- [x] [[room]] (190 ml)
+- [x] [[slagroom]] (140 ml)
 - [ ] [[volle melk]] (375 ml)
-- [ ] [[zure room]] (11¼ g)
+- [x] [[zure room]] (11¼ g)
 
 **Pasta, granen, bakken**
 
-- [ ] [[farro]] (190 g)
+- [x] [[farro]] (190 g)
 - [ ] [[macaroni]] (265 g)
-- [ ] [[pizzabloem]] (190 g)
-- [ ] [[tagliolini]] (300 g)
-- [ ] [[tortillachips]]
+- [x] [[pizzabloem]] (190 g)
+- [x] [[tagliolini]] (300 g)
+- [x] [[tortillachips]]
 - [ ] [[witbrood]] (1½)
 
 **Blik, pot, fles**
 
-- [ ] [[belugalinzen]] (75 ml)
+- [x] [[belugalinzen]] (75 ml)
 - [ ] [[bouillonblokje]] (1½ tl)
 - [ ] [[groentebouillon]] (780 ml)
 - [ ] [[ketjap manis]] (¾ el)
 - [ ] [[runderbouillon]] (375 ml)
-- [x] [[sesamolie]] (¾ tl)
 - [ ] [[tomatenblokjes]] (1 blik)
-- [ ] [[tomatenpassata]] (170 g)
+- [x] [[tomatenpassata]] (170 g)
 - [ ] [[walnootolie]]
 
 **Dranken**
@@ -91,8 +90,6 @@ app: weekmenu
 
 **Specerijen**
 
-- [ ] [[bakpoeder]] (½ tl)
-- [ ] [[chilipoeder]] (¾ el)
 - [ ] [[chilivlokken]]
 - [ ] [[garam masala]] (¾ tl)
 - [ ] [[kaneel]]
@@ -107,8 +104,10 @@ app: weekmenu
 **Nog in huis?**
 
 - [ ] [[azijn]], gekocht in week 51
+- [x] [[bakpoeder]] (½ tl), gekocht in week 1
 - [ ] [[bloem]] (115 g), gekocht in week 51
 - [ ] [[boter]] (110 g + 1½ el), gekocht in week 51
+- [x] [[chilipoeder]] (¾ el), gekocht in week 1
 - [ ] [[djinten]] (3 tl), gekocht in week 51
 - [ ] [[gerookte paprikapoeder]] (¾ tl), gekocht in week 51
 - [ ] [[instantgist]] (2¼ g), gekocht in week 53
@@ -121,6 +120,7 @@ app: weekmenu
 - [ ] [[parmezaanse kaas]] (190 g), gekocht in week 51
 - [ ] [[peper]]
 - [ ] [[poedersuiker]] (7½ g), gekocht in week 51
+- [x] [[sesamolie]] (¾ tl), gekocht in week 1
 - [ ] [[suiker]] (65 g)
 - [ ] [[zonnebloemolie]] (20 g)
 - [ ] [[zout]] (¼ tl + 5¼ g)

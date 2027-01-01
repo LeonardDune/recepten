@@ -34,7 +34,7 @@ app: weekmenu
 - [x] [[peterselie]]
 - [x] [[rode paprika]] (½)
 - [x] [[rode ui]] (1)
-- [ ] [[sereh]] (1½)
+- [x] [[sereh]] (1½)
 - [x] [[sjalot]] (2¼)
 - [x] [[tijm]] (2 takjes)
 - [x] [[ui]] (9¾ el)
