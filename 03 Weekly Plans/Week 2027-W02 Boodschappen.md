@@ -13,6 +13,10 @@ app: weekmenu
 
 ---
 
+**Zelf toegevoegd**
+
+- [ ] gevulde koek
+
 **Groente, fruit en kruiden**
 
 - [ ] [[aardappel]] (¾)
