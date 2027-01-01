@@ -7,7 +7,7 @@ app: weekmenu
 # Boodschappen Week 53 (28 dec t/m 3 jan)
 
 *Weekplan: [[Week 2026-W53]]*  
-*Recepten: [[Pestobonen]], [[Jollofrijst]], [[Honingchampignons met Udon]], [[Kaas-enchiladas]], [[Ajam Kari (Kip Curry)]], [[Hachee (Dutch-Indonesian Meat Stew)]], [[Sambal Goreng Bruine Bonen met Spek]], [[Meergranenbrood]]*
+*Recepten: [[Pestobonen]], [[Jollofrijst]], [[Honingchampignons met Udon]], [[Kaas-enchiladas]], [[Ajam Kari (Kip Curry)]], [[Sambal Goreng Bruine Bonen met Spek]], [[Hachee (Dutch-Indonesian Meat Stew)]], [[Meergranenbrood]]*
 
 *Hoeveelheden voor 3 personen; dinsdag 3.*
 
