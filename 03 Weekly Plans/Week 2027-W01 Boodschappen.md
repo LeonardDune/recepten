@@ -47,7 +47,6 @@ app: weekmenu
 
 **Zuivel en eieren**
 
-- [ ] [[boter]] (120 g)
 - [ ] [[burrata]] (1½)
 - [ ] [[cheddar]] (360 ml)
 - [ ] [[ei]] (5½)
@@ -60,11 +59,9 @@ app: weekmenu
 
 - [ ] [[amandelmeel]] (80 g)
 - [ ] [[biscoff koekjes]] (4)
-- [ ] [[bloem]] (3¾ el + 300 g)
 - [ ] [[bruine basterdsuiker]] (1 el)
 - [ ] [[dadel]] (3)
 - [ ] [[gist]] (15 g)
-- [ ] [[javaanse suiker]] (¾ tl)
 - [ ] [[maïstortilla]] (13¼)
 - [ ] [[pizzadeeg]] (3)
 - [ ] [[sobanoedels]] (¾ pak)
@@ -81,13 +78,9 @@ app: weekmenu
 - [ ] [[kippenbouillon]] (115 ml)
 - [ ] [[mirin]] (3 tl)
 - [ ] [[pico de gallo]]
-- [ ] [[sambal terasi]] (¾ tl)
-- [ ] [[santen]] (1/11 blok)
 - [ ] [[sesamolie]] (1½ tl + ½ el)
-- [ ] [[sojasaus]] (25 ml)
 - [ ] [[sriracha]]
 - [ ] [[tomatenblokjes]] (1½ blikken)
-- [ ] [[tomatenpuree]] (1 el)
 - [ ] [[vissaus]] (3 tl + 25 g)
 - [ ] [[zwarte bonen]] (200 g)
 
@@ -100,21 +93,28 @@ app: weekmenu
 - [ ] [[bakpoeder]] (½ zakje)
 - [ ] [[chilipoeder]] (1½ el)
 - [ ] [[chilivlokken]] (3½ g)
-- [ ] [[djinten]] (½ tl)
 - [ ] [[kaneel]]
 - [ ] [[knoflookpoeder]] (½ tl)
-- [ ] [[laos]] (¾ tl)
-- [ ] [[oregano]] (¾ tl)
-- [ ] [[salamblad]] (¾)
-- [ ] [[sesamzaad]] (1¼ el)
 - [ ] [[uienpoeder]] (½ tl)
 
 **Nog in huis?**
 
+- [ ] [[bloem]] (3¾ el + 300 g), gekocht in week 51
+- [ ] [[boter]] (120 g), gekocht in week 51
+- [ ] [[djinten]] (½ tl), gekocht in week 51
+- [ ] [[javaanse suiker]] (¾ tl), gekocht in week 51
+- [ ] [[laos]] (¾ tl), gekocht in week 51
 - [ ] [[olie]] (3 el)
 - [ ] [[olijfolie]] (90 ml + 3¾ el)
+- [ ] [[oregano]] (¾ tl), gekocht in week 53
 - [ ] [[peper]] (1/7 tl)
 - [ ] [[plantaardige olie]] (2 el)
+- [ ] [[salamblad]] (¾), gekocht in week 53
+- [ ] [[sambal terasi]] (¾ tl), gekocht in week 51
+- [ ] [[santen]] (1/11 blok), gekocht in week 51
+- [ ] [[sesamzaad]] (1¼ el), gekocht in week 53
+- [ ] [[sojasaus]] (25 ml), gekocht in week 53
 - [ ] [[suiker]] (¼ el + 80 g)
+- [ ] [[tomatenpuree]] (1 el), gekocht in week 51
 - [ ] [[zonnebloemolie]] (1½ el)
 - [ ] [[zout]] (25 g)

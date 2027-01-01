@@ -8,7 +8,8 @@
  "eigen:huis": [
   {
    "n": "chinese kool",
-   "op": true
+   "op": true,
+   "d": "2027-01-01"
   }
  ],
  "shop:eigenblifalee": {
