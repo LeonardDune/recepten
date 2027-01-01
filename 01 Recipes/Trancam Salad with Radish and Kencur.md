@@ -48,7 +48,7 @@ status: processed
 - 2 tablespoons of shredded [[santen]] (coconut cream)
 - 2 tablespoons of chopped onions
 - 1 chopped clove of garlic
-- 1 teaspoon [[sambal oelek]] (or 1/2 chili pepper finely chopped)
+- 1 teaspoon [[sambal oelek]] (or 1/2 chili pepper finely chopped) ([[Sambal Ulek|zelf maken]])
 - pinch of [[kentjoer]]
 - 2 tablespoons kitchen tamarind
 - 1 tablespoon of fresh basil (or Thai basil)

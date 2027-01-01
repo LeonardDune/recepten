@@ -14,6 +14,8 @@ foodex2: A044R
 engels: sweet soy sauce
 allergenen: [soja]
 allergenen_etiket: [gluten]
+zelf_maken:
+  - "[[Hete Ketjapsaus II]]"
 ---
 
 ## Beschrijving

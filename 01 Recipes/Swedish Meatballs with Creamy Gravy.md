@@ -37,7 +37,7 @@ status: processed
 ### Gehaktballetjes
 
 - 1 lb. gemalen [[kalkoengehakt]]
-- 2 sneetjes [[witbrood]], geweekt in melk
+- 2 sneetjes [[witbrood]], geweekt in melk ([[Wit brood, basisrecept|zelf maken]])
 - 1/4 tsp. nootmuskaat, gemalen
 - 1/4 tsp. komijn, gemalen
 - 1 kleine ui, fijngehakt
@@ -49,7 +49,7 @@ status: processed
 
 - 3 Tbsp. boter
 - 3 Tbsp. bloem
-- 2 cups water of bouillon
+- 2 cups water of [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 1/2 cup slagroom
 - 1 tsp. Dijon mosterd
 - 1/4 cup verse dille
@@ -57,7 +57,7 @@ status: processed
 ### Voor het serveren
 
 - eiernoodles (om te serveren)
-- lingonberry of cranberrysaus (om te serveren)
+- lingonberry of [[cranberrysaus]] (om te serveren) ([[Cranberrysaus, basisrecept|zelf maken]])
 
 ## Bereiding
 1. Haal het brood uit de [[melk]] en knijp het droog.

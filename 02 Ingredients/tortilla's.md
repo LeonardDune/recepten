@@ -13,6 +13,8 @@ foodex2: A006V
 engels: tortilla
 allergenen: []
 allergenen_etiket: [gluten]
+zelf_maken:
+  - "[[Bloemtortilla's, basisrecept]]"
 ---
 
 ## Beschrijving

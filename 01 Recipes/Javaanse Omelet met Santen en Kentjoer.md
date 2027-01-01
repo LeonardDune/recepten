@@ -44,7 +44,7 @@ status: processed
 
 - 2 eetlepels gehakte ui
 - sap van 1 teentje [[knoflook]]
-- 1 eetlepel [[sambal terasi]]
+- 1 eetlepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1/2 eetlepel [[santen]] chips
 - mespuntje [[kentjoer]]
 - [[peper]]

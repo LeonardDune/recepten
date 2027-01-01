@@ -37,7 +37,7 @@ tried: false
 > Een heerlijke gebakken lasagne gebaseerd op het klassieke Siciliaanse recept pasta alla Norma uit Catania. Deze vleesloze lasagne combineert verse tomatensaus, gebakken aubergine en zoute ricotta salata met een romige ricottacrème en dunne eierpastavel. Perfect als zomers voor- of hoofdgerecht.
 
 ## Ingrediënten
-- 255 g [[lasagnevellen]] (vers, gedroogd met of zonder ei)
+- 255 g [[lasagnevellen]] (vers, gedroogd met of zonder ei) ([[Verse eierpasta, basisrecept|zelf maken]])
 - 400 g [[gepelde tomaten]] (bijv. datterini)
 - 100 g [[tomatenpassata]] (bijv. Cirio passata rustica)
 - 2-3 grote [[aubergine|aubergines]]
@@ -48,7 +48,7 @@ tried: false
 - [[plantaardige olie]] of zonnebloemolie (om de aubergine in te bakken)
 - [[zout]] en zwarte peper naar smaak
 - Voor de ricottacrème:
-- 255 g verse [[ricotta]], goed uitgelekt
+- 255 g verse [[ricotta]], goed uitgelekt ([[Ricotta, basisrecept|zelf maken]])
 - 60 ml [[volle melk]]
 - geraspte [[nootmuskaat]] naar smaak
 - zout naar smaak

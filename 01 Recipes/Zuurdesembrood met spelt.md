@@ -33,7 +33,7 @@ tags:
 
 ### Voordeeg
 
-- 25 g actieve [[desem]]
+- 25 g actieve [[desem]] ([[Zuurdesemstarter maken|zelf maken]])
 - 25 g [[bloem|tarwebloem type 85]]
 - 25 g [[bloem|patentbloem]]
 - 50 g [[water]]

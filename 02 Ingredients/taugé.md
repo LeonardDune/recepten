@@ -15,6 +15,8 @@ aliases:
 foodex2: A00SR
 engels: bean sprout
 allergenen: []
+zelf_maken:
+  - "[[Homemade Bean Sprouts]]"
 ---
 
 ## Beschrijving

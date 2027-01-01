@@ -39,7 +39,7 @@ status: processed
 
 - 2 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
-- 2 theelepels [[sambal oelek]]
+- 2 theelepels [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 2 eetlepels [[ketjap manis|kecap manis]] (zoete sojasaus)
 - sap van een halve [[citroen]]
 

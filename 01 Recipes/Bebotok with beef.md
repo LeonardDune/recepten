@@ -39,7 +39,7 @@ tags:
 - aluminiumfolie
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
-- 1 theelepel [[sambal terasi]] (chili saus met garnalenpasta)
+- 1 theelepel [[sambal terasi]] (chili saus met garnalenpasta) ([[Sambal Trassi|zelf maken]])
 - 4 theelepels [[ketoembar]] (koriander)
 - 2 theelepels [[djinten]] (komijn)
 - 5 gepofte [[kemirinoten]] (kaarsnoten)

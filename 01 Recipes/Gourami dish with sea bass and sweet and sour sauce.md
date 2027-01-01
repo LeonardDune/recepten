@@ -37,7 +37,7 @@ status: processed
 - oil
 - pepper
 - salt
-- sweet and sour ginger sauce
+- [[zoetzure gembersaus|sweet and sour ginger sauce]] ([[Zoet-Zure Gembersaus I|zelf maken]])
 
 ## Bereiding
 1. Clean and wash the fish under the cold water tap.

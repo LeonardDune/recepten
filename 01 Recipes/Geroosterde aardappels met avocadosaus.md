@@ -43,7 +43,7 @@ tags:
 
 - 1 [[avocado]], geschild
 - sap van 1 [[limoen]]
-- 1 tl [[mayonaise]]
+- 1 tl [[mayonaise]] ([[Mayonaise, basisrecept|zelf maken]])
 - [[zout]] en [[peper]]
 
 ## Bereiding

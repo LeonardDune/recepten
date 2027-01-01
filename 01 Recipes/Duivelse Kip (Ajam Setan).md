@@ -42,7 +42,7 @@ tags:
 - 3 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
 - 1 eetlepel [[mosterd]]
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 eetlepel [[sojasaus]] (kecap manis)
 - sap van 1/2 [[citroen]] of [[limoen]]
 - [[zout]] naar smaak

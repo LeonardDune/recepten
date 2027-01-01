@@ -36,7 +36,7 @@ status: processed
 - 1/4 kg cooked brown beans (from a can)
 - 3 tablespoons sliced onions
 - 1 clove sliced garlic
-- 1 teaspoon [[sambal terasi]] (or 1 teaspoon sambal oelek and 1/2 teaspoon terasi)
+- 1 teaspoon [[sambal terasi]] (or 1 teaspoon sambal oelek and 1/2 teaspoon terasi) ([[Sambal Trassi|zelf maken]])
 - 1 teaspoon [[laos]] (galangal)
 - 1 teaspoon Javanese sugar
 - 1 blade [[sereh]] (lemongrass)

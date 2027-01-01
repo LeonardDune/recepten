@@ -40,7 +40,7 @@ tags:
 - 2 centimeter verse [[gember]]
 - 1 [[ui]]
 - 2 teentjes [[knoflook]]
-- 2 theelepels [[5-kruidenpoeder|5-spices mix]] (steranijs, kruidnagel, Chinese kaneel, Sichuan peper en venkelzaad)
+- 2 theelepels [[5-kruidenpoeder|5-spices mix]] (steranijs, kruidnagel, Chinese kaneel, Sichuan peper en venkelzaad) ([[Vijfkruidenpoeder, basisrecept|zelf maken]])
 - sap van 1/2 [[citroen]]
 - 200 gram [[basterdsuiker]]
 - 1 dl [[wijnazijn]]

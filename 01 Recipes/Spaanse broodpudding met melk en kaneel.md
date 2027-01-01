@@ -31,7 +31,7 @@ tags:
 ## Ingrediënten
 
 - 3 el [[olijfolie]], extra vierge
-- 200 g [[stokbrood]] van een dag oud
+- 200 g [[stokbrood]] van een dag oud ([[Desembaguettes|zelf maken]])
 - 1 l [[halfvolle melk]]
 - 100 g [[suiker]]
 - 1 [[kaneelstokje]]

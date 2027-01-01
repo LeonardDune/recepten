@@ -34,7 +34,7 @@ status: processed
 
 ## Ingrediënten
 - 2 large tomatoes
-- 1 teaspoon of [[sambal terasi]]
+- 1 teaspoon of [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 tablespoon of soy sauce (kecap manis)
 - juice of 1 clove garlic
 - juice of 1/2 lemon

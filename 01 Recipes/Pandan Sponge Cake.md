@@ -37,7 +37,7 @@ status: processed
 ## Ingrediënten
 - 4 [[eiwit|eiwitten]]
 - 4 [[eidooier|eidooiers]]
-- 1 theelepel [[pandanextract]]
+- 1 theelepel [[pandanextract]] ([[Pandan Extract Zelf Maken|zelf maken]])
 - 120 gram [[witte basterdsuiker]]
 - 120 gram [[bloem]]
 - 1/2 theelepel [[bakpoeder]]

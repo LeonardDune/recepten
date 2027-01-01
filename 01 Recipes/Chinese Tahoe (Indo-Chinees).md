@@ -36,7 +36,7 @@ tags:
 ## Ingrediënten
 - 1 blok [[tofu|tahoe]]
 - 100 gram zeer fijn gesneden [[prei]]
-- 150 gram [[taugé]]
+- 150 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 8 eetlepels [[olie]]
 - sap van 1 [[citroen]]
 

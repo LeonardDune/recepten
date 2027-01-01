@@ -48,10 +48,10 @@ tags:
 
 ### Kruiden
 
-- 3/4 liter [[vleesbouillon]]
+- 3/4 liter [[vleesbouillon]] ([[Runderbouillon, basisrecept|zelf maken]])
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
-- 2 theelepels [[sambal terasi]]
+- 2 theelepels [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]]
 - 2 [[salamblad|salamblaadjes]]
 

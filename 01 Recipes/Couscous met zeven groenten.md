@@ -49,7 +49,7 @@ tags:
 - 1 el [[peper]]
 - 1 tl [[kurkuma]]
 - 1 handvol stelen van [[peterselie]] en koriander, samengebonden
-- 2 tl [[smen]] (naar keuze)
+- 2 tl [[smen]] (naar keuze) ([[Smen, basisrecept|zelf maken]])
 
 ### Groenten
 

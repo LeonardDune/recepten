@@ -38,11 +38,11 @@ tags:
 - 400 gram gekookte, geraspte [[biet|bietjes]]
 - 1 blik [[zwarte bonen]] (400 gram)
 - 175 gram [[gerookte kipfilet]] (gluten- en lactosevrij)
-- 5-10 zoetzure [[augurk|augurken]]
+- 5-10 zoetzure [[augurk|augurken]] ([[Knapperige zure augurken|zelf maken]])
 - 40 gram [[pijnboompitten|pijnboompitjes]]
 
 **Dressing**
-- 2-3 el [[mayonaise|gluten- en lactosevrije mayonaise]]
+- 2-3 el [[mayonaise|gluten- en lactosevrije mayonaise]] ([[Mayonaise, basisrecept|zelf maken]])
 - sap van 0,5 [[citroen]]
 - peper en zout
 

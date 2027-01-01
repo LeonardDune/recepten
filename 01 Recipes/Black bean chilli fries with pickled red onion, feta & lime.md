@@ -34,20 +34,20 @@ tags:
 ## Ingrediënten
 - 2 tbsp [[olijfolie]]
 - 2 [[rode ui|rode uien]], fijngehakt
-- 2 [[geroosterde rode paprika]]'s uit een pot, fijngehakt
+- 2 [[geroosterde rode paprika]]'s uit een pot, fijngehakt ([[Geroosterde Paprika (Basisrecept)|zelf maken]])
 - 3 [[knoflook|knoflookteentjes]], fijngehakt
 - 1 [[rode peper|rode chili]], fijngehakt
 - 2 tsp gerookte zoete [[paprikapoeder]]
 - 2 tsp gemalen [[djinten|komijn]]
-- 1 tbsp [[chipotlepasta]]
+- 1 tbsp [[chipotlepasta]] ([[Chipotlepepers in adobosaus, basisrecept|zelf maken]])
 - 2 tbsp [[tomatenpuree]]
 - 400g blik [[tomatenblokjes|gehakte tomaten]]
 - 540g pot [[zwarte bonen]]
 - 2 tbsp [[rode wijnazijn]]
 - 1 tbsp lichtbruine zachte [[suiker]]
-- 500g [[zoete aardappelfriet|zoete aardappelfrietjes]]
+- 500g [[zoete aardappelfriet|zoete aardappelfrietjes]] ([[Zoete-aardappelfriet uit de oven, basisrecept|zelf maken]])
 - 60g [[feta]]
-- 50g [[ingelegde rode uien]]
+- 50g [[ingelegde rode uien]] ([[Ingelegde rode uien, basisrecept|zelf maken]])
 - 1 [[avocado]], geschild, gehalveerd, ontpit en in blokjes gesneden (optioneel)
 - 15g [[koriander]], grof gehakt
 - 1 [[limoen]], in partjes gesneden

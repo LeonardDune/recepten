@@ -42,7 +42,7 @@ tags:
 - 300 ml [[water]]
 - 1/2 theelepel [[bakpoeder]]
 - 1/4 theelepel [[zout]]
-- 1 theelepel [[pandanextract]] (optioneel)
+- 1 theelepel [[pandanextract]] (optioneel) ([[Pandan Extract Zelf Maken|zelf maken]])
 
 ## Bereiding
 1. Verwarm de oven voor op 175 graden Celsius.

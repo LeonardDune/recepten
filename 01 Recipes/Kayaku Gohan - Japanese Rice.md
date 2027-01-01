@@ -37,7 +37,7 @@ status: processed
 
 ## Ingrediënten
 - 350 gram [[rijst]]
-- 350 ml [[dashi]]
+- 350 ml [[dashi]] ([[Kombu-dashi, basisrecept|zelf maken]])
 - 1 stuk [[varkensbuik]] of varkenskotelet
 - 6 [[shiitake]] paddenstoelen
 - 150 gram uitgelekte [[tofu]]

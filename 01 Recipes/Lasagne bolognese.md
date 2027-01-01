@@ -41,7 +41,7 @@ tags:
 - 240 ml droge [[witte wijn|witte]] of [[rode wijn]]
 - 2 [[laurierblad|laurierblaadjes]]
 - 480 ml [[tomatenpassata]] of fijngemalen tomaten uit blik
-- 240 ml [[kippenbouillon]] of [[runderbouillon]]
+- 240 ml [[kippenbouillon]] of [[runderbouillon]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - 240 ml [[melk]]
 - [[zout]]
 
@@ -57,7 +57,7 @@ tags:
 
 ### Opbouw
 
-- 450 g verse [[lasagnevellen]], of 20 vlakke droge lasagnevellen zonder voorkoken
+- 450 g verse [[lasagnevellen]], of 20 vlakke droge lasagnevellen zonder voorkoken ([[Verse eierpasta, basisrecept|zelf maken]])
 - 115 g [[parmezaanse kaas]], fijn geraspt
 
 ## Bereiding

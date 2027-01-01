@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A04MN
 allergenen: [ei, melk]
+zelf_maken:
+  - "[[Citroencrème (Lemon Curd)]]"
 ---
 
 ## Beschrijving

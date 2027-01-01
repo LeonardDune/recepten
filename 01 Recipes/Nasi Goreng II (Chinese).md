@@ -46,7 +46,7 @@ tags:
 - 500 gram gekookte [[rijst]]
 - 200 gram gesnipperde uien
 - 3 teentjes gehakte [[knoflook]]
-- 100 gram [[taugé]]
+- 100 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 100 gram fijngesneden [[witte kool]]
 - 1 eetlepel fijngesneden [[bieslook]]
 - 1 eetlepel fijngesneden [[selderij]]

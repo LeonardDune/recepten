@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A004Y
 allergenen: [gluten]
+zelf_maken:
+  - "[[Desemciabatta]]"
 ---
 
 ## Beschrijving

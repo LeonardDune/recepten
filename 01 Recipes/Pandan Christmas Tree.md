@@ -39,7 +39,7 @@ tags:
 ## Ingrediënten
 - 2 [[eiwit|eiwitten]] (van grote tot middelgrote eieren)
 - 100 gram witte fijne [[suiker|kristalsuiker]] (50 gram per eiwit)
-- [[pandanextract]]
+- [[pandanextract]] ([[Pandan Extract Zelf Maken|zelf maken]])
 - [[poedersuiker]]
 - eetbare [[zilveren parels]] ter garnering
 

@@ -15,6 +15,9 @@ foodex2: A0B9J
 engels: broth
 allergenen: []
 allergenen_etiket: [gluten, selderij]
+zelf_maken:
+  - "[[Groentebouillon, basisrecept]]"
+  - "[[Kippenbouillon, basisrecept]]"
 ---
 
 # Bouillon

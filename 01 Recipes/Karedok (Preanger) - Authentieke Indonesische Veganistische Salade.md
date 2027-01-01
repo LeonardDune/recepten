@@ -41,7 +41,7 @@ status: processed
 
 ## Ingrediënten
 - 1/2 [[komkommer]] (klein)
-- 100 gram [[taugé]]
+- 100 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 100 gram [[sperziebonen]]
 - 100 gram [[kool]]
 - 1 kleine [[aubergine]]
@@ -49,7 +49,7 @@ status: processed
 - 2 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
 - 1/2 theelepel [[kentjoer]]
-- 2 theelepels [[sambal oelek]]
+- 2 theelepels [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 4 eetlepels keuken [[tamarinde]] (zoete [[tamarinde]])
 - 3 tot 4 eetlepels [[water]]
 - [[zout]] naar smaak

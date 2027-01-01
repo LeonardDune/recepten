@@ -41,7 +41,7 @@ tags:
 - 2 kopjes [[water]] of bouillon
 - 3 eetlepels gehakte [[ui|uien]]
 - 1 gehakt teentje [[knoflook]]
-- 1 theelepel [[sambal terasi]] (garnalenpasta)
+- 1 theelepel [[sambal terasi]] (garnalenpasta) ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[suiker]]
 - 2 theelepels [[ketoembar]] (koriander)
 - 1/2 theelepel [[djinten]] (komijn)

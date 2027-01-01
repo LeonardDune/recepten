@@ -47,7 +47,7 @@ status: processed
 - [[paneermeel]]
 - [[boter]]
 - [[santen]] (kokosroom)
-- 1 kop [[bouillon]] ([[runderbouillon]])
+- 1 kop [[bouillon]] ([[runderbouillon]]) ([[Groentebouillon, basisrecept|zelf maken]])
 - [[ketjap manis|kecap manis]] (zoete sojasaus)
 - zout (voor kookwater)
 

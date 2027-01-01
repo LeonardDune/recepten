@@ -46,7 +46,7 @@ tags:
 - 1/4 kg snij- of prinsessebonen
 - 3 eetlepels gesneden ui
 - 1 teentje [[knoflook]]
-- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek en 1/2 theelepel terasi)
+- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek en 1/2 theelepel terasi) ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]]
 - 1 theelepel [[javaanse suiker]]
 - 1 spriet [[sereh]] (citroengras)

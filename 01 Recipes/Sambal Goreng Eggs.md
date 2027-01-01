@@ -36,7 +36,7 @@ status: processed
 - 6 chicken or duck eggs
 - 3 tablespoons of chopped onions
 - 1 teaspoon of chopped garlic
-- 1 teaspoon of [[sambal terasi]] (or 1 teaspoon sambal ulek and 1/2 teaspoon terasi)
+- 1 teaspoon of [[sambal terasi]] (or 1 teaspoon sambal ulek and 1/2 teaspoon terasi) ([[Sambal Trassi|zelf maken]])
 - 1 teaspoon [[laos]] (galangal)
 - 1 teaspoon of Javanese sugar
 - 1 stalk [[sereh]] (lemongrass)

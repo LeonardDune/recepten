@@ -44,7 +44,7 @@ tags:
 - 1/2 tl [[kurkuma]]
 - 1/2 [[citroen]], in schijfjes, als garnering
 - 120 ml [[groene olijven]] (naar keuze)
-- 1 [[ingelegde citroen]], in vieren (naar keuze)
+- 1 [[ingelegde citroen]], in vieren (naar keuze) ([[Ingelegde citroenen|zelf maken]])
 - 1 verse [[rode peper]], als garnering (naar keuze)
 
 ### Chermoula

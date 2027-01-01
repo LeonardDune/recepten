@@ -43,7 +43,7 @@ tags:
 - 60 ml fijngehakte [[witte ui]]
 - 1 theelepel koosjer [[zout]]
 - ½ theelepel gedroogde [[oregano]]
-- 16 [[maïstortilla|maïstortilla's]]
+- 16 [[maïstortilla|maïstortilla's]] ([[Maïstortilla's, basisrecept|zelf maken]])
 - 16 tandenstokers
 
 **Voor de salsa roja:**
@@ -61,7 +61,7 @@ tags:
 - Geraspte [[sla]]
 - Verkruimelde [[cotija]] of queso fresco
 - Gehakte [[koriander]]
-- [[crema|mexicaanse crema]]
+- [[crema|mexicaanse crema]] ([[Mexicaanse crema, basisrecept|zelf maken]])
 
 ## Bereiding
 

@@ -36,7 +36,7 @@ status: processed
 - 175 gram [[pindakaas]] (een half potje)
 - 3 eetlepels fijngehakte ui
 - 1 fijngehakt teentje [[knoflook]]
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 eetlepel [[ketjap manis]] (zoete sojasaus)
 - 1 eetlepel [[tamarinde]]
 - 1 eetlepel [[azijn]]

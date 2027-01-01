@@ -38,7 +38,7 @@ status: processed
 - 1/4 liter [[water]]
 - 3 eetlepels gehakte uien
 - 1 gehakt teentje [[knoflook]]
-- 1 theelepel [[sambal terasi]]
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]] (galangal)
 - 1 theelepel [[gemberpoeder|gemalen gember]]
 - 1 stengel [[sereh|citroengras]]

@@ -45,7 +45,7 @@ tags:
 
 - 3 eetlepels gehakte uien
 - 1 gehakt teentje [[knoflook]]
-- 1/2 theelepel [[sambal oelek]]
+- 1/2 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 2 eetlepels [[olie]]
 - 1 [[bouillonblokje]] opgelost in 3 dl water of bouillon of overgebleven jus
 

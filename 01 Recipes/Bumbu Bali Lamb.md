@@ -39,7 +39,7 @@ tags:
 - 2 dl [[water]]
 - 3 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
-- 2 theelepels [[sambal terasi]]
+- 2 theelepels [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]] (galangal)
 - 1/2 theelepel [[gemberpoeder|gemalen gember]]
 - 1 stengel [[sereh]] (citroengras)

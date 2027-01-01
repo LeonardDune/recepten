@@ -15,6 +15,8 @@ foodex2: A0EZD
 engels: hoisin
 allergenen: [soja, sesam]
 allergenen_etiket: [gluten]
+zelf_maken:
+  - "[[Hoisinsaus]]"
 ---
 
 ## Beschrijving

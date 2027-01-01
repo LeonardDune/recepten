@@ -37,7 +37,7 @@ status: processed
 - 1/2 kg [[rauwe garnalen|garnalen]] (bevroren, rauw en gepeld)
 - 3 eetlepels gesneden ui
 - 1 teentje [[knoflook]], gesneden
-- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek + 1/2 theelepel trassi)
+- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek + 1/2 theelepel trassi) ([[Sambal Trassi|zelf maken]])
 - 1 theelepel laos (galangal)
 - 1 theelepel Javaanse suiker
 - 1 stengel sereh (citroengras)

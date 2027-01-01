@@ -48,10 +48,10 @@ tags:
 - 1 kleine zoete [[paprika]], in reepjes gesneden
 - 1 kleine [[aubergine]]
 - 100 tot 200 gram [[vlees]]
-- 1/2 liter [[bouillon]]
+- 1/2 liter [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 3 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
-- 1 theelepel [[sambal terasi]]
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]]
 - 2 eetlepels asemwater ([[tamarinde]]) gemaakt van een stuk [[tamarinde]] ter grootte van een walnoot
 - 1 theelepel [[javaanse suiker]]

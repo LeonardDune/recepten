@@ -41,7 +41,7 @@ tried: false
 - 1 kleine ui, in dikke plakken
 - 4 teentjes knoflook, ongepeld
 - 2 verse jalapeños, in plakjes
-- 1 chipotle peper in adobosaus
+- 1 [[chipotlepepers in adobosaus|chipotle peper in adobosaus]] ([[Chipotlepepers in adobosaus, basisrecept|zelf maken]])
 - 1 limoen, uitgeperst
 - klein handje koriander
 - 4 eieren

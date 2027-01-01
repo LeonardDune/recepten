@@ -58,7 +58,7 @@ tags:
 
 ### Taart
 
-- 450 g [[warqa]] of [[filodeeg]] (zie notities)
+- 450 g [[warqa]] of [[filodeeg]] (zie notities) ([[Warqa, basisrecept|zelf maken]])
 - 115 g ongezouten [[boter]], gesmolten
 - 1 el [[plantaardige olie]]
 - 1 [[eidooier]], losgeklopt

@@ -10,6 +10,8 @@ foodex2: A044V
 engels: pesto
 allergenen: [melk, noten]
 allergenen_etiket: [pinda]
+zelf_maken:
+  - "[[Basilicumpesto, basisrecept]]"
 ---
 
 ## Beschrijving

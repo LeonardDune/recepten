@@ -35,11 +35,11 @@ status: processed
 
 ## Ingrediënten
 - 450 gram [[sperziebonen]]
-- 200 gram [[taugé]]
+- 200 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 1/6 blok [[santen]] (kokosroom)
 - 3 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
-- 1 theelepel [[sambal terasi]] (garnalenpasta)
+- 1 theelepel [[sambal terasi]] (garnalenpasta) ([[Sambal Trassi|zelf maken]])
 - 2 geroosterde [[kemirinoten|kemiri]] noten
 - 1/2 theelepel [[kentjoer]]
 - 2 [[salamblad|salambladen]]

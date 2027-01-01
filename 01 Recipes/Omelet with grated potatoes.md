@@ -39,7 +39,7 @@ status: processed
 ### Kruiden
 
 - 1 tablespoon chopped onion
-- 1/2 teaspoon sambal ulek
+- 1/2 teaspoon [[sambal oelek|sambal ulek]] ([[Sambal Ulek|zelf maken]])
 - juice of 1 clove of garlic
 - salt
 - pepper

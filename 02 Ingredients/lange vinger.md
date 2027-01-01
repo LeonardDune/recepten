@@ -14,6 +14,8 @@ aliases:
 foodex2: A009X
 engels: ladyfinger
 allergenen: [gluten, ei]
+zelf_maken:
+  - "[[Lange vingers, basisrecept]]"
 ---
 
 ## Beschrijving

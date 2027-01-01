@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A04NZ
 allergenen: [ei]
+zelf_maken:
+  - "[[Gezouten eendeneieren, basisrecept]]"
 ---
 
 ## Beschrijving

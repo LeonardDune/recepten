@@ -68,7 +68,7 @@ tags:
 - ¼ tl [[chilipoeder]]
 
 **Taco's**
-- 8 [[maïstortilla|maïstortilla's]]
+- 8 [[maïstortilla|maïstortilla's]] ([[Maïstortilla's, basisrecept|zelf maken]])
 - 480 ml geraspte [[oaxaca-kaas|Oaxaca-]] of [[monterey jack|Monterey Jack-kaas]]
 - gehakte [[koriander]], als topping
 - fijngesneden [[witte ui]], als topping

@@ -39,7 +39,7 @@ tags:
 ### Kruiden
 
 - 1 eetlepel gehakte [[ui|uien]]
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 theelepel [[javaanse suiker|gula jawa]] (Javaanse suiker)
 - 1 eetlepel [[sojasaus]]
 - [[zout]]

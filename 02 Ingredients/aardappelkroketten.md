@@ -13,6 +13,8 @@ aliases:
 foodex2: A011S
 allergenen: [gluten]
 allergenen_etiket: [ei, soja, melk]
+zelf_maken:
+  - "[[Aardappelkroketten, basisrecept]]"
 ---
 
 ## Beschrijving

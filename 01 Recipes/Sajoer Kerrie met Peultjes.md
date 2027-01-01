@@ -46,7 +46,7 @@ status: processed
 
 - 3 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 theelepel [[laos]]
 - 1 theelepel [[kurkuma|koenjit]]
 - 1 theelepel [[gemberpoeder]]

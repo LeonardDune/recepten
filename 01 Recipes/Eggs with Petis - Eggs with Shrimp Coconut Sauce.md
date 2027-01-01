@@ -45,7 +45,7 @@ tags:
 
 - 2 tablespoons of chopped onions
 - 2 chopped cloves of garlic
-- 1 teaspoon of [[sambal terasi]]
+- 1 teaspoon of [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 teaspoon of [[laos]] (galangal)
 - 1 teaspoon of Javanese sugar
 - 1 tablespoon [[petis|petis udang]]

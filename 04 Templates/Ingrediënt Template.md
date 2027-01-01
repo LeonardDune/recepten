@@ -12,6 +12,7 @@ winkelnaam:
 foodex2: 
 allergenen: 
 allergenen_etiket: 
+zelf_maken: 
 ---
 
 ## Beschrijving

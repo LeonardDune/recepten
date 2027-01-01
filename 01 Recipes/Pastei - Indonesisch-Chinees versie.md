@@ -46,7 +46,7 @@ status: processed
 - 2 eetlepels gehakte [[selderij]]
 - sap van 1 teentje [[knoflook]]
 - 1 gesnipperd teentje knoflook
-- 2 eetlepels gebakken uien
+- 2 eetlepels [[gebakken uitjes|gebakken uien]] ([[Gebakken uitjes, basisrecept|zelf maken]])
 - 2 hardgekookte eieren
 - 1 rauw ei
 - peper

@@ -41,7 +41,7 @@ status: processed
 ## Ingrediënten
 - 1 middelgrote [[aubergine]]
 - 1/2 [[komkommer]]
-- 100 gram [[taugé]]
+- 100 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 100 gram [[kool]] (bijv. [[chinese kool|Chinese kool]], [[witte kool]] of [[groene kool|savooiekool]])
 - 100 gram [[kenari]] (te vervangen door amandelen of geroosterde zaden zoals pompoenpitjes, havermout en zonnebloempitten)
 - 2 eetlepels azijn
@@ -50,7 +50,7 @@ status: processed
 
 - 2 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes knoflook
-- 2 theelepels sambal terasi
+- 2 theelepels [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel Javaanse suiker
 - zout naar smaak
 - eventueel 1 eetlepel water

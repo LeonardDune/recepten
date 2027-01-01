@@ -48,7 +48,7 @@ tags:
 - 1,5 eetlepel [[maizena]]
 - 1 eetlepel [[sojasaus]]
 - 2 eetlepels [[olie]]
-- 3/4 liter [[kippenbouillon]]
+- 3/4 liter [[kippenbouillon]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - weekwater van de paddenstoelen
 - zout naar smaak
 

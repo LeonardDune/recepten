@@ -34,10 +34,10 @@ tags:
 
 - 4 [[piepkuiken|piepkuikens]]
 - [[zout]] en [[peper]]
-- 60 g zachte [[knoflookboter]] of ongezouten [[boter]]
+- 60 g zachte [[knoflookboter]] of ongezouten [[boter]] ([[Knoflookboter, basisrecept|zelf maken]])
 - 1 el (15 ml) [[olijfolie]]
-- 1 el (4 tot 5 g) [[italiaanse kruiden]]
-- 1 el (12 g) [[creoolse kruiden]]
+- 1 el (4 tot 5 g) [[italiaanse kruiden]] ([[Italiaanse kruiden, basisrecept|zelf maken]])
+- 1 el (12 g) [[creoolse kruiden]] ([[Creools en cajunkruidenmengsel, basisrecept|zelf maken]])
 
 ### Vulling
 
@@ -50,7 +50,7 @@ tags:
 
 ### Bedruipvocht
 
-- 475 ml [[kippenbouillon]]
+- 475 ml [[kippenbouillon]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - 120 ml droge [[witte wijn]]
 - 60 ml vers [[citroensap]]
 

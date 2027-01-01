@@ -53,7 +53,7 @@ status: processed
 
 - [[olie]] (om in te bakken)
 - [[zout]] en peper
-- Hoisinsaus (om te serveren)
+- [[hoisinsaus|Hoisinsaus]] (om te serveren)
 
 ## Bereiding
 1. Kook de [[zoete aardappelnoedels|zoete aardappel mie]] volgens de aanwijzingen op de verpakking: breng water aan de kook en laat de mie 5 minuten meekoken.

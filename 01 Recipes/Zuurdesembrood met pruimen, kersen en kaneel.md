@@ -36,7 +36,7 @@ tags:
 
 - 20 g [[manitobabloem]] of andere sterke tarwebloem
 - 10 g [[roggemeel|volkoren roggemeel]]
-- 7,5 g actieve [[desem]]
+- 7,5 g actieve [[desem]] ([[Zuurdesemstarter maken|zelf maken]])
 - 27,5 g [[water]]
 
 ### Deeg

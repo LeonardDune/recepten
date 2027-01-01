@@ -39,7 +39,7 @@ status: processed
 - 1/4 kg [[schapenvlees|gehakt schapenvlees]]
 - 2 eetlepels geraspte [[santen]] (blok)
 - 2 eetlepels [[kokosrasp]]
-- 2 dl [[bouillon]]
+- 2 dl [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 1 eetlepel [[ketjap manis|ketjap]] (sojasaus)
 - [[zout]]
 - 1 theelepel [[nootmuskaat]]

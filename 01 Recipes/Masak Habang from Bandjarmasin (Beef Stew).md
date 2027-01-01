@@ -43,7 +43,7 @@ status: processed
 
 - 3 tablespoons finely chopped onions
 - 2 finely chopped cloves of garlic
-- 2 teaspoons of [[sambal terasi]]
+- 2 teaspoons of [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 3 roasted kemirie (candle nuts)
 - 1 teaspoon of Javanese sugar
 - piece of asem the size of a walnut (tamarind)

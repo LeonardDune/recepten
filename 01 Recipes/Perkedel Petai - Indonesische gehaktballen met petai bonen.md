@@ -40,7 +40,7 @@ status: processed
 - 100 gram [[petehbonen]]
 - 1 ei
 - [[olie]] of boter
-- 2 geroosterde [[witbrood|boterhammen]] of 2 eetlepels paneermeel
+- 2 geroosterde [[witbrood|boterhammen]] of 2 eetlepels paneermeel ([[Wit brood, basisrecept|zelf maken]])
 - 4 eetlepels gehakte ui
 - 2 gehakte teentjes knoflook
 - 1 theelepel peper

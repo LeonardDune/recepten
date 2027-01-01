@@ -31,7 +31,7 @@ tags:
 ## Ingrediënten
 
 - 3 el [[olijfolie]], extra vierge
-- 2 plakken [[stokbrood]] van 2,5 cm
+- 2 plakken [[stokbrood]] van 2,5 cm ([[Desembaguettes|zelf maken]])
 - 4 teentjes [[knoflook]], gepeld
 - 2 el gehakte [[peterselie]]
 - 100 g stevige Spaanse [[chorizo]], in plakjes van ruim een halve cm
@@ -42,7 +42,7 @@ tags:
 - 1/2 tl [[djinten|gemalen komijn]]
 - 2 [[tomaat|tomaten]], fijn geraspt
 - 1 pot gare [[witte bonen]] (700 g), uitgelekt en afgespoeld
-- 720 ml [[kippenbouillon]]
+- 720 ml [[kippenbouillon]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - 2 [[laurierblad|laurierblaadjes]]
 - 100 g verse [[spinazie]]
 - 1/2 tl [[sherryazijn]]

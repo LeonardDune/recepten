@@ -44,7 +44,7 @@ status: processed
 ### Kruiden
 
 - juice of 2 cloves of garlic
-- 1 tablespoon of [[sambal oelek]]
+- 1 tablespoon of [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 3 tablespoons of sweet soy sauce (kecap manis)
 - 1/2 teaspoon of [[vetsin]] (monosodium glutamate) - optional
 - pepper

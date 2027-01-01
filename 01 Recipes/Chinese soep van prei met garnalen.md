@@ -34,7 +34,7 @@ tags:
 > Een eenvoudige en snelle Chinese soep van prei en garnalen, op smaak gebracht met Chinese sherry (Shaohsing wijn) en sojasaus. De soep is zeer licht en klaar in 25 minuten. Gebaseerd op recept #122 uit Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten
-- 1 liter [[kippenbouillon]]
+- 1 liter [[kippenbouillon]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - 100 gram [[prei]]
 - 100 gram [[garnalen]] (gekookt)
 - 50 gram [[laksa]] (noedels)

@@ -39,7 +39,7 @@ status: processed
 - 3 [[ei|eieren]]
 - 1 theelepel [[vanillesuiker]]
 - 1 zakje [[bakpoeder]] (15 gram)
-- 1 theelepel [[pandanextract]]
+- 1 theelepel [[pandanextract]] ([[Pandan Extract Zelf Maken|zelf maken]])
 - halve theelepel [[zout]]
 - +/- 50 gram [[kokosrasp|geraspte kokos]] (voor de bovenkant)
 

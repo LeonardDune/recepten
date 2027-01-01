@@ -38,7 +38,7 @@ status: processed
 - 1 tl [[karwijzaad]]
 - 4 takjes [[tijm]]
 - 2-3 el [[olijfolie]]
-- 250 ml [[runderbouillon]]
+- 250 ml [[runderbouillon]] ([[Runderbouillon, basisrecept|zelf maken]])
 - 3 el [[tomatenketchup]]
 - 1½ tl [[balsamicoazijn]]
 - [[zout]] en [[peper]]

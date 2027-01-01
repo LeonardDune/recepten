@@ -58,7 +58,7 @@ tags:
 
 ### Taco's
 
-- 24 [[maïstortilla|maïstortilla's]] van 15 cm
+- 24 [[maïstortilla|maïstortilla's]] van 15 cm ([[Maïstortilla's, basisrecept|zelf maken]])
 - 230 g [[zure room]]
 - [[sriracha]], om te besprenkelen
 - 4 el (36 g) geroosterd [[sesamzaad]]

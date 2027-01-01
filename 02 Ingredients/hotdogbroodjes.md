@@ -12,6 +12,8 @@ aliases:
 foodex2: A00BL
 allergenen: [gluten]
 allergenen_etiket: [ei, soja, melk, sesam]
+zelf_maken:
+  - "[[Hamburgerbroodjes, basisrecept]]"
 ---
 
 ## Beschrijving

@@ -13,6 +13,8 @@ winkelnaam:
 foodex2: A042Z
 engels: italian seasoning
 allergenen: []
+zelf_maken:
+  - "[[Italiaanse kruiden, basisrecept]]"
 ---
 
 ## Beschrijving

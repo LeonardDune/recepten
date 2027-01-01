@@ -35,10 +35,10 @@ tags:
 ## Ingrediënten
 - 1 kg [[makreel]]
 - 2 dl [[water]]
-- 2 eetlepels [[gebakken uitjes]] (bawang goreng)
+- 2 eetlepels [[gebakken uitjes]] (bawang goreng) ([[Gebakken uitjes, basisrecept|zelf maken]])
 - 5 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
-- 2 theelepels [[sambal oelek]]
+- 2 theelepels [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1/2 theelepel [[kurkuma|koenjit]] (kurkuma/geelwortel)
 - [[tamarinde|asem]] (tamarinde) ter grootte van een walnoot
 - [[peper]]

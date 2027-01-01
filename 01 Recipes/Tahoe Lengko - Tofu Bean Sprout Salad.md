@@ -37,7 +37,7 @@ status: processed
 ## Ingrediënten
 - 1 blok [[tofu]]
 - 1 kleine [[komkommer]]
-- +/- 100 gram [[taugé]] (taugé)
+- +/- 100 gram [[taugé]] (taugé) ([[Homemade Bean Sprouts|zelf maken]])
 - 8 eetlepels [[olie]]
 - 2 eetlepels [[azijn]]
 
@@ -45,7 +45,7 @@ status: processed
 
 - 5 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
-- 1 eetlepel [[sambal oelek]]
+- 1 eetlepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 eetlepel [[suiker]]
 - 4 eetlepels [[ketjap manis]]
 - [[zout]]

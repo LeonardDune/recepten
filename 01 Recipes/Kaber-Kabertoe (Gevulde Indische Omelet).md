@@ -47,7 +47,7 @@ status: processed
 - 2 eetlepels gesnipperde uien
 - 1/2 theelepel ketoembar
 - 1/4 theelepel djinten
-- 1 theelepel sambal oelek
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1/2 theelepel koenjit
 - 1/2 theelepel terasi
 - peper

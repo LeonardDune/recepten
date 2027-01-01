@@ -51,7 +51,7 @@ tags:
 
 ### Serveren
 
-- warme [[maïstortilla|maïstortilla's]]
+- warme [[maïstortilla|maïstortilla's]] ([[Maïstortilla's, basisrecept|zelf maken]])
 - 2 [[witte ui|witte uien]], gesnipperd
 - 1 bosje [[koriander]]
 - 3 [[limoen|limoenen]]

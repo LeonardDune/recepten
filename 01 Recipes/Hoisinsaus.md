@@ -46,7 +46,7 @@ status: processed
 - 4 theelepels [[mirin]] (Japanse kookwijn)
 - 1 theelepel [[chilisaus]] (Thaise zoete [[chilisaus]])
 - 2 geplette tenen [[knoflook]]
-- 1/2 theelepel [[5-kruidenpoeder]] (Chinees)
+- 1/2 theelepel [[5-kruidenpoeder]] (Chinees) ([[Vijfkruidenpoeder, basisrecept|zelf maken]])
 - 1/2 theelepel [[sesamolie]]
 - 1/2 theelepel [[zout]]
 

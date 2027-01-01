@@ -35,7 +35,7 @@ tags:
 
 ## Ingrediënten
 - 1/2 [[komkommer]]
-- 100 gram [[taugé]]
+- 100 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 100 gram [[kool]] (wit, groen of een andere soort)
 - 4 eetlepels [[azijn]]
 - 8 [[sjalot|sjalotten]] (gehalveerd)

@@ -51,7 +51,7 @@ tags:
 
 - 5 eetlepels gehakte uien
 - 3 gehakte teentjes [[knoflook]]
-- 2 theelepels [[sambal terasi]]
+- 2 theelepels [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 3 geroosterde [[kemirinoten|kemiries]] of kaarsnoten (ca. 10 minuten in de oven op 160 graden Celsius)
 - 2 theelepels [[laos]]
 - 2 theelepels [[javaanse suiker]]

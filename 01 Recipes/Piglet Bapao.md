@@ -42,7 +42,7 @@ status: processed
 - 2 grote uien (250 gram)
 - 4 teentjes [[knoflook]]
 - 4 eetlepels [[ketjap manis|zoete sojasaus]]
-- 1 eetlepel [[hete ketjap|pittige zoete sojasaus]]
+- 1 eetlepel [[hete ketjap|pittige zoete sojasaus]] ([[Hete Ketjapsaus II|zelf maken]])
 - 2 [[lente-ui|lente-uitjes]], fijngehakt
 - zwarte [[sesamzaad|sesamzaadjes]]
 

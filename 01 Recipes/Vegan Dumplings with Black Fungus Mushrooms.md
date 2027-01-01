@@ -47,7 +47,7 @@ status: processed
 - 1/2 theelepel [[peper]]
 - 1/2 theelepel [[zout]]
 - 2 theelepels [[vissaus]] (optioneel, niet vegan)
-- [[wontonvellen|deegvellen]] voor dumplings (20-25 stuks)
+- [[wontonvellen|deegvellen]] voor dumplings (20-25 stuks) ([[Dumpling Deeg|zelf maken]])
 - [[maizena]] (om te bestuiven)
 
 ## Bereiding

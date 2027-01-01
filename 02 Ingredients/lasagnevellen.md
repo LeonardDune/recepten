@@ -10,6 +10,8 @@ foodex2: A007L
 engels: lasagna
 allergenen: [gluten]
 allergenen_etiket: [ei]
+zelf_maken:
+  - "[[Verse eierpasta, basisrecept]]"
 ---
 
 ## Beschrijving

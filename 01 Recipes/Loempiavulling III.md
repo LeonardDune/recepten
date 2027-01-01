@@ -34,11 +34,11 @@ status: processed
 > Een knapperige en rijke loempiavulling met garnalen en varkensgehakt, gebaseerd op recept #537 uit Beb Vuyk's Groot Indonesisch Kookboek. De combinatie van vis en vlees geeft een heerlijke smaak, waarbij de garnalen voor een fijne zoute toets zorgen en de prei en taogé voor een knapperige bite.
 
 ## Ingrediënten
-- 10 [[loempiavellen|loempiavelletjes]]
+- 10 [[loempiavellen|loempiavelletjes]] ([[Homemade spring roll wraps (lumpia wraps)|zelf maken]])
 - 150 gram mager [[varkensgehakt]]
 - 100 gram [[rauwe garnalen|garnalen]]
 - 1 eetlepel gesneden [[prei]]
-- 2 eetlepels [[taugé]]
+- 2 eetlepels [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - [[sojaolie]]
 - [[zout]]
 

@@ -45,7 +45,7 @@ status: processed
 
 - 1 eetlepel gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
-- 1 theelepel [[sambal terasi]]
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1/2 theelepel [[laos]]
 - 1 theelepel [[ketoembar]]
 - 1/2 theelepel [[djinten]]

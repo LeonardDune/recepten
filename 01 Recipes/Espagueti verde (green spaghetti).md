@@ -36,7 +36,7 @@ status: processed
 - 4 garlic cloves, chopped
 - 1 [[jalapeño]], stemmed and seeded
 - 1 block (8 oz) cream cheese
-- 1 cup (8 fl oz) chicken or vegetable stock
+- 1 cup (8 fl oz) [[bouillon|chicken or vegetable stock]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 1 cup [[koriander]] leaves
 - 4 oz [[queso fresco]] cheese, grated, plus a little more to serve
 - 1 lb [[spaghetti]] pasta

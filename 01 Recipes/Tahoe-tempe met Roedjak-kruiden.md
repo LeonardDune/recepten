@@ -46,7 +46,7 @@ status: processed
 
 - 3 eetlepels gehakte uien
 - 2 gehakte [[knoflook|knoflookteentjes]]
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 4 geroosterde [[kemirinoten|kemiri-noten]] (kluwak)
 - 1 theelepel [[laos]] (galangal)
 - 2 theelepels [[javaanse suiker]] (gula Jawa)

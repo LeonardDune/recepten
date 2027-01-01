@@ -44,7 +44,7 @@ status: processed
 - 50 gram [[rode ui]]
 - 1 teentje [[knoflook]], fijngehakt
 - 1 [[lente-ui]]
-- [[loempiavellen]] (uit de vriezer)
+- [[loempiavellen]] (uit de vriezer) ([[Homemade spring roll wraps (lumpia wraps)|zelf maken]])
 - beetje [[melk]]
 - 15 gram verse [[gember]]
 - 1 theelepel [[ketoembar]] (korianderpoeder)

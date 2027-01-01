@@ -39,10 +39,10 @@ tags:
 - 2 eetlepels [[plantaardige olie]]
 - 1 middelgrote [[ui]], gesnipperd
 - 2 teentjes [[knoflook]], gehakt
-- 2 eetlepels [[tacokruiden]] (zoals Old El Paso)
+- 2 eetlepels [[tacokruiden]] (zoals Old El Paso) ([[Tacokruiden, basisrecept|zelf maken]])
 - 1 blik (280 g) [[champignonroomsoep]]
 - 1 blik (425 g) geroosterde [[tomatenblokjes met chilipepers]]
-- 120 ml [[kippenbouillon]]
+- 120 ml [[kippenbouillon]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - 480 ml geraspte [[kip|rotisserie kip]]
 - 240 ml [[maïs|diepvries-maïs]]
 - 1 blik (425 g) [[zwarte bonen]], uitgelekt en gespoeld
@@ -53,7 +53,7 @@ tags:
 - gehakte [[rode ui]], ter garnering
 - gehakte [[koriander]], ter garnering
 - [[hete saus]], ter garnering
-- [[tajín-kruiden|tajín kruiden]], ter garnering
+- [[tajín-kruiden|tajín kruiden]], ter garnering ([[Chili-limoenkruiden, basisrecept|zelf maken]])
 
 ## Bereiding
 

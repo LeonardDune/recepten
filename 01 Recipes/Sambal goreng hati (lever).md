@@ -39,7 +39,7 @@ status: processed
 - 1/4 kg [[lever]] (elk soort)
 - 3 eetlepels gehakte ui
 - 1 teentje gehakte [[knoflook]]
-- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal ulek en 1/2 theelepel terasi)
+- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal ulek en 1/2 theelepel terasi) ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]] (galangal)
 - 1 dl asemwater gemaakt van een stuk asem ter grootte van een walnoot ([[tamarinde]])
 - 1 theelepel [[javaanse suiker]]

@@ -46,7 +46,7 @@ tags:
 
 ### Serveren
 
-- warme [[maïstortilla|maïstortilla's]]
+- warme [[maïstortilla|maïstortilla's]] ([[Maïstortilla's, basisrecept|zelf maken]])
 - salsa verde of ingelegde [[jalapeño]]
 
 ## Bereiding

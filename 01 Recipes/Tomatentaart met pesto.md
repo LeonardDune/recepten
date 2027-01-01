@@ -30,15 +30,15 @@ tags:
 
 ## Ingrediënten
 
-- 1 rol [[hartige taartdeeg|deeg hartige taart]]
+- 1 rol [[hartige taartdeeg|deeg hartige taart]] ([[Korstdeeg (Hartig)|zelf maken]])
 - 4 middelgrote [[tomaat|tomaten]]
 - 10 [[kerstomaatjes|cherrytomaatjes]]
 - 1 handje [[basilicum]]
 - 200 gr [[roomkaas]] (Philadelphia)
-- 2 eetlepels [[pesto]]
+- 2 eetlepels [[pesto]] ([[Basilicumpesto, basisrecept|zelf maken]])
 - 1 eetlepel [[paneermeel]]
 - 2 [[ei|eieren]]
-- [[balsamico crème]]
+- [[balsamico crème]] ([[Balsamicocrème, basisrecept|zelf maken]])
 
 ---
 

@@ -37,7 +37,7 @@ tags:
 - 1 kop [[water]]
 - 2 eetlepels [[olie]]
 - 3 eetlepels gehakte [[ui|uien]]
-- 1 theelepel [[sambal terasi]] (garnalenpasta chilisaus)
+- 1 theelepel [[sambal terasi]] (garnalenpasta chilisaus) ([[Sambal Trassi|zelf maken]])
 - 1 eetlepel verse of 1 theelepel gedroogde [[basilicum]]
 
 ## Bereiding

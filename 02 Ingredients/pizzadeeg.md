@@ -11,6 +11,8 @@ aliases:
 foodex2: A008J
 engels: pizza dough
 allergenen: [gluten]
+zelf_maken:
+  - "[[Pizzadeeg, basisrecept]]"
 ---
 
 ## Beschrijving

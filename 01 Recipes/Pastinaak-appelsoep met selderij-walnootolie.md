@@ -47,7 +47,7 @@ tags:
 - 1½ tl [[ketoembar|gemalen koriander]]
 - 1 tl [[djinten|gemalen komijn]]
 - 4 cm [[gember]], geraspt, of 1 tl gemberpoeder
-- 1,5 l [[groentebouillon]] of kippenbouillon
+- 1,5 l [[groentebouillon]] of kippenbouillon ([[Groentebouillon, basisrecept|zelf maken]])
 - 250 ml [[water]]
 - 1 friszure [[appel]]
 - ½ [[citroen]], het sap

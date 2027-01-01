@@ -42,7 +42,7 @@ tags:
 - 1½ tl [[djinten|gemalen komijn]]
 - 1 tl [[ketoembar|gemalen koriander]]
 - 1 tl [[chilipoeder]], plus extra om over te strooien
-- ½ tl [[garam masala]]
+- ½ tl [[garam masala]] ([[Garam masala, basisrecept|zelf maken]])
 - 2 [[eiwit|eiwitten]] (gebruik de dooiers voor een ander recept)
 - 1 el [[olie]] om mee te bestrijken, plus extra om in te vetten
 - 1 tl [[chaat masala]]

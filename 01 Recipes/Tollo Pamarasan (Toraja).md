@@ -39,7 +39,7 @@ status: processed
 - 1/2 kg semi-vet [[varkensvlees]] (hamkoteletten of schouderkoteletten)
 - 3 eetlepels gehakte ui
 - 2 gehakte [[knoflook|knoflookteentjes]]
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 eetlepel gehakte [[bieslook]]
 - 1 dikke [[prei]] (wit gedeelte gesneden in ± 3 cm stukjes)
 - 6 [[kruidnagel|kruidnagels]]

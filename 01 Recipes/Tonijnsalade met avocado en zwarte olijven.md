@@ -38,7 +38,7 @@ tags:
 - 6 [[zwarte olijven]]
 - 5 takjes platte [[peterselie]]
 - 2 tl [[limoensap]]
-- 3 el [[mayonaise|glutenvrije mayonaise]]
+- 3 el [[mayonaise|glutenvrije mayonaise]] ([[Mayonaise, basisrecept|zelf maken]])
 - 2 el [[lactosevrije yoghurt]] (of Alpro nature)
 - snuf [[cayennepeper]]
 - snuf zout

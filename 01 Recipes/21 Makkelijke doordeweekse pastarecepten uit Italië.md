@@ -67,7 +67,7 @@ tags:
 - [[pancetta]]
 - [[rigatoni]]
 - [[tortellini]]
-- [[vleesbouillon]]
+- [[vleesbouillon]] ([[Runderbouillon, basisrecept|zelf maken]])
 - [[spaghetti]]
 - [[ei|eieren]]
 - [[parmezaanse kaas|parmezaan]]

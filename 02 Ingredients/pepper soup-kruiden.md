@@ -13,6 +13,8 @@ aliases:
   - Nigerian pepper soup mix
 foodex2: A042Y
 allergenen: []
+zelf_maken:
+  - "[[Pepper soup-kruiden, basisrecept]]"
 ---
 
 ## Beschrijving

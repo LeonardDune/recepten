@@ -42,7 +42,7 @@ status: processed
 
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
-- 2 theelepels [[sambal terasi]]
+- 2 theelepels [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]]
 - 1/2 theelepel [[gemberpoeder]]
 - 1 spriet [[sereh]]

@@ -13,6 +13,8 @@ foodex2: A042Y
 engels: red curry paste
 allergenen: []
 allergenen_etiket: [schaaldieren, vis]
+zelf_maken:
+  - "[[Rode Thaise currypasta, basisrecept]]"
 ---
 
 ## Beschrijving

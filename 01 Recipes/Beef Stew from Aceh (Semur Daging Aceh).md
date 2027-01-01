@@ -40,7 +40,7 @@ tags:
 
 - 3 eetlepels gehakte [[ui|uien]]
 - 1 gehakt teentje [[knoflook]]
-- 3 theelepels [[sambal oelek]]
+- 3 theelepels [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 2 theelepels [[ketoembar]] (koriander)
 - 1 theelepel [[kurkuma|koenjit]] (kurkuma)
 - 1 stengel [[sereh|citroengras]] (sereh)

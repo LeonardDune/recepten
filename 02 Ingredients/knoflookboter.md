@@ -12,6 +12,8 @@ winkelnaam:
 foodex2: A039C
 engels: garlic butter
 allergenen: [melk]
+zelf_maken:
+  - "[[Knoflookboter, basisrecept]]"
 ---
 
 ## Beschrijving

@@ -42,7 +42,7 @@ tags:
 
 ### Erbij
 
-- [[harissa]] of cayennepeper
+- [[harissa]] of cayennepeper ([[Harissa, basisrecept|zelf maken]])
 - [[olijfolie]], extra vierge
 - [[djinten|gemalen komijn]]
 

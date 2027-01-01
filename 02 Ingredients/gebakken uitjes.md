@@ -14,6 +14,8 @@ aliases:
 foodex2: A00ZA
 engels: fried onion
 allergenen: [gluten]
+zelf_maken:
+  - "[[Gebakken uitjes, basisrecept]]"
 ---
 
 ## Beschrijving

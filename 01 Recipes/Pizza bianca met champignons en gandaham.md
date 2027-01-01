@@ -46,7 +46,7 @@ tags:
 - takje [[tijm]]
 - scheutje [[olijfolie]]
 - [[peper]] en [[zout]]
-- 250 g [[ricotta]]
+- 250 g [[ricotta]] ([[Ricotta, basisrecept|zelf maken]])
 - 100 g [[parmezaanse kaas]]
 
 ### Afwerking

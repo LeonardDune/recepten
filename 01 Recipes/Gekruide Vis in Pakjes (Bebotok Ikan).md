@@ -44,7 +44,7 @@ status: processed
 ### Kruiden
 
 - 3 eetlepels gesnipperde [[ui|uien]]
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 2 theelepels [[ketoembar]]
 - 1 theelepel [[djinten]]
 - 1 theelepel [[laos]]

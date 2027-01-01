@@ -36,7 +36,7 @@ status: processed
 ## Ingrediënten
 - 2 [[eiwit|eiwitten]] (van grote tot middelgrote eieren)
 - 100 gram [[witte basterdsuiker]] (50 gram per eiwit)
-- 2 theelepels [[pandanextract]] (toko)
+- 2 theelepels [[pandanextract]] (toko) ([[Pandan Extract Zelf Maken|zelf maken]])
 - [[poedersuiker]]
 - eetbare [[zilveren parels]] om te garneren
 

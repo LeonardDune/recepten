@@ -40,7 +40,7 @@ tags:
 - 1/4 liter [[water]]
 - 3 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
-- 2 theelepels [[sambal terasi]]
+- 2 theelepels [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 2 theelepels [[gemberpoeder|gemalen gember]]
 - 1 stuk [[sereh]] (citroengras)
 - [[zout]]

@@ -15,6 +15,8 @@ foodex2: A041T
 engels: chicken broth
 allergenen: []
 allergenen_etiket: [gluten, selderij]
+zelf_maken:
+  - "[[Kippenbouillon, basisrecept]]"
 ---
 
 ## Beschrijving

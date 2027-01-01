@@ -39,7 +39,7 @@ tags:
 - 1/4 liter [[water]]
 - 5 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
-- 2 theelepels [[sambal terasi]] (chilisalsa met garnalenpasta)
+- 2 theelepels [[sambal terasi]] (chilisalsa met garnalenpasta) ([[Sambal Trassi|zelf maken]])
 - 5 geroosterde [[kemirinoten|kemiri]] noten (kemirinoten)
 - 1 theelepel [[gemberpoeder]]
 - 1 stengel [[sereh]] (citroengras)

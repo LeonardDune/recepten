@@ -48,7 +48,7 @@ tags:
 - 1 blikje (115 g) [[groene peper|groene pepers]]
 - 150 tot 160 g [[maïs|mais]], uit blik of de vriezer
 - 225 g [[fusilli]] of andere korte pasta
-- 500 ml [[runderbouillon]] of [[kippenbouillon]]
+- 500 ml [[runderbouillon]] of [[kippenbouillon]] ([[Runderbouillon, basisrecept|zelf maken]])
 - [[zout]] en [[peper]]
 
 ### Erbij (naar keuze)

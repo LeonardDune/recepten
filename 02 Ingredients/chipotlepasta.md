@@ -11,6 +11,8 @@ aliases:
   - chipotle paste
 foodex2: A019K
 allergenen: []
+zelf_maken:
+  - "[[Chipotlepepers in adobosaus, basisrecept]]"
 ---
 
 ## Beschrijving

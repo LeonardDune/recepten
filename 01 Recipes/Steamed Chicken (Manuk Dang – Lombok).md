@@ -36,7 +36,7 @@ status: processed
 
 ## Ingrediënten
 - 1 [[kip]] van ongeveer 1000 tot 1200 gram
-- 2 theelepels [[sambal terasi]] (trassi/chilisaus met garnalenpasta)
+- 2 theelepels [[sambal terasi]] (trassi/chilisaus met garnalenpasta) ([[Sambal Trassi|zelf maken]])
 - 1,5 theelepel [[laos]]/galangal
 - 1 theelepel [[gemberpoeder|gemalen gember]]
 - 1 theelepel [[kurkuma]]

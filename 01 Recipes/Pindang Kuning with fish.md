@@ -41,7 +41,7 @@ status: processed
 
 - 3 eetlepels gehakte uien
 - 2 gehakte teentjes knoflook
-- 1 theelepel sambal ulek
+- 1 theelepel [[sambal oelek|sambal ulek]] ([[Sambal Ulek|zelf maken]])
 - 1 theelepel galangal
 - 1 theelepel gemalen gember
 - 1 theelepel kurkuma

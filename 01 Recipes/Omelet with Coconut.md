@@ -40,7 +40,7 @@ status: processed
 
 - 1 tablespoon of chopped onions
 - juice of 1 clove of garlic
-- 1 teaspoon of [[sambal oelek]]
+- 1 teaspoon of [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - salt
 - pepper
 

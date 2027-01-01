@@ -46,7 +46,7 @@ status: processed
 - 1kg bone-in, skin-on chicken thighs (6 large ones)
 - 2 red and yellow peppers, sliced into thick strips
 - 1 red onion, sliced into wedges
-- 500g Sweet Potato Fries
+- 500g [[zoete aardappelfriet|Sweet Potato Fries]] ([[Zoete-aardappelfriet uit de oven, basisrecept|zelf maken]])
 - coriander leaves to serve
 - Greek yogurt to serve (optional)
 

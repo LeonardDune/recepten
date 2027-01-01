@@ -47,7 +47,7 @@ status: processed
 
 - 3 eetlepels gehakte uien
 - 2 gehakte teentjes [[knoflook]]
-- 2 theelepels [[sambal terasi]] (garnalenpasta met chilisaus)
+- 2 theelepels [[sambal terasi]] (garnalenpasta met chilisaus) ([[Sambal Trassi|zelf maken]])
 - 3 eetlepels [[tamarinde|tamarindepasta]]
 - 1 theelepel [[javaanse suiker]]
 - 1/2 theelepel Kaempferia galanga ([[kentjoer]])

@@ -34,7 +34,7 @@ status: processed
 > Een klassiek Indisch zoet-zure saus met gember uit het Groot Indonesisch Kookboek van Beb Vuyk. De saus is gemaakt met stem- of bakgember, tomatenpuree en azijn, en wordt gebonden met maizena. Heerlijk als saus over krokant gebakken vis zoals zeebaars.
 
 ## Ingrediënten
-- 2 dl [[bouillon]]
+- 2 dl [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 2 [[sjalot|sjalotten]]
 - 2 teentjes [[knoflook]]
 - 2 eetlepels [[tomatenpuree]]

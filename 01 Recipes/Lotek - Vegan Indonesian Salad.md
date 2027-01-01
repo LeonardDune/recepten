@@ -38,10 +38,10 @@ status: processed
 - 100 gram [[spinazie]]
 - 100 gram [[kool]]
 - 150 gram [[sperziebonen|bonen]] (of sneeuwerwten)
-- 100 gram [[taugé]]
+- 100 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 1 gekookte [[aardappel]]
 - 5 eetlepels [[pindakaas]]
-- 2 theelepels [[sambal oelek]]
+- 2 theelepels [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1/2 theelepel [[kentjoer]]
 - 2 eetlepels keuken [[tamarinde]] (asem)
 - 1-2 eetlepels [[water]]

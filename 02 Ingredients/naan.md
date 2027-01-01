@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A04KZ
 allergenen: [gluten, melk]
+zelf_maken:
+  - "[[Naan, basisrecept]]"
 ---
 
 ## Beschrijving

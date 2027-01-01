@@ -36,7 +36,7 @@ status: processed
 - 40g red Thai curry paste
 - 50ml mayonnaise
 - 160g carrot & cabbage slaw mix
-- 6 plain [[tortilla's|tortillas]]
+- 6 plain [[tortilla's|tortillas]] ([[Bloemtortilla's, basisrecept|zelf maken]])
 - 8ml [[sriracha]]
 - 5g coriander roughly chopped
 

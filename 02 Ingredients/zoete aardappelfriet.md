@@ -13,6 +13,8 @@ aliases:
 foodex2: A011N
 allergenen: []
 allergenen_etiket: [gluten]
+zelf_maken:
+  - "[[Zoete-aardappelfriet uit de oven, basisrecept]]"
 ---
 
 ## Beschrijving

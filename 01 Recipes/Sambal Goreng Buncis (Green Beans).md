@@ -39,7 +39,7 @@ status: processed
 - 1/4 kg [[sperziebonen]]
 - 3 eetlepels gehakte uien
 - 1 teentje [[knoflook]]
-- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek en 1/2 theelepel terasi)
+- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek en 1/2 theelepel terasi) ([[Sambal Trassi|zelf maken]])
 - 1 theelepel laospoeier
 - 1 theelepel Javaanse suiker
 - 1 stengel sereh (citroengras)

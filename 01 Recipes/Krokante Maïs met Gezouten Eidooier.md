@@ -41,7 +41,7 @@ status: processed
 - 200 g [[maïs|maïskorrels]] (van één maïskolf)
 - [[maizena]] naar behoefte
 - [[olie]] om in te frituren
-- 3-5 [[gezouten eidooiers]]
+- 3-5 [[gezouten eidooiers]] ([[Gezouten eendeneieren, basisrecept|zelf maken]])
 - snufje [[zout]]
 
 ## Bereiding

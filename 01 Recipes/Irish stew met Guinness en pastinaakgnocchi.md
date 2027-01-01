@@ -41,7 +41,7 @@ tags:
 - paar takjes [[tijm]]
 - 3 [[laurierblad|laurierblaadjes]]
 - 500 ml [[bier|Guinness]]
-- 1,5 l [[kippenbouillon]] of lamsbouillon
+- 1,5 l [[kippenbouillon]] of lamsbouillon ([[Kippenbouillon, basisrecept|zelf maken]])
 - klein bosje [[peterselie]]
 - [[peper]] en [[zout]]
 

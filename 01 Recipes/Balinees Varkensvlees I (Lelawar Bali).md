@@ -41,7 +41,7 @@ tags:
 
 - 5 eetlepels gesnipperde [[ui|uien]]
 - 5 gesnipperde teentjes [[knoflook]]
-- 1 theelepel [[sambal terasi]]
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[peper|zwarte peper]]
 - 1/2 theelepel [[kentjoer]] (kentjoer)
 - 4 gestampte [[jeruk purut]] blaadjes (citroenblad)

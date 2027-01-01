@@ -39,7 +39,7 @@ tags:
 - 1 el [[zout]]
 - 1 el [[peper]]
 - 1 1/2 el [[gemberpoeder]]
-- 1 el [[ras el hanout]]
+- 1 el [[ras el hanout]] ([[Ras el hanout, basisrecept|zelf maken]])
 - 1 1/2 tl [[kurkuma]]
 - 1 1/2 tl [[saffraan|saffraandraadjes]], voorzichtig verwarmd en verkruimeld
 
@@ -50,11 +50,11 @@ tags:
 - 1 hand verse [[koriander]], fijngehakt
 - 1 hand verse [[peterselie]], fijngehakt
 - 1,1 l [[water]]
-- 1 1/2 tl [[smen]]
+- 1 1/2 tl [[smen]] ([[Smen, basisrecept|zelf maken]])
 
 ### Erbij
 
-- 1 1/2 portie [[msemen]] (anderhalf keer een recept), in stukjes gescheurd
+- 1 1/2 portie [[msemen]] (anderhalf keer een recept), in stukjes gescheurd ([[Msemen, basisrecept|zelf maken]])
 
 ## Bereiding
 

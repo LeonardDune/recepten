@@ -36,7 +36,7 @@ tags:
 - ½ el fijne [[suiker|kristalsuiker]]
 - 540 g [[bloem]], plus extra om te bestuiven
 - 60 ml [[olijfolie]]
-- 125 g naturel [[yoghurt]]
+- 125 g naturel [[yoghurt]] ([[Zelf yoghurt maken met machine|zelf maken]])
 - 240 ml lauwwarm water
 - ¼ tl [[zout|zeezout]]
 

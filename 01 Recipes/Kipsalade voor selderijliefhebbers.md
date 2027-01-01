@@ -42,7 +42,7 @@ tags:
 - 3–4 grote stengels [[bleekselderij]], fijn gesneden (ongeveer 360 ml)
 - 3 [[lente-ui|lente-uitjes]], alle delen, fijngehakt
 - 1 eetlepel gladde [[dijonmosterd]], plus extra naar smaak
-- 3 eetlepels [[mayonaise]], plus extra naar smaak
+- 3 eetlepels [[mayonaise]], plus extra naar smaak ([[Mayonaise, basisrecept|zelf maken]])
 
 ## Bereiding
 

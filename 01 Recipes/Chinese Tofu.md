@@ -35,7 +35,7 @@ tags:
 ## Ingrediënten
 - 1 blok [[tofu]]
 - 100 gram zeer fijngehakte [[prei]]
-- 150 gram [[taugé]]
+- 150 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 8 eetlepels [[olie]]
 - sap van 1 [[citroen]]
 - 3 eetlepels gehakte [[ui|uien]]

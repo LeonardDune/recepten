@@ -43,7 +43,7 @@ tags:
 
 - 3 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
-- 1/2 theelepel [[sambal terasi]] (garnalenpasta chilisaus)
+- 1/2 theelepel [[sambal terasi]] (garnalenpasta chilisaus) ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]] (galangapoeder)
 - 1 [[bouillonblokje]]
 - 2 eetlepels [[olie]]

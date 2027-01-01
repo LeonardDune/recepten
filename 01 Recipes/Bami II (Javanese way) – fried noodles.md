@@ -44,7 +44,7 @@ tags:
 - 1 grote, gesneden [[prei]]
 - 100 gram rauwe gesneden [[kool]]
 - 100 gram [[peultjes]], schuin gesneden
-- 100 gram [[taugé]]
+- 100 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 3 eetlepels gesneden [[selderij]]
 - 1 eetlepel fijngehakt [[bieslook]]
 - [[sojasaus]]

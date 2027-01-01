@@ -48,7 +48,7 @@ status: processed
 - 5 theelepels [[hoisinsaus]]
 - Kikkoman [[sojasaus]] naar smaak
 - Handvol [[koriander]]
-- Handvol [[taugé]]
+- Handvol [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 1 [[avocado]]
 - Paar druppels [[citroensap|citroen- of limoensap]]
 - 1 eetlepel [[olie]] (om in te bakken)

@@ -37,7 +37,7 @@ tags:
 - 5 stengels [[bleekselderij]], in blokjes
 - 5 middelgrote [[wortel|wortels]], in blokjes
 - 4 tenen [[knoflook]], fijngehakt
-- 1,9 l [[groentebouillon]]
+- 1,9 l [[groentebouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 360 ml [[tomatenblokjes]] uit blik
 - 360 ml kleine [[linzen]] (afgemeten in een maatbeker)
 - 1 tl gedroogde [[oregano]]
@@ -48,7 +48,7 @@ tags:
 
 ### Erbij (naar keuze)
 
-- [[pesto]], [[olijfolie]] of geraspte [[pecorino]]
+- [[pesto]], [[olijfolie]] of geraspte [[pecorino]] ([[Basilicumpesto, basisrecept|zelf maken]])
 
 ## Bereiding
 

@@ -37,7 +37,7 @@ tags:
 - 140 g [[pure chocolade]], gehakt
 - 240 ml [[alchermes]]
 - 240 ml [[water]]
-- 24 [[lange vinger|lange vingers]]
+- 24 [[lange vinger|lange vingers]] ([[Lange vingers, basisrecept|zelf maken]])
 
 ### Garnering
 

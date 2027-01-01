@@ -33,7 +33,7 @@ tags:
 - 2 [[guajillo chili|gedroogde guajillopepers]]
 - 3 teentjes [[knoflook]]
 - ½ [[witte ui]]
-- 2 el [[achiotepasta]]
+- 2 el [[achiotepasta]] ([[Achiotepasta, basisrecept|zelf maken]])
 - 80 ml [[sinaasappelsap]]
 - 80 ml [[limoensap]]
 - 80 ml [[witte azijn]]

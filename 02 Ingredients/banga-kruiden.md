@@ -11,6 +11,8 @@ aliases:
   - banga spice mix
 foodex2: A042Y
 allergenen: []
+zelf_maken:
+  - "[[Banga-kruiden, basisrecept]]"
 ---
 
 ## Beschrijving

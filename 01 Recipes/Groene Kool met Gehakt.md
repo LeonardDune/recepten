@@ -42,7 +42,7 @@ status: processed
 - 30 g [[boter]]
 - 1 tl [[paprikapoeder]]
 - ½ tl [[nootmuskaat]], vers geraspt
-- 150 ml [[bouillon]] (runder- of groente)
+- 150 ml [[bouillon]] (runder- of groente) ([[Groentebouillon, basisrecept|zelf maken]])
 - 1 el [[mosterd]] (optioneel)
 - [[zout]] en [[peper]]
 

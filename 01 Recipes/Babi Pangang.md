@@ -43,7 +43,7 @@ tags:
 - 2 centimeter [[gember|verse gember]]
 - 1 ui
 - 2 tenen [[knoflook]]
-- 2 theelepels [[5-kruidenpoeder|5-spices mix]]
+- 2 theelepels [[5-kruidenpoeder|5-spices mix]] ([[Vijfkruidenpoeder, basisrecept|zelf maken]])
 - 1/2 [[citroen]]
 
 ### Saus

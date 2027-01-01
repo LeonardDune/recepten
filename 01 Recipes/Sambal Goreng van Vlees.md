@@ -40,7 +40,7 @@ status: processed
 - 1/4 kg [[vlees]] (bijv. karbonade), in blokjes van 2 cm
 - 3 eetlepels gesneden ui
 - 1 teentje gesneden [[knoflook]]
-- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek en 1/2 theelepel terasi)
+- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek en 1/2 theelepel terasi) ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]] (galangal)
 - 1 dl asemwater (gemaakt van een stukje asem ter grootte van een walnoot, of 1 theelepel [[tamarinde|tamarindepasta]] verdund met 1 dl water)
 - 1 theelepel Javaanse suiker ([[javaanse suiker|palmsuiker]])

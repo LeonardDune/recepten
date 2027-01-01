@@ -43,7 +43,7 @@ status: processed
 - vinegar
 - 5 tablespoons chopped onions
 - 2 chopped garlic cloves
-- 1 teaspoon of [[sambal oelek]]
+- 1 teaspoon of [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 teaspoon of Javanese sugar
 - 2 tablespoons soy sauce
 - salt

@@ -39,7 +39,7 @@ status: processed
 - 1/2 theelepel [[zout]]
 - 1/2 theelepel [[peper]]
 - 2 theelepel [[nootmuskaat]]
-- 2 eetlepels [[hete ketjap]]
+- 2 eetlepels [[hete ketjap]] ([[Hete Ketjapsaus II|zelf maken]])
 - 2 eetlepels gewone [[ketjap manis|ketjap]]
 - 1 eetlepel [[paneermeel]]
 - 3 eetlepels ui

@@ -36,8 +36,8 @@ status: processed
 - 2 egg whites
 - 100 grams of caster sugar (50 grams per egg white)
 - 1 teaspoon of vinegar or lemon juice
-- 1 teaspoon of pandan extract
-- [[lemon curd]]
+- 1 teaspoon of [[pandanextract|pandan extract]] ([[Pandan Extract Zelf Maken|zelf maken]])
+- [[lemon curd]] ([[Citroencrème (Lemon Curd)|zelf maken]])
 - whip cream
 - icing sugar
 - pandan leaf to decorate (optional)

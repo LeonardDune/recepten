@@ -43,7 +43,7 @@ tried: false
 - 2 gedroogde morita of [[chipotlepeper|chipotle pepers]], steeltjes verwijderd en zonder zaadjes
 - 2 tl [[komijnzaad]]
 - 2 tl gedroogde [[oregano]]
-- 960 ml [[kippenbouillon]]
+- 960 ml [[kippenbouillon]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - 2 el [[appelciderazijn]]
 - 2 blikken (à 425 g) [[hominy]] (pozole), uitgelekt
 - [[radijs|radijsjes]], in plakjes (om te serveren)

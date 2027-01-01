@@ -40,7 +40,7 @@ status: processed
 - 125 gram [[javaanse suiker|gula jawa]]
 - 150 gram [[margarine]] of boter (kamertemperatuur)
 - 50 ml [[melk]]
-- 5 gram [[5-kruidenpoeder|vijfkruidenmix]] (zwarte peper, kruidnagel, kaneel, gember en anijs)
+- 5 gram [[5-kruidenpoeder|vijfkruidenmix]] (zwarte peper, kruidnagel, kaneel, gember en anijs) ([[Vijfkruidenpoeder, basisrecept|zelf maken]])
 - 1 theelepel [[kardemom]]
 - 1 theelepel [[nootmuskaat]]
 - halve theelepel [[zout]]

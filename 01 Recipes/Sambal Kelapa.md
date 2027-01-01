@@ -40,7 +40,7 @@ status: processed
 
 ## Ingrediënten
 - 100 gram geraspte klapper (kokosmeel/[[kokosrasp]])
-- 4 eetlepels [[sambal terasi]]
+- 4 eetlepels [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]]
 - 2 theelepels [[ketoembar]]
 - 1/2 theelepel [[kentjoer]]

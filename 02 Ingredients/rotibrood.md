@@ -11,6 +11,8 @@ aliases:
 foodex2: A04KZ
 engels: roti
 allergenen: [gluten]
+zelf_maken:
+  - "[[Paratha roti, basisrecept]]"
 ---
 
 ## Beschrijving

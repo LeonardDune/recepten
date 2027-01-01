@@ -62,7 +62,7 @@ status: processed
 - 2 theelepels [[suiker]]
 - 1 eetlepel soya ([[ketjap asin]])
 - 2 theelepels [[maizena]]
-- 1 dl [[bouillon]]
+- 1 dl [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 
 ## Bereiding
 1. Kook de [[bouillon]] met de [[gember|gemberwortel]] gedurende een kwartier voor de gembersaus.

@@ -45,7 +45,7 @@ tags:
 
 ### Vouwen
 
-- 1 kg [[warqa]] of [[filodeeg]] (zie notities)
+- 1 kg [[warqa]] of [[filodeeg]] (zie notities) ([[Warqa, basisrecept|zelf maken]])
 - 55 g ongezouten [[boter]], gesmolten
 - 2 [[eidooier|eidooiers]], losgeklopt
 

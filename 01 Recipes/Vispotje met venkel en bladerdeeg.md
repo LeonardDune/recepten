@@ -40,9 +40,9 @@ tags:
 - ½ el [[venkelzaad]], gekneusd
 - ½ el [[korianderzaad]], gekneusd
 - 125 ml [[pastis]], zoals Pernod
-- 350 ml [[visbouillon]]
+- 350 ml [[visbouillon]] ([[Visbouillon, basisrecept|zelf maken]])
 - 1 kg visfilet, zoals [[wijting]] of [[schelvis]]
-- 200 g [[bladerdeeg]]
+- 200 g [[bladerdeeg]] ([[Snel bladerdeeg|zelf maken]])
 - 1 [[ei]]
 - [[peper]] en [[zout]]
 

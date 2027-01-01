@@ -41,7 +41,7 @@ tags:
 - 240 ml [[alikruik|alikruiken]] (naar keuze)
 - 2 tot 3 [[madame jeanette|scotch bonnets]], gemalen
 - 1 kleine [[ui]]
-- 1 el [[banga-kruiden]]
+- 1 el [[banga-kruiden]] ([[Banga-kruiden, basisrecept|zelf maken]])
 - 1 [[oburunbebe-stokje]]
 - 1 tot 2 el [[beletete|beleteteblad]]
 - 2 [[bouillonblokje|bouillonblokjes]], of ongeveer 1 tl bouillonpoeder

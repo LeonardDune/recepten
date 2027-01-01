@@ -12,6 +12,8 @@ aliases:
 foodex2: A042Y
 allergenen: []
 allergenen_etiket: [mosterd]
+zelf_maken:
+  - "[[Ras el hanout, basisrecept]]"
 ---
 
 ## Beschrijving

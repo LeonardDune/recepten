@@ -14,6 +14,8 @@ aliases:
   - pandan of andere kleurstof
 foodex2: A00VQ
 allergenen: []
+zelf_maken:
+  - "[[Pandan Extract Zelf Maken]]"
 ---
 
 ## Beschrijving

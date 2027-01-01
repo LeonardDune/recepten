@@ -36,7 +36,7 @@ status: processed
 
 ## Ingrediënten
 - 100 grams of grated coconut
-- 4 tablespoons of [[sambal terasi]] (shrimp paste)
+- 4 tablespoons of [[sambal terasi]] (shrimp paste) ([[Sambal Trassi|zelf maken]])
 - 1 teaspoon of [[laos]] (galangal)
 - 2 teaspoons of [[ketoembar]] (coriander)
 - 1/2 teaspoon [[kentjoer]]

@@ -39,7 +39,7 @@ tags:
 
 - 3 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
-- 1 theelepel [[sambal oelek]] (chilisalsa)
+- 1 theelepel [[sambal oelek]] (chilisalsa) ([[Sambal Ulek|zelf maken]])
 - 1 eetlepel [[mosterdpoeder]]
 - 1 theelepel witte [[suiker]]
 - 2 eetlepels [[sojasaus]] (kecap)

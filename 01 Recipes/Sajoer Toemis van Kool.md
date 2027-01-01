@@ -44,7 +44,7 @@ status: processed
 
 - 3 eetlepels gesnipperde ui
 - 1 gesnipperd teentje [[knoflook]]
-- 1/2 theelepel [[sambal terasi]]
+- 1/2 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]]
 - 1 [[bouillonblokje]]
 - 2 eetlepels [[olie]]

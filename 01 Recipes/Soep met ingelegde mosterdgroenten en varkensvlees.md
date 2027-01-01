@@ -41,8 +41,8 @@ tags:
 
 ### Soep
 
-- 150 g [[ingelegde mosterdgroente|ingelegde mosterdgroenten]]
-- 100 g [[taugé]]
+- 150 g [[ingelegde mosterdgroente|ingelegde mosterdgroenten]] ([[Ingelegde mosterdgroente, basisrecept|zelf maken]])
+- 100 g [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 8 teentjes [[knoflook]]
 - 3 [[gedroogde chilipeper|gedroogde chilipepers]]
 - 3 eetlepels [[olie|bakolie]]

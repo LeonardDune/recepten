@@ -37,14 +37,14 @@ status: processed
 > Een klassiek recept van Beb Vuyk (#543) voor gekookte pangsit of wontonsoep. Zelfgemaakte of gekochte wontons gevuld met rauw gehakt worden 10 minuten gekookt in een smaakvolle bouillon en afgemaakt met selderie of peterselie en prei. Heerlijk als voorgerecht, lunch of zelfs ontbijt.
 
 ## Ingrediënten
-- 1 liter sterke [[kippenbouillon]] (of runderbouillon, of mengsel van kippe- en varkensbouillon)
+- 1 liter sterke [[kippenbouillon]] (of runderbouillon, of mengsel van kippe- en varkensbouillon) ([[Kippenbouillon, basisrecept|zelf maken]])
 - 10 à 12 pangsits (wontons)
 - 1 eetlepel fijngehakte selderie (of peterselie)
 - 1 eetlepel fijngehakte prei
 - half uitje, fijngesneden
 - 1 salamblad (Aziatisch laurier)
 - 2 citroenblaadjes (jeruk purut)
-- wonton of dumplingdeeg (gekocht of zelfgemaakt)
+- [[wontonvellen|wonton of dumplingdeeg]] (gekocht of zelfgemaakt) ([[Dumpling Deeg|zelf maken]])
 - half om half gehakt (voor de vulling)
 - knoflook (voor de vulling)
 - peterselie (voor de vulling)

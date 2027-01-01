@@ -39,7 +39,7 @@ tags:
 - 6 [[radijs|radijsjes]]
 - 10 gram verse [[bieslook]]
 - 1 klein bolletje [[knoflook|chinese knoflook]] of 2 teentjes [[knoflook]]
-- 8 el [[mayonaise]]
+- 8 el [[mayonaise]] ([[Mayonaise, basisrecept|zelf maken]])
 - 3 el [[appelsap]]
 - peper en zout
 

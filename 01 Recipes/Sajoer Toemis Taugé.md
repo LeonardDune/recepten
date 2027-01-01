@@ -34,13 +34,13 @@ status: processed
 > Sajoer Toemis Taugé is een snel en knapperig Indonesisch roerbakgerecht op basis van taugé (taogé). Het gerecht is klaar in 20 minuten en moet direct worden gegeten, omdat taugé snel gist en van smaak verandert. Het recept is gebaseerd op recept #98 uit Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten
-- 400 gram [[taugé]]
+- 400 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 
 ### Kruiden
 
 - 3 eetlepels gesnipperde ui
 - 1 gesnipperd teentje [[knoflook]]
-- 1/2 theelepel [[sambal terasi]]
+- 1/2 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]]
 - 1 theelepel [[gemberpoeder]]
 - 1 [[bouillonblokje]] opgelost in 3 dl water

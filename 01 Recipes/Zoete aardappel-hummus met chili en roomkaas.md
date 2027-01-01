@@ -41,9 +41,9 @@ tags:
 - Zout en peper
 - 400 gram [[roomkaas]] naturel
 - 1 theelepel [[citroensap]]
-- Een scheutje [[chili-olie]]
+- Een scheutje [[chili-olie]] ([[Chinese chili-olie, basisrecept|zelf maken]])
 - [[zout|zeezoutvlokken]] (bijv. Maldon), voor garnering
-- [[stokbrood]], voor erbij
+- [[stokbrood]], voor erbij ([[Desembaguettes|zelf maken]])
 
 ## Bereiding
 

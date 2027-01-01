@@ -44,7 +44,7 @@ status: processed
 - 5 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
 - 1/2 theelepel [[kurkuma]]
-- 1 theelepel [[sambal terasi]]
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]]
 - 1 theelepel ketumbar ([[koriander]])
 - 1/2 theelepel jinten ([[djinten|komijn]])

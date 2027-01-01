@@ -9,6 +9,8 @@ origin:
 foodex2: A004Y
 engels: baguette
 allergenen: [gluten]
+zelf_maken:
+  - "[[Desembaguettes]]"
 ---
 
 ## Beschrijving

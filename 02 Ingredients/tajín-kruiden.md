@@ -11,6 +11,8 @@ aliases:
   - tajin
 foodex2: A042Y
 allergenen: []
+zelf_maken:
+  - "[[Chili-limoenkruiden, basisrecept]]"
 ---
 
 ## Beschrijving

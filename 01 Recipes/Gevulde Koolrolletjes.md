@@ -39,7 +39,7 @@ status: processed
 - 1/4 kg gehaktmengsel van [[schapenvlees]]
 - 2 eetlepels snippers van een blok [[santen]]
 - 2 eetlepels [[kokosrasp|kokosmeel]]
-- 2 dl [[bouillon]]
+- 2 dl [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 
 ### Kruiden
 

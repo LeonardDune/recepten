@@ -48,7 +48,7 @@ tags:
 
 - 5 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
-- 2 theelepels [[sambal terasi]] (garnalenpasta chilisaus)
+- 2 theelepels [[sambal terasi]] (garnalenpasta chilisaus) ([[Sambal Trassi|zelf maken]])
 - 3 gepufte [[kemirinoten|kemiries]] (kaarsnoten)
 - 2 theelepels [[laos]] of galangapoeder
 - 2 theelepels Javaanse suiker ([[javaanse suiker|gula jawa]])

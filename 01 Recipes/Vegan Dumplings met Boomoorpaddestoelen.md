@@ -49,7 +49,7 @@ status: processed
 - 1 theelepel [[sesamolie]]
 - 1/2 theelepel [[peper]]
 - 1/2 theelepel [[zout]]
-- 20-25 [[wontonvellen|dumpling deegvelletjes]]
+- 20-25 [[wontonvellen|dumpling deegvelletjes]] ([[Dumpling Deeg|zelf maken]])
 - [[maizena]] (voor het aanrecht)
 - [[bakpapier]] (voor het stoommandje)
 - chili en zoute [[ketjap asin|ketjapsaus]] (voor het serveren)

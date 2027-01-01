@@ -35,13 +35,13 @@ status: processed
 - 2 1/2 cups [[masa harina]]
 - 1 tsp baking powder
 - 1 tsp salt
-- 1 1/2 cups/12 fl oz chicken broth
+- 1 1/2 cups/12 fl oz [[kippenbouillon|chicken broth]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - 1 store-bought rotisserie chicken
-- 1 cup/8 fl oz [[salsa verde]]
-- [[crema]], to serve
+- 1 cup/8 fl oz [[salsa verde]] ([[Rokerige Salsa Verde|zelf maken]])
+- [[crema]], to serve ([[Mexicaanse crema, basisrecept|zelf maken]])
 - cilantro, to serve
 - chopped onion, to serve
-- extra [[salsa verde]], to serve
+- extra [[salsa verde]], to serve ([[Rokerige Salsa Verde|zelf maken]])
 
 ## Bereiding
 1. Soak the husks in very hot water for 30 minutes. Weigh them down with something heavy so they are submerged.

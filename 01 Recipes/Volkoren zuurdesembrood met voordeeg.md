@@ -34,7 +34,7 @@ tags:
 
 - 65 g [[volkorenmeel|volkoren tarwemeel]]
 - 65 g [[water]]
-- 15 g [[desem]]
+- 15 g [[desem]] ([[Zuurdesemstarter maken|zelf maken]])
 
 ### Deeg
 

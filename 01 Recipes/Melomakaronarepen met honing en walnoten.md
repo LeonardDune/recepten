@@ -33,7 +33,7 @@ tags:
 
 ### Bodem
 
-- 310 g [[melomakarona]] (ongeveer 6 stuks, al in honing gedompeld)
+- 310 g [[melomakarona]] (ongeveer 6 stuks, al in honing gedompeld) ([[Melomakarona, basisrecept|zelf maken]])
 - 60 g [[bloem]]
 - 40 g ongezouten [[boter]], gesmolten
 - 1/4 tl [[zout]]
@@ -54,7 +54,7 @@ tags:
 
 ### Kruimellaag
 
-- 150 g [[melomakarona]] (ongeveer 3 stuks, al in honing gedompeld)
+- 150 g [[melomakarona]] (ongeveer 3 stuks, al in honing gedompeld) ([[Melomakarona, basisrecept|zelf maken]])
 - 60 g [[bloem]]
 - 70 g koude ongezouten [[boter]], in blokjes, verdeeld in 60 g en 10 g
 - 30 g grof gehakte [[walnoten]]

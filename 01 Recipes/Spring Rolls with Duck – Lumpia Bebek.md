@@ -36,13 +36,13 @@ status: processed
 
 ## Ingrediënten
 - Deboned duck (pre-seasoned and pre-cooked, from freezer)
-- Spring roll skins (from freezer)
+- [[loempiavellen|Spring roll skins]] (from freezer) ([[Homemade spring roll wraps (lumpia wraps)|zelf maken]])
 - Cucumber
 - Spring onions
-- Bean sprouts
+- [[taugé|Bean sprouts]] ([[Homemade Bean Sprouts|zelf maken]])
 - Chili pepper
 - Frying oil
-- Home-made hoisin sauce (as dipping sauce)
+- Home-made [[hoisinsaus|hoisin sauce]] (as dipping sauce)
 
 ## Bereiding
 1. Ontdooi de stukken [[eend]] en bak ze knapperig in de oven gedurende 30 minuten.

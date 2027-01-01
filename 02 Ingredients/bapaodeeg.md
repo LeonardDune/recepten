@@ -10,6 +10,8 @@ aliases:
   - bapao deeg
 foodex2: A008G
 allergenen: [gluten]
+zelf_maken:
+  - "[[Ba Pao buns met gist en bakpoeder]]"
 ---
 
 ## Beschrijving

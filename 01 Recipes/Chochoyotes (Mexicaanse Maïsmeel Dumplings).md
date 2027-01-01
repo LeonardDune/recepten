@@ -46,11 +46,11 @@ tags:
 - 4 [[roma-tomaat|roma tomaten]]
 - ½ middelgrote [[witte ui]]
 - 2 teentjes [[knoflook]]
-- 2 tl [[groentebouillon]]
+- 2 tl [[groentebouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 240 ml water
 - 1 el [[olijfolie]]
 - 1 grote [[wortel]], geschild en in blokjes van 1,5 cm gesneden
-- 1,2 liter [[groentebouillon]]
+- 1,2 liter [[groentebouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 1 [[courgette]], in kwarten gesneden
 - 120 ml gele [[maïs|maïskorrels]]
 - 2 tl gemalen [[djinten|komijn]]

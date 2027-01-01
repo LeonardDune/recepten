@@ -12,6 +12,8 @@ aliases:
 foodex2: A046G
 engels: cranberry sauce
 allergenen: []
+zelf_maken:
+  - "[[Cranberrysaus, basisrecept]]"
 ---
 
 ## Beschrijving

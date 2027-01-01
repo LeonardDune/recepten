@@ -36,8 +36,8 @@ status: processed
 > Een hartige Chinese soep met ingelegde mosterdgroente (suan cai) en zijdezachte varkensplakjes. De plakjes worden bedekt met een zetmeelbeslag en zachtjes gepocheerd, waardoor ze een fluweelzachte textuur krijgen. De zure, aromatische soepbasis geeft dit gerecht zijn kenmerkende Sichuanese smaak.
 
 ## Ingrediënten
-- 150 g [[ingelegde mosterdgroente]] (suan cai)
-- 100 g [[taugé]]
+- 150 g [[ingelegde mosterdgroente]] (suan cai) ([[Ingelegde mosterdgroente, basisrecept|zelf maken]])
+- 100 g [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 8 teentjes [[knoflook]]
 - 3 [[gedroogde chilipeper|gedroogde chilipepers]]
 - 3 el [[olie|bakolie]]

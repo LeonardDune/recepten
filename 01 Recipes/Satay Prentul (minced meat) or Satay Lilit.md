@@ -38,7 +38,7 @@ status: processed
 - 1/10 coconut cream
 - 1 tablespoon of shredded onions
 - 2 shredded cloves of garlic
-- 1 teaspoon [[sambal terasi]] (chili salsa with shrimp paste)
+- 1 teaspoon [[sambal terasi]] (chili salsa with shrimp paste) ([[Sambal Trassi|zelf maken]])
 - 1/2 teaspoon [[laos]] (galangal)
 - 1 teaspoon [[ketoembar]] (coriander)
 - 1/2 teaspoon [[djinten]] (cumin)

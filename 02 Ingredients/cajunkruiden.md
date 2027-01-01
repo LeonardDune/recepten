@@ -15,6 +15,8 @@ foodex2: A042Z
 engels: cajun seasoning
 allergenen: []
 allergenen_etiket: [selderij]
+zelf_maken:
+  - "[[Creools en cajunkruidenmengsel, basisrecept]]"
 ---
 
 ## Beschrijving

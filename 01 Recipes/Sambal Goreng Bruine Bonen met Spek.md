@@ -39,7 +39,7 @@ status: processed
 - 100 gram mager [[rookspek]], in stukjes gesneden
 - 3 eetlepels gesneden ui
 - 1 teentje gesneden [[knoflook]]
-- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek en 1/2 theelepel terasi)
+- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek en 1/2 theelepel terasi) ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]]
 - 1 theelepel [[javaanse suiker]]
 - 1 spriet [[sereh]]

@@ -9,6 +9,8 @@ origin:
 foodex2: A007M
 allergenen: [gluten]
 allergenen_etiket: [ei]
+zelf_maken:
+  - "[[Verse eierpasta, basisrecept]]"
 ---
 
 ## Beschrijving

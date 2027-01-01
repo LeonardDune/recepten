@@ -42,7 +42,7 @@ status: processed
 - [[sesamzaad|sesamzaadjes]] (zwart of wit)
 - 1 ei
 - 1 theelepel [[zout]]
-- 1,5 theelepel [[pandanextract]]
+- 1,5 theelepel [[pandanextract]] ([[Pandan Extract Zelf Maken|zelf maken]])
 
 ## Bereiding
 1. Doe [[suiker]], [[zout]], [[pandanblad|pandanbladeren]] en 200 ml [[kokoswater]] in een pan en breng aan de kook totdat de [[suiker]] is opgelost.

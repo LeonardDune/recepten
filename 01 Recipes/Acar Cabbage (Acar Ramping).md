@@ -33,7 +33,7 @@ tags:
 > Acar Ramping is een warm en zuur Indonesisch koolgerecht met taugé. Het is een warme variant van de klassieke acar (ingelegde Indonesische groenten) en is 100% veganistisch. Het gerecht wordt gekruid met een zelfgemaakte bumbu van uien, knoflook, kemiries, kurkuma en gemberpoeder, en heeft een friszure smaak door de azijn. Heerlijk geserveerd met witte rijst en sambal.
 
 ## Ingrediënten
-- 100 gram [[taugé]] (bean sprouts)
+- 100 gram [[taugé]] (bean sprouts) ([[Homemade Bean Sprouts|zelf maken]])
 - 200 gram [[kool]] (witte, groene of [[groene kool|savooiekool]])
 - 200 gram [[wortel|wortelen]]
 - 1 dl [[water]]

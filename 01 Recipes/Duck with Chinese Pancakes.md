@@ -35,7 +35,7 @@ tags:
 - 700 gram [[wilde eend]]
 - 4 cm verse [[gember]], fijngehakt
 - 4 cm [[gember]] ongepeld, in twee stukken gesneden
-- 2-3 theelepels [[5-kruidenpoeder|5-spices mix]]
+- 2-3 theelepels [[5-kruidenpoeder|5-spices mix]] ([[Vijfkruidenpoeder, basisrecept|zelf maken]])
 - 1 theelepel [[zout]]
 
 ### Pannenkoekjes

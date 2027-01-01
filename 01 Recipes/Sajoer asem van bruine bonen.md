@@ -38,13 +38,13 @@ status: processed
 ## Ingrediënten
 - 1 blik [[bruine bonen]] (pot van ruim 700 gram)
 - 100 gram fijngesneden [[soepvlees]] of restjes tong of staartvlees
-- 4 dl sterke [[bouillon]]
+- 4 dl sterke [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 
 ### Kruiden
 
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
-- 1 theelepel [[sambal terasi]]
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]]
 - 4 eetlepels asemwater gemaakt van een stukje asem ter grootte van 2 walnoten
 - 1 theelepel [[javaanse suiker]]

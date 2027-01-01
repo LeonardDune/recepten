@@ -11,6 +11,8 @@ aliases:
 foodex2: A043V
 allergenen: []
 allergenen_etiket: [schaaldieren]
+zelf_maken:
+  - "[[Sambal Droge Garnalen - Sambal Boeboek Kering]]"
 ---
 
 ## Beschrijving

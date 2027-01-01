@@ -11,6 +11,8 @@ aliases:
   - mexican crema
 foodex2: A02NB
 allergenen: [melk]
+zelf_maken:
+  - "[[Mexicaanse crema, basisrecept]]"
 ---
 
 ## Beschrijving

@@ -38,7 +38,7 @@ tags:
 - 2 [[poblano peper|poblanopepers]]
 - 5 teentjes [[knoflook]]
 - 2 rijpe [[tomaat|tomaten]]
-- 3 el saus van [[chipotlepepers in adobosaus]]
+- 3 el saus van [[chipotlepepers in adobosaus]] ([[Chipotlepepers in adobosaus, basisrecept|zelf maken]])
 - 2 el [[tomatenpuree]]
 - 2 tl [[worcestersaus]]
 - ½ tl grof [[zout]]
@@ -47,7 +47,7 @@ tags:
 
 ### Taco's
 
-- 6 [[tortilla's]] van bloem of maïs
+- 6 [[tortilla's]] van bloem of maïs ([[Bloemtortilla's, basisrecept|zelf maken]])
 - 340 g geraspte [[oaxaca-kaas]] of [[mozzarella]]
 
 ### Serveren

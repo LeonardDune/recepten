@@ -11,6 +11,8 @@ aliases:
 foodex2: A02NG
 engels: yogurt
 allergenen: [melk]
+zelf_maken:
+  - "[[Zelf yoghurt maken met machine]]"
 ---
 
 ## Beschrijving

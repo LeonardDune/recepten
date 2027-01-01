@@ -10,6 +10,8 @@ aliases:
   - smen beldi
 foodex2: 
 allergenen: [melk]
+zelf_maken:
+  - "[[Smen, basisrecept]]"
 ---
 
 ## Beschrijving

@@ -11,6 +11,8 @@ aliases:
 foodex2: A0ETT
 allergenen: []
 allergenen_etiket: [schaaldieren, vis, soja]
+zelf_maken:
+  - "[[Snelle kimchi]]"
 ---
 
 ## Beschrijving

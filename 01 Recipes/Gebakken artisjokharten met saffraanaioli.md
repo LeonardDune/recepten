@@ -44,7 +44,7 @@ tags:
 
 - 2 teentjes [[knoflook]], grof gehakt
 - 1/4 tl [[saffraan|saffraandraadjes]]
-- 120 g magere [[mayonaise]]
+- 120 g magere [[mayonaise]] ([[Mayonaise, basisrecept|zelf maken]])
 - 1 tl [[dijonmosterd]]
 - 1 tl [[citroensap]]
 - 1 el [[olijfolie]], extra vierge

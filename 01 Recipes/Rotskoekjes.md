@@ -38,7 +38,7 @@ tags:
 ## Ingrediënten
 - 200 g [[zelfrijzend bakmeel]]
 - 1 tl [[bakpoeder]]
-- 1½ tl [[gemengde specerijen|gemengde spezerijen]]
+- 1½ tl [[gemengde specerijen|gemengde spezerijen]] ([[Gemengde specerijen, basisrecept|zelf maken]])
 - 100 g [[boter]]
 - 85 g lichte [[muscovadosuiker]]
 - 100 g gemengd [[gedroogd fruit]]

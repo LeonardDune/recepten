@@ -45,7 +45,7 @@ tags:
 - 400g blik [[gemengde bonen]]
 - 400g blik [[tomatenblokjes|gehakte tomaten]]
 - 1 el [[tomatenpuree]]
-- 1 liter heet [[groentebouillon]]
+- 1 liter heet [[groentebouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 2 tl [[knoflookpoeder|knoflookgranulaat]]
 - 1 el gedroogde [[oregano]]
 - 2 [[laurierblad|laurierblaadjes]]

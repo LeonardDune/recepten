@@ -38,7 +38,7 @@ status: processed
 - 3 eetlepels [[olie]]
 - 2 eetlepels gesnipperde [[ui|uien]]
 - 1 gesnipperd teentje [[knoflook]]
-- 1/2 theelepel [[sambal terasi]]
+- 1/2 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 2 [[groene lombok|groene lomboks]] (ontpit en in vieren gesneden)
 - 1 theelepel [[ketoembar]]
 - 1/2 theelepel [[laos]]

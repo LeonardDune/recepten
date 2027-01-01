@@ -45,7 +45,7 @@ tags:
 ### Koolsla
 
 - 60 ml [[crème fraîche]]
-- 60 ml [[mayonaise]]
+- 60 ml [[mayonaise]] ([[Mayonaise, basisrecept|zelf maken]])
 - 3 el [[sinaasappelsap]]
 - 1 el [[witte azijn]]
 - 200 g [[witte kool]], fijngesneden
@@ -54,7 +54,7 @@ tags:
 
 ### Serveren
 
-- 12 kleine [[bloemtortilla|bloemtortilla's]]
+- 12 kleine [[bloemtortilla|bloemtortilla's]] ([[Bloemtortilla's, basisrecept|zelf maken]])
 - salsa en ingelegde ui, naar keuze
 
 ## Bereiding

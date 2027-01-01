@@ -14,6 +14,8 @@ foodex2: A042Z
 engels: creole seasoning
 allergenen: []
 allergenen_etiket: [selderij]
+zelf_maken:
+  - "[[Creools en cajunkruidenmengsel, basisrecept]]"
 ---
 
 ## Beschrijving

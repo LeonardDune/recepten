@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A044C
 allergenen: []
+zelf_maken:
+  - "[[Geroosterde Tomatensalsa]]"
 ---
 
 ## Beschrijving

@@ -12,6 +12,8 @@ aliases:
 foodex2: A041T
 allergenen: []
 allergenen_etiket: [gluten, selderij]
+zelf_maken:
+  - "[[Runderbouillon, basisrecept]]"
 ---
 
 ## Beschrijving

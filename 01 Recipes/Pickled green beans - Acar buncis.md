@@ -34,7 +34,7 @@ status: processed
 
 ## Ingrediënten
 - 1/2 kg green beans
-- 1 dl broth
+- 1 dl [[bouillon|broth]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 2 tablespoons of oil
 - 4 tablespoons of vinegar
 

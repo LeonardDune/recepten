@@ -40,8 +40,8 @@ tags:
 - 60 ml vers [[sinaasappelsap]] (ongeveer 1 sinaasappel)
 - 2 eetlepels vers [[limoensap]] (ongeveer 1 limoen)
 - 4 teentjes [[knoflook]]
-- 3 [[chipotlepepers in adobosaus]]
-- 2 eetlepels [[adobosaus]]
+- 3 [[chipotlepepers in adobosaus]] ([[Chipotlepepers in adobosaus, basisrecept|zelf maken]])
+- 2 eetlepels [[adobosaus]] ([[Chipotlepepers in adobosaus, basisrecept|zelf maken]])
 - ½ middelgrote [[ui|gele ui]], grof gesneden
 - 2 eetlepels [[olijfolie]]
 - 1 eetlepel [[witte wijnazijn]]

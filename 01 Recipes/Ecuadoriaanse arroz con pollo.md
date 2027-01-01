@@ -41,7 +41,7 @@ tags:
 - 4 [[roma-tomaat|roma-tomaten]], ontveld, in blokjes
 - 1 [[paprika]], in blokjes
 - 240 ml [[bier]] of witte wijn
-- 360 ml [[kippenbouillon]] of water, zo nodig meer
+- 360 ml [[kippenbouillon]] of water, zo nodig meer ([[Kippenbouillon, basisrecept|zelf maken]])
 - 400 g [[rijst]]
 - 2 [[wortel|wortels]], in blokjes
 - 240 ml [[doperwt|doperwten]], vers of diepvries

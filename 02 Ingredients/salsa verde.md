@@ -9,6 +9,8 @@ origin:
 foodex2: A043V
 allergenen: []
 allergenen_etiket: [vis, mosterd]
+zelf_maken:
+  - "[[Rokerige Salsa Verde]]"
 ---
 
 ## Beschrijving

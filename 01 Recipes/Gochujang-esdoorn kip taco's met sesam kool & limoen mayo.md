@@ -40,13 +40,13 @@ tags:
 - 1 duimgroot stukje [[gember]]
 - 2 teentjes [[knoflook]]
 - 4 [[kippendij|kippendijtjes]] zonder vel
-- 6-8 kleine [[maïstortilla]]'s
+- 6-8 kleine [[maïstortilla]]'s ([[Maïstortilla's, basisrecept|zelf maken]])
 - 2 [[lente-ui|lente-uitjes]]
 - ¼ [[witte kool]]
 - 1 el [[sesamzaad|sesamzaadjes]], plus extra om te serveren
 - 1 el [[rijstazijn]]
 - klein handje [[koriander]]
-- 3 el [[mayonaise]]
+- 3 el [[mayonaise]] ([[Mayonaise, basisrecept|zelf maken]])
 - 1 [[limoen]]
 
 ## Bereiding

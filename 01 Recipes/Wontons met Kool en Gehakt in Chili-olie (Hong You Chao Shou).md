@@ -38,7 +38,7 @@ status: processed
 ## Ingrediënten
 
 ### Vulling (ca. 40 wontons)
-- 40 [[wontonvellen]]
+- 40 [[wontonvellen]] ([[Dumpling Deeg|zelf maken]])
 - 250 g [[groene kool]], zeer fijngesneden
 - 1 tl [[zout]] (om de kool te zouten)
 - 300 g [[varkensgehakt]] (of half-om-half)
@@ -52,7 +52,7 @@ status: processed
 - ¼ tl [[witte peper]]
 
 ### Chili-olie dressing
-- 4 el [[chili-olie]] met sediment (bijv. Lao Gan Ma of zelfgemaakt)
+- 4 el [[chili-olie]] met sediment (bijv. Lao Gan Ma of zelfgemaakt) ([[Chinese chili-olie, basisrecept|zelf maken]])
 - 3 el [[lichte sojasaus]]
 - 2 el [[chinkiang azijn|Chinkiang azijn]] (zwarte azijn)
 - 1 tl [[suiker]]

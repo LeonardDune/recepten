@@ -9,6 +9,8 @@ origin:
 foodex2: A0B9J
 allergenen: [vis]
 allergenen_etiket: [gluten]
+zelf_maken:
+  - "[[Kombu-dashi, basisrecept]]"
 ---
 
 ## Beschrijving

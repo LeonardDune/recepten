@@ -36,7 +36,7 @@ status: processed
 - 1/4 kg [[vlees]] (elk soort)
 - 3 eetlepels gesneden uien
 - 1 theelepel gesneden [[knoflook]]
-- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek en 1/2 theelepel terasi)
+- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek en 1/2 theelepel terasi) ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]] (galangal)
 - 1 dl asem ([[tamarinde]]) water gemaakt van een stuk asem ter grootte van een walnoot
 - 1 theelepel [[javaanse suiker]]

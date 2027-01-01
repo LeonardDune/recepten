@@ -55,14 +55,14 @@ tags:
 - 1/4 tl [[zout]]
 - 2 el fijngehakte [[koriander]]
 - 1 [[kaneelstokje]] (naar keuze)
-- 1 tl [[smen]] (naar keuze)
+- 1 tl [[smen]] (naar keuze) ([[Smen, basisrecept|zelf maken]])
 
 ### Afmaken
 
 - 1 [[kippenlever]] (naar keuze)
 - 1/4 tl [[saffraan]], fijngewreven
 - 120 ml [[groene olijven]]
-- 1 [[ingelegde citroen]], in parten, zonder pitten
+- 1 [[ingelegde citroen]], in parten, zonder pitten ([[Ingelegde citroenen|zelf maken]])
 
 ## Bereiding
 

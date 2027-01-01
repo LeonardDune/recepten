@@ -95,7 +95,14 @@ Notities in `05 Kookbasis/` leggen een techniek uit, in eigen woorden en met een
 - Frontmatter: `title`, `onderwerp` (de groep in de app, zoals `brood`), `volgorde` (nummer binnen de groep), `kort` (één regel voor in de lijst) en `bij`: bij welke recepten de uitleg staat. Mogelijk zijn `course/brood`, `method/wokken`, `main/kip` en `ingredient/santen` (de hoofdnaam uit `02 Ingredients/`). Met ` + ` moeten ze allebei kloppen: `method/stoven + main/rund`. De app toont hoogstens vier stukken op deze manier; een `[[verwijzing]]` in het recept zelf komt altijd mee.
 - Opmaak: kopjes met `##`, gewone alinea's en lijstjes met `-`. Verwijs met `[[naam]]` naar een recept of een andere uitleg. Geen tabellen of afbeeldingen, die toont de app niet.
 - Een basisrecept (deeg, room, cake) is geen uitleg maar een gewoon recept, met `course: deeg en basis`, `brood` of `cake en gebak`.
-- Verwijst een recept naar een basisrecept (een portie vlaaideeg), neem de ingrediënten daarvan dan over onder een eigen kopje, zodat de boodschappenlijst klopt. Zet in de bereiding een link naar het basisrecept.
+- **Onderdelen die zelf een recept zijn** (pizzadeeg, pico de gallo, bouillon, een kruidenmengsel), bij elk nieuw recept:
+  1. Kijk in de notitie van het ingrediënt of `zelf_maken` is gevuld. Zo ja: klaar, dan doet stap 5 de rest. Maak nooit een tweede basisrecept.
+  2. Staat er al een passend recept in de vault, zet dat dan onder `zelf_maken`: `  - "[[Pizzadeeg, basisrecept]]"`. Meer recepten mag, het beste bovenaan.
+  3. Anders: zet een rij in `## Basisrecepten gezocht` in `_Setup/Receptfeeds.md`, status `open`, met de site van het hoofdrecept vooraan en daarna een paar sites die bij de keuken passen. De GitHub Action zoekt en legt de vondst in `Binnengekomen/basis-<onderdeel>.json` (`soort: basis`). Meestal staat die er een paar minuten na de push, anders de volgende avond. Kies uit `gevonden` het recept dat echt alleen het onderdeel maakt. Schrijf het uit als gewoon recept met de titel `<Naam>, basisrecept` (nooit dezelfde naam als de ingrediëntnotitie), vul `zelf_maken`, zet de naam in de kolom status en verwijder het json-bestand.
+  4. Is `gevonden` leeg of past er niets, probeer dan één keer andere zoekwoorden of sites. Lukt ook dat niet, schrijf het basisrecept dan uit eigen kennis. Zet dan `source` leeg, `**Bron:** geen, door Claude uit eigen kennis geschreven en niet nagekookt` en als eerste regel onder de titel `> Let op: dit recept komt niet van een website of uit een boek.` Meld het ook in het verslag.
+  5. Draai `python brain.py --zelf`. Dat zet in elk hoofdrecept achter de regel `([[Pizzadeeg, basisrecept|zelf maken]])`. De app toont de link bij het ingrediënt. Staat het basisrecept ook op het weekmenu, dan haalt de app het onderdeel van de boodschappenlijst.
+  Niet voor wat je normaal kant-en-klaar koopt en thuis zelden maakt: ketjap, sojasaus, mosterd, ketchup, gedroogde pasta, kaas om te raspen, vleeswaar.
+- Verwijst een recept naar een basisrecept (een portie vlaaideeg), en is er geen ingrediënt met `zelf_maken` voor, neem de ingrediënten daarvan dan over onder een eigen kopje, zodat de boodschappenlijst klopt. Zet in de bereiding een link naar het basisrecept.
 
 ## Dataview Queries
 
@@ -119,6 +126,8 @@ Claude-routine "Recept Monitor" (cloud)
 De routine schrijft **niet** direct naar de laptop. GitHub fungeert als tussenlaag.
 
 ## Recept Monitor (routine)
+
+Elke avond verwerkt de routine ook de bestanden `basis-*.json`, zie Kookbasis.
 
 Elke avond haalt de routine "Recept Monitor" nieuwe recepten op van de sites in `_Setup/Receptfeeds.md` en zet ze volgens de regels in dit bestand in `01 Recipes/`. Hij vervangt de n8n-workflow met dezelfde naam. Die workflow plaatste links met zoeken en vervangen op letters (`safeLinkify`) en was zo de oorzaak van `c[[ham]]pignons`. Zet hem niet weer aan.
 

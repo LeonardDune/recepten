@@ -38,7 +38,7 @@ status: processed
 - 1/4 kg restjes gaar [[vlees]] of kip
 - 4 eetlepels gesneden ui
 - 2 teentjes gesneden knoflook
-- 1 theelepel sambal terasi
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 4 eetlepels asemwater, gemaakt van asem ter grootte van een walnoot
 - 3 theelepels Javaanse suiker
 - 1/2 dl azijn (ongekruid)

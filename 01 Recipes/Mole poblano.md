@@ -56,15 +56,15 @@ tags:
 - snufje [[marjolein]]
 - 115 g [[tomaat|tomaten]], geroosterd
 - 75 g [[tomatillo|tomatillo's]], geroosterd
-- 1 [[maïstortilla]]
-- 30 g oud [[stokbrood]]
+- 1 [[maïstortilla]] ([[Maïstortilla's, basisrecept|zelf maken]])
+- 30 g oud [[stokbrood]] ([[Desembaguettes|zelf maken]])
 - 85 g Mexicaanse of [[pure chocolade]]
-- 600 ml [[kippenbouillon]]
+- 600 ml [[kippenbouillon]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - ½ tl [[zout]]
 
 ### Serveren
 
-- 500 ml [[kippenbouillon]], om te verdunnen
+- 500 ml [[kippenbouillon]], om te verdunnen ([[Kippenbouillon, basisrecept|zelf maken]])
 - 4 el geroosterd [[sesamzaad]]
 - gare [[kip]] of kalkoen
 

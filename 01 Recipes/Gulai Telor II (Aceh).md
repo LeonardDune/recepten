@@ -40,7 +40,7 @@ status: processed
 
 - 2 eetlepels gehakte ui
 - 1 gehakt teentje knoflook
-- 1 theelepel sambal oelek
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 theelepel gemalen gember
 - 1 salamblad (Aziatisch laurierblad)
 - sap van 1 citroen (of limoen)

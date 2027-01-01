@@ -37,7 +37,7 @@ status: processed
 ## Ingrediënten
 - 100 gram [[kokosrasp]] (kokosmeel)
 - 100 gram jonge [[maïs]] uit blik (laten uitlekken)
-- 4 theelepels [[sambal terasi]]
+- 4 theelepels [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1/2 theelepel [[kentjoer]]
 - ontpitte [[tamarinde|asem]] ter grootte van een walnoot
 - 4 [[jeruk purut]] (fijngewreven)

@@ -9,6 +9,8 @@ origin:
 foodex2: A00ZA
 engels: roasted red pepper
 allergenen: []
+zelf_maken:
+  - "[[Geroosterde Paprika (Basisrecept)]]"
 ---
 
 ## Beschrijving

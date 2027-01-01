@@ -9,6 +9,8 @@ origin:
 foodex2: A043V
 allergenen: []
 allergenen_etiket: [gluten, soja, melk, selderij, mosterd]
+zelf_maken:
+  - "[[Chipotlepepers in adobosaus, basisrecept]]"
 ---
 
 ## Beschrijving

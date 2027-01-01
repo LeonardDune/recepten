@@ -55,7 +55,7 @@ status: processed
 - 1,5 eetlepel zoute ketjap ([[ketjap asin]])
 - 1 eetlepel zoete ketjap ([[ketjap manis]])
 - [[peper]] en zout
-- augurk (voor serveren)
+- [[augurk]] (voor serveren) ([[Knapperige zure augurken|zelf maken]])
 - dun gesneden omelet (voor serveren)
 
 ## Bereiding

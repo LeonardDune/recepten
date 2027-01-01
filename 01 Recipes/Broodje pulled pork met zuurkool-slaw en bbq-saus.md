@@ -47,7 +47,7 @@ tags:
 - 2 [[wortel|wortels]]
 - 1 [[appel]]
 - 1 [[rode ui]]
-- 100 g [[zuurkool]]
+- 100 g [[zuurkool]] ([[Zuurkool maken|zelf maken]])
 - takje platte [[peterselie]]
 - 2 el [[zure room]]
 - [[peper]] en [[zout]]
@@ -68,7 +68,7 @@ tags:
 
 ### Afwerking
 
-- 4 [[hamburgerbroodjes]]
+- 4 [[hamburgerbroodjes]] ([[Hamburgerbroodjes, basisrecept|zelf maken]])
 
 ## Bereiding
 

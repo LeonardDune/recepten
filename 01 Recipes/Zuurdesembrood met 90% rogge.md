@@ -34,7 +34,7 @@ tags:
 
 - 272 g [[roggemeel|volkoren roggemeel]]
 - 272 g [[water]]
-- 41 g actieve [[desem]]
+- 41 g actieve [[desem]] ([[Zuurdesemstarter maken|zelf maken]])
 
 ### Deeg
 

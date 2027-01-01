@@ -38,7 +38,7 @@ tags:
 - 1 kg [[kippendij|kippendijtjes]] (zonder bot, zonder vel)
 - 2 [[laurierblad|laurierblaadjes]]
 - 25g [[boter]]
-- [[hamburgerbroodjes]] om te serveren
+- [[hamburgerbroodjes]] om te serveren ([[Hamburgerbroodjes, basisrecept|zelf maken]])
 - [[sla|salade]] en/of [[coleslaw]] om te serveren
 
 ## Bereiding

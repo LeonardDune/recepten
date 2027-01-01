@@ -49,7 +49,7 @@ tags:
 - 1 gehakt teentje [[knoflook]]
 - 1 theelepel [[laos|galangapoeder]] (laos)
 - 1/2 theelepel [[gemberpoeder]]
-- 1/2 theelepel [[sambal oelek]]
+- 1/2 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - [[zout]]
 
 ## Bereiding

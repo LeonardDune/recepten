@@ -37,7 +37,7 @@ status: processed
 ## Ingrediënten
 - 100 gram [[kool]] ([[witte kool]], [[groene kool]], [[groene kool|savooiekool]] of [[bloemkool]])
 - 100 gram [[sperziebonen]]
-- 100 gram [[taugé]]
+- 100 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 1/2 [[komkommer]]
 - 2 grote gekookte [[aardappel|aardappelen]]
 - 3 [[sla|slabladeren]]
@@ -57,7 +57,7 @@ status: processed
 
 - 3 eetlepels gehakte uien
 - 2 gehakte [[knoflook|knoflookteentjes]]
-- 2 theelepels [[sambal terasi]]
+- 2 theelepels [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - stuk [[tamarinde]] (asem) ter grootte van twee walnoten
 - 2 theelepels [[javaanse suiker]]
 - 1 eetlepel [[sojasaus]]

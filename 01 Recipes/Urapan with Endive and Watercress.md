@@ -36,13 +36,13 @@ status: processed
 ## Ingrediënten
 - 1 kleine [[andijvie]]
 - een handvol [[waterkers]] of veldsla
-- 100 gram taugé
+- 100 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 1/3 van een kokosnoot
 
 ### Kruiden
 
 - 2 eetlepels gehakte uien
-- 1 theelepel sambal terasi
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1/2 theelepel Kaempferia galanga (kencur)
 - 2 eetlepels keuken tamarinde (zoete asem)
 - zout

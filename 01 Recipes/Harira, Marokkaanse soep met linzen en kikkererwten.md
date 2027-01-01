@@ -41,7 +41,7 @@ tags:
 - 1 stengel [[bleekselderij]] met blad, gehakt
 - 1 bosje platte [[peterselie]], fijngehakt
 - 1 bosje [[koriander]], fijngehakt
-- 1 el [[smen]] (naar keuze)
+- 1 el [[smen]] (naar keuze) ([[Smen, basisrecept|zelf maken]])
 - 1 el [[zout]]
 - 1 el [[gemberpoeder]]
 - 1 1/2 tl zwarte [[peper]]

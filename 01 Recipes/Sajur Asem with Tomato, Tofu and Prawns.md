@@ -35,13 +35,13 @@ status: processed
 > Sajur asem is een licht en gezond zomergerecht uit de Indonesische keuken, bereid met tofu, tomaten en garnalen in een pittige tamarindebouillon. Het recept is gebaseerd op Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten
-- 4 dl sterke [[bouillon]]
+- 4 dl sterke [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 1/2 blok [[tofu]]
 - 1/2 kg harde, bij voorkeur half-rijpe [[tomaat|tomaten]]
 - 100 gr gekookte [[garnalen]]
 - 3 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
-- 1 theelepel [[sambal terasi]]
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 eetlepel asem ([[tamarinde]]) water van een stuk ter grootte van een halve walnoot
 - 1 theelepel [[laos]] (laos)
 - 2 theelepels [[javaanse suiker]]

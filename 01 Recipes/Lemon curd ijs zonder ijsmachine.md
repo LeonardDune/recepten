@@ -38,7 +38,7 @@ tags:
 - 500 ml [[room]]
 - 10 gram [[basilicum|basilicumblaadjes]] (optioneel)
 - 400 ml [[gecondenseerde melk]]
-- 200 gram [[lemon curd]]
+- 200 gram [[lemon curd]] ([[Citroencrème (Lemon Curd)|zelf maken]])
 - 5 gram basilicumblaadjes (topping)
 - 50 gram suiker (voor basilicumsuiker)
 - 2 eiwitten

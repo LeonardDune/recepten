@@ -52,7 +52,7 @@ tags:
 - 1 vers [[laurierblad]]
 - [[zout]]
 - [[peper]], versgemalen
-- 480 ml [[bouillon]] (rund, kip of groente)
+- 480 ml [[bouillon]] (rund, kip of groente) ([[Groentebouillon, basisrecept|zelf maken]])
 
 ## Bereiding
 

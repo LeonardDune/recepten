@@ -35,14 +35,14 @@ tags:
 - 2 tl fijngehakte [[knoflook]]
 - 1 tl verse [[tijm]]
 - [[laurierblad]] (aantal ontbreekt in de bron)
-- 2 tl creoolse kruidenmix of [[tacokruiden]]
+- 2 tl creoolse kruidenmix of [[tacokruiden]] ([[Tacokruiden, basisrecept|zelf maken]])
 - 1 tl [[paprikapoeder]]
 - 1 tl [[djinten|gemalen komijn]]
 - 1 tl [[bouillonblokje|bouillonpoeder]]
 - 1/4 tl [[cayennepeper]]
 - 370 g langkorrelige witte [[rijst]], gewassen en uitgelekt
 - 2 blikken [[zwarte bonen]] van 400 g, afgespoeld en uitgelekt
-- 1 l [[kippenbouillon]] of [[water]]
+- 1 l [[kippenbouillon]] of [[water]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - [[zout]] en [[peper]]
 
 ### Erbij

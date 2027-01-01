@@ -48,7 +48,7 @@ tags:
 
 ### Voor het serveren
 
-- [[basilicumpesto]], extra vergine [[olijfolie]] of geraspte [[pecorino|pecorino romano]], ter garnering
+- [[basilicumpesto]], extra vergine [[olijfolie]] of geraspte [[pecorino|pecorino romano]], ter garnering ([[Basilicumpesto, basisrecept|zelf maken]])
 
 ## Bereiding
 1. Verhit de [[olijfolie]] op middelhoog vuur in een grote soeppan. Voeg de [[ui]], [[bleekselderij]], [[wortel|wortelen]] en [[knoflook]] toe en bak al roerend tot de groenten zacht zijn, ongeveer 5 minuten.

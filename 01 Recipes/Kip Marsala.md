@@ -44,7 +44,7 @@ tags:
 - 2 [[sjalot|sjalotten]], fijngehakt
 - 2 grote teentjes [[knoflook]]
 - 200 ml [[marsala|marsalawijn]]
-- 150 ml [[kippenbouillon]]
+- 150 ml [[kippenbouillon]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - 150 ml [[slagroom]]
 - handvol gehakte [[peterselie]], om te serveren
 - partjes [[citroen]], om te serveren (optioneel)

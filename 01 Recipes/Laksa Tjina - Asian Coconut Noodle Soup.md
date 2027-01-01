@@ -42,7 +42,7 @@ status: processed
 - 100 gram [[laksa]] (noedels)
 - 1/8 blok [[santen]] (kokosroom)
 - [[olie]]
-- 3 dl [[bouillon]]
+- 3 dl [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 100 gram [[rauwe garnalen|garnalen]]
 - 4 hardgekookte [[ei|eieren]]
 - 3 eetlepels gesneden [[prei]]

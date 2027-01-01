@@ -13,6 +13,8 @@ aliases:
 foodex2: A042Y
 engels: achiote
 allergenen: []
+zelf_maken:
+  - "[[Achiotepasta, basisrecept]]"
 ---
 
 ## Beschrijving

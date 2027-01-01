@@ -45,7 +45,7 @@ status: processed
 - 1/4 theelepel [[zout]]
 - 1 groot ei
 - 2 eetlepels [[maizena]]
-- 1/2 theelepel [[pandanextract]]
+- 1/2 theelepel [[pandanextract]] ([[Pandan Extract Zelf Maken|zelf maken]])
 - 100 milliliter [[water]]
 
 ### Deeg

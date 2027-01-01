@@ -51,7 +51,7 @@ status: processed
 - 13 grams of yeast
 - 8 grams of baking powder
 - a pinch of salt (for dough)
-- pandan extract
+- [[pandanextract|pandan extract]] ([[Pandan Extract Zelf Maken|zelf maken]])
 
 ## Bereiding
 1. Chop the [[jackfruit]] into fine pieces.

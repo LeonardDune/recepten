@@ -38,7 +38,7 @@ tags:
 - 1 kop [[water]]
 - 1 eetlepel [[olie]]
 - 3 eetlepels gehakte [[ui|uien]]
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 2 theelepels [[ketoembar]] (koriander)
 - 1 theelepel [[djinten]] (komijn)
 - 1 theelepel [[laos]] (galanga)

@@ -38,7 +38,7 @@ status: processed
 - 250 g [[kastanjechampignon|kastanjechampignons]], in stukjes
 - 2 takjes [[rozemarijn]], blaadjes heel fijngesneden
 - 60 g verse [[gember]], geschild en fijngesneden
-- 2 l [[groentebouillon]]
+- 2 l [[groentebouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - mespunt [[chilipoeder]]
 - 250 ml [[slagroom]]
 - 450 g [[groene kool]], fijngesneden

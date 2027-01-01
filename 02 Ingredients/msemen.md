@@ -11,6 +11,8 @@ aliases:
   - rghaif
 foodex2: A04KZ
 allergenen: [gluten]
+zelf_maken:
+  - "[[Msemen, basisrecept]]"
 ---
 
 ## Beschrijving

@@ -9,6 +9,8 @@ origin:
 foodex2: A04JG
 allergenen: []
 allergenen_etiket: [sulfiet]
+zelf_maken:
+  - "[[Balsamicocrème, basisrecept]]"
 ---
 
 ## Beschrijving

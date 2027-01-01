@@ -38,13 +38,13 @@ status: processed
 ## Ingrediënten
 - 4 [[ei|eieren]]
 - 1/8 blok [[santen]] (kokosroom)
-- 3 dl water of [[bouillon]]
+- 3 dl water of [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 
 ### Kruiden
 
 - 3 eetlepels gehakte ui
 - 2 gehakte teentjes [[knoflook]]
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 theelepel [[gemberpoeder|gemalen gember]]
 - 1 theelepel [[laos]] (laos)
 - 1/2 theelepel [[kurkuma]] (kunjit)

@@ -39,8 +39,8 @@ status: processed
 - [[limoen]]
 - [[knoflook]]
 - [[terasi]]
-- [[sambal terasi|sambal trassi]]
-- pittige ketjap saus
+- [[sambal terasi|sambal trassi]] ([[Sambal Trassi|zelf maken]])
+- [[hete ketjap|pittige ketjap saus]] ([[Hete Ketjapsaus II|zelf maken]])
 
 ## Bereiding
 1. Bereid de nangka [[ketjap manis|ketjap]] op dezelfde manier als babi [[ketjap manis|ketjap]].

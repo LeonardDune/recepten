@@ -43,7 +43,7 @@ status: processed
 
 - 3 eetlepels gehakte ui
 - 2 gehakte [[knoflook|knoflookteentjes]]
-- 1 eetlepel [[sambal oelek]]
+- 1 eetlepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 theelepel [[laos]]
 - 4 eetlepels zoete sojasaus ([[ketjap manis|kecap manis]])
 - 1 stengel [[sereh]] (citroengras)

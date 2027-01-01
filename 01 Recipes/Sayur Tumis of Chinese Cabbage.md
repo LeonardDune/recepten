@@ -40,7 +40,7 @@ status: processed
 
 - 3 tablespoons chopped onion
 - 1 chopped clove of garlic
-- 1 teaspoon [[sambal terasi]]
+- 1 teaspoon [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 teaspoon [[laos]]
 - 2 tablespoons [[ebi]] (dried shrimp)
 

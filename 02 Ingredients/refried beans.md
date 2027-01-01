@@ -12,6 +12,8 @@ aliases:
 foodex2: A03VM
 engels: refried bean
 allergenen: []
+zelf_maken:
+  - "[[Refried beans, basisrecept]]"
 ---
 
 ## Beschrijving

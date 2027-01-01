@@ -49,7 +49,7 @@ tags:
 
 ### Mosselsaus
 
-- 4 el [[mayonaise]]
+- 4 el [[mayonaise]] ([[Mayonaise, basisrecept|zelf maken]])
 - 3 tl [[mosterd]]
 - 3 tl [[witte wijnazijn]]
 - paar sprietjes [[bieslook]]

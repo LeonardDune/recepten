@@ -37,7 +37,7 @@ status: processed
 - 100 grams of liver (any type can be used)
 - 3 tablespoons chopped onions
 - 1 clove of chopped garlic
-- 1 teaspoon [[sambal terasi]] (or 1 teaspoon sambal ulek and 1/2 teaspoon trassi)
+- 1 teaspoon [[sambal terasi]] (or 1 teaspoon sambal ulek and 1/2 teaspoon trassi) ([[Sambal Trassi|zelf maken]])
 - 1 teaspoon [[laos]]
 - piece of [[tamarinde|asem]] the size of 1/2 walnut
 - 1 stalk of lemongrass

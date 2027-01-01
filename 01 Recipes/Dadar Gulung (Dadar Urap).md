@@ -42,7 +42,7 @@ tags:
 - 300 ml [[kokosmelk]]
 - 100 gram [[kokosrasp|geraspte kokos]]
 - 250 ml [[javaanse suiker|gula jawa]] (Javaanse palmsuiker) of [[javaanse suiker|palmsuiker]]
-- [[pandanextract]] (voor kleur)
+- [[pandanextract]] (voor kleur) ([[Pandan Extract Zelf Maken|zelf maken]])
 - [[rozensiroop|rozenstroop]] (voor kleur)
 - beetje [[olie]] (om in te bakken)
 

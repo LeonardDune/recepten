@@ -44,7 +44,7 @@ status: processed
 ### Kruiden
 
 - 3 teentjes [[knoflook]], geraspt
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 3 eetlepels [[ketjap manis|zoete sojasaus]]
 - [[zout]]
 

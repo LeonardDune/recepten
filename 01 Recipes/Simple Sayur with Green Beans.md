@@ -39,7 +39,7 @@ status: processed
 - 400 gram [[sperziebonen]]
 - 3 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
-- 1/2 theelepel [[sambal oelek]]
+- 1/2 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 2 eetlepels [[olie]]
 - 1 [[bouillonblokje]] opgelost in 1/2 liter water (of overgebleven bouillon of jus)
 

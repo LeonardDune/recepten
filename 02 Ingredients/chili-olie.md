@@ -10,6 +10,8 @@ foodex2: A036N
 engels: chili oil
 allergenen: []
 allergenen_etiket: [pinda, soja, sesam]
+zelf_maken:
+  - "[[Chinese chili-olie, basisrecept]]"
 ---
 
 ## Beschrijving

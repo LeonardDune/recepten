@@ -45,8 +45,8 @@ tags:
 - 1 kop (200 gram) gedroogde [[linzen|Puy-linzen]], gespoeld
 - 1 bundel [[lente-ui|lente-uitjes]] (meestal 4 tot 6), dun gesneden (wit en groen deel)
 - Fijn geraspte schil en sap van 1 grote [[citroen]]
-- 3 kopjes (710 ml) [[groentebouillon]]
-- 1 kop (230 gram) gewone, ongezoete [[yoghurt]]
+- 3 kopjes (710 ml) [[groentebouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
+- 1 kop (230 gram) gewone, ongezoete [[yoghurt]] ([[Zelf yoghurt maken met machine|zelf maken]])
 - 55 tot 85 gram baby [[rucola]], of meer naar smaak
 
 ## Bereiding

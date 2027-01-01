@@ -88,61 +88,61 @@ Onderdelen waarvoor nog een eigen recept nodig is. `_Setup/basis_ophalen.py` zoe
 
 | onderdeel | zoekwoorden | sites | status |
 |---|---|---|---|
-| pico de gallo | pico de gallo | Pati Jinich, Isabel Eats, Muy Bueno | open |
-| pizzadeeg | pizza dough | Italian Food Forever, The Mediterranean Dish | open |
-| guacamole | guacamole | Isabel Eats, Pati Jinich | open |
-| refried beans | refried black beans;refried beans | Pati Jinich, Isabel Eats | open |
-| maïstortilla | corn tortillas | Pati Jinich, Isabel Eats, Muy Bueno | open |
-| bloemtortilla | flour tortillas | Pati Jinich, Isabel Eats, Muy Bueno | open |
-| crema | mexican crema;crema | Isabel Eats, Muy Bueno, Pati Jinich | open |
-| chipotlepepers in adobosaus | chipotles in adobo;chipotle adobo;adobo sauce | Isabel Eats, Pati Jinich, Muy Bueno | open |
-| tacokruiden | taco seasoning | Immaculate Bites, Isabel Eats | open |
-| cajunkruiden | cajun spice;cajun | Immaculate Bites, www.chilipeppermadness.com | open |
-| creoolse kruiden | creole seasoning | Immaculate Bites | open |
-| italiaanse kruiden | italian seasoning | Immaculate Bites, The Mediterranean Dish | open |
-| banga-kruiden | banga-kruiden | https://africanfoods.co.uk/banga_spice_mix.html | open |
-| pepper soup-kruiden | pepper soup-kruiden | https://eatwithafia.com/mushroom-pepper-soup/ | open |
-| garam masala | garam masala | https://www.npr.org/2011/04/27/135761935/garam-masala, https://www.vegrecipesofindia.com/garam-masala-recipe/ | open |
-| ras el hanout | ras el hanout | Taste of Maroc | open |
-| 5-kruidenpoeder | kruidenpoeder;five spice;5-spices | pisangsusu.com, China Sichuan Food | open |
-| chili-limoen kruidenmix | chili lime seasoning;tajin | Isabel Eats, Muy Bueno | open |
-| pesto | pesto genovese;basil pesto;pesto | Italian Food Forever, The Pasta Project, The Mediterranean Dish | open |
-| mayonaise | mayonaise | Dagelijkse Kost, Spain on a Fork | open |
-| harissa | harissa | Taste of Maroc, The Mediterranean Dish | open |
-| chili-olie | chili oil | China Sichuan Food | open |
-| rode thaise currypasta | red curry paste | hot-thai-kitchen.com, www.recipetineats.com | open |
-| dulce de leche | dulce de leche | Laylita's Recipes | open |
-| kippenbouillon | kippenbouillon;chicken stock;chicken broth | Dagelijkse Kost, Smitten Kitchen, Immaculate Bites | open |
-| groentebouillon | groentebouillon;vegetable broth;vegetable stock | Dagelijkse Kost, The Mediterranean Dish, Smitten Kitchen | open |
-| runderbouillon | beef broth;beef stock;runderbouillon | My Active Kitchen, Immaculate Bites, Dagelijkse Kost | open |
-| visbouillon | visbouillon;visfumet;fish stock | Dagelijkse Kost, The Mediterranean Dish, Immaculate Bites | open |
-| garnalenbouillon | shrimp stock | Saveur, Immaculate Bites | open |
-| smen | smen | https://www.npr.org/sections/thesalt/2014/10/09/353510171/smen-is-moroccos-funky-fermented-butter-that-lasts-for-years, https://www.linsfood.com/?p=17800 | open |
-| ghee | ghee | The Mediterranean Dish, Immaculate Bites | open |
-| gezouten eidooiers | salted duck egg;salted egg | China Sichuan Food | open |
-| warqa | warqa | https://www.amourdecuisine.fr/en/article-homemade-brick-pastry-sheets-spring-rolls-wrapper.html | open |
-| msemen | msemen | Taste of Maroc | open |
-| rotibrood | roti | pisangsusu.com, Immaculate Bites | open |
-| naan | naan | www.indianhealthyrecipes.com, www.recipetineats.com | open |
-| flatbread | flatbread | The Mediterranean Dish, Ozlem's Turkish Table | open |
-| hamburgerbroodjes | hamburgerbroodjes;hamburger buns;burger buns | Rutger Bakt, Dagelijkse Kost, Immaculate Bites | open |
-| hotdogbroodjes | hotdogbroodjes;hot dog buns | Rutger Bakt, Immaculate Bites | open |
-| melomakarona | melomakarona | https://miakouppa.com/melomakarona-%ce%bc%ce%b5%ce%bb%ce%bf%ce%bc%ce%b1%ce%ba%ce%ac%cf%81%ce%bf%ce%bd%ce%b1/ | open |
-| ingelegde rode uien | pickled red onions | Isabel Eats, Muy Bueno | open |
-| ingelegde mosterdgroente | pickled mustard | China Sichuan Food | open |
-| knoflookboter | garlic butter | Immaculate Bites | open |
-| hot honey | hot honey | https://www.chilipeppermadness.com/recipes/hot-honey/ | open |
-| lasagnevellen | fresh egg pasta | https://www.the-pasta-project.com/homemade-tagliatelle-pasta-recipe/ | open |
-| achiotepasta | achiote paste;recado rojo | www.mexicoinmykitchen.com, www.chilipeppermadness.com | open |
-| cranberrysaus | cranberry sauce | Immaculate Bites, Smitten Kitchen | open |
-| aardappelkroketten | aardappelkroketten;kroketten | Dagelijkse Kost | open |
-| zoete aardappelfriet | sweet potato fries | Immaculate Bites, The Mediterranean Dish | open |
-| dashi | dashi | https://www.justonecookbook.com/how-to-make-dashi-jiru/ | open |
-| lange vinger | lange vingers;savoiardi;ladyfingers | Rutger Bakt, Italian Food Forever | open |
-| ricotta | homemade ricotta;ricotta | Italian Food Forever, The Mediterranean Dish | open |
-| balsamico crème | balsamic glaze;balsamic reduction | The Mediterranean Dish, Italian Food Forever | open |
-| gebakken uitjes | bawang goreng;gebakken uitjes;fried shallots | pisangsusu.com, hot-thai-kitchen.com | open |
-| gemengde specerijen | gemengde specerijen | https://www.biggerbolderbaking.com/homemade-mixed-spice/ | open |
+| pico de gallo | pico de gallo | Pati Jinich, Isabel Eats, Muy Bueno | Pico de gallo, basisrecept |
+| pizzadeeg | pizza dough | Italian Food Forever, The Mediterranean Dish | Pizzadeeg, basisrecept |
+| guacamole | guacamole | Isabel Eats, Pati Jinich | Guacamole, basisrecept |
+| refried beans | refried black beans;refried beans | Pati Jinich, Isabel Eats | Refried beans, basisrecept |
+| maïstortilla | corn tortillas | Pati Jinich, Isabel Eats, Muy Bueno | Maïstortilla's, basisrecept |
+| bloemtortilla | flour tortillas | Pati Jinich, Isabel Eats, Muy Bueno | Bloemtortilla's, basisrecept |
+| crema | mexican crema;crema | Isabel Eats, Muy Bueno, Pati Jinich | Mexicaanse crema, basisrecept |
+| chipotlepepers in adobosaus | chipotles in adobo;chipotle adobo;adobo sauce | Isabel Eats, Pati Jinich, Muy Bueno | Chipotlepepers in adobosaus, basisrecept |
+| tacokruiden | taco seasoning | Immaculate Bites, Isabel Eats | Tacokruiden, basisrecept |
+| cajunkruiden | cajun spice;cajun | Immaculate Bites, www.chilipeppermadness.com | Creools en cajunkruidenmengsel, basisrecept |
+| creoolse kruiden | creole seasoning | Immaculate Bites | Creools en cajunkruidenmengsel, basisrecept |
+| italiaanse kruiden | italian seasoning | Immaculate Bites, The Mediterranean Dish | Italiaanse kruiden, basisrecept |
+| banga-kruiden | banga-kruiden | https://africanfoods.co.uk/banga_spice_mix.html | Banga-kruiden, basisrecept |
+| pepper soup-kruiden | pepper soup-kruiden | https://eatwithafia.com/mushroom-pepper-soup/ | Pepper soup-kruiden, basisrecept |
+| garam masala | garam masala | https://www.npr.org/2011/04/27/135761935/garam-masala, https://www.vegrecipesofindia.com/garam-masala-recipe/ | Garam masala, basisrecept |
+| ras el hanout | ras el hanout | Taste of Maroc | Ras el hanout, basisrecept |
+| 5-kruidenpoeder | kruidenpoeder;five spice;5-spices | pisangsusu.com, China Sichuan Food | Vijfkruidenpoeder, basisrecept |
+| chili-limoen kruidenmix | chili lime seasoning;tajin | Isabel Eats, Muy Bueno | Chili-limoenkruiden, basisrecept |
+| pesto | pesto genovese;basil pesto;pesto | Italian Food Forever, The Pasta Project, The Mediterranean Dish | Basilicumpesto, basisrecept |
+| mayonaise | mayonaise | Dagelijkse Kost, Spain on a Fork | Mayonaise, basisrecept |
+| harissa | harissa | Taste of Maroc, The Mediterranean Dish | Harissa, basisrecept |
+| chili-olie | chili oil | China Sichuan Food | Chinese chili-olie, basisrecept |
+| rode thaise currypasta | red curry paste | hot-thai-kitchen.com, www.recipetineats.com | Rode Thaise currypasta, basisrecept |
+| dulce de leche | dulce de leche | Laylita's Recipes | Dulce de leche, basisrecept |
+| kippenbouillon | kippenbouillon;chicken stock;chicken broth | Dagelijkse Kost, Smitten Kitchen, Immaculate Bites | Kippenbouillon, basisrecept |
+| groentebouillon | groentebouillon;vegetable broth;vegetable stock | Dagelijkse Kost, The Mediterranean Dish, Smitten Kitchen | Groentebouillon, basisrecept |
+| runderbouillon | beef broth;beef stock;runderbouillon | My Active Kitchen, Immaculate Bites, Dagelijkse Kost | Runderbouillon, basisrecept |
+| visbouillon | visbouillon;visfumet;fish stock | Dagelijkse Kost, The Mediterranean Dish, Immaculate Bites | Visbouillon, basisrecept |
+| garnalenbouillon | shrimp stock | Saveur, Immaculate Bites | Garnalenbouillon, basisrecept |
+| smen | smen | https://www.npr.org/sections/thesalt/2014/10/09/353510171/smen-is-moroccos-funky-fermented-butter-that-lasts-for-years, https://www.linsfood.com/?p=17800 | Smen, basisrecept |
+| ghee | ghee | The Mediterranean Dish, Immaculate Bites | Ghee, basisrecept |
+| gezouten eidooiers | salted duck egg;salted egg | China Sichuan Food | Gezouten eendeneieren, basisrecept |
+| warqa | warqa | https://www.amourdecuisine.fr/en/article-homemade-brick-pastry-sheets-spring-rolls-wrapper.html | Warqa, basisrecept |
+| msemen | msemen | Taste of Maroc | Msemen, basisrecept |
+| rotibrood | roti | pisangsusu.com, Immaculate Bites | Paratha roti, basisrecept |
+| naan | naan | www.indianhealthyrecipes.com, www.recipetineats.com | Naan, basisrecept |
+| flatbread | flatbread | The Mediterranean Dish, Ozlem's Turkish Table | Flatbread met yoghurt, basisrecept |
+| hamburgerbroodjes | hamburgerbroodjes;hamburger buns;burger buns | Rutger Bakt, Dagelijkse Kost, Immaculate Bites | Hamburgerbroodjes, basisrecept |
+| hotdogbroodjes | hotdogbroodjes;hot dog buns | Rutger Bakt, Immaculate Bites | Hamburgerbroodjes, basisrecept |
+| melomakarona | melomakarona | https://miakouppa.com/melomakarona-%ce%bc%ce%b5%ce%bb%ce%bf%ce%bc%ce%b1%ce%ba%ce%ac%cf%81%ce%bf%ce%bd%ce%b1/ | Melomakarona, basisrecept |
+| ingelegde rode uien | pickled red onions | Isabel Eats, Muy Bueno | Ingelegde rode uien, basisrecept |
+| ingelegde mosterdgroente | pickled mustard | China Sichuan Food | Ingelegde mosterdgroente, basisrecept |
+| knoflookboter | garlic butter | Immaculate Bites | Knoflookboter, basisrecept |
+| hot honey | hot honey | https://www.chilipeppermadness.com/recipes/hot-honey/ | Hot honey, basisrecept |
+| lasagnevellen | fresh egg pasta | https://www.the-pasta-project.com/homemade-tagliatelle-pasta-recipe/ | Verse eierpasta, basisrecept |
+| achiotepasta | achiote paste;recado rojo | www.mexicoinmykitchen.com, www.chilipeppermadness.com | Achiotepasta, basisrecept |
+| cranberrysaus | cranberry sauce | Immaculate Bites, Smitten Kitchen | Cranberrysaus, basisrecept |
+| aardappelkroketten | aardappelkroketten;kroketten | Dagelijkse Kost | Aardappelkroketten, basisrecept |
+| zoete aardappelfriet | sweet potato fries | Immaculate Bites, The Mediterranean Dish | Zoete-aardappelfriet uit de oven, basisrecept |
+| dashi | dashi | https://www.justonecookbook.com/how-to-make-dashi-jiru/ | Kombu-dashi, basisrecept |
+| lange vinger | lange vingers;savoiardi;ladyfingers | Rutger Bakt, Italian Food Forever | Lange vingers, basisrecept |
+| ricotta | homemade ricotta;ricotta | Italian Food Forever, The Mediterranean Dish | Ricotta, basisrecept |
+| balsamico crème | balsamic glaze;balsamic reduction | The Mediterranean Dish, Italian Food Forever | Balsamicocrème, basisrecept |
+| gebakken uitjes | bawang goreng;gebakken uitjes;fried shallots | pisangsusu.com, hot-thai-kitchen.com | Gebakken uitjes, basisrecept |
+| gemengde specerijen | gemengde specerijen | https://www.biggerbolderbaking.com/homemade-mixed-spice/ | Gemengde specerijen, basisrecept |
 
 ## Klassiekers
 

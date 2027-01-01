@@ -34,14 +34,14 @@ status: processed
 
 ## Ingrediënten
 - 2 [[aubergine|aubergines]], in stukken van 3-4 cm gesneden
-- 100 g [[zuurdesembrood]], in stukken van 3-4 cm gesneden
+- 100 g [[zuurdesembrood]], in stukken van 3-4 cm gesneden ([[Zuurdesembrood, basisrecept|zelf maken]])
 - 115 ml [[olijfolie]]
 - 350 g [[pasta]] (elke buisvormige [[pasta]] voldoet)
 - 75 g [[zongedroogde tomaten]], fijngehakt, plus 30 ml olie uit het potje
 - 2 eetlepels [[kappertjes]], grof gehakt
 - ½ theelepel [[chilivlokken]]
 - 2 eetlepels [[rode wijnazijn]]
-- 150 g [[ricotta]]
+- 150 g [[ricotta]] ([[Ricotta, basisrecept|zelf maken]])
 - 1 [[citroen]], geraspt en uitgeperst
 - 20 g [[basilicum]], gehakt, plus een paar blaadjes om te serveren
 

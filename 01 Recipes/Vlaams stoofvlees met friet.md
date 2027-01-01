@@ -54,7 +54,7 @@ tags:
 
 ### Erbij
 
-- [[mayonaise]]
+- [[mayonaise]] ([[Mayonaise, basisrecept|zelf maken]])
 
 ## Bereiding
 

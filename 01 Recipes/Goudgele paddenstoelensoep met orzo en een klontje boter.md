@@ -36,7 +36,7 @@ tags:
 - 6 teentjes [[knoflook]], in dunne schijfjes
 - ½ tl [[kurkuma]]
 - ¼ tl [[chilivlokken]], plus wat extra
-- 1,5 liter water of bouillon
+- 1,5 liter water of [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 120 gr [[orzo]]
 - 2 tl [[vissaus]] of sojasaus, plus wat extra
 - 2 el [[boter]], plus wat extra

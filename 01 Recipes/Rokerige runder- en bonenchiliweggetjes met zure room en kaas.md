@@ -42,7 +42,7 @@ tags:
 - 1 el [[plantaardige olie]], plus een beetje extra indien nodig
 - 2 [[rode ui|rode uien]], grof gehakt
 - 2 teentjes [[knoflook]], geraspt
-- 1 el [[chipotlepasta]]
+- 1 el [[chipotlepasta]] ([[Chipotlepepers in adobosaus, basisrecept|zelf maken]])
 - 2 el [[tomatenpuree]]
 - 2 tl gemalen [[djinten|komijn]]
 - 1 tl [[ketoembar|gemalen koriander]]

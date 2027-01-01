@@ -40,13 +40,13 @@ status: processed
 ## Ingrediënten
 - 1 medium [[aubergine]] (eggplant)
 - 1/2 [[komkommer]]
-- 100 gram [[taugé]] (bean sprouts)
+- 100 gram [[taugé]] (bean sprouts) ([[Homemade Bean Sprouts|zelf maken]])
 - 100 gram [[kool]]
 - 100 gram [[kenari|kenari noten]] (of amandelen, of een mix van zaden zoals pompoenpitten, havermout en zonnebloempitten)
 - 2 eetlepels [[azijn]]
 - 2 eetlepels gehakte ui
 - 2 teentjes [[knoflook]], fijngehakt
-- 2 theelepels [[sambal terasi]] (chilisalsa met garnalenpasta)
+- 2 theelepels [[sambal terasi]] (chilisalsa met garnalenpasta) ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[javaanse suiker]]
 - [[zout]] naar smaak
 

@@ -35,7 +35,7 @@ tags:
 - 3 [[guajillo chili|gedroogde guajillopepers]]
 - 5 teentjes [[knoflook]]
 - 1 kleine [[witte ui]]
-- 3 el [[achiotepasta]]
+- 3 el [[achiotepasta]] ([[Achiotepasta, basisrecept|zelf maken]])
 - 120 ml [[sinaasappelsap]]
 - 120 ml [[limoensap]]
 - 120 ml [[witte azijn]]
@@ -56,7 +56,7 @@ tags:
 
 ### Serveren
 
-- 14 [[maïstortilla|maïstortilla's]]
+- 14 [[maïstortilla|maïstortilla's]] ([[Maïstortilla's, basisrecept|zelf maken]])
 - 1 bosje [[koriander]]
 - 1 [[witte ui]], gesnipperd
 - 2 [[limoen|limoenen]], in partjes

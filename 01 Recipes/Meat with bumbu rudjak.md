@@ -44,7 +44,7 @@ status: processed
 
 - 2 tablespoons chopped onions
 - 2 chopped cloves of garlic
-- 1 teaspoon sambal terasi
+- 1 teaspoon [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 4 puffed candlenuts
 - 1 teaspoon galangal
 - 1 teaspoon Javanese sugar

@@ -41,7 +41,7 @@ tags:
 - 4 hardgekookte [[ei|eieren]]
 - 2 grote gekookte [[aardappel|aardappelen]]
 - 100 gram [[laksa]] (noedels)
-- 250 gram [[taugé]]
+- 250 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 1 grote [[citroen]], in partjes gesneden
 - 10 eetlepels gehakte uien
 - 3 gehakte teentjes [[knoflook]]

@@ -43,10 +43,10 @@ status: processed
 - 2 grote uien (250 gram)
 - 4 tenen [[knoflook]]
 - 4 eetlepels [[ketjap manis]] (zoet)
-- 1 eetlepel [[hete ketjap|ketjap pedis]] (heet)
+- 1 eetlepel [[hete ketjap|ketjap pedis]] (heet) ([[Hete Ketjapsaus II|zelf maken]])
 - 2 [[lente-ui|bosuitjes]], fijngesnipperd
 - zwarte [[sesamzaad|sesamzaadjes]]
-- [[bapaodeeg]] (met gist en bakpoeder)
+- [[bapaodeeg]] (met gist en bakpoeder) ([[Ba Pao buns met gist en bakpoeder|zelf maken]])
 
 ## Bereiding
 1. Bak het gehakt direct in de pan zonder olie, het varkensvlees bevat voldoende vet en komt vanzelf los.

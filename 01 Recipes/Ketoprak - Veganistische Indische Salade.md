@@ -37,7 +37,7 @@ status: processed
 
 ## Ingrediënten
 - 1 blok [[tofu|tahoe]]
-- 100 gram [[taugé]] (taugé)
+- 100 gram [[taugé]] (taugé) ([[Homemade Bean Sprouts|zelf maken]])
 - 100 gram fijngesneden [[kool]] (witte, savooye- of [[groene kool]])
 - 1 eetlepel [[pindakaas]]
 - [[olie]]
@@ -47,7 +47,7 @@ status: processed
 
 - 5 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 theelepel [[javaanse suiker]]
 - 2 eetlepels [[ketjap manis|ketjap]]
 - [[zout]]

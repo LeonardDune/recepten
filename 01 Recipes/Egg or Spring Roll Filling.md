@@ -38,11 +38,11 @@ tags:
 > Een knapperige en rijke vulling voor loempia's of egg rolls, gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek. De combinatie van varkensvlees en garnalen geeft een heerlijke smaak waarbij de garnalen het vlees zouten. Prei en taugé zorgen voor een knapperige bite. Ideaal als kerstsnack.
 
 ## Ingrediënten
-- 10 [[loempiavellen]] (recept 538)
+- 10 [[loempiavellen]] (recept 538) ([[Homemade spring roll wraps (lumpia wraps)|zelf maken]])
 - 150 gram gehakt [[varkensvlees]]
 - 100 gram [[rauwe garnalen|garnalen]]
 - 1 eetlepel gehakte [[prei]]
-- 2 eetlepels [[taugé]]
+- 2 eetlepels [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - [[sojaolie]]
 - [[zout]]
 - 1 geklopt ei (voor het bakken)

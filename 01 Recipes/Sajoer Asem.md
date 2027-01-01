@@ -46,13 +46,13 @@ status: processed
 - 1 kleine [[paprika]] in repen gesneden
 - 1 kleine [[aubergine]]
 - 100 à 200 gram [[vlees]]
-- 1/2 liter sterke [[bouillon]]
+- 1/2 liter sterke [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 
 ### Kruiden
 
 - 3 eetlepels gesnipperde ui
 - 1 gesnipperd teentje [[knoflook]]
-- 1 theelepel [[sambal terasi]]
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]]
 - 2 eetlepels [[tamarinde|asemwater]] gemaakt van een stukje asem ter grootte van 1 walnoot
 - 1 theelepel Javaanse suiker

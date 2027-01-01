@@ -22,6 +22,8 @@ foodex2: A008T
 engels: wonton wrapper
 allergenen: [gluten]
 allergenen_etiket: [ei]
+zelf_maken:
+  - "[[Dumpling Deeg]]"
 ---
 
 ## Beschrijving

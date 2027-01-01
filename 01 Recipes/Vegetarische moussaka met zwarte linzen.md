@@ -56,7 +56,7 @@ tags:
 - 2 teentjes [[knoflook]], fijngehakt
 - 300 ml gekookte [[belugalinzen]] of [[linzen|groene linzen]] (van 120 ml droge)
 - 1 blik (400 g) [[tomatenblokjes|fijngehakte tomaten]]
-- 120 ml [[groentebouillon]] of water
+- 120 ml [[groentebouillon]] of water ([[Groentebouillon, basisrecept|zelf maken]])
 - 1 tl gedroogde [[oregano]]
 - ½ tl gemalen [[nootmuskaat]]
 - snufje [[kaneel]]

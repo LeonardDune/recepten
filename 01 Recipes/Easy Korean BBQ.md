@@ -61,7 +61,7 @@ tags:
 - [[sesamzaad|sesamzaadjes]] als topping
 - [[courgette]] (optioneel)
 - 1 tl [[miso]]
-- 2 el [[mayonaise]]
+- 2 el [[mayonaise]] ([[Mayonaise, basisrecept|zelf maken]])
 - [[witte kool]] (voor coleslaw)
 - Mayonaise (voor coleslaw)
 - Mosterd (voor coleslaw)

@@ -13,6 +13,8 @@ foodex2: A041T
 engels: beef broth
 allergenen: []
 allergenen_etiket: [gluten, selderij]
+zelf_maken:
+  - "[[Runderbouillon, basisrecept]]"
 ---
 
 ## Beschrijving

@@ -44,7 +44,7 @@ status: processed
 - 2 tablespoons chopped onions
 - 1/2 teaspoon [[ketoembar]] (coriander seeds)
 - 1/4 teaspoon [[djinten]] (cumin)
-- 1 teaspoon [[sambal oelek]] (chili salsa)
+- 1 teaspoon [[sambal oelek]] (chili salsa) ([[Sambal Ulek|zelf maken]])
 - 1/2 teaspoon [[kurkuma]] (turmeric)
 - 1/2 teaspoon [[terasi]] (fermented shrimp paste)
 - pepper

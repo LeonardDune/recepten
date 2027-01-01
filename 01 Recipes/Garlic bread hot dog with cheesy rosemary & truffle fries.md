@@ -43,7 +43,7 @@ status: processed
 - knob of softened butter
 - 1 garlic clove grated
 - 5g parsley finely chopped
-- 2 brioche hot dog buns
+- 2 [[hotdogbroodjes|brioche hot dog buns]] ([[Hamburgerbroodjes, basisrecept|zelf maken]])
 - 1 Little Gem lettuce
 - 1 tomato roughly chopped
 - 8ml truffle oil

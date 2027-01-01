@@ -12,6 +12,8 @@ foodex2: A044X
 engels: mayonnaise
 allergenen: [ei]
 allergenen_etiket: [mosterd]
+zelf_maken:
+  - "[[Mayonaise, basisrecept]]"
 ---
 
 ## Beschrijving

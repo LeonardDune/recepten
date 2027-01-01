@@ -40,7 +40,7 @@ status: processed
 - 2 eetlepels [[azijn]]
 - 3 eetlepels gehakte uien
 - 2 gehakte teentjes [[knoflook]]
-- 2 theelepels [[sambal oelek]]
+- 2 theelepels [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 4 geroosterde [[kemirinoten|kemiries]] (kaarsnoten)
 - 2 theelepels [[gemberpoeder]]
 - 1 theelepel kunjit ([[kurkuma]])

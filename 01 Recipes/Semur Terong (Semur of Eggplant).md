@@ -35,14 +35,14 @@ status: processed
 
 ## Ingrediënten
 - 1 grote [[aubergine]]
-- 1 kop [[bouillon]] of jus
+- 1 kop [[bouillon]] of jus ([[Groentebouillon, basisrecept|zelf maken]])
 - [[citroensap]]
 - 2 eetlepels [[olie]]
 
 ### Kruiden
 
 - 1 eetlepel gehakte ui
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - [[ketjap manis|zoete sojasaus]] (kecap manis)
 - [[zout]]
 

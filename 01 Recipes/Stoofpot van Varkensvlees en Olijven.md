@@ -41,12 +41,12 @@ status: processed
 - 1 el [[bloem]]
 - 60 ml [[sherryazijn]] of [[rode wijnazijn]]
 - 250 ml droge [[sherry]]
-- 125 ml [[kippenbouillon]]
+- 125 ml [[kippenbouillon]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - 500 ml [[tomatenpassata]]
 - 3 takjes [[tijm]]
 - 2 [[laurierblad|laurierblaadjes]]
 - 100 g kleine Spaanse [[groene olijven]]
-- 2 [[geroosterde paprika|geroosterde rode paprika's]], in repen
+- 2 [[geroosterde paprika|geroosterde rode paprika's]], in repen ([[Geroosterde Paprika (Basisrecept)|zelf maken]])
 - gescheurde [[peterselie|bladpeterselie]] en geroosterd [[brood]], voor erbij
 - [[zout]] en [[peper]]
 

@@ -46,7 +46,7 @@ status: processed
 - handje [[sla]]
 - 1/2 [[prei]]
 - 1/2 [[komkommer]]
-- [[loempiavellen]] (uit de vriezer)
+- [[loempiavellen]] (uit de vriezer) ([[Homemade spring roll wraps (lumpia wraps)|zelf maken]])
 - [[frituurolie]]
 
 ## Bereiding

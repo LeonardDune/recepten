@@ -50,7 +50,7 @@ status: processed
 - 120 gram ui (ongeveer 2 middelgrote uien)
 - 3 grote teentjes [[knoflook]]
 - 2 eetlepels [[ketjap manis|zoete sojasaus]] (kecap manis)
-- 1/2 eetlepel [[hete ketjap|pittige zoete sojasaus]] (kecap pedas)
+- 1/2 eetlepel [[hete ketjap|pittige zoete sojasaus]] (kecap pedas) ([[Hete Ketjapsaus II|zelf maken]])
 - handvol verse [[koriander]]
 - handvol verse [[bieslook]]
 

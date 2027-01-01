@@ -39,7 +39,7 @@ status: processed
 > Een heerlijke wonton soep (cooked pangsit) gebaseerd op Beb Vuyk's recept #543 uit het Groot Indonesisch Kookboek. Pangsits gevuld met gehakt worden in een aromatische bouillon gegaard en geserveerd als voorgerecht, lunch of ontbijt. Een eenvoudig maar smaakvol gerecht met Indonesisch-Chinese roots.
 
 ## Ingrediënten
-- 1 liter sterke [[kippenbouillon]] of een mengsel van kippen- en varkensbouillon (of runderbouillon)
+- 1 liter sterke [[kippenbouillon]] of een mengsel van kippen- en varkensbouillon (of runderbouillon) ([[Kippenbouillon, basisrecept|zelf maken]])
 - 10 tot 12 pangsit / wontons
 - 1 eetlepel fijngehakte selderij (of peterselie)
 - 1 eetlepel gesneden prei

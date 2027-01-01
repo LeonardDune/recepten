@@ -45,7 +45,7 @@ tags:
 
 - 3 eetlepels gesnipperde uien
 - 1 gesnipperd teentje [[knoflook]]
-- 1/2 theelepel [[sambal oelek]]
+- 1/2 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 2 eetlepels [[olie]]
 - 1 [[bouillonblokje]] opgelost in 1/2 liter water of restje bouillon of jus
 

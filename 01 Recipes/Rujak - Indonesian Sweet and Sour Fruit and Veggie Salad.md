@@ -43,7 +43,7 @@ status: processed
 - 2 bijna rijpe [[appel|appels]]
 - 1/2 [[ananas]]
 - 100 gram [[kruisbessen]] (niet rijp) of 100 gram rode bessen
-- 2 theelepels [[sambal oelek]] of sambal trassi
+- 2 theelepels [[sambal oelek]] of sambal trassi ([[Sambal Ulek|zelf maken]])
 - 2 tot 3 eetlepels geraspte Javaanse suiker (gula jawa)
 - 1 tot 2 eetlepels zoete sojasaus (kecap manis)
 - 1 tot 2 eetlepels water

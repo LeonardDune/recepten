@@ -44,12 +44,12 @@ status: processed
 - halve [[limoen]]
 - 1 [[tomaat]]
 - 1 [[chilipeper]]
-- 5 afgestreken theelepels [[garam masala]]
+- 5 afgestreken theelepels [[garam masala]] ([[Garam masala, basisrecept|zelf maken]])
 - 1/2 tl [[djinten]]
 - 1 tl [[ketoembar]]
 - 1 tl [[kurkuma]]
 - 3/4 [[bouillonblokje]]
-- [[rotibrood]] uit de winkel (1 per persoon)
+- [[rotibrood]] uit de winkel (1 per persoon) ([[Paratha roti, basisrecept|zelf maken]])
 - optioneel: [[chutney]] en chili salsa
 
 ## Bereiding

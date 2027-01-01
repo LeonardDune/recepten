@@ -39,7 +39,7 @@ status: processed
 - 1/4 kg overgebleven vlees of [[kip]] (al gaar)
 - 4 eetlepels gehakte uien
 - 2 teentjes gehakte [[knoflook]]
-- 1 theelepel [[sambal terasi]]
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 4 eetlepels [[tamarinde|asemwater]], gemaakt van asem ter grootte van een walnoot
 - 3 theelepels [[javaanse suiker]]
 - 1/2 dl [[azijn]] (ongekruid)

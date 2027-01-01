@@ -36,7 +36,7 @@ tags:
 > Een eenvoudige maar bijzondere Margherita pizza met verse buffel mozzarella, ongekookte tomatensaus en verse basilicum. Het geheim zit in de romige burrata die direct na het bakken over de hete pizza wordt gelepeld, zodat de warmte de kaas zacht verwarmt zonder hem te koken. Gebruik uitsluitend ingrediënten van de beste kwaliteit voor het beste resultaat.
 
 ## Ingrediënten
-- 2 [[pizzadeeg|pizzadeegballen]] (elk ca. 255 g), op kamertemperatuur
+- 2 [[pizzadeeg|pizzadeegballen]] (elk ca. 255 g), op kamertemperatuur ([[Pizzadeeg, basisrecept|zelf maken]])
 - ongekookte [[tomatensaus]] (zie bereiding)
 - 60 ml extra vergine [[olijfolie]]
 - 480 ml verse [[mozzarella]], in blokjes gesneden

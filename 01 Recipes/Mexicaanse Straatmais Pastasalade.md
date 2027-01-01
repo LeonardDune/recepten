@@ -44,14 +44,14 @@ status: processed
 - 2 eetlepels ongezouten [[boter]]
 - 400 g [[maïs]], vers (ongeveer 4 middelgrote kolven), uit blik of diepvries
 - 4 eetlepels [[limoensap]] (ongeveer 2 limoenen)
-- 240 ml [[mayonaise]]
-- 240 ml [[crema|mexicaanse crema]] (of zure room)
+- 240 ml [[mayonaise]] ([[Mayonaise, basisrecept|zelf maken]])
+- 240 ml [[crema|mexicaanse crema]] (of zure room) ([[Mexicaanse crema, basisrecept|zelf maken]])
 - ¾ theelepel fijn [[zout]], plus extra naar smaak
 - ½ theelepel [[knoflookpoeder]]
 - ¼ theelepel [[cayennepeper]]
 - 2 eetlepels gehakte [[koriander]], plus extra voor garnering
 - 120 ml verkruimelde [[cotija]], plus extra voor garnering
-- [[chili-limoen kruidenmix]] (zoals Tajín), voor garnering
+- [[chili-limoen kruidenmix]] (zoals Tajín), voor garnering ([[Chili-limoenkruiden, basisrecept|zelf maken]])
 
 ## Bereiding
 1. Kook de pasta al dente volgens de aanwijzingen op de verpakking. Giet af en doe over in een grote kom. Laat de pasta afkoelen op het aanrecht of in de koelkast terwijl je de [[maïs]] bereidt.

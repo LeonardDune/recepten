@@ -40,7 +40,7 @@ tags:
 
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 2 eetlepels [[tomatenpuree]]
 - [[zout]]
 

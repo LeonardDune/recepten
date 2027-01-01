@@ -34,7 +34,7 @@ tags:
 - 2 el (28 g) gesmolten [[boter]]
 - 2 el (40 g) [[esdoornsiroop]]
 - 2 el (25 g) [[bruine basterdsuiker]], aangedrukt
-- 1½ el (23 tot 25 g) [[cajunkruiden]]
+- 1½ el (23 tot 25 g) [[cajunkruiden]] ([[Creools en cajunkruidenmengsel, basisrecept|zelf maken]])
 - ½ tl (3 g) fijn [[zout]]
 
 ## Bereiding

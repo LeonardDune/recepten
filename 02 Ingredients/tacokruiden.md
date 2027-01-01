@@ -10,6 +10,8 @@ foodex2: A042Y
 engels: taco seasoning
 allergenen: []
 allergenen_etiket: [gluten, selderij]
+zelf_maken:
+  - "[[Tacokruiden, basisrecept]]"
 ---
 
 ## Beschrijving

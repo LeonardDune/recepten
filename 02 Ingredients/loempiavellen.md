@@ -15,6 +15,8 @@ foodex2: A008T
 engels: spring roll
 allergenen: [gluten]
 allergenen_etiket: [ei]
+zelf_maken:
+  - "[[Homemade spring roll wraps (lumpia wraps)]]"
 ---
 
 ## Beschrijving

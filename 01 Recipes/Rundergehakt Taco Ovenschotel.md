@@ -40,17 +40,17 @@ tried: false
 - 450 g mager [[rundergehakt]]
 - 1 middelgrote ui, in blokjes gesneden
 - 2 teentjes [[knoflook]], gehakt
-- 2 el [[tacokruiden]] (zoals Old El Paso)
-- 480 ml hete [[tomatensalsa]] (zoals Mateo's)
+- 2 el [[tacokruiden]] (zoals Old El Paso) ([[Tacokruiden, basisrecept|zelf maken]])
+- 480 ml hete [[tomatensalsa]] (zoals Mateo's) ([[Geroosterde Tomatensalsa|zelf maken]])
 - 400 g blik [[zwarte bonen]], uitgelekt en gespoeld
 - 240 ml diepvries- of ingeblikte [[maïs]]
 - 225 g geraspte Monterey Jack of oude cheddar
 - 480 ml licht verkruimelde [[tortillachips]]
 - Mexicaanse crema of dunne [[zure room]], om te serveren
-- [[guacamole]], om te serveren
+- [[guacamole]], om te serveren ([[Guacamole, basisrecept|zelf maken]])
 - gesneden rode of groene [[jalapeño|jalapeños]], om te serveren
 - gehakte [[koriander]], om te serveren
-- [[pico de gallo]], om te serveren
+- [[pico de gallo]], om te serveren ([[Pico de gallo, basisrecept|zelf maken]])
 
 ## Bereiding
 1. Verwarm de oven voor op 175°C. Verhit de olie in een middelgrote koekenpan op middelhoog vuur en bak de ui en [[knoflook]] 5 minuten tot ze zacht zijn.

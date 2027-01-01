@@ -46,7 +46,7 @@ status: processed
 
 ### Saus
 
-- 2 theelepels [[sambal oelek]] of sambal terasi
+- 2 theelepels [[sambal oelek]] of sambal terasi ([[Sambal Ulek|zelf maken]])
 - 2 à 3 eetlepels geraspte [[javaanse suiker]]
 - 1 à 2 eetlepels zoete [[ketjap manis|ketjap]]
 - 1 à 2 eetlepels [[water]]

@@ -39,7 +39,7 @@ tags:
 - 1 el (8 g) [[bloem]]
 - 60 ml droge [[witte wijn]]
 - ½ tl gedroogde [[tijm]]
-- 120 ml [[groentebouillon]]
+- 120 ml [[groentebouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 120 ml [[halfvolle melk]], op kamertemperatuur
 - 2 el (5 g) gehakte [[peterselie]], plus extra voor erop
 - [[zout|zeezout]] en [[peper|zwarte peper]]

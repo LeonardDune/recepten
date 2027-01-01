@@ -50,7 +50,7 @@ status: processed
 - [[avocado]]
 - [[komkommer]]
 - [[lente-ui|lente-uitjes]]
-- [[taugé]]
+- [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - [[koriander]]
 - [[munt]]
 - [[rode peper]]

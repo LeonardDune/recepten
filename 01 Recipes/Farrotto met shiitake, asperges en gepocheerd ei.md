@@ -39,7 +39,7 @@ tags:
 - 500 g [[shiitake]] of andere paddenstoelen
 - 1 teentje [[knoflook]]
 - 150 ml [[witte wijn]]
-- 1 l hete [[groentebouillon]]
+- 1 l hete [[groentebouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 2 el [[salie]], fijngehakt
 - 150 g [[parmezaanse kaas]], geraspt
 - 100 g [[rucola]]

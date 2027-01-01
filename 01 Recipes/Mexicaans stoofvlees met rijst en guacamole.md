@@ -42,7 +42,7 @@ tags:
 - 1 el gemalen [[djinten|komijn]]
 - snufje [[oregano]]
 - 2 tl [[tomatenpuree]]
-- 1 tl [[achiotepasta]]
+- 1 tl [[achiotepasta]] ([[Achiotepasta, basisrecept|zelf maken]])
 - sap van 1 [[sinaasappel]]
 - 1 blik (400 g) [[gepelde tomaten]]
 - 1 blik (400 g) [[kidneybonen]]

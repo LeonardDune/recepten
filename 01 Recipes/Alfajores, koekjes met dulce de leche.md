@@ -47,7 +47,7 @@ tags:
 
 ### Vulling en garnering
 
-- 180 ml [[dulce de leche]]
+- 180 ml [[dulce de leche]] ([[Dulce de leche, basisrecept|zelf maken]])
 - 120 ml gedroogde [[kokosrasp]]
 - [[poedersuiker]], naar smaak
 

@@ -40,7 +40,7 @@ status: processed
 - 1/4 kg [[kool]] (groene, [[groene kool|savooiekool]] of [[witte kool]])
 - 3 eetlepels gehakte uien
 - 1 gehakt teentje [[knoflook]]
-- 1/2 theelepel [[sambal terasi]]
+- 1/2 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]] (galangal)
 - 1 [[bouillonblokje]]
 - 2 eetlepels [[olie]]

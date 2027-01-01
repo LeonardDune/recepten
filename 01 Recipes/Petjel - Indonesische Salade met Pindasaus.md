@@ -39,7 +39,7 @@ status: processed
 - 250 gram [[andijvie]]
 - 250 gram [[spinazie]]
 - 100 gram [[sperziebonen|boontjes]]
-- 200 gram [[taugé]]
+- 200 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 200 gram [[kool]] (groene, witte, savooye- of [[bloemkool]])
 - 1/2 pot [[pindakaas]]
 - 1 à 2 dl [[water]]
@@ -49,7 +49,7 @@ status: processed
 
 - 5 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
-- 2 theelepels [[sambal terasi]]
+- 2 theelepels [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 3 eetlepels [[tamarinde|keuken-tamarinde]] (zoete asembrij)
 - 1 eetlepel [[azijn]]
 - 1 theelepel [[javaanse suiker]]

@@ -42,7 +42,7 @@ status: processed
 ### Kruiden
 
 - 1 eetlepel gesnipperde ui
-- 1 theelepel sambal oelek
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 eetlepel gesnipperde bieslook
 - peper
 - zout

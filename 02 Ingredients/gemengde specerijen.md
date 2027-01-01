@@ -12,6 +12,8 @@ aliases:
 foodex2: A042Z
 allergenen: []
 allergenen_etiket: [gluten, selderij, mosterd]
+zelf_maken:
+  - "[[Gemengde specerijen, basisrecept]]"
 ---
 
 ## Beschrijving

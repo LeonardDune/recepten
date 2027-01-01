@@ -40,7 +40,7 @@ tags:
 ## Ingrediënten
 - 250 gram dunne [[bami]] (mie met ei)
 - 250 gram mager [[varkensvlees]] (bami-/nasivlees), in plakjes
-- 1 dl [[bouillon]]
+- 1 dl [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 2 eetlepels [[olie]] (of vet van uitgebakken pancetta)
 
 ### Kruiden

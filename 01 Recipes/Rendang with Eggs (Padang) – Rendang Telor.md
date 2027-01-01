@@ -41,7 +41,7 @@ status: processed
 
 - 2 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
-- 2 theelepels [[sambal oelek]]
+- 2 theelepels [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 theelepel [[laos]] (galangal)
 - 1 theelepel [[kurkuma]] (geelwortel)
 - 1 theelepel [[gember]]

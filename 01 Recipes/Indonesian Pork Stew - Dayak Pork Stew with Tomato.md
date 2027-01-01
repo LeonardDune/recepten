@@ -43,7 +43,7 @@ status: processed
 
 - 3 tablespoons chopped onions
 - 1 chopped garlic clove
-- 1 teaspoon [[sambal oelek]] (chili salsa)
+- 1 teaspoon [[sambal oelek]] (chili salsa) ([[Sambal Ulek|zelf maken]])
 - 2 tablespoons sliced koetjai (chives)
 - juice of 1 large lemon
 - salt

@@ -42,7 +42,7 @@ status: processed
 
 - 3 eetlepels gesnipperde ui
 - 2 teentjes [[knoflook]], geraspt
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 theelepel [[ketoembar]] (koriander poeder)
 - 1/2 theelepel [[djinten]] (komijn poeder)
 - 1 theelepel [[javaanse suiker]]
@@ -51,7 +51,7 @@ status: processed
 ### Voor het serveren
 
 - [[koriander|verse koriander]], fijngehakt (optioneel, ter garnering)
-- [[serundeng]] (geroosterde kokosrasp, optioneel, ter garnering)
+- [[serundeng]] (geroosterde kokosrasp, optioneel, ter garnering) ([[Serundeng - Roasted Coconut|zelf maken]])
 - [[ketjap manis]] (zoete sojasaus, als condiment)
 
 ## Bereiding

@@ -15,6 +15,8 @@ aliases:
 foodex2: A05QQ
 engels: sourdough
 allergenen: [gluten]
+zelf_maken:
+  - "[[Zuurdesemstarter maken]]"
 ---
 
 ## Beschrijving

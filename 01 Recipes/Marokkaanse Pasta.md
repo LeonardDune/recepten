@@ -38,7 +38,7 @@ status: processed
 - ¼ tl [[kurkuma|geelwortelpoeder]]
 - ½ tl mild [[paprikapoeder]]
 - 1 blik à 400 ml [[tomatenblokjes]]
-- 125 ml [[kippenbouillon]] of [[groentebouillon]]
+- 125 ml [[kippenbouillon]] of [[groentebouillon]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - 1 blik à 400 g [[kikkererwten]], afgespoeld en uitgelekt
 - 400 g kleine [[pasta|pastavormpjes]] (bijv. [[orecchiette]] of [[penne]])
 - 30 g [[munt]], plus extra voor erbij

@@ -44,7 +44,7 @@ status: processed
 ### Kruiden
 
 - 3 eetlepels gehakte uien
-- 1 theelepel sambal terasi
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 2 gehakte en ontpitte chilipepers
 - 1 theelepel koriander
 - 1 theelepel kurkuma

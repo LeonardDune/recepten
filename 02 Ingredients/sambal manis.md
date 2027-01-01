@@ -9,6 +9,8 @@ origin:
 foodex2: A043V
 allergenen: []
 allergenen_etiket: [schaaldieren]
+zelf_maken:
+  - "[[Sambal Manis]]"
 ---
 
 ## Beschrijving

@@ -35,7 +35,7 @@ status: processed
 - 1/4 kg [[gehakt]]
 - [[paneermeel]]
 - 1 eetlepel [[boter]]
-- 1 kop [[bouillon]]
+- 1 kop [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 1 ei
 
 ### Kruiden

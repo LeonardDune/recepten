@@ -37,7 +37,7 @@ status: processed
 - 1/2 plak [[tempeh]]
 - 3 eetlepels gehakte ui
 - 1 teentje gehakte [[knoflook]]
-- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal ulek en 1/2 theelepel terasi)
+- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal ulek en 1/2 theelepel terasi) ([[Sambal Trassi|zelf maken]])
 - 1 theelepel laos (galangal)
 - 1 theelepel Javaanse suiker
 - 1 stengel sereh (citroengras)

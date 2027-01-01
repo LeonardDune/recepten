@@ -40,7 +40,7 @@ status: processed
 
 - 3 tablespoons chopped onions
 - 3 chopped garlic cloves
-- 2 teaspoons [[sambal oelek]]
+- 2 teaspoons [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 teaspoon coriander (ketumbar)
 - 1 teaspoon turmeric (yellow root or kunjit)
 - 3 tablespoons tamarind water (made with 3 tablespoons water and a piece of tamarind the size of one walnut)

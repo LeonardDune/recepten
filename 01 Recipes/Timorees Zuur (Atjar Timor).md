@@ -41,7 +41,7 @@ status: processed
 
 ## Ingrediënten
 - 1/2 [[komkommer]]
-- 100 gram [[taugé]]
+- 100 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 100 gram [[kool]] (witte, groene of [[groene kool|savooyekool]])
 - 4 eetlepels [[azijn]]
 

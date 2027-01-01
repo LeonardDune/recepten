@@ -36,7 +36,7 @@ tags:
 - 2 eetlepels [[olie]]
 - 3 eetlepels gehakte [[ui|uien]]
 - 2 gehakte teentjes [[knoflook]]
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 2 eetlepels [[tomatenpuree]]
 - [[zout]] naar smaak
 - een klein kopje [[water]] (optioneel)

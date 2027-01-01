@@ -31,7 +31,7 @@ status: processed
 
 ## Ingrediënten
 - 3 [[sinaasappel|sinaasappels]]
-- 1 [[zuurdesembrood]] van goede kwaliteit (ongesneden)
+- 1 [[zuurdesembrood]] van goede kwaliteit (ongesneden) ([[Zuurdesembrood, basisrecept|zelf maken]])
 - 150 g [[boter]], gesmolten (+ extra om in te vetten)
 - 225 g [[sinaasappelmarmelade]]
 - 60 ml [[grand marnier]] (naar keuze)

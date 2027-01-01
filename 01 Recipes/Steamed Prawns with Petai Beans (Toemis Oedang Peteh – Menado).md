@@ -43,7 +43,7 @@ status: processed
 
 - 3 eetlepels gehakte uien
 - 2 gehakte teentjes [[knoflook]]
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 3 [[groene lombok|groene lomboks]]/chilipepers (met zaadjes)
 - 1 theelepel [[laos]] (laoswortel)
 - 1 theelepel [[javaanse suiker]]

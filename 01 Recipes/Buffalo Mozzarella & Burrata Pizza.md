@@ -37,7 +37,7 @@ status: processed
 > Een klassieke Margherita pizza met verse tomatensaus, buffalo mozzarella en verse basilicum, afgewerkt met romige burrata die direct na het bakken over de hete pizza wordt gelepeld. De warmte van de pizza verwarmt de burrata zonder hem echt te garen, waardoor een heerlijk romige, kaasachtige topping ontstaat. Geïnspireerd op een pizza die in Umbrië werd gezien, simpel maar bijzonder dankzij de kwaliteit van de ingrediënten.
 
 ## Ingrediënten
-- 2 [[pizzadeeg|pizzadeegballen]] (elk ca. 255 g), op kamertemperatuur
+- 2 [[pizzadeeg|pizzadeegballen]] (elk ca. 255 g), op kamertemperatuur ([[Pizzadeeg, basisrecept|zelf maken]])
 - Ongebakken [[tomatensaus]] (zie recept hieronder)
 - 60 ml extra vergine [[olijfolie]]
 - 480 ml verse [[mozzarella]], in blokjes gesneden

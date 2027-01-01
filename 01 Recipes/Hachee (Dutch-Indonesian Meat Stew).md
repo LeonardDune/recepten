@@ -35,7 +35,7 @@ status: processed
 
 ## Ingrediënten
 - 300 gram [[vlees|vleesresten]]
-- 2 dl jus of [[bouillon]]
+- 2 dl jus of [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 2 middelgrote [[aardappel|aardappelen]]
 - 10 gram [[laksa]] (noodles)
 - 1 eetlepel [[boter]]

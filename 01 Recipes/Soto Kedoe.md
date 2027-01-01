@@ -38,7 +38,7 @@ status: processed
 ## Ingrediënten
 - 1/4 kg [[lamsvlees]]
 - 1/4 [[kool]], in fijne slierten gesneden
-- 1/4 kg [[taugé]]
+- 1/4 kg [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 1/4 plak [[tempeh]], in kleine dobbelsteentjes gesneden
 - 1 grote [[tomaat]]
 

@@ -53,7 +53,7 @@ status: processed
 
 - 2-3 eiwitten
 - 100 gram suiker (voor meringue)
-- 3 druppels pandanextract
+- 3 druppels [[pandanextract]] ([[Pandan Extract Zelf Maken|zelf maken]])
 
 ## Bereiding
 1. Maak de lemon curd: klop [[eidooier|eidooiers]], boter, [[citroensap]] en [[suiker]] au bain-marie tot een dikke crème. Laat afkoelen.

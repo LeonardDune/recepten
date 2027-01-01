@@ -38,7 +38,7 @@ tags:
 - 5 grote [[tomaat|tomaten]], gesneden
 - 4 teentjes [[knoflook]], geperst
 - 20 g verse [[gember]], geraspt
-- 2 el [[ghee]]
+- 2 el [[ghee]] ([[Ghee, basisrecept|zelf maken]])
 - 2 el [[plantaardige olie]]
 - 1 tl [[komijnzaad]]
 - 1 tl [[venkelzaad]]
@@ -52,7 +52,7 @@ tags:
 - 10 [[munt|muntblaadjes]], gehakt
 - 1-3 [[groene peper|groene chilipepers]], fijngehakt (zonder zaadjes voor minder pit)
 - duimgroot stuk [[gember]], in kleine reepjes
-- [[naan]] of gekookte [[basmatirijst]], om te serveren
+- [[naan]] of gekookte [[basmatirijst]], om te serveren ([[Naan, basisrecept|zelf maken]])
 
 ## Bereiding
 1. Zet een droge pan met deksel op middelhoog vuur en bak het [[lamsvlees|lam op het bot]] samen met 4 van de gesneden [[tomaat|tomaten]], de [[knoflook]] en de [[gember]] gedurende 20-25 minuten, tot de [[tomaat|tomaten]] zijn afgebroken en het meeste vocht is verdampt. Schep het mengsel in een kom.

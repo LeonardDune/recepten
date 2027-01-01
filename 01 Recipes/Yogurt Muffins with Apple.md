@@ -34,7 +34,7 @@ status: processed
 
 ## Ingrediënten
 - 250 gram [[zelfrijzend bakmeel]]
-- 250 gram halfvolle [[yoghurt]]
+- 250 gram halfvolle [[yoghurt]] ([[Zelf yoghurt maken met machine|zelf maken]])
 - 3 [[ei|eieren]]
 - 150 gram [[witte basterdsuiker]]
 - 70 gram echte [[boter]]

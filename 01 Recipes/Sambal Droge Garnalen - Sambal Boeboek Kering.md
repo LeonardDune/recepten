@@ -38,7 +38,7 @@ status: processed
 
 ## Ingrediënten
 - 3 volle eetlepels gestampte [[ebi]] (gedroogde garnaaltjes)
-- 2 theelepels [[sambal oelek]]
+- 2 theelepels [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 2 teentjes [[knoflook]]
 - 1/2 theelepel [[kentjoer]]
 - 1/2 theelepel [[terasi]]

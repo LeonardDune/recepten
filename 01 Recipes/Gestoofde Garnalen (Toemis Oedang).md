@@ -41,7 +41,7 @@ status: processed
 ### Kruiden
 
 - 3 eetlepels gesnipperde [[ui|uien]]
-- 1 theelepel [[sambal terasi]]
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 eetlepel verse of 1 theelepel gedroogde [[basilicum]]
 
 ## Bereiding

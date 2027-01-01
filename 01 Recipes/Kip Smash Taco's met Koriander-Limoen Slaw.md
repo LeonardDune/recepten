@@ -45,7 +45,7 @@ tags:
 - 450 g [[kipgehakt]]
 - 2 el [[limoensap]] (ongeveer 1 limoen)
 - 1½ tl [[zout|koosjer zout]]
-- 8 kleine [[bloemtortilla|bloemtortilla's]] (15 cm, fajita-formaat)
+- 8 kleine [[bloemtortilla|bloemtortilla's]] (15 cm, fajita-formaat) ([[Bloemtortilla's, basisrecept|zelf maken]])
 - 2 el ongezouten [[boter]], verdeeld
 - 480 ml [[kaas|geraspte kaas]], verdeeld (Pepper Jack, Monterey Jack of cheddar)
 

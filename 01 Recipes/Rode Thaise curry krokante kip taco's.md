@@ -42,10 +42,10 @@ tags:
 - 1 tl gemalen [[paprikapoeder]]
 - [[plantaardige olie]], om in te bakken
 - 2 [[kipfilet|kipfilets]], in reepjes gesneden
-- 40 g [[rode thaise currypasta]]
-- 50 ml [[mayonaise]]
+- 40 g [[rode thaise currypasta]] ([[Rode Thaise currypasta, basisrecept|zelf maken]])
+- 50 ml [[mayonaise]] ([[Mayonaise, basisrecept|zelf maken]])
 - 160 g [[koolsalade mix|wortel- en koolsla mix]]
-- 6 [[tortilla's]]
+- 6 [[tortilla's]] ([[Bloemtortilla's, basisrecept|zelf maken]])
 - 8 ml [[sriracha]]
 - 5 g [[koriander]], grof gehakt
 

@@ -47,7 +47,7 @@ status: processed
 
 - 3 eetlepels gehakte uien
 - 2 gehakte [[knoflook|knoflookteentjes]]
-- 1 theelepel [[sambal terasi]]
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 4 geroosterde [[kemirinoten]]
 - 2 eetlepels [[tamarinde|asemwater]] (gemaakt van een walnootgroot stuk asem)
 - 1 theelepel laos (galangal)

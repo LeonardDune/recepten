@@ -17,6 +17,8 @@ aliases:
 winkelnaam: filodeeg
 foodex2: A0EZV
 allergenen: [gluten]
+zelf_maken:
+  - "[[Warqa, basisrecept]]"
 ---
 
 ## Beschrijving

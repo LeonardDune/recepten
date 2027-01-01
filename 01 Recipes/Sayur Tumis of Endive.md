@@ -44,7 +44,7 @@ tags:
 
 - 3 eetlepels gehakte uien
 - 1 gehakt teentje [[knoflook]]
-- 1/2 theelepel [[sambal terasi]]
+- 1/2 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]] (galangal)
 - 1 [[bouillonblokje]]
 - 1 eetlepel [[azijn]] of sap van 1/2 citroen

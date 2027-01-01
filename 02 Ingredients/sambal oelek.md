@@ -7,6 +7,8 @@ aliases:
   - sambal ulek
 foodex2: A043V
 allergenen: []
+zelf_maken:
+  - "[[Sambal Ulek]]"
 ---
 
 # Sambal Oelek

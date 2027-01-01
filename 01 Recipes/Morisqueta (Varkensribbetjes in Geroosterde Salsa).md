@@ -51,7 +51,7 @@ tags:
 - 1½ theelepel koosjer zout, plus extra naar smaak (voor de salsa)
 - 1 theelepel olijfolie
 - 480 ml langkorrelige witte rijst, gespoeld en uitgelekt
-- 960 ml water of kip- of groentebouillon (voor de rijst)
+- 960 ml water of [[bouillon|kip- of groentebouillon]] (voor de rijst) ([[Groentebouillon, basisrecept|zelf maken]])
 - 1 theelepel koosjer zout (voor de rijst)
 - 480 ml gekookte pintobonen met bonenbouillon
 - Queso fresco, ter garnering

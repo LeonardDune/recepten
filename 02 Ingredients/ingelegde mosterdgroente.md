@@ -11,6 +11,8 @@ aliases:
 foodex2: A0ETT
 allergenen: [mosterd]
 allergenen_etiket: [sulfiet]
+zelf_maken:
+  - "[[Ingelegde mosterdgroente, basisrecept]]"
 ---
 
 ## Beschrijving

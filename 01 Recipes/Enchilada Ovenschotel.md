@@ -43,18 +43,18 @@ tried: false
 - 1 tl [[uienpoeder]]
 - 1 tl [[knoflookpoeder]]
 - 1 tl gemalen [[djinten|komijn]]
-- 2 el [[chipotlepepers in adobosaus]], fijngehakt
+- 2 el [[chipotlepepers in adobosaus]], fijngehakt ([[Chipotlepepers in adobosaus, basisrecept|zelf maken]])
 - 2 el [[tomatenpuree]]
 - 3 el [[appelciderazijn]]
-- 720 ml kip- of [[groentebouillon]]
+- 720 ml kip- of [[groentebouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 1 el plantaardige olie (voor de vulling)
 - 1 middelgrote ui, gesnipperd
 - 2 verse jalapeños, zonder zaadjes en fijngehakt (of gebruik jalapeños uit blik)
 - 450 g mager rundergehakt
 - 400 g blik zwarte bonen, uitgelekt en gespoeld
-- 12 maïstortilla's
+- 12 [[maïstortilla|maïstortilla's]] ([[Maïstortilla's, basisrecept|zelf maken]])
 - 480-720 ml geraspte Monterey Jack of oude [[cheddar]]
-- [[pico de gallo]], om te serveren
+- [[pico de gallo]], om te serveren ([[Pico de gallo, basisrecept|zelf maken]])
 - [[zure room]], om te serveren
 - gehakte [[koriander]], om te serveren
 - gesneden jalapeños, om te serveren

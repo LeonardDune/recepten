@@ -42,7 +42,7 @@ tags:
 - 100 gram mager gerookt [[spek]], in blokjes
 - 3 eetlepels gehakte uien
 - 1 teentje gesneden [[knoflook]]
-- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek en 1/2 theelepel terasi – garnalenpasta)
+- 1 theelepel [[sambal terasi]] (of 1 theelepel sambal oelek en 1/2 theelepel terasi – garnalenpasta) ([[Sambal Trassi|zelf maken]])
 - 1 theelepel galangal
 - 1 theelepel Javaanse suiker
 - 1 stengel citroengras

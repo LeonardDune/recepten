@@ -31,7 +31,7 @@ tags:
 
 ## Ingrediënten
 
-- 200 g [[zuurdesembrood]] zonder korst
+- 200 g [[zuurdesembrood]] zonder korst ([[Zuurdesembrood, basisrecept|zelf maken]])
 - 4 el [[olijfolie]]
 - 4 teentjes [[knoflook]]
 - 6 gezouten [[ansjovis|ansjovisfilets]], afgespoeld

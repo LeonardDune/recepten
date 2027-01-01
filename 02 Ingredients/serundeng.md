@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A04QK
 allergenen: [pinda]
+zelf_maken:
+  - "[[Serundeng - Roasted Coconut]]"
 ---
 
 ## Beschrijving

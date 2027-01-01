@@ -7,6 +7,7 @@ Gebruik:
   python brain.py --gaps --create      # zelfde + maak de ontbrekende stubs meteen aan
   python brain.py --namen              # nieuwe, dubbele en Engelse ingrediëntnamen (tegen de aliases in 02 Ingredients)
   python brain.py --links              # links midden in een woord (moet 0 zijn) en links op een deel van een naam
+  python brain.py --zelf               # links naar basisrecepten, zoals pizzadeeg
   python brain.py --beschrijving       # ingrediëntnotities zonder beschrijving
   python brain.py --namen --koppel     # zelfde + zet bekende synoniemen meteen om naar de hoofdnaam
   python brain.py --stats              # overzicht van de vault
@@ -207,6 +208,43 @@ def zonder_beschrijving() -> list[str]:
         if geen:
             leeg.append(f"{p.stem}: geen {' en '.join(geen)}")
     return leeg
+
+
+def cmd_zelf() -> None:
+    """Zet achter een onderdeel dat zelf een recept is een link naar dat basisrecept.
+
+    In de notitie van het ingrediënt staat onder `zelf_maken` welk recept dat is. In elk hoofdrecept komt
+    achter de regel: ([[Pizzadeeg, basisrecept|zelf maken]]). Alleen op regels met een link naar het ingrediënt."""
+    names, notes = read_aliases()
+    basis = {}
+    for naam, pad in notes.items():
+        m = re.match(r"---\n.*?^zelf_maken:[ \t]*(.*)\n((?:[ \t]*- .*\n)*).*?^---", pad.read_text(encoding="utf-8").replace("\r\n", "\n"), re.S | re.M)
+        doel = re.findall(r"\[\[([^\]|]+)", m[1] + m[2]) if m else []
+        if doel:
+            basis[naam] = doel
+    titels = {nfc(n[:-3]) for n in load_recipes()}
+    for naam, doel in basis.items():
+        for d in doel:
+            if nfc(d) not in titels:
+                print(f"FOUT  {naam}: recept \"{d}\" bestaat niet")
+    alle = {nfc(d) for doel in basis.values() for d in doel}
+    for bestand, t in load_recipes().items():
+        deel = re.search(r"^## Ingredi.*?\n(.*?)(?=^## |\Z)", t, re.S | re.M)
+        if not deel:
+            continue
+        regels = deel[1].split("\n")
+        for i, r in enumerate(regels):
+            links = [nfc(x) for x in extract_wikilinks(r)]
+            if not re.match(r"\s*[-*] ", r) or not links or any(x in alle for x in links) or re.search(r"blokjes?\b", r):
+                continue
+            doel = basis.get(names.get(links[0], ""), [])
+            if doel and nfc(bestand[:-3]) not in {nfc(d) for d in doel}:
+                cr = "\r" if r.endswith("\r") else ""
+                regels[i] = f"{r.rstrip()} ([[{doel[0]}|zelf maken]]){cr}"
+                print(f"{bestand[:-3]}: {names[links[0]]} -> {doel[0]}")
+        om = t[: deel.start(1)] + "\n".join(regels) + t[deel.end(1):]
+        if om != t:
+            (RECIPES_DIR / bestand).write_bytes(om.encode("utf-8"))
 
 
 def ingredient_stub(naam: str) -> str:
@@ -479,6 +517,7 @@ def main() -> None:
     parser.add_argument("--namen",  action="store_true", help="vergelijk ingrediëntnamen met de synoniemen in 02 Ingredients")
     parser.add_argument("--links", action="store_true", help="controleer of links om het hele woord staan")
     parser.add_argument("--tijd", action="store_true", help="geef nieuwe recepten zonder tijdstip een eigen added_at")
+    parser.add_argument("--zelf", action="store_true", help="link naar het basisrecept achter onderdelen die zelf een recept zijn")
     parser.add_argument("--beschrijving", action="store_true", help="ingrediëntnotities zonder beschrijving")
     parser.add_argument("--koppel", action="store_true", help="zet bekende synoniemen om naar de hoofdnaam (samen met --namen)")
     parser.add_argument("--dagen",  type=int, default=0, metavar="N", help="losse tekstregels alleen bekijken in recepten van de laatste N dagen (samen met --namen)")
@@ -494,6 +533,8 @@ def main() -> None:
         sys.exit(cmd_links())
     elif args.tijd:
         sys.exit(cmd_tijd())
+    elif args.zelf:
+        cmd_zelf()
     elif args.beschrijving:
         print("\n".join(zonder_beschrijving()) or "Alle ingrediënten hebben een beschrijving en allergenen.")
     elif args.gaps:

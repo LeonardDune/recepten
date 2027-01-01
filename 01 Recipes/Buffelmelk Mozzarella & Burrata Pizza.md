@@ -37,19 +37,23 @@ tags:
 > Een eenvoudige maar bijzondere Margherita-pizza met verse tomatensaus, buffelmelk mozzarella en verse basilicum, afgewerkt met romige burrata die direct na het bakken over de hete pizza wordt gelepeld. De warmte van de pizza verwarmt de burrata zonder hem echt te koken, waardoor een heerlijk romige, kaasachtige topping ontstaat.
 
 ## Ingrediënten
-- 2 [[pizzadeeg|pizzadeegballen]] (elk ca. 255 g), op kamertemperatuur
-- Ongekookte [[tomatensaus]] (zie recept hieronder)
+
+### Pizza
+
+- 2 [[pizzadeeg|pizzadeegballen]] (elk ca. 255 g), op kamertemperatuur ([[Pizzadeeg, basisrecept|zelf maken]])
 - 60 ml extra vergine [[olijfolie]]
 - 480 ml verse [[mozzarella]], in blokjes gesneden
 - 1 bol verse [[burrata]]
 - Grof [[zout|zeezout]]
 - Verse [[basilicum|basilicumblaadjes]]
-- Voor de verse tomatensaus:
-- 1 blik goede kwaliteit gehakte tomaten (bij voorkeur Mutti)
-- 2 teentjes knoflook, fijngehakt
-- 1 eetlepel extra vergine olijfolie
-- ½ theelepel gedroogde oregano
-- 3 eetlepels gehakte verse basilicum
+
+### Ongekookte tomatensaus
+
+- 1 blik [[tomatenblokjes|gehakte tomaten]] van goede kwaliteit (bij voorkeur Mutti)
+- 2 teentjes [[knoflook]], fijngehakt
+- 1 eetlepel extra vergine [[olijfolie]]
+- ½ theelepel gedroogde [[oregano]]
+- 3 eetlepels gehakte verse [[basilicum]]
 
 ## Bereiding
 1. Bereid de saus door alle sausingredïenten in een kom te mengen. Niet koken.

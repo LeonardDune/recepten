@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A038X
 allergenen: [melk]
+zelf_maken:
+  - "[[Ghee, basisrecept]]"
 ---
 
 ## Beschrijving

@@ -35,7 +35,7 @@ status: processed
 
 ## Ingrediënten
 - 18 [[kwartelei|kwarteleitjes]]
-- 2 theelepels [[sambal boeboek kering]]
+- 2 theelepels [[sambal boeboek kering]] ([[Sambal Droge Garnalen - Sambal Boeboek Kering|zelf maken]])
 - 1 ui
 - 1 teen [[knoflook]]
 - 100 ml [[kokosmelk]]

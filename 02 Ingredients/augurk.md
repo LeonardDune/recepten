@@ -14,6 +14,8 @@ foodex2: A00JP
 engels: pickle
 allergenen: []
 allergenen_etiket: [mosterd, sulfiet]
+zelf_maken:
+  - "[[Knapperige zure augurken]]"
 ---
 
 ## Beschrijving

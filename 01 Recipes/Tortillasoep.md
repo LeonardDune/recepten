@@ -40,12 +40,12 @@ tags:
 - ½ [[witte ui]]
 - ½ tl [[zout]]
 - 2 el [[plantaardige olie]]
-- 1,4 l [[kippenbouillon]]
+- 1,4 l [[kippenbouillon]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - 1 takje [[peterselie]]
 
 ### Garnering
 
-- 12 [[maïstortilla|maïstortilla's]], in reepjes
+- 12 [[maïstortilla|maïstortilla's]], in reepjes ([[Maïstortilla's, basisrecept|zelf maken]])
 - 1 [[ancho chili|gedroogde anchopeper]], in reepjes, naar keuze
 - [[frituurolie|olie]], om in te bakken
 - 225 g [[queso fresco]], in blokjes

@@ -35,7 +35,7 @@ status: processed
 
 ## Ingrediënten
 - 18 quail eggs
-- 2 teaspoons of [[sambal boeboek kering]]
+- 2 teaspoons of [[sambal boeboek kering]] ([[Sambal Droge Garnalen - Sambal Boeboek Kering|zelf maken]])
 - 1 onion
 - 1 clove of garlic
 - 100 ml of coconut milk

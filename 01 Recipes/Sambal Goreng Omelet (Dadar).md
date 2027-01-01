@@ -35,7 +35,7 @@ status: processed
 - 4 eggs
 - 3 tablespoons of chopped onion
 - 1 clove of chopped garlic
-- 1 teaspoon [[sambal terasi]] (or 1 teaspoon sambal oelek and 1/2 teaspoon terasi)
+- 1 teaspoon [[sambal terasi]] (or 1 teaspoon sambal oelek and 1/2 teaspoon terasi) ([[Sambal Trassi|zelf maken]])
 - 1 teaspoon galangal
 - 1 teaspoon Javanese sugar
 - 1 stalk of lemongrass

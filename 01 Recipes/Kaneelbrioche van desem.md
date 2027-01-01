@@ -32,13 +32,13 @@ tags:
 
 ### Starter voeden
 
-- 20 g [[desem|desemstarter]]
+- 20 g [[desem|desemstarter]] ([[Zuurdesemstarter maken|zelf maken]])
 - 40 g [[water]]
 - 40 g [[bloem|patentbloem]]
 
 ### Deeg
 
-- 100 g van de gevoede [[desem|starter]]
+- 100 g van de gevoede [[desem|starter]] ([[Zuurdesemstarter maken|zelf maken]])
 - 4 [[ei|eieren]]
 - 135 g [[havermelk]]
 - 550 g [[bloem|tarwebloem]]

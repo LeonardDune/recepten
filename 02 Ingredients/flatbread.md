@@ -11,6 +11,8 @@ aliases:
 foodex2: A04KZ
 allergenen: [gluten]
 allergenen_etiket: [melk, sesam]
+zelf_maken:
+  - "[[Flatbread met yoghurt, basisrecept]]"
 ---
 
 ## Beschrijving

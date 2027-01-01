@@ -39,7 +39,7 @@ tags:
 > Een verzameling van 12 traditionele pastarecepten uit Umbrië, de groene hartstreek van Italië. De gerechten zijn rustiek, aards en seizoensgebonden, gebaseerd op lokale ingrediënten zoals berglinzen, truffels, Norcia worst, saffraan en Trasimeno bonen. Zowel vleesloze als vleesrecepten zijn vertegenwoordigd, inclusief soepen, gevulde pasta, gnocchi en zelfs een zoet pastagerecht.
 
 ## Ingrediënten
-- Verse [[tagliolini]]
+- Verse [[tagliolini]] ([[Verse eierpasta, basisrecept|zelf maken]])
 - [[boter]]
 - [[saffraan]]
 - [[citroenschil]]
@@ -70,7 +70,7 @@ tags:
 - [[marjolein]]
 - Oud [[brood]] (voor gnocchi)
 - [[aardappelgnocchi]]
-- [[ricotta]]
+- [[ricotta]] ([[Ricotta, basisrecept|zelf maken]])
 - [[melk]]
 - [[chocolade]]
 - [[walnoten]]

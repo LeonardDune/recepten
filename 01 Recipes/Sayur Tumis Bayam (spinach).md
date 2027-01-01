@@ -36,7 +36,7 @@ status: processed
 - 3/4 kg [[spinazie]]
 - 3 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
-- 1/2 theelepel [[sambal terasi]] (chilisaus met garnalenpasta)
+- 1/2 theelepel [[sambal terasi]] (chilisaus met garnalenpasta) ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]]
 - 1 [[bouillonblokje]]
 - 2 eetlepels [[olie]]

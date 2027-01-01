@@ -33,10 +33,10 @@ status: processed
 > Sayur Tumis Tauge is een snelle Indonesische roerbakschotel van taugé met een kruidige bumbu van ui, knoflook, sambal terasi, laos en gember. Het gerecht is in 20 minuten klaar en moet direct worden gegeten, omdat taugé snel fermenteert en van smaak verandert.
 
 ## Ingrediënten
-- 400 gram [[taugé]]
+- 400 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 3 eetlepels gehakte ui
 - 1 gehakt teentje [[knoflook]]
-- 1/2 theelepel [[sambal terasi]]
+- 1/2 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]] (galangal)
 - 1 theelepel [[gemberpoeder]]
 - 1 [[bouillonblokje]] opgelost in 3 dl water

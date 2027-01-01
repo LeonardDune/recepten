@@ -43,7 +43,7 @@ status: processed
 
 - 1 eetlepel gehakte ui
 - 1 gehakt teentje [[knoflook]]
-- 1/2 theelepel [[sambal oelek]]
+- 1/2 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 eetlepel [[sojasaus]]
 - [[peper]]
 - [[zout]]

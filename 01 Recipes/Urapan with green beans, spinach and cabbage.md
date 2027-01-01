@@ -41,7 +41,7 @@ status: processed
 - 100 grams of endive
 - 2 tablespoons of shredded santen (coconut cream)
 - 200 grams of spinach
-- 100 grams of bean sprouts
+- 100 grams of [[taugé|bean sprouts]] ([[Homemade Bean Sprouts|zelf maken]])
 - 100 grams of cabbage
 - 0.5 dl [[water]]
 
@@ -49,7 +49,7 @@ status: processed
 
 - 2 tablespoons of chopped onions
 - 1 chopped clove of garlic
-- 1 teaspoon of [[sambal terasi]]
+- 1 teaspoon of [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 0.5 teaspoon [[kentjoer]]
 - 1 kaffir lime leaf
 - salt

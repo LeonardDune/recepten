@@ -29,7 +29,7 @@ tags:
 
 ## Ingrediënten
 - [[orzo]]
-- gemengde kruiden [[pesto]]
+- gemengde kruiden [[pesto]] ([[Basilicumpesto, basisrecept|zelf maken]])
 - geschaafde [[amandel|amandelen]]
 - [[asperge|asperges]]
 

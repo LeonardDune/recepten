@@ -9,6 +9,8 @@ origin:
 foodex2: A046G
 engels: plum sauce
 allergenen: []
+zelf_maken:
+  - "[[Pruimensaus]]"
 ---
 
 ## Beschrijving

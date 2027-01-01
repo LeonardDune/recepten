@@ -41,7 +41,7 @@ tags:
 - 720-960 ml verse gewassen [[rucola]] (ongeveer 2 bossen)
 - [[zout]] en peper naar smaak
 - snufje [[chilivlokken|rode pepervlokken]]
-- 60 ml kippenbouillon
+- 60 ml [[kippenbouillon]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - 60 ml geraspte Parmezaanse kaas
 - 60 ml geroosterde pijnboompitten
 - 120 ml rijpe kerstomaatjes, gehalveerd

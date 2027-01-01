@@ -46,7 +46,7 @@ status: processed
 - romana [[sla]]
 - [[komkommer]]
 - [[lente-ui|lenteuitjes]]
-- [[taugé]]
+- [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - [[koriander]]
 - [[munt]]
 

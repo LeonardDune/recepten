@@ -34,7 +34,7 @@ tags:
 
 - 74 g [[bloem|tarwebloem]] met ongeveer 11,5% eiwit
 - 74 g [[water]]
-- 37 g actieve [[desem]]
+- 37 g actieve [[desem]] ([[Zuurdesemstarter maken|zelf maken]])
 
 ### Deeg
 

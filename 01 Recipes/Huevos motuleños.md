@@ -42,10 +42,10 @@ tags:
 ### Eieren en banaan
 
 - 2 rijpe [[kookbanaan|bakbananen]]
-- 8 [[maïstortilla|maïstortilla's]]
+- 8 [[maïstortilla|maïstortilla's]] ([[Maïstortilla's, basisrecept|zelf maken]])
 - 8 [[ei|eieren]]
 - 2 el [[plantaardige olie]], en een beetje extra
-- 240 ml [[refried beans]] van zwarte bonen
+- 240 ml [[refried beans]] van zwarte bonen ([[Refried beans, basisrecept|zelf maken]])
 - 60 g [[queso fresco]]
 - [[peper]] en [[zout]]
 

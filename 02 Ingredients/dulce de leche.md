@@ -14,6 +14,8 @@ aliases:
 winkelnaam: 
 foodex2: A02PG
 allergenen: [melk]
+zelf_maken:
+  - "[[Dulce de leche, basisrecept]]"
 ---
 
 ## Beschrijving

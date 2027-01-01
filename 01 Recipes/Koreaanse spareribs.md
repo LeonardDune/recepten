@@ -48,9 +48,9 @@ status: processed
 - sap van een halve [[citroen]] of 1 limoen
 - eventueel vers gesneden lente-uitjes voor garnering
 - eventueel koriander voor garnering
-- eventueel kimchi
+- eventueel [[kimchi]] ([[Snelle kimchi|zelf maken]])
 - 2 eetlepels Koreaanse gefermenteerde chilipasta (voor hete versie)
-- hoisinsaus om te serveren
+- [[hoisinsaus]] om te serveren
 
 ## Bereiding
 1. Zorg dat de [[spareribs]] ontdaan zijn van het witte vlies dat over de ribben ligt. Door het verwijderen van het vlies kan de marinade beter in het vlees trekken.

@@ -39,7 +39,7 @@ status: processed
 - 1 grote vette [[kip]] (geen [[kip|diepvrieskip]])
 - 4 hardgekookte [[ei|eieren]]
 - 2 grote gekookte [[aardappel|aardappelen]]
-- 250 gram [[taugé]]
+- 250 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 100 gram [[laksa]]
 - 1/10 blok [[santen]]
 - 1 grote [[citroen]] in partjes gesneden

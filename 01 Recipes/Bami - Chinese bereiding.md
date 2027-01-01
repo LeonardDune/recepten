@@ -42,7 +42,7 @@ tags:
 ## Ingrediënten
 - 250 gram [[noedels]] (dunne [[eiernoedels|einoedels]])
 - 250 gram mager [[varkensvlees]]
-- 1 dl [[bouillon]]
+- 1 dl [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 2 eetlepels [[olie]]
 - 2 grote [[prei|preien]]
 - 1 eetlepel Chinese paddenstoelen (gedroogd, bijv. shiitake)

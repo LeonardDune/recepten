@@ -48,13 +48,13 @@ tags:
 ### Witlofsalade
 
 - 6 stronken [[witlof]]
-- 2 el [[mayonaise]]
+- 2 el [[mayonaise]] ([[Mayonaise, basisrecept|zelf maken]])
 - scheutje [[azijn|natuurazijn]]
 - [[peper]] en [[zout]]
 
 ### Erbij
 
-- [[aardappelkroketten]]
+- [[aardappelkroketten]] ([[Aardappelkroketten, basisrecept|zelf maken]])
 
 ## Bereiding
 

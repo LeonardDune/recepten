@@ -39,7 +39,7 @@ status: processed
 - 6 eetlepels [[olie]] ([[zonnebloemolie]])
 - 5 eetlepels gehakte ui
 - 2 gehakte [[knoflook|knoflookteentjes]]
-- 2 theelepels [[sambal oelek]] (of een stuk chilipeper)
+- 2 theelepels [[sambal oelek]] (of een stuk chilipeper) ([[Sambal Ulek|zelf maken]])
 - 1 theelepel [[laos]] (galangal)
 - 1 theelepel [[javaanse suiker]]
 - 1 [[salamblad]] (Aziatisch laurierblad)

@@ -42,7 +42,7 @@ tags:
 
 - 3 [[sjalot|sjalotten]] of andere kleine uien, gehakt
 - 1 gehakt teentje [[knoflook]]
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 theelepel [[ketjap manis|kecap manis]] (zoete sojasaus)
 
 ### Verder nodig

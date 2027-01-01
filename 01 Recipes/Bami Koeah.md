@@ -49,7 +49,7 @@ tags:
 - 1,5 eetlepel [[maizena]]
 - 1 eetlepel soya ([[ketjap asin|zoute ketjap]])
 - 2 eetlepels [[olie]]
-- 3/4 liter [[kippenbouillon]]
+- 3/4 liter [[kippenbouillon]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - [[zout]] naar smaak
 
 ## Bereiding

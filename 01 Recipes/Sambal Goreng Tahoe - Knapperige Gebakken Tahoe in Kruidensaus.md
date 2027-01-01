@@ -37,7 +37,7 @@ status: processed
 - 1/2 balk [[tofu|tahoe]]
 - 3 eetlepels gesneden ui
 - 1 teentje gesneden [[knoflook]]
-- 1 theelepel [[sambal terasi]] (of theelepel sambal oelek en 1/2 theelepel terasi)
+- 1 theelepel [[sambal terasi]] (of theelepel sambal oelek en 1/2 theelepel terasi) ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]]
 - [[tamarinde|asem]] ter grootte van een walnoot
 - 1 spriet [[sereh]]

@@ -54,7 +54,7 @@ tags:
 
 ### Serveren
 
-- 8 [[maïstortilla|maïstortilla's]], in reepjes
+- 8 [[maïstortilla|maïstortilla's]], in reepjes ([[Maïstortilla's, basisrecept|zelf maken]])
 - 4 [[limoen|limoenen]]
 - ½ bosje [[koriander]]
 - 1 [[habaneropeper]], fijngesneden, naar keuze

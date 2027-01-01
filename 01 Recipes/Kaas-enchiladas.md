@@ -36,9 +36,9 @@ tags:
 - 2 tl gemalen [[djinten|komijn]]
 - 1 tl gedroogde [[oregano]]
 - 1/2 tl gemalen [[peper]], plus extra om te bestrooien
-- 480 ml [[runderbouillon]]
+- 480 ml [[runderbouillon]] ([[Runderbouillon, basisrecept|zelf maken]])
 - [[zout]]
-- 10 [[maïstortilla|maïstortilla's]]
+- 10 [[maïstortilla|maïstortilla's]] ([[Maïstortilla's, basisrecept|zelf maken]])
 - 450 g geraspte [[cheddar]]
 - 70 g [[witte ui]], heel fijn gesneden
 - verse [[peterselie]] of koriander, ter garnering (naar keuze)

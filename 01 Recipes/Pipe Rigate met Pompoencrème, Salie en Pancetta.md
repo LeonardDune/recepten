@@ -38,7 +38,7 @@ status: processed
 - 1 [[sjalot]], fijngesnipperd
 - 2 tenen [[knoflook]], fijngesneden
 - 1 [[flespompoen]], geschild, zaden verwijderd, in blokjes van ca. 1 cm
-- 1 l [[kippenbouillon]]
+- 1 l [[kippenbouillon]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - 75 g [[pecorino]], geraspt
 - 25 g [[pecorino]], geschaafd
 - ½ bosje [[peterselie|bladpeterselie]], fijngesneden

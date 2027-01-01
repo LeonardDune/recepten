@@ -12,6 +12,8 @@ aliases:
 foodex2: A041X
 allergenen: [schaaldieren]
 allergenen_etiket: [gluten, vis, selderij]
+zelf_maken:
+  - "[[Garnalenbouillon, basisrecept]]"
 ---
 
 ## Beschrijving

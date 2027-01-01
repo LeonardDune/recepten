@@ -39,7 +39,7 @@ tags:
 - 500 gram [[kip|kippenvleugels]] of restjes rauwe [[kip]]
 - 4 eetlepels gehakte ui
 - 1 teentje gehakte [[knoflook]]
-- 1/2 theelepel [[sambal oelek]]
+- 1/2 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 theelepel [[laos]] (laos)
 - 2 theelepels [[gemberpoeder|gemalen gember]]
 - 1 theelepel [[ketoembar|korianderpoeder]] (ketumbar)

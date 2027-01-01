@@ -36,7 +36,7 @@ status: processed
 ## Ingrediënten
 - 1/2 kg pork liver (or chicken livers)
 - 50 grams smoked bacon
-- 2 tablespoons fried onions
+- 2 tablespoons [[gebakken uitjes|fried onions]] ([[Gebakken uitjes, basisrecept|zelf maken]])
 - 2 tablespoons of oil
 
 ### Kruiden

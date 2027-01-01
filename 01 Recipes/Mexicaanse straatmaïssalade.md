@@ -34,7 +34,7 @@ tags:
 
 ## Ingrediënten
 
-- 4 eetlepels [[mayonaise]]
+- 4 eetlepels [[mayonaise]] ([[Mayonaise, basisrecept|zelf maken]])
 - 6 [[maïskolf|maïskolven]]
 - 2 [[limoen|limoenen]], geraspt en uitgeperst
 - 1 theelepel [[gerookte paprikapoeder]]

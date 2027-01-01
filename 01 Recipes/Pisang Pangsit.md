@@ -36,7 +36,7 @@ status: processed
 
 ## Ingrediënten
 - 1 [[banaan]]
-- 15 [[wontonvellen|wontonvelletjes]] (uit de vriezer)
+- 15 [[wontonvellen|wontonvelletjes]] (uit de vriezer) ([[Dumpling Deeg|zelf maken]])
 - paar eetlepels [[javaanse suiker|palmsuiker]] of bruine suiker
 - poedersuiker
 - frituurolie

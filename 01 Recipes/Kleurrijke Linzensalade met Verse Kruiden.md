@@ -41,7 +41,7 @@ tags:
 
 ## Ingrediënten
 - 450 g gedroogde beige of groene [[linzen]]
-- 960 ml kip- of [[groentebouillon]]
+- 960 ml kip- of [[groentebouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 6 [[lente-ui|lente-uitjes]], fijngehakt
 - 3 gekleurde [[paprika]]'s, in kleine blokjes gesneden
 - zaadjes van 1 grote [[granaatappel]]

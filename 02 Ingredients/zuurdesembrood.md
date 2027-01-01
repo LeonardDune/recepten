@@ -12,6 +12,8 @@ aliases:
 foodex2: A004V
 engels: sourdough
 allergenen: [gluten]
+zelf_maken:
+  - "[[Zuurdesembrood, basisrecept]]"
 ---
 
 ## Beschrijving

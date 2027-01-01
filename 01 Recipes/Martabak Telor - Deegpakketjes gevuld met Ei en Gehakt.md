@@ -42,7 +42,7 @@ status: processed
 - 50 gram [[rode ui]]
 - 1 teen [[knoflook]]
 - 1 [[lente-ui]]
-- [[loempiavellen]] uit de vriezer
+- [[loempiavellen]] uit de vriezer ([[Homemade spring roll wraps (lumpia wraps)|zelf maken]])
 - schoteltje [[melk]]
 - 1 eetlepel [[olie]]
 

@@ -38,7 +38,7 @@ tags:
 - 1 ui, fijngesneden
 - 2 teentjes [[knoflook]], geperst
 - 1 [[rode paprika]], in blokjes
-- 400 ml [[visbouillon]] of kippenbouillon
+- 400 ml [[visbouillon]] of kippenbouillon ([[Visbouillon, basisrecept|zelf maken]])
 - 2 eetlepels [[olijfolie]]
 - 1 theelepel [[paprikapoeder]]
 - Snufje [[saffraan]] (optioneel)

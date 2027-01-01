@@ -37,7 +37,7 @@ status: processed
 > Een prachtig en eenvoudig pasta recept uit Umbrië waarbij verse tagliolini linten worden gecombineerd met een romige saus van gesmolten boter, saffraan, citroenrasp, Parmigiano en room. De saffraan geeft de pasta een prachtige zonnige gele kleur. Klaar in slechts 25 minuten, perfect voor door de week of een speciale gelegenheid.
 
 ## Ingrediënten
-- 400 g verse eierpasta linten ([[tagliolini]] of tagliatelle)
+- 400 g verse eierpasta linten ([[tagliolini]] of tagliatelle) ([[Verse eierpasta, basisrecept|zelf maken]])
 - 1 zakje [[saffraan|saffraanpoeder]] (0,1 g) of ½ theelepel [[saffraan|saffraandraadjes]]
 - 85 g ongezouten [[boter]]
 - 255 ml verse [[room]] of [[slagroom]]

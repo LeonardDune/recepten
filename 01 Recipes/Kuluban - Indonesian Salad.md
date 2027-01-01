@@ -40,14 +40,14 @@ status: processed
 - 1 kleine [[andijvie|andijvieplant]] (krop)
 - 100 gram [[sperziebonen]]
 - 100 gram verse [[spinazie]]
-- 100 gram [[taugé]]
+- 100 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 1/2 kokosnoot of 200 gram [[kokosrasp]]
 - 1 eetlepel [[olie]]
 
 ### Kruiden
 
 - 2 gehakte teentjes [[knoflook]]
-- 2 theelepels [[sambal terasi]] (chilisalsa met garnalenpasta)
+- 2 theelepels [[sambal terasi]] (chilisalsa met garnalenpasta) ([[Sambal Trassi|zelf maken]])
 - 1/2 theelepel Kaempferia galanga ([[kentjoer]])
 - 1 theelepel [[javaanse suiker]]
 - [[zout]] naar smaak

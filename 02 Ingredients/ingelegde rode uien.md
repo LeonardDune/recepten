@@ -10,6 +10,8 @@ foodex2: A00ZJ
 engels: pickled red onion
 allergenen: []
 allergenen_etiket: [mosterd, sulfiet]
+zelf_maken:
+  - "[[Ingelegde rode uien, basisrecept]]"
 ---
 
 ## Beschrijving

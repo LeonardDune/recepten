@@ -43,8 +43,8 @@ tags:
 - 2 teentjes [[knoflook]], gehakt
 - zout en peper
 - 2 eetlepels [[olijfolie]]
-- 2 eetlepels [[hot honey]]
-- 200 gram [[yoghurt]]
+- 2 eetlepels [[hot honey]] ([[Hot honey, basisrecept|zelf maken]])
+- 200 gram [[yoghurt]] ([[Zelf yoghurt maken met machine|zelf maken]])
 - 2 eetlepels [[tahin]]
 - 1 eetlepel [[citroensap]]
 - 1 teentje [[knoflook]], geraspt
@@ -56,7 +56,7 @@ tags:
 - 2 [[tomaat|tomaten]], in blokjes
 - 1 eetlepel [[witte azijn]]
 - zout en peper
-- 2 [[flatbread|flatbreads]]
+- 2 [[flatbread|flatbreads]] ([[Flatbread met yoghurt, basisrecept|zelf maken]])
 - 4 [[limoen|limoenpartjes]]
 
 ## Bereiding

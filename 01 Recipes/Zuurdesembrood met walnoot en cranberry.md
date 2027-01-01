@@ -35,7 +35,7 @@ tags:
 - 40 g [[bloem|patentbloem]]
 - 40 g [[roggemeel|volkoren roggemeel]]
 - 80 g [[water]]
-- 8 g actieve [[desem]]
+- 8 g actieve [[desem]] ([[Zuurdesemstarter maken|zelf maken]])
 
 ### Deeg
 

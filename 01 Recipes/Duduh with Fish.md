@@ -40,7 +40,7 @@ tags:
 - 2 dl [[water]]
 - 3 eetlepels gehakte [[ui|uien]]
 - 2 geraspte teentjes [[knoflook]]
-- 1 theelepel [[sambal oelek]] (sambal ulek)
+- 1 theelepel [[sambal oelek]] (sambal ulek) ([[Sambal Ulek|zelf maken]])
 - 1 theelepel [[laos]] (galangal)
 - 1 theelepel [[kurkuma|koenjit]] (kurkuma)
 - 1 theelepel [[ketoembar]] (koriander)

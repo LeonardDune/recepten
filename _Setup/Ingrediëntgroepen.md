@@ -10,14 +10,14 @@ Een nieuw ingrediënt met een FoodEx2-code valt vanzelf in de goede groep. Is he
 
 | groep | FoodEx2 | ook | niet |
 |---|---|---|---|
-| vlees | A0EZS | bouillon, bouillonblokje, gerookte kalkoen, gerookte kipfilet, kalkoengehakt, kippenbouillon, kippenbouillonblokje, reuzel, runderbouillon, runderbouillonblokje, vleesbouillon, worst, worstjes, konijnenbout, gelatine | |
+| vlees | A0EZS | bouillon, bouillonblokje, gerookte kalkoen, gerookte kipfilet, kalkoengehakt, kippenbouillon, kippenbouillonblokje, reuzel, runderbouillon, runderbouillonblokje, vleesbouillon, worst, worstjes, konijnenbout, gelatine, runderbotten | |
 | varkensvlees | | bacon, beenham, chorizo, gehakt, guanciale, ham, mortadella, nduja, pancetta, prosciutto, prosciutto cotto, reuzel, rookspek, salami, saucijsjes, schouderkarbonade, spareribs, spek, spekblokjes, speklap, varkensbuik, varkensgehakt, varkenskarbonade, varkenslever, varkensschouder, varkensvlees, varkensworst, worst, worstjes, jamón ibérico, gandaham | |
-| rundvlees | | biefstuk, bouillon, bouillonblokje, entrecote, gehakt, kalfsvlees, mergpijp, ponmo, runderbouillon, runderbouillonblokje, rundergehakt, runderlappen, rundertong, rundvlees, schenkel, schouderlappen, soepvlees, vleesbouillon | |
+| rundvlees | | biefstuk, bouillon, bouillonblokje, entrecote, gehakt, kalfsvlees, mergpijp, ponmo, runderbouillon, runderbouillonblokje, rundergehakt, runderlappen, rundertong, rundvlees, schenkel, schouderlappen, soepvlees, vleesbouillon, runderbotten | |
 | kip en ander gevogelte | A0EYG | gerookte kalkoen, gerookte kipfilet, kalkoengehakt, kippenbouillon, kippenbouillonblokje, kippenharties, kippenlever | |
 | lamsvlees | | lamslappen, lamsvlees, schapenvlees, lamsrack | |
 | orgaanvlees | A04MQ | | |
-| vis | A0EZR | ansjovisolie, dashi, lekkerbekjes, petis, visbouillon, vissaus, zeevruchten, worcestersaus, panharing | |
-| schaal- en schelpdieren | A0EZQ | garnalenbouillon, kimchi, kroepoek, oestersaus, ongepelde garnalen, petis, sambal badjak, sambal terasi, terasi, zeevruchten, scampi, mosselen | |
+| vis | A0EZR | ansjovisolie, dashi, lekkerbekjes, petis, visbouillon, vissaus, zeevruchten, worcestersaus, panharing, visgraten | |
+| schaal- en schelpdieren | A0EZQ | garnalenbouillon, kimchi, kroepoek, oestersaus, ongepelde garnalen, petis, sambal badjak, sambal terasi, terasi, zeevruchten, scampi, mosselen, garnalenschalen | |
 | melk en zuivel | A0BXZ | boter, champignonroomsoep, chocoladeschilfers, custardpoeder, gezouten boter, ghee, ijs, lemon curd, malted milk koekjes, malted milk poeder, maltesers, margarine, melkchocolade, naan, pesto, basilicumpesto, smen, witte chocolade, karnemelk, bladerdeeg, knoflookboter, ravioli | |
 | ei | A031E | bami, eiernoedels, ijs, lange vinger, lasagnevellen, lemon curd, mayonaise, mie, omelet, tagliolini, ravioli | |
 | noten | A0EZH | amandelextract, amandelspijs, basilicumpesto, kemirinoten, kemirinotenpasta, pesto, melomakarona | kokosnoot, kokosrasp, pindakaas, tahin |
@@ -28,5 +28,5 @@ Een nieuw ingrediënt met een FoodEx2-code valt vanzelf in de goede groep. Is he
 | mosterd | A015Q | dijonmosterd, ingelegde mosterdgroente, mayonaise, mosterd, kerriepoeder | |
 | selderij | | bleekselderij, bouillon, bouillonblokje, groentebouillon, groentebouillonblokje, kippenbouillon, kippenbouillonblokje, runderbouillon, runderbouillonblokje, selderij, vleesbouillon, selderijzout | |
 | paddenstoelen | A0ETG | champignonroomsoep, gedroogde chinese paddenstoelen, paddenstoelenbouillonblokje, truffelolie | |
-| alcohol | A03LZ | madeira, pastis | |
+| alcohol | A03LZ | madeira, pastis, sterke drank | |
 | scherpe peper | | ancho chili, ancho chilipoeder, árbol-peper, cayennepeper, chili-limoen kruidenmix, chili-olie, chilipasta, chilipeper, chilipoeder, chilisaus, chilivlokken, chipotlepasta, chipotlepeper, chipotlepepers in adobosaus, gedroogde chilipeper, gochujang, groene lombok, groene peper, guajillo chili, habaneropeper, harissa, hete ketjap, hete saus, hot honey, jalapeño, kashmiri chilipoeder, kimchi, lombok, madame jeanette, nduja, pasilla chili, rawit, rode lombok, rode peper, rode thaise currypasta, sambal, sambal badjak, sambal boeboek kering, sambal goreng, sambal manis, sambal oelek, sambal terasi, sriracha, tajín-kruiden, tomatenblokjes met chilipepers, cascabel chili, mulato chili, gochugaru, creoolse kruiden, cajunkruiden, doubanjiang, aleppopeper | |

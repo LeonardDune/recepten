@@ -37,7 +37,7 @@ tags:
 - 3 grote [[sjalot|sjalotten]], in dunne ringen (ongeveer 310 g)
 - 5 teentjes [[knoflook]], in dunne plakjes
 - 2 blikken (440 g) [[cannellinibonen]], uitgelekt
-- 240 ml [[groentebouillon]] of kippenbouillon
+- 240 ml [[groentebouillon]] of kippenbouillon ([[Groentebouillon, basisrecept|zelf maken]])
 - 115 g fijn geraspte [[parmezaanse kaas]], plus extra voor erbij
 - 360 ml verse [[basilicum|basilicumblaadjes]], stevig aangedrukt
 - 1 [[citroen]], in partjes

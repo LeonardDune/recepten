@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A02QL
 allergenen: [melk]
+zelf_maken:
+  - "[[Ricotta, basisrecept]]"
 ---
 
 ## Beschrijving

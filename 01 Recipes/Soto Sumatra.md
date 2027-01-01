@@ -39,7 +39,7 @@ status: processed
 - 2 grote gekookte [[aardappel|aardappelen]]
 - 2 [[tomaat|tomaten]]
 - [[rijst]] voor 4 personen
-- 250 gram [[taugé]]
+- 250 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 1 grote [[citroen]] in partjes gesneden
 - 1 blik [[kokosmelk]] of een half blok santen
 

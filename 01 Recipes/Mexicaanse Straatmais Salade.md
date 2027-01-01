@@ -34,7 +34,7 @@ tried: false
 > Geniet van alle smaken van Mexicaanse mais van de kolf in deze salade (ook wel esquites genoemd). Gegrilde mais wordt van de kolf gesneden en gemengd met pittige limoen, chili en zoute kaas.
 
 ## Ingrediënten
-- 4 el [[mayonaise]]
+- 4 el [[mayonaise]] ([[Mayonaise, basisrecept|zelf maken]])
 - 6 [[maïskolf|maiskolven]]
 - 2 [[limoen|limoenen]], geraspt en uitgeperst
 - 1 tl [[gerookte paprikapoeder]]

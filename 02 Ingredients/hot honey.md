@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A033J
 allergenen: []
+zelf_maken:
+  - "[[Hot honey, basisrecept]]"
 ---
 
 ## Beschrijving

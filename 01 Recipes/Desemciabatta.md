@@ -34,7 +34,7 @@ tags:
 
 - 68 g [[bloem|patentbloem]]
 - 68 g [[water]]
-- 68 g actieve [[desem]]
+- 68 g actieve [[desem]] ([[Zuurdesemstarter maken|zelf maken]])
 
 ### Deeg
 

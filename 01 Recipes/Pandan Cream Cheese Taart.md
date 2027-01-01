@@ -41,7 +41,7 @@ status: processed
 - 50 gram [[suiker]]
 - 1 zakje [[vanillesuiker]] / 1 theelepel vanille-extract
 - 1/2 theelepel [[zout]]
-- 1 theelepel [[pandanextract]]
+- 1 theelepel [[pandanextract]] ([[Pandan Extract Zelf Maken|zelf maken]])
 - 40 gram [[kokosrasp|geraspte kokos]]
 - 20 gram grote [[kokosrasp|kokosschaafsel]]
 - [[boter]] om de pan in te vetten

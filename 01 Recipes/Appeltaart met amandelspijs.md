@@ -43,7 +43,7 @@ tags:
 
 ### Vulling
 
-- 125 g [[amandelspijs]]
+- 125 g [[amandelspijs]] ([[Amandelspijs maken|zelf maken]])
 - ½ [[ei]], losgeklopt; meer als de spijs stug is
 - 6 grote [[appel|appels]], zoals elstar of jonagold
 - 2 tl [[kaneel]]

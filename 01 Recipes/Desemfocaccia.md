@@ -34,7 +34,7 @@ tags:
 - 181 g [[bloem|patentbloem]]
 - 459 g [[water]]
 - 12 g [[zout]]
-- 115 g actieve [[desem]]
+- 115 g actieve [[desem]] ([[Zuurdesemstarter maken|zelf maken]])
 - 12 g [[olijfolie]], en extra voor de vorm en erop
 - [[rozemarijn]] of andere verse kruiden, fijngehakt
 - grof [[zout]]

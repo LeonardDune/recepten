@@ -39,7 +39,7 @@ tags:
 - 1 tl fijn [[zout]], en meer naar smaak
 - 1 tl gedroogde [[tijm]]
 - 3 [[laurierblad|laurierblaadjes]]
-- 1,9 l [[garnalenbouillon]]
+- 1,9 l [[garnalenbouillon]] ([[Garnalenbouillon, basisrecept|zelf maken]])
 
 ### Gamba's
 

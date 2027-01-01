@@ -40,7 +40,7 @@ status: processed
 - 4 dl strong broth (or 1 beef stock cube with water)
 - 3 tablespoons of chopped onions
 - 2 chopped cloves of garlic
-- 1 teaspoon of [[sambal terasi]]
+- 1 teaspoon of [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 teaspoon of galangal
 - 4 tablespoons of [[tamarinde|asemwater]] (tamarind water, made from a piece of asem the size of two walnuts)
 - 1 teaspoon of Javanese sugar

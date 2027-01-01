@@ -40,7 +40,7 @@ status: processed
 - 300 gram [[rijst]] ([[sushirijst]] of [[pandanrijst]])
 - 250 gram (rauwe) [[zalm]]
 - 4 eetlepels [[sesamzaad|sesamzaadjes]]
-- 125 gram [[taugé]]
+- 125 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 2 [[tomaat|tomaten]]
 - 1 [[komkommer]]
 - 1/2 [[limoen]]

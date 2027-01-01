@@ -49,7 +49,7 @@ tags:
 
 ### Bladerdeegbakjes
 
-- 2 vellen [[bladerdeeg]]
+- 2 vellen [[bladerdeeg]] ([[Snel bladerdeeg|zelf maken]])
 - 1 [[eidooier]]
 
 ### Vulling
@@ -62,7 +62,7 @@ tags:
 - 1 teentje [[knoflook]]
 - 60 g [[boter]]
 - 80 g [[bloem]]
-- 1 l [[kippenbouillon|bouillon]] van hierboven
+- 1 l [[kippenbouillon|bouillon]] van hierboven ([[Kippenbouillon, basisrecept|zelf maken]])
 - scheutje [[madeira]] of sherry
 - 100 ml [[room]]
 - ½ [[citroen]]

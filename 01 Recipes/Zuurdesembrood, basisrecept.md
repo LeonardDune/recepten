@@ -33,7 +33,7 @@ tags:
 ### Deeg
 
 - 225 ml [[water]] van 25 tot 27 °C
-- 165 g actieve [[desem]]
+- 165 g actieve [[desem]] ([[Zuurdesemstarter maken|zelf maken]])
 - 390 g [[bloem|T65-bloem]]
 - 9 g [[zout]]
 

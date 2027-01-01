@@ -37,7 +37,7 @@ status: processed
 
 ## Ingrediënten
 - 250 gram katjang hidjau ([[mungbonen]])
-- 1 liter [[bouillon]]
+- 1 liter [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 100 gram [[prei]]
 
 ### Kruiden
@@ -50,7 +50,7 @@ status: processed
 
 - optioneel: een paar plakjes spek of rundergehaktballetjes
 - optioneel: gebakken uitjes ter garnering
-- optioneel: sambal badjak
+- optioneel: [[sambal badjak]]
 
 ## Bereiding
 1. Week de katjang hidjau een nacht in water.

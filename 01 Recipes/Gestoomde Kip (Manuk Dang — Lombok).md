@@ -40,7 +40,7 @@ status: processed
 
 ### Kruiden
 
-- 2 theelepels [[sambal terasi]]
+- 2 theelepels [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1,5 theelepel [[laos]]
 - 1 theelepel [[gemberpoeder]]
 - 1 theelepel [[kurkuma|koenjit]]

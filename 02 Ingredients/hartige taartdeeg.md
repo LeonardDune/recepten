@@ -9,6 +9,8 @@ origin:
 foodex2: A008Y
 allergenen: [gluten]
 allergenen_etiket: [melk]
+zelf_maken:
+  - "[[Korstdeeg (Hartig)]]"
 ---
 
 ## Beschrijving

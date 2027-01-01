@@ -44,7 +44,7 @@ status: processed
 - 2 el extra vergine [[olijfolie]] (voor giardiniera)
 - 100g [[groene olijven]], ontpit
 - 100g [[zwarte olijven]], ontpit
-- 100g [[geroosterde rode paprika]] uit een pot, uitgelekt
+- 100g [[geroosterde rode paprika]] uit een pot, uitgelekt ([[Geroosterde Paprika (Basisrecept)|zelf maken]])
 - 1 el [[kappertjes]], uitgelekt
 - 1 teentje knoflook, grof gehakt
 - 2 el gehakte bladpeterselie

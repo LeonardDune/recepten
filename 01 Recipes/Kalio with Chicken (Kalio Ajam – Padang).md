@@ -40,7 +40,7 @@ status: processed
 
 - 3 tablespoons of chopped onions
 - 2 chopped cloves of garlic
-- 2 teaspoons [[sambal oelek]]
+- 2 teaspoons [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 2 roasted candle nuts
 - 1 teaspoon of galangal
 - 1 teaspoon of kunjit (turmeric)

@@ -41,7 +41,7 @@ status: processed
 - 2-3 theelepels [[suiker]]
 - 1 eetlepel [[sojasaus]] (kecap asin)
 - 2 theelepels [[maizena]]
-- 1 dl [[bouillon]] ([[groentebouillon]] voor vegan versie)
+- 1 dl [[bouillon]] ([[groentebouillon]] voor vegan versie) ([[Groentebouillon, basisrecept|zelf maken]])
 
 ## Bereiding
 1. Breng de [[bouillon]] met de [[gember|gemberwortel]] zachtjes aan de kook en laat 15 minuten sudderen.

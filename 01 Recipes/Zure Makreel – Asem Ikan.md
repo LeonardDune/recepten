@@ -43,7 +43,7 @@ status: processed
 
 - 3 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
-- 2 theelepels [[sambal oelek]]
+- 2 theelepels [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 4 gepofte [[kemirinoten|kemiries]]
 - 2 theelepels [[gemberpoeder]]
 - 1 theelepel [[kurkuma|koenjit]]

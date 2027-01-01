@@ -40,7 +40,7 @@ status: processed
 
 - 2 eetlepels gesnipperde uien
 - 1 gesnipperd teentje knoflook
-- 2 theelepels sambal oelek
+- 2 theelepels [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 2 eetlepels ketjap
 - sap van 1/2 citroen
 

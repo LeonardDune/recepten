@@ -34,7 +34,7 @@ tags:
 - 4 tot 8 moten [[meerval]]
 - 80 ml [[limoensap]] of [[citroensap]] (van 2 vruchten), om de vis schoon te maken
 - 1 l [[water]]
-- 2 el [[pepper soup-kruiden]]
+- 2 el [[pepper soup-kruiden]] ([[Pepper soup-kruiden, basisrecept|zelf maken]])
 - 1 el [[cayennepeper]], of meer
 - 1 tl verse [[knoflook]], gehakt
 - 1 tl verse [[gember]], gehakt

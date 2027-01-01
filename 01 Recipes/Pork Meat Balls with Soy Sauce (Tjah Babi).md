@@ -40,7 +40,7 @@ status: processed
 
 - 3 eetlepels gehakte uien
 - 2 gehakte teentjes [[knoflook]]
-- 1 theelepel [[sambal terasi]]
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 eetlepel [[sojasaus]]
 - [[zout]]
 - [[peper]]

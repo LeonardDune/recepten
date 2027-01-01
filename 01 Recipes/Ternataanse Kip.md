@@ -45,7 +45,7 @@ status: processed
 
 - 5 eetlepels gesnipperde uien
 - 2 gesnipperde teentjes [[knoflook]]
-- 2 theelepels [[sambal terasi]]
+- 2 theelepels [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 5 gepofte [[kemirinoten|kemiries]]
 - 1 theelepel [[gemberpoeder]]
 - 1 spriet [[sereh]]

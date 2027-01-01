@@ -40,7 +40,7 @@ status: processed
 - 1/2 big onion
 - 1/4 teaspoon of salt
 - 1/4 teaspoon of pepper
-- 2 tablespoons of hoisin sauce
+- 2 tablespoons of [[hoisinsaus|hoisin sauce]]
 - 1.5 tablespoon of [[ketjap manis|kecap manis]]
 - 2 cloves of garlic
 - 15 grams of fresh ginger

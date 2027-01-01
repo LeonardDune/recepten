@@ -11,6 +11,8 @@ aliases:
 foodex2: A043C
 allergenen: []
 allergenen_etiket: [mosterd]
+zelf_maken:
+  - "[[Garam masala, basisrecept]]"
 ---
 
 ## Beschrijving

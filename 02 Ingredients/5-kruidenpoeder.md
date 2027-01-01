@@ -18,6 +18,8 @@ aliases:
 foodex2: A042Z
 engels: five spice
 allergenen: []
+zelf_maken:
+  - "[[Vijfkruidenpoeder, basisrecept]]"
 ---
 
 ## Beschrijving

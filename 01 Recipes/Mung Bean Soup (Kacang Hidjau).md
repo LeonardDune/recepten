@@ -34,7 +34,7 @@ status: processed
 
 ## Ingrediënten
 - 250 gram kacang hidjau ([[mungbonen]])
-- 1 liter [[bouillon]]
+- 1 liter [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 - 100 gram [[prei]]
 - 3 eetlepels gehakte ui
 - 3 eetlepels gehakte [[selderij]] (of platte peterselie)

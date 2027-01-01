@@ -44,13 +44,13 @@ tags:
 - 1½ tl [[djinten|gemalen komijn]]
 - 1 tl [[ketoembar|gemalen koriander]]
 - 1 tl [[chilipoeder]], plus extra om over te strooien
-- ½ tl [[garam masala]]
+- ½ tl [[garam masala]] ([[Garam masala, basisrecept|zelf maken]])
 - 2 [[eiwit|eiwitten]]
 - 1 el [[olie]] om mee te bestrijken, plus extra om in te vetten
 - 1 tl [[chaat masala]] (om te serveren)
 - [[chutney]], rauwe uienringen en partjes [[citroen]] (om te serveren)
-- [[yoghurt]] (om te serveren)
-- [[flatbread|flatbreads]], glutenvrij indien nodig (optioneel)
+- [[yoghurt]] (om te serveren) ([[Zelf yoghurt maken met machine|zelf maken]])
+- [[flatbread|flatbreads]], glutenvrij indien nodig (optioneel) ([[Flatbread met yoghurt, basisrecept|zelf maken]])
 
 ## Bereiding
 1. Meng het [[rundergehakt]], de [[rode ui]], [[knoflook]], [[gember]], [[groene peper|groene chilipepers]], [[koriander|verse koriander]], [[munt|verse munt]], kruiden en 1 tl fijn [[zout]] in een grote kom met je handen tot alles gelijkmatig verdeeld is.

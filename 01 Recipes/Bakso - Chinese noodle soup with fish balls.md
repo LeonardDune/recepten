@@ -41,7 +41,7 @@ tags:
 > Bakso is een Indonesische noedelsoep met visballetjes, gebaseerd op een recept van Beb Vuyk. De visballetjes worden gemaakt van zalm en scholvis, gemengd met knoflook, peper, zout en maizena, en gekookt in een smaakvolle visbouillon. De balletjes zijn fris, sappig en licht gekruid. Een heerlijke en snelle lunch.
 
 ## Ingrediënten
-- 1 liter [[visbouillon]] of kippenbouillon van bouillontabletten
+- 1 liter [[visbouillon]] of kippenbouillon van bouillontabletten ([[Visbouillon, basisrecept|zelf maken]])
 - 200 gram [[zalm]]- en scholvisfillet (of kabeljauwfilet)
 - 1 eetlepel maizena
 - 100 gram noedels

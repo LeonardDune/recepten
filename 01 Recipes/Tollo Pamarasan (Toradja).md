@@ -42,7 +42,7 @@ status: processed
 
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 2 gesnipperde teentjes [[knoflook]]
-- 1 theelepel [[sambal oelek]]
+- 1 theelepel [[sambal oelek]] ([[Sambal Ulek|zelf maken]])
 - 1 eetlepel gehakte [[bieslook]]
 - 1 dikke [[prei]] (witte deel in staafjes van ± 3 cm gesneden)
 - 6 [[kloewak|kloewaknoten]] (of 2 eetlepels petehbonen als alternatief)

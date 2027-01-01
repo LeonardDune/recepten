@@ -39,7 +39,7 @@ status: processed
 ## Ingrediënten
 - 200 gram [[kleefrijstmeel]] (glutinous/sticky rice flour)
 - 180 ml [[water]]
-- enkele druppels [[pandanextract]]
+- enkele druppels [[pandanextract]] ([[Pandan Extract Zelf Maken|zelf maken]])
 - 75 gram [[javaanse suiker|gula jawa]] (palmsuiker), gehakt in blokjes van 1 cm
 - 1 kop [[kokosrasp|geraspte kokos]]
 - 1/2 theelepel [[zout]]

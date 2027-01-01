@@ -9,6 +9,8 @@ origin:
 foodex2: A044V
 allergenen: [melk, noten]
 allergenen_etiket: [pinda]
+zelf_maken:
+  - "[[Basilicumpesto, basisrecept]]"
 ---
 
 ## Beschrijving

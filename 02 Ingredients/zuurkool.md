@@ -14,6 +14,8 @@ foodex2: A00ZK
 engels: sauerkraut
 allergenen: []
 allergenen_etiket: [sulfiet]
+zelf_maken:
+  - "[[Zuurkool maken]]"
 ---
 
 ## Beschrijving

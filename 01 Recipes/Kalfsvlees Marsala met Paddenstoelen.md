@@ -44,7 +44,7 @@ status: processed
 - 8 dunne plakjes [[kalfsvlees]] scaloppini (ongeveer 675 g), geklopt tot gelijke dikte
 - [[bloem]] voor alle doeleinden, gekruid met zout en peper
 - 120 ml zoete [[marsala]]
-- 240 ml [[kippenbouillon]]
+- 240 ml [[kippenbouillon]] ([[Kippenbouillon, basisrecept|zelf maken]])
 - 120 ml [[slagroom]]
 - 1/2 theelepel verse [[tijm]]
 - [[zout]] en peper naar smaak

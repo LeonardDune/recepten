@@ -35,7 +35,7 @@ tags:
 
 ## Ingrediënten
 - 100 gram [[witte kool]]
-- 100 gram [[taugé]]
+- 100 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 100 gram [[sperziebonen]]
 - 100 gram [[wortel|wortelen]]
 - 1/2 [[komkommer]] (zonder zaadjes, in stukjes gesneden)

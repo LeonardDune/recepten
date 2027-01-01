@@ -37,14 +37,14 @@ status: processed
 
 ## Ingrediënten
 - 450 gram [[sperziebonen|prinsesseboontjes]] (sperziebonen)
-- 200 gram [[taugé]]
+- 200 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 1/6 blok [[santen]]
 
 ### Kruiden
 
 - 3 eetlepels gesnipperde [[ui|uien]]
 - 1 gesnipperd teentje [[knoflook]]
-- 1 theelepel [[sambal terasi]]
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 2 stuks gepofte [[kemirinoten|kemiri]]
 - 1/2 theelepel [[kentjoer]]
 - 2 [[salamblad|salamblaadjes]]

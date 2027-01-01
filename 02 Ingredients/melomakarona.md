@@ -13,6 +13,8 @@ winkelnaam:
 foodex2: A009V
 allergenen: [gluten, noten]
 allergenen_etiket: [melk, sesam]
+zelf_maken:
+  - "[[Melomakarona, basisrecept]]"
 ---
 
 ## Beschrijving

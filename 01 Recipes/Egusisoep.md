@@ -42,7 +42,7 @@ tags:
 - 80 ml hele [[ebi]], gewassen
 - 2 [[bouillonblokje|bouillonblokjes]]
 - [[spinazie]], gehakt en goed uitgelekt (hoeveelheid ontbreekt in de bron)
-- 240 ml [[runderbouillon]] (naar keuze)
+- 240 ml [[runderbouillon]] (naar keuze) ([[Runderbouillon, basisrecept|zelf maken]])
 
 ## Bereiding
 

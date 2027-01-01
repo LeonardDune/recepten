@@ -14,6 +14,8 @@ winkelnaam: maïstortillawraps
 foodex2: A006V
 engels: corn tortilla
 allergenen: []
+zelf_maken:
+  - "[[Maïstortilla's, basisrecept]]"
 ---
 
 ## Beschrijving

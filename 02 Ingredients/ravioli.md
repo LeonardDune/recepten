@@ -14,6 +14,8 @@ foodex2: A007T
 engels: 
 allergenen: [gluten]
 allergenen_etiket: [ei, melk]
+zelf_maken:
+  - "[[Verse eierpasta, basisrecept]]"
 ---
 
 ## Beschrijving

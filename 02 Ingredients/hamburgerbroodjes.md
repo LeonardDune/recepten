@@ -12,6 +12,8 @@ foodex2: A00BL
 engels: burger bun
 allergenen: [gluten]
 allergenen_etiket: [ei, soja, melk, sesam]
+zelf_maken:
+  - "[[Hamburgerbroodjes, basisrecept]]"
 ---
 
 ## Beschrijving

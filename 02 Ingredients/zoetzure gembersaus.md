@@ -11,6 +11,8 @@ aliases:
 foodex2: A043V
 allergenen: []
 allergenen_etiket: [gluten]
+zelf_maken:
+  - "[[Zoet-Zure Gembersaus I]]"
 ---
 
 ## Beschrijving

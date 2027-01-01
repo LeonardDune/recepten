@@ -35,7 +35,7 @@ tags:
 - 30 g [[bloem|patentbloem]]
 - 30 g [[volkorenmeel|volkoren tarwemeel]]
 - 60 g [[water]]
-- 30 g actieve [[desem]]
+- 30 g actieve [[desem]] ([[Zuurdesemstarter maken|zelf maken]])
 
 ### Geweekte zaden
 

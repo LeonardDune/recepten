@@ -48,7 +48,7 @@ tags:
 - 1 el [[honing]]
 - 2 el geroosterde [[sesamolie]]
 - 1 el geroosterde [[sesamzaad|sesamzaadjes]]
-- geroosterd brood of [[ciabatta|ciabattasneetjes]], om te serveren
+- geroosterd brood of [[ciabatta|ciabattasneetjes]], om te serveren ([[Desemciabatta|zelf maken]])
 
 ## Bereiding
 1. Snijd de [[tonijn]] in stukjes van 1 cm en leg ze in de koelkast om koel te houden terwijl je de saus maakt.

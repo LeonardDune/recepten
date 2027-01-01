@@ -41,7 +41,7 @@ tried: false
 - 3 tot 4 grote stengels [[bleekselderij]], fijn gesneden (ongeveer 360 ml)
 - 3 [[lente-ui|lente-uitjes]], alle delen, fijngehakt
 - 1 eetlepel (15 g) gladde [[dijonmosterd]], plus extra naar smaak
-- 3 eetlepels (40 g) [[mayonaise]], plus extra naar smaak
+- 3 eetlepels (40 g) [[mayonaise]], plus extra naar smaak ([[Mayonaise, basisrecept|zelf maken]])
 
 ## Bereiding
 1. Verwarm de oven voor op 175°C. Bestrijk de [[kipfilet|kippenborsten]] licht met [[olijfolie]] en kruid ze royaal aan beide kanten met [[zout]] en versgemalen [[peper|zwarte peper]].

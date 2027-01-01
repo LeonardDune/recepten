@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 foodex2: A042Z
 allergenen: []
+zelf_maken:
+  - "[[Chili-limoenkruiden, basisrecept]]"
 ---
 
 ## Beschrijving

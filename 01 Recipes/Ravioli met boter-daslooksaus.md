@@ -31,7 +31,7 @@ tags:
 
 ## Ingrediënten
 
-- 600 g verse [[ravioli]] met groentevulling, zoals raapstelenstamppot, rucola of spinazie
+- 600 g verse [[ravioli]] met groentevulling, zoals raapstelenstamppot, rucola of spinazie ([[Verse eierpasta, basisrecept|zelf maken]])
 - 100 g [[boter|roomboter]]
 - klein handje (ongeveer 20 g) verse [[daslook]], [[bieslook]] of [[lente-ui]], grof gehakt
 - [[zout|zeezout]] en versgemalen [[peper|zwarte peper]]

@@ -40,7 +40,7 @@ status: processed
 > Tjarantjam is een knapperige en pittige Indonesische salade gevuld met radijsjes, komkommer, taugé en Thaise basilicum. De saus is gemaakt van kokoscrème, kokosmeel en sambal, wat zorgt voor een heerlijke balans tussen romig, pittig en knapperig. Gebaseerd op een recept uit Beb Vuyk's Groot Indonesisch Kookboek.
 
 ## Ingrediënten
-- 100 gram [[taugé]]
+- 100 gram [[taugé]] ([[Homemade Bean Sprouts|zelf maken]])
 - 1/2 [[komkommer]]
 - 100 gram jonge [[wortel|worteltjes]] (of zoete aardappel in reepjes)
 - 1/2 bosje radijsjes
@@ -51,7 +51,7 @@ status: processed
 
 - 2 eetlepels gesnipperde uien
 - 1 gesnipperd teentje knoflook
-- 1 theelepel sambal oelek (of 1/2 chili peper fijngehakt met 1/2 theelepel zout)
+- 1 theelepel [[sambal oelek]] (of 1/2 chili peper fijngehakt met 1/2 theelepel zout) ([[Sambal Ulek|zelf maken]])
 - mespuntje kentjoer
 - 2 eetlepels keuken-tamarinde
 - 1 eetlepel verse Thaise basilicum

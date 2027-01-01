@@ -36,7 +36,7 @@ status: processed
 - 1 [[prei]] (of bosui)
 - 1 grote [[tomaat]] of 2 theelepels tomatenpuree
 - 2 eetlepels boter
-- 1 dl bouillon
+- 1 dl [[bouillon]] ([[Groentebouillon, basisrecept|zelf maken]])
 
 ### Kruiden
 

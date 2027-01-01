@@ -49,7 +49,7 @@ status: processed
 - 1 tl [[djinten|komijnpoeder]]
 - ½ tl [[kurkuma]]
 - 1 tl [[kashmiri chilipoeder|Kashmiri chilipoeder]] (of ½ tl gewoon chilipoeder)
-- 1 tl [[garam masala]]
+- 1 tl [[garam masala]] ([[Garam masala, basisrecept|zelf maken]])
 - 1 el [[citroensap]]
 - ½ bosje verse [[koriander]], grof gehakt
 - [[zout]]

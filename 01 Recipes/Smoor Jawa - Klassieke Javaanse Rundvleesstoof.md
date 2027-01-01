@@ -40,7 +40,7 @@ status: processed
 - 1/4 liter [[water]]
 - 2 eetlepels gehakte ui
 - 3 eetlepels [[sojasaus]] (kecap manis)
-- 1 theelepel [[sambal terasi]]
+- 1 theelepel [[sambal terasi]] ([[Sambal Trassi|zelf maken]])
 - 1 theelepel [[laos]] (galangal)
 - [[peper]] naar smaak
 - [[zout]] naar smaak
