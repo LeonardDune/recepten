@@ -12,7 +12,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | brinta | Picnic | Graanontbijt appel & rozijnen | 250 gram | s1004848 | zelf gekozen |
 | bruine bonen | Picnic | Bruine bonen | 370 gram | s1002376 | zelf gekozen |
 | cannellinibonen | Picnic | Cannellinibonen | 200 gram | s1010166 | voorgesteld |
-| cheddar | Picnic | Cheddar | 8 plakjes | s1010932 | voorgesteld |
+| cheddar | Picnic | Cheddar rood | ca. 179 gram | s1080695 | zelf gekozen |
 | chinese kool | Picnic | Chinese kool | 1 stuk | s1001271 | voorgesteld |
 | chips | Albert Heijn | Lay's Max naturel | 275 g | 574349 | voorgesteld |
 | chips | Picnic | Naturel | 250 gram | s1090550 | voorgesteld |
@@ -54,6 +54,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | marsala | Picnic | Kipfilet halal | 100 gram | s1184140 | voorgesteld |
 | mexicaanse oregano | Picnic | Oregano | 11 gram | s1006698 | voorgesteld |
 | mirin | Picnic | Mirin rijstwijn | 150 ml | s1123032 | voorgesteld |
+| mozzarella | Picnic | Mozzarella di bufala | 150 gram | s1014623 | zelf gekozen |
 | ontbijtkoek | Picnic | Ontbijtkoek ongesneden | 550 gram | s1017514 | zelf gekozen |
 | paddenstoel | Picnic | Bio witte champignons | 250 gram | s1008738 | voorgesteld |
 | parmezaanse kaas | Picnic | Parmigiano reggiano | 100 gram | s1165255 | voorgesteld |
@@ -93,4 +94,4 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | zonnebloempitten | Picnic | Zonnebloempitten | 125 gram | s1152090 | voorgesteld |
 | zwarte bonen | Picnic | Zwarte bonen | 200 gram | s1010820 | voorgesteld |
 
-**Niet bestellen:** amandelmeel, ancho chilipoeder, azijn, bouillon, bouillonblokje, chilipeper, chilivlokken, djinten, earl grey, fusilli, garam masala, gember, groentebouillon, halfvolle melk, jalapeño, javaanse suiker, kalfsvlees, kaneel, ketjap manis, knoflook, knoflookpoeder, komijnzaad, kool, laksa, laos, macaroni, nootmuskaat, oregano, paprikapoeder, parboiled rijst, pico de gallo, roggebloem, runderbouillon, saffraan, salamblad, sambal terasi, santen, sesamzaad, sobanoedels, sojasaus, speltbloem, speltmeel, sriracha, tamarinde, tomatenblokjes, tomatenpuree, ui, uienpoeder, vanille-extract, vissaus
+**Niet bestellen:** amandelmeel, ancho chilipoeder, azijn, bouillon, bouillonblokje, chilipeper, chilivlokken, djinten, earl grey, fusilli, garam masala, gember, groentebouillon, halfvolle melk, jalapeño, javaanse suiker, kalfsvlees, kaneel, ketjap manis, knoflook, knoflookpoeder, komijnzaad, kool, laksa, laos, macaroni, melk, nootmuskaat, oregano, paprikapoeder, parboiled rijst, pico de gallo, roggebloem, runderbouillon, saffraan, salamblad, sambal terasi, santen, sesamzaad, sobanoedels, sojasaus, speltbloem, speltmeel, sriracha, tamarinde, tomatenblokjes, tomatenpuree, ui, uienpoeder, vanille-extract, vissaus
