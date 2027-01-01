@@ -54,6 +54,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | marsala | Picnic | Kipfilet halal | 100 gram | s1184140 | voorgesteld |
 | mexicaanse oregano | Picnic | Oregano | 11 gram | s1006698 | voorgesteld |
 | mirin | Picnic | Mirin rijstwijn | 150 ml | s1123032 | voorgesteld |
+| ontbijtkoek | Picnic | Ontbijtkoek ongesneden | 550 gram | s1017514 | zelf gekozen |
 | paddenstoel | Picnic | Bio witte champignons | 250 gram | s1008738 | voorgesteld |
 | parmezaanse kaas | Picnic | Parmigiano reggiano | 100 gram | s1165255 | voorgesteld |
 | peterselie | Picnic | Koriander | 15 gram | s1000060 | voorgesteld |
@@ -92,4 +93,4 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | zonnebloempitten | Picnic | Zonnebloempitten | 125 gram | s1152090 | voorgesteld |
 | zwarte bonen | Picnic | Zwarte bonen | 200 gram | s1010820 | voorgesteld |
 
-**Niet bestellen:** amandelmeel, ancho chilipoeder, azijn, bouillon, bouillonblokje, chilipeper, chilivlokken, djinten, fusilli, garam masala, gember, groentebouillon, halfvolle melk, javaanse suiker, kalfsvlees, kaneel, ketjap manis, knoflook, knoflookpoeder, komijnzaad, kool, laksa, laos, macaroni, nootmuskaat, oregano, paprikapoeder, parboiled rijst, pico de gallo, roggebloem, runderbouillon, saffraan, salamblad, sambal terasi, santen, sesamzaad, sobanoedels, sojasaus, speltbloem, speltmeel, sriracha, tamarinde, tomatenblokjes, tomatenpuree, ui, uienpoeder, vanille-extract, vissaus
+**Niet bestellen:** amandelmeel, ancho chilipoeder, azijn, bouillon, bouillonblokje, chilipeper, chilivlokken, djinten, earl grey, fusilli, garam masala, gember, groentebouillon, halfvolle melk, javaanse suiker, kalfsvlees, kaneel, ketjap manis, knoflook, knoflookpoeder, komijnzaad, kool, laksa, laos, macaroni, nootmuskaat, oregano, paprikapoeder, parboiled rijst, pico de gallo, roggebloem, runderbouillon, saffraan, salamblad, sambal terasi, santen, sesamzaad, sobanoedels, sojasaus, speltbloem, speltmeel, sriracha, tamarinde, tomatenblokjes, tomatenpuree, ui, uienpoeder, vanille-extract, vissaus
