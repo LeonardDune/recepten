@@ -8,6 +8,8 @@ smoke_point:
 origin: 
 aliases:
   - raisins
+  - sultana
+  - sultanarozijnen
 foodex2: A01ME
 engels: raisin
 allergenen: []

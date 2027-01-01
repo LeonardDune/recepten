@@ -11,10 +11,10 @@ Een nieuw ingrediënt met een FoodEx2-code valt vanzelf in de goede groep. Is he
 | groep | FoodEx2 | ook | niet |
 |---|---|---|---|
 | vlees | A0EZS | bouillon, bouillonblokje, gerookte kalkoen, gerookte kipfilet, kalkoengehakt, kippenbouillon, kippenbouillonblokje, reuzel, runderbouillon, runderbouillonblokje, vleesbouillon, worst, worstjes, konijnenbout, gelatine, runderbotten | |
-| varkensvlees | | bacon, beenham, chorizo, gehakt, guanciale, ham, mortadella, nduja, pancetta, prosciutto, prosciutto cotto, reuzel, rookspek, salami, saucijsjes, schouderkarbonade, spareribs, spek, spekblokjes, speklap, varkensbuik, varkensgehakt, varkenskarbonade, varkenslever, varkensschouder, varkensvlees, varkensworst, worst, worstjes, jamón ibérico, gandaham | |
+| varkensvlees | | bacon, beenham, chorizo, gehakt, guanciale, ham, italiaanse worst, mortadella, nduja, pancetta, prosciutto, prosciutto cotto, reuzel, rookspek, salami, saucijsjes, schouderkarbonade, spareribs, spek, spekblokjes, speklap, varkensbuik, varkensgehakt, varkenskarbonade, varkenslever, varkensschouder, varkensvlees, varkensworst, worst, worstjes, jamón ibérico, gandaham | |
 | rundvlees | | biefstuk, bouillon, bouillonblokje, entrecote, gehakt, kalfsvlees, mergpijp, ponmo, runderbouillon, runderbouillonblokje, rundergehakt, runderlappen, rundertong, rundvlees, schenkel, schouderlappen, soepvlees, vleesbouillon, runderbotten | |
 | kip en ander gevogelte | A0EYG | gerookte kalkoen, gerookte kipfilet, kalkoengehakt, kippenbouillon, kippenbouillonblokje, kippenharties, kippenlever | |
-| lamsvlees | | lamslappen, lamsvlees, schapenvlees, lamsrack | |
+| lamsvlees | | lamsgehakt, lamslappen, lamsvlees, schapenvlees, lamsrack | |
 | orgaanvlees | A04MQ | | |
 | vis | A0EZR | ansjovisolie, dashi, lekkerbekjes, petis, visbouillon, vissaus, zeevruchten, worcestersaus, panharing, visgraten | |
 | schaal- en schelpdieren | A0EZQ | garnalenbouillon, kimchi, kroepoek, oestersaus, ongepelde garnalen, petis, sambal badjak, sambal terasi, terasi, zeevruchten, scampi, mosselen, garnalenschalen | |

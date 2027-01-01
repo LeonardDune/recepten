@@ -236,8 +236,8 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | Gemberkombucha | europees | https://revolutionfermentation.com/en/blogs/kombucha/ginger-kombucha-recipe/ | Gemberkombucha |
 | Moussaka | grieks | https://miakouppa.com/moussaka/ | Moussaka |
 | Mapo tofu | chinees | https://www.chinasichuanfood.com/mapo-tofu-recipe/ | Mapo tofu |
-| Lahmacun | turks | https://ozlemsturkishtable.com/2013/11/lahmacun-turkish-thin-pizza-with-ground-lamb-topping/ | open |
-| Spaghetti alla carbonara | italiaans | https://www.the-pasta-project.com/spaghetti-alla-carbonara/ | open |
+| Lahmacun | turks | https://ozlemsturkishtable.com/2013/11/lahmacun-turkish-thin-pizza-with-ground-lamb-topping/ | Lahmacun, Turkse pizza met lamsgehakt |
+| Spaghetti alla carbonara | italiaans | https://www.the-pasta-project.com/spaghetti-alla-carbonara/ | Spaghetti alla carbonara |
 | Kip yassa | senegalees | https://www.africanbites.com/yassa-chickenpoulet-au-yassa/ | open |
 | Tortilla de patatas | spaans | https://spainonafork.com/authentic-spanish-tortilla-de-patatas-potato-omelette/ | open |
 | Pastel de choclo | chileens | https://www.chileanfoodandgarden.com/chilean-corn-pie/ | open |
@@ -294,3 +294,5 @@ Traditionele gerechten uit archieven, los van de datum. Elke avond worden de eer
 | 2026-12-29 | https://www.saveur.com/travel/best-hotels-2026/ | artikel zonder recept |
 | 2026-12-31 | https://italianfoodforever.com/2026/12/light-healthy-italian/ | artikel zonder recept |
 | 2026-12-31 | https://www.saveur.com/events/twelve-american-cocktails-book-party-recap/ | artikel zonder recept |
+| 2027-01-01 | https://www.weekendbakery.com/posts/best-flour-mills-in-holland/ | artikel zonder recept |
+| 2027-01-01 | https://www.weekendbakery.com/posts/de-beste-molens-voor-je-meel/ | artikel zonder recept |

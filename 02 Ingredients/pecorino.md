@@ -22,6 +22,10 @@ Harde Italiaanse kaas van schapenmelk. Zouter en scherper dan Parmezaanse kaas.
 
 **Bron:** [FoodEx2 A02ZT, Cheese, pecorino romano](http://data.food.gov.uk/codes/foodtype/id/A02ZT) (bredere groep)
 
+## Vervangers
+
+- [[parmezaanse kaas]]: milder en minder zout. (Bron: [[Spaghetti alla carbonara]])
+
 ## Eigenschappen
 
 ## Gebruik in recepten

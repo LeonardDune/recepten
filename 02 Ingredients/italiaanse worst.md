@@ -6,6 +6,9 @@ category:
 season: 
 smoke_point: 
 origin: 
+aliases:
+  - salsiccia
+  - italian sausage
 foodex2: A024H
 engels: italian sausage
 allergenen: []

@@ -20,7 +20,6 @@ Uit de gids, maar nog zonder notitie in de vault:
 | koolraap | november t/m februari |
 | koolrabi | mei t/m oktober |
 | kweepeer | september, oktober |
-| rabarber | april t/m juni |
 | rode bes | juni t/m augustus |
 | rode kool | juli t/m mei |
 | schorseneer | september t/m maart |
