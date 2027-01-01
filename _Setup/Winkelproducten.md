@@ -90,4 +90,4 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | zonnebloempitten | Picnic | Zonnebloempitten | 125 gram | s1152090 | voorgesteld |
 | zwarte bonen | Picnic | Zwarte bonen | 200 gram | s1010820 | voorgesteld |
 
-**Niet bestellen:** ancho chilipoeder, azijn, bouillon, chilipeper, chilipoeder, chilivlokken, groentebouillon, javaanse suiker, kalfsvlees, kaneel, knoflookpoeder, laksa, laos, oregano, parboiled rijst, roggebloem, santen, sesamzaad, sobanoedels, speltmeel, tamarinde, tomatenpuree, ui
+**Niet bestellen:** amandelmeel, ancho chilipoeder, azijn, bouillon, chilipeper, chilipoeder, chilivlokken, djinten, groentebouillon, javaanse suiker, kalfsvlees, kaneel, knoflookpoeder, laksa, laos, oregano, parboiled rijst, roggebloem, salamblad, sambal terasi, santen, sesamzaad, sobanoedels, sojasaus, speltmeel, sriracha, tamarinde, tomatenblokjes, tomatenpuree, ui, uienpoeder, vissaus
