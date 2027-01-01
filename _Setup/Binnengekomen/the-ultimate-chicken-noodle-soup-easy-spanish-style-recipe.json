@@ -1,0 +1,99 @@
+{
+ "soort": "feed",
+ "site": "Spain on a Fork",
+ "opmerking": "Spaans; maten deels metrisch",
+ "titel": "The Ultimate Chicken Noodle Soup | Easy Spanish-Style Recipe",
+ "datum": "2027-01-01",
+ "link": "https://spainonafork.com/the-ultimate-chicken-noodle-soup-easy-spanish-style-recipe/",
+ "recept": [
+  {
+   "name": "Spanish-Style Chicken Noodle Soup",
+   "recipeYield": [
+    "4"
+   ],
+   "prepTime": "PT10M",
+   "cookTime": "PT40M",
+   "totalTime": "PT50M",
+   "recipeIngredient": [
+    "3 tbsp extra virgin olive oil (45 ml)",
+    "1 medium yellow onion (finely chopped)",
+    "2 celery sticks (finely chopped)",
+    "2 small carrots (finely chopped)",
+    "6 cloves garlic (roughly chopped)",
+    "1/2 tsp sweet smoked Spanish paprika (1.25 grams)",
+    "1/2 tsp dried thyme (0.50 grams)",
+    "1.5 liters chicken broth (6 1/4 cups)",
+    "2 bay leaves",
+    "1 lbs. boneless chicken breast (450 grams)",
+    "4.5 oz Spanish fideos (small cut spaghetti) (120 grams)",
+    "2 tbsp chopped parsley (5 grams)",
+    "1/2 tsp sherry vinegar (3 ml)",
+    "sea salt & black pepper"
+   ],
+   "recipeInstructions": [
+    {
+     "@type": "HowToStep",
+     "text": "Heat a stockpot with a medium heat and add in the olive oil",
+     "name": "Heat a stockpot with a medium heat and add in the olive oil",
+     "url": "https://spainonafork.com/the-ultimate-chicken-noodle-soup-easy-spanish-style-recipe/#wprm-recipe-22454-step-0-0"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "After a couple of minutes, add the chopped onion, celery, carrots, and garlic, and mix continuously",
+     "name": "After a couple of minutes, add the chopped onion, celery, carrots, and garlic, and mix continuously",
+     "url": "https://spainonafork.com/the-ultimate-chicken-noodle-soup-easy-spanish-style-recipe/#wprm-recipe-22454-step-0-1"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "Once the vegetables are lightly sautéed, about 4 minutes, add in the paprika, thyme, and season with salt & pepper, quickly mix together, then add in the chicken broth and bay leaves, raise to a high heat, and give it a gentle mix",
+     "name": "Once the vegetables are lightly sautéed, about 4 minutes, add in the paprika, thyme, and season with salt & pepper, quickly mix together, then add in the chicken broth and bay leaves, raise to a high heat, and give it a gentle mix",
+     "url": "https://spainonafork.com/the-ultimate-chicken-noodle-soup-easy-spanish-style-recipe/#wprm-recipe-22454-step-0-2"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "While the broth is heating, add the chicken breast over some paper towels and pat dry, and then season with salt & pepper on both sides",
+     "name": "While the broth is heating, add the chicken breast over some paper towels and pat dry, and then season with salt & pepper on both sides",
+     "url": "https://spainonafork.com/the-ultimate-chicken-noodle-soup-easy-spanish-style-recipe/#wprm-recipe-22454-step-0-3"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "Once the broth comes to a boil, gently add in the chicken breast, and then place a lid on the stockpot and lower to a low heat",
+     "name": "Once the broth comes to a boil, gently add in the chicken breast, and then place a lid on the stockpot and lower to a low heat",
+     "url": "https://spainonafork.com/the-ultimate-chicken-noodle-soup-easy-spanish-style-recipe/#wprm-recipe-22454-step-0-4"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "After simmering the chicken for about 15 minutes, it should be cooked through (you can always use a meat thermometer, and if the chicken is at least 165°F - 74°C, it is ready), remove the chicken from the pan and set aside",
+     "name": "After simmering the chicken for about 15 minutes, it should be cooked through (you can always use a meat thermometer, and if the chicken is at least 165°F - 74°C, it is ready), remove the chicken from the pan and set aside",
+     "url": "https://spainonafork.com/the-ultimate-chicken-noodle-soup-easy-spanish-style-recipe/#wprm-recipe-22454-step-0-5"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "Raise the heat back to a medium and add in the pasta noodles, gently mix together, then mix every 2 to 3 minutes so they all evenly cook",
+     "name": "Raise the heat back to a medium and add in the pasta noodles, gently mix together, then mix every 2 to 3 minutes so they all evenly cook",
+     "url": "https://spainonafork.com/the-ultimate-chicken-noodle-soup-easy-spanish-style-recipe/#wprm-recipe-22454-step-0-6"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "In the meantime, using two forks, shred the chicken into small pieces, you can also finely chop it or add it into a food processor and pulse it for a couple of seconds",
+     "name": "In the meantime, using two forks, shred the chicken into small pieces, you can also finely chop it or add it into a food processor and pulse it for a couple of seconds",
+     "url": "https://spainonafork.com/the-ultimate-chicken-noodle-soup-easy-spanish-style-recipe/#wprm-recipe-22454-step-0-7"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "Once there is one minute left of the pasta noodles being cooked al dente, add in the shredded chicken, gently mix together, then simmer for 1 to 2 minutes or until the pasta is cooked al dente",
+     "name": "Once there is one minute left of the pasta noodles being cooked al dente, add in the shredded chicken, gently mix together, then simmer for 1 to 2 minutes or until the pasta is cooked al dente",
+     "url": "https://spainonafork.com/the-ultimate-chicken-noodle-soup-easy-spanish-style-recipe/#wprm-recipe-22454-step-0-8"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "Transfer into shallow bowls and serve at once, enjoy!",
+     "name": "Transfer into shallow bowls and serve at once, enjoy!",
+     "url": "https://spainonafork.com/the-ultimate-chicken-noodle-soup-easy-spanish-style-recipe/#wprm-recipe-22454-step-0-9"
+    }
+   ]
+  }
+ ],
+ "tekst": "The Ultimate Chicken Noodle Soup | Easy Spanish-Style Recipe\nSkip to content\nSpain on a Fork\nAll Recipes | Soups & Salads\nThe Ultimate Chicken Noodle Soup | Easy Spanish-Style Recipe\nBySpain on a Fork\nJanuary 1, 2027December 31, 2026\nPin2\nShare\nTweet\n2 Shares\nJump to Recipe Print Recipe\nThis Spanish-style chicken noodle soup is what simple and delicious food is all about. It’s filled with flavors, made with basic everyday ingredients, and all done in about 40 minutes using one pot. Serve it next to a crunchy baguette and a bottle of Spanish wine for a heartwarming meal.\nTo make this recipe, I used boneless chicken breast. You can also use boneless chicken thighs if you like. As for the pasta noodles, I used Spanish fideos, but you can use any type of noodles you like. Or you can even use regular spaghetti and break into small pieces.\nFor the vegetables, I used onions, celery, carrots, and garlic. You can mix it up and use different vegetables or whatever you have on hand. As for the liquid, I used chicken broth. But you can also use vegetable broth or even water. Just make sure to season accordingly if you’re using water.\nTIPS & TRICKS to Make this Recipe: This soup will hold for up to 2 to 3 days in the fridge and freeze for up to 3 months. I would recommend cooking the noodles separately; that way they don’t get mushy when reheating.\nKey Ingredients & Cookware I used in this Recipe:\nMY COOKWARE\nMY CHEF´S KNIFE\nEXTRA VIRGIN SPANISH OLIVE OIL (10% OFF Your Order with Coupon ONAFORK)\nSWEET SMOKED SPANISH PAPRIKA (10% OFF Your Order with Coupon ONAFORK)\nSHERRY VINEGAR (10% OFF Your Order with Coupon ONAFORK)\nIf you´re not already subscribed to my youtube channel, become a subscriber and click on the bell icon to be notified everytime I release a new video.\nSupport Spain on a Fork. Get your Spain on a Fork Apron and other awesome Merchandise here.\nYour SUPPORT Helps Spain on a Fork Keep Going\nJoin Me on Patreon!\nWatch the Video Below on How to Make this Spanish-Style Chicken Noodle Soup\nPrint\nSpanish-Style Chicken Noodle Soup\nCourse\nMain Course, Soup\nPrep Time 10 minutes\nCook Time 40 minutes\nTotal Time 50 minutes\nServings 4\nCalories 393 kcal\nAuthor Albert Bevia @ Spain on a Fork\nIngredients\n3\ntbsp\nextra virgin olive oil\n45 ml\n1\nmedium\nyellow onion (finely chopped)\n2\ncelery sticks (finely chopped)\n2\nsmall\ncarrots (finely chopped)\n6\ncloves\ngarlic (roughly chopped)\n1/2\ntsp\nsweet smoked Spanish paprika\n1.25 grams\n1/2\ntsp\ndried thyme\n0.50 grams\n1.5\nliters\nchicken broth\n6 1/4 cups\n2\nbay leaves\n1\nlbs.\nboneless chicken breast\n450 grams\n4.5\noz\nSpanish fideos (small cut spaghetti)\n120 grams\n2\ntbsp\nchopped parsley\n5 grams\n1/2\ntsp\nsherry vinegar\n3 ml\nsea salt & black pepper\nInstructions\nHeat a stockpot with a medium heat and add in the olive oil\nAfter a couple of minutes, add the chopped onion, celery, carrots, and garlic, and mix continuously\nOnce the vegetables are lightly sautéed, about 4 minutes, add in the paprika, thyme, and season with salt & pepper, quickly mix together, then add in the chicken broth and bay leaves, raise to a high heat, and give it a gentle mix\nWhile the broth is heating, add the chicken breast over some paper towels and pat dry, and then season with salt & pepper on both sides\nOnce the broth comes to a boil, gently add in the chicken breast, and then place a lid on the stockpot and lower to a low heat\nAfter simmering the chicken for about 15 minutes, it should be cooked through (you can always use a meat thermometer, and if the chicken is at least 165°F - 74°C, it is ready), remove the chicken from the pan and set aside\nRaise the heat back to a medium and add in the pasta noodles, gently mix together, then mix every 2 to 3 minutes so they all evenly cook\nIn the meantime, using two forks, shred the chicken into small pieces, you can also finely chop it or add it into a food processor and pulse it for a couple of seconds\nOnce there is one minute left of the pasta noodles being cooked al dente, add in the shredded chicken, gently mix together, then simmer for 1 to 2 minutes or until the pasta is cooked al dente\nTransfer into shallow bowls and serve at once, enjoy!\nRecipe Notes\nGet the Spanish Olive Oil and Sherry Vinegar I used to make this Recipe (10% OFF Your Order from tienda.com with Coupon ONAFORK)\nNutrition Facts\nSpanish-Style Chicken Noodle Soup\nAmount Per Serving\nCalories 393\nCalories from Fat 135\n% Daily Value*\nFat 15g23%\nSaturated Fat 2g13%\nTrans Fat 0.01g\nPolyunsaturated Fat 2g\nMonounsaturated Fat 9g\nCholesterol 80mg27%\nSodium 1031mg45%\nPotassium 720mg21%\nCarbohydrates 32g11%\nFiber 3g13%\nSugar 5g6%\nProtein 32g64%\nVitamin A 4527IU91%\nVitamin C 9mg11%\nCalcium 57mg6%\nIron 2mg11%\n* Percent Daily Values are based on a 2000 calorie diet.\nDisclosure: At Spain on a Fork, we offer affiliate links to help you find what you need to re-create our recipes. If you like what we do, you can support us through our chosen links. Which earn us a commission, but you still pay the same price. Learn more here.\nDiscover more from Spain on a Fork\nSubscribe to get the latest posts sent to your email.\nPin2\nShare\nTweet\n2 Shares\nYou might also like these...\nAll Recipes | Main Dishes\nSalmon in CREAMY Garlic Sauce | SERIOUSLY Good 20 Minute Recipe\nBySpain on a Fork\nDecember 30, 2026December 30, 2026\nAll Recipes | Tapas\nThe BEST-EVER Garlic Mushrooms | Spanish-Style with Jamon Ibérico\nBySpain on a Fork\nDecember 28, 2026December 27, 2026\nAll Recipes | Main Dishes\nAndalusian White Bean Stew | Possibly Spain’s BEST Bean Stew\nBySpain on a Fork\nDecember 25, 2026December 23, 2026\nAll Recipes | Main Dishes\nClassic Spanish Cod with Tomatoes & Peas (EASY 30-Minute Recipe)\nBySpain on a Fork\nDecember 23, 2026December 22, 2026\nAll Recipes | Desserts\n“Better than Bread Pudding” CREAMY Spanish Milk & Bread Pudding\nBySpain on a Fork\nDecember 21, 2026December 20, 2026\nAll Recipes | Tapas\nGot Canned Artichokes? Make these Spanish-Style Fried Artichokes\nBySpain on a Fork\nDecember 18, 2026December 17, 2026\nLeave a Reply Cancel reply\nWelcome to Spain on a Fork! My name is Albert Bevia, born in Valencia, Spain, raised in southern California and now living back in Spain. I created this blog to share with you Spain´s famous dishes as well as other Spanish influenced recipes....Read More\nRECEIVE NEW RECIPES TO YOUR INBOX!\nRecent Posts\nThe Ultimate Chicken Noodle Soup | Easy Spanish-Style Recipe\nSalmon in CREAMY Garlic Sauce | SERIOUSLY Good 20 Minute Recipe\nThe BEST-EVER Garlic Mushrooms | Spanish-Style with Jamon Ibérico\nAndalusian White Bean Stew | Possibly Spain’s BEST Bean Stew\nClassic Spanish Cod with Tomatoes & Peas (EASY 30-Minute Recipe)\nArchives Archives\nSelect Month\nJanuary 2027 (1)\nDecember 2026 (13)\nNovember 2026 (13)\nOctober 2026 (13)\nSeptember 2026 (13)\nAugust 2026 (13)\nJuly 2026 (14)\nJune 2026 (13)\nMay 2026 (13)\nApril 2026 (13)\nMarch 2026 (13)\nFebruary 2026 (12)\nJanuary 2026 (13)\nDecember 2025 (14)\nNovember 2025 (12)\nOctober 2025 (14)\nSeptember 2025 (13)\nAugust 2025 (13)\nJuly 2025 (13)\nJune 2025 (13)\nMay 2025 (13)\nApril 2025 (13)\nMarch 2025 (13)\nFebruary 2025 (12)\nJanuary 2025 (14)\nDecember 2024 (13)\nNovember 2024 (13)\nOctober 2024 (13)\nSeptember 2024 (13)\nAugust 2024 (13)\nJuly 2024 (14)\nJune 2024 (12)\nMay 2024 (14)\nApril 2024 (13)\nMarch 2024 (13)\nFebruary 2024 (12)\nJanuary 2024 (14)\nDecember 2023 (13)\nNovember 2023 (13)\nOctober 2023 (13)\nSeptember 2023 (13)\nAugust 2023 (13)\nJuly 2023 (13)\nJune 2023 (13)\nMay 2023 (14)\nApril 2023 (12)\nMarch 2023 (14)\nFebruary 2023 (12)\nJanuary 2023 (13)\nDecember 2022 (13)\nNovember 2022 (13)\nOctober 2022 (13)\nSeptember 2022 (13)\nAugust 2022 (14)\nJuly 2022 (13)\nJune 2022 (13)\nMay 2022 (13)\nApril 2022 (13)\nMarch 2022 (13)\nFebruary 2022 (12)\nJanuary 2022 (13)\nDecember 2021 (14)\nNovember 2021 (13)\nOctober 2021 (14)\nSeptember 2021 (13)\nAugust 2021 (13)\nJuly 2021 (13)\nJune 2021 (13)\nMay 2021 (13)\nApril 2021 (13)\nMarch 2021 (14)\nFebruary 2021 (11)\nJanuary 2021 (12)\nDecember 2020 (11)\nNovember 2020 (11)\nOctober 2020 (12)\nSeptember 2020 (13)\nAugust 2020 (13)\nJuly 2020 (12)\nJune 2020 (10)\nMay 2020 (11)\nApril 2020 (16)\nMarch 2020 (11)\nFebruary 2020 (11)\nJanuary 2020 (11)\nDecember 2019 (10)\nNovember 2019 (11)\nOctober 2019 (13)\nSeptember 2019 (11)\nAugust 2019 (13)\nJuly 2019 (10)\nJune 2019 (11)\nMay 2019 (11)\nApril 2019 (10)\nMarch 2019 (11)\nFebruary 2019 (10)\nJanuary 2019 (11)\nDecember 2018 (10)\nNovember 2018 (10)\nOctober 2018 (9)\nSeptember 2018 (8)\nAugust 2018 (9)\nJuly 2018 (8)\nJune 2018 (10)\nMay 2018 (11)\nApril 2018 (10)\nMarch 2018 (10)\nFebruary 2018 (9)\nJanuary 2018 (10)\nDecember 2017 (12)\nNovember 2017 (10)\nOctober 2017 (9)\nSeptember 2017 (14)\nAugust 2017 (11)\nJuly 2017 (8)\nJune 2017 (9)\nMay 2017 (23)\nApril 2017 (10)\nMarch 2017 (10)\nFebruary 2017 (7)\nCatagories\nAll Recipes\nBlog\nDesserts\nMain Dishes\nSauces\nSoups & Salads\nTapas",
+ "ingekort": false
+}

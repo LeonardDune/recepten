@@ -1,21 +1,14 @@
 {
- "opgehaald": "2027-01-01T13:44+00:00",
+ "opgehaald": "2027-01-01T19:49+00:00",
  "bestanden": [
-  "best-flour-mills-in-holland.json",
-  "cabbage-and-white-bean-soup.json",
-  "coconut-jollof-rice.json",
-  "de-beste-molens-voor-je-meel.json",
-  "lahmacun-turkish-thin-pizza-with-ground-lamb-topping.json",
-  "recept-kaastaartje.json",
-  "recept-rabarberchutney.json",
-  "rigatoni-alla-zozzona.json",
-  "spaghetti-alla-carbonara.json"
+  "authentic-spanish-tortilla-de-patatas-potato-omelette.json",
+  "caribbean-banana-nut-bread.json",
+  "meatless-lent-pasta-recipes.json",
+  "recept-japanse-duizendknoopsorbet.json",
+  "recept-ziads-foul-maala-van-hele-tuinbonen.json",
+  "the-ultimate-chicken-noodle-soup-easy-spanish-style-recipe.json",
+  "weekly-dinner-ideas-10.json",
+  "yassa-chickenpoulet-au-yassa.json"
  ],
- "niet_bereikbaar": [
-  {
-   "site": "Eat with Afia",
-   "link": "https://eatwithafia.com/feed/",
-   "fout": "geen items in de feed"
-  }
- ]
+ "niet_bereikbaar": []
 }
