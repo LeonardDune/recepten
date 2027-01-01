@@ -79,7 +79,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | sesamzaad | Picnic | Sesamzaad | 44 gram | s1009599 | voorgesteld |
 | sinaasappel | Picnic | Bio handsinaasappels | 3 stuks | s1180302 | voorgesteld |
 | sla | Picnic | IJsbergsla | 200 gram | s1000774 | voorgesteld |
-| slagroom | Picnic | Slagroom spuitbus | 250 gram | s1005240 | voorgesteld |
+| slagroom | Picnic | Slagroom | 250 ml | s1153989 | zelf gekozen |
 | sobanoedels | Picnic | Soba noedels | 270 gram | s1168273 | voorgesteld |
 | sojasaus | Picnic | Sojasaus | 500 ml | s1090433 | voorgesteld |
 | spaghetti | Picnic | Spaghetti volkoren | 500 gram | s1123011 | voorgesteld |
