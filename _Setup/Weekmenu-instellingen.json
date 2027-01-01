@@ -1,4 +1,10 @@
 {
+ "eigen:dagen": {
+  "0": "keuken:chinese",
+  "2": "vis",
+  "3": "vega",
+  "4": "keuken:italian"
+ },
  "eigen:huis": [
   {
    "n": "chinese kool",
