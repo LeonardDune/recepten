@@ -9,103 +9,103 @@ app: weekmenu
 *Weekplan: [[Week 2027-W01]]*  
 *Recepten: [[Sambal Goreng Kool]], [[Orak Arik – Vegetables with minced Meat]], [[Cha Soba Noodles with Shrimps]], [[Buffelmelk Mozzarella & Burrata Pizza]], [[Kip Marsala]], [[Korean Beef Tacos and Quick Kimchi]], [[Enchilada Ovenschotel]]*
 
-*Hoeveelheden voor 4 personen.*
+*Hoeveelheden voor 3 personen; maandag 3.*
 
 ---
 
 **Groente, fruit en kruiden**
 
-- [ ] [[avocado]] (¾)
-- [ ] [[basilicum]] (6 el)
-- [ ] [[champignon]] (500 g)
+- [ ] [[avocado]] (½)
+- [ ] [[basilicum]] (4½ el)
+- [ ] [[champignon]] (375 g)
 - [ ] [[chilipeper]]
-- [ ] [[chinese kool]] (½)
+- [ ] [[chinese kool]] (¼)
 - [ ] [[citroen]]
-- [ ] [[gember]] (½ el)
-- [ ] [[jalapeño]] (1¼)
-- [ ] [[kerstomaatjes]] (10)
-- [ ] [[knoflook]] (12½ tenen)
-- [ ] [[kool]] (750 g)
-- [ ] [[koriander]] (1½ el)
-- [ ] [[lente-ui]] (6½)
-- [ ] [[limoen]] (¾)
+- [ ] [[gember]] (¼ el)
+- [ ] [[jalapeño]] (1)
+- [ ] [[kerstomaatjes]] (7½)
+- [ ] [[knoflook]] (9¼ tenen)
+- [ ] [[kool]] (565 g)
+- [ ] [[koriander]] (1¼ el)
+- [ ] [[lente-ui]] (4¾)
+- [ ] [[limoen]] (½)
 - [ ] [[peterselie]]
-- [ ] [[sereh]] (1)
-- [ ] [[sjalot]] (2)
+- [ ] [[sereh]] (¾)
+- [ ] [[sjalot]] (1½)
 - [ ] [[sla]]
-- [ ] [[ui]] (6 el + ¾)
-- [ ] [[wortel]] (¾)
+- [ ] [[ui]] (4½ el + ¾)
+- [ ] [[wortel]] (½)
 
 **Vlees en vis**
 
-- [ ] [[biefstuk]] (380 g)
-- [ ] [[garnalen]] (200 g)
-- [ ] [[gehakt]] (100 g)
-- [ ] [[kipfilet]] (4)
-- [ ] [[rundergehakt]] (300 g)
+- [ ] [[biefstuk]] (285 g)
+- [ ] [[garnalen]] (150 g)
+- [ ] [[gehakt]] (75 g)
+- [ ] [[kipfilet]] (3)
+- [ ] [[rundergehakt]] (225 g)
 
 **Zuivel en eieren**
 
-- [ ] [[boter]] (25 g)
-- [ ] [[burrata]] (2)
-- [ ] [[cheddar]] (480 ml)
-- [ ] [[ei]] (2)
-- [ ] [[mozzarella]] (960 ml)
-- [ ] [[slagroom]] (150 ml)
-- [ ] [[zure room]] (90 g)
+- [ ] [[boter]] (18¾ g)
+- [ ] [[burrata]] (1½)
+- [ ] [[cheddar]] (360 ml)
+- [ ] [[ei]] (1½)
+- [ ] [[mozzarella]] (720 ml)
+- [ ] [[slagroom]] (115 ml)
+- [ ] [[zure room]] (70 g)
 
 **Pasta, granen, bakken**
 
-- [ ] [[bloem]] (5 el)
-- [ ] [[bruine basterdsuiker]] (1¼ el)
-- [ ] [[javaanse suiker]] (1 tl)
-- [ ] [[maïstortilla]] (17½)
-- [ ] [[pizzadeeg]] (4)
-- [ ] [[sobanoedels]] (1 pak)
+- [ ] [[bloem]] (3¾ el)
+- [ ] [[bruine basterdsuiker]] (1 el)
+- [ ] [[javaanse suiker]] (¾ tl)
+- [ ] [[maïstortilla]] (13¼)
+- [ ] [[pizzadeeg]] (3)
+- [ ] [[sobanoedels]] (¾ pak)
 
 **Blik, pot, fles**
 
-- [ ] [[appelciderazijn]] (2 el)
-- [ ] [[chipotlepepers in adobosaus]] (1¼ el)
+- [ ] [[appelciderazijn]] (1½ el)
+- [ ] [[chipotlepepers in adobosaus]] (1 el)
 - [ ] [[gochujang]] (½ el)
-- [ ] [[groentebouillon]] (480 ml)
-- [ ] [[hoisinsaus]] (4 el)
-- [ ] [[kippenbouillon]] (150 ml)
-- [ ] [[mirin]] (4 tl)
+- [ ] [[groentebouillon]] (360 ml)
+- [ ] [[hoisinsaus]] (3 el)
+- [ ] [[kippenbouillon]] (115 ml)
+- [ ] [[mirin]] (3 tl)
 - [ ] [[pico de gallo]]
-- [ ] [[sambal terasi]] (1 tl)
-- [ ] [[santen]] (1/8 blok)
-- [ ] [[sesamolie]] (2 tl + ¾ el)
-- [ ] [[sojasaus]] (30 ml)
+- [ ] [[sambal terasi]] (¾ tl)
+- [ ] [[santen]] (1/11 blok)
+- [ ] [[sesamolie]] (1½ tl + ½ el)
+- [ ] [[sojasaus]] (25 ml)
 - [ ] [[sriracha]]
-- [ ] [[tomatenblokjes]] (2 blikken)
-- [ ] [[tomatenpuree]] (1¼ el)
+- [ ] [[tomatenblokjes]] (1½ blikken)
+- [ ] [[tomatenpuree]] (1 el)
 - [ ] [[tomatensaus]]
-- [ ] [[vissaus]] (4 tl + 30 g)
-- [ ] [[zwarte bonen]] (265 g)
+- [ ] [[vissaus]] (3 tl + 25 g)
+- [ ] [[zwarte bonen]] (200 g)
 
 **Dranken**
 
-- [ ] [[marsala]] (200 ml)
+- [ ] [[marsala]] (150 ml)
 
 **Specerijen**
 
-- [ ] [[chilipoeder]] (2 el)
-- [ ] [[chilivlokken]] (4¾ g)
-- [ ] [[djinten]] (¾ tl)
-- [ ] [[knoflookpoeder]] (¾ tl)
-- [ ] [[laos]] (1 tl)
-- [ ] [[oregano]] (1 tl)
-- [ ] [[salamblad]] (1)
-- [ ] [[sesamzaad]] (1½ el)
-- [ ] [[uienpoeder]] (¾ tl)
+- [ ] [[chilipoeder]] (1½ el)
+- [ ] [[chilivlokken]] (3½ g)
+- [ ] [[djinten]] (½ tl)
+- [ ] [[knoflookpoeder]] (½ tl)
+- [ ] [[laos]] (¾ tl)
+- [ ] [[oregano]] (¾ tl)
+- [ ] [[salamblad]] (¾)
+- [ ] [[sesamzaad]] (1¼ el)
+- [ ] [[uienpoeder]] (½ tl)
 
 **Nog in huis?**
 
-- [ ] [[olie]] (4 el)
-- [ ] [[olijfolie]] (120 ml + 5 el)
-- [ ] [[peper]] (¼ tl)
-- [ ] [[plantaardige olie]] (2¾ el)
-- [ ] [[suiker]] (½ el)
-- [ ] [[zonnebloemolie]] (2 el)
-- [ ] [[zout]] (25 g)
+- [ ] [[olie]] (3 el)
+- [ ] [[olijfolie]] (90 ml + 3¾ el)
+- [ ] [[peper]] (1/7 tl)
+- [ ] [[plantaardige olie]] (2 el)
+- [ ] [[suiker]] (¼ el)
+- [ ] [[zonnebloemolie]] (1½ el)
+- [ ] [[zout]] (18 g)
