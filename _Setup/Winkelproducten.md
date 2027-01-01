@@ -60,6 +60,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | parmezaanse kaas | Picnic | Parmigiano reggiano | 100 gram | s1165255 | voorgesteld |
 | peterselie | Picnic | Koriander | 15 gram | s1000060 | voorgesteld |
 | pijnboompitten | Picnic | Bio pijnboompitten | 100 gram | s1189145 | voorgesteld |
+| pizzadeeg | Picnic | Pizzadeeg | 400 gram | s1006071 | zelf gekozen |
 | poblano peper | Picnic | Pimientos de padrón | 200 gram | s1168784 | voorgesteld |
 | prosciutto | Picnic | Serranoham gran reserva | 110 gram | s1187086 | voorgesteld |
 | queso fresco | Picnic | Witte kaas | 250 gram | s1134116 | voorgesteld |
