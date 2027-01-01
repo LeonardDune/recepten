@@ -80,14 +80,14 @@ app: weekmenu
 - [ ] [[groentebouillon]] (780 ml)
 - [ ] [[ketjap manis]] (¾ el)
 - [ ] [[runderbouillon]] (375 ml)
-- [ ] [[sesamolie]] (¾ tl)
+- [x] [[sesamolie]] (¾ tl)
 - [ ] [[tomatenblokjes]] (1 blik)
 - [ ] [[tomatenpassata]] (170 g)
 - [ ] [[walnootolie]]
 
 **Dranken**
 
-- [ ] [[witte wijn]] (115 ml)
+- [x] [[witte wijn]] (115 ml)
 
 **Specerijen**
 
