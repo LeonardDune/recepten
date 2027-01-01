@@ -100,9 +100,9 @@ Onderdelen waarvoor nog een eigen recept nodig is. `_Setup/basis_ophalen.py` zoe
 | cajunkruiden | cajun spice;cajun | Immaculate Bites, www.chilipeppermadness.com | open |
 | creoolse kruiden | creole seasoning | Immaculate Bites | open |
 | italiaanse kruiden | italian seasoning | Immaculate Bites, The Mediterranean Dish | open |
-| banga-kruiden | banga spice;banga | sisijemimah.com, www.allnigerianrecipes.com | open |
-| pepper soup-kruiden | pepper soup spice;pepper soup | www.myactivekitchen.com, sisijemimah.com, www.allnigerianrecipes.com | open |
-| garam masala | garam masala | pisangsusu.com, www.indianhealthyrecipes.com | open |
+| banga-kruiden | banga-kruiden | https://africanfoods.co.uk/banga_spice_mix.html | open |
+| pepper soup-kruiden | pepper soup-kruiden | https://eatwithafia.com/mushroom-pepper-soup/ | open |
+| garam masala | garam masala | https://www.npr.org/2011/04/27/135761935/garam-masala, https://www.vegrecipesofindia.com/garam-masala-recipe/ | open |
 | ras el hanout | ras el hanout | Taste of Maroc | open |
 | 5-kruidenpoeder | kruidenpoeder;five spice;5-spices | pisangsusu.com, China Sichuan Food | open |
 | chili-limoen kruidenmix | chili lime seasoning;tajin | Isabel Eats, Muy Bueno | open |
@@ -117,10 +117,10 @@ Onderdelen waarvoor nog een eigen recept nodig is. `_Setup/basis_ophalen.py` zoe
 | runderbouillon | beef broth;beef stock;runderbouillon | My Active Kitchen, Immaculate Bites, Dagelijkse Kost | open |
 | visbouillon | visbouillon;visfumet;fish stock | Dagelijkse Kost, The Mediterranean Dish, Immaculate Bites | open |
 | garnalenbouillon | shrimp stock | Saveur, Immaculate Bites | open |
-| smen | preserved butter;fermented butter;butter | Taste of Maroc | open |
+| smen | smen | https://www.npr.org/sections/thesalt/2014/10/09/353510171/smen-is-moroccos-funky-fermented-butter-that-lasts-for-years, https://www.linsfood.com/?p=17800 | open |
 | ghee | ghee | The Mediterranean Dish, Immaculate Bites | open |
 | gezouten eidooiers | salted duck egg;salted egg | China Sichuan Food | open |
-| warqa | warka;brick pastry;pastry | Taste of Maroc | open |
+| warqa | warqa | https://www.amourdecuisine.fr/en/article-homemade-brick-pastry-sheets-spring-rolls-wrapper.html | open |
 | msemen | msemen | Taste of Maroc | open |
 | rotibrood | roti | pisangsusu.com, Immaculate Bites | open |
 | naan | naan | www.indianhealthyrecipes.com, www.recipetineats.com | open |
@@ -131,17 +131,18 @@ Onderdelen waarvoor nog een eigen recept nodig is. `_Setup/basis_ophalen.py` zoe
 | ingelegde rode uien | pickled red onions | Isabel Eats, Muy Bueno | open |
 | ingelegde mosterdgroente | pickled mustard | China Sichuan Food | open |
 | knoflookboter | garlic butter | Immaculate Bites | open |
-| hot honey | hot honey | www.chilipeppermadness.com, www.loveandlemons.com | open |
+| hot honey | hot honey | https://www.chilipeppermadness.com/recipes/hot-honey/ | open |
 | lasagnevellen | fresh egg pasta | https://www.the-pasta-project.com/homemade-tagliatelle-pasta-recipe/ | open |
 | achiotepasta | achiote paste;recado rojo | www.mexicoinmykitchen.com, www.chilipeppermadness.com | open |
 | cranberrysaus | cranberry sauce | Immaculate Bites, Smitten Kitchen | open |
 | aardappelkroketten | aardappelkroketten;kroketten | Dagelijkse Kost | open |
 | zoete aardappelfriet | sweet potato fries | Immaculate Bites, The Mediterranean Dish | open |
-| dashi | dashi | pisangsusu.com, www.justonecookbook.com | open |
+| dashi | dashi | https://www.justonecookbook.com/how-to-make-dashi-jiru/ | open |
 | lange vinger | lange vingers;savoiardi;ladyfingers | Rutger Bakt, Italian Food Forever | open |
 | ricotta | homemade ricotta;ricotta | Italian Food Forever, The Mediterranean Dish | open |
 | balsamico crème | balsamic glaze;balsamic reduction | The Mediterranean Dish, Italian Food Forever | open |
 | gebakken uitjes | bawang goreng;gebakken uitjes;fried shallots | pisangsusu.com, hot-thai-kitchen.com | open |
+| gemengde specerijen | gemengde specerijen | https://www.biggerbolderbaking.com/homemade-mixed-spice/ | open |
 
 ## Klassiekers
 
