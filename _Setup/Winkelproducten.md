@@ -9,7 +9,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | bloemtortilla | Picnic | Tortillawraps volkoren medium | 8 stuks | s1004843 | voorgesteld |
 | boter | Picnic | Ongezouten roomboter | 125 gram | s1155677 | voorgesteld |
 | bouillon | Picnic | Kippenbouillon | 12 blokjes | s1016967 | voorgesteld |
-| brinta | Picnic | Picnic 7 granen volkoren ontbijt | 500 gram | s1163295 | zelf gekozen |
+| brinta | Picnic | Graanontbijt appel & rozijnen | 250 gram | s1004848 | zelf gekozen |
 | bruine bonen | Picnic | Bruine bonen | 370 gram | s1002376 | zelf gekozen |
 | cannellinibonen | Picnic | Cannellinibonen | 200 gram | s1010166 | voorgesteld |
 | cheddar | Picnic | Cheddar | 8 plakjes | s1010932 | voorgesteld |
@@ -18,6 +18,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | chips | Picnic | Naturel | 250 gram | s1090550 | voorgesteld |
 | chorizo | Picnic | Chorizo met paprika | 200 gram | s1072318 | voorgesteld |
 | citroen | Picnic | Bio citroen | 1 stuk | s1010095 | voorgesteld |
+| curry ketchup | Picnic | Currysaus | 800 ml | s1006341 | zelf gekozen |
 | doperwt | Albert Heijn | AH Biologisch Doperwten | 350 g | 66113 | voorgesteld |
 | doperwt | Picnic | Bio erwten | 450 gram | s1051842 | voorgesteld |
 | garnalen | Picnic | Grote garnalen | 100 gram | s1044993 | voorgesteld |
