@@ -29,6 +29,7 @@ app: weekmenu
 - [ ] [[koriander]] (1¼ el)
 - [ ] [[lente-ui]] (4¾)
 - [ ] [[limoen]] (½)
+- [ ] [[mandarijn]]
 - [ ] [[peterselie]]
 - [ ] [[sereh]] (¾)
 - [ ] [[sjalot]] (1½)
@@ -63,6 +64,7 @@ app: weekmenu
 - [ ] [[gist]] (15 g)
 - [ ] [[maïstortilla]] (13¼)
 - [ ] [[pizzadeeg]] (3)
+- [ ] [[rietsuiker]]
 - [ ] [[sobanoedels]] (¾ pak)
 - [ ] [[speltbloem]] (160 g)
 
@@ -95,6 +97,10 @@ app: weekmenu
 - [ ] [[kaneel]]
 - [ ] [[knoflookpoeder]] (½ tl)
 - [ ] [[uienpoeder]] (½ tl)
+
+**Huishouden en verzorging**
+
+- [ ] vershoudfolie
 
 **Nog in huis?**
 
