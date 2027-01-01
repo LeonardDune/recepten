@@ -1,0 +1,269 @@
+{
+ "soort": "basis",
+ "onderdeel": "cajunkruiden",
+ "link": "https://www.africanbites.com/cajun-chicken-alfredo/",
+ "gevonden": [
+  {
+   "site": "Immaculate Bites",
+   "titel": "Cajun Chicken Alfredo",
+   "link": "https://www.africanbites.com/cajun-chicken-alfredo/",
+   "recept": [
+    {
+     "name": "Cajun Chicken Alfredo",
+     "recipeYield": [
+      "4"
+     ],
+     "prepTime": "PT5M",
+     "cookTime": "PT30M",
+     "totalTime": "PT35M",
+     "recipeIngredient": [
+      "1 8-ounce package (225g) linguine (or fettuccine cooked according to package instructions, reserving 1 cup of pasta water)",
+      "2 chicken breasts, (cut in half horizontally)",
+      "salt (to taste)",
+      "1 tablespoon (15g) Creole seasoning",
+      "1 tablespoon (15ml) cooking oil",
+      "2 tablespoons (28g) butter",
+      "2 teaspoons (10g) minced garlic",
+      "2 teaspoons (2g) fresh thyme",
+      "1 tablespoon (15g) Creole seasoning ((salt-free))",
+      "½ cup (120ml) heavy cream",
+      "2 cups (475ml) milk",
+      "2 ounces (60g) cream cheese",
+      "½ cup (50g) freshly grated Parmesan cheese",
+      "1½ cups (360ml) chicken stock (or broth)",
+      "salt and pepper (to taste)",
+      "fresh parsley (for garnish)"
+     ],
+     "recipeInstructions": [
+      {
+       "@type": "HowToStep",
+       "text": "Cook the pasta according to package instructions, drain, and set aside (reserving at least a cup of the pasta water. Make the chicken while the pasta cooks.",
+       "name": "Cook the pasta according to package instructions, drain, and set aside (reserving at least a cup of the pasta water. Make the chicken while the pasta cooks.",
+       "url": "https://www.africanbites.com/cajun-chicken-alfredo/#wprm-recipe-625788-step-0-0"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Pat the chicken dry with a paper towel. Season it with salt, then rub both sides with Creole seasoning.",
+       "name": "Pat the chicken dry with a paper towel. Season it with salt, then rub both sides with Creole seasoning.",
+       "url": "https://www.africanbites.com/cajun-chicken-alfredo/#wprm-recipe-625788-step-0-1"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Heat oil in a large pot over medium-high heat. Add the chicken and brown for 4-5 minutes on both sides or until golden brown, and it has cooked through. Be careful so it doesn't burn. Clean the pan if any major burns occur.",
+       "name": "Heat oil in a large pot over medium-high heat. Add the chicken and brown for 4-5 minutes on both sides or until golden brown, and it has cooked through. Be careful so it doesn't burn. Clean the pan if any major burns occur.",
+       "url": "https://www.africanbites.com/cajun-chicken-alfredo/#wprm-recipe-625788-step-0-2"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Remove chicken from the pan and keep warm by covering it with foil while you prepare the Alfredo sauce.",
+       "name": "Remove chicken from the pan and keep warm by covering it with foil while you prepare the Alfredo sauce.",
+       "url": "https://www.africanbites.com/cajun-chicken-alfredo/#wprm-recipe-625788-step-0-3"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "In the same pan, melt the butter, then add garlic, thyme, and Creole seasoning. Stir for about a minute or until fragrant.",
+       "name": "In the same pan, melt the butter, then add garlic, thyme, and Creole seasoning. Stir for about a minute or until fragrant.",
+       "url": "https://www.africanbites.com/cajun-chicken-alfredo/#wprm-recipe-625788-step-0-4"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Reduce the heat to as low as possible, and slowly whisk in heavy cream, milk, and cream cheese. Whisk constantly until it starts to thicken.",
+       "name": "Reduce the heat to as low as possible, and slowly whisk in heavy cream, milk, and cream cheese. Whisk constantly until it starts to thicken.",
+       "url": "https://www.africanbites.com/cajun-chicken-alfredo/#wprm-recipe-625788-step-0-5"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Stir in the Parmesan cheese and mix until the sauce is smooth or until everything is well combined.",
+       "name": "Stir in the Parmesan cheese and mix until the sauce is smooth or until everything is well combined.",
+       "url": "https://www.africanbites.com/cajun-chicken-alfredo/#wprm-recipe-625788-step-0-6"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Pour in the chicken stock. Cook over medium heat for 5-6 minutes or until it thickens. Adjust the thickness of the sauce with the reserved pasta water.",
+       "name": "Pour in the chicken stock. Cook over medium heat for 5-6 minutes or until it thickens. Adjust the thickness of the sauce with the reserved pasta water.",
+       "url": "https://www.africanbites.com/cajun-chicken-alfredo/#wprm-recipe-625788-step-0-7"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Season with salt, pepper, and extra Creole seasoning. Add the drained pasta, and mix well to coat the pasta.",
+       "name": "Season with salt, pepper, and extra Creole seasoning. Add the drained pasta, and mix well to coat the pasta.",
+       "url": "https://www.africanbites.com/cajun-chicken-alfredo/#wprm-recipe-625788-step-0-8"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Turn off the heat and let it rest for 5-7 minutes so the pasta can soak up some of the sauce. The sauce will thicken as it cools.",
+       "name": "Turn off the heat and let it rest for 5-7 minutes so the pasta can soak up some of the sauce. The sauce will thicken as it cools.",
+       "url": "https://www.africanbites.com/cajun-chicken-alfredo/#wprm-recipe-625788-step-0-9"
+      },
+      {
+       "@type": "HowToStep",
+       "text": "Serve the pasta, top it with sliced chicken breast, and enjoy.",
+       "name": "Serve the pasta, top it with sliced chicken breast, and enjoy.",
+       "url": "https://www.africanbites.com/cajun-chicken-alfredo/#wprm-recipe-625788-step-0-10"
+      }
+     ]
+    }
+   ],
+   "tekst": "Cajun Chicken Alfredo - Immaculate Bites\nSkip to content\nThe Recipe Index\nFREE RECIPE EBOOK! Get your copy! >\nCajun Chicken Alfredo\nByImma Adamu\nPublished:19 Feb, 202626 Mar, 2026\nLast Update:26 Mar, 2026\n445\nshares\nFacebook\nPinterest445\nJump to Recipe\nCreamy, spicy, and soul-satisfying Cajun chicken Alfredo is so easy you won’t even break a sweat. Deliver a crazy good weeknight dinner to the table in 30 minutes so you have time to enjoy quality family time.\nRecently, I traveled to an unnamed country, looking forward to trying their cuisine. No spices, no heat, and almost no flavor was so disappointing. A friend told me to let her know the next time I go, so she can hook me up with the ones who know where to get good food.\nThe first dish I prepared as soon as I got home was spicy chicken in an Alfredo sauce. It was heaven on the tongue and satisfied my craving for heat and flavor. Heavy cream may not make it healthier, but it does make it comforting, which is just as good, right?\nFast and Easy Pasta\nI have to say, when life gets in the way, pasta is my go-to because dinner is on the table in 30 minutes or less. Heat up your favorite sauce (even if it comes out of a jar) and whip up the protein while the pasta cooks for a stress-free meal. In this case, it’s my homemade Alfredo sauce coming together in 20 minutes.\nHow to Make Cajun Chicken Alfredo From Scratch\nCook the pasta, season the chicken, then cook it and set it aside.\nSauté the garlic, thyme, and Creole seasoning in butter. Whisk in the cream, milk, and cream cheese, stirring until it starts to thicken. Then stir in the Parmesan.\nAdd the chicken stock, and cook over medium heat until thickened. Stir in the pasta, slice the chicken, and immediately put it all on the table.\nTips and Tricks\nSlightly undercooking the pasta will keep it from overcooking from the residual heat when you add it to the sauce.\nTo avoid curdling the sauce: Have all your ingredients at room temperature before starting, especially the cream and cheeses. Thicken the sauce before adding the Parmesan, and simmer it on low because high heat can cause the proteins to seize up and separate from the fat.\nMake-Ahead and Leftover Makeover\nThough Alfredo sauce is best fresh off the stove, you can successfully make it ahead of time. Cook the sauce, pasta, and chicken, then let them cool. Store them separately in airtight containers in the fridge for 2-3 days or in the freezer for 2-3 months.\nTo serve, slowly heat the sauce over as low a temperature as you can. Add a splash of cream or milk to loosen it up and stir constantly until heated through. Heat the chicken at the same time in the oven, microwave, or air fryer. Add the pasta to the sauce and heat through, and serve immediately with the chicken.\nI love adding chicken broth and sauteed vegetables to the leftovers for a spicy, creamy chicken soup. Heat through and enjoy.\nMeal Ideas for Cajun Chicken Alfredo\nA refreshingly light salad, whether a simple tossed salad or heart-healthy Greek salad, is the perfect pairing. Fresh-from-the-oven roasted vegetables are also wonderful on a chilly day. Store-bought or homemade garlic bread is a classic, then a chilled glass of Riesling and slice of carrot cake top it off.\nMore Exquisite Pasta Recipes to Try\nCreamy Shrimp Pasta\nRasta Pasta\nSalmon Pasta\nPastalaya\nSausage and Pasta\nBy Imma\nWatch How to Make It\n[adthrive-in-post-video-player video-id=”ySeBm122″ upload-date=”2021-07-19T04:00:00.000Z” name=”Cajun Chicken Alfredo” description=”This one-pot Cajun Chicken Alfredo is a comfortingly creamy and spicy pasta dish. It’s so easy that you don’t even have to break a sweat to make the sauce. It’s just pure cream, milk, cheese, and creole-cajun seasoning. Saucy goodness in one meal! ” player-type=”collapse” override-embed=”false”]\nThis blog post was originally published in July 2021 and has been updated with additional tips, new photos, and a video.\nLooking for more recipes? Follow on…\nMy Newsletter\nPrint\nCajun Chicken Alfredo\nCreamy, spicy, and soul-satisfying pasta with a delicious protein so easy you won’t even break a sweat. Enjoy a crazy good weeknight dinner in 30 minutes and still have time to spend with the family.\n5 from 3 votes\nPrep: 5 minutes mins\nCook: 30 minutes mins\nTotal: 35 minutes mins\nItalian, Southern\nServings 4\nIngredients\n▢ 1 8-ounce package (225g) linguine or fettuccine cooked according to package instructions, reserving 1 cup of pasta water\n▢ 2 chicken breasts, cut in half horizontally\n▢ salt to taste\n▢ 1 tablespoon (15g) Creole seasoning\n▢ 1 tablespoon (15ml) cooking oil\n▢ 2 tablespoons (28g) butter\n▢ 2 teaspoons (10g) minced garlic\n▢ 2 teaspoons (2g) fresh thyme\n▢ 1 tablespoon (15g) Creole seasoning (salt-free)\n▢ ½ cup (120ml) heavy cream\n▢ 2 cups (475ml) milk\n▢ 2 ounces (60g) cream cheese\n▢ ½ cup (50g) freshly grated Parmesan cheese\n▢ 1½ cups (360ml) chicken stock or broth\n▢ salt and pepper to taste\n▢ fresh parsley for garnish\nInstructions\nCook the pasta according to package instructions, drain, and set aside (reserving at least a cup of the pasta water. Make the chicken while the pasta cooks.\nPat the chicken dry with a paper towel. Season it with salt, then rub both sides with Creole seasoning.\nHeat oil in a large pot over medium-high heat. Add the chicken and brown for 4-5 minutes on both sides or until golden brown, and it has cooked through. Be careful so it doesn't burn. Clean the pan if any major burns occur.\nRemove chicken from the pan and keep warm by covering it with foil while you prepare the Alfredo sauce.\nIn the same pan, melt the butter, then add garlic, thyme, and Creole seasoning. Stir for about a minute or until fragrant.\nReduce the heat to as low as possible, and slowly whisk in heavy cream, milk, and cream cheese. Whisk constantly until it starts to thicken.\nStir in the Parmesan cheese and mix until the sauce is smooth or until everything is well combined.\nPour in the chicken stock. Cook over medium heat for 5-6 minutes or until it thickens. Adjust the thickness of the sauce with the reserved pasta water.\nSeason with salt, pepper, and extra Creole seasoning. Add the drained pasta, and mix well to coat the pasta.\nTurn off the heat and let it rest for 5-7 minutes so the pasta can soak up some of the sauce. The sauce will thicken as it cools.\nServe the pasta, top it with sliced chicken breast, and enjoy.\nTips & Notes:\nReserve the pasta water because it adds flavor and helps thicken the sauce if needed.\nKeep stirring while adding the cream and then the Parmesan to prevent curdling and clumping.\nBe careful not to let the sauce boil so it doesn’t separate.\nPlease remember that nutritional information is a rough estimate and can vary significantly based on the products used.\nNutrition Information:\nServing: 240g| Calories: 550kcal (28%)| Carbohydrates: 17g (6%)| Protein: 32g (64%)| Fat: 41g (63%)| Saturated Fat: 22g (138%)| Polyunsaturated Fat: 3g| Monounsaturated Fat: 12g| Trans Fat: 0.3g| Cholesterol: 137mg (46%)| Sodium: 1977mg (86%)| Potassium: 736mg (21%)| Fiber: 2g (8%)| Sugar: 10g (11%)| Vitamin A: 4530IU (91%)| Vitamin C: 13mg (16%)| Calcium: 564mg (56%)| Iron: 2mg (11%)\nAuthor: Imma\nCourse: chicken, Main\nCuisine: Italian, Southern\nTag Us On Instagram!Did you make this recipe? I love hearing how it turned out! Tag me on Instagram @ImmaculateBites and be sure to leave a rating below!\nFollow on Instagram\nSimilar Posts\nMuamba Chicken (Muamba de Galinha)\nEasy Baked Ziti\nBacon Wrapped Asparagus\nChicken Carbonara\nBraised Short Ribs\nEasy Tostada Bowl\n2 Comments\nthe links to the videos don’t work! and the links look funny – there’s too much stuff in there.\nHow do we watch you cook?\nReply\nOh no, I’m so sorry about the broken links! Thank you for pointing that out, and I have fixed them.\nIn the meantime, you can watch me cook directly on my Instagram (@immaculatebites.com) or my YouTube channel (just search for “Immaculate Bites”). I post step-by-step videos, and you’ll find tons of recipes to try there.\nThank you for your patience! ❤️\nReply\n5 from 3 votes (3 ratings without comment)\nLeave a Reply Cancel reply\nMeet Imma\nHey there! I’m Imma, an all-around mom that’s totally obsessed with Soul food, flavors, and culinary adventures. On a regular day, you’ll see me trying out kitchen hacks, making meal plans, and looking for new ways to make good dishes even better. This is my kind of fun!\nAbout Imma\nOther Reader Favs\nPan-Seared Oven-Roasted Steak\nCoconut Sweet Bread\nBroccoli Salad Recipe\nHam Loaf\n445\nshares\nRate This Recipe\nRecipe Ratings without Comment\nSomething went wrong. Please try again.",
+   "ingekort": false
+  },
+  {
+   "site": "Immaculate Bites",
+   "titel": "Cajun Roast Turkey",
+   "link": "https://www.africanbites.com/cajun-roast-turkey/",
+   "recept": [
+    {
+     "name": "Cajun Roast Turkey",
+     "recipeYield": [
+      "10"
+     ],
+     "prepTime": "PT10M",
+     "cookTime": "PT150M",
+     "totalTime": "PT1600M",
+     "recipeIngredient": [
+      "1 12-16-pound (5-7k) turkey, (giblets removed)",
+      "1 tablespoon (10g) garlic powder",
+      "1 tablespoon (7g) onion powder",
+      "2 teaspoons (3g) dried thyme",
+      "2 teaspoons (2-3g) dried rosemary",
+      "2 teaspoons (3g) dried oregano",
+      "1 teaspoon (1g) dried sage",
+      "1 tablespoon (4g) brown sugar",
+      "1 teaspoon (2g) smoked paprika",
+      "2 tablespoons (12g) kosher salt",
+      "1 teaspoon (3g) ground black pepper",
+      "½ cup (113g) unsalted butter",
+      "½ cup (118ml) chicken stock",
+      "2 tablespoons (30ml) lemon juice",
+      "3 tablespoons (45ml) Worcestershire sauce",
+      "2 tablespoons (8g) brown sugar",
+      "2 teaspoons (12g) salt",
+      "1 tablespoon (3-4g) garlic powder",
+      "1 tablespoon (2-3g) onion powder",
+      "1 tablespoon (2g) ground bay leaf",
+      "1 tablespoon (2g) ground thyme",
+      "1 tablespoon (4g) ground oregano",
+      "1 tablespoon (7-8g) ground sage",
+      "1 tablespoon (12g) chicken bouillon powder",
+      "2 teaspoons (4g) finely ground black pepper",
+      "½ teaspoon (1g) cayenne",
+      "1 teaspoon (2g) paprika"
+     ],
+     "recipeInstructions": [
+      {
+       "@type": "HowToSection",
+       "name": "Roasting the Turkey",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Rinse the turkey with water, inside and out, then pat it dry with paper towels. Remove any remaining feathers with tweezers.",
+         "name": "Rinse the turkey with water, inside and out, then pat it dry with paper towels. Remove any remaining feathers with tweezers.",
+         "url": "https://www.africanbites.com/cajun-roast-turkey/#wprm-recipe-675805-step-0-0"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "If you choose to brine your turkey first, pat it dry when ready and omit the salt. Otherwise, pat the turkey dry with a paper towel and salt. Inject it with a marinade injector. I've added the recipe below, but you can use store-bought.",
+         "name": "If you choose to brine your turkey first, pat it dry when ready and omit the salt. Otherwise, pat the turkey dry with a paper towel and salt. Inject it with a marinade injector. I've added the recipe below, but you can use store-bought.",
+         "url": "https://www.africanbites.com/cajun-roast-turkey/#wprm-recipe-675805-step-0-1"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Combine all the rub ingredients: garlic and onion powder, dried thyme, rosemary, oregano, sage, brown sugar, paprika, black pepper, and salt. Mix well.",
+         "name": "Combine all the rub ingredients: garlic and onion powder, dried thyme, rosemary, oregano, sage, brown sugar, paprika, black pepper, and salt. Mix well.",
+         "url": "https://www.africanbites.com/cajun-roast-turkey/#wprm-recipe-675805-step-0-2"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Generously rub the turkey with the spice rub, slipping the seasoning blend under the skin, where possible, and into the turkey's cavities.",
+         "name": "Generously rub the turkey with the spice rub, slipping the seasoning blend under the skin, where possible, and into the turkey's cavities.",
+         "url": "https://www.africanbites.com/cajun-roast-turkey/#wprm-recipe-675805-step-0-3"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Place the turkey in the fridge until ready to roast. You can do this up to 24 hours ahead.",
+         "name": "Place the turkey in the fridge until ready to roast. You can do this up to 24 hours ahead.",
+         "url": "https://www.africanbites.com/cajun-roast-turkey/#wprm-recipe-675805-step-0-4"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Remove the marinated turkey from the refrigerator about an hour before cooking to come up to room temperature.",
+         "name": "Remove the marinated turkey from the refrigerator about an hour before cooking to come up to room temperature.",
+         "url": "https://www.africanbites.com/cajun-roast-turkey/#wprm-recipe-675805-step-0-5"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Place the oven rack in the lowest part of the oven and preheat it to 400℉ (205℃).",
+         "name": "Place the oven rack in the lowest part of the oven and preheat it to 400℉ (205℃).",
+         "url": "https://www.africanbites.com/cajun-roast-turkey/#wprm-recipe-675805-step-0-6"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Tie the turkey legs with kitchen twine to help hold its shape. Turn the wings back to hold the neck skin in place and stabilize it when carving.",
+         "name": "Tie the turkey legs with kitchen twine to help hold its shape. Turn the wings back to hold the neck skin in place and stabilize it when carving.",
+         "url": "https://www.africanbites.com/cajun-roast-turkey/#wprm-recipe-675805-step-0-7"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Roast the turkey for 30 minutes, then reduce the heat to 325°F (160℃). Continue roasting until an instant-read thermometer registers 170°F (80℃) in the thickest part of a thigh. How long depends on the size of the turkey. It usually takes 15-20 per pound.",
+         "name": "Roast the turkey for 30 minutes, then reduce the heat to 325°F (160℃). Continue roasting until an instant-read thermometer registers 170°F (80℃) in the thickest part of a thigh. How long depends on the size of the turkey. It usually takes 15-20 per pound.",
+         "url": "https://www.africanbites.com/cajun-roast-turkey/#wprm-recipe-675805-step-0-8"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Notes: If the turkey browns too fast, cover the breast and top of the drumsticks with foil to prevent overcooking.If basting, do it quickly, as you don't want the heat escaping from the oven and drastically lowering the temperature.",
+         "name": "Notes: If the turkey browns too fast, cover the breast and top of the drumsticks with foil to prevent overcooking.If basting, do it quickly, as you don't want the heat escaping from the oven and drastically lowering the temperature.",
+         "url": "https://www.africanbites.com/cajun-roast-turkey/#wprm-recipe-675805-step-0-9"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Let the turkey stand for 15-20 minutes before carving so the juices reabsorb into the meat.",
+         "name": "Let the turkey stand for 15-20 minutes before carving so the juices reabsorb into the meat.",
+         "url": "https://www.africanbites.com/cajun-roast-turkey/#wprm-recipe-675805-step-0-10"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "Turkey Injector Marinade",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Heat butter, chicken stock, lemon juice, Worcestershire sauce, brown sugar, onion and garlic powder, thyme, oregano, sage, chicken bouillon powder, black pepper, cayenne pepper, and salt in a medium saucepan. Stir until the butter completely melts.",
+         "name": "Heat butter, chicken stock, lemon juice, Worcestershire sauce, brown sugar, onion and garlic powder, thyme, oregano, sage, chicken bouillon powder, black pepper, cayenne pepper, and salt in a medium saucepan. Stir until the butter completely melts.",
+         "url": "https://www.africanbites.com/cajun-roast-turkey/#wprm-recipe-675805-step-1-0"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Turn off the heat and let your marinade cool for about 10 minutes.",
+         "name": "Turn off the heat and let your marinade cool for about 10 minutes.",
+         "url": "https://www.africanbites.com/cajun-roast-turkey/#wprm-recipe-675805-step-1-1"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Fill a meat injector or syringe with the marinade. Turn the injector upside down (needle side up) and expel excess air.",
+         "name": "Fill a meat injector or syringe with the marinade. Turn the injector upside down (needle side up) and expel excess air.",
+         "url": "https://www.africanbites.com/cajun-roast-turkey/#wprm-recipe-675805-step-1-2"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Carefully inject small amounts of the marinade into various parts of the turkey. Proceed with the Cajun roast turkey recipe.",
+         "name": "Carefully inject small amounts of the marinade into various parts of the turkey. Proceed with the Cajun roast turkey recipe.",
+         "url": "https://www.africanbites.com/cajun-roast-turkey/#wprm-recipe-675805-step-1-3"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tekst": "Cajun Roast Turkey - Immaculate Bites\nSkip to content\nThe Recipe Index\nFREE RECIPE EBOOK! Get your copy! >\nCajun Roast Turkey\nByImma Adamu\nPublished:17 Nov, 202517 Nov, 2025\nLast Update:17 Nov, 2025\n33\nshares\nFacebook\nPinterest33\nJump to Recipe\nEnjoy a traditional Thanksgiving with a spicy twist, Cajun roast turkey, for a beautiful and delicious centerpiece. This ultimate holiday staple is so hot and juicy, it should be illegal! Buttery Cajun spices and tender turkey are simply perfect together.\nThanksgiving just isn’t the same without the iconic turkey. Unfortunately, it’s all too easy to dry it out for a cardboard-like experience. Been there, done that. But this roasted Cajun turkey is about to end that sad story.\nThe secret to moist, tender turkey breast is an injectable marinade. And you can reduce stress by marinating your turkey the day before—more time for family and flavor.\nWhy Cajun Spices Work for Roasting Turkey\nHey, if Popeye’s can do it, we can do it better and cheaper, right? Onion, garlic, cayenne, and oregano deliver soul-satisfying flavor. Add thyme, pepper, rosemary, and a little smoked paprika, and you’ll be riding high on a gorgeous flavor roller coaster.\nHow to Roast Cajun-Spiced Turkey\nIf you decide to brine your turkey, you won’t need salt.\nPrep the turkey by brining it or injecting it with a marinade, then rubbing it with the Cajun seasonings, slipping the seasoning blend under the skin, where possible, and into the turkey’s cavities. (Photos 1-4)\nMarinate the turkey in the fridge until ready to roast. You can do this up to 24 hours ahead.\nTie the turkey legs together with kitchen twine so the turkey holds its shape. Turn the wings back underneath to keep the neck skin in place and stabilize it when carving.\nRoast your Cajun-spiced turkey for 30 minutes at 400℉ (205℃), then lower the heat to 325°F (160℃). Continue roasting until an instant-read thermometer registers 170°F (80℃) in the thickest part of a thigh. How long it takes depends on the size of the turkey. It usually takes about 15 minutes per pound.\nServe – Let the turkey stand for 15-20 minutes before slicing so the juices reabsorb into the meat.\nCooking Times:\nA 12-pound turkey takes about 3 hours\nA 16-pound turkey, about 4 hours\nAnd a 20-pound turkey, 5-6 hours\nTurkey Injector Marinade\nHeat butter, chicken stock, lemon juice, Worcestershire sauce, brown sugar, onion and garlic powder, thyme, oregano, sage, chicken bouillon powder, black pepper, cayenne pepper, and salt in a medium saucepan. Stir until the butter completely melts.\nCool the marinade for about 10 minutes.\nFill a meat injector or syringe with the marinade. Turn the injector upside down (needle side up) and expel excess air.\nInject the turkey carefully with small amounts of the marinade into various parts.\nRecipe Notes and Tips\nTrade out the Cajun turkey rub with Italian, all-purpose, or turkey seasoning.\nFor a smaller, more intimate dinner, use the same method on a chicken or turkey crown.\nSave the drippings and make gravy for the ultimate turkey experience.\nIf the turkey browns too fast, cover the turkey breast and top of the drumsticks with foil to prevent overcooking.\nA meat thermometer should read 165℉ (75℃) in the breast and 175℉ (80℃) in the thickest part of the thigh for food safety. If you take the turkey out of the oven at 160℉ (70℃), the temperature should continue to rise as it rests, but please make sure.\nMake-Ahead and Storage Instructions\nYou can brine or marinate your turkey a day or two ahead. You can also roast it ahead, slice it, and refrigerate or freeze it for fast and easy turkey sandwiches.\nLeftover turkey will last in the refrigerator for 2-3 days or 3-4 months in the freezer. Great for sandwiches, soups, and casseroles!\nWhat to Serve With Cajun Roast Turkey\nMany delicious sides complement the flavorful Cajun roasted turkey. Cream cheese mashed potatoes, roast potatoes and carrots, or cornbread stuffing are exquisite. And sweet peach tea is a great kid-friendly drink.\nWine pairing: A chilled Gewurztraminer or Zinfandel is incredible with spicy turkey.\nMore Spicy Cajun Recipes to Try\nCajun Corn Shrimp Soup\nSalmon One Sheet Pan\nCajun Shrimp and Grits\nJambalaya\nCajun Chicken Avocado Salad\nBy Imma\nThis blog post was originally published in October 2024 and has been updated with additional tips and gorgeous photos.\nLooking for more recipes? Follow on…\nMy Newsletter\nPrint\nCajun Roast Turkey\nA classic with a twist that will make your Thanksgiving table centerpiece even more exciting. This ultimate holiday staple is so spicy and juicy it should be illegal! Buttery Cajun spices and tender turkey are simply perfect together.\n5 from 1 vote\nPrep: 10 minutes mins\nCook: 2 hours hrs 30 minutes mins\nMarinating Time: 1 day d\nTotal: 1 day d 2 hours hrs 40 minutes mins\nAmerican, Southern\nServings 10\nIngredients\nCajun Dry Rub\n▢ 1 12-16-pound (5-7k) turkey, giblets removed\n▢ 1 tablespoon (10g) garlic powder\n▢ 1 tablespoon (7g) onion powder\n▢ 2 teaspoons (3g) dried thyme\n▢ 2 teaspoons (2-3g) dried rosemary\n▢ 2 teaspoons (3g) dried oregano\n▢ 1 teaspoon (1g) dried sage\n▢ 1 tablespoon (4g) brown sugar\n▢ 1 teaspoon (2g) smoked paprika\n▢ 2 tablespoons (12g) kosher salt\n▢ 1 teaspoon (3g) ground black pepper\nTurkey Injector Marinade\n▢ ½ cup (113g) unsalted butter\n▢ ½ cup (118ml) chicken stock\n▢ 2 tablespoons (30ml) lemon juice\n▢ 3 tablespoons (45ml) Worcestershire sauce\n▢ 2 tablespoons (8g) brown sugar\n▢ 2 teaspoons (12g) salt\n▢ 1 tablespoon (3-4g) garlic powder\n▢ 1 tablespoon (2-3g) onion powder\n▢ 1 tablespoon (2g) ground bay leaf\n▢ 1 tablespoon (2g) ground thyme\n▢ 1 tablespoon (4g) ground oregano\n▢ 1 tablespoon (7-8g) ground sage\n▢ 1 tablespoon (12g) chicken bouillon powder\n▢ 2 teaspoons (4g) finely ground black pepper\n▢ ½ teaspoon (1g) cayenne\n▢ 1 teaspoon (2g) paprika\nInstructions\nRoasting the Turkey\nRinse the turkey with water, inside and out, then pat it dry with paper towels. Remove any remaining feathers with tweezers.\nIf you choose to brine your turkey first, pat it dry when ready and omit the salt. Otherwise, pat the turkey dry with a paper towel and salt. Inject it with a marinade injector. I've added the recipe below, but you can use store-bought.\nCombine all the rub ingredients: garlic and onion powder, dried thyme, rosemary, oregano, sage, brown sugar, paprika, black pepper, and salt. Mix well.\nGenerously rub the turkey with the spice rub, slipping the seasoning blend under the skin, where possible, and into the turkey's cavities.\nPlace the turkey in the fridge until ready to roast. You can do this up to 24 hours ahead.\nRemove the marinated turkey from the refrigerator about an hour before cooking to come up to room temperature.\nPlace the oven rack in the lowest part of the oven and preheat it to 400℉ (205℃).\nTie the turkey legs with kitchen twine to help hold its shape. Turn the wings back to hold the neck skin in place and stabilize it when carving.\nRoast the turkey for 30 minutes, then reduce the heat to 325°F (160℃). Continue roasting until an instant-read thermometer registers 170°F (80℃) in the thickest part of a thigh. How long depends on the size of the turkey. It usually takes 15-20 per pound.\nNotes: If the turkey browns too fast, cover the breast and top of the drumsticks with foil to prevent overcooking.\nIf basting, do it quickly, as you don't want the heat escaping from the oven and drastically lowering the temperature.\nLet the turkey stand for 15-20 minutes before carving so the juices reabsorb into the meat.\nTurkey Injector Marinade\nHeat butter, chicken stock, lemon juice, Worcestershire sauce, brown sugar, onion and garlic powder, thyme, oregano, sage, chicken bouillon powder, black pepper, cayenne pepper, and salt in a medium saucepan. Stir until the butter completely melts.\nTurn off the heat and let your marinade cool for about 10 minutes.\nFill a meat injector or syringe with the marinade. Turn the injector upside down (needle side up) and expel excess air.\nCarefully inject small amounts of the marinade into various parts of the turkey. Proceed with the Cajun roast turkey recipe.\nTips & Notes:\nCooking Times:\nA 12-pound turkey takes about 3 hours\nA 16-pound turkey about 4 hours\nAnd a 20-pound turkey 5-6 hours\nIf the turkey browns too fast, cover the turkey breast and top of the drumsticks with foil to prevent overcooking.\nIf basting, do it quickly, as you don’t want the heat escaping from the oven and drastically lowering the temperature.\nA meat thermometer should read 165℉ (75℃) in the breast and 175℉ (80℃) in the thickest part of the thigh for food safety. If you take the turkey out of the oven at 160℉ (70℃), the temperature should continue to rise as it rests, but please make sure.\nSave the drippings for an awesome gravy.\nAllowing the turkey to rest after cooking lets the juices reabsorb, resulting in tender and juicy meat.\nPlease remember that the nutritional information is a rough estimate and can vary significantly based on the products used in the recipe.\nNutrition Information:\nServing: 200g| Calories: 429kcal (21%)| Carbohydrates: 3g (1%)| Protein: 72g (144%)| Fat: 16g (25%)| Saturated Fat: 5g (31%)| Polyunsaturated Fat: 5g| Monounsaturated Fat: 6g| Trans Fat: 0.4g| Cholesterol: 246mg (82%)| Sodium: 256mg (11%)| Potassium: 543mg (16%)| Sugar: 5g (6%)| Calcium: 31mg (3%)| Iron: 2mg (11%)\nAuthor: Imma\nCourse: holiday main, Main\nCuisine: American, Southern\nDiet: Gluten Free\nTag Us On Instagram!Did you make this recipe? I love hearing how it turned out! Tag me on Instagram @ImmaculateBites and be sure to leave a rating below!\nFollow on Instagram\nSimilar Posts\n9 Fabulous Whole Chicken Recipes for Dinner\nJiffy Corn Casserole\nPecan Pralines\nNo Knead Bread\nEgg Custard Pie\nChocolate Rum Marble Cake\n5 from 1 vote (1 rating without comment)\nLeave a Reply Cancel reply\nMeet Imma\nHey there! I’m Imma, an all-around mom that’s totally obsessed with Soul food, flavors, and culinary adventures. On a regular day, you’ll see me trying out kitchen hacks, making meal plans, and looking for new ways to make good dishes even better. This is my kind of fun!\nAbout Imma\nOther Reader Favs\nHow to Boil Eggs\nDoubles (Curry Chickpeas and Spicy Flat Bread)\nSlow Cooker Oxtail Soup\nFish Cakes\n33\nshares\nRate This Recipe\nRecipe Ratings without Comment\nSomething went wrong. Please try again.",
+   "ingekort": false
+  }
+ ],
+ "verslag": [
+  "Immaculate Bites: 8 gevonden",
+  "ook: https://www.africanbites.com/cajun-chicken-pasta/",
+  "ook: https://www.africanbites.com/cajun-chicken-avocado-salad/",
+  "ook: https://www.africanbites.com/cajun-shrimp-grits/",
+  "ook: https://www.africanbites.com/cajun-fries/"
+ ]
+}

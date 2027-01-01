@@ -1,0 +1,280 @@
+{
+ "soort": "basis",
+ "onderdeel": "dashi",
+ "link": "https://www.justonecookbook.com/homemade-dashi-powder/",
+ "gevonden": [
+  {
+   "site": "www.justonecookbook.com",
+   "titel": "Homemade Dashi Powder 粉末だし粉",
+   "link": "https://www.justonecookbook.com/homemade-dashi-powder/",
+   "recept": [
+    {
+     "name": "Homemade Dashi Powder",
+     "recipeYield": [
+      "30",
+      "1 batch (about 60 g / 30 tsp)"
+     ],
+     "prepTime": "PT5M",
+     "cookTime": "PT10M",
+     "totalTime": "PT15M",
+     "recipeIngredient": [
+      "1 oz kombu (dried kelp) ((about one 4-inch/10-cm square))",
+      "⅓ oz dried anchovies (iriko/niboshi) ((about 4 large pieces; heads and guts removed))",
+      "⅓ oz dried shiitake mushrooms ((about 3 pieces))",
+      "⅓ oz katsuobushi (dried bonito flakes) ((about 1 cup, packed))"
+     ],
+     "recipeInstructions": [
+      {
+       "@type": "HowToSection",
+       "name": "Before You Start",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Gather all the ingredients.For the dried anchovies, pinch off the heads, split open the bodies, and remove the dark innards. This helps reduce bitterness in the dashi. Measure the required weight after removing the heads and guts.",
+         "name": "Gather all the ingredients.For the dried anchovies, pinch off the heads, split open the bodies, and remove the dark innards. This helps reduce bitterness in the dashi. Measure the required weight after removing the heads and guts.",
+         "url": "https://www.justonecookbook.com/homemade-dashi-powder/#wprm-recipe-301206-step-0-0",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/11/Homemade-Dashi-Powder-Ingredients.jpg"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Nami's Tip: The steps below show how to toast all four ingredients first, then grind them. Once you're familiar with the process, toast the next ingredient while grinding the previous one to save time. I use the same frying pan and prep tray throughout.",
+         "name": "Nami's Tip: The steps below show how to toast all four ingredients first, then grind them. Once you're familiar with the process, toast the next ingredient while grinding the previous one to save time. I use the same frying pan and prep tray throughout.",
+         "url": "https://www.justonecookbook.com/homemade-dashi-powder/#wprm-recipe-301206-step-0-1"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "To Toast the Ingredients",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Using kitchen scissors, cut 1 oz kombu (dried kelp) into small pieces. Add them to a dry frying pan and toast over low heat, stirring frequently, until dry and crisp. Transfer to a prep tray to cool. Once cooled, set transfer the kombu to a food processor to make room for the next ingredient.",
+         "name": "Using kitchen scissors, cut 1 oz kombu (dried kelp) into small pieces. Add them to a dry frying pan and toast over low heat, stirring frequently, until dry and crisp. Transfer to a prep tray to cool. Once cooled, set transfer the kombu to a food processor to make room for the next ingredient.",
+         "url": "https://www.justonecookbook.com/homemade-dashi-powder/#wprm-recipe-301206-step-1-0",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/11/Homemade-Dashi-Powder-1.jpg"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Using kitchen scissors, cut ⅓ oz dried anchovies (iriko/niboshi) into small pieces. Add them to the same dry frying pan and toast over low heat, stirring frequently, until crisp and fragrant. Transfer to the same prep tray to cool.",
+         "name": "Using kitchen scissors, cut ⅓ oz dried anchovies (iriko/niboshi) into small pieces. Add them to the same dry frying pan and toast over low heat, stirring frequently, until crisp and fragrant. Transfer to the same prep tray to cool.",
+         "url": "https://www.justonecookbook.com/homemade-dashi-powder/#wprm-recipe-301206-step-1-1",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/11/Homemade-Dashi-Powder-2.jpg"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Using your hands, break ⅓ oz dried shiitake mushrooms into smaller pieces. Add them to the same dry frying pan and toast over low heat, stirring frequently, until dry, crisp, and fragrant. Transfer to the same prep tray to cool.",
+         "name": "Using your hands, break ⅓ oz dried shiitake mushrooms into smaller pieces. Add them to the same dry frying pan and toast over low heat, stirring frequently, until dry, crisp, and fragrant. Transfer to the same prep tray to cool.",
+         "url": "https://www.justonecookbook.com/homemade-dashi-powder/#wprm-recipe-301206-step-1-2",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/11/Homemade-Dashi-Powder-4.jpg"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Add ⅓ oz katsuobushi (dried bonito flakes) to the same dry frying pan and toast over low heat, stirring frequently, until dry, crisp, and fragrant. Transfer to the same prep tray to cool.",
+         "name": "Add ⅓ oz katsuobushi (dried bonito flakes) to the same dry frying pan and toast over low heat, stirring frequently, until dry, crisp, and fragrant. Transfer to the same prep tray to cool.",
+         "url": "https://www.justonecookbook.com/homemade-dashi-powder/#wprm-recipe-301206-step-1-3",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/11/Homemade-Dashi-Powder-5.jpg"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "To Grind the Ingredients",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Add the cooled kombu to the food processor, if you haven't already. Process for about 1 minute, or until as finely ground as possible.Nami's Tip: Kombu takes longer to grind and may not turn completely into powder. Grind it as finely as possible now, then continue processing it with the other ingredients.",
+         "name": "Add the cooled kombu to the food processor, if you haven't already. Process for about 1 minute, or until as finely ground as possible.Nami's Tip: Kombu takes longer to grind and may not turn completely into powder. Grind it as finely as possible now, then continue processing it with the other ingredients.",
+         "url": "https://www.justonecookbook.com/homemade-dashi-powder/#wprm-recipe-301206-step-2-0",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/11/Homemade-Dashi-Powder-6.jpg"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Add the cooled dried anchovies (iriko/niboshi) to the food processor with the ground kombu. Process for about 1 minute, or until as finely ground as possible.",
+         "name": "Add the cooled dried anchovies (iriko/niboshi) to the food processor with the ground kombu. Process for about 1 minute, or until as finely ground as possible.",
+         "url": "https://www.justonecookbook.com/homemade-dashi-powder/#wprm-recipe-301206-step-2-1",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/11/Homemade-Dashi-Powder-7.jpg"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Add the cooled dried shiitake mushrooms to the food processor and process for about 30–45 seconds, or until finely ground.",
+         "name": "Add the cooled dried shiitake mushrooms to the food processor and process for about 30–45 seconds, or until finely ground.",
+         "url": "https://www.justonecookbook.com/homemade-dashi-powder/#wprm-recipe-301206-step-2-2",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/11/Homemade-Dashi-Powder-8.jpg"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Add the cooled katsuobushi (dried bonito flakes) and process until everything is well combined and as finely ground as possible, about 30–45 seconds.Nami's Tip: Some kombu and anchovy pieces may remain coarse. That’s okay! Avoid overprocessing, as it can strain the food processor’s motor.",
+         "name": "Add the cooled katsuobushi (dried bonito flakes) and process until everything is well combined and as finely ground as possible, about 30–45 seconds.Nami's Tip: Some kombu and anchovy pieces may remain coarse. That’s okay! Avoid overprocessing, as it can strain the food processor’s motor.",
+         "url": "https://www.justonecookbook.com/homemade-dashi-powder/#wprm-recipe-301206-step-2-3",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/11/Homemade-Dashi-Powder-9.jpg"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "To Store",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Transfer the completely cooled Homemade Dashi Powder to a clean, dry, airtight jar. Store in a cool, dry place away from direct sunlight for up to 2–3 weeks. For longer storage, refrigerate or freeze in an airtight container for up to 2–3 months to preserve its flavor and aroma.",
+         "name": "Transfer the completely cooled Homemade Dashi Powder to a clean, dry, airtight jar. Store in a cool, dry place away from direct sunlight for up to 2–3 weeks. For longer storage, refrigerate or freeze in an airtight container for up to 2–3 months to preserve its flavor and aroma.",
+         "url": "https://www.justonecookbook.com/homemade-dashi-powder/#wprm-recipe-301206-step-3-0",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/11/Homemade-Dashi-Powder-10.jpg"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "To Make Dashi (Japanese Soup Stock)",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Using a Dashi Packet: Fill an empty tea bag with the desired amount of dashi powder and seal it. I recommend 1 tsp (2 g) Homemade Dashi Powder per 1 cup (240 ml) of water.",
+         "name": "Using a Dashi Packet: Fill an empty tea bag with the desired amount of dashi powder and seal it. I recommend 1 tsp (2 g) Homemade Dashi Powder per 1 cup (240 ml) of water.",
+         "url": "https://www.justonecookbook.com/homemade-dashi-powder/#wprm-recipe-301206-step-4-0",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/11/Homemade-Dashi-Powder-11.jpg"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Add the packet to the measured water and bring to a gentle simmer. Simmer for 3–4 minutes, then remove the packet. This method produces a clearer broth with less sediment.",
+         "name": "Add the packet to the measured water and bring to a gentle simmer. Simmer for 3–4 minutes, then remove the packet. This method produces a clearer broth with less sediment.",
+         "url": "https://www.justonecookbook.com/homemade-dashi-powder/#wprm-recipe-301206-step-4-1",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/11/Homemade-Dashi-Powder-12.jpg"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Using Dashi Powder Directly: Add 1 tsp (2g) Homemade Dashi Powder per 1 cup (240 ml) of water. Bring to a gentle simmer and cook for 3–4 minutes, skimming off any foam that rises to the surface. This makes a stronger, but cloudier, dashi broth than the packet method.",
+         "name": "Using Dashi Powder Directly: Add 1 tsp (2g) Homemade Dashi Powder per 1 cup (240 ml) of water. Bring to a gentle simmer and cook for 3–4 minutes, skimming off any foam that rises to the surface. This makes a stronger, but cloudier, dashi broth than the packet method.",
+         "url": "https://www.justonecookbook.com/homemade-dashi-powder/#wprm-recipe-301206-step-4-2",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/11/Homemade-Dashi-Powder-13.jpg"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "If using the powder directly, strain the dashi through a fine-mesh sieve to remove any remaining bits for a clearer broth.",
+         "name": "If using the powder directly, strain the dashi through a fine-mesh sieve to remove any remaining bits for a clearer broth.",
+         "url": "https://www.justonecookbook.com/homemade-dashi-powder/#wprm-recipe-301206-step-4-3",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/11/Homemade-Dashi-Powder-14.jpg"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "To Use as a Seasoning",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Sprinkle the Homemade Dashi Powder directly into miso soup, noodle dishes, rolled omelettes, and other Japanese dishes to add umami flavor. Adjust the amount to taste.",
+         "name": "Sprinkle the Homemade Dashi Powder directly into miso soup, noodle dishes, rolled omelettes, and other Japanese dishes to add umami flavor. Adjust the amount to taste.",
+         "url": "https://www.justonecookbook.com/homemade-dashi-powder/#wprm-recipe-301206-step-5-0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tekst": "Homemade Dashi Powder 粉末だし粉 • Just One Cookbook\nUse of this website is subject to mandatory arbitration and other terms and conditions, select this link to read those agreements.\nSkip to content\nSubscribe to the newsletter\nLog in\nGo ad-free\nLog in\nGo ad-free\nSearch\nHome » Recipes » Soups & Stocks\nHomemade Dashi Powder 粉末だし粉\n15 minutes mins\nBy Namiko Hirasawa Chen\nPublished Nov 12, 2026\n(6)\n22 comments\nSkip store-bought dashi powder and make your own! My Homemade Dashi Powder recipe turns four classic Japanese ingredients into a convenient, umami-rich seasoning. Dry roasting helps the ingredients grind into a powder you can use in miso soup, noodle dishes, rolled omelettes, and more.\nJump to Recipe\nEmail Recipe\nThis post may contain affiliate links. Please read my disclosure policy.\nHomemade Dashi Powder at a Glance\nDashi powder (だしの素, 粉末だし粉) is a convenient Japanese seasoning used to make soup stock and add umami to everyday dishes. While many commercial versions contain added salt and additives, my Homemade Dashi Powder gets its flavor from just four dried ingredients, so you can control the salt in your cooking.\nWhy You’ll Love It\nJust four ingredients – Kombu, dried anchovies, shiitake mushrooms, and bonito flakes create a rich, layered umami flavor without added salt.\nMy dry roasting technique – Toasting removes excess moisture, making the ingredients easier to grind while reducing fishy odors and bringing out their aroma.\nReady whenever you need it – Keep the powder on hand for quick dashi broth or sprinkle it directly into everyday Japanese dishes.\nJump to Recipe\nMy Recipe Story\nI’ve always relied on dashi packets or homemade dashi for my daily cooking. I’ve avoided instant dashi powder because the added salt and other seasonings can change the taste of my dishes and throw off my seasoning ratios.\nBut there are nights when instant dashi powder would come in handy. Plus, readers often ask me which dashi powder brand is best. This got me thinking… why not make my own? I dry roast four classic dashi ingredients, then grind them in a food processor. The result is my Homemade Dashi Powder. It has the convenience of store-bought powder but the clean flavor of homemade dashi.\nIf you love dashi, try my Vegan Dashi, Kombu Dashi, and Iriko Dashi recipes next! To learn more about dashi, read my What is Dashi and How to Make It guide.\nKey Ingredients\nYou’ll need kombu (dried kelp), katsuobushi (dried bonito flakes), dried anchovies (iriko/niboshi), and dried shiitake mushrooms for homemade dashi powder.\nKombu (dried kelp) – gives the powder an umami-rich base\nKatsuobushi (dried bonito flakes) – adds a fragrant smokiness\nDried anchovies (iriko/niboshi) – add a rich, savory seafood flavor\nDried shiitake mushrooms – for an earthy, savory depth\nFind the printable recipe with measurements below.\nJump to Recipe\nHow to Make Homemade Dashi Powder\nPrep the ingredients. Cut the kombu and anchovies into small pieces, and break the dried shiitake mushrooms into smaller pieces.\nToast each ingredient. Dry roast them separately in a frying pan over low heat until crisp and fragrant. Let cool.\nGrind in order. Process the kombu first, followed by the anchovies, shiitake mushrooms, and katsuobushi, until as finely ground as possible.\nUse and store. Make dashi broth with the powder, use it as a seasoning, or store it in an airtight jar.\nNami’s Recipe Tips\nThese tips will help you make my Homemade Dashi Powder with great results every time.\nCut tough pieces after roasting – If the large dried anchovies are too hard to cut, toast them first. They’ll become more brittle and easier to break into smaller pieces.\nDon’t skip dry roasting – Toasting removes excess moisture, making the ingredients crisp and easier to grind. It also enhances their aroma and helps the powder stay fresh longer.\nToast each ingredient separately – Each ingredient dries at a different rate, so toasting them separately prevents burning. It also lets you grind the tougher ingredients first, since kombu takes much longer to grind than katsuobushi.\nUse a small food processor – Choose a high-powered food processor with a small bowl. I use a mini 3-cup food processor. In a larger bowl, the small amount of ingredients may not reach the blades, making them difficult to grind.\nStorage Tips\nTo Store: Transfer the Homemade Dashi Powder to a clean, dry, airtight jar. Store in a cool, dry place away from direct sunlight for up to 2–3 weeks. For longer storage, refrigerate or freeze in an airtight container for up to 2–3 months to preserve its flavor and aroma.\nVariations\nA few easy swaps to suit your taste or pantry.\nMake it vegan. Skip the anchovies and katsuobushi, and use only kombu and dried shiitake mushrooms for a plant-based dashi powder.\nMake it milder. Omit the dried anchovies for a lighter seafood flavor while keeping the smoky aroma of katsuobushi. Note that removing ingredients changes the overall yield and flavor. Adjust the amount to taste.\nHow to Use Homemade Dashi Powder\nUse Homemade Dashi Powder to make dashi broth for soups and noodle dishes, or sprinkle it directly into your cooking to add umami flavor. Here are some of my favorite Japanese recipes to try.\nNote: This powder has no added salt. Taste and adjust the seasoning as needed.\nMake Homemade Dashi. For a clearer broth, place the powder in an empty disposable tea bag before simmering it in water. You can also add the powder directly to water for a stronger broth, then strain it through a fine-mesh sieve to remove any bits. This is especially helpful for delicate soups like Japanese Clear Soup (Osumashi).\nUse in Japanese Dishes.\nHomemade Miso Soup – Make a quick dashi broth for this everyday Japanese soup.\nDashimaki Tamago – Dashi gives this rolled omelette its soft, juicy texture and savory flavor.\nOkonomiyaki – Sprinkle the powder directly into the batter for extra umami.\nSoba Noodle Soup – Use the powder to make a flavorful dashi broth for this comforting noodle soup.\nFAQ\nWhat is the difference between dashi powder and a dashi packet?\nA dashi packet is a disposable mesh tea bag filled with dried dashi ingredients. You simmer it in water, then remove it like a tea bag for a clearer broth.\nDashi powder is finely ground and can be added directly to water or dishes. Homemade versions may leave some sediment, so you can strain the broth if you prefer.\nLearn more about dashi packets and with dashi powder.\nI’d love to hear how yours turned out! 💛 Please leave a star rating and comment below to share your experience. Your feedback not only supports Just One Cookbook but also helps other home cooks discover recipes they can trust.\nEmail me this recipe\nPlus, enjoy weekly doses of recipe inspiration as a bonus!\nHomemade Dashi Powder\n5 from 6 votes\nby Namiko Hirasawa Chen\nMake your own Homemade Dashi Powder with just four ingredients! Dry-roasted and finely ground, this flavorful Japanese seasoning is perfect for miso soup, noodle dishes, rolled omelettes, and more.\nSaveSaved\nRemove Ads\nPrint\nReview\nAdd Just One Cookbook to favorites\nEquipment\n3-cup food processor, or spice grinder\nPrep: 5 minutes mins\nCook: 10 minutes mins\nTotal: 15 minutes mins\nCook ModePrevent your screen from going dark\nIngredients\nUS CustomaryMetric\n1x2x3x\nServings: 1 batch (about 60 g / 30 tsp)\n1 oz kombu (dried kelp) (about one 4-inch/10-cm square)\n⅓ oz dried anchovies (iriko/niboshi) (about 4 large pieces; heads and guts removed)\n⅓ oz dried shiitake mushrooms (about 3 pieces)\n⅓ oz katsuobushi (dried bonito flakes) (about 1 cup, packed)\nInstructions\nBefore You Start\nGather all the ingredients.\nFor the dried anchovies, pinch off the heads, split open the bodies, and remove the dark innards. This helps reduce bitterness in the dashi. Measure the required weight after removing the heads and guts.\nNami's Tip: The steps below show how to toast all four ingredients first, then grind them. Once you're familiar with the process, toast the next ingredient while grinding the previous one to save time. I use the same frying pan and prep tray throughout.\nTo Toast the Ingredients\nUsing kitchen scissors, cut 1 oz kombu (dried kelp) into small pieces. Add them to a dry frying pan and toast over low heat, stirring frequently, until dry and crisp. Transfer to a prep tray to cool. Once cooled, set transfer the kombu to a food processor to make room for the next ingredient.\nUsing kitchen scissors, cut ⅓ oz dried anchovies (iriko/niboshi) into small pieces. Add them to the same dry frying pan and toast over low heat, stirring frequently, until crisp and fragrant. Transfer to the same prep tray to cool.\nUsing your hands, break ⅓ oz dried shiitake mushrooms into smaller pieces. Add them to the same dry frying pan and toast over low heat, stirring frequently, until dry, crisp, and fragrant. Transfer to the same prep tray to cool.\nAdd ⅓ oz katsuobushi (dried bonito flakes) to the same dry frying pan and toast over low heat, stirring frequently, until dry, crisp, and fragrant. Transfer to the same prep tray to cool.\nTo Grind the Ingredients\nAdd the cooled kombu to the food processor, if you haven't already. Process for about 1 minute, or until as finely ground as possible.\nNami's Tip: Kombu takes longer to grind and may not turn completely into powder. Grind it as finely as possible now, then continue processing it with the other ingredients.\nAdd the cooled dried anchovies (iriko/niboshi) to the food processor with the ground kombu. Process for about 1 minute, or until as finely ground as possible.\nAdd the cooled dried shiitake mushrooms to the food processor and process for about 30–45 seconds, or until finely ground.\nAdd the cooled katsuobushi (dried bonito flakes) and process until everything is well combined and as finely ground as possible, about 30–45 seconds.\nNami's Tip: Some kombu and anchovy pieces may remain coarse. That’s okay! Avoid overprocessing, as it can strain the food processor’s motor.\nTo Store\nTransfer the completely cooled Homemade Dashi Powder to a clean, dry, airtight jar. Store in a cool, dry place away from direct sunlight for up to 2–3 weeks. For longer storage, refrigerate or freeze in an airtight container for up to 2–3 months to preserve its flavor and aroma.\nTo Make Dashi (Japanese Soup Stock)\nUsing a Dashi Packet: Fill an empty tea bag with the desired amount of dashi powder and seal it. I recommend 1 tsp (2 g) Homemade Dashi Powder per 1 cup (240 ml) of water.\nAdd the packet to the measured water and bring to a gentle simmer. Simmer for 3–4 minutes, then remove the packet. This method produces a clearer broth with less sediment.\nUsing Dashi Powder Directly: Add 1 tsp (2g) Homemade Dashi Powder per 1 cup (240 ml) of water. Bring to a gentle simmer and cook for 3–4 minutes, skimming off any foam that rises to the surface. This makes a stronger, but cloudier, dashi broth than the packet method.\nIf using the powder directly, strain the dashi through a fine-mesh sieve to remove any remaining bits for a clearer broth.\nTo Use as a Seasoning\nSprinkle the Homemade Dashi Powder directly into miso soup, noodle dishes, rolled omelettes, and other Japanese dishes to add umami flavor. Adjust the amount to taste.\nNutrition\nServing: 1tsp, Calories: 4kcal, Carbohydrates: 1g, Protein: 1g, Fat: 0.01g, Saturated Fat: 0.01g, Monounsaturated Fat: 0.001g, Cholesterol: 1mg, Sodium: 32mg, Potassium: 34mg, Fiber: 0.3g, Sugar: 0.3g, Vitamin C: 0.01mg, Calcium: 10mg, Iron: 0.04mg\nThe nutrition facts shown are generated by an online calculator and are estimates only. Please consult a professional nutritionist for specific dietary needs.\nDid you make this recipe?\nTag @justonecookbook on Instagram so we can see your delicious creation!\nEasy Japanese Recipes for Everyday Home Cooking\nBorn and raised in Japan, I’m the founder and recipe creator behind Just One Cookbook, the largest English-language website for Japanese recipes. Being dyslexic, I’ve always placed a special emphasis on clear, visual instruction. Since 2011, I’ve tested and shared 1,200 authentic, easy-to-follow recipes with step-by-step photos to help anyone cook delicious Japanese food at home.\nMore\nWeeknight Dinners\nIri Dofu (Japanese Scrambled Tofu) 炒り豆腐\nYuzu Kosho Chicken 柚子胡椒チキン\nMore\nSubscribe to get recipes via email:\nRate This Recipe\nRecipe Ratings without Comment\nSomething went wrong. Please try again.",
+   "ingekort": false
+  },
+  {
+   "site": "www.justonecookbook.com",
+   "titel": "Kombu Dashi (Video) 昆布だし",
+   "link": "https://www.justonecookbook.com/how-to-make-kombu-dashi-vegetarian-dashi/",
+   "recept": [
+    {
+     "name": "Kombu Dashi Recipe (Vegan)",
+     "recipeYield": [
+      "1",
+      "1 batch (3⅓ cups, 800 ml)"
+     ],
+     "prepTime": "PT5M",
+     "cookTime": "PT15M",
+     "totalTime": "PT20M",
+     "recipeIngredient": [
+      "1 piece kombu (dried kelp) ((10 g; 4 x 4 inches, 10 x 10 cm per piece))",
+      "4 cups water"
+     ],
+     "recipeInstructions": [
+      {
+       "@type": "HowToStep",
+       "text": "Gather all the ingredients. Wipe 1 piece kombu (dried kelp) with a tightly wrung-out damp cloth, leaving any white powder intact. Cut a few slits to help release more flavor. Nami's Tip: The white powder is mannitol—the key source of umami. Don't wipe it off. Kombu is fairly clean these days, so wiping may not be necessary.",
+       "name": "Gather all the ingredients. Wipe 1 piece kombu (dried kelp) with a tightly wrung-out damp cloth, leaving any white powder intact. Cut a few slits to help release more flavor. Nami's Tip: The white powder is mannitol—the key source of umami. Don't wipe it off. Kombu is fairly clean these days, so wiping may not be necessary.",
+       "url": "https://www.justonecookbook.com/how-to-make-kombu-dashi-vegetarian-dashi/#wprm-recipe-59057-step-0-0",
+       "image": "https://www.justonecookbook.com/wp-content/uploads/2027/05/Kombu-Dashi-1.jpg"
+      },
+      {
+       "@type": "HowToSection",
+       "name": "Method 1: Cold Brew Kombu Dashi (Mizudashi)",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Put 4 cups water and the kombu in a large pitcher or jar. Cover and steep at room temperature for 2–3 hours in summer (4–5 hours in winter) or overnight in the refrigerator. Remove the kombu before using.Nami's Tip: Leaving the kombu in too long makes the dashi slimy and bitter. Save the spent kombu and see below for how to use it in other recipes.",
+         "name": "Put 4 cups water and the kombu in a large pitcher or jar. Cover and steep at room temperature for 2–3 hours in summer (4–5 hours in winter) or overnight in the refrigerator. Remove the kombu before using.Nami's Tip: Leaving the kombu in too long makes the dashi slimy and bitter. Save the spent kombu and see below for how to use it in other recipes.",
+         "url": "https://www.justonecookbook.com/how-to-make-kombu-dashi-vegetarian-dashi/#wprm-recipe-59057-step-1-0",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/05/Kombu-Dashi-2.jpg"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "Method 2: Stovetop Kombu Dashi (Nidashi)",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Put 4 cups water and the kombu in a pot. Steep at room temperature for at least 30 minutes before heating.Heat over medium-low and slowly bring it to a bare simmer, giving the kombu time to release its full flavor, about 10 minutes.",
+         "name": "Put 4 cups water and the kombu in a pot. Steep at room temperature for at least 30 minutes before heating.Heat over medium-low and slowly bring it to a bare simmer, giving the kombu time to release its full flavor, about 10 minutes.",
+         "url": "https://www.justonecookbook.com/how-to-make-kombu-dashi-vegetarian-dashi/#wprm-recipe-59057-step-2-0",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/05/Kombu-Dashi-3.jpg"
+        },
+        {
+         "@type": "HowToStep",
+         "text": "Meanwhile, skim off the scum and foam with a fine-mesh skimmer. Just before the dashi reaches a bare simmer, remove the kombu. Nami's Tip: Leaving the kombu in too long makes the dashi slimy and bitter. Save the spent kombu and see below for how to use it in other recipes.",
+         "name": "Meanwhile, skim off the scum and foam with a fine-mesh skimmer. Just before the dashi reaches a bare simmer, remove the kombu. Nami's Tip: Leaving the kombu in too long makes the dashi slimy and bitter. Save the spent kombu and see below for how to use it in other recipes.",
+         "url": "https://www.justonecookbook.com/how-to-make-kombu-dashi-vegetarian-dashi/#wprm-recipe-59057-step-2-1",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/05/Kombu-Dashi-4.jpg"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "To Store",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Store the dashi in an airtight container and refrigerate for up to 4–5 days, or freeze for up to 2 weeks. Use it sooner for the best flavor.",
+         "name": "Store the dashi in an airtight container and refrigerate for up to 4–5 days, or freeze for up to 2 weeks. Use it sooner for the best flavor.",
+         "url": "https://www.justonecookbook.com/how-to-make-kombu-dashi-vegetarian-dashi/#wprm-recipe-59057-step-3-0"
+        }
+       ]
+      },
+      {
+       "@type": "HowToSection",
+       "name": "To Use the Spent Kombu",
+       "itemListElement": [
+        {
+         "@type": "HowToStep",
+         "text": "Keep the spent kombu in an airtight container and refrigerate for up to a week, or freeze for up to a month. Use it to make Simmered Kombu (Kombu Tsukudani) or Homemade Furikake (Rice Seasoning).",
+         "name": "Keep the spent kombu in an airtight container and refrigerate for up to a week, or freeze for up to a month. Use it to make Simmered Kombu (Kombu Tsukudani) or Homemade Furikake (Rice Seasoning).",
+         "url": "https://www.justonecookbook.com/how-to-make-kombu-dashi-vegetarian-dashi/#wprm-recipe-59057-step-4-0",
+         "image": "https://www.justonecookbook.com/wp-content/uploads/2027/05/Kombu-Dashi-5.jpg"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tekst": "Kombu Dashi (Video) 昆布だし • Just One Cookbook\nUse of this website is subject to mandatory arbitration and other terms and conditions, select this link to read those agreements.\nSkip to content\nSubscribe to the newsletter\nLog in\nGo ad-free\nLog in\nGo ad-free\nSearch\nHome » Recipes » Soups & Stocks\nKombu Dashi (Video) 昆布だし\n20 minutes mins\nBy Namiko Hirasawa Chen\nPublished Jun 3, 2026\n(223)\n123 comments\nKombu Dashi is the easiest dashi to make, and if you’re new to Japanese cooking, it’s the best place to start. All you need is kombu kelp and water to make an umami-rich stock that’s the foundation of Japanese home cooking. Plant-based and vegan-friendly, I’ll walk you through two simple methods to get you started.\nJump to Recipe\nEmail Recipe\nThis post may contain affiliate links. Please read my disclosure policy.\nRecipe Highlights\nDashi is the soup stock at the heart of Japanese cooking, and it’s what gives Japanese dishes their distinctive depth of flavor. I usually reach for my homemade Kombu Dashi (昆布だし) when making soups, simmered dishes, and hot pots.\nWhen I’m meal prepping, I’ll start a batch of cold-brew kombu dashi the night before. On busy weeknights, a quick stovetop simmer makes dashi ready in minutes.\nHere’s why I keep coming back to this recipe:\nThe easiest dashi to make from scratch, with just two ingredients\nNaturally vegan—no animal products\nMake it two ways: a hands-off cold brew method or a quick stovetop simmer\nTo learn more about Japanese soup stocks, read my in-depth guide: What is Dashi and How to Make It. Looking for other plant-based dashi recipes? Try my Vegan Dashi and Shiitake Dashi recipes next.\nWhat is Kombu Dashi?\nKombu dashi (昆布だし) is a clear Japanese soup stock made by steeping kombu (dried kelp) in water.\nThis dashi is naturally vegan since it relies entirely on dried kelp. Kombu is rich in glutamic acid, the amino acid behind umami, which gives the broth its deep, savory flavor.\nOther common Japanese soup stocks include Katsuo Dashi and Awase Dashi, a mix of both kombu and katsuobushi (dried bonito flakes).\nIngredients for Kombu Dashi\nKombu (dried kelp)\nWater\nFind the printable recipe with measurements below.\nJump to Recipe\nHow to Make Kombu Dashi\nPrep the kombu. Wipe the kombu with a tightly wrung-out damp cloth, leaving any white powder intact. Cut slits in the kombu to help release more flavor.\nMethod one: Cold-brew Kombu Dashi (Mizudashi). Add the kombu and water to a large jar or pitcher. Steep covered at room temperature for 2 to 3 hours in summer, 4 to 5 hours in winter, or overnight in the refrigerator. Remove the kombu before using.\nMethod two: Stovetop Kombu Dashi (Nidashi). Add the kombu and water to a pot and steep for at least 30 minutes. Heat over medium-low, skimming any scum with a fine-mesh skimmer, until barely simmering, about 10 minutes. Remove the kombu just before it simmers and turn off the heat.\nUse or store. Use the dashi right away, or refrigerate it in an airtight container for later.\nNami’s Recipe Tips\nKeep these tips in mind for the best results every time.\nDon’t wash off the white powder – That’s mannitol, the key source of kombu’s umami. Wipe away any dirt with a tightly wrung-out damp cloth—never rinse under water.\nSoak first for extra depth – For extra depth of flavor, soak the kombu in cold water for 3 hours or up to half a day before cooking on the stovetop.\nScore the kombu – Cut a few small slits along the sides of the kombu before steeping to help the umami compounds escape into the water.\nKeep the heat low – Bring the pot to a simmer slowly over medium-low heat, giving the kombu time to release its full flavor.\nRemove the kombu before simmering – Pull the kombu out of the pot right before it simmers. Don’t let it boil—it makes your dashi slimy and bitter.\nSave your cooked kombu – Refrigerate for up to a week, or freeze in an airtight container for up to a month to make Kombu Tsukudani (Simmered Kombu) and Furikake (Japanese Rice Seasoning).\nVariations\nHere are a few easy ways to make this recipe your own.\nAdd dried mushrooms. Add a few dried shiitake mushrooms to the bottle or pot for a fuller, earthier flavor. Known as Vegan Dashi or shojin dashi, this stock is a staple of shojin ryori, the traditional vegetarian cuisine of Japanese Buddhist temples.\nStronger stock. Double the amount of kombu for noodle soups and hot pots, where a more prominent dashi flavor is required.\nExperiment with kombu. Different varieties of kombu bring subtle differences in flavor and aroma to the broth. Use my kombu guide to learn about each type and find your favorite.\nHow to Use Kombu Dashi\nOnce your stock is ready, try these recipes:\nVegan Miso Soup – A simple miso soup with silken tofu and wakame seaweed, ready in 20 minutes.\nKenchinjiru – A warming vegetable soup with plenty of vegetables and tofu, rooted in Zen Buddhist temple cuisine.\nYaki Onigiri Chazuke – A crunchy grilled rice ball in a comforting kombu dashi broth.\nDashimaki Tamago – A silky, savory rolled omelette made with kombu dashi whisked into beaten eggs.\nStorage and Reheating Tips\nTo store: Transfer the cooled dashi to an airtight container or bottle. Refrigerate for up to 4 to 5 days, or freeze for up to 2 weeks. Use it sooner for the best flavor.\nTo reheat: Warm gently in a saucepan over medium-low heat until just steaming. Avoid boiling, which dulls the flavor.\nFAQ\nIs kombu dashi the same as dashi?\nKombu dashi is one of the Japanese soup stocks. Made with only kombu and water, kombu dashi is naturally vegan and differs from Awase Dashi, the common Japanese dashi. Awase dashi combines kombu with dried bonito flakes (katsuobushi).\nWhy is my kombu dashi slimy and bitter?\nWhen the kombu is heated past a simmer or left in water too long, it becomes bitter with a slimy texture. Pull the kombu out right before the water reaches a bare simmer on the stove to keep the broth clean and clear. When using the cold-brew method, take out the kombu after 2 to 3 hours in summer, and 4 to 5 hours in winter.\nWhat’s the difference between kombu dashi and vegan dashi?\nKombu dashi uses only kombu, for a lighter flavor and clearer soup. Vegan dashi combines kombu with dried shiitake mushrooms for a deeper, earthier flavor ideal for heartier soups and stews.\nI’d love to hear how yours turned out! 💛 Please leave a star rating and comment below to share your experience. Your feedback not only supports Just One Cookbook but also helps other home cooks discover recipes they can trust.\nEmail me this recipe\nPlus, enjoy weekly doses of recipe inspiration as a bonus!\nKombu Dashi Recipe (Vegan)\n4.41 from 223 votes\nby Namiko Hirasawa Chen\nLearn how to make Kombu Dashi—a vegan-friendly Japanese soup stock—to enhance your Japanese dishes with umami flavor. It's the easiest dashi that you can make!\nSaveSaved\nRemove Ads\nPrint\nReview\nAdd Just One Cookbook to favorites\nPrep: 5 minutes mins\nCook: 15 minutes mins\nTotal: 20 minutes mins\nCook ModePrevent your screen from going dark\nIngredients\nUS CustomaryMetric\n1x2x3x\nServings: 1 batch (3⅓ cups, 800 ml)\n1 piece kombu (dried kelp) (10 g; 4 x 4 inches, 10 x 10 cm per piece)\n4 cups water\nInstructions\nGather all the ingredients.\nWipe 1 piece kombu (dried kelp) with a tightly wrung-out damp cloth, leaving any white powder intact. Cut a few slits to help release more flavor.\nNami's Tip: The white powder is mannitol—the key source of umami. Don't wipe it off. Kombu is fairly clean these days, so wiping may not be necessary.\nMethod 1: Cold Brew Kombu Dashi (Mizudashi)\nPut 4 cups water and the kombu in a large pitcher or jar. Cover and steep at room temperature for 2–3 hours in summer (4–5 hours in winter) or overnight in the refrigerator. Remove the kombu before using.\nNami's Tip: Leaving the kombu in too long makes the dashi slimy and bitter. Save the spent kombu and see below for how to use it in other recipes.\nMethod 2: Stovetop Kombu Dashi (Nidashi)\nPut 4 cups water and the kombu in a pot. Steep at room temperature for at least 30 minutes before heating.\nHeat over medium-low and slowly bring it to a bare simmer, giving the kombu time to release its full flavor, about 10 minutes.\nMeanwhile, skim off the scum and foam with a fine-mesh skimmer. Just before the dashi reaches a bare simmer, remove the kombu.\nNami's Tip: Leaving the kombu in too long makes the dashi slimy and bitter. Save the spent kombu and see below for how to use it in other recipes.\nTo Store\nStore the dashi in an airtight container and refrigerate for up to 4–5 days, or freeze for up to 2 weeks. Use it sooner for the best flavor.\nTo Use the Spent Kombu\nKeep the spent kombu in an airtight container and refrigerate for up to a week, or freeze for up to a month. Use it to make Simmered Kombu (Kombu Tsukudani) or Homemade Furikake (Rice Seasoning).\nNutrition\nServing: 1batch, Calories: 2kcal, Carbohydrates: 1g, Sodium: 39mg, Potassium: 32mg, Fiber: 1g, Sugar: 1g, Calcium: 138mg, Iron: 1mg\nThe nutrition facts shown are generated by an online calculator and are estimates only. Please consult a professional nutritionist for specific dietary needs.\nDid you make this recipe?\nTag @justonecookbook on Instagram so we can see your delicious creation!\nEditor’s Note: This post was originally published on February 12, 2013, updated with new images in April 2019, and republished with more helpful content on June 3, 2026.\nEasy Japanese Recipes for Everyday Home Cooking\nBorn and raised in Japan, I’m the founder and recipe creator behind Just One Cookbook, the largest English-language website for Japanese recipes. Being dyslexic, I’ve always placed a special emphasis on clear, visual instruction. Since 2011, I’ve tested and shared 1,200 authentic, easy-to-follow recipes with step-by-step photos to help anyone cook delicious Japanese food at home.\nMore\nWeeknight Dinners\nIri Dofu (Japanese Scrambled Tofu) 炒り豆腐\nYuzu Kosho Chicken 柚子胡椒チキン\nMore\nSubscribe to get recipes via email:\nRate This Recipe\nRecipe Ratings without Comment\nSomething went wrong. Please try again.",
+   "ingekort": false
+  }
+ ],
+ "verslag": [
+  "pisangsusu.com: 0 gevonden",
+  "www.justonecookbook.com: 10 gevonden",
+  "ook: https://www.justonecookbook.com/tamagoyaki-japanese-rolled-omelette/",
+  "ook: https://www.justonecookbook.com/homemade-shiro-dashi/",
+  "ook: https://www.justonecookbook.com/best-dashi-packets-to-buy-in-japan/",
+  "ook: https://www.justonecookbook.com/dashi-the-star-ingredient/",
+  "ook: https://www.justonecookbook.com/how-to-make-dashi-jiru/",
+  "ook: https://www.justonecookbook.com/dashi-packet/"
+ ]
+}
