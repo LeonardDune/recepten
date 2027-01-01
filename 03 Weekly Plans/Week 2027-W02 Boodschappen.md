@@ -7,7 +7,7 @@ app: weekmenu
 # Boodschappen Week 2 (11 jan t/m 17 jan)
 
 *Weekplan: [[Week 2027-W02]]*  
-*Recepten: [[Maccheroni met Pangrattato]], [[Tagliolini met saffraan, citroen en boter]], [[Farrotto met shiitake, asperges en gepocheerd ei]], [[Vegetarische moussaka met zwarte linzen]], [[Bandh Gobhi Keema - Indiase Kool met Gehakt]], [[Pita met pruikzwam, tzatziki en feta]], [[Tacopasta met gehakt uit één pan]]*
+*Recepten: [[Maccheroni met Pangrattato]], [[Tagliolini met saffraan, citroen en boter]], [[Farrotto met shiitake, asperges en gepocheerd ei]], [[Vegetarische moussaka met zwarte linzen]], [[Bandh Gobhi Keema - Indiase Kool met Gehakt]], [[Pita met pruikzwam, tzatziki en feta]], [[Tacopasta met gehakt uit één pan]], [[Aardbeien Chiffon Shortcake, Geperfectioneerd]]*
 
 *Hoeveelheden voor 3 personen.*
 
@@ -16,6 +16,7 @@ app: weekmenu
 **Groente, fruit en kruiden**
 
 - [ ] [[aardappel]] (¾)
+- [ ] [[aardbei]] (225 g)
 - [ ] [[asperge]] (¾ bosje)
 - [ ] [[aubergine]] (½)
 - [ ] [[avocado]]
@@ -52,15 +53,16 @@ app: weekmenu
 
 **Zuivel en eieren**
 
-- [ ] [[ei]] (3½)
+- [ ] [[ei]] (4¾)
 - [ ] [[feta]] (150 g)
 - [ ] [[griekse yoghurt]] (1½ el)
 - [ ] [[gruyère]] (55 g)
 - [ ] [[halfvolle melk]] (240 ml)
 - [ ] [[mexicaanse kaas]] (190 g)
 - [ ] [[room]] (190 ml)
+- [ ] [[slagroom]] (140 ml)
 - [ ] [[volle melk]] (375 ml)
-- [ ] [[zure room]]
+- [ ] [[zure room]] (11¼ g)
 
 **Pasta, granen, bakken**
 
@@ -89,6 +91,7 @@ app: weekmenu
 
 **Specerijen**
 
+- [ ] [[bakpoeder]] (½ tl)
 - [ ] [[chilipoeder]] (¾ el)
 - [ ] [[chilivlokken]]
 - [ ] [[garam masala]] (¾ tl)
@@ -99,11 +102,12 @@ app: weekmenu
 - [ ] [[nootmuskaat]] (1/5 tl)
 - [ ] [[paprikapoeder]] (¾ tl)
 - [ ] [[saffraan]] (¾ zakje)
+- [ ] [[vanille-extract]] (5 ml)
 
 **Nog in huis?**
 
 - [ ] [[azijn]], gekocht in week 51
-- [ ] [[bloem]] (60 g), gekocht in week 51
+- [ ] [[bloem]] (115 g), gekocht in week 51
 - [ ] [[boter]] (110 g + 1½ el), gekocht in week 51
 - [ ] [[djinten]] (3 tl), gekocht in week 51
 - [ ] [[gerookte paprikapoeder]] (¾ tl), gekocht in week 51
@@ -116,5 +120,7 @@ app: weekmenu
 - [ ] [[oregano]] (1¾ tl), gekocht in week 53
 - [ ] [[parmezaanse kaas]] (190 g), gekocht in week 51
 - [ ] [[peper]]
-- [ ] [[suiker]] (3 g)
-- [ ] [[zout]] (1/8 tl + 5¼ g)
+- [ ] [[poedersuiker]] (7½ g), gekocht in week 51
+- [ ] [[suiker]] (65 g)
+- [ ] [[zonnebloemolie]] (20 g)
+- [ ] [[zout]] (¼ tl + 5¼ g)
