@@ -13,8 +13,8 @@ servings: 4
 time_prep: 15
 time_cook: 20
 time_total: 35
-rating:
-tried: false
+rating: 3
+tried: true
 tags:
   - recipe
   - cuisine/indonesisch
