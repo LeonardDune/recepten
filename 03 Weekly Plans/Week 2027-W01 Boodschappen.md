@@ -16,6 +16,7 @@ app: weekmenu
 **Zelf toegevoegd**
 
 - [ ] brinta
+- [ ] earl grey
 
 **Groente, fruit en kruiden**
 
