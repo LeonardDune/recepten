@@ -9,6 +9,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | bloemtortilla | Picnic | Tortillawraps volkoren medium | 8 stuks | s1004843 | voorgesteld |
 | boter | Picnic | Ongezouten roomboter | 125 gram | s1155677 | voorgesteld |
 | bouillon | Picnic | Kippenbouillon | 12 blokjes | s1016967 | voorgesteld |
+| brinta | Picnic | Picnic 7 granen volkoren ontbijt | 500 gram | s1163295 | zelf gekozen |
 | bruine bonen | Picnic | Bruine bonen | 370 gram | s1002376 | zelf gekozen |
 | cannellinibonen | Picnic | Cannellinibonen | 200 gram | s1010166 | voorgesteld |
 | cheddar | Picnic | Cheddar | 8 plakjes | s1010932 | voorgesteld |
