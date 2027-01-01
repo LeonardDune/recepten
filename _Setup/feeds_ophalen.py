@@ -232,6 +232,8 @@ def main():
         if f.name == "overzicht.json":
             continue
         oud = json.loads(f.read_text("utf-8"))
+        if oud["soort"] == "basis":  # van basis_ophalen.py
+            continue
         if oud["soort"] == "app":  # gekozen in de weekmenu-app; de voorlopige notitie staat al in de vault
             continue
         if sleutel(oud["link"]) in klaar:

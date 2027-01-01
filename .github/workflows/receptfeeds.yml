@@ -13,6 +13,7 @@ on:
     paths:
       - .github/workflows/receptfeeds.yml
       - _Setup/feeds_ophalen.py
+      - _Setup/basis_ophalen.py
 
 permissions:
   contents: write
@@ -23,7 +24,7 @@ concurrency:
 jobs:
   ophalen:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,7 +32,10 @@ jobs:
       - run: python3 _Setup/feeds_ophalen.py
         env:
           MAX_KLASSIEK: ${{ inputs.klassiekers }}
+      - run: python3 _Setup/basis_ophalen.py
+        if: always()
       - name: Opslaan
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
