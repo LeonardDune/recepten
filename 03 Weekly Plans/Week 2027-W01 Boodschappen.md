@@ -88,7 +88,6 @@ app: weekmenu
 - [ ] [[sriracha]]
 - [ ] [[tomatenblokjes]] (1½ blikken)
 - [ ] [[tomatenpuree]] (1 el)
-- [ ] [[tomatensaus]]
 - [ ] [[vissaus]] (3 tl + 25 g)
 - [ ] [[zwarte bonen]] (200 g)
 
