@@ -20,7 +20,6 @@ app: weekmenu
 - [ ] [[basilicum]] (4½ el)
 - [ ] [[champignon]] (375 g)
 - [ ] [[chilipeper]]
-- [ ] [[chinese kool]] (¼)
 - [ ] [[citroen]]
 - [ ] [[gember]] (¼ el)
 - [ ] [[jalapeño]] (1)
@@ -101,6 +100,7 @@ app: weekmenu
 
 - [ ] [[bloem]] (3¾ el + 300 g), gekocht in week 51
 - [ ] [[boter]] (120 g), gekocht in week 51
+- [ ] [[chinese kool]] (¼), moet op
 - [ ] [[djinten]] (½ tl), gekocht in week 51
 - [ ] [[javaanse suiker]] (¾ tl), gekocht in week 51
 - [ ] [[laos]] (¾ tl), gekocht in week 51
