@@ -34,6 +34,6 @@ Voor grote stukken, zoals rosbief of een rollade.
 
 ## Rusten
 
-Leg het vlees onder folie op een warm bord. Biefstuk net zo lang als hij gebakken is, een groot stuk ongeveer 15 minuten. Het gaart dan nog na en verliest minder sap bij het snijden.
+Leg het vlees onder folie op een warm bord. Biefstuk net zo lang als hij gebakken is, een groot stuk ongeveer 15 minuten. Het gaart dan nog na, dus haal het iets eerder uit de pan of de oven. Of het ook minder sap verliest, daarover verschillen de proeven: zie [[Waarom vlees droog of mals wordt]].
 
 Zeker weten of het gaar is: zie [[Kerntemperaturen]].
