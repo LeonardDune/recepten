@@ -5,7 +5,6 @@
   "dagen": {}
  },
  "eigen:dagen": {
-  "0": "keuken:chinese",
   "2": "vis",
   "3": "vega",
   "4": "keuken:italian"
@@ -20,6 +19,19 @@
  "eigen:niet": [
   "groep:schaal- en schelpdieren"
  ],
+ "eigen:zin": {
+  "indonesian": 3,
+  "asian": 4,
+  "italian": 5,
+  "mediterranean": 3,
+  "american": 2,
+  "spanish": 4,
+  "indian": 3,
+  "mexican": 4,
+  "moroccan": 2,
+  "chinese": 5,
+  "thai": 4
+ },
  "shop:eigenblifalee": {
   "naam": "Plus Moerkapelle",
   "soort": "lijst",

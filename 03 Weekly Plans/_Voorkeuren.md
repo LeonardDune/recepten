@@ -13,17 +13,19 @@ Geef per keuken aan hoe vaak je die per maand wilt eten (0 = nooit, 1 = zelden, 
 
 | Keuken          | Voorkeur (0–5) | Notities                        |
 |-----------------|----------------|---------------------------------|
-| indonesisch     | 5              | Favoriet, gerust 2× per week    |
+| indonesisch     | 3              | Favoriet, gerust 2× per week    |
 | aziatisch       | 4              |                                 |
-| italiaans       | 3              |                                 |
+| italiaans       | 5              |                                 |
 | mediterraan     | 3              |                                 |
 | internationaal  | 2              |                                 |
 | amerikaans      | 2              |                                 |
 | spaans          | 4              |                                 |
-| indiaas         | 2              |                                 |
+| indiaas         | 3              |                                 |
 | mexicaans       | 4              |                                 |
-| marokkaans      | 4              |                                 |
+| marokkaans      | 2              |                                 |
 | overig          | 1              |                                 |
+| chinees         | 5              |                                 |
+| thaïs           | 4              |                                 |
 
 ### Afwisseling
 
