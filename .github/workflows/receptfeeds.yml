@@ -14,6 +14,7 @@ on:
       - .github/workflows/receptfeeds.yml
       - _Setup/feeds_ophalen.py
       - _Setup/basis_ophalen.py
+      - _Setup/Receptfeeds.md
 
 permissions:
   contents: write
