@@ -57,7 +57,7 @@ app: weekmenu
 
 **Zuivel en eieren**
 
-- [ ] [[ei]] (4¾)
+- [x] [[ei]] (4¾)
 - [x] [[feta]] (150 g)
 - [x] [[griekse yoghurt]] (1½ el)
 - [x] [[gruyère]] (55 g)

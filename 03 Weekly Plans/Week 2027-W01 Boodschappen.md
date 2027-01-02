@@ -57,7 +57,7 @@ app: weekmenu
 
 - [x] [[burrata]] (1½)
 - [x] [[cheddar]] (360 ml)
-- [ ] [[ei]] (5½)
+- [x] [[ei]] (5½)
 - [ ] [[melk]] (130 ml)
 - [x] [[mozzarella]] (720 ml)
 - [x] [[slagroom]] (115 ml)
