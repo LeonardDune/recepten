@@ -52,8 +52,8 @@ app: weekmenu
 
 **Vlees en vis**
 
-- [ ] [[gehakt]] (375 g)
-- [ ] [[rundergehakt]] (340 g)
+- [x] [[gehakt]] (375 g)
+- [x] [[rundergehakt]] (340 g)
 
 **Zuivel en eieren**
 

@@ -47,11 +47,11 @@ app: weekmenu
 
 **Vlees en vis**
 
-- [ ] [[biefstuk]] (285 g)
+- [x] [[biefstuk]] (285 g)
 - [x] [[garnalen]] (150 g)
-- [ ] [[gehakt]] (75 g)
-- [ ] [[kipfilet]] (3)
-- [ ] [[rundergehakt]] (225 g)
+- [x] [[gehakt]] (75 g)
+- [x] [[kipfilet]] (3)
+- [x] [[rundergehakt]] (225 g)
 
 **Zuivel en eieren**
 

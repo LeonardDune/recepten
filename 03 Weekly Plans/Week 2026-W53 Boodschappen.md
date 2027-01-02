@@ -40,7 +40,7 @@ app: weekmenu
 
 - [x] [[kipfilet]] (1½)
 - [x] [[rookspek]] (75 g)
-- [ ] [[vlees]] (225 g)
+- [x] [[vlees]] (225 g)
 
 **Zuivel en eieren**
 
