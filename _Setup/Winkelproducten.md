@@ -4,7 +4,10 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 
 | Ingrediënt | Winkel | Product | Maat | Nummer | Keuze |
 |---|---|---|---|---|---|
+| aardbei | Picnic | Hollandse aardbeien | 400 gram | s1012386 | voorgesteld |
 | appelciderazijn | Picnic | Appelazijn | 750 ml | s1144720 | voorgesteld |
+| asperge | Picnic | Groene aspergetips | 100 gram | s1071337 | zelf gekozen |
+| aubergine | Picnic | Bio aubergine | 1 stuk | s1014160 | voorgesteld |
 | avocado | Picnic | Avocado eetrijp | 2 stuks | s1010706 | voorgesteld |
 | bakpoeder | Picnic | Bakpoeder | 5 x 16 gram | s1004466 | voorgesteld |
 | basilicum | Picnic | Basilicum | 15 gram | s1000051 | voorgesteld |
@@ -66,6 +69,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | lente-ui | Picnic | Bosui | 1 bosje | s1059821 | voorgesteld |
 | limoen | Picnic | Bio limoen | 1 stuk | s1188251 | voorgesteld |
 | maanzaad | Picnic | Maanzaad | 54 gram | s1002216 | voorgesteld |
+| maïs | Picnic | Crispy maïs | 300 gram | s1001956 | voorgesteld |
 | maïstortilla | Picnic | Maïstortillawraps medium | 8 stuks | s1066419 | zelf gekozen |
 | marsala | Picnic | Kipfilet halal | 100 gram | s1184140 | voorgesteld |
 | mayonaise | Picnic | Zaanse mayonaise | 750 ml | s1008236 | zelf gekozen |
@@ -94,6 +98,7 @@ Bijgehouden door de weekmenu-app. Klopt een product niet, haal de regel dan weg:
 | runderbouillon | Picnic | Bio runderbouillon | 400 ml | s1014843 | zelf gekozen |
 | rundergehakt | Picnic | Rundergehakt | 300 gram | s1160788 | voorgesteld |
 | saffraan | Picnic | Saffraan | 0.05 gram | s1007147 | voorgesteld |
+| salie | Picnic | Salie | 15 gram | s1015519 | voorgesteld |
 | sambal oelek | Picnic | Sambal badjak | 200 gram | s1018238 | voorgesteld |
 | santen | Picnic | Kokoscrème | 3 zakjes | s1139378 | voorgesteld |
 | sereh | Picnic | Citroengras | 50 gram | s1015654 | zelf gekozen |
