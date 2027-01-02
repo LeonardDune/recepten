@@ -24,17 +24,17 @@ app: weekmenu
 - [ ] [[asperge]] (¾ bosje)
 - [ ] [[aubergine]] (½)
 - [x] [[avocado]]
-- [ ] [[basilicum]]
+- [x] [[basilicum]]
 - [x] [[citroen]] (2)
 - [x] [[courgette]] (½)
 - [ ] [[fusilli]] (170 g)
 - [ ] [[gember]] (2¼)
 - [ ] [[groene kool]] (½)
 - [ ] [[groene peper]] (¾ blik)
-- [ ] [[ijsbergsla]] (1/5)
+- [x] [[ijsbergsla]] (1/5)
 - [ ] [[jalapeño]] (¾)
 - [ ] [[knoflook]] (5½ tenen + ¾ el)
-- [ ] [[komkommer]] (½)
+- [x] [[komkommer]] (½)
 - [ ] [[koriander]] (½ bosje)
 - [ ] [[lente-ui]]
 - [ ] [[limoen]] (1)

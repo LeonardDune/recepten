@@ -24,14 +24,14 @@ app: weekmenu
 **Groente, fruit en kruiden**
 
 - [x] [[avocado]] (½)
-- [ ] [[banaan]] (4)
-- [ ] [[basilicum]] (4½ el)
+- [x] [[banaan]] (4)
+- [x] [[basilicum]] (4½ el)
 - [x] [[champignon]] (375 g)
 - [ ] [[chilipeper]]
 - [x] [[citroen]]
 - [ ] [[gember]] (¼ el)
 - [ ] [[jalapeño]] (1)
-- [ ] [[kerstomaatjes]] (7½)
+- [x] [[kerstomaatjes]] (7½)
 - [ ] [[knoflook]] (9¼ tenen)
 - [ ] [[kool]] (565 g)
 - [ ] [[koriander]] (1¼ el)
