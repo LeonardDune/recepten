@@ -20,9 +20,9 @@ app: weekmenu
 **Groente, fruit en kruiden**
 
 - [ ] [[aardappel]] (¾)
-- [ ] [[aardbei]] (225 g)
-- [ ] [[asperge]] (¾ bosje)
-- [ ] [[aubergine]] (½)
+- [x] [[aardbei]] (225 g)
+- [x] [[asperge]] (¾ bosje)
+- [x] [[aubergine]] (½)
 - [x] [[avocado]]
 - [x] [[basilicum]]
 - [x] [[citroen]] (2)
@@ -38,14 +38,14 @@ app: weekmenu
 - [x] [[koriander]] (½ bosje)
 - [x] [[lente-ui]]
 - [x] [[limoen]] (1)
-- [ ] [[maïs]] (120 g)
+- [x] [[maïs]] (120 g)
 - [x] [[munt]]
 - [x] [[peterselie]] (¾)
 - [x] [[pruikzwam]] (300 g)
 - [x] [[rode peper]] (1½)
 - [x] [[rode ui]] (¾)
 - [x] [[rucola]] (75 g)
-- [ ] [[salie]] (1½ el)
+- [x] [[salie]] (1½ el)
 - [x] [[shiitake]] (375 g)
 - [x] [[tomaat]] (3)
 - [ ] [[ui]] (2½)
