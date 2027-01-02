@@ -40,7 +40,7 @@ app: weekmenu
 - [x] [[mandarijn]]
 - [x] [[peterselie]]
 - [x] [[sereh]] (¾)
-- [ ] [[sjalot]] (1½)
+- [x] [[sjalot]] (1½)
 - [x] [[sla]]
 - [ ] [[ui]] (4½ el + ¾)
 - [x] [[wortel]] (½)

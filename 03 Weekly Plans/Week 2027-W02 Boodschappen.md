@@ -65,7 +65,7 @@ app: weekmenu
 - [x] [[mexicaanse kaas]] (190 g)
 - [x] [[room]] (190 ml)
 - [x] [[slagroom]] (140 ml)
-- [ ] [[volle melk]] (375 ml)
+- [x] [[volle melk]] (375 ml)
 - [x] [[zure room]] (11¼ g)
 
 **Pasta, granen, bakken**
