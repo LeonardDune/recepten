@@ -17,7 +17,7 @@ app: weekmenu
 
 - [x] brinta
 - [x] curry ketchup
-- [ ] earl grey
+- [x] earl grey
 - [x] ontbijtkoek
 - [x] theezakjes gemengd
 
