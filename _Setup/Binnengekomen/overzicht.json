@@ -1,5 +1,5 @@
 {
- "opgehaald": "2027-01-01T22:47+00:00",
+ "opgehaald": "2027-01-02T12:19+00:00",
  "bestanden": [
   "authentic-spanish-tortilla-de-patatas-potato-omelette.json",
   "caribbean-banana-nut-bread.json",
@@ -11,11 +11,5 @@
   "weekly-dinner-ideas-10.json",
   "yassa-chickenpoulet-au-yassa.json"
  ],
- "niet_bereikbaar": [
-  {
-   "site": "Eat with Afia",
-   "link": "https://eatwithafia.com/feed/",
-   "fout": "geen items in de feed"
-  }
- ]
+ "niet_bereikbaar": []
 }
