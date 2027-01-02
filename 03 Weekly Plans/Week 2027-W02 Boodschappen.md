@@ -39,15 +39,15 @@ app: weekmenu
 - [x] [[lente-ui]]
 - [x] [[limoen]] (1)
 - [ ] [[maïs]] (120 g)
-- [ ] [[munt]]
-- [ ] [[peterselie]] (¾)
+- [x] [[munt]]
+- [x] [[peterselie]] (¾)
 - [x] [[pruikzwam]] (300 g)
-- [ ] [[rode peper]] (1½)
-- [ ] [[rode ui]] (¾)
-- [ ] [[rucola]] (75 g)
+- [x] [[rode peper]] (1½)
+- [x] [[rode ui]] (¾)
+- [x] [[rucola]] (75 g)
 - [ ] [[salie]] (1½ el)
 - [x] [[shiitake]] (375 g)
-- [ ] [[tomaat]] (3)
+- [x] [[tomaat]] (3)
 - [ ] [[ui]] (2½)
 
 **Vlees en vis**

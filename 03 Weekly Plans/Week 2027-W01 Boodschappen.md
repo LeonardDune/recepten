@@ -38,12 +38,12 @@ app: weekmenu
 - [x] [[lente-ui]] (4¾)
 - [x] [[limoen]] (½)
 - [x] [[mandarijn]]
-- [ ] [[peterselie]]
+- [x] [[peterselie]]
 - [x] [[sereh]] (¾)
 - [ ] [[sjalot]] (1½)
-- [ ] [[sla]]
+- [x] [[sla]]
 - [ ] [[ui]] (4½ el + ¾)
-- [ ] [[wortel]] (½)
+- [x] [[wortel]] (½)
 
 **Vlees en vis**
 
