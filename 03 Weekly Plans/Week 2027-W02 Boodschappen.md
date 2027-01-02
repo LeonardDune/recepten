@@ -35,9 +35,9 @@ app: weekmenu
 - [ ] [[jalapeño]] (¾)
 - [ ] [[knoflook]] (5½ tenen + ¾ el)
 - [x] [[komkommer]] (½)
-- [ ] [[koriander]] (½ bosje)
-- [ ] [[lente-ui]]
-- [ ] [[limoen]] (1)
+- [x] [[koriander]] (½ bosje)
+- [x] [[lente-ui]]
+- [x] [[limoen]] (1)
 - [ ] [[maïs]] (120 g)
 - [ ] [[munt]]
 - [ ] [[peterselie]] (¾)

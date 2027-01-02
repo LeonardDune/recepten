@@ -34,10 +34,10 @@ app: weekmenu
 - [x] [[kerstomaatjes]] (7½)
 - [ ] [[knoflook]] (9¼ tenen)
 - [ ] [[kool]] (565 g)
-- [ ] [[koriander]] (1¼ el)
-- [ ] [[lente-ui]] (4¾)
-- [ ] [[limoen]] (½)
-- [ ] [[mandarijn]]
+- [x] [[koriander]] (1¼ el)
+- [x] [[lente-ui]] (4¾)
+- [x] [[limoen]] (½)
+- [x] [[mandarijn]]
 - [ ] [[peterselie]]
 - [x] [[sereh]] (¾)
 - [ ] [[sjalot]] (1½)
