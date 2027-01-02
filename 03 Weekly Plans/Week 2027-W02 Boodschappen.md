@@ -25,8 +25,8 @@ app: weekmenu
 - [ ] [[aubergine]] (½)
 - [x] [[avocado]]
 - [ ] [[basilicum]]
-- [ ] [[citroen]] (2)
-- [ ] [[courgette]] (½)
+- [x] [[citroen]] (2)
+- [x] [[courgette]] (½)
 - [ ] [[fusilli]] (170 g)
 - [ ] [[gember]] (2¼)
 - [ ] [[groene kool]] (½)

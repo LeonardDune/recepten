@@ -26,9 +26,9 @@ app: weekmenu
 - [x] [[avocado]] (½)
 - [ ] [[banaan]] (4)
 - [ ] [[basilicum]] (4½ el)
-- [ ] [[champignon]] (375 g)
+- [x] [[champignon]] (375 g)
 - [ ] [[chilipeper]]
-- [ ] [[citroen]]
+- [x] [[citroen]]
 - [ ] [[gember]] (¼ el)
 - [ ] [[jalapeño]] (1)
 - [ ] [[kerstomaatjes]] (7½)
